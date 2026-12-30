@@ -12,6 +12,7 @@ Transcribe the seven 2015 regional papers from the Ministry volume below and che
 
 ## Where to check
 
+- [Заная · Европейско кенгуру](https://zanayamath.com/zadachi-ot-sastezania/evropeysko-kenguru/)
 - [Сдружение](https://www.bulgarian-kangaroo.eu/)
 - [Архив](https://www.bulgarian-kangaroo.eu/archive.htm)
 - [Кампания](https://bulgarian-kangaroo.eu/campaign-2026.html)
