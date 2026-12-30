@@ -8,6 +8,7 @@ Recover the end of 2016 grade 6 question 10 and a legible 2015 grade 10 question
 
 ## Where to check
 
+- [Заная · Коледно състезание](https://zanayamath.com/zadachi-ot-sastezania/koledno-matematichesko-sastezanie/)
 - [СМБ – Плевен · архив на теми и отговори](https://smb-pleven.com/?page_id=207)
 - [СМБ – Изток · задачи и отговори](https://smbiztok.com/)
 - [СМБ – Бургас · издание 2026 г.](https://smbburgas.eu/?p=1771)
