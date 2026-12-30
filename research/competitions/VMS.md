@@ -1,6 +1,10 @@
 # VMS · Великденско математическо състезание
 
-Preserve the 2004, 2006 and 2008 HTML documents with their supporting files. Identify archive members by their original names. Verify the 2015 grade 12 paper against the organizer's records because two 2016 archives contain a copy bearing a 2015 date.
+Preserve the 2004, 2006 and 2008 HTML documents with their supporting files. Identify archive members by their original names. Two school archives for 2016 contain a grade 12 paper with a 2015 date on its cover.
+
+## Grade 12 in 2015 and 2016
+
+The [18 April 2015 paper](https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2015-12-klas-zadachi.pdf) has 17 questions, already registered as `VMS-2015-MAIN-12`. The [23 April 2016 paper](https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf) and its [marking guide](https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf) match all 28 questions and the grading pages in the [Silistra](../../raw/VMS/2015/main/paper-12-dzi.pdf) and [Pleven](../../raw/VMS/2016/supplementary/copy-12-pleven.pdf) copies. Both school copies carry the earlier date. Archive the dated pair under `VMS-2016-MAIN-12` and reconcile the 28 positions tracked under `VMS-2015-DZI-12` without duplicating them.
 
 ## Evidence to look for
 
