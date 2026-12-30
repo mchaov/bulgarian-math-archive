@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 1,501 unresolved positions and 326 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 1,501 unresolved positions and 320 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 449 papers and 2,191 known positions. Of these, 48 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 452 papers and 2,191 known positions. Of these, 48 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -227,6 +227,9 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [KP-2009-TEAM-6](competitions/KP.md) | reviewed | 1 |
 | [KP-2010-IND-4](competitions/KP.md) | reviewed | 9 |
 | [KP-2016-TEAM-6](competitions/KP.md) | reviewed | 4 |
+| [MBG-2023-SEMI-7](competitions/MBG.md) | incomplete | Unconfirmed |
+| [MBG-2023-SEMI-8](competitions/MBG.md) | incomplete | Unconfirmed |
+| [MBG-2023-SEMI-9-12](competitions/MBG.md) | incomplete | Unconfirmed |
 | [MBG-2025-WINTER-1](competitions/MBG.md) | incomplete | Unconfirmed |
 | [MBG-2025-WINTER-2](competitions/MBG.md) | incomplete | Unconfirmed |
 | [MBG-2025-WINTER-4](competitions/MBG.md) | incomplete | Unconfirmed |

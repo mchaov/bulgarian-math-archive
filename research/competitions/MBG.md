@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 278 groups without it.
+Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 272 groups without it.
 
 ## Grading decisions
+
+- [Semifinal 2023](../../raw/MBG/2023/semi/) covers grades 1–6. The [upper-grade key](../../raw/MBG/2023/semi/key-5.pdf) labels its last column 9. The [source index](https://zanayamath.com/zadachi-ot-sastezania/matematika-bez-granitsi/) lists keys alone for grades 7, 8 and 9–12. Check the original papers and group labels before assigning positions.
 
 - [Autumn 2023](../../raw/MBG/2023/autumn/) uses the [first-round key](../../raw/MBG/2023/autumn/key-1.pdf) headed „ПЪРВИ КРЪГ 2023“. Both [grade 7](../../raw/MBG/2023/autumn/paper-7.pdf) and [grade 8](../../raw/MBG/2023/autumn/paper-8.pdf) ask about the same seven-cube construction at different positions. Compare the drawings before grouping similar questions.
 
