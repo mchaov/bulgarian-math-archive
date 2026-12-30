@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 218 groups without it.
+Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 209 groups without it.
 
 ## Grading decisions
+
+- [Relay 2022](../../raw/MBG/2022/team/) uses separate answer sheets for each group. Each of the five questions supplies a value for the next step or the final team answer. Preserve both accepted counts for №5 in grades 2, 3 and 4.
 
 - [Spring 2022](../../raw/MBG/2022/spring/) prints 726 cm³ for the cube’s surface area in [grade 6 №14](../../raw/MBG/2022/spring/paper-6.pdf#page=3). Keep the printed unit in this presentation. The [semifinal version](../../raw/MBG/2022/semi/paper-6.pdf#page=3) uses cm². Both keys give 1331.
 
