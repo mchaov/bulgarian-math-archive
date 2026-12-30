@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 329 groups without it.
+Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 320 groups without it.
 
 ## Grading decisions
+
+- [Autumn 2025](../../raw/MBG/2025/autumn/) includes nine papers of 20 written questions each. Keep the examples with the [grade 1 picture tasks](../../raw/MBG/2025/autumn/paper-1.pdf#page=2). Use column 9 of the [upper-grade key](../../raw/MBG/2025/autumn/key-9-12.pdf) for the [combined 9–12 paper](../../raw/MBG/2025/autumn/paper-9-12.pdf). The index links a separate PDF copy of the relevant table for each grade.
 
 - [October 2013, grade 6](../../raw/MBG/2013/autumn/paper-6.pdf) gives 2/5 in question 4 and 8! in question 8. The [dated key](../../raw/MBG/2013/autumn/key-2-8.pdf) and [solution to question 14](../../raw/MBG/2013/autumn/key-2-8.pdf#page=8) give В (1/12). The [collection](../../raw/MBG/2013-2017/collection/collection-6.pdf#page=39) lists D (1/13). Use the dated paper and its solutions. Page 9 of the solutions counts seven integers in question 18, including four positive ones.
 
