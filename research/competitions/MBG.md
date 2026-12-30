@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 236 groups without it.
+Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 227 groups without it.
 
 ## Grading decisions
+
+- [Final 2022](../../raw/MBG/2022/final/) uses age groups. The [senior key](../../raw/MBG/2022/final/key-9-12.pdf) labels the combined grades 9–12 column 9. Use the linked PDF page numbers, as the printed page numbers in some groups refer to a larger volume. For №13 in [grade 7](../../raw/MBG/2022/final/paper-7.pdf#page=2) and [grade 8](../../raw/MBG/2022/final/paper-8.pdf#page=2), retain 64 for both groups. Only the latter specifies integer measures for every marked angle. Keep the statements separate.
 
 - [Autumn 2022](../../raw/MBG/2022/autumn/) includes 20 picture questions in [grade 1](../../raw/MBG/2022/autumn/paper-1.pdf#page=2). Keep each worked example with the puzzle. For [grade 2 №9](../../raw/MBG/2022/autumn/paper-2.pdf#page=2), the shaded boxes are the first and third.
 

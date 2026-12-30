@@ -4,7 +4,7 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 1,501 unresolved positions and 284 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 1,501 unresolved positions and 275 papers without confirmed numbering. Closed investigations remain documented.
 
 The [review queue](tracking.json) contains 452 papers and 2,191 known positions. Of these, 48 positions also occur in the registers. Do not add these counts together.
 
