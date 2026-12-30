@@ -6,9 +6,13 @@ Preserve regional, final, adapted and French-language variants and the edition-s
 
 For questions 5 and 6 use the [organizer’s grade 3 key](../../raw/EK/2018/REG/3-combined.pdf#page=5), D (5) and C (16). The [Ministry overview](../../raw/EK/2018/supplementary/EK-2018-REG-mon-key.pdf#page=1) gives B for both. The adapted papers [through grade 6](../../raw/EK/2018/REG/SOP1-6-combined.pdf) at 12 and 13 and [grades 7–9](../../raw/EK/2018/REG/SOP7-9-combined.pdf) at 5 and 6 agree with the grade 3 key. All three papers share the existing problem IDs.
 
+## National round, 30 May 2008
+
+For grades 11–12 the [organizer file](../../raw/EK/2008/FINAL/11-12-paper.pdf) ends at 48,180 bytes. The [complete paper](../../raw/EK/2008/FINAL/11-12-paper-zanaya.pdf) shows all seven questions and both diagrams. Question 2 specifies a radius of 1. Its drawing places the arc endpoints at the midpoints of the sides of the unit square. Look for an official key or correction for this question.
+
 ## Evidence to look for
 
-Transcribe the seven 2015 regional papers from the Ministry volume below and check six links from 2016. Seek the grade 9–10 statements from 2007 and the three adapted papers from 2019. Check the three incomplete records from 2008 against complete originals. Compare the 2013 regional key with the ministry copy on pages 36–38.
+Transcribe the seven 2015 regional papers from the Ministry volume below and check six links from 2016. Seek the grade 9–10 statements from 2007 and the three adapted papers from 2019. Check the two regional records from 2008 against complete originals. Compare the 2013 regional key with the ministry copy on pages 36–38.
 
 ## Where to check
 

@@ -6,11 +6,11 @@ Generated from the current catalogs and research records. Run npm run report aft
 
 The [paper registers](../sources/papers/) identify 1,506 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 448 papers and 2,194 known positions. Of these, 50 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 449 papers and 2,195 known positions. Of these, 51 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
-13 checks need a retry or manual review. 6 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+13 checks need a retry or manual review. 5 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - IS · manual · <https://www.math.bas.bg/salabashev/>
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
@@ -26,7 +26,6 @@ The [review queue](tracking.json) contains 448 papers and 2,194 known positions.
 - BMO · failed · <https://imomath.com/index.cgi?page=collectionB>
 - IMO · failed · <https://imomath.com/index.cgi?page=collectionI>
 - IS · initial check · <https://nsybeva.wixsite.com/salabashev2015>
-- EK · initial check · <https://zanayamath.com/zadachi-ot-sastezania/evropeysko-kenguru/>
 - MO · initial check · <https://mathbaby.ru/olympiads/olimpiada-nachalnoy-shkoly>
 - PMS · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NSCHP · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
@@ -163,6 +162,7 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [CH-2026-MAIN-5-6](competitions/CH.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
 | [CH-2026-MAIN-7-8](competitions/CH.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
 | [CH-2026-MAIN-9-10](competitions/CH.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [EK-2008-FINAL-11-12](competitions/EK.md) | reviewed | 2 |
 | [EMT-2009-MAIN-8-PLUS](competitions/EMT.md) | incomplete | 3 |
 | [FG-2021-REG-10](competitions/FG.md) | incomplete | 1, 2, 3, 4, 5, 6, 7 |
 | [FG-2021-REG-11](competitions/FG.md) | incomplete | 1, 2, 3, 4, 5, 6, 7 |
