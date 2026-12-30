@@ -4,9 +4,13 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 305 groups without it.
+Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 296 groups without it.
 
 ## Grading decisions
+
+- [Autumn 2024](../../raw/MBG/2024/autumn/) includes nine groups of 20 written questions. Match the [combined 9–12 form](../../raw/MBG/2024/autumn/paper-9-12.pdf) to column 9 in the [key for grades 5–12](../../raw/MBG/2024/autumn/key-9-12.pdf).
+
+The written problem `MBG-2025-SPRING-5-16` and the multiple-choice `EK-2023-MAIN-6-23` ask for the same percentage change in area after a square’s side increases by 10%. Both published IDs remain valid. Count the question once when combining those two collections.
 
 - [Winter 2025](../../raw/MBG/2025/winter/) includes the six complete papers for grade 3 and grades 5–12. For grades 1, 2 and 4, the [round index](https://zanayamath.com/zadachi-ot-sastezania/matematika-bez-granitsi/) lists only answer sheets. Find the three missing forms and compare them with the [grade 1–4 key](../../raw/MBG/2025/winter/key-1.pdf) before recording the question numbers.
 
