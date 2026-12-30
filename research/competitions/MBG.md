@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 311 groups without it.
+Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 305 groups without it.
 
 ## Grading decisions
+
+- [Winter 2025](../../raw/MBG/2025/winter/) includes the six complete papers for grade 3 and grades 5–12. For grades 1, 2 and 4, the [round index](https://zanayamath.com/zadachi-ot-sastezania/matematika-bez-granitsi/) lists only answer sheets. Find the three missing forms and compare them with the [grade 1–4 key](../../raw/MBG/2025/winter/key-1.pdf) before recording the question numbers.
 
 - [Spring 2025](../../raw/MBG/2025/spring/) has nine groups and 20 written questions per group. The [grades 9–12 cover](../../raw/MBG/2025/spring/paper-9-12.pdf) says winter. The contents match the [spring key](../../raw/MBG/2025/spring/key-9-12.pdf), starting with 4, 2 and −2022. The [winter paper](https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2025-zima-9-12-klas-zadachi.pdf) has different questions and its [key](https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2025-zima-9-12-klas-reshenia.pdf) starts with 81, 10 and 372. Use the linked spring column for the combined group.
 
