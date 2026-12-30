@@ -77,28 +77,29 @@
     },
     "VMS": {
       "https://smb-pleven.com/?page_id=236": {
-        "date": "2026-12-28",
+        "date": "2026-12-30",
         "status": "checked",
-        "lastSuccess": "2026-12-28",
-        "sha256": "e2ce475a0e9b965894d574b24189b98bd1b72f10ea7b1e92161840a9188ee399"
+        "lastSuccess": "2026-12-30",
+        "sha256": "3f8b98f7f9d4fe7145d9cb63e8065fc4a6edb86e844e13e9d638ad40bc61ae49"
       },
       "https://smb-ruse.com/?page_id=12": {
-        "date": "2026-12-28",
+        "date": "2026-12-30",
         "status": "checked",
-        "lastSuccess": "2026-12-28",
-        "sha256": "f4ac0db3f09044ad8542344ade9e41238120b9ec4042cd49a2a71c2e3f1141a8"
+        "lastSuccess": "2026-12-30",
+        "sha256": "a55a4d542718de1c843ca4bb9aaf8dd193a63b313af7ab238f3aa87ba0e7f840"
       },
       "https://smbiztok.com/386028593659": {
-        "date": "2026-12-28",
+        "date": "2026-12-30",
         "status": "checked",
-        "lastSuccess": "2026-12-28",
-        "sha256": "04a2962f5a5794e01a6645899bfb981132097596a3eb0a99160828fd4f5255f8"
+        "lastSuccess": "2026-12-30",
+        "sha256": "af7266a82b690d0bb9cd000c10ad44556bd4b8c286d05272f7688312dfbc1e0e"
       },
       "https://www.math.bas.bg/smb/calendaren_plan/Kalendaren_plan-2026-2027.pdf": {
-        "date": "2026-12-28",
+        "date": "2026-12-30",
         "status": "manual",
-        "lastSuccess": "2026-12-28",
-        "note": "Прегледайте документа ръчно.",
+        "lastSuccess": "2026-12-30",
+        "reviewed": true,
+        "note": "Calendar p. 4, entry 27, lists grades 1–10 on 24 April 2027. It contains no amendment for the April 2024 paper.",
         "sha256": "d0bf5d03fae74a47a1537da1ba787dc532c851ad90932f81733d430681f4c66a"
       }
     },
@@ -861,7 +862,7 @@
     "VMS": {
       "series": "VMS",
       "url": "https://smb-pleven.com/?page_id=236",
-      "note": "Последният потвърден комплект е от 25.04.2026 г. Следете изданията за 1.–10. клас и отделно потвърждение за други класове.",
+      "note": "Check grades 1–10 on 24 April 2027. Compare missing copies with the Заная archive. Seek clarification of the two Б choices in grade 10, question 4, on 27 April 2024.",
       "nextCheck": "2027-04-24"
     },
     "HP": {
@@ -26865,6 +26866,39 @@
           "reason": "Липсва указание кои съставни и застъпващи се фигури от къщичката да се броят поотделно. В описа за 1. клас от 8 декември 2007 г. има връзка само към темата. На двете страници няма ключ. В прегледаните архиви не е намерено оценяване за тези картинки.",
           "next": "Потърсете указанията и ключа на организатора за тази картинна тема.",
           "questionUrl": "https://math-bg.com/wp-content/uploads/2010/01/KMS2007_1-_kl.pdf#page=2"
+        }
+      ]
+    },
+    "VMS-2024-MAIN-10": {
+      "paperId": "VMS-2024-MAIN-10",
+      "series": "VMS",
+      "collectionIds": [
+        10
+      ],
+      "round": "MAIN",
+      "period": "27.04.2024",
+      "url": "https://smb-pleven.com/wp-content/uploads/2024/04/10klasVMS2024.pdf",
+      "status": "reviewed",
+      "reason": "В ключа на с. 4 за № 4 е посочено Б. В темата на с. 1 са отпечатани Б) 1/4 и Б) 1/3. И в копието на „Заная“ двете букви са еднакви.",
+      "next": "Потърсете поправка на означенията или изрично уточнение от организатора за № 4. Запазен код VMS-2024-MAIN-10-04.",
+      "pending": [
+        "4"
+      ],
+      "positions": [
+        {
+          "position": "4",
+          "status": "ambiguous",
+          "question": "№ 4, с. 1",
+          "key": "№ 4, с. 4, Б",
+          "reason": "В ключа на с. 4 за № 4 е посочено Б. В темата на с. 1 са отпечатани Б) 1/4 и Б) 1/3. И в копието на „Заная“ двете букви са еднакви.",
+          "next": "Потърсете поправка на означенията или изрично уточнение от организатора за № 4. Запазен код VMS-2024-MAIN-10-04.",
+          "checkedUrls": [
+            "https://smb-pleven.com/wp-content/uploads/2024/04/10klasVMS2024.pdf",
+            "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2024-10-klas-zadachi.pdf",
+            "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2024-10-klas-reshenia.pdf"
+          ],
+          "questionUrl": "https://smb-pleven.com/wp-content/uploads/2024/04/10klasVMS2024.pdf#page=1",
+          "keyUrl": "https://smb-pleven.com/wp-content/uploads/2024/04/10klasVMS2024.pdf#page=4"
         }
       ]
     }
@@ -66390,6 +66424,629 @@
       "series": "MBG",
       "url": "https://zanayamath.com/terms-and-conditions/",
       "referrer": "https://zanayamath.com/zadachi-ot-sastezania/matematika-bez-granitsi/",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhXgeyg8l3udjp4rU",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnlUzhMfaKyI2ZajS_?e=tftC5V",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhXqKPjEPN38vbdNm",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnlUkFCM1OPR9hfQmf?e=Nehyqf",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhFjtE5PK7uCz8orb",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhXkvQWZULUqhRjlC",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnin56IBDftbxWcTpZ?e=aA3YKu",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhXxWOy7sIIznjA0q",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnlUv2s2z9Y30TqNY2?e=oFvjuZ",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhFlq2NVG1rij-Ioy",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhXvhf3Fy3R42tEJe",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHniwIgSf3abm5m8p9C?e=ePgFMK",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhFvCMvmLToWOwr1M",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhX0AYGCV0EluwiZw",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnlUrcBH1fLBu0vVex?e=XQvNJo",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhF7wklY_Pr5mknh3",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhX674CTbGIZdih8K",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhX_WTmo3SG2Rs7-M",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHniwXzYwSVzCfKni77?e=g4Vdvn",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHniwQcrdtpCaSSB_38?e=MIemW5",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhFxV7XczmrJtxZvR",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhgAMJKyp8vJ-nxha",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhF209eAoeFiR5E72",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhgEShEw6375VuHsm",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhGLTytxtG-qC7s0g",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhgL-x7b1-SUiAyZq",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhGBcU1a1vcVMjnze",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhgNp1AeSEwQ1gsBV",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnhGHO5SHKq-31lqKD",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngk3lOmR_iNm7VmKz",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnglidjfaGkfhGx_15",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngmdQs0iIBny_r8Oz",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngnQ29L1E1AA8nZKD",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngwBLyDM7Ozhf1-FE",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngkuEXa2dRKV-gm5N",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnglqt_FiJdTuyHJNg",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngmWVu__0OVQGAr_C",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngnIxgoAahWDe8INW",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngn92MzyIQPQDgUXk",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngkw0gZD8VQV0kYQ5",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnglnf3y4hBKs29cAm",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngmbjBhkZwHnQtWgr",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngnPIZ4470C1Xy9wZ",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngwEGGF43ELePTatB",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngk7yNGxKGas4kUyU",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngltEg2w5JWhm0aU-",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngmhglBWUfkQKiulV",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngnUjL752diATW_uH",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngwLjVR3Fyf-CuAgd",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngk_kW7MVDVcVfznv",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnglzAkSwUCmyluS0N",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngmo2O0QRn1vQCBxI",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngnbMxH0jWWQFdiPw",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngwNDzTa-4fZpXe0J",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnglDnifpm3kxn4SN1",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngl2qWj0ymYcS3BtQ",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngmlKvO41tJbUb1N5",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngncNOjp6UFLKaf8J",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngwSHbNHginKQjKLJ",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnglHsjQOeAJwiCGzQ",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngl62rbJCL0XSMx3k",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngmuaPY-kV6DayuOf",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/u/s!Ar4BSTVqmtHngnm7VOdsLWZ9Z-Xt",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/u/s!Ar4BSTVqmtHngwbJakS7WpuW6p6e",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnglKUk01MnHgLBbfZ",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngl_crroPY-pKksUD",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngmxSqm7MIGrh-umx",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngnhNzdlLjWbgZ-v8",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngwVRwiWYtQr0C5un",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnglP6WhdxoF0HhWZ7",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngmA5PjmPV3YNcf5L",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngm3u4hIBFQUMdb28",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngnrVuBe9O7bU3uTq",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngwdlKTleT96Wo-6o",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnglRLXpmGjvqYJqIQ",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngmGY0o2z_lKe0S-K",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngm8U6URoGmnub6GD",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngnxDclste0w0G12R",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngwpZEv7X63CU1bpC",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnglUYY5u_ez7c7PS_",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngmIg4aqeWIYCWmJq",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngm5uVZPl70THeYgZ",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngnvvIVcMIyN_azH7",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngwnvfzGpO0RttTt3",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHnglaBZmvMmylOfzvZ",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngmMTON0Qv1TPUXv3",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngnD7xQojIZXJvciq",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngn0XDKfb5EOhIffu",
+      "referrer": "https://smb-pleven.com/?page_id=236",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "VMS",
+      "url": "https://1drv.ms/b/s!Ar4BSTVqmtHngwgwiH0srSvQveA1",
+      "referrer": "https://smb-pleven.com/?page_id=236",
       "discovered": "2026-12-30",
       "kind": "paper"
     }

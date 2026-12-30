@@ -6,8 +6,11 @@ Preserve the 2004, 2006 and 2008 HTML documents with their supporting files. Ide
 
 Check missing drawings and official answers for 2005, grades 1–10 in 2007, grade 7 in 2008, grade 1 in 2009 and the three reserve questions for grade 9 in 2010. The [Pleven source page](https://smb-pleven.com/?page_id=236) lists eleven grade links for 2016. Use the site's grade 1 through 11 labels to locate them without storing embedded access keys.
 
+The [2024 grade 10 key](../../raw/VMS/2024/main/paper-10.pdf#page=4) gives Б for question 4. Both the [original](../../raw/VMS/2024/main/paper-10.pdf#page=1) and the [copy at Заная](https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2024-10-klas-zadachi.pdf#page=1) label 1/4 and 1/3 as Б. Look for an organizer clarification that distinguishes the choices.
+
 ## Where to check
 
+- [Заная · Великденско състезание](https://zanayamath.com/zadachi-ot-sastezania/velikdensko-matematichesko-sastezanie/)
 - [СМБ Плевен](https://smb-pleven.com/?page_id=236)
 - [СМБ Русе](https://smb-ruse.com/?page_id=12)
 - [СМБ Изток](https://smbiztok.com/386028593659)

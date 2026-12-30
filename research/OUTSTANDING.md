@@ -6,15 +6,14 @@ Generated from the current catalogs and research records. Run npm run report aft
 
 The [paper registers](../sources/papers/) identify 1,512 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 447 papers and 2,193 known positions. Of these, 49 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 448 papers and 2,194 known positions. Of these, 50 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
-14 checks need a retry or manual review. 6 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+13 checks need a retry or manual review. 7 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - IS · manual · <https://www.math.bas.bg/salabashev/>
 - EK · manual · <https://ruo.mon.bg/montana/files/sites/15/2026/11/26regl_ek_30102026.pdf>
-- VMS · manual · <https://www.math.bas.bg/smb/calendaren_plan/Kalendaren_plan-2026-2027.pdf>
 - SMT · manual · <https://smbsofiagrad.wordpress.com/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
 - NOM · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
@@ -28,6 +27,7 @@ The [review queue](tracking.json) contains 447 papers and 2,193 known positions.
 - IMO · failed · <https://imomath.com/index.cgi?page=collectionI>
 - IS · initial check · <https://nsybeva.wixsite.com/salabashev2015>
 - EK · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
+- VMS · initial check · <https://zanayamath.com/zadachi-ot-sastezania/velikdensko-matematichesko-sastezanie/>
 - MO · initial check · <https://mathbaby.ru/olympiads/olimpiada-nachalnoy-shkoly>
 - PMS · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NSCHP · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
@@ -409,6 +409,7 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [SP-2024-MAIN-7](competitions/SP.md) | inaccessible | Unconfirmed |
 | [SP-2024-MAIN-8](competitions/SP.md) | inaccessible | Unconfirmed |
 | [SP-2024-MAIN-9](competitions/SP.md) | inaccessible | Unconfirmed |
+| [VMS-2024-MAIN-10](competitions/VMS.md) | reviewed | 4 |
 | [ZMT-1983-MAIN-10](competitions/ZMT.md) | incomplete | 1, 2, 3 |
 | [ZMT-1983-MAIN-11](competitions/ZMT.md) | incomplete | 1, 2, 3 |
 | [ZMT-1983-MAIN-4](competitions/ZMT.md) | incomplete | 1, 2, 3 |
