@@ -4,7 +4,7 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 1,512 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 1,508 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
 
 The [review queue](tracking.json) contains 448 papers and 2,194 known positions. Of these, 50 positions also occur in the registers. Do not add these counts together.
 
@@ -41,14 +41,6 @@ The [review queue](tracking.json) contains 448 papers and 2,194 known positions.
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - VMS · 2016 · MAIN · <https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf>
 - VMS · 2016 · MAIN · <https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf>
-- VMS · 2007 · MAIN · <https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-zadachi.pdf>
-- VMS · 2007 · MAIN · <https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-reshenia.pdf>
-- VMS · 2007 · MAIN · <https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-zadachi.pdf>
-- VMS · 2007 · MAIN · <https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-reshenia.pdf>
-- VMS · 2007 · MAIN · <https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-zadachi.pdf>
-- VMS · 2007 · MAIN · <https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-reshenia.pdf>
-- VMS · 2007 · MAIN · <https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-zadachi.pdf>
-- VMS · 2007 · MAIN · <https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-reshenia.pdf>
 
 ## Hosts awaiting approval
 

@@ -2269,6 +2269,40 @@
       "images": []
     },
     {
+      "id": "VMS-2007-MAIN-1-09",
+      "title": "Боядисване с четири цвята",
+      "type": "counting",
+      "topic": "Комбинации от два и три цвята",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": true,
+      "responseType": "choice",
+      "statement": "Мими и Диди разполагали с четири цвята бои за яйца – жълт, червен, син и зелен. Мими боядисвала яйца, като за всяко използвала по два цвята, без да повтаря двойките цветове. Диди боядисвала яйца, като за всяко използвала по три цвята, без да повтаря тройките цветове. Колко яйца общо са боядисали двете момичета? При „друг отговор“ запишете и верния резултат.",
+      "choices": [
+        {
+          "label": "а",
+          "text": "10"
+        },
+        {
+          "label": "б",
+          "text": "15"
+        },
+        {
+          "label": "в",
+          "text": "12"
+        },
+        {
+          "label": "г",
+          "text": "друг отговор"
+        }
+      ],
+      "correctChoice": "а",
+      "answer": "10 яйца.",
+      "solution": "С жълтото можем да съставим три двойки, с червеното и някой от останалите два цвята – още две. Остава двойката синьо и зелено. Общо двойките са 6. Всяка тройка пропуска по един от четирите цвята. Така за всички различни двойки и тройки получаваме 6 + 4 = 10 яйца.",
+      "images": []
+    },
+    {
       "id": "VMS-2007-MAIN-1-10",
       "title": "Два неизвестни сбора в свързани тройки",
       "type": "logic",
@@ -3620,6 +3654,49 @@
       "images": []
     },
     {
+      "id": "VMS-2007-MAIN-4-03",
+      "title": "Лице на защрихована фигура",
+      "type": "geometry",
+      "topic": "Събиране и изваждане на лица",
+      "problemTypes": [
+        "C2",
+        "A1"
+      ],
+      "isWordProblem": false,
+      "responseType": "choice",
+      "statement": "Дадена е фигурата. Намерете лицето на защрихованата част. При „друг отговор“ запишете и верния резултат.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "24"
+        },
+        {
+          "label": "Б",
+          "text": "23"
+        },
+        {
+          "label": "В",
+          "text": "15"
+        },
+        {
+          "label": "Г",
+          "text": "друг отговор"
+        }
+      ],
+      "correctChoice": "Б",
+      "answer": "23 квадратни единици.",
+      "solution": "Височината на десния правоъгълник е 3 + 2 = 5, а лицето му е 4 · 5 = 20. Долният ляв квадрат има лице 2 · 2 = 4. Изваждаме лицето на белия квадрат и получаваме 20 + 4 − 1 · 1 = 23.",
+      "images": [
+        {
+          "assetId": "VMS-2007-MAIN-4-03-question.png",
+          "role": "question",
+          "alt": "Защрихована стъпаловидна фигура с бял квадрат със страна 1. Горната страна е 4, стъпалото е с височина 3 и ширина 2, а лявата страна е 2.",
+          "width": 430,
+          "height": 323
+        }
+      ]
+    },
+    {
       "id": "VMS-2007-MAIN-4-04",
       "title": "Две зачерквания в числото 28539",
       "type": "extrema",
@@ -4883,9 +4960,8 @@
           "text": "друг отговор"
         }
       ],
-      "correctChoice": "в",
-      "answer": "18, 20 или 22 см.",
-      "solution": "Страната на квадрата е 3 см. Страните на правоъгълника имат сбор 6 см и възможностите са 1 и 5, 2 и 4 или 3 и 3. При долепване по цялата по-къса от съвпадащите страни общата част е 1, 2 или 3 см. От сбора 24 см изваждаме два пъти общата част и получаваме 22, 20 или 18 см.",
+      "correctChoice": "б",
+      "answer": "18 или 20 см.",
       "images": []
     },
     {
@@ -4989,9 +5065,8 @@
           "text": "друг отговор"
         }
       ],
-      "correctChoice": "а",
-      "answer": "2 см.",
-      "solution": "Всеки разрязан ръб се появява два пъти по контура на развивката. Трите околни ръба дават 6 равни отсечки с обща дължина 30 см, всяка по 5 см. При първото разрязване сумата на трите разрязани ръба е 18 : 2 = 9 см. Двата основни ръба са общо 9 − 5 = 4 см, всеки е 2 см.",
+      "correctChoice": "в",
+      "answer": "3 см.",
       "images": []
     },
     {
@@ -5027,6 +5102,41 @@
       "correctChoice": "г",
       "answer": "30 яйца.",
       "solution": "При последното вземане половината е 3, значи са останали 6 яйца. Преди Марийка е имало (6 + 1) · 2 = 14 яйца. В началото е имало (14 + 1) · 2 = 30.",
+      "images": []
+    },
+    {
+      "id": "VMS-2007-MAIN-6-15",
+      "title": "Вертолет между два влака",
+      "type": "measurement",
+      "topic": "Движение един срещу друг",
+      "problemTypes": [
+        "E2",
+        "A6"
+      ],
+      "isWordProblem": true,
+      "responseType": "choice",
+      "statement": "В 8:00 часа от Варна за София тръгва влак със скорост 60 км/ч. В 9:00 часа от София за Варна тръгва друг влак със скорост 90 км/ч. В 9:15 часа от София тръгва вертолет със скорост 120 км/ч. Пътят от Варна до София е 450 км. Вертолетът наблюдава движението на двата влака, като отива до влака, тръгнал от Варна, връща се веднага до влака, тръгнал от София, и така продължава, докато двата влака се срещнат. Пътят, изминат от вертолета, е: При „друг отговор“ запишете и верния резултат.",
+      "choices": [
+        {
+          "label": "а",
+          "text": "432 км"
+        },
+        {
+          "label": "б",
+          "text": "282 км"
+        },
+        {
+          "label": "в",
+          "text": "744 км"
+        },
+        {
+          "label": "г",
+          "text": "друг отговор"
+        }
+      ],
+      "correctChoice": "б",
+      "answer": "282 км.",
+      "solution": "Нека t е времето в часове от 9:00 до срещата. Влакът от Варна се движи с един час повече. От 90t + 60(t + 1) = 450 намираме t = 13/5. Вертолетът тръгва четвърт час след втория влак и лети 13/5 − 1/4 = 47/20 часа. Изминава 120 · 47/20 = 282 км.",
       "images": []
     },
     {
@@ -5324,7 +5434,7 @@
       ],
       "isWordProblem": false,
       "responseType": "choice",
-      "statement": "Върху права p точката B е между A и C. През A и C са прекарани съответно m и n, перпендикулярни на p. В една и съща полуравнина спрямо p върху m избираме K с AK = BC, а върху n избираме E с CE = AB. M е средата на BK, N е средата на BE. Кое твърдение не е вярно? При „друг отговор“ запишете и верния резултат.",
+      "statement": "Върху права p точката B е между A и C. През A и C са прекарани съответно m и n, перпендикулярни на p. В една и съща полуравнина спрямо p върху m избираме K с AK = BC, а върху n избираме E с CE = AB. M е средата на BK, N е средата на BE. Кое твърдение не е вярно?",
       "choices": [
         {
           "label": "а",
@@ -5519,6 +5629,42 @@
       "correctChoice": "б",
       "answer": "25°, 20°, 135° или 5°, 40°, 135°.",
       "solution": "Ако основните ъгли са по x, върховият е 180° − 2x. Разликата е 30°, така че 3x е 150° или 210°, тоест x = 50° или 70°. Върховият ъгъл е съответно 80° или 40°.\n\nТъй като P лежи на симетралата на AB, AP = BP. От ∠APB = 90° следва ∠PAB = 45°. Тогава ∠PAC е 5° или 25°, а ∠ACP е половината от върховия ъгъл, тоест 40° или 20°. И в двата случая ∠APC = 135°.",
+      "images": []
+    },
+    {
+      "id": "VMS-2007-MAIN-7-15",
+      "title": "Лице на триъгълник при отражение",
+      "type": "geometry",
+      "topic": "Ъглополовящи и симетрала",
+      "problemTypes": [
+        "C6",
+        "C3",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "responseType": "choice",
+      "statement": "В △ABC ъглополовящите при върховете A и B се пресичат в т. O. Ъгъл AOB е равен на 135°, а ∠ACB − 30° = 4 · ∠CAB. Точка M е такава, че AC е симетрала на BM. Ако разстоянието от точка B до AM е 18 см, то лицето на △ACM е: При „друг отговор“ запишете и верния резултат.",
+      "choices": [
+        {
+          "label": "а",
+          "text": "324 см²"
+        },
+        {
+          "label": "б",
+          "text": "54 см²"
+        },
+        {
+          "label": "в",
+          "text": "108 см²"
+        },
+        {
+          "label": "г",
+          "text": "Друг отговор"
+        }
+      ],
+      "correctChoice": "г",
+      "answer": "162 см².",
+      "solution": "В △ABO сборът на половинките на ъглите при A и B е 45°. Следователно ∠ACB = 90° и ∠CAB = (90° − 30°) : 4 = 15°. При отражение спрямо AC точката B преминава в M. Затова AM = AB и ∠BAM = 30°. Спускаме височината BK към AM. Срещу ъгъла от 30° лежи катетът BK = 18 см, така че AB = 2 · 18 = 36 см. Лицето на △AMB е 36 · 18 : 2 = 324 см². Понеже C е средата на BM, лицето на △ACM е 324 : 2 = 162 см².",
       "images": []
     },
     {
@@ -7351,7 +7497,7 @@
       "position": "12",
       "number": "12",
       "primary": false,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -7362,6 +7508,22 @@
           ],
           "documentId": "9544c8d96d66c78768078d80e6d097b900d1d4929e3c696e773c0d3308b6d363",
           "member": "VEL_04_07.doc"
+        },
+        {
+          "label": "4. клас, „Изток“, № 12, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d9c0ffbeed855363e016739e0349599158ed74ded877500f7141b27ac9acfbe"
+        },
+        {
+          "label": "Отговори, „Изток“, 4. клас, № 12, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b67015ced8d29b75d7f3e55d4c78173ae85519935eb9cbe84bbfac4529fd0b6a"
         }
       ],
       "presentation": {
@@ -8713,7 +8875,7 @@
       "position": "1",
       "number": "1",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -8724,6 +8886,22 @@
           ],
           "documentId": "8e01149fd986fe334a300ec0d109db95505961586fdf9611b7c8db41e8c8cfbc",
           "member": "VEL_01_07.doc"
+        },
+        {
+          "label": "1. клас, „Изток“, № 1, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "114baf971c5de4cfeb5cb65826b1429916102903f6589a02ee856fcb1758e116"
+        },
+        {
+          "label": "Отговори, „Изток“, 1. клас, № 1, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "089bb71c4292168f0ea9e6c9afdd0d49c28b8f0d5dd1be3081151bebcfce95bd"
         }
       ]
     },
@@ -8733,7 +8911,7 @@
       "position": "2",
       "number": "2",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -8744,6 +8922,22 @@
           ],
           "documentId": "8e01149fd986fe334a300ec0d109db95505961586fdf9611b7c8db41e8c8cfbc",
           "member": "VEL_01_07.doc"
+        },
+        {
+          "label": "1. клас, „Изток“, № 2, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "114baf971c5de4cfeb5cb65826b1429916102903f6589a02ee856fcb1758e116"
+        },
+        {
+          "label": "Отговори, „Изток“, 1. клас, № 2, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "089bb71c4292168f0ea9e6c9afdd0d49c28b8f0d5dd1be3081151bebcfce95bd"
         }
       ]
     },
@@ -8753,7 +8947,7 @@
       "position": "3",
       "number": "3",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -8764,6 +8958,22 @@
           ],
           "documentId": "8e01149fd986fe334a300ec0d109db95505961586fdf9611b7c8db41e8c8cfbc",
           "member": "VEL_01_07.doc"
+        },
+        {
+          "label": "1. клас, „Изток“, № 3, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "114baf971c5de4cfeb5cb65826b1429916102903f6589a02ee856fcb1758e116"
+        },
+        {
+          "label": "Отговори, „Изток“, 1. клас, № 3, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "089bb71c4292168f0ea9e6c9afdd0d49c28b8f0d5dd1be3081151bebcfce95bd"
         }
       ]
     },
@@ -8773,7 +8983,7 @@
       "position": "4",
       "number": "4",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -8784,6 +8994,22 @@
           ],
           "documentId": "8e01149fd986fe334a300ec0d109db95505961586fdf9611b7c8db41e8c8cfbc",
           "member": "VEL_01_07.doc"
+        },
+        {
+          "label": "1. клас, „Изток“, № 4, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "114baf971c5de4cfeb5cb65826b1429916102903f6589a02ee856fcb1758e116"
+        },
+        {
+          "label": "Отговори, „Изток“, 1. клас, № 4, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "089bb71c4292168f0ea9e6c9afdd0d49c28b8f0d5dd1be3081151bebcfce95bd"
         }
       ]
     },
@@ -8793,7 +9019,7 @@
       "position": "5",
       "number": "5",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -8804,6 +9030,22 @@
           ],
           "documentId": "8e01149fd986fe334a300ec0d109db95505961586fdf9611b7c8db41e8c8cfbc",
           "member": "VEL_01_07.doc"
+        },
+        {
+          "label": "1. клас, „Изток“, № 5, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "114baf971c5de4cfeb5cb65826b1429916102903f6589a02ee856fcb1758e116"
+        },
+        {
+          "label": "Отговори, „Изток“, 1. клас, № 5, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "089bb71c4292168f0ea9e6c9afdd0d49c28b8f0d5dd1be3081151bebcfce95bd"
         }
       ]
     },
@@ -8813,7 +9055,7 @@
       "position": "6",
       "number": "6",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -8824,6 +9066,22 @@
           ],
           "documentId": "8e01149fd986fe334a300ec0d109db95505961586fdf9611b7c8db41e8c8cfbc",
           "member": "VEL_01_07.doc"
+        },
+        {
+          "label": "1. клас, „Изток“, № 6, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "114baf971c5de4cfeb5cb65826b1429916102903f6589a02ee856fcb1758e116"
+        },
+        {
+          "label": "Отговори, „Изток“, 1. клас, № 6, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "089bb71c4292168f0ea9e6c9afdd0d49c28b8f0d5dd1be3081151bebcfce95bd"
         }
       ]
     },
@@ -8853,7 +9111,7 @@
       "position": "8",
       "number": "8",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -8864,6 +9122,58 @@
           ],
           "documentId": "8e01149fd986fe334a300ec0d109db95505961586fdf9611b7c8db41e8c8cfbc",
           "member": "VEL_01_07.doc"
+        },
+        {
+          "label": "1. клас, „Изток“, № 8, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "114baf971c5de4cfeb5cb65826b1429916102903f6589a02ee856fcb1758e116"
+        },
+        {
+          "label": "Отговори, „Изток“, 1. клас, № 8, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "089bb71c4292168f0ea9e6c9afdd0d49c28b8f0d5dd1be3081151bebcfce95bd"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2007-MAIN-1-09",
+      "paperId": "VMS-2007-MAIN-1",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://smb-ruse.com/materials/VM.zip",
+          "label": "VEL_01_07.doc, скан 1, № 9",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8e01149fd986fe334a300ec0d109db95505961586fdf9611b7c8db41e8c8cfbc",
+          "member": "VEL_01_07.doc"
+        },
+        {
+          "label": "1. клас, „Изток“, № 9, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "114baf971c5de4cfeb5cb65826b1429916102903f6589a02ee856fcb1758e116"
+        },
+        {
+          "label": "Отговори, „Изток“, 1. клас, № 9, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "089bb71c4292168f0ea9e6c9afdd0d49c28b8f0d5dd1be3081151bebcfce95bd"
         }
       ]
     },
@@ -8873,7 +9183,7 @@
       "position": "10",
       "number": "10",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -8884,6 +9194,22 @@
           ],
           "documentId": "8e01149fd986fe334a300ec0d109db95505961586fdf9611b7c8db41e8c8cfbc",
           "member": "VEL_01_07.doc"
+        },
+        {
+          "label": "1. клас, „Изток“, № 10, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "114baf971c5de4cfeb5cb65826b1429916102903f6589a02ee856fcb1758e116"
+        },
+        {
+          "label": "Отговори, „Изток“, 1. клас, № 10, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "089bb71c4292168f0ea9e6c9afdd0d49c28b8f0d5dd1be3081151bebcfce95bd"
         }
       ]
     },
@@ -8893,7 +9219,7 @@
       "position": "12",
       "number": "12",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -8904,6 +9230,22 @@
           ],
           "documentId": "8e01149fd986fe334a300ec0d109db95505961586fdf9611b7c8db41e8c8cfbc",
           "member": "VEL_01_07.doc"
+        },
+        {
+          "label": "1. клас, „Изток“, № 12, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "114baf971c5de4cfeb5cb65826b1429916102903f6589a02ee856fcb1758e116"
+        },
+        {
+          "label": "Отговори, „Изток“, 1. клас, № 12, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "089bb71c4292168f0ea9e6c9afdd0d49c28b8f0d5dd1be3081151bebcfce95bd"
         }
       ]
     },
@@ -8933,7 +9275,7 @@
       "position": "14",
       "number": "14",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -8944,6 +9286,22 @@
           ],
           "documentId": "8e01149fd986fe334a300ec0d109db95505961586fdf9611b7c8db41e8c8cfbc",
           "member": "VEL_01_07.doc"
+        },
+        {
+          "label": "1. клас, „Изток“, № 14, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "114baf971c5de4cfeb5cb65826b1429916102903f6589a02ee856fcb1758e116"
+        },
+        {
+          "label": "Отговори, „Изток“, 1. клас, № 14, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "089bb71c4292168f0ea9e6c9afdd0d49c28b8f0d5dd1be3081151bebcfce95bd"
         }
       ]
     },
@@ -8953,7 +9311,7 @@
       "position": "15",
       "number": "15",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -8964,6 +9322,22 @@
           ],
           "documentId": "8e01149fd986fe334a300ec0d109db95505961586fdf9611b7c8db41e8c8cfbc",
           "member": "VEL_01_07.doc"
+        },
+        {
+          "label": "1. клас, „Изток“, № 11, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "114baf971c5de4cfeb5cb65826b1429916102903f6589a02ee856fcb1758e116"
+        },
+        {
+          "label": "Отговори, „Изток“, 1. клас, № 11, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-1-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "089bb71c4292168f0ea9e6c9afdd0d49c28b8f0d5dd1be3081151bebcfce95bd"
         }
       ]
     },
@@ -9573,7 +9947,7 @@
       "position": "1",
       "number": "1",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -9584,6 +9958,22 @@
           ],
           "documentId": "9544c8d96d66c78768078d80e6d097b900d1d4929e3c696e773c0d3308b6d363",
           "member": "VEL_04_07.doc"
+        },
+        {
+          "label": "4. клас, „Изток“, № 1, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d9c0ffbeed855363e016739e0349599158ed74ded877500f7141b27ac9acfbe"
+        },
+        {
+          "label": "Отговори, „Изток“, 4. клас, № 1, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b67015ced8d29b75d7f3e55d4c78173ae85519935eb9cbe84bbfac4529fd0b6a"
         }
       ]
     },
@@ -9593,7 +9983,7 @@
       "position": "2",
       "number": "2",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -9604,6 +9994,58 @@
           ],
           "documentId": "9544c8d96d66c78768078d80e6d097b900d1d4929e3c696e773c0d3308b6d363",
           "member": "VEL_04_07.doc"
+        },
+        {
+          "label": "4. клас, „Изток“, № 2, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d9c0ffbeed855363e016739e0349599158ed74ded877500f7141b27ac9acfbe"
+        },
+        {
+          "label": "Отговори, „Изток“, 4. клас, № 2, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b67015ced8d29b75d7f3e55d4c78173ae85519935eb9cbe84bbfac4529fd0b6a"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2007-MAIN-4-03",
+      "paperId": "VMS-2007-MAIN-4",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://smb-ruse.com/materials/VM.zip",
+          "label": "VEL_04_07.doc, скан 1, № 3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9544c8d96d66c78768078d80e6d097b900d1d4929e3c696e773c0d3308b6d363",
+          "member": "VEL_04_07.doc"
+        },
+        {
+          "label": "4. клас, „Изток“, № 3, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d9c0ffbeed855363e016739e0349599158ed74ded877500f7141b27ac9acfbe"
+        },
+        {
+          "label": "Отговори, „Изток“, 4. клас, № 3, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b67015ced8d29b75d7f3e55d4c78173ae85519935eb9cbe84bbfac4529fd0b6a"
         }
       ]
     },
@@ -9613,7 +10055,7 @@
       "position": "4",
       "number": "4",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -9624,6 +10066,22 @@
           ],
           "documentId": "9544c8d96d66c78768078d80e6d097b900d1d4929e3c696e773c0d3308b6d363",
           "member": "VEL_04_07.doc"
+        },
+        {
+          "label": "4. клас, „Изток“, № 4, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d9c0ffbeed855363e016739e0349599158ed74ded877500f7141b27ac9acfbe"
+        },
+        {
+          "label": "Отговори, „Изток“, 4. клас, № 4, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b67015ced8d29b75d7f3e55d4c78173ae85519935eb9cbe84bbfac4529fd0b6a"
         }
       ]
     },
@@ -9633,7 +10091,7 @@
       "position": "5",
       "number": "5",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -9644,6 +10102,22 @@
           ],
           "documentId": "9544c8d96d66c78768078d80e6d097b900d1d4929e3c696e773c0d3308b6d363",
           "member": "VEL_04_07.doc"
+        },
+        {
+          "label": "4. клас, „Изток“, № 5, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d9c0ffbeed855363e016739e0349599158ed74ded877500f7141b27ac9acfbe"
+        },
+        {
+          "label": "Отговори, „Изток“, 4. клас, № 5, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b67015ced8d29b75d7f3e55d4c78173ae85519935eb9cbe84bbfac4529fd0b6a"
         }
       ]
     },
@@ -9653,7 +10127,7 @@
       "position": "6",
       "number": "6",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -9664,6 +10138,22 @@
           ],
           "documentId": "9544c8d96d66c78768078d80e6d097b900d1d4929e3c696e773c0d3308b6d363",
           "member": "VEL_04_07.doc"
+        },
+        {
+          "label": "4. клас, „Изток“, № 6, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d9c0ffbeed855363e016739e0349599158ed74ded877500f7141b27ac9acfbe"
+        },
+        {
+          "label": "Отговори, „Изток“, 4. клас, № 6, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b67015ced8d29b75d7f3e55d4c78173ae85519935eb9cbe84bbfac4529fd0b6a"
         }
       ]
     },
@@ -9673,7 +10163,7 @@
       "position": "7",
       "number": "7",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -9684,6 +10174,22 @@
           ],
           "documentId": "9544c8d96d66c78768078d80e6d097b900d1d4929e3c696e773c0d3308b6d363",
           "member": "VEL_04_07.doc"
+        },
+        {
+          "label": "4. клас, „Изток“, № 7, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d9c0ffbeed855363e016739e0349599158ed74ded877500f7141b27ac9acfbe"
+        },
+        {
+          "label": "Отговори, „Изток“, 4. клас, № 7, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b67015ced8d29b75d7f3e55d4c78173ae85519935eb9cbe84bbfac4529fd0b6a"
         }
       ]
     },
@@ -9693,7 +10199,7 @@
       "position": "8",
       "number": "8",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -9704,6 +10210,22 @@
           ],
           "documentId": "9544c8d96d66c78768078d80e6d097b900d1d4929e3c696e773c0d3308b6d363",
           "member": "VEL_04_07.doc"
+        },
+        {
+          "label": "4. клас, „Изток“, № 8, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d9c0ffbeed855363e016739e0349599158ed74ded877500f7141b27ac9acfbe"
+        },
+        {
+          "label": "Отговори, „Изток“, 4. клас, № 8, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b67015ced8d29b75d7f3e55d4c78173ae85519935eb9cbe84bbfac4529fd0b6a"
         }
       ]
     },
@@ -9713,7 +10235,7 @@
       "position": "9",
       "number": "9",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -9724,6 +10246,22 @@
           ],
           "documentId": "9544c8d96d66c78768078d80e6d097b900d1d4929e3c696e773c0d3308b6d363",
           "member": "VEL_04_07.doc"
+        },
+        {
+          "label": "4. клас, „Изток“, № 9, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d9c0ffbeed855363e016739e0349599158ed74ded877500f7141b27ac9acfbe"
+        },
+        {
+          "label": "Отговори, „Изток“, 4. клас, № 9, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b67015ced8d29b75d7f3e55d4c78173ae85519935eb9cbe84bbfac4529fd0b6a"
         }
       ]
     },
@@ -9733,7 +10271,7 @@
       "position": "10",
       "number": "10",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -9744,6 +10282,22 @@
           ],
           "documentId": "9544c8d96d66c78768078d80e6d097b900d1d4929e3c696e773c0d3308b6d363",
           "member": "VEL_04_07.doc"
+        },
+        {
+          "label": "4. клас, „Изток“, № 10, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d9c0ffbeed855363e016739e0349599158ed74ded877500f7141b27ac9acfbe"
+        },
+        {
+          "label": "Отговори, „Изток“, 4. клас, № 10, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b67015ced8d29b75d7f3e55d4c78173ae85519935eb9cbe84bbfac4529fd0b6a"
         }
       ]
     },
@@ -9753,7 +10307,7 @@
       "position": "11",
       "number": "11",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -9764,6 +10318,22 @@
           ],
           "documentId": "9544c8d96d66c78768078d80e6d097b900d1d4929e3c696e773c0d3308b6d363",
           "member": "VEL_04_07.doc"
+        },
+        {
+          "label": "4. клас, „Изток“, № 11, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d9c0ffbeed855363e016739e0349599158ed74ded877500f7141b27ac9acfbe"
+        },
+        {
+          "label": "Отговори, „Изток“, 4. клас, № 11, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b67015ced8d29b75d7f3e55d4c78173ae85519935eb9cbe84bbfac4529fd0b6a"
         }
       ]
     },
@@ -9773,7 +10343,7 @@
       "position": "13",
       "number": "13",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -9784,6 +10354,22 @@
           ],
           "documentId": "9544c8d96d66c78768078d80e6d097b900d1d4929e3c696e773c0d3308b6d363",
           "member": "VEL_04_07.doc"
+        },
+        {
+          "label": "4. клас, „Изток“, № 13, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d9c0ffbeed855363e016739e0349599158ed74ded877500f7141b27ac9acfbe"
+        },
+        {
+          "label": "Отговори, „Изток“, 4. клас, № 13, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b67015ced8d29b75d7f3e55d4c78173ae85519935eb9cbe84bbfac4529fd0b6a"
         }
       ]
     },
@@ -9793,7 +10379,7 @@
       "position": "14",
       "number": "14",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -9804,6 +10390,22 @@
           ],
           "documentId": "9544c8d96d66c78768078d80e6d097b900d1d4929e3c696e773c0d3308b6d363",
           "member": "VEL_04_07.doc"
+        },
+        {
+          "label": "4. клас, „Изток“, № 14, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d9c0ffbeed855363e016739e0349599158ed74ded877500f7141b27ac9acfbe"
+        },
+        {
+          "label": "Отговори, „Изток“, 4. клас, № 14, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b67015ced8d29b75d7f3e55d4c78173ae85519935eb9cbe84bbfac4529fd0b6a"
         }
       ]
     },
@@ -9813,7 +10415,7 @@
       "position": "15",
       "number": "15",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -9824,6 +10426,22 @@
           ],
           "documentId": "9544c8d96d66c78768078d80e6d097b900d1d4929e3c696e773c0d3308b6d363",
           "member": "VEL_04_07.doc"
+        },
+        {
+          "label": "4. клас, „Изток“, № 15, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d9c0ffbeed855363e016739e0349599158ed74ded877500f7141b27ac9acfbe"
+        },
+        {
+          "label": "Отговори, „Изток“, 4. клас, № 15, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-4-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b67015ced8d29b75d7f3e55d4c78173ae85519935eb9cbe84bbfac4529fd0b6a"
         }
       ]
     },
@@ -10133,7 +10751,7 @@
       "position": "1",
       "number": "1",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10144,6 +10762,22 @@
           ],
           "documentId": "e1f1c2b2d8f3fd9ee7e3561849c6d889145774d47a6a7c411189003dfae94b0d",
           "member": "VEL_06_07.doc"
+        },
+        {
+          "label": "6. клас, „Изток“, № 1, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a60b64a1a2276cc3963292466e25c9df4dac24e4446811062026fded7cf27693"
+        },
+        {
+          "label": "Отговори, „Изток“, 6. клас, № 1, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1e701821cb61c6681cd1710027d217128bfb9c503f7cb474dce520429c4a66d3"
         }
       ]
     },
@@ -10153,7 +10787,7 @@
       "position": "2",
       "number": "2",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10164,6 +10798,22 @@
           ],
           "documentId": "e1f1c2b2d8f3fd9ee7e3561849c6d889145774d47a6a7c411189003dfae94b0d",
           "member": "VEL_06_07.doc"
+        },
+        {
+          "label": "6. клас, „Изток“, № 2, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a60b64a1a2276cc3963292466e25c9df4dac24e4446811062026fded7cf27693"
+        },
+        {
+          "label": "Отговори, „Изток“, 6. клас, № 2, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1e701821cb61c6681cd1710027d217128bfb9c503f7cb474dce520429c4a66d3"
         }
       ]
     },
@@ -10173,7 +10823,7 @@
       "position": "3",
       "number": "3",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10184,6 +10834,22 @@
           ],
           "documentId": "e1f1c2b2d8f3fd9ee7e3561849c6d889145774d47a6a7c411189003dfae94b0d",
           "member": "VEL_06_07.doc"
+        },
+        {
+          "label": "6. клас, „Изток“, № 3, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a60b64a1a2276cc3963292466e25c9df4dac24e4446811062026fded7cf27693"
+        },
+        {
+          "label": "Отговори, „Изток“, 6. клас, № 3, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1e701821cb61c6681cd1710027d217128bfb9c503f7cb474dce520429c4a66d3"
         }
       ]
     },
@@ -10193,7 +10859,7 @@
       "position": "4",
       "number": "4",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10204,6 +10870,22 @@
           ],
           "documentId": "e1f1c2b2d8f3fd9ee7e3561849c6d889145774d47a6a7c411189003dfae94b0d",
           "member": "VEL_06_07.doc"
+        },
+        {
+          "label": "6. клас, „Изток“, № 4, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a60b64a1a2276cc3963292466e25c9df4dac24e4446811062026fded7cf27693"
+        },
+        {
+          "label": "Отговори, „Изток“, 6. клас, № 4, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1e701821cb61c6681cd1710027d217128bfb9c503f7cb474dce520429c4a66d3"
         }
       ]
     },
@@ -10213,7 +10895,7 @@
       "position": "5",
       "number": "5",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10224,6 +10906,22 @@
           ],
           "documentId": "e1f1c2b2d8f3fd9ee7e3561849c6d889145774d47a6a7c411189003dfae94b0d",
           "member": "VEL_06_07.doc"
+        },
+        {
+          "label": "6. клас, „Изток“, № 5, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a60b64a1a2276cc3963292466e25c9df4dac24e4446811062026fded7cf27693"
+        },
+        {
+          "label": "Отговори, „Изток“, 6. клас, № 5, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1e701821cb61c6681cd1710027d217128bfb9c503f7cb474dce520429c4a66d3"
         }
       ]
     },
@@ -10233,7 +10931,7 @@
       "position": "6",
       "number": "6",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10244,6 +10942,22 @@
           ],
           "documentId": "e1f1c2b2d8f3fd9ee7e3561849c6d889145774d47a6a7c411189003dfae94b0d",
           "member": "VEL_06_07.doc"
+        },
+        {
+          "label": "6. клас, „Изток“, № 6, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a60b64a1a2276cc3963292466e25c9df4dac24e4446811062026fded7cf27693"
+        },
+        {
+          "label": "Отговори, „Изток“, 6. клас, № 6, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1e701821cb61c6681cd1710027d217128bfb9c503f7cb474dce520429c4a66d3"
         }
       ]
     },
@@ -10253,7 +10967,7 @@
       "position": "7",
       "number": "7",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10264,6 +10978,22 @@
           ],
           "documentId": "e1f1c2b2d8f3fd9ee7e3561849c6d889145774d47a6a7c411189003dfae94b0d",
           "member": "VEL_06_07.doc"
+        },
+        {
+          "label": "6. клас, „Изток“, № 7, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a60b64a1a2276cc3963292466e25c9df4dac24e4446811062026fded7cf27693"
+        },
+        {
+          "label": "Отговори, „Изток“, 6. клас, № 7, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1e701821cb61c6681cd1710027d217128bfb9c503f7cb474dce520429c4a66d3"
         }
       ]
     },
@@ -10273,7 +11003,7 @@
       "position": "8",
       "number": "8",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10284,6 +11014,22 @@
           ],
           "documentId": "e1f1c2b2d8f3fd9ee7e3561849c6d889145774d47a6a7c411189003dfae94b0d",
           "member": "VEL_06_07.doc"
+        },
+        {
+          "label": "6. клас, „Изток“, № 8, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a60b64a1a2276cc3963292466e25c9df4dac24e4446811062026fded7cf27693"
+        },
+        {
+          "label": "Отговори, „Изток“, 6. клас, № 8, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1e701821cb61c6681cd1710027d217128bfb9c503f7cb474dce520429c4a66d3"
         }
       ]
     },
@@ -10293,7 +11039,7 @@
       "position": "9",
       "number": "9",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10304,6 +11050,22 @@
           ],
           "documentId": "e1f1c2b2d8f3fd9ee7e3561849c6d889145774d47a6a7c411189003dfae94b0d",
           "member": "VEL_06_07.doc"
+        },
+        {
+          "label": "6. клас, „Изток“, № 9, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a60b64a1a2276cc3963292466e25c9df4dac24e4446811062026fded7cf27693"
+        },
+        {
+          "label": "Отговори, „Изток“, 6. клас, № 9, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1e701821cb61c6681cd1710027d217128bfb9c503f7cb474dce520429c4a66d3"
         }
       ]
     },
@@ -10313,8 +11075,8 @@
       "position": "10",
       "number": "10",
       "primary": true,
-      "answerBasis": "best-effort",
-      "solutionBasis": "best-effort",
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
       "citations": [
         {
           "url": "https://smb-ruse.com/materials/VM.zip",
@@ -10324,6 +11086,22 @@
           ],
           "documentId": "e1f1c2b2d8f3fd9ee7e3561849c6d889145774d47a6a7c411189003dfae94b0d",
           "member": "VEL_06_07.doc"
+        },
+        {
+          "label": "6. клас, „Изток“, № 10, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a60b64a1a2276cc3963292466e25c9df4dac24e4446811062026fded7cf27693"
+        },
+        {
+          "label": "Отговори, „Изток“, 6. клас, № 10, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1e701821cb61c6681cd1710027d217128bfb9c503f7cb474dce520429c4a66d3"
         }
       ]
     },
@@ -10333,7 +11111,7 @@
       "position": "11",
       "number": "11",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10344,6 +11122,22 @@
           ],
           "documentId": "e1f1c2b2d8f3fd9ee7e3561849c6d889145774d47a6a7c411189003dfae94b0d",
           "member": "VEL_06_07.doc"
+        },
+        {
+          "label": "6. клас, „Изток“, № 11, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a60b64a1a2276cc3963292466e25c9df4dac24e4446811062026fded7cf27693"
+        },
+        {
+          "label": "Отговори, „Изток“, 6. клас, № 11, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1e701821cb61c6681cd1710027d217128bfb9c503f7cb474dce520429c4a66d3"
         }
       ]
     },
@@ -10353,7 +11147,7 @@
       "position": "12",
       "number": "12",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10364,6 +11158,22 @@
           ],
           "documentId": "e1f1c2b2d8f3fd9ee7e3561849c6d889145774d47a6a7c411189003dfae94b0d",
           "member": "VEL_06_07.doc"
+        },
+        {
+          "label": "6. клас, „Изток“, № 12, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a60b64a1a2276cc3963292466e25c9df4dac24e4446811062026fded7cf27693"
+        },
+        {
+          "label": "Отговори, „Изток“, 6. клас, № 12, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1e701821cb61c6681cd1710027d217128bfb9c503f7cb474dce520429c4a66d3"
         }
       ]
     },
@@ -10373,8 +11183,8 @@
       "position": "13",
       "number": "13",
       "primary": true,
-      "answerBasis": "best-effort",
-      "solutionBasis": "best-effort",
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
       "citations": [
         {
           "url": "https://smb-ruse.com/materials/VM.zip",
@@ -10384,6 +11194,22 @@
           ],
           "documentId": "e1f1c2b2d8f3fd9ee7e3561849c6d889145774d47a6a7c411189003dfae94b0d",
           "member": "VEL_06_07.doc"
+        },
+        {
+          "label": "6. клас, „Изток“, № 13, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a60b64a1a2276cc3963292466e25c9df4dac24e4446811062026fded7cf27693"
+        },
+        {
+          "label": "Отговори, „Изток“, 6. клас, № 13, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1e701821cb61c6681cd1710027d217128bfb9c503f7cb474dce520429c4a66d3"
         }
       ]
     },
@@ -10393,7 +11219,7 @@
       "position": "14",
       "number": "14",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10404,6 +11230,66 @@
           ],
           "documentId": "e1f1c2b2d8f3fd9ee7e3561849c6d889145774d47a6a7c411189003dfae94b0d",
           "member": "VEL_06_07.doc"
+        },
+        {
+          "label": "6. клас, „Изток“, № 14, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a60b64a1a2276cc3963292466e25c9df4dac24e4446811062026fded7cf27693"
+        },
+        {
+          "label": "Отговори, „Изток“, 6. клас, № 14, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1e701821cb61c6681cd1710027d217128bfb9c503f7cb474dce520429c4a66d3"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2007-MAIN-6-15",
+      "paperId": "VMS-2007-MAIN-6",
+      "position": "15",
+      "number": "15",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "url": "https://smb-ruse.com/materials/VM.zip",
+          "label": "VEL_06_07.doc, скан 1, № 15 (начало)",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e1f1c2b2d8f3fd9ee7e3561849c6d889145774d47a6a7c411189003dfae94b0d",
+          "member": "VEL_06_07.doc"
+        },
+        {
+          "label": "6. клас, „Изток“, № 15, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a60b64a1a2276cc3963292466e25c9df4dac24e4446811062026fded7cf27693"
+        },
+        {
+          "label": "Отговори, „Изток“, 6. клас, № 15, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1e701821cb61c6681cd1710027d217128bfb9c503f7cb474dce520429c4a66d3"
+        },
+        {
+          "label": "Решение за 6. клас, № 15, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-6-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1e701821cb61c6681cd1710027d217128bfb9c503f7cb474dce520429c4a66d3"
         }
       ]
     },
@@ -10413,7 +11299,7 @@
       "position": "1",
       "number": "1",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10424,6 +11310,22 @@
           ],
           "documentId": "ee9488d1ee1f7dd47cc5220047991ec4f76694cc91c8d0cdb5b786cc39164988",
           "member": "VEL_07_07.doc"
+        },
+        {
+          "label": "7. клас, „Изток“, № 1, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1047381c16df8960f62d2e3af47f227446c7a7cd0cafb636d2fc83e687de1943"
+        },
+        {
+          "label": "Отговори, „Изток“, 7. клас, № 1, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "046e9b190e616d636f9dc5ea25f6239058f6eb5067c31f44e205d74b1b82d338"
         }
       ]
     },
@@ -10433,7 +11335,7 @@
       "position": "2",
       "number": "2",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10444,6 +11346,22 @@
           ],
           "documentId": "ee9488d1ee1f7dd47cc5220047991ec4f76694cc91c8d0cdb5b786cc39164988",
           "member": "VEL_07_07.doc"
+        },
+        {
+          "label": "7. клас, „Изток“, № 2, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1047381c16df8960f62d2e3af47f227446c7a7cd0cafb636d2fc83e687de1943"
+        },
+        {
+          "label": "Отговори, „Изток“, 7. клас, № 2, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "046e9b190e616d636f9dc5ea25f6239058f6eb5067c31f44e205d74b1b82d338"
         }
       ]
     },
@@ -10453,7 +11371,7 @@
       "position": "3",
       "number": "3",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10464,6 +11382,22 @@
           ],
           "documentId": "ee9488d1ee1f7dd47cc5220047991ec4f76694cc91c8d0cdb5b786cc39164988",
           "member": "VEL_07_07.doc"
+        },
+        {
+          "label": "7. клас, „Изток“, № 3, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1047381c16df8960f62d2e3af47f227446c7a7cd0cafb636d2fc83e687de1943"
+        },
+        {
+          "label": "Отговори, „Изток“, 7. клас, № 3, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "046e9b190e616d636f9dc5ea25f6239058f6eb5067c31f44e205d74b1b82d338"
         }
       ]
     },
@@ -10473,7 +11407,7 @@
       "position": "4",
       "number": "4",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10484,6 +11418,22 @@
           ],
           "documentId": "ee9488d1ee1f7dd47cc5220047991ec4f76694cc91c8d0cdb5b786cc39164988",
           "member": "VEL_07_07.doc"
+        },
+        {
+          "label": "7. клас, „Изток“, № 4, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1047381c16df8960f62d2e3af47f227446c7a7cd0cafb636d2fc83e687de1943"
+        },
+        {
+          "label": "Отговори, „Изток“, 7. клас, № 4, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "046e9b190e616d636f9dc5ea25f6239058f6eb5067c31f44e205d74b1b82d338"
         }
       ]
     },
@@ -10493,7 +11443,7 @@
       "position": "5",
       "number": "5",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10504,6 +11454,22 @@
           ],
           "documentId": "ee9488d1ee1f7dd47cc5220047991ec4f76694cc91c8d0cdb5b786cc39164988",
           "member": "VEL_07_07.doc"
+        },
+        {
+          "label": "7. клас, „Изток“, № 5, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1047381c16df8960f62d2e3af47f227446c7a7cd0cafb636d2fc83e687de1943"
+        },
+        {
+          "label": "Отговори, „Изток“, 7. клас, № 5, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "046e9b190e616d636f9dc5ea25f6239058f6eb5067c31f44e205d74b1b82d338"
         }
       ]
     },
@@ -10513,7 +11479,7 @@
       "position": "6",
       "number": "6",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10524,6 +11490,22 @@
           ],
           "documentId": "ee9488d1ee1f7dd47cc5220047991ec4f76694cc91c8d0cdb5b786cc39164988",
           "member": "VEL_07_07.doc"
+        },
+        {
+          "label": "7. клас, „Изток“, № 6, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1047381c16df8960f62d2e3af47f227446c7a7cd0cafb636d2fc83e687de1943"
+        },
+        {
+          "label": "Отговори, „Изток“, 7. клас, № 6, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "046e9b190e616d636f9dc5ea25f6239058f6eb5067c31f44e205d74b1b82d338"
         }
       ]
     },
@@ -10533,7 +11515,7 @@
       "position": "7",
       "number": "7",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10544,6 +11526,22 @@
           ],
           "documentId": "ee9488d1ee1f7dd47cc5220047991ec4f76694cc91c8d0cdb5b786cc39164988",
           "member": "VEL_07_07.doc"
+        },
+        {
+          "label": "7. клас, „Изток“, № 7, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1047381c16df8960f62d2e3af47f227446c7a7cd0cafb636d2fc83e687de1943"
+        },
+        {
+          "label": "Отговори, „Изток“, 7. клас, № 7, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "046e9b190e616d636f9dc5ea25f6239058f6eb5067c31f44e205d74b1b82d338"
         }
       ]
     },
@@ -10553,7 +11551,7 @@
       "position": "8",
       "number": "8",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10564,6 +11562,22 @@
           ],
           "documentId": "ee9488d1ee1f7dd47cc5220047991ec4f76694cc91c8d0cdb5b786cc39164988",
           "member": "VEL_07_07.doc"
+        },
+        {
+          "label": "7. клас, „Изток“, № 8, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1047381c16df8960f62d2e3af47f227446c7a7cd0cafb636d2fc83e687de1943"
+        },
+        {
+          "label": "Отговори, „Изток“, 7. клас, № 8, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "046e9b190e616d636f9dc5ea25f6239058f6eb5067c31f44e205d74b1b82d338"
         }
       ]
     },
@@ -10573,7 +11587,7 @@
       "position": "9",
       "number": "9",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10584,6 +11598,22 @@
           ],
           "documentId": "ee9488d1ee1f7dd47cc5220047991ec4f76694cc91c8d0cdb5b786cc39164988",
           "member": "VEL_07_07.doc"
+        },
+        {
+          "label": "7. клас, „Изток“, № 9, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1047381c16df8960f62d2e3af47f227446c7a7cd0cafb636d2fc83e687de1943"
+        },
+        {
+          "label": "Отговори, „Изток“, 7. клас, № 9, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "046e9b190e616d636f9dc5ea25f6239058f6eb5067c31f44e205d74b1b82d338"
         }
       ]
     },
@@ -10593,7 +11623,7 @@
       "position": "10",
       "number": "10",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10604,6 +11634,22 @@
           ],
           "documentId": "ee9488d1ee1f7dd47cc5220047991ec4f76694cc91c8d0cdb5b786cc39164988",
           "member": "VEL_07_07.doc"
+        },
+        {
+          "label": "7. клас, „Изток“, № 10, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1047381c16df8960f62d2e3af47f227446c7a7cd0cafb636d2fc83e687de1943"
+        },
+        {
+          "label": "Отговори, „Изток“, 7. клас, № 10, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "046e9b190e616d636f9dc5ea25f6239058f6eb5067c31f44e205d74b1b82d338"
         }
       ]
     },
@@ -10613,7 +11659,7 @@
       "position": "11",
       "number": "11",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10624,6 +11670,22 @@
           ],
           "documentId": "ee9488d1ee1f7dd47cc5220047991ec4f76694cc91c8d0cdb5b786cc39164988",
           "member": "VEL_07_07.doc"
+        },
+        {
+          "label": "7. клас, „Изток“, № 11, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1047381c16df8960f62d2e3af47f227446c7a7cd0cafb636d2fc83e687de1943"
+        },
+        {
+          "label": "Отговори, „Изток“, 7. клас, № 11, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "046e9b190e616d636f9dc5ea25f6239058f6eb5067c31f44e205d74b1b82d338"
         }
       ]
     },
@@ -10633,7 +11695,7 @@
       "position": "12",
       "number": "12",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10644,6 +11706,22 @@
           ],
           "documentId": "ee9488d1ee1f7dd47cc5220047991ec4f76694cc91c8d0cdb5b786cc39164988",
           "member": "VEL_07_07.doc"
+        },
+        {
+          "label": "7. клас, „Изток“, № 12, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1047381c16df8960f62d2e3af47f227446c7a7cd0cafb636d2fc83e687de1943"
+        },
+        {
+          "label": "Отговори, „Изток“, 7. клас, № 12, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "046e9b190e616d636f9dc5ea25f6239058f6eb5067c31f44e205d74b1b82d338"
         }
       ]
     },
@@ -10653,7 +11731,7 @@
       "position": "13",
       "number": "13",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10664,6 +11742,22 @@
           ],
           "documentId": "ee9488d1ee1f7dd47cc5220047991ec4f76694cc91c8d0cdb5b786cc39164988",
           "member": "VEL_07_07.doc"
+        },
+        {
+          "label": "7. клас, „Изток“, № 13, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1047381c16df8960f62d2e3af47f227446c7a7cd0cafb636d2fc83e687de1943"
+        },
+        {
+          "label": "Отговори, „Изток“, 7. клас, № 13, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "046e9b190e616d636f9dc5ea25f6239058f6eb5067c31f44e205d74b1b82d338"
         }
       ]
     },
@@ -10673,7 +11767,7 @@
       "position": "14",
       "number": "14",
       "primary": true,
-      "answerBasis": "best-effort",
+      "answerBasis": "official-key",
       "solutionBasis": "best-effort",
       "citations": [
         {
@@ -10684,6 +11778,66 @@
           ],
           "documentId": "ee9488d1ee1f7dd47cc5220047991ec4f76694cc91c8d0cdb5b786cc39164988",
           "member": "VEL_07_07.doc"
+        },
+        {
+          "label": "7. клас, „Изток“, № 14, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1047381c16df8960f62d2e3af47f227446c7a7cd0cafb636d2fc83e687de1943"
+        },
+        {
+          "label": "Отговори, „Изток“, 7. клас, № 14, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "046e9b190e616d636f9dc5ea25f6239058f6eb5067c31f44e205d74b1b82d338"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2007-MAIN-7-15",
+      "paperId": "VMS-2007-MAIN-7",
+      "position": "15",
+      "number": "15",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "url": "https://smb-ruse.com/materials/VM.zip",
+          "label": "VEL_07_07.doc, скан 1, № 15 (начало)",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ee9488d1ee1f7dd47cc5220047991ec4f76694cc91c8d0cdb5b786cc39164988",
+          "member": "VEL_07_07.doc"
+        },
+        {
+          "label": "7. клас, „Изток“, № 15, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1047381c16df8960f62d2e3af47f227446c7a7cd0cafb636d2fc83e687de1943"
+        },
+        {
+          "label": "Отговори, „Изток“, 7. клас, № 15, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "046e9b190e616d636f9dc5ea25f6239058f6eb5067c31f44e205d74b1b82d338"
+        },
+        {
+          "label": "Решение за 7. клас, № 15, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2007-7-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "046e9b190e616d636f9dc5ea25f6239058f6eb5067c31f44e205d74b1b82d338"
         }
       ]
     },

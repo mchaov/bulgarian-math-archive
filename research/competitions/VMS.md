@@ -6,9 +6,16 @@ Preserve the 2004, 2006 and 2008 HTML documents with their supporting files. Ide
 
 The [18 April 2015 paper](https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2015-12-klas-zadachi.pdf) has 17 questions, already registered as `VMS-2015-MAIN-12`. The [23 April 2016 paper](https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf) and its [marking guide](https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf) match all 28 questions and the grading pages in the [Silistra](../../raw/VMS/2015/main/paper-12-dzi.pdf) and [Pleven](../../raw/VMS/2016/supplementary/copy-12-pleven.pdf) copies. Both school copies carry the earlier date. Archive the dated pair under `VMS-2016-MAIN-12` and reconcile the 28 positions tracked under `VMS-2015-DZI-12` without duplicating them.
 
+## Ruse and Изток in 2007
+
+- [Grade 1](../../raw/VMS/2007/main/paper-1-iztok.pdf) matches Ruse at 1–6, 8–10, 12 and 14. The Ruse deer diagram at 15 appears at 11 in the [Изток key](../../raw/VMS/2007/main/key-1-iztok.pdf). The three different Ruse questions at 7, 11 and 13 still need their own key.
+- [Grade 4](../../raw/VMS/2007/main/paper-4-iztok.pdf) preserves the shading at 3. Use the [Ruse scan](../../raw/VMS/2007/main/paper-4.doc) for the empty boxes at 5.
+- The [grade 6 paper](../../raw/VMS/2007/main/paper-6-iztok.pdf) is dated 21 April. The [Ruse scan](../../raw/VMS/2007/main/paper-6.doc) carries 22 April. The 15 questions correspond in order. The [answer line](../../raw/VMS/2007/main/key-6-iztok.pdf) gives 10 б and 13 в. Worked passages below it end in 10 в and 13 а. Preserve the keyed labels and leave the two explanations unavailable.
+- The [grade 7 paper](../../raw/VMS/2007/main/paper-7-iztok.pdf) completes 15. The [solution on page 2](../../raw/VMS/2007/main/key-7-iztok.pdf#page=2) gives the area of triangle ACM.
+
 ## Evidence to look for
 
-Check missing drawings and official answers for 2005, grades 1–10 in 2007, grade 7 in 2008, grade 1 in 2009 and the three reserve questions for grade 9 in 2010. The [Pleven source page](https://smb-pleven.com/?page_id=236) lists eleven grade links for 2016. Use the site's grade 1 through 11 labels to locate them without storing embedded access keys.
+Check missing drawings and official answers for 2005, grades 2, 3, 5 and 8–10 in 2007, grade 7 in 2008, grade 1 in 2009 and the three reserve questions for grade 9 in 2010. The [Pleven source page](https://smb-pleven.com/?page_id=236) lists eleven grade links for 2016. Use the site's grade 1 through 11 labels to locate them without storing embedded access keys.
 
 The [2024 grade 10 key](../../raw/VMS/2024/main/paper-10.pdf#page=4) gives Б for question 4. Both the [original](../../raw/VMS/2024/main/paper-10.pdf#page=1) and the [copy at Заная](https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2024-10-klas-zadachi.pdf#page=1) label 1/4 and 1/3 as Б. Look for an organizer clarification that distinguishes the choices.
 
