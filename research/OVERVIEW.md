@@ -4,7 +4,7 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-31,871 distinct problems have 34,154 appearances in 3,074 published papers. 2,283 appearances reuse a stable problem ID, including 1,738 with alternate presentations.
+31,871 distinct problems have 34,155 appearances in 3,074 published papers. 2,284 appearances reuse a stable problem ID, including 1,739 with alternate presentations.
 
 The archive monitors 25 competitions and has published material for 21. Closed investigations are retained in the [competition catalog](../catalog/competitions.json).
 
@@ -13,8 +13,8 @@ The archive monitors 25 competitions and has published material for 21. Closed i
 | Answer | Explanation | Appearances |
 | --- | --- | ---: |
 | official-key | official-solution | 4,349 |
-| official-key | best-effort | 21,229 |
-| official-key | unavailable | 365 |
+| official-key | best-effort | 21,231 |
+| official-key | unavailable | 364 |
 | official-solution | official-solution | 5,668 |
 | best-effort | best-effort | 2,543 |
 
@@ -22,5 +22,5 @@ The archive monitors 25 competitions and has published material for 21. Closed i
 
 - [Document inventory](../sources/documents.json) covers 6,079 unique originals and attachments, with 6,109 source paths.
 - [Image inventory](../assets/manifest.json) covers 11,588 logical images and 11,430 unique PNGs. 41 images accompany research only.
-- [Source decisions](../sources/scouting.json) cover 2,078 reviewed links. 5,735 discovered leads still await decisions. A lead does not establish a new question.
+- [Source decisions](../sources/scouting.json) cover 2,078 reviewed links. 5,757 discovered leads still await decisions. A lead does not establish a new question.
 - [Watch list](../sources/websites.json) includes 128 pages. The earliest recorded follow-up date is 2027-01-05.

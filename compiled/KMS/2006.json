@@ -1412,10 +1412,11 @@
       ],
       "isWordProblem": false,
       "title": "Размяна на аргументите",
-      "statement": "Операцията * е зададена с \\(a*b=2(a+b)\\). За кои x и y е изпълнено \\(x*y=y*x\\)? Запиши верния отговор.",
+      "statement": "Операцията ∗ е дефинирана с равенството \\(a*b=2(a+2b)\\). За кои стойности на x и y е изпълнено \\(x*y=y*x\\)? Запиши верния отговор.",
       "responseType": "written",
       "answer": "\\(x=y\\). Верен отговор — 1 т.",
-      "images": []
+      "images": [],
+      "solution": "Заместваме по определението. Равенството \\(2(x+2y)=2(y+2x)\\) е равносилно на \\(x+2y=y+2x\\), откъдето \\(x=y\\). При равни аргументи двете страни наистина са равни."
     },
     {
       "id": "KMS-2006-MAIN-11-12-56",
@@ -9442,7 +9443,7 @@
       "number": "55",
       "primary": true,
       "answerBasis": "official-key",
-      "solutionBasis": "unavailable",
+      "solutionBasis": "best-effort",
       "citations": [
         {
           "label": "СМБ – Изток · условие № 55, с. 4",
@@ -9488,6 +9489,56 @@
           "documentId": "e4193957862dbe386b334e361d4c30069ab8a10d9e935e2f12b55cac43b2eeca"
         }
       ]
+    },
+    {
+      "paperId": "KMS-2006-MAIN-11-12-EN",
+      "position": "55",
+      "number": "55",
+      "problemId": "KMS-2006-MAIN-11-12-55",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Английска тема, № 55, с. 3",
+          "url": "https://math-bg.com/wp-content/uploads/2010/01/KMS06_U_O_11_12_ENG.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "597fa613af36bb11bb2fc54acea2a14ac00c63a67542526bbaf3dfbe2432dea8"
+        },
+        {
+          "label": "СМБ – Изток · условие № 55, с. 4",
+          "url": "https://math-bg.com/wp-content/uploads/2010/01/KMS06_U_O_11_12_BUL.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e4193957862dbe386b334e361d4c30069ab8a10d9e935e2f12b55cac43b2eeca"
+        },
+        {
+          "label": "СМБ – Изток · ключ № 55, с. 5",
+          "url": "https://math-bg.com/wp-content/uploads/2010/01/KMS06_U_O_11_12_BUL.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "documentId": "e4193957862dbe386b334e361d4c30069ab8a10d9e935e2f12b55cac43b2eeca"
+        },
+        {
+          "label": "Английска тема, ключ, № 55, с. 4",
+          "url": "https://math-bg.com/wp-content/uploads/2010/01/KMS06_U_O_11_12_ENG.pdf#page=4",
+          "roles": [
+            "key"
+          ],
+          "documentId": "597fa613af36bb11bb2fc54acea2a14ac00c63a67542526bbaf3dfbe2432dea8"
+        }
+      ],
+      "presentation": {
+        "statement": "В българската тема операцията е зададена с \\(a*b=2(a+2b)\\). В английския текст е отпечатано \\(2(a=2b)\\). За кои стойности на x и y е изпълнено \\(x*y=y*x\\)?",
+        "responseType": "written",
+        "answer": "\\(x=y\\). Верен отговор — 1 т.",
+        "solution": "Заместваме по определението. Равенството \\(2(x+2y)=2(y+2x)\\) е равносилно на \\(x+2y=y+2x\\), откъдето \\(x=y\\). При равни аргументи двете страни наистина са равни.",
+        "images": []
+      }
     },
     {
       "problemId": "KMS-2006-MAIN-11-12-56",
