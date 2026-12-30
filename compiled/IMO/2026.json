@@ -123,6 +123,56 @@
       "images": []
     },
     {
+      "id": "IMO-2026-SELECTION-02",
+      "title": "Вложени стойности на положителна функция",
+      "topic": "Функционално уравнение върху положителните реални числа",
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "B5"
+      ],
+      "statement": "Нека ℝ₊ е множеството на положителните реални числа. Намерете всички функции f: ℝ₊ → ℝ₊, за които\n\nf(f(x)) + f(x + f(y)) = x + y + f(x)\n\nза всички x, y ∈ ℝ₊.",
+      "answer": "f(x) = x за всяко x > 0.",
+      "solution": "При фиксирано x различните стойности на y дават различни десни страни, затова f е инективна. Нека g(x) = f(f(x)). Ако g(x) > x, то при y = g(x) − x получаваме f(x + f(y)) = f(x). Това е невъзможно, понеже f(y) > 0. Следователно g(x) ≤ x.\n\nПри y = x от уравнението следва f(x + f(x)) = 2x + f(x) − g(x) ≥ x + f(x). При y = g(x) пък получаваме f(x + f(g(x))) = x + f(x). За t = x + f(g(x)) оттук следва\n\nt ≥ g(t) = f(x + f(x)) ≥ x + f(x).\n\nЗначи f(g(x)) ≥ f(x). Но f(g(x)) = g(f(x)) ≤ f(x), така че инективността дава g(x) = x.\n\nОстава f(x + f(y)) = y + f(x). Заместваме y с f(y) и получаваме f(x + y) = f(x) + f(y). Понеже f приема само положителни стойности, тя е строго растяща. Ако f(x) > x, то x = f(f(x)) > f(x), което е противоречие. Аналогично е невъзможно f(x) < x. Функцията f(x) = x удовлетворява уравнението.",
+      "isWordProblem": false,
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2026-SELECTION-03",
+      "title": "Обща хорда през центъра на описаната окръжност",
+      "topic": "Радикална ос и Ойлерова права на допирния триъгълник",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Вписаната в триъгълника ABC окръжност се допира до страните AC и AB съответно в точките E и F. Ъглополовящите на ∠ABC и ∠ACB пресичат правата EF съответно в точките X и Y. Описаните около триъгълниците BFX и CEY окръжности се пресичат в точките P и Q. Докажете, че правата PQ минава през центъра O на описаната около триъгълника ABC окръжност.",
+      "answer": "O лежи на правата PQ.",
+      "solution": "Нека I е центърът на вписаната окръжност, а D е допирната ѝ точка с BC. Ще намерим две точки от радикалната ос PQ на окръжностите (BFX) и (CEY).\n\nИмаме ∠CEX = ∠AEF = 90° − ∠BAC/2 = ∠CIX. Затова C, E, I и X лежат на една окръжност и ∠BXC = ∠IEC = 90°. Аналогично ∠BYC = 90°. От окръжността с диаметър BC следва IB · IX = IC · IY. Следователно I има равни степени спрямо (BFX) и (CEY), т.е. I лежи на PQ.\n\nНека T и S са вторите пресечни точки на (BFX) и (CEY) с BC, а H е пресечната точка на FT и ES. От ∠FTB = ∠FXB = ∠EXI = ∠ECI получаваме FT ∥ CI. Аналогично ES ∥ BI. Правата CI е симетрала на DE, а BI е симетрала на DF. Така H е ортоцентърът на DEF. Освен това ∠FTS = ∠FES = ∠ACB/2, така че F, T, S и E лежат на една окръжност. Равенството HT · HF = HS · HE показва, че и H лежи на PQ.\n\nПри инверсия спрямо вписаната окръжност A, B и C се изобразяват в средите на EF, FD и DE, защото съответните допирни хорди са перпендикулярни на AI, BI и CI и по теоремата за катета произведението на разстоянията от I до точка и образа ѝ е квадратът на радиуса. Следователно образът на (ABC) е окръжността на деветте точки на DEF. Центърът ѝ е средата на IH, понеже I е центърът на (DEF). Центровете на две взаимно инверсни окръжности лежат на една права с I. Значи O лежи на IH, т.е. на PQ. Ако I = H, триъгълникът DEF е равностранен и O = I.",
+      "isWordProblem": false,
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2026-SELECTION-04",
+      "title": "Перпендикуляри през краищата на основа",
+      "topic": "Доказване на цикличност чрез координати",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E1",
+        "B5"
+      ],
+      "statement": "Даден е триъгълник ABC. Нека M е средата на страната BC. Върху BC са избрани различни точки D и E така, че BD = EC. Правата през B, перпендикулярна на AE, пресича правата през C, перпендикулярна на AD, в точка X. Нека Y е петата на перпендикуляра от X към AM. Докажете, че точките B, C, X и Y лежат на една окръжност.",
+      "answer": "Точките B, C, X и Y лежат на една окръжност.",
+      "solution": "Избираме координати B(−1, 0), C(1, 0), A(u, v), където v ≠ 0. Тогава M е началото на координатната система. От BD = EC имаме D(−d, 0) и E(d, 0), където d ≠ 0, защото D и E са различни.\n\nНека X(x, y). От двете перпендикулярности получаваме\n\n(x + 1)(u − d) + yv = 0 и (x − 1)(u + d) + yv = 0.\n\nКато извадим и съберем равенствата, намираме dx = u и ux + vy = d. Следователно x = u/d и y = (d² − u²)/(dv). Ортогоналната проекция на X върху правата AM е Y(du/s, dv/s), където s = u² + v².\n\nРазглеждаме окръжността с уравнение\n\nξ² + η² + ((s − d²)/(dv))η = 1.\n\nТя минава през B и C. За Y лявата страна е d²/s + (s − d²)/s = 1. За X имаме y + (s − d²)/(dv) = v/d, така че лявата страна е x² + yv/d = u²/d² + (d² − u²)/d² = 1. Това доказва твърдението.",
+      "isWordProblem": false,
+      "responseType": "written",
+      "images": []
+    },
+    {
       "id": "IMO-2026-SELECTION-05",
       "title": "Съседни делители със сбор степен на просто число",
       "topic": "Съседни делители със сбор степен на просто число",
@@ -296,6 +346,66 @@
             "question"
           ],
           "documentId": "0731133e34b99a5f161bbb0c561974ac8fba3db93d6bd7bed73e841b22a5f4f7"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2026-SELECTION-02",
+      "paperId": "IMO-2026-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "credit": "Kristiyan Vasilev · Bulgarian Mathematical Competitions 2025-2026, с. 84–86 · Драгомир Грозев · превод от английски",
+      "citations": [
+        {
+          "label": "Team Selection Test for IMO 2026 · № 2, с. 84",
+          "url": "https://dgrozev.wordpress.com/wp-content/uploads/2026/07/2026_bgr_competitions.pdf#page=84",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5292763f9743aed2c5685e49f70a6b39f90288cd89140210f49f59fdd22deaa8"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2026-SELECTION-03",
+      "paperId": "IMO-2026-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "credit": "Bulgarian Mathematical Competitions 2025-2026, с. 86–87 · Драгомир Грозев · превод от английски",
+      "citations": [
+        {
+          "label": "Team Selection Test for IMO 2026 · № 3, с. 86",
+          "url": "https://dgrozev.wordpress.com/wp-content/uploads/2026/07/2026_bgr_competitions.pdf#page=86",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5292763f9743aed2c5685e49f70a6b39f90288cd89140210f49f59fdd22deaa8"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2026-SELECTION-04",
+      "paperId": "IMO-2026-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "credit": "Bulgarian Mathematical Competitions 2025-2026, с. 87–89 · Драгомир Грозев · превод от английски",
+      "citations": [
+        {
+          "label": "Team Selection Test for IMO 2026 · № 4, с. 87–88",
+          "url": "https://dgrozev.wordpress.com/wp-content/uploads/2026/07/2026_bgr_competitions.pdf#page=87",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5292763f9743aed2c5685e49f70a6b39f90288cd89140210f49f59fdd22deaa8"
         }
       ]
     },

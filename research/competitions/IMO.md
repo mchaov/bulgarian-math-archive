@@ -4,7 +4,11 @@ Collection 14 covers international finals and Bulgarian selection papers. The of
 
 ## Evidence to look for
 
-Establish the dates for 18 positions from 1994 and 2016. Seek question 3 of the second 2004 trial and public copies of the 2026 selection questions 2–4 once released. Retry the supplementary 1985 copy separately from the verified final and continue looking for organizer solutions.
+Establish the dates for 18 positions from 1994 and 2016. Seek question 3 of the second 2004 trial. Retry the supplementary 1985 copy separately from the verified final and continue looking for organizer solutions.
+
+## Bulgarian selection in 2026
+
+The [May report](https://dgrozev.wordpress.com/2026/05/18/bulgarian-tst-for-imo-2026/) gives the dates, 16–17 May, and questions 1, 5 and 6. The [13 July volume](../../raw/shared/2026_bgr_competitions.pdf#page=82) on [Dragomir Grozev’s site](https://dgrozev.wordpress.com/wp-content/uploads/2026/07/2026_bgr_competitions.pdf#page=82) prints all six questions and solutions. Questions 2–4 start on pages 84, 86 and 87. The [Bulgarian translations](../../compiled/IMO/2026.json) preserve the numbering. Check for an official grading scheme.
 
 ## Where to check
 

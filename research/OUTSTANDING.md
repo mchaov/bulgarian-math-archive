@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 1,536 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 1,533 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 448 papers and 2,196 known positions. Of these, 52 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 447 papers and 2,193 known positions. Of these, 49 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -40,7 +40,6 @@ The [review queue](tracking.json) contains 448 papers and 2,196 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
-- IMO · 2026 · SELECTION · <https://dgrozev.wordpress.com/wp-content/uploads/2026/07/2026_bgr_competitions.pdf>
 
 ## Hosts awaiting approval
 
@@ -201,7 +200,6 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [IMO-1994-SELECTION](competitions/IMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
 | [IMO-2004-SELECTION-2](competitions/IMO.md) | reviewed | 3 |
 | [IMO-2016-SELECTION](competitions/IMO.md) | incomplete | 1, 2, 3, 4, 5, 6 |
-| [IMO-2026-SELECTION](competitions/IMO.md) | reviewed | 2, 3, 4 |
 | [KMS-2006-MAIN-1](competitions/KMS.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | [KMS-2006-MAIN-11-12-EN](competitions/KMS.md) | reviewed | 30, 55 |
 | [KMS-2007-MAIN-1](competitions/KMS.md) | reviewed | 1, 7, 9 |
