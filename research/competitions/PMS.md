@@ -36,3 +36,9 @@ These locators include supplementary evidence and unresolved leads. Check the ed
 - [2019 г.](https://www.math.bas.bg/smb/calendaren_plan/kalendar_SMB_2018_2019.pdf#page=1)
 - [календара на СМБ](https://www.math.bas.bg/smb/calendaren_plan/Kalendaren_plan-2022-2023.pdf#page=1)
 - [обявените дати през март](https://www.math.bas.bg/smb/calendaren_plan/Kalendaren_plan-2020-2021.pdf#page=1)
+
+## Ministry originals
+
+[Mathematics archive](https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/) · [2009](../../raw/PMS/2009/) · [2013](../../raw/PMS/2013/)
+
+The 2009 Plovdiv papers cover [grade 8](../../raw/PMS/2009/09_math_plovdiv_8kl_reshenia-1c8a24c583.pdf) and [grades 9–12](../../raw/PMS/2009/09_math_plovdiv_9_12kl_reshenia-6e866991e0.pdf). For 29–31 March 2013 the printed venues are [Varna for grades 4–8](../../raw/PMS/2013/2013_math_turnir_varna_temi_4_8kl-35a7f493f8.pdf) and [Yambol for grades 9–12](../../raw/PMS/2013/2013_math_turnir_varna_temi_9_12kl-6de0b778f0.pdf). Both filenames mention Varna.

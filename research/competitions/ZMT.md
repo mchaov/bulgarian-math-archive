@@ -27,3 +27,9 @@ These locators include supplementary evidence and unresolved leads. Check the ed
 ### www.math.bas.bg
 
 - [ИМИ–БАН](https://www.math.bas.bg/talents/bg/math/pres_zimni_bul.pdf#page=1)
+
+## Ministry originals
+
+[Mathematics archive](https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/) · [2012](../../raw/ZMT/2012/) · [2013](../../raw/ZMT/2013/)
+
+The [2012 Yambol](../../raw/ZMT/2012/2012_yambol_atanas_radev-0b105d138d.pdf) and [2013 Plovdiv](../../raw/ZMT/2013/2013_zmaths_reshenia_temi-acbc49a683.pdf) volumes include statements and solutions for grades 8–12.

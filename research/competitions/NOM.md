@@ -110,3 +110,9 @@ These locators include supplementary evidence and unresolved leads. Check the ed
 - [№ 6](https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2012-oblasten-krag-11-klas-reshenia.pdf#page=3)
 - [№ 6](https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2012-oblasten-krag-12-klas-reshenia.pdf#page=3)
 - [№ 6](https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2012-oblasten-krag-9-klas-reshenia.pdf#page=3)
+
+## Ministry originals
+
+[Mathematics archive](https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/) · [2009](../../raw/NOM/2009/) · [2010](../../raw/NOM/2010/) · [2011](../../raw/NOM/2011/) · [2012](../../raw/NOM/2012/) · [2013](../../raw/NOM/2013/) · [2014](../../raw/NOM/2014/)
+
+The 2009–2014 regional papers include separate grade files and combined volumes. Check the day for grades 9–12. The 2009 national round has separate solutions for [grade 7](../../raw/NOM/2009/09_math_nac_krag_29maj_7kl_reshenia-06b906c66e.pdf), [grade 8](../../raw/NOM/2009/09_math_nac_krag_29maj_8kl_reshenia-3425fd362c.pdf) and [grades 9–12](../../raw/NOM/2009/09_math_nac_krag_29_30maj_9_12kl_reshenia-244c3ababf.pdf). The files marked 2013–14 are for the regional round on 30 March 2014.

@@ -26,6 +26,8 @@ Select the competition for the research brief or the paper count for its registe
 | [MP · Математически предизвикателства](competitions/MP.md) | active | [93](../sources/papers/MP.json) | 2005–2017, 2023–2026 | 1,808 | 51 | 1 | 0 | 11 | 2027-05-31 |
 | [MZV · Математика за всеки](competitions/MZV.md) | active | [17](../sources/papers/MZV.json) | 2009, 2011–2026 | 405 | 1 | 0 | 0 | 0 | 2027-05-17 |
 | [NOM · Национална олимпиада](competitions/NOM.md) | active | [524](../sources/papers/NOM.json) | 1985, 1987, 1994–1995, 1997–2026 | 1,850 | 59 | 0 | 6 | 47 | 2027-01-05 |
+| [NSCHP · Състезание по математика за ученици с чуждоезиков профил](competitions/NSCHP.md) | active | [0](../sources/papers/NSCHP.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [NSTM · Национално състезание – тест по математика за VII клас](competitions/NSTM.md) | active | [0](../sources/papers/NSTM.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 | [PMS · Пролетни математически състезания](competitions/PMS.md) | active | [186](../sources/papers/PMS.json) | 1999–2019, 2021–2026 | 713 | 21 | 0 | 0 | 76 | 2027-01-05 |
 | [PMT · Пловдивски математически турнир](competitions/PMT.md) | active | [0](../sources/papers/PMT.json) | — | 0 | 0 | 0 | 0 | 12 | 2027-05-01 |
 | [SMT · Софийски математически турнир](competitions/SMT.md) | active | [105](../sources/papers/SMT.json) | 2011–2019, 2021–2026 | 1,396 | 8 | 0 | 1 | 0 | 2027-01-28 |

@@ -4,7 +4,7 @@ Preserve regional, final, adapted and French-language variants and the edition-s
 
 ## Evidence to look for
 
-Check the seven 2015 regional papers and six links from 2016. Seek the grade 9–10 statements from 2007 and the three adapted papers from 2019. Resolve the three disputed statements from 2008 and the two answers from 2018 against complete originals. Compare the 2013 regional key with the ministry copy on pages 36–38.
+Transcribe the seven 2015 regional papers from the Ministry volume below and check six links from 2016. Seek the grade 9–10 statements from 2007 and the three adapted papers from 2019. Resolve the three disputed statements from 2008 and the two answers from 2018 against complete originals. Compare the 2013 regional key with the ministry copy on pages 36–38.
 
 ## Where to check
 
@@ -222,3 +222,19 @@ These locators include supplementary evidence and unresolved leads. Check the ed
 - [key.pdf с. 5](https://www.mon.bg/nfs/2019/04/otgovori-kenguru-2019.pdf#page=5)
 - [с. 4 на общия ключ](https://www.mon.bg/nfs/2019/04/otgovori-kenguru-2019.pdf#page=4)
 - [условие с. 3](https://www.mon.bg/nfs/2018/01/2013_kenguru_oblasten_zadachi.pdf#page=3)
+
+## Ministry originals
+
+[Mathematics archive](https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/) · [2009](../../raw/EK/2009/) · [2010](../../raw/EK/2010/) · [2011](../../raw/EK/2011/) · [2012](../../raw/EK/2012/) · [2013](../../raw/EK/2013/) · [2014](../../raw/EK/2014/) · [2015](../../raw/EK/2015/)
+
+The [2009 papers](../../raw/EK/2009/) include separate regional and final keys. Match the adapted groups by the labels on the paper and key. The [2015 regional volume](../../raw/EK/2015/kenguru_2015-6d6dfbbf13.pdf) contains 186 regular questions. PDF page numbers run through the whole file even when the printed numbering resets. Pages 35–47 cover adapted groups and university students.
+
+| Grade | Question pages | Key page |
+| --- | --- | --- |
+| 1 | 1–3 | 4 |
+| 2 | 5–8 | 9 |
+| 3–4 | 10–13 | 14 |
+| 5–6 | 15–18 | 19 |
+| 7–8 | 20–23 | 24 |
+| 9–10 | 25–28 | 29 |
+| 11–12 | 30–33 | 34 |
