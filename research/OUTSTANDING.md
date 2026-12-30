@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 1,533 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 1,536 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 448 papers and 2,203 known positions. Of these, 49 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 448 papers and 2,196 known positions. Of these, 52 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -203,7 +203,7 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [IMO-2026-SELECTION](competitions/IMO.md) | reviewed | 2, 3, 4 |
 | [KMS-2006-MAIN-1](competitions/KMS.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | [KMS-2006-MAIN-11-12-EN](competitions/KMS.md) | reviewed | 30, 55 |
-| [KMS-2007-MAIN-1](competitions/KMS.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [KMS-2007-MAIN-1](competitions/KMS.md) | reviewed | 1, 7, 9 |
 | [KMS-2007-MAIN-11-12-EN](competitions/KMS.md) | reviewed | 28, 46 |
 | [KMS-2008-MAIN-11-12-EN](competitions/KMS.md) | reviewed | 27 |
 | [KMS-2008-MAIN-7](competitions/KMS.md) | reviewed | 5, 35 |
