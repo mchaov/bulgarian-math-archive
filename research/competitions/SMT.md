@@ -4,7 +4,7 @@ Use the archived forms and their question images where available. Treat separate
 
 ## Evidence to look for
 
-Seek official keys for 2011 and 2012. Verify question 13б for grade 4 in 2016 and question 13а for grade 7 in 2019. Compare the [grade 2 source for question 2 from 8 November 2025](https://drive.google.com/file/d/1RHw3AbK-XDz6FiQgWgTm-EQV-bYEMvi9/view) with the archived form when reviewing comparisons.
+Seek the remaining 2011 and 2012 keys. For grade 6 on 17 November 2012, the [14th tournament answer sheet](../../raw/SMT/2012/main/grade-6-key.pdf) covers 1–12. Look for the full solution to [question 13, page 2](../../raw/SMT/2012/main/grade-6.pdf#page=2). Verify question 13б for grade 4 in 2016 and question 13а for grade 7 in 2019. Compare the [grade 2 source for question 2 from 8 November 2025](https://drive.google.com/file/d/1RHw3AbK-XDz6FiQgWgTm-EQV-bYEMvi9/view) with the archived form when reviewing comparisons.
 
 ## Where to check
 
