@@ -4,13 +4,13 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 2,533 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 2,531 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 456 papers and 2,229 known positions. Of these, 29 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 458 papers and 2,267 known positions. Of these, 67 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
-14 checks need a retry or manual review. 4 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+14 checks need a retry or manual review. 2 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - IS · manual · <https://www.math.bas.bg/salabashev/>
 - EK · manual · <https://ruo.mon.bg/montana/files/sites/15/2026/11/26regl_ek_30102026.pdf>
@@ -28,13 +28,60 @@ The [review queue](tracking.json) contains 456 papers and 2,229 known positions.
 - IMO · failed · <https://imomath.com/index.cgi?page=collectionI>
 - IS · initial check · <https://nsybeva.wixsite.com/salabashev2015>
 - MO · initial check · <https://mathbaby.ru/olympiads/olimpiada-nachalnoy-shkoly>
-- MBG · initial check · <https://www.mathwithoutborders.bg/index.php/novini/>
-- MBG · initial check · <https://mathematicalmail.com/category.php?id=400>
 
 ## Queued documents
 
 - IS · 2026 · MAIN · <https://smb-pleven.com/wp-content/uploads/2026/12/%D0%9E%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B82026.pdf>
 - IS · 2026 · MAIN · <https://smb-pleven.com/wp-content/uploads/2026/12/%D0%9E%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8_%D0%B8_%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B84.pdf>
+- MBG · 2025 · SEMI · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2025-polufinal-2-klas-zadachi.pdf>
+- MBG · 2025 · SEMI · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2025-polufinal-3-klas-zadachi.pdf>
+- MBG · 2025 · SEMI · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2025-polufinal-4-klas-zadachi.pdf>
+- MBG · 2025 · SEMI · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2025-polufinal-5-klas-zadachi.pdf>
+- MBG · 2025 · SEMI · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2025-polufinal-6-klas-zadachi.pdf>
+- MBG · 2025 · SEMI · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2025-polufinal-7-klas-zadachi.pdf>
+- MBG · 2025 · SEMI · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2025-polufinal-8-klas-zadachi.pdf>
+- MBG · 2025 · SEMI · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2025-polufinal-9-12-klas-zadachi.pdf>
+- MBG · 2024 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2024-final-4-klas-zadachi.pdf>
+- MBG · 2024 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2024-final-5-klas-zadachi.pdf>
+- MBG · 2024 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2024-final-7-klas-zadachi.pdf>
+- MBG · 2024 · SEMI · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2024-polufinal-7-klas-zadachi.pdf>
+- MBG · 2023 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2023-final-1-klas-zadachi.pdf>
+- MBG · 2023 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2023-final-2-klas-zadachi.pdf>
+- MBG · 2023 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2023-final-3-klas-zadachi.pdf>
+- MBG · 2023 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2023-final-4-klas-zadachi.pdf>
+- MBG · 2023 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2023-final-5-klas-zadachi.pdf>
+- MBG · 2023 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2023-final-6-klas-zadachi.pdf>
+- MBG · 2023 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2023-final-7-klas-zadachi.pdf>
+- MBG · 2023 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2023-final-8-klas-zadachi.pdf>
+- MBG · 2023 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2023-final-9-12-klas-zadachi.pdf>
+- MBG · 2022 · SEMI · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2022-polufinal-1-klas-zadachi.pdf>
+- MBG · 2022 · SEMI · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2022-polufinal-2-klas-zadachi.pdf>
+- MBG · 2022 · SEMI · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2022-polufinal-3-klas-zadachi.pdf>
+- MBG · 2022 · SEMI · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2022-polufinal-4-klas-zadachi.pdf>
+- MBG · 2022 · SEMI · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2022-polufinal-5-klas-zadachi.pdf>
+- MBG · 2022 · SEMI · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2022-polufinal-6-klas-zadachi.pdf>
+- MBG · 2022 · SEMI · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2022-polufinal-9-12-klas-zadachi.pdf>
+- MBG · 2021 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2021-final-1-klas-zadachi.pdf>
+- MBG · 2021 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2021-final-2-klas-zadachi.pdf>
+- MBG · 2021 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2021-final-3-klas-zadachi.pdf>
+- MBG · 2021 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2021-final-4-klas-zadachi.pdf>
+- MBG · 2021 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2021-final-5-klas-zadachi.pdf>
+- MBG · 2021 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2021-final-6-klas-zadachi.pdf>
+- MBG · 2021 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2021-final-7-klas-zadachi.pdf>
+- MBG · 2021 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2021-final-8-klas-zadachi.pdf>
+- MBG · 2021 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2021-final-9-12-klas-zadachi.pdf>
+- MBG · 2020 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2020-final-1-klas-zadachi.pdf>
+- MBG · 2020 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2020-final-2-klas-zadachi.pdf>
+- MBG · 2020 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2020-final-3-klas-zadachi.pdf>
+- MBG · 2020 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2020-final-4-klas-zadachi.pdf>
+- MBG · 2019 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2019-final-1-klas-zadachi.pdf>
+- MBG · 2019 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2019-final-2-klas-zadachi.pdf>
+- MBG · 2019 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2019-final-3-klas-zadachi.pdf>
+- MBG · 2019 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2019-final-4-klas-zadachi.pdf>
+- MBG · 2019 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2019-final-5-klas-zadachi.pdf>
+- MBG · 2019 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2019-final-7-klas-zadachi.pdf>
+- MBG · 2019 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2019-final-8-klas-zadachi.pdf>
+- MBG · 2019 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2019-final-9-12-klas-zadachi.pdf>
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
@@ -228,6 +275,8 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [KP-2009-TEAM-6](competitions/KP.md) | reviewed | 1 |
 | [KP-2010-IND-4](competitions/KP.md) | reviewed | 9 |
 | [KP-2016-TEAM-6](competitions/KP.md) | reviewed | 4 |
+| [MBG-2019-FINAL-6](competitions/MBG.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20 |
+| [MBG-2025-SEMI-1](competitions/MBG.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20 |
 | [MP-2021-MAIN-3](competitions/MP.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
 | [MP-2021-MAIN-4](competitions/MP.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
 | [MP-2021-MAIN-5](competitions/MP.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |

@@ -4,7 +4,12 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Look for statements behind the 1,990 keyed numbers across 113 papers. Two also have ambiguous keys, the grade 6 final question 16 in 2019 and grade 4 final question 10 in 2026. Count each gap only once. Confirm numbering separately for the 329 groups without it.
+Verify the statements for 1,988 keyed positions across 113 papers. These include 19 positions each in the two papers below. The grade 4 final in 2026 still needs clarification for no. 10. Confirm numbering separately for the 329 groups without it.
+
+## Grading decisions
+
+- [2019 final, grade 6, no. 16](../../raw/MBG/2019/final/paper-6.pdf#page=2) accepts either segments 3 and 4 or all four segments, following the [key on the Bulgarian site](../../raw/MBG/2019/final/key-5-12.pdf#page=1). The [English and Russian copy](../../raw/MBG/2019/final/key-5-12-en.pdf#page=1) lists 1, 3 and 4. Keep that copy for comparison only.
+- [2025 semifinal, grade 1, no. 16](../../raw/MBG/2025/semi/paper-1.pdf#page=3) gives Boris 342 in the text and 324 in the table. Preserve both. The [grade 1 key](../../raw/MBG/2025/semi/key-1-4.pdf#page=1) gives 2.
 
 ## Where to check
 

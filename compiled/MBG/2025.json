@@ -1,0 +1,62 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "MBG",
+  "year": 2025,
+  "problems": [
+    {
+      "id": "MBG-2025-SEMI-1-16",
+      "title": "Коя цифра на Алекс е останала?",
+      "type": "logic",
+      "problemTypes": [
+        "A2",
+        "B4"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "topic": "Определяне на цифра чрез изключване",
+      "statement": "Алекс записал на дъската 123, Борис записал 342, Васил записал 13, а Мими – 1.\n\nСлед това Мими изтрила няколко цифри от числата на момчетата.\n\nНа дъската останали 4 различни цифри. Коя от цифрите на Алекс е останала на дъската?",
+      "answer": "2.",
+      "solution": "Нека от всяко число е останала по една цифра. Мими не е изтрила своята единица. Затова от числото 13 на Васил е останала цифрата 3. Само Борис е записал цифрата 4. За Алекс остава 2.",
+      "images": [
+        {
+          "assetId": "MBG-2025-SEMI-1-16.png",
+          "role": "question",
+          "alt": "Таблицата в условието показва Алекс – 123, Борис – 324, Васил – 13 и Мими – 1.",
+          "width": 1083,
+          "height": 125
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "MBG-2025-SEMI-1-16",
+      "paperId": "MBG-2025-SEMI-1",
+      "position": "16",
+      "number": "16",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 16, с. 3 от PDF (печатна с. 4)",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2025-polufinal-1-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6b4e218fd3e7b121e6e633a95192fbc4f66b4b87b3cae59c2002fc72f3c71365"
+        },
+        {
+          "label": "Официален ключ, 1. клас, № 16, с. 1",
+          "url": "https://www.mathwithoutborders.bg/wp-content/uploads/2025/04/КЛЮЧ-1-4-ПОЛУФИНАЛ-2025.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "4523a6252c661a736ea2ff2351e6c9cbce3714a03d38aca740bfa17d7474571c"
+        }
+      ]
+    }
+  ]
+}
