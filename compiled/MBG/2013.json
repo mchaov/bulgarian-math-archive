@@ -2140,6 +2140,41 @@
       "images": []
     },
     {
+      "id": "MBG-2013-AUTUMN-6-04",
+      "title": "Оставащият път на автобуса",
+      "topic": "Част от разстояние и остатък",
+      "type": "fractions",
+      "problemTypes": [
+        "A6",
+        "A1"
+      ],
+      "isWordProblem": true,
+      "responseType": "choice",
+      "statement": "Автобус изминал 2/5 от разстоянието между два града и още 10 км. Ако разстоянието между тези градове е 100 км, на автобуса му остават за изминаване още:",
+      "answer": "Толкова път (50 км).",
+      "solution": "Две пети от 100 км са 40 км. Автобусът е изминал 40 + 10 = 50 км. Остават 100 − 50 = 50 км, т.е. толкова път, колкото вече е изминал.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "40 км"
+        },
+        {
+          "label": "Б",
+          "text": "толкова път"
+        },
+        {
+          "label": "В",
+          "text": "60 км"
+        },
+        {
+          "label": "Г",
+          "text": "70 км"
+        }
+      ],
+      "correctChoice": "Б",
+      "images": []
+    },
+    {
       "id": "MBG-2013-AUTUMN-6-05",
       "title": "Топчетата на трима приятели",
       "type": "fractions",
@@ -2508,8 +2543,8 @@
       "topic": "Положителна стойност на дроб",
       "responseType": "written",
       "statement": "За колко цели числа k дробта \\(\\frac{6+4k}{k}\\) е естествено число?",
-      "answer": "7.",
-      "solution": "Дробта е 4 + 6/k, затова k трябва да е един от осемте делителя ±1, ±2, ±3 и ±6. Само при k = −1 се получава отрицателно число. Остават седем възможности.",
+      "answer": "7 цели числа, от които 4 са положителни.",
+      "solution": "Записваме дробта като 4 + 6/k. За да е цяла, k трябва да дели 6. Проверяваме −6, −3, −2, −1, 1, 2, 3 и 6. При k = −1 получаваме −2, а във всички останали случаи получаваме естествени числа. Подходящи са 7 цели числа, от които 4 са положителни.",
       "images": []
     },
     {
@@ -2523,7 +2558,7 @@
       "isWordProblem": false,
       "topic": "Двуцифрено число и сбор на останалите цифри",
       "responseType": "written",
-      "statement": "Разделили числата от 1 до 9 на групи от две и седем числа. Сборът на седемте се записва с двете цифри от първата група. Кои са те?",
+      "statement": "Числата от 1 до 9 са разделени в две групи, едната от две числа, а другата от седем числа. Сборът на седемте числа се записва с цифрите на числата от групата на двете числа. Кои са двете числа?",
       "answer": "3 и 6.",
       "solution": "Нека a са десетиците, а b единиците на сбора. Тогава 10a + b = 45 − a − b и 11a + 2b = 45. Цифрата a трябва да е нечетна и не по-голяма от 4. При a = 1 получаваме b = 17, което не е цифра. При a = 3 получаваме b = 6. Проверяваме 45 − 3 − 6 = 36.",
       "images": []
@@ -3726,8 +3761,8 @@
     },
     {
       "id": "MBG-2013-AUTUMN-6-08",
-      "title": "Знаменател след съкращаване на двойни факториели",
-      "topic": "Знаменател след съкращаване на двойни факториели",
+      "title": "Знаменател след съкращаване на факториел и двоен факториел",
+      "topic": "Съкращаване на факториел и двоен факториел",
       "type": "fractions",
       "problemTypes": [
         "A1",
@@ -3736,28 +3771,29 @@
       ],
       "isWordProblem": false,
       "responseType": "choice",
-      "statement": "За знака ! имаме 0! = 1, 1! = 1, 2! = 1 × 2, 3! = 1 × 2 × 3, 4! = 1 × 2 × 3 × 4 и т.н. При двойния знак 2!! = 2, 4!! = 2 × 4, 6!! = 2 × 4 × 6 и т.н., а 3!! = 1 × 3, 5!! = 1 × 3 × 5, 7!! = 1 × 3 × 5 × 7 и т.н. Ако запишем \\(\\frac{8!!}{14!!}\\) като дроб с числител 1, колко е знаменателят?",
+      "statement": "В математиката символът „!“ има следното предназначение:\n\n0! = 1, 1! = 1, 2! = 1 · 2, 3! = 1 · 2 · 3, 4! = 1 · 2 · 3 · 4 и т.н.\n\n2!! = 2, 4!! = 2 · 4, 6!! = 2 · 4 · 6 и т.н.\n\n3!! = 1 · 3, 5!! = 1 · 3 · 5, 7!! = 1 · 3 · 5 · 7 и т.н.\n\nТогава \\(\\frac{8!}{14!!}\\) е дроб с числител 1 и със знаменател:",
       "answer": "16.",
       "choices": [
         {
-          "label": "A",
+          "label": "А",
           "text": "4"
         },
         {
-          "label": "B",
+          "label": "Б",
           "text": "6"
         },
         {
-          "label": "C",
+          "label": "В",
           "text": "16"
         },
         {
-          "label": "D",
+          "label": "Г",
           "text": "144"
         }
       ],
-      "correctChoice": "C",
-      "images": []
+      "correctChoice": "В",
+      "images": [],
+      "solution": "Числителят е 8! = 40 320, а знаменателят е 14!! = 2 · 4 · 6 · 8 · 10 · 12 · 14 = 645 120. Разделяме числителя и знаменателя на 40 320 и получаваме 1/16."
     },
     {
       "id": "MBG-2013-AUTUMN-8-09",
@@ -6170,6 +6206,41 @@
       ]
     },
     {
+      "problemId": "MBG-2013-AUTUMN-6-04",
+      "paperId": "MBG-2013-AUTUMN-6",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Есен 2013 г., 6. клас, № 4, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2013-esen-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "96907b92b8814134def154519d3163772fcca851bdeda4239bb6b6a03b05b33b"
+        },
+        {
+          "label": "Ключ от 21–27.10.2013 г., 6. клас, № 4, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2013-esen-6-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "47fe4aed6d80062b8508cc5e559250d489e8859907cd3a556f6295c82dffde9b"
+        },
+        {
+          "label": "Решение за 6. клас, № 4, с. 7",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2013-esen-6-klas-reshenia.pdf#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "47fe4aed6d80062b8508cc5e559250d489e8859907cd3a556f6295c82dffde9b"
+        }
+      ]
+    },
+    {
       "problemId": "MBG-2013-AUTUMN-6-05",
       "paperId": "MBG-2013-AUTUMN-6",
       "position": "5",
@@ -6481,23 +6552,31 @@
       "number": "18",
       "primary": true,
       "answerBasis": "official-key",
-      "solutionBasis": "best-effort",
+      "solutionBasis": "official-solution",
       "citations": [
         {
-          "label": "Условия и отговори, с. 3",
-          "url": "https://www.mathwithoutborders.bg/wp-content/uploads/2019/04/6_%D0%BA%D0%BB%D0%B0%D1%81_2017_bg.pdf#page=3",
+          "label": "Есен 2013 г., 6. клас, № 18, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2013-esen-6-klas-zadachi.pdf#page=3",
           "roles": [
             "question"
           ],
-          "documentId": "e2afb603aa6b833aa4bfd074e5d2740c7ef386bf7208782b5f85e36768b6307b"
+          "documentId": "96907b92b8814134def154519d3163772fcca851bdeda4239bb6b6a03b05b33b"
         },
         {
-          "label": "Официален ключ, с. 39",
-          "url": "https://www.mathwithoutborders.bg/wp-content/uploads/2019/04/6_%D0%BA%D0%BB%D0%B0%D1%81_2017_bg.pdf#page=39",
+          "label": "Ключ от 21–27.10.2013 г., 6. клас, № 18, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2013-esen-6-klas-reshenia.pdf#page=1",
           "roles": [
             "key"
           ],
-          "documentId": "e2afb603aa6b833aa4bfd074e5d2740c7ef386bf7208782b5f85e36768b6307b"
+          "documentId": "47fe4aed6d80062b8508cc5e559250d489e8859907cd3a556f6295c82dffde9b"
+        },
+        {
+          "label": "Решение за 6. клас, № 18, с. 9",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2013-esen-6-klas-reshenia.pdf#page=9",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "47fe4aed6d80062b8508cc5e559250d489e8859907cd3a556f6295c82dffde9b"
         }
       ]
     },
@@ -6511,20 +6590,20 @@
       "solutionBasis": "best-effort",
       "citations": [
         {
-          "label": "Условия и отговори, с. 3",
-          "url": "https://www.mathwithoutborders.bg/wp-content/uploads/2019/04/6_%D0%BA%D0%BB%D0%B0%D1%81_2017_bg.pdf#page=3",
+          "label": "Есен 2013 г., 6. клас, № 19, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2013-esen-6-klas-zadachi.pdf#page=3",
           "roles": [
             "question"
           ],
-          "documentId": "e2afb603aa6b833aa4bfd074e5d2740c7ef386bf7208782b5f85e36768b6307b"
+          "documentId": "96907b92b8814134def154519d3163772fcca851bdeda4239bb6b6a03b05b33b"
         },
         {
-          "label": "Официален ключ, с. 39",
-          "url": "https://www.mathwithoutborders.bg/wp-content/uploads/2019/04/6_%D0%BA%D0%BB%D0%B0%D1%81_2017_bg.pdf#page=39",
+          "label": "Ключ от 21–27.10.2013 г., 6. клас, № 19, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2013-esen-6-klas-reshenia.pdf#page=1",
           "roles": [
             "key"
           ],
-          "documentId": "e2afb603aa6b833aa4bfd074e5d2740c7ef386bf7208782b5f85e36768b6307b"
+          "documentId": "47fe4aed6d80062b8508cc5e559250d489e8859907cd3a556f6295c82dffde9b"
         }
       ]
     },
@@ -7083,49 +7162,58 @@
       "number": "14",
       "primary": false,
       "answerBasis": "official-key",
-      "solutionBasis": "unavailable",
+      "solutionBasis": "official-solution",
       "citations": [
         {
-          "label": "Условие, № 14, с. 3",
-          "url": "https://www.mathwithoutborders.bg/wp-content/uploads/2019/04/6_%D0%BA%D0%BB%D0%B0%D1%81_2017_bg.pdf#page=3",
+          "label": "Есен 2013 г., 6. клас, № 14, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2013-esen-6-klas-zadachi.pdf#page=2",
           "roles": [
             "question"
           ],
-          "documentId": "e2afb603aa6b833aa4bfd074e5d2740c7ef386bf7208782b5f85e36768b6307b"
+          "documentId": "96907b92b8814134def154519d3163772fcca851bdeda4239bb6b6a03b05b33b"
         },
         {
-          "label": "Официален ключ, № 14, с. 39",
-          "url": "https://www.mathwithoutborders.bg/wp-content/uploads/2019/04/6_%D0%BA%D0%BB%D0%B0%D1%81_2017_bg.pdf#page=39",
+          "label": "Ключ от 21–27.10.2013 г., 6. клас, № 14, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2013-esen-6-klas-reshenia.pdf#page=1",
           "roles": [
             "key"
           ],
-          "documentId": "e2afb603aa6b833aa4bfd074e5d2740c7ef386bf7208782b5f85e36768b6307b"
+          "documentId": "47fe4aed6d80062b8508cc5e559250d489e8859907cd3a556f6295c82dffde9b"
+        },
+        {
+          "label": "Решение за 6. клас, № 14, с. 8",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2013-esen-6-klas-reshenia.pdf#page=8",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "47fe4aed6d80062b8508cc5e559250d489e8859907cd3a556f6295c82dffde9b"
         }
       ],
       "presentation": {
         "responseType": "choice",
-        "statement": "При замръзване водата се превръща в лед и обемът ѝ се увеличава с 1/11 от нейния обем. С каква част намалява обемът на леда, когато той се размрази?",
-        "answer": "1/13.",
+        "statement": "Водата при замръзване се превръща в лед и увеличава с 1/11 част своя обем. След това ледът бил размразен и намалил обема си с:",
+        "answer": "1/12.",
         "choices": [
           {
             "label": "A",
             "text": "1/10"
           },
           {
-            "label": "B",
+            "label": "Б",
             "text": "1/11"
           },
           {
-            "label": "C",
+            "label": "В",
             "text": "1/12"
           },
           {
-            "label": "D",
+            "label": "Г",
             "text": "1/13"
           }
         ],
-        "correctChoice": "D",
-        "images": []
+        "correctChoice": "В",
+        "images": [],
+        "solution": "Нека обемът на водата е 1. При замръзване той става 1 + 1/11 = 12/11. Ако при размразяване обемът на леда намалява с част x от него, то 12/11 − x · 12/11 = 1. Оттук x = 1/12."
       }
     },
     {
@@ -7656,23 +7744,31 @@
       "number": "8",
       "primary": true,
       "answerBasis": "official-key",
-      "solutionBasis": "unavailable",
+      "solutionBasis": "official-solution",
       "citations": [
         {
-          "label": "Условие, № 8, с. 2",
-          "url": "https://www.mathwithoutborders.bg/wp-content/uploads/2019/04/6_%D0%BA%D0%BB%D0%B0%D1%81_2017_bg.pdf#page=2",
+          "label": "Есен 2013 г., 6. клас, № 8, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2013-esen-6-klas-zadachi.pdf#page=2",
           "roles": [
             "question"
           ],
-          "documentId": "e2afb603aa6b833aa4bfd074e5d2740c7ef386bf7208782b5f85e36768b6307b"
+          "documentId": "96907b92b8814134def154519d3163772fcca851bdeda4239bb6b6a03b05b33b"
         },
         {
-          "label": "Официален ключ, № 8, с. 39",
-          "url": "https://www.mathwithoutborders.bg/wp-content/uploads/2019/04/6_%D0%BA%D0%BB%D0%B0%D1%81_2017_bg.pdf#page=39",
+          "label": "Ключ от 21–27.10.2013 г., 6. клас, № 8, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2013-esen-6-klas-reshenia.pdf#page=1",
           "roles": [
             "key"
           ],
-          "documentId": "e2afb603aa6b833aa4bfd074e5d2740c7ef386bf7208782b5f85e36768b6307b"
+          "documentId": "47fe4aed6d80062b8508cc5e559250d489e8859907cd3a556f6295c82dffde9b"
+        },
+        {
+          "label": "Решение за 6. клас, № 8, с. 8",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2013-esen-6-klas-reshenia.pdf#page=8",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "47fe4aed6d80062b8508cc5e559250d489e8859907cd3a556f6295c82dffde9b"
         }
       ]
     },

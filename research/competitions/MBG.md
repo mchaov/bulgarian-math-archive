@@ -8,6 +8,8 @@ Find the original statements for 970 keyed positions across 62 papers. These inc
 
 ## Grading decisions
 
+- [October 2013, grade 6](../../raw/MBG/2013/autumn/paper-6.pdf) gives 2/5 in question 4 and 8! in question 8. The [dated key](../../raw/MBG/2013/autumn/key-2-8.pdf) and [solution to question 14](../../raw/MBG/2013/autumn/key-2-8.pdf#page=8) give В (1/12). The [collection](../../raw/MBG/2013-2017/collection/collection-6.pdf#page=39) lists D (1/13). Use the dated paper and its solutions. Page 9 of the solutions counts seven integers in question 18, including four positive ones.
+
 - [March 2015, grade 1](../../raw/MBG/2015/spring/paper-1.pdf) uses the [spring answer sheet](../../raw/MBG/2015/spring/key-1-12.pdf), column 1. The first ten rows include both letters and values. The [Bulgarian collection](../../raw/MBG/2014-2017/collection/collection-1.pdf#page=21) and [Russian collection](../../raw/MBG/2014-2017/collection/collection-1-ru.pdf#page=21) repeat 19 of the 20 spring 2014 entries in the spring 2015 column. Page 6 of the Bulgarian collection preserves the six smileys for question 7.
 
 - [2019 final, grade 6, no. 16](../../raw/MBG/2019/final/paper-6.pdf#page=2) accepts either segments 3 and 4 or all four segments, following the [key on the Bulgarian site](../../raw/MBG/2019/final/key-5-12.pdf#page=1). The [English and Russian copy](../../raw/MBG/2019/final/key-5-12-en.pdf#page=1) lists 1, 3 and 4. Keep that copy for comparison only.

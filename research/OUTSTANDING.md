@@ -4,7 +4,7 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 1,513 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 1,512 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
 
 The [review queue](tracking.json) contains 447 papers and 2,193 known positions. Of these, 49 positions also occur in the registers. Do not add these counts together.
 
@@ -40,8 +40,6 @@ The [review queue](tracking.json) contains 447 papers and 2,193 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
-- MBG · 2013 · AUTUMN · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2013-esen-6-klas-zadachi.pdf>
-- MBG · 2013 · AUTUMN · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2013-esen-6-klas-reshenia.pdf>
 
 ## Hosts awaiting approval
 
