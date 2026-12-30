@@ -191,6 +191,44 @@ test("repeats and corrections protect stable IDs, inherited content and original
   assert.equal(correct().counts.verified, 2);
 });
 
+test("review binds an unanswered repeat to its own presentation until a key is found", t => {
+  const base = baseFor(t);
+  save(base, compiled, edition);
+  save(base, papers, register);
+  const basis = { answerBasis: "best-effort", solutionBasis: "unavailable" };
+  const repeat = { ...row, ...basis, position: "14", action: "repeat", key: undefined, keyUrl: undefined,
+    checkedUrls: [url], missingEvidence: "No key", reason: "Independent answer unconfirmed" };
+  const context = { ...paper, numbers: [row.position, "14"],
+    positions: [{ id: row.id, position: row.position, status: "published" }, repeat] };
+  const original = register.papers[0];
+  const entry = { ...original.positions[0], position: "14", status: "duplicate", key: undefined };
+  const both = { papers: [{ ...original, positions: [...original.positions, entry] }] };
+  save(base, path + "/findings.json", { ...findings, papers: [context] });
+  save(base, staged + papers, both);
+  const alternate = { ...appearance, ...basis, position: "14", number: "14", primary: false,
+    citations: [{ url: questionUrl, label: "с. 1", roles: ["question"] }] };
+  const next = { ...edition, appearances: [appearance, alternate] };
+  const attempt = () => inspectReview(base, run, { prepare: true, execute });
+  save(base, staged + compiled, next);
+  assert.throws(attempt, /answer marker mismatch/);
+  alternate.presentation = { statement: "Намерете числото.", responseType: "written",
+    images: [], answer: "No answer available" };
+  save(base, staged + compiled, next);
+  assert.equal(attempt().counts.verified, 1);
+  const { digest: approval } = publish(base, run, { execute });
+  publish(base, run, { approval, execute });
+
+  const nextRun = "2027-12-06-02", nextPath = workPath(nextRun);
+  context.positions[1] = { ...row, position: "14", action: "correct",
+    previous: alternate.presentation.answer, reason: "Official key located" };
+  entry.key = row.key;
+  const corrected = { ...appearance, position: "14", number: "14", primary: false };
+  save(base, nextPath + "/findings.json", { ...findings, id: nextRun, papers: [context] });
+  save(base, nextPath + "/staged/" + papers, both);
+  save(base, nextPath + "/staged/" + compiled, { ...edition, appearances: [appearance, corrected] });
+  assert.equal(inspectReview(base, nextRun, { prepare: true, execute }).counts.verified, 1);
+});
+
 test("a draft or a later watch-list change cannot authorize an earlier check", async t => {
   const base = baseFor(t);
   const external = "https://different.example/source.pdf";

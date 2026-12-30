@@ -86,10 +86,14 @@ export function review(run, sources = activeSeries(root)) {
       "Missing prompt, source or duplicate review " + ref);
       const pair = row.answerBasis + "/" + row.solutionBasis;
       requireThat(["official-key/official-solution","official-key/best-effort","official-key/unavailable",
-        "official-solution/official-solution","best-effort/best-effort"].includes(pair), "Invalid grading basis " + ref);
+        "official-solution/official-solution","best-effort/best-effort","best-effort/unavailable"].includes(pair),
+      "Invalid grading basis " + ref);
       if (row.answerBasis === "best-effort") {
-        requireThat(text(row.missingEvidence) && row.checkedUrls?.length && row.checkedUrls.every(link) &&
-          !row.keyUrl, "Document the missing answer " + ref);
+        requireThat(text(row.missingEvidence) && Array.isArray(row.checkedUrls) && row.checkedUrls.length &&
+          row.checkedUrls.every(link) && !row.keyUrl, "Document the missing answer " + ref);
+        if (row.solutionBasis === "unavailable") {
+          requireThat(!row.key && !row.solution && !row.solutionUrl, "Unexpected grading locator " + ref);
+        }
       } else {
         requireThat(link(row.keyUrl) && text(row.key), "Missing grading locator " + ref);
       }

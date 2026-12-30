@@ -1,10 +1,29 @@
 import { counts } from '../archive-data.mjs';
 import { reviewScouting, candidateDocuments } from '../review/scouting.mjs';
+import { NO_ANSWER } from '../validation/content.mjs';
 
 const amount = n => n.toLocaleString('en-US');
 const line = cells => '| ' + cells.join(' | ') + ' |';
 const url = value => '<' + value.replaceAll(' ', '%20').replaceAll('>', '%3E') + '>';
 const size = items => new Set(items).size;
+
+// A repeat can supply its own answer or omit one present in the primary edition.
+function unansweredPositions(editions, appearances) {
+  const missing = new Set();
+  for (const edition of editions) {
+    for (const p of edition.problems) if (p.answer === NO_ANSWER) missing.add(p.id);
+  }
+  return new Set(appearances.filter(a => a.presentation
+    ? a.presentation.answer === NO_ANSWER : missing.has(a.problemId)));
+}
+
+function gradingNeeds(unanswered) {
+  if (!unanswered.size) return [];
+  return ['', '## Published questions awaiting answers', '',
+    'Help verify the answers below. The totals above exclude these published positions (' + amount(unanswered.size) + ').', '',
+    '| Paper | Position | Printed number | Problem ID |', '| --- | --- | --- | --- |',
+    ...[...unanswered].map(a => line([a.paperId, a.position, a.number, a.problemId]))];
+}
 
 // Match the queue to the register by paper and printed position, including subparts.
 function paperNeeds({ competitions, registers, tracking }) {
@@ -62,6 +81,7 @@ export function reports(data) {
   const documents = data.documents.documents, assets = data.assets.assets;
   const queue = Object.values(tracking.queue);
   const appearances = editions.flatMap(e => e.appearances);
+  const unanswered = unansweredPositions(editions, appearances);
   const papers = new Map(registers.flatMap(r => r.papers.map(p => [p.id,p])));
   const monitored = websites.series.flatMap(s => s.pages.map(p => ({id:s.id, ...p})));
   const unchecked = monitored.filter(p => !tracking.checks[p.id]?.[p.url]);
@@ -84,10 +104,11 @@ export function reports(data) {
     '| Answer | Explanation | Appearances |','| --- | --- | ---: |'];
   for (const answer of ['official-key','official-solution','best-effort']) {
     for (const solution of ['official-solution','best-effort','unavailable']) {
-      const n = appearances.filter(a => a.answerBasis === answer && a.solutionBasis === solution).length;
+      const n = appearances.filter(a => a.answerBasis === answer && a.solutionBasis === solution && !unanswered.has(a)).length;
       if (n) overview.push(line([answer,solution,amount(n)]));
     }
   }
+  if (unanswered.size) overview.push(line(['unavailable','unavailable',amount(unanswered.size)]));
   overview.push('', '## Preserved material', '',
     '- [Document inventory](../sources/documents.json) covers ' + amount(documents.length) + ' unique originals and attachments, with ' +
     amount(documents.reduce((n,d) => n + (d.aliases?.length ?? 1),0)) + ' source paths.',
@@ -151,7 +172,7 @@ export function reports(data) {
   const announced = events.filter(e => e.status === 'announced').length;
   const ledger = ['# Contribution ledger', '',
     'One answer key can help verify an entire paper. Start with an example below or [choose a competition](COVERAGE.md) you know. You can [share a lead](#share-a-lead) without installing any tools.',
-    '', '## Where you can help', '', ...paperNeeds(data),
+    '', '## Where you can help', '', ...paperNeeds(data), ...gradingNeeds(unanswered),
     '', '## Where open work lives', '',
     '- **Missing or unclear questions.** Look up the paper ID in the [paper registers](../sources/papers/) or the `queue` in [tracking.json](tracking.json). The `reason` and `next` fields explain the gap and what would resolve it. Browse [pending numbers](OUTSTANDING.md#pending-paper-numbers) by competition.',
     '- **Upcoming work.** The [event calendar](events.json) tracks ' + announced + ' announcements and ' +

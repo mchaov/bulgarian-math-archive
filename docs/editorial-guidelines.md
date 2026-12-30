@@ -36,7 +36,9 @@ This is a numerical pyramid. The record uses `type: "patterns"`, `problemTypes: 
 
 ## Record grading evidence
 
-Use one row of this table per appearance. The organizer's latest correction for that exact paper takes precedence over the earlier key. Preserve the earlier evidence and cite the amendment.
+Read the complete Bulgarian wording alongside the original figures and instructions. Use the organizer's latest correction for that exact paper. Otherwise prefer the Bulgarian organizer's version, followed by other matching official sources. Preserve all originals and cite any amendment. If equally authoritative sources still disagree, defer the affected decision and document what would resolve it.
+
+Use one row of this table per appearance.
 
 | Available evidence | `answerBasis` | `solutionBasis` |
 | --- | --- | --- |
@@ -45,8 +47,13 @@ Use one row of this table per appearance. The organizer's latest correction for 
 | Key alone, no reliable explanation | `official-key` | `unavailable` |
 | Official solution supplies the answer without a separate key | `official-solution` | `official-solution` |
 | Complete question, documented search for grading evidence, independently solved | `best-effort` | `best-effort` |
+| Complete non-choice question, documented search, no confirmed answer | `best-effort` | `unavailable` |
 
-For independent answers, record the missing evidence and checked URLs with the review. For `unavailable` omit the solution, its steps and solution figures. If the key conflicts with an independent calculation, retain the official grading and record the discrepancy. If an official letter has no corresponding choice, investigate the paper and variant before publication. Keep unresolved evidence visible in the [review queue](../research/tracking.json).
+Keep official grading even when an independent calculation gives another result. Remove unsupported objections from explanations, notes and briefs. Preserve genuine differences between source versions. Use an official explanation or independently checked reasoning consistent with the key. If neither is reliable, use `unavailable` for the solution and omit its text, steps and figures.
+
+When official grading is missing, record `checkedUrls`, `missingEvidence` and the reason in the review. Cross-check an independent answer separately. If no answer can be confirmed for a complete written, drawing or marking question, set `answer` to exactly `No answer available`. Cite the question and omit grading claims and answer figures. The [ledger](../research/LEDGER.md) lists these published follow-ups separately. Replace the marker once evidence supports an answer.
+
+Keep incomplete statements and ungraded choice questions in the [review queue](../research/tracking.json). If a key has no corresponding option, investigate the exact paper and variant. Never invent a choice or label.
 
 ## Preserve response details
 

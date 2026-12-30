@@ -52,13 +52,31 @@ export function presentation(p, assets, used) {
   }
 }
 
+export const NO_ANSWER = 'No answer available';
+
+// Check the effective presentation. A repeat can have its own grading evidence.
+export function checkAnswerAvailability(a, content) {
+  const missing = a.answerBasis === 'best-effort' && a.solutionBasis === 'unavailable';
+  check((content.answer === NO_ANSWER) === missing, 'Unavailable answer marker mismatch');
+  if (!missing) return;
+  check(['written', 'drawing', 'marking'].includes(content.responseType) && content.statement?.trim(),
+    'Unavailable answer requires a complete non-choice statement');
+  check(!['choices','correctChoice','acceptedChoices','solution','solutionSteps'].some(k => k in content) &&
+    !content.images?.some(i => ['answer','choice','solution'].includes(i.role)),
+    'Unavailable answer cannot include grading content');
+  check(a.citations.every(c => c.roles.every(role => role === 'question')),
+    'Unavailable answer cannot claim grading evidence');
+}
+
 export function evidence(a, content) {
   const roles = new Set(a.citations.flatMap(c => c.roles));
   check(roles.has('question'), 'Missing question evidence');
   check(roles.has('key') === (a.answerBasis === 'official-key'), 'Key evidence mismatch');
   check(roles.has('solution') === (a.solutionBasis === 'official-solution'), 'Solution evidence mismatch');
   check(!roles.has('correction') || roles.has('key'), 'Missing corrected key');
-  check(a.answerBasis === 'official-key' || a.answerBasis === a.solutionBasis, 'Inconsistent grading basis');
+  checkAnswerAvailability(a, content);
+  check(a.answerBasis === 'official-key' || a.answerBasis === a.solutionBasis || content.answer === NO_ANSWER,
+    'Inconsistent grading basis');
   check((a.solutionBasis === 'unavailable') === !content.solution, 'Solution availability mismatch');
 }
 

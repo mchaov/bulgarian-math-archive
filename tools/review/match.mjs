@@ -2,6 +2,7 @@ import { existsSync } from "node:fs";
 import { isDeepStrictEqual as same } from "node:util";
 import { check, safe, json } from "../discovery/session.mjs";
 import { list } from "../publication/files.mjs";
+import { checkAnswerAvailability } from "../validation/content.mjs";
 import { positionKey } from "./findings.mjs";
 
 // A repeat must never silently inherit a different answer after a correction.
@@ -54,8 +55,10 @@ export function match(base, staged, review) {
     const old = previous.appearances.get(key);
     const problem = proposed.problems.get(a.problemId);
     check(problem, "Unknown problem ID " + a.problemId);
-    if (old && same(old, a) && same(effective(previous.problems.get(a.problemId), old), effective(problem, a))) continue;
+    const content = effective(problem, a);
+    if (old && same(old, a) && same(effective(previous.problems.get(a.problemId), old), content)) continue;
     matchRow(review, key, a, old ? "correct" : a.primary ? "add" : "repeat");
+    checkAnswerAvailability(a, content);
     touched.add(key);
   }
   check(touched.size === review.ready.size, "Unapplied verified positions");

@@ -26,6 +26,8 @@ Treat IDs as stable identifiers. Look up relationships through their fields. A f
 
 For example, the canonical [EK 2007](../compiled/EK/2007.json) problem `EK-2007-REG-2-16` has answer 65 under choice `C`. [BK 2025](../compiled/BK/2025.json) uses the same ID in `BK-2025-MAIN-2`, position `5`. Its wording and choices differ. The correct label there is `B`.
 
+For a complete non-choice question, the exact string `No answer available` in the effective `answer` field marks an unconfirmed answer. Its appearance uses `answerBasis: "best-effort"` and `solutionBasis: "unavailable"`. Exclude this marker from automatic grading. An official key with an unavailable explanation still supplies a usable answer. See the [grading rules](editorial-guidelines.md#record-grading-evidence).
+
 ## Collections and dates
 
 Use `paper.collectionIds` for eligibility. The competition's list describes its overall audience. Collection IDs 1–12 currently identify named school collections. Read `schoolGrade` explicitly. ID 13 identifies the Balkan Mathematical Olympiad, and 14 identifies the International Mathematical Olympiad. Neither represents a school grade. New collections use unused positive IDs.

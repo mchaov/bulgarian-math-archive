@@ -45,3 +45,12 @@ test("independent answers need a documented search and official solutions a loca
     { action: "correct" }, { answerBasis: "best-effort" }, { solutionBasis: "official-solution" },
     { answerBasis: "official-solution", solutionBasis: "unavailable" }]) assert.throws(() => withRow(patch));
 });
+
+test("an unanswered question needs a documented search and no grading claim", () => {
+  const missing = { answerBasis: "best-effort", solutionBasis: "unavailable", key: null, keyUrl: null,
+    checkedUrls: [url], missingEvidence: "No official answer", reason: "Independent answer unconfirmed" };
+  assert.equal(withRow(missing).counts.verified, 1);
+  for (const patch of [{ missingEvidence: " " }, { checkedUrls: [] }, { checkedUrls: url },
+    { checkedUrls: [""] }, { reason: "" }, { key: "с. 1" }, { keyUrl: url }, { solutionUrl: url },
+    { questionUrl: "" }, { visuallyChecked: false }]) assert.throws(() => withRow({ ...missing, ...patch }));
+});

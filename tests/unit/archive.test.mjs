@@ -40,6 +40,25 @@ test('choice order and the matching grade label are checked per appearance', () 
   reordered({},{},p,{...a,correctChoice:'Б'});
 });
 
+test('only ungraded non-choice appearances may omit a verified answer', () => {
+  const a = {citations:[{roles:['question']}],answerBasis:'best-effort',solutionBasis:'unavailable'};
+  const p = {statement:'Запишете числото.',responseType:'written',answer:'No answer available',images:[]};
+  evidence(a,p);
+  for (const patch of [
+    {statement:' '}, {answer:'7.'}, {answer:'No answer available.'}, {responseType:'choice'},
+    {correctChoice:'А'}, {acceptedChoices:['А','Б']}, {choices:[]}, {solution:'7.'}, {solutionSteps:[]},
+    {images:[{role:'answer'}]}, {images:[{role:'solution'}]}
+  ]) assert.throws(() => evidence(a,{...p,...patch}),/Unavailable answer/);
+  for (const role of ['key','solution','correction']) {
+    assert.throws(() => evidence({...a,citations:[{roles:['question',role]}]},p));
+  }
+  const keyed = {...a,answerBasis:'official-key',citations:[{roles:['question','key']}]};
+  assert.throws(() => evidence(keyed,p),/marker/);
+  evidence(keyed,{...p,answer:'7.'});
+  assert.throws(() => evidence({...a,solutionBasis:'best-effort'},p),/marker/);
+  assert.throws(() => evidence({...a,solutionBasis:'best-effort'},{...p,answer:'7.'}),/availability/);
+});
+
 test('drawings bind to a single existing solution paragraph', () => {
   const i = {role:'solution',assetId:'diagram.png',width:1,height:1};
   const assets = new Map([[i.assetId,{...i,usage:'published'}]]);
