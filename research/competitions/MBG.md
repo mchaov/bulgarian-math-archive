@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 245 groups without it.
+Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 236 groups without it.
 
 ## Grading decisions
+
+- [Autumn 2022](../../raw/MBG/2022/autumn/) includes 20 picture questions in [grade 1](../../raw/MBG/2022/autumn/paper-1.pdf#page=2). Keep each worked example with the puzzle. For [grade 2 №9](../../raw/MBG/2022/autumn/paper-2.pdf#page=2), the shaded boxes are the first and third.
 
 - [Winter 2023](../../raw/MBG/2023/winter/) uses the printed season. Column 9 of the [upper-grade key](../../raw/MBG/2023/winter/key-9-12.pdf) applies to grades 9–12. For №11 the key prints both decimal separators, 3,5 and 3.5. In the [grade 7 paper](../../raw/MBG/2023/winter/paper-7.pdf), symbols overlap in four formulas. The records include the original crops alongside the readable expressions.
 
