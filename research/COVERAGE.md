@@ -14,7 +14,7 @@ Select the competition for the research brief or the paper count for its registe
 | [CH · Черноризец Храбър](competitions/CH.md) | active | [139](../sources/papers/CH.json) | 1992–2000, 2002–2024 | 2,752 | 567 | 6 | 0 | 27 | 2027-01-05 |
 | [EK · Европейско кенгуру](competitions/EK.md) | active | [224](../sources/papers/EK.json) | 2007–2008, 2010–2015, 2017–2019, 2021–2026 | 3,411 | 611 | 90 | 3 | 1 | 2027-03-18 |
 | [EKP · Европейско кенгуру Плюс](competitions/EKP.md) | closed | [51](../sources/papers/EKP.json) | — | 0 | 0 | 119 | 0 | 0 | — |
-| [EMT · Есенен математически турнир](competitions/EMT.md) | active | [111](../sources/papers/EMT.json) | 2007–2019, 2022–2026 | 437 | 7 | 0 | 0 | 1 | 2027-01-05 |
+| [EMT · Есенен математически турнир](competitions/EMT.md) | active | [112](../sources/papers/EMT.json) | 2007–2019, 2022–2026 | 438 | 7 | 0 | 0 | 0 | 2027-01-05 |
 | [FG · Финансова грамотност](competitions/FG.md) | active | [27](../sources/papers/FG.json) | 2024–2026 | 189 | 0 | 0 | 0 | 34 | 2027-02-08 |
 | [HP · Хитър Петър](competitions/HP.md) | active | [134](../sources/papers/HP.json) | 2004–2026 | 1,967 | 55 | 60 | 0 | 0 | 2027-01-28 |
 | [IMO · Международна олимпиада по математика](competitions/IMO.md) | active | [93](../sources/papers/IMO.json) | 1959–1979, 1981–2026 | 567 | 13 | 1 | 0 | 3 | 2027-07-27 |
@@ -48,7 +48,7 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 5 | Пети клас | 3,878 |
 | 6 | Шести клас | 3,860 |
 | 7 | Седми клас | 4,561 |
-| 8 | Осми клас | 3,676 |
+| 8 | Осми клас | 3,677 |
 | 9 | Девети клас | 3,273 |
 | 10 | Десети клас | 3,124 |
 | 11 | Единадесети клас | 3,483 |
@@ -56,4 +56,4 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 13 | Балканска олимпиада по математика | 307 |
 | 14 | Международна олимпиада по математика | 579 |
 
-42,858 problem and collection pairs across 14 collections.
+42,859 problem and collection pairs across 14 collections.
