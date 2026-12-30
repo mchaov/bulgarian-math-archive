@@ -22,7 +22,7 @@ Select the competition for the research brief or the paper count for its registe
 | [KMS · Коледно](competitions/KMS.md) | active | [205](../sources/papers/KMS.json) | 2005–2018, 2022–2026 | 2,561 | 231 | 2 | 5 | 26 | 2027-01-05 |
 | [KP · Академик Кирил Попов](competitions/KP.md) | active | [242](../sources/papers/KP.json) | 2005–2007, 2009–2019, 2023–2026 | 1,674 | 66 | 2 | 1 | 3 | 2027-01-10 |
 | [MBG · Математика без граници](competitions/MBG.md) | active | [632](../sources/papers/MBG.json) | 2013–2025 | 4,071 | 354 | 969 | 1 | 0 | 2027-01-28 |
-| [MO · Московска олимпиада](competitions/MO.md) | active | [86](../sources/papers/MO.json) | 2003, 2005–2020, 2022–2026 | 603 | 79 | 0 | 1 | 0 | 2027-02-14 |
+| [MO · Московска олимпиада](competitions/MO.md) | active | [86](../sources/papers/MO.json) | 2003, 2005–2020, 2022–2026 | 604 | 79 | 0 | 0 | 0 | 2027-02-14 |
 | [MP · Математически предизвикателства](competitions/MP.md) | active | [93](../sources/papers/MP.json) | 2005–2017, 2023–2026 | 1,808 | 51 | 1 | 0 | 11 | 2027-05-31 |
 | [MZV · Математика за всеки](competitions/MZV.md) | active | [17](../sources/papers/MZV.json) | 2009, 2011–2026 | 405 | 1 | 0 | 0 | 0 | 2027-05-17 |
 | [NOM · Национална олимпиада](competitions/NOM.md) | active | [524](../sources/papers/NOM.json) | 1985, 1987, 1994–1995, 1997–2026 | 1,850 | 59 | 0 | 6 | 47 | 2027-01-05 |
@@ -44,7 +44,7 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 1 | Първи клас | 1,727 |
 | 2 | Втори клас | 2,874 |
 | 3 | Трети клас | 3,650 |
-| 4 | Четвърти клас | 4,417 |
+| 4 | Четвърти клас | 4,418 |
 | 5 | Пети клас | 3,878 |
 | 6 | Шести клас | 3,860 |
 | 7 | Седми клас | 4,561 |
@@ -56,4 +56,4 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 13 | Балканска олимпиада по математика | 307 |
 | 14 | Международна олимпиада по математика | 579 |
 
-42,860 problem and collection pairs across 14 collections.
+42,861 problem and collection pairs across 14 collections.

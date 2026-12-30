@@ -4,14 +4,14 @@ One answer key can help verify an entire paper. Start with an example below or [
 
 ## Where you can help
 
-**908 papers** need more evidence. The gaps affect **3,528 numbered questions or subparts**. Some papers still lack a confirmed list of questions.
+**907 papers** need more evidence. The gaps affect **3,527 numbered questions or subparts**. Some papers still lack a confirmed list of questions.
 
 | What you can help with | Papers | Questions or subparts | Competition brief and example paper ID |
 | --- | ---: | ---: | --- |
 | Find the original wording, choices or diagrams | 183 | 2,407 | [Европейско кенгуру](competitions/EK.md) · `EK-2007-REG-9-10` |
 | Confirm the event date or period from an organizer’s notice | 289 | 1,001 | [Международна олимпиада по математика](competitions/IMO.md) · `IMO-1994-SELECTION` |
 | Find an official answer key for the exact paper | 3 | 33 | [Коледно](competitions/KMS.md) · `KMS-2023-MAIN-7` |
-| Supply a clearer copy or an official correction | 41 | 87 | [Великденско](competitions/VMS.md) · `VMS-2015-DZI-12` |
+| Supply a clearer copy or an official correction | 40 | 86 | [Великденско](competitions/VMS.md) · `VMS-2015-DZI-12` |
 | Find a complete paper to confirm its question numbers | 396 | Unknown | [Европейско кенгуру](competitions/EK.md) · `EK-2015-REG-1` |
 
 A paper can appear in several rows. Each question or subpart counts once per paper, even if both the register and the review queue list it. The totals exclude closed investigations and make no estimate for unknown numbering.
@@ -20,7 +20,7 @@ A paper can appear in several rows. Each question or subpart counts once per pap
 
 - **Missing or unclear questions.** Look up the paper ID in the [paper registers](../sources/papers/) or the `queue` in [tracking.json](tracking.json). The `reason` and `next` fields explain the gap and what would resolve it. Browse [pending numbers](OUTSTANDING.md#pending-paper-numbers) by competition.
 - **Upcoming work.** The [event calendar](events.json) tracks 18 announcements and 13 other follow-ups. Check the [next review dates](COVERAGE.md) and share a new paper, key or correction from the organizer.
-- **Source leads.** The [tracking file](tracking.json) holds 5,757 leads under `unreviewed`. Check [past decisions](../sources/scouting.json) before suggesting a link. The follow-up report lists [18 pages to inspect](OUTSTANDING.md#sources-to-inspect) and [7 queued documents](OUTSTANDING.md#queued-documents).
+- **Source leads.** The [tracking file](tracking.json) holds 5,764 leads under `unreviewed`. Check [past decisions](../sources/scouting.json) before suggesting a link. The follow-up report lists [17 pages to inspect](OUTSTANDING.md#sources-to-inspect) and [7 queued documents](OUTSTANDING.md#queued-documents).
 - **Published problems.** The [evidence summary](OVERVIEW.md#grading-evidence) shows where an official answer or explanation would help. The [external citations](OUTSTANDING.md#external-citations) list covers 64 URLs without a confirmed local copy.
 
 ## Share a lead

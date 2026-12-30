@@ -2,6 +2,10 @@
 
 Read the Russian organizer's heading and the Bulgarian text together. Earlier papers distinguish three-year and four-year primary programmes. The oral grade 5 competition has a separate audience. Keep the online and in-person groups for the same edition distinct.
 
+## Grade 4, 26 February 2012
+
+For question 5 the [official solution](../../raw/MO/2012/main/solutions-4-ru.pdf#page=1) includes the complete question with 80 millimetre marks, a clarification that the first mark is zero and the answer 88 mm. Keep these together. The [separate paper](../../raw/MO/2012/main/paper-4-ru.pdf#page=1) prints 81 marks. The solution does not give a result for that wording.
+
 ## Evidence to look for
 
 Seek official answers for the 23 papers from 2003 and 2005–2009. Verify the competition day from the organizer's calendar and check grade eligibility independently for the online and in-person sittings.
