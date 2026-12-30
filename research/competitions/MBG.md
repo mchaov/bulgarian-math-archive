@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 263 groups without it.
+Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 254 groups without it.
 
 ## Grading decisions
+
+- [Relay 2023](../../raw/MBG/2023/team/) has five visible questions per group. Read the [2 July key](../../raw/MBG/2023/team/key-1.pdf) by grade row. The [last paper](../../raw/MBG/2023/team/paper-9-12.pdf) says grade 9 and the key and index identify grades 9–12. Use rendered pages because the PDFs also contain text from unrelated pages outside the visible area. Each dependent statement gives the value from the preceding leg.
 
 - [Spring 2023](../../raw/MBG/2023/spring/) covers nine papers of 20 questions each. The [upper-grade key](../../raw/MBG/2023/spring/key-9-12.pdf) labels the combined grades 9–12 column 9. Use the printed season for all groups. Grade 4 №20 repeats `CH-2011-MAIN-3-4-05` as a written question.
 
