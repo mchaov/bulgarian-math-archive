@@ -4,7 +4,7 @@ Contributions can be as small as a source link or a correction to one answer. A 
 
 ## Give us a lead
 
-1. Check the [coverage table](research/COVERAGE.md), [open work](research/OUTSTANDING.md) and [competition briefs](research/competitions/).
+1. Pick a need from the [contribution ledger](research/LEDGER.md). Check the [coverage table](research/COVERAGE.md), [detailed follow-up list](research/OUTSTANDING.md) and [competition briefs](research/competitions/) for existing evidence.
 2. Open an issue describing the competition, year, round, collection, variant and printed number or subpart. Include the problem ID if known.
 3. Link the organizer's document and page. For a correction, include the old value, proposed value, matching key and any official amendment. Explain what you verified and what remains uncertain.
 

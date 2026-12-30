@@ -1,6 +1,6 @@
 # Outstanding research
 
-[Archive](../README.md) · [Coverage](COVERAGE.md) · [Follow-up](OUTSTANDING.md)
+[Archive](../README.md) · [Contribution ledger](LEDGER.md) · [Coverage](COVERAGE.md) · [Follow-up](OUTSTANDING.md)
 
 Generated from the current catalogs and research records. Run npm run report after review.
 

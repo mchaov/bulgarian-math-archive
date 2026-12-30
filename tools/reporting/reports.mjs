@@ -6,6 +6,56 @@ const line = cells => '| ' + cells.join(' | ') + ' |';
 const url = value => '<' + value.replaceAll(' ', '%20').replaceAll('>', '%3E') + '>';
 const size = items => new Set(items).size;
 
+// Match the queue to the register by paper and printed position, including subparts.
+function paperNeeds({ competitions, registers, tracking }) {
+  const active = new Map(competitions.competitions.filter(c => c.status === 'active').map(c => [c.id, c.name]));
+  const papers = new Map();
+  function record(series, id, positions) {
+    if (!active.has(series) || Object.hasOwn(tracking.closedAliases, id)) return;
+    if (!papers.has(id)) papers.set(id, { series, positions: new Map() });
+    const rows = papers.get(id).positions;
+    for (const row of positions) rows.set(row.position, row.status);
+  }
+  for (const register of registers) {
+    for (const p of register.papers) record(register.competitionId, p.id, p.positions);
+  }
+  for (const p of Object.values(tracking.queue)) record(p.series, p.paperId, p.positions);
+
+  const needs = [
+    ['missing-paper', 'Find the original wording, choices or diagrams'],
+    ['missing-date', 'Confirm the event date or period from an organizer’s notice'],
+    ['missing-key', 'Find an official answer key for the exact paper'],
+    ['ambiguous', 'Supply a clearer copy or an official correction'],
+    ['unnumbered', 'Find a complete paper to confirm its question numbers'],
+  ];
+  const affected = new Set();
+  let total = 0;
+  const rows = needs.map(([status, action]) => {
+    let count = 0, paperCount = 0, largest = 0, example = '—';
+    for (const [id, { series, positions }] of papers) {
+      const matches = status === 'unnumbered' ? Number(!positions.size)
+        : [...positions.values()].filter(s => s === status).length;
+      if (!matches) continue;
+      affected.add(id);
+      paperCount++;
+      count += matches;
+      if (matches > largest) {
+        largest = matches;
+        example = '[' + active.get(series) + '](competitions/' + series + '.md) · `' + id + '`';
+      }
+    }
+    if (status !== 'unnumbered') total += count;
+    return line([action, amount(paperCount), status === 'unnumbered' ? 'Unknown' : amount(count), example]);
+  });
+  return [
+    '**' + amount(affected.size) + ' papers** need more evidence. The gaps affect **' +
+      amount(total) + ' numbered questions or subparts**. Some papers still lack a confirmed list of questions.',
+    '', '| What you can help with | Papers | Questions or subparts | Competition brief and example paper ID |',
+    '| --- | ---: | ---: | --- |', ...rows, '',
+    'A paper can appear in several rows. Each question or subpart counts once per paper, even if both the register and the review queue list it. The totals exclude closed investigations and make no estimate for unknown numbering.',
+  ];
+}
+
 export function reports(data) {
   const { tracking, websites, scouting, registers, editions } = data;
   const totals = counts(data);
@@ -22,7 +72,7 @@ export function reports(data) {
   const pending = queue.flatMap(p => p.pending.map(n => p.paperId + '/' + n));
   const overlap = pending.filter(id => numbered.has(id)).length;
   const nextDates = Object.values(tracking.latest).map(item => item.nextCheck).sort();
-  const header = ['[Archive](../README.md) · [Coverage](COVERAGE.md) · [Follow-up](OUTSTANDING.md)', '',
+  const header = ['[Archive](../README.md) · [Contribution ledger](LEDGER.md) · [Coverage](COVERAGE.md) · [Follow-up](OUTSTANDING.md)', '',
     'Generated from the current catalogs and research records. Run npm run report after review.', ''];
   const overview = ['# Research overview','',...header,
     amount(totals.problems) + ' distinct problems have ' + amount(totals.appearances) + ' appearances in ' +
@@ -97,5 +147,22 @@ export function reports(data) {
     '', '| Paper | State | Pending numbers |','| --- | --- | --- |',
     ...queue.sort((a,b) => a.paperId.localeCompare(b.paperId,'en')).map(p =>
       line(['[' + p.paperId + '](competitions/' + p.series + '.md)',p.status,p.pending.join(', ') || 'Unconfirmed']))];
-  return { OVERVIEW:overview, COVERAGE:coverage, OUTSTANDING:todo };
+  const events = data.events.events;
+  const announced = events.filter(e => e.status === 'announced').length;
+  const ledger = ['# Contribution ledger', '',
+    'One answer key can help verify an entire paper. Start with an example below or [choose a competition](COVERAGE.md) you know. You can [share a lead](#share-a-lead) without installing any tools.',
+    '', '## Where you can help', '', ...paperNeeds(data),
+    '', '## Where open work lives', '',
+    '- **Missing or unclear questions.** Look up the paper ID in the [paper registers](../sources/papers/) or the `queue` in [tracking.json](tracking.json). The `reason` and `next` fields explain the gap and what would resolve it. Browse [pending numbers](OUTSTANDING.md#pending-paper-numbers) by competition.',
+    '- **Upcoming work.** The [event calendar](events.json) tracks ' + announced + ' announcements and ' +
+      (events.length - announced) + ' other follow-ups. Check the [next review dates](COVERAGE.md) and share a new paper, key or correction from the organizer.',
+    '- **Source leads.** The [tracking file](tracking.json) holds ' + amount(tracking.unreviewed.length) +
+      ' leads under `unreviewed`. Check [past decisions](../sources/scouting.json) before suggesting a link. The follow-up report lists [' +
+      (retries.length + unchecked.length) + ' pages to inspect](OUTSTANDING.md#sources-to-inspect) and [' + candidates.length + ' queued documents](OUTSTANDING.md#queued-documents).',
+    '- **Published problems.** The [evidence summary](OVERVIEW.md#grading-evidence) shows where an official answer or explanation would help. The [external citations](OUTSTANDING.md#external-citations) list covers ' + results.size + ' URLs without a confirmed local copy.',
+    '', '## Share a lead', '',
+    '[Open an issue](https://github.com/mchaov/bulgarian-math-archive/issues/new) with the paper ID or competition, year, round, grade and variant. Include the question number, a public link, page number and what the evidence confirms. Leave out personal data and private links.',
+    '', 'For changes to the archive, follow the [contribution guide](../CONTRIBUTING.md). The ledger is generated from the records above. Run `npm run report` after review and `npm run verify` to check it.',
+  ];
+  return { OVERVIEW:overview, COVERAGE:coverage, OUTSTANDING:todo, LEDGER:ledger };
 }

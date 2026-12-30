@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import { archive, view, counts, sha } from '../../tools/archive-data.mjs';
 import { bundle } from '../../tools/export/bundle.mjs';
 import { reports } from '../../tools/reporting/reports.mjs';
+import { mutable } from '../../tools/publication/files.mjs';
 import { verifyFiles } from '../../tools/validation/verify.mjs';
 import { schemas } from '../../tools/validation/schema.mjs';
 
@@ -30,6 +31,35 @@ test('combined data has a reproducible digest and no dependencies on an edition 
   const summary = reports(full);
   assert.ok(summary.COVERAGE.some(line => line.includes('competitions/IS.md')));
   assert.ok(summary.OUTSTANDING.some(line => line.includes('tracking.json')));
+  assert.ok(summary.LEDGER.some(line => line.includes('events.json')));
+  assert.ok(mutable('research/LEDGER.md'));
+});
+
+test('the contribution ledger counts active papers once and preserves separate subparts', () => {
+  const data = archive(fs);
+  const active = data.competitions.competitions.find(c => c.status === 'active');
+  const id = active.id + '-2025-MAIN-1';
+  const paper = { id, positions:[
+    {position:'1а', status:'missing-key'}, {position:'1б', status:'ambiguous'},
+    {position:'2', status:'published', problemId:'existing'}, {position:'3', status:'excluded'},
+  ] };
+  const register = data.registers.find(r => r.competitionId === active.id);
+  for (const r of data.registers) r.papers = [];
+  register.papers = [paper, {id:id + '-CLOSED', positions:[]}];
+  data.registers.push({competitionId:'OLD', papers:[{id:'OLD-2025', positions:paper.positions}]});
+  data.competitions.competitions.push({id:'OLD', status:'closed'});
+  data.editions = [];
+  data.tracking.closedAliases = { [id + '-CLOSED']:{status:'cancelled'} };
+  data.tracking.queue = {
+    [id]: {paperId:id, series:active.id, pending:['1а'], positions:[paper.positions[0]]},
+    [id + '-B']: {paperId:id + '-B', series:active.id, pending:[], positions:[]},
+  };
+  const ledger = reports(data).LEDGER.join('\n');
+  assert.match(ledger, /\*\*2 papers\*\*.*\*\*2 numbered questions or subparts\*\*/);
+  assert.match(ledger, /answer key for the exact paper \| 1 \| 1 \|/);
+  assert.match(ledger, /clearer copy or an official correction \| 1 \| 1 \|/);
+  assert.match(ledger, /confirm its question numbers \| 1 \| Unknown \|/);
+  assert.doesNotMatch(ledger, /OLD-2025|-CLOSED/);
 });
 
 test('missing or altered documents, image aliases and unlisted files fail offline', () => {

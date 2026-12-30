@@ -42,7 +42,7 @@ Run commands from the repository root. The first `--` passes subsequent flags to
 | `npm run archive` | [archive/index.mjs](tools/archive/index.mjs) | Uses `--run`, `--series` and `--url` to download one document and record its checksum. A single-series run can supply the series automatically. |
 | `npm run review` | [review/index.mjs](tools/review/index.mjs) | Checks findings for `--run`. With `--prepare`, matches staged files to evidence, generates research updates and writes `batch.json`. |
 | `npm run publish` | [publication/index.mjs](tools/publication/index.mjs) | Previews the batch for `--run` by default. `--approval` installs it locally. `--recover` handles interrupted installs. |
-| `npm run report` | [reporting/index.mjs](tools/reporting/index.mjs) | Rebuilds [OVERVIEW](research/OVERVIEW.md), [COVERAGE](research/COVERAGE.md) and [OUTSTANDING](research/OUTSTANDING.md). Use `--check` to compare only. |
+| `npm run report` | [reporting/index.mjs](tools/reporting/index.mjs) | Rebuilds [LEDGER](research/LEDGER.md), [OVERVIEW](research/OVERVIEW.md), [COVERAGE](research/COVERAGE.md) and [OUTSTANDING](research/OUTSTANDING.md). Use `--check` to compare only. |
 | `npm run validate` | [validation/index.mjs](tools/validation/index.mjs) | Checks schemas, relationships, evidence, research state, original bytes and PNG dimensions. Prints totals. |
 | `npm run export` | [export/index.mjs](tools/export/index.mjs) | Validates and writes `dist/archive.json`. Use `--check` to compare an existing export without replacing it. |
 | `npm test` | [tests](tests/) | Runs `node --test` for unit and integration tests. |

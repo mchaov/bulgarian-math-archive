@@ -95,7 +95,7 @@ npm run review -- --run 2027-12-05-01 --prepare
 npm run publish -- --run 2027-12-05-01 --dry-run
 ```
 
-Preparation derives current tracking and event records from the findings and rebuilds the three staged reports. These generated paths replace any manually staged versions. It compares all changed appearances to the review and writes `batch.json`. A simplified example uses placeholder digests here only.
+Preparation derives current tracking and event records from the findings and rebuilds the staged reports, including the [contribution ledger](../research/LEDGER.md). These generated paths replace any manually staged versions. It compares all changed appearances to the review and writes `batch.json`. A simplified example uses placeholder digests here only.
 
 ```json
 {
