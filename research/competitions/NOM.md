@@ -2,9 +2,13 @@
 
 Distinguish municipal variants by locality and date. Verify the Vratsa, Ruse and Pleven versions from 2007 and 2008 against their own keys. The Bulgarian translations of the 2006 regional material retain links to the English originals. Merged provisional labels remain recorded as closed aliases.
 
+## Regional round, April 2003
+
+[Grade 8 question 8.3](../../raw/NOM/2003/nacionalna-olimpiada-po-matematika-2003-oblasten-krag-8-klas-zadachi-43801afa12.pdf#page=1) is complete. The [official proof](../../raw/NOM/2003/nacionalna-olimpiada-po-matematika-2003-oblasten-krag-8-klas-reshenia-7eed647352.pdf#page=2) stops after choosing adjacent angles. The compiled solution uses the initial partition and finishes the argument independently by rotating a 30° angle. Look for the next page with the original conclusion and remaining marking criteria.
+
 ## Evidence to look for
 
-Seek dates and readable originals for the local variants. Check the six disputed positions alongside the numbered and unnumbered leads. Prefer the ministry's corresponding original when it becomes available and compare each page before substituting a source.
+Seek dates and readable originals for the local variants. Check the remaining unclear positions alongside the numbered and unnumbered leads. Prefer the ministry's corresponding original when it becomes available and compare each page before substituting a source.
 
 ## Where to check
 

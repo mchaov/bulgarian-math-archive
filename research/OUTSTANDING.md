@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 1,503 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 1,502 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 447 papers and 2,192 known positions. Of these, 49 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 446 papers and 2,191 known positions. Of these, 48 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -272,7 +272,6 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [NOM-2003-MUN-7](competitions/NOM.md) | incomplete | 1, 2, 3 |
 | [NOM-2003-MUN-8](competitions/NOM.md) | incomplete | 1, 2, 3 |
 | [NOM-2003-MUN-9](competitions/NOM.md) | incomplete | 1, 2, 3 |
-| [NOM-2003-REG-8](competitions/NOM.md) | reviewed | 8.3 |
 | [NOM-2004-MUN-10](competitions/NOM.md) | incomplete | 1, 2, 3 |
 | [NOM-2004-MUN-11](competitions/NOM.md) | incomplete | 1, 2, 3 |
 | [NOM-2004-MUN-12](competitions/NOM.md) | incomplete | 1, 2, 3 |

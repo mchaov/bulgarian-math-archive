@@ -4,7 +4,7 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-31,872 distinct problems have 34,156 appearances in 3,074 published papers. 2,284 appearances reuse a stable problem ID, including 1,739 with alternate presentations.
+31,873 distinct problems have 34,157 appearances in 3,074 published papers. 2,284 appearances reuse a stable problem ID, including 1,739 with alternate presentations.
 
 The archive monitors 25 competitions and has published material for 21. Closed investigations are retained in the [competition catalog](../catalog/competitions.json).
 
@@ -16,7 +16,7 @@ The archive monitors 25 competitions and has published material for 21. Closed i
 | official-key | best-effort | 21,231 |
 | official-key | unavailable | 364 |
 | official-solution | official-solution | 5,669 |
-| best-effort | best-effort | 2,543 |
+| best-effort | best-effort | 2,544 |
 
 ## Preserved material
 

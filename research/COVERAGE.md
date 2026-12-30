@@ -25,7 +25,7 @@ Select the competition for the research brief or the paper count for its registe
 | [MO · Московска олимпиада](competitions/MO.md) | active | [86](../sources/papers/MO.json) | 2003, 2005–2020, 2022–2026 | 604 | 79 | 0 | 0 | 0 | 2027-02-14 |
 | [MP · Математически предизвикателства](competitions/MP.md) | active | [93](../sources/papers/MP.json) | 2005–2017, 2023–2026 | 1,808 | 51 | 1 | 0 | 11 | 2027-05-31 |
 | [MZV · Математика за всеки](competitions/MZV.md) | active | [17](../sources/papers/MZV.json) | 2009, 2011–2026 | 405 | 1 | 0 | 0 | 0 | 2027-05-17 |
-| [NOM · Национална олимпиада](competitions/NOM.md) | active | [524](../sources/papers/NOM.json) | 1985, 1987, 1994–1995, 1997–2026 | 1,850 | 59 | 0 | 6 | 47 | 2027-01-05 |
+| [NOM · Национална олимпиада](competitions/NOM.md) | active | [524](../sources/papers/NOM.json) | 1985, 1987, 1994–1995, 1997–2026 | 1,851 | 59 | 0 | 5 | 46 | 2027-01-05 |
 | [NSCHP · Състезание по математика за ученици с чуждоезиков профил](competitions/NSCHP.md) | active | [0](../sources/papers/NSCHP.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 | [NSTM · Национално състезание – тест по математика за VII клас](competitions/NSTM.md) | active | [0](../sources/papers/NSTM.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 | [PMS · Пролетни математически състезания](competitions/PMS.md) | active | [186](../sources/papers/PMS.json) | 1999–2019, 2021–2026 | 713 | 21 | 0 | 0 | 76 | 2027-01-05 |
@@ -48,7 +48,7 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 5 | Пети клас | 3,878 |
 | 6 | Шести клас | 3,860 |
 | 7 | Седми клас | 4,561 |
-| 8 | Осми клас | 3,677 |
+| 8 | Осми клас | 3,678 |
 | 9 | Девети клас | 3,273 |
 | 10 | Десети клас | 3,125 |
 | 11 | Единадесети клас | 3,483 |
@@ -56,4 +56,4 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 13 | Балканска олимпиада по математика | 307 |
 | 14 | Международна олимпиада по математика | 579 |
 
-42,861 problem and collection pairs across 14 collections.
+42,862 problem and collection pairs across 14 collections.
