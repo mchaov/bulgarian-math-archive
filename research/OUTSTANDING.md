@@ -4,16 +4,16 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 1,508 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 1,506 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
 
 The [review queue](tracking.json) contains 448 papers and 2,194 known positions. Of these, 50 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
-13 checks need a retry or manual review. 6 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+13 checks need a retry or manual review. 5 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - IS · manual · <https://www.math.bas.bg/salabashev/>
-- EK · manual · <https://ruo.mon.bg/montana/files/sites/15/2026/11/26regl_ek_30102026.pdf>
+- EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - SMT · manual · <https://smbsofiagrad.wordpress.com/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
 - NOM · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
@@ -26,7 +26,6 @@ The [review queue](tracking.json) contains 448 papers and 2,194 known positions.
 - BMO · failed · <https://imomath.com/index.cgi?page=collectionB>
 - IMO · failed · <https://imomath.com/index.cgi?page=collectionI>
 - IS · initial check · <https://nsybeva.wixsite.com/salabashev2015>
-- EK · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - MO · initial check · <https://mathbaby.ru/olympiads/olimpiada-nachalnoy-shkoly>
 - PMS · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NSCHP · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>

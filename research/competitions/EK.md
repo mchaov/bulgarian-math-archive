@@ -2,9 +2,13 @@
 
 Preserve regional, final, adapted and French-language variants and the edition-specific grouping of grades. A repeated statement can have different choice labels. Read the corrected key for the exact paper. Keep a second sitting distinct where the organizer issued different material.
 
+## Grade 3, 17 March 2018
+
+For questions 5 and 6 use the [organizer’s grade 3 key](../../raw/EK/2018/REG/3-combined.pdf#page=5), D (5) and C (16). The [Ministry overview](../../raw/EK/2018/supplementary/EK-2018-REG-mon-key.pdf#page=1) gives B for both. The adapted papers [through grade 6](../../raw/EK/2018/REG/SOP1-6-combined.pdf) at 12 and 13 and [grades 7–9](../../raw/EK/2018/REG/SOP7-9-combined.pdf) at 5 and 6 agree with the grade 3 key. All three papers share the existing problem IDs.
+
 ## Evidence to look for
 
-Transcribe the seven 2015 regional papers from the Ministry volume below and check six links from 2016. Seek the grade 9–10 statements from 2007 and the three adapted papers from 2019. Resolve the three disputed statements from 2008 and the two answers from 2018 against complete originals. Compare the 2013 regional key with the ministry copy on pages 36–38.
+Transcribe the seven 2015 regional papers from the Ministry volume below and check six links from 2016. Seek the grade 9–10 statements from 2007 and the three adapted papers from 2019. Check the three incomplete records from 2008 against complete originals. Compare the 2013 regional key with the ministry copy on pages 36–38.
 
 ## Where to check
 
