@@ -3307,20 +3307,20 @@
       "isWordProblem": false,
       "responseType": "choice",
       "statement": "На чертежа в правоъгълна координатна система са дадени графиките на функциите \\(f(x)\\) и \\(g(x)\\), дефинирани за всяко \\(x\\) от интервала \\([-10;12]\\). Кои са решенията на неравенството \\(f(x)\\ge g(x)\\)? Избери един отговор. Ако избереш Г), запиши и точния резултат.",
-      "answer": "\\(a;b\\cup c;12\\). Верен отговор — 7 т.",
+      "answer": "\\([a;b]\\cup[c;12]\\). Верен отговор — 7 т.",
       "solution": "Търсим къде прекъснатата графика на \\(f\\) е над плътната графика на \\(g\\) или се среща с нея. Проследяваме отляво надясно участъците от \\(a\\) до \\(b\\) и от \\(c\\) до 12. При \\(a,b,c\\) функциите са равни, а при 12 е изпълнено \\(f(12)>g(12)\\).",
       "choices": [
         {
           "label": "А",
-          "text": "\\(a;b\\cup c;12\\)"
+          "text": "\\([a;b]\\cup[c;12]\\)"
         },
         {
           "label": "Б",
-          "text": "\\(-10;a\\cup c;12\\)"
+          "text": "\\((-10;a]\\cup[c;12]\\)"
         },
         {
           "label": "В",
-          "text": "\\(a;b\\)"
+          "text": "\\([a;b]\\)"
         },
         {
           "label": "Г",
@@ -3337,6 +3337,41 @@
           "height": 218
         }
       ]
+    },
+    {
+      "id": "KMS-2015-MAIN-10-08",
+      "title": "Рационално неравенство с изключена точка",
+      "type": "algebra",
+      "topic": "Допустими стойности и метод на интервалите",
+      "problemTypes": [
+        "E2",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "responseType": "choice",
+      "statement": "Кое е решението на неравенството \\(\\frac{x^4-3x^2-4}{(x^2+1)(x^2-5x+6)}\\le 0\\)? Избери един отговор. Ако избереш Г), запиши и точния резултат.",
+      "answer": "\\([-2;2)\\cup(2;3)\\). Верен отговор — 7 т.",
+      "solution": "Знаменателят е \\((x^2+1)(x-2)(x-3)\\), затова изключваме 2 и 3. Числителят е \\((x^2+1)(x-2)(x+2)\\). След съкращаване получаваме \\(\\frac{x+2}{x-3}\\le 0\\). Дробта е нула при −2 и е отрицателна между −2 и 3. Изключваме 2 и получаваме \\([-2;2)\\cup(2;3)\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\([-2;3]\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\([-2;2)\\cup(2;3)\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\((-\\infty;-2]\\cup(2;3)\\)"
+        },
+        {
+          "label": "Г",
+          "text": "друг отговор"
+        }
+      ],
+      "correctChoice": "Б",
+      "images": []
     },
     {
       "id": "KMS-2015-MAIN-10-09",
@@ -7377,6 +7412,14 @@
       "solutionBasis": "best-effort",
       "citations": [
         {
+          "label": "Пълна формула, № 7, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2015-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "01c407a2a51911950323b80669abeec659da584426cd516e194bd2c21b388281"
+        },
+        {
           "label": "Условие, с. 1",
           "url": "https://math-bg.com/wp-content/uploads/2018/02/KMS-2015-10-klas-U.pdf#page=1",
           "roles": [
@@ -7386,6 +7429,41 @@
         },
         {
           "label": "Официален ключ, с. 1",
+          "url": "https://math-bg.com/wp-content/uploads/2018/02/KMS-2015-10-klas-otg.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1e7d18157a0b051dfd638f3eecb4e699daebae42864a0ff30dd28cf2949b3317"
+        }
+      ]
+    },
+    {
+      "paperId": "KMS-2015-MAIN-10",
+      "problemId": "KMS-2015-MAIN-10-08",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Пълна формула, № 8, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2015-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "01c407a2a51911950323b80669abeec659da584426cd516e194bd2c21b388281"
+        },
+        {
+          "label": "Тема, № 8, с. 1",
+          "url": "https://math-bg.com/wp-content/uploads/2018/02/KMS-2015-10-klas-U.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "db0b9fe0d7dbe500117e1baa8b1869825c15ef4d6b1a3814bfd159c7895119a4"
+        },
+        {
+          "label": "Ключ, 10. клас, № 8, с. 1",
           "url": "https://math-bg.com/wp-content/uploads/2018/02/KMS-2015-10-klas-otg.pdf#page=1",
           "roles": [
             "key"

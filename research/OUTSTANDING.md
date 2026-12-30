@@ -4,13 +4,13 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 1,506 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 1,505 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 448 papers and 2,194 known positions. Of these, 51 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 447 papers and 2,193 known positions. Of these, 50 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
-13 checks need a retry or manual review. 6 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+13 checks need a retry or manual review. 5 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - IS · manual · <https://www.math.bas.bg/salabashev/>
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
@@ -27,7 +27,6 @@ The [review queue](tracking.json) contains 448 papers and 2,194 known positions.
 - IMO · failed · <https://imomath.com/index.cgi?page=collectionI>
 - IS · initial check · <https://nsybeva.wixsite.com/salabashev2015>
 - MO · initial check · <https://mathbaby.ru/olympiads/olimpiada-nachalnoy-shkoly>
-- KMS · initial check · <https://zanayamath.com/zadachi-ot-sastezania/koledno-matematichesko-sastezanie/>
 - PMS · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NSCHP · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NSTM · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
@@ -207,7 +206,6 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [KMS-2007-MAIN-11-12-EN](competitions/KMS.md) | reviewed | 28, 46 |
 | [KMS-2008-MAIN-11-12-EN](competitions/KMS.md) | reviewed | 27 |
 | [KMS-2008-MAIN-7](competitions/KMS.md) | reviewed | 5, 35 |
-| [KMS-2015-MAIN-10](competitions/KMS.md) | reviewed | 8 |
 | [KMS-2015-MAIN-4](competitions/KMS.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10а, 10б |
 | [KMS-2016-MAIN-6](competitions/KMS.md) | reviewed | 10 |
 | [KMS-2018-MAIN-5](competitions/KMS.md) | inaccessible | Unconfirmed |
