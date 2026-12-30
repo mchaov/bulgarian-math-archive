@@ -6,7 +6,7 @@ Generated from the current catalogs and research records. Run npm run report aft
 
 The [paper registers](../sources/papers/) identify 1,513 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 456 papers and 2,229 known positions. Of these, 29 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 448 papers and 2,205 known positions. Of these, 29 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -410,14 +410,6 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [SP-2024-MAIN-7](competitions/SP.md) | inaccessible | Unconfirmed |
 | [SP-2024-MAIN-8](competitions/SP.md) | inaccessible | Unconfirmed |
 | [SP-2024-MAIN-9](competitions/SP.md) | inaccessible | Unconfirmed |
-| [ZMT-1982-MAIN-10](competitions/ZMT.md) | incomplete | 1, 2, 3 |
-| [ZMT-1982-MAIN-11](competitions/ZMT.md) | incomplete | 1, 2, 3 |
-| [ZMT-1982-MAIN-4](competitions/ZMT.md) | incomplete | 1, 2, 3 |
-| [ZMT-1982-MAIN-5](competitions/ZMT.md) | incomplete | 1, 2, 3 |
-| [ZMT-1982-MAIN-6](competitions/ZMT.md) | incomplete | 1, 2, 3 |
-| [ZMT-1982-MAIN-7](competitions/ZMT.md) | incomplete | 1, 2, 3 |
-| [ZMT-1982-MAIN-8](competitions/ZMT.md) | incomplete | 1, 2, 3 |
-| [ZMT-1982-MAIN-9](competitions/ZMT.md) | incomplete | 1, 2, 3 |
 | [ZMT-1983-MAIN-10](competitions/ZMT.md) | incomplete | 1, 2, 3 |
 | [ZMT-1983-MAIN-11](competitions/ZMT.md) | incomplete | 1, 2, 3 |
 | [ZMT-1983-MAIN-4](competitions/ZMT.md) | incomplete | 1, 2, 3 |

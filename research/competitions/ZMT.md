@@ -4,7 +4,13 @@ Preserve the title, venue and indicated grades of each winter paper. The spring 
 
 ## Evidence to look for
 
-Review the 170 outstanding papers, including the two without confirmed numbering. Recheck the ministry archive and compare dates and group headings with the mathematical institute's records for grades 4–8.
+Review the 162 outstanding papers, including the two without confirmed numbering. Recheck the ministry archive and compare dates and group headings with the mathematical institute's records for grades 4–8.
+
+## First tournament in Ruse
+
+The [СМБ account, printed p. 57](https://www.math.bas.bg/smb/2001_2003_PK/2001/pdf/051-065.pdf#page=7) dates the first tournament to 17 May 1982 in Ruse. The [ИМИ–БАН history](https://www.math.bas.bg/talents/bg/math/pres_zimni_bul.pdf#page=1) confirms the city and year. The eight papers give only the year.
+
+The [1982 edition](../../compiled/ZMT/1982.json) covers grades 4–11. The copies at [Заная](https://zanayamath.com/zadachi-ot-sastezania/zimni-matematicheski-sastezania/) credit школа Sicademy. Seek original grading for grades 4–7, whose answers and explanations were checked independently. The matching solution sheets cover grades 8–11. Grade 8 no. 3 prints ≥ in the statement and proves ≤ in the solution. Both readings are preserved.
 
 ## Where to check
 
