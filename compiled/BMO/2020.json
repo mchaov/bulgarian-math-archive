@@ -1,0 +1,535 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2020,
+  "problems": [
+    {
+      "id": "BMO-2020-FINAL-01",
+      "title": "Хомотетия с център във върха на триъгълник",
+      "type": "geometry",
+      "topic": "Хомотетия с център във върха на триъгълник",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека ABC е остроъгълен триъгълник с AB = AC, D е средата на страната AC и γ е описаната около триъгълника ABD окръжност. Допирателната към γ в A пресича правата BC в E. Нека O е центърът на описаната около триъгълника ABE окръжност. Докажете, че средата на отсечката AO лежи върху γ.",
+      "answer": "Средата на AO лежи на γ.",
+      "solution": "Имаме ∠BCD = ∠ACB = ∠CBA = ∠EBA и ∠BDC = ∠BAD + ∠DBA = ∠BAD + ∠DAE = ∠BAE. Следователно ABE ∼ DCB и BE/BC = AB/CD = 2. Значи C е средата на BE.\n\nОт ∠OAE = 90° − ∠EBA и ∠OCA = ∠OCB − ∠ACB = 90° − ∠EBA следва, че AE допира окръжността през A, C, O. Хомотетията с център A и коефициент 2 изпраща γ в окръжност през C, допираща AE в A. Тя съвпада с окръжността през A, C, O. Следователно първообразът на O е върху γ.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2020-FINAL-01-solution-1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2020-FINAL-01-solution-1.png",
+          "role": "solution",
+          "alt": "Окръжността през A, B, D и центърът O на описаната около ABE окръжност.",
+          "width": 1403,
+          "height": 932
+        }
+      ]
+    },
+    {
+      "id": "BMO-2020-FINAL-02",
+      "title": "Точни квадрати от частични суми",
+      "type": "algebra",
+      "topic": "Точни квадрати от частични суми",
+      "problemTypes": [
+        "E3",
+        "A5",
+        "B1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека \\(Z_{>0}=\\{1,2,3,\\ldots\\}\\) е множеството на всички положителни цели числа. Определете всички функции \\(f:Z_{>0}\\to Z_{>0}\\), за които при всяко положително цяло n са изпълнени двете условия. i) \\(\\sum_{k=1}^n f(k)\\) е точен квадрат. ii) f(n) дели n³.",
+      "answer": "f(n) = n³.",
+      "solution": "При тази функция сумата е квадратът на n(n + 1)/2. За обратното използваме индукция. При n = 1 имаме f(1) = 1. Ако предишните стойности са кубовете, сумата им е квадратът на n(n − 1)/2. Следващият квадрат има корен n(n − 1)/2 + k с положително цяло k. Така f(n) = k(n² − n + k).\n\nОт f(n) ≤ n³ имаме (n − k)(n² + k) ≥ 0 и k ≤ n. При k < n частното \\(n^3/(n^2-n+k)\\) е по-голямо от n и по-малко от \\((n^3+1)/(n^2-n+1)=n+1\\). То не може да е цяло. Значи k = n и f(n) = n³.",
+      "images": []
+    },
+    {
+      "id": "BMO-2020-FINAL-03",
+      "title": "Безкрайна игра с кутии и монети",
+      "type": "logic",
+      "topic": "Безкрайна игра с кутии и монети",
+      "problemTypes": [
+        "B5",
+        "E5"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Нека k е положително цяло число. Определете най-малкото цяло n ≥ k + 1, за което следната игра може да продължи безкрайно. Има n кутии \\(b_1,b_2,\\ldots,b_n\\), като първоначално в \\(b_i\\) има точно i монети. На всяка стъпка последователно се извършват три действия. (1) Избират се k + 1 кутии. (2) Избират се k от тях и от всяка се отстраняват поне половината монети. В останалата кутия, ако тя е \\(b_i\\), се добавят i монети. (3) Ако някоя кутия е празна, играта завършва. В противен случай следва нова стъпка.",
+      "answer": "\\(2^k+k-1\\) кутии.",
+      "solution": "Избираме последните k + 1 кутии с номера от \\(2^k-1\\) до \\(2^k+k-1\\). Захранваме ги поред циклично, започвайки от първата, а от всяка друга оставяме закръглената надолу половина. След захранване кутията има поне \\(2^k\\) монети и издържа k намалявания. Преди първото захранване всяка от останалите също има достатъчно.\n\nНека \\(n\\le2^k+k-2\\). Теглото на кутия с m монети е \\(\\lfloor\\log_2 m\\rfloor\\). Всяко намаляване сваля теглото поне с 1. Захранване с i монети го увеличава най-много с k, а при \\(i\\le2^k-2\\) с най-много k − 1.\n\nНаистина при m = 1 оценките следват от границите за i + 1. При m = 2 имаме \\(i+2\\le2^k+k<2^{k+1}\\) и старото тегло е 1. При m ≥ 3 използваме \\(1+i/m\\le(2^k+k+1)/3<2^k\\). За по-малките i при m = 3 имаме \\(i+3\\le2^k+1\\), а при m ≥ 4 получаваме \\(1+i/m\\le(2^k+2)/4<2^{k-1}\\) за k ≥ 2. При k = 1 няма такива i.\n\nОбщото тегло не расте и е неотрицателно. След краен брой ходове никоя от първите \\(2^k-2\\) кутии вече не се захранва. Остават най-много k други кутии, затова на всеки ход намалява поне една от първата група. Това не може да продължи безкрайно.",
+      "images": []
+    },
+    {
+      "id": "BMO-2020-FINAL-04",
+      "title": "Редицата на рекордите по брой делители",
+      "type": "patterns",
+      "topic": "Редицата на рекордите по брой делители",
+      "problemTypes": [
+        "B1",
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека \\(a_1=2\\) и за всяко положително цяло n числото \\(a_{n+1}\\) е най-малкото цяло число, строго по-голямо от \\(a_n\\), което има повече положителни делители от \\(a_n\\). Докажете, че \\(2a_{n+1}=3a_n\\) само за краен брой индекси n.",
+      "answer": "Само краен брой индекси удовлетворяват равенството.",
+      "solution": "По определение всеки член е най-малкото число с този брой делители. Показателите в разлагането по нарастващи прости числа не нарастват, защото иначе размяна дава по-малко число със същия брой делители.\n\nНека \\(a=a_n\\) и \\(a_{n+1}=3a/2\\). Пишем x и y за показателите на 2 и 3. От увеличаването на броя делители \\((x+1)(y+1)<x(y+2)\\), тоест x ≥ y + 2. При x ≥ 3 числото 9a/8 е цяло и между двата члена. Значи \\((x-2)(y+3)\\le(x+1)(y+1)\\), или 2x ≤ 3y + 7.\n\nПри y = 0 вече x ≤ 3. Иначе 4a/3 също е между тях, откъдето \\((x+3)y\\le(x+1)(y+1)\\). Получаваме \\(4y-2\\le2x\\le3y+7\\), тоест y ≤ 9 и x ≤ 17.\n\nАко прост делител \\(p>2^{18}\\) участва с показател h, заменяме \\(p^h\\) с \\(2^{(x+1)h}\\). Новият показател на 2 плюс едно е (x + 1)(h + 1), така че броят на делителите се запазва, а числото намалява. Това е невъзможно. Ограничени са и простите делители, и показателите им, което дава крайност.",
+      "images": []
+    },
+    {
+      "id": "BMO-2020-SELECTION-01",
+      "title": "Симедиана и допирателни при основата",
+      "topic": "Симедиана и допирателни при основата",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Даден е остроъгълен триъгълник \\(ABC\\) \\((BC>AC)\\) с описана окръжност \\(k\\). Точка \\(D\\) лежи на страната \\(AC\\), а точка \\(E\\) е втората пресечна точка на \\(k\\) с окръжността с диаметър \\(DC\\). Точка \\(M\\) е средата на \\(AB\\). Правата \\(CM\\) пресича \\(k\\) за втори път в точка \\(Q\\). Допирателните към \\(k\\) през точките \\(A\\) и \\(B\\) се пресичат в точка \\(P\\). Точка \\(H\\) е петата на перпендикуляра от \\(P\\) към правата \\(BQ\\). Точка \\(K\\in HQ\\) е такава, че \\(Q\\) е между \\(H\\) и \\(K\\). Да се докаже, че \\(\\angle HKP=\\angle ACE\\) тогава и само тогава, когато \\(\\frac{KQ}{QH}=\\frac{CD}{DA}\\).",
+      "answer": "\\(\\angle HKP=\\angle ACE\\iff\\frac{KQ}{QH}=\\frac{CD}{DA}\\).",
+      "solution": "Нека \\(CP\\) пресича \\(k\\) повторно в \\(F\\). Понеже \\(CM\\) е медиана, а \\(CP\\) е симедиана, \\(\\angle ACP=\\angle BCM\\). Точките \\(Q,F\\) са симетрични спрямо симетралата \\(MP\\) на \\(AB\\). Затова \\(\\angle BQP=\\angle AFP=180^\\circ-\\angle AFC=\\angle AEC\\).\n\nПонеже \\(\\angle BQP=180^\\circ-\\angle ABC>90^\\circ\\), точката \\(Q\\) е между \\(H\\) и \\(B\\). Вземаме \\(L\\in KP\\) с \\(HL\\parallel QP\\). Имаме \\(\\frac{KQ}{QH}=\\frac{KP}{PL}\\) и \\(\\angle KHL=\\angle BQP=\\angle AEC\\). Ако \\(\\angle HKP=\\angle ACE\\), получаваме \\(\\triangle LHK\\sim\\triangle AEC\\) и исканото равенство на отношенията.\n\nОбратно, нека \\(\\frac{KQ}{QH}=\\frac{CD}{DA}\\). Нека \\(X,Y\\) са проекциите на \\(A,L\\) върху \\(CE,KH\\) съответно. Тогава \\(\\triangle AXE\\sim\\triangle LYH\\), така че \\(\\frac{EX}{EA}=\\frac{HY}{HL}\\) и \\(\\frac{CE}{EX}=\\frac{CD}{DA}=\\frac{KP}{PL}=\\frac{KH}{HY}\\). Следователно \\(\\frac{CE}{AE}=\\frac{KH}{HL}\\) и от равните включени ъгли следва \\(\\triangle LHK\\sim\\triangle AEC\\), както се иска.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2020-SELECTION-02",
+      "title": "Нечетни числа и степени на двойката",
+      "topic": "Нечетни числа и степени на двойката",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "statement": "Нека \\(a\\) и \\(b\\) са нечетни естествени числа. Да се докаже, че за всяко \\(n\\in\\mathbb N\\) съществува \\(m\\in\\mathbb N\\), такова че \\(2^n\\) дели поне едно от числата \\(a^mb^2-1\\) и \\(b^ma^2-1\\).",
+      "answer": "Такова \\(m\\) съществува за всяко \\(n\\).",
+      "solution": "За \\(n\\le3\\) взимаме \\(m=2\\), понеже \\((ab)^2\\equiv1\\pmod8\\). При \\(n\\ge4\\) показателят на 9 по модул \\(2^n\\) е \\(2^{n-3}\\). Той дели \\(2^{n-1}\\), а \\(9^{2^k}-1=8(9+1)(9^2+1)\\cdots(9^{2^{k-1}}+1)\\) се дели на \\(2^n\\) точно при \\(k\\ge n-3\\), тъй като множителите след 8 се делят точно на 2.\n\nЗатова степените на 9 пробягват всички \\(2^{n-3}\\) остатъка от вида \\(8l+1\\). Нека \\(a^2\\equiv9^c,b^2\\equiv9^d\\pmod{2^n}\\). Търсим \\(m=2m_1\\), така че \\(2^{n-3}\\) да дели \\(m_1c+d\\) или \\(m_1d+c\\).\n\nПри нулев показател взимаме \\(m_1=2^{n-3}\\) и използваме сумата с нулев свободен член. Иначе без ограничение \\(c=2^{u_1}v_1,d=2^{u_2}v_2\\), където \\(v_1,v_2\\) са нечетни и \\(u_1\\ge u_2\\). Понеже \\(v_2\\) е взаимно просто с \\(2^{n-3}\\), по лемата на Безу избираме положително \\(m_1\\) с \\(m_1v_2\\equiv-2^{u_1-u_2}v_1\\pmod{2^{n-3}}\\). Тогава \\(2^{n-3}\\mid m_1d+c\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2020-SELECTION-03",
+      "title": "Минимална фамилия от подмножества",
+      "topic": "Минимална фамилия от подмножества",
+      "isWordProblem": false,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "B1",
+        "B5"
+      ],
+      "statement": "Нека \\(\\mathrm C\\) е фамилия от подмножества на \\(A=\\{1,2,\\ldots,100\\}\\), за която следните две условия са едновременно изпълнени: (1) Всяко 99-елементно подмножество на \\(A\\) се среща в \\(\\mathrm C\\). (2) Всяко непразно множество \\(C\\in\\mathrm C\\) съдържа елемент \\(c\\in C\\), такъв че \\(C\\setminus\\{c\\}\\in\\mathrm C\\). Да се намери най-малката възможна стойност на \\(|\\mathrm C|\\).",
+      "answer": "673.",
+      "solution": "Нека \\(f(k)\\) е минимумът за множество от \\(k\\) елемента с всички \\((k-1)\\)-елементни подмножества и условие (2). За \\(k=2^d+s\\), \\(0\\le s\\le2^d\\), ще докажем по индукция, че \\(f(k)=1+(d+2)s+d\\cdot2^d\\). Двата записа на степен на 2 дават една и съща стойност. Имаме \\(f(1)=1,f(2)=3\\).\n\nЗа фамилия с \\(N\\) множества празното множество непременно участва. За всяко непразно избираме елемент, който може да се премахне по (2). Някой \\(c\\) е избран поне \\(p=\\lceil(N-1)/k\\rceil\\) пъти. Премахваме \\(c\\) от всички множества. Така се сливат поне \\(p\\) двойки, а цялото останало множество от \\(k-1\\) елемента също може да се извади от фамилията.\n\nОстават всички негови \\((k-2)\\)-елементни подмножества и условие (2) се запазва, като при нужда пропускаме стъпката с \\(c\\). Значи \\(N-1-p=\\lfloor(N-1)(k-1)/k\\rfloor\\ge f(k-1)\\). При \\(1\\le s\\le2^d\\) и \\(N\\) с единица под заявената стойност разликата \\((k-1)(N-1)-kf(k-1)=1-2s<0\\), противоречие.\n\nЗа постигането разделяме множеството на части \\(X,Y\\) с размери \\(\\lfloor k/2\\rfloor,\\lceil k/2\\rceil\\). Към всяко множество от оптималната фамилия за \\(X\\) прибавяме цялото \\(Y\\) и обратно. Добавяме празното множество и всички непразни собствени начални отсечки на всяка част в избран ред. Така можем да премахваме по един елемент чак до празното множество.\n\nДвете фамилии са непресичащи се и допълнителните множества са \\(k-1\\). Получаваме \\(f(\\lfloor k/2\\rfloor)+f(\\lceil k/2\\rceil)+k-1\\), точно заявената формула при заместване. За \\(k=100=64+36\\) получаваме \\(1+8\\cdot36+6\\cdot64=673\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2020-SELECTION-04",
+      "title": "Пулове в ред и стълб с еднаква четност",
+      "topic": "Пулове в ред и стълб с еднаква четност",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "B3",
+        "A5",
+        "B5"
+      ],
+      "statement": "Иван разполага пулове в таблица \\(n\\times n\\) по следното правило: пул може да бъде поставен в клетка \\(C\\), ако дотогава там няма пул, а в останалите \\(2n-2\\) клетки от реда и стълба на \\(C\\) има четен брой пулове. След като поставил \\(M\\) пула, Иван установил, че е невъзможно да се постави нито един пул повече. Да се намери минималната възможна стойност на \\(M\\).",
+      "answer": "\\((n^2+1)/2\\) при нечетно \\(n\\) и \\(n+n^2/2\\) при четно \\(n\\).",
+      "solution": "При нечетно \\(n\\) запълваме квадрати със страни \\((n+1)/2\\) долу вляво и \\((n-1)/2\\) горе вдясно. При четно \\(n\\) страните са \\((n+2)/2\\) и \\(n/2\\), с общо ъглово поле. Попълваме по обобщени диагонали — във всеки по един пул на ред и стълб. При застъпване започваме двата квадрата с диагонала през общата клетка, като в нея слагаме само един пул.\n\nПоле е достъпно точно когато редът и стълбът му имат еднаква четност. Нека \\(u,v\\) са броевете нечетни и четни стълбове. Броевете на съответните редове са същите, защото всеки ход сменя четността на ред и стълб с еднаква четност. Значи достъпните полета са \\(P=u^2+v^2\\) и накрая всички са заети. За нечетно \\(n=u+v\\) това дава \\(P\\ge(n^2+1)/2\\).\n\nПри четно \\(n\\) и нечетни \\(u,v\\) всеки четен ред има \\(v\\) достъпни полета, значи има и пул в недостъпно поле. Същото важи за четните стълбове, като допълнителните пулове са различни. Затова \\(M\\ge P+2v\\). При четни \\(u,v\\) аналогично за нечетните редове и стълбове \\(M\\ge P+2u\\).\n\nПри \\(\\min(u,v)=n/2-x\\) получаваме \\(M\\ge u^2+v^2+2\\min(u,v)=n^2/2+n+2x(x-1)\\ge n^2/2+n\\), защото \\(x\\) е цяло.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2020-SELECTION-05",
+      "title": "Приблизително адитивна функция",
+      "topic": "Приблизително адитивна функция",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "B1",
+        "B5"
+      ],
+      "statement": "Нека \\(f:\\mathbb R\\to\\mathbb R\\) е такава функция, че \\(|f(x+y)-f(x)-f(y)|\\le1\\) за всеки \\(x,y\\in\\mathbb R\\). Да се докаже, че съществува единствена функция \\(g:\\mathbb R\\to\\mathbb R\\), че \\(|g(x)-f(x)|\\le1\\) и \\(g(x+y)=g(x)+g(y)\\) за всеки \\(x,y\\in\\mathbb R\\).",
+      "answer": "\\(g(x)=\\lim_{n\\to\\infty}f(nx)/n\\).",
+      "solution": "По индукция \\(|f(nx)-nf(x)|\\le n-1\\). За фиксирано \\(x\\) полагаме \\(a_n=f(nx),b_n=a_n/n\\). Тогава \\(|a_{mn}-ma_n|\\le m-1\\) и \\(|a_{mn}-na_m|\\le n-1\\). След деление на \\(mn\\) получаваме \\(|b_m-b_n|\\le1/m+1/n\\). Значи редицата е на Коши и има граница \\(g(x)\\).\n\nОт \\(|f(nx)/n-f(x)|\\le1-1/n\\) при \\(n\\to\\infty\\) следва \\(|g(x)-f(x)|\\le1\\). Прилагаме условието за \\(nx,ny\\), делим на \\(n\\) и преминаваме към граница, за да получим \\(g(x+y)=g(x)+g(y)\\).\n\nАко \\(g_1\\) има същите свойства, то \\(n|g(x)-g_1(x)|=|g(nx)-g_1(nx)|\\le|g(nx)-f(nx)|+|f(nx)-g_1(nx)|\\le2\\). При \\(n\\to\\infty\\) следва единствеността.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2020-SELECTION-06",
+      "title": "Окръжност през средата на отсечка към външновписан център",
+      "topic": "Окръжност през средата на отсечка към външновписан център",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Даден е триъгълник \\(ABC\\) \\((BC>AC)\\), за който \\(I_B\\) е център на външновписаната окръжност срещу върха \\(B\\). Правата през \\(C\\) успоредна на \\(AB\\) пресича правата \\(BI_B\\) в точка \\(F\\). Точка \\(M\\) е средата на \\(AI_B\\). Външновписаната окръжност срещу върха \\(A\\) допира правата \\(AB\\) в точка \\(D\\). Точка \\(E\\) е такава, че точките \\(E\\) и \\(C\\) лежат в една и съща полуравнина спрямо \\(AB\\), \\(\\angle BAC=\\angle BDE\\) и \\(DE=BC\\). Нека \\(EC\\cap FM=Q\\) и \\(EC\\cap AB=P\\). Да се докаже, че точките \\(P,A,M\\) и \\(Q\\) лежат на една окръжност.",
+      "answer": "\\(P,A,M,Q\\) лежат на една окръжност.",
+      "solution": "Понеже \\(\\angle ADE=\\angle BAC>\\angle ABC\\) и \\(DE=BC\\), точката \\(E\\) е по-далеч от \\(AB\\) от \\(C\\), следователно \\(A\\) е между \\(P\\) и \\(B\\). Ще докажем \\(\\angle FMI_B=\\angle DPE\\).\n\nИзбираме \\(K\\) на \\(AB\\) с \\(AC=CK\\) и \\(L\\) на лъча \\(CK\\) с \\(LC=CB\\). Тогава \\(K\\) е между \\(C,L\\) и \\(KC\\parallel DE\\), понеже \\(\\angle PKC=\\angle BAC=\\angle PDE\\). По Талес \\(PK/PD=CK/DE=CK/CL\\), т.е. \\(PK/KD=CK/KL\\). Значи \\(PC\\parallel LD\\) и \\(\\angle DPE=\\angle LDB\\).\n\nНека \\(CH\\) е височина в \\(\\triangle LBC\\), \\(F'=CH\\cap BF\\). Имаме \\(\\angle BCF'=(\\angle AKC-\\angle ABC)/2=(\\angle BAC-\\angle ABC)/2=\\angle FCI_B\\). Понеже \\(BC=CF\\) и \\(\\angle CBF'=\\angle CFI_B\\), получаваме \\(\\triangle BCF'\\cong\\triangle FCI_B\\) и \\(BF'=FI_B\\).\n\nНека \\(T\\) е проекцията на \\(I_B\\) върху \\(AB\\). Тогава \\(AT=BD\\) и \\(\\angle TAI_B=90^\\circ-\\angle BAC/2=\\angle HBF'\\), понеже \\(\\angle KCB=\\angle BAC-\\angle ABC\\), \\(\\angle LBC=90^\\circ-(\\angle BAC-\\angle ABC)/2\\) и \\(\\angle F'BC=\\angle ABC/2\\). Правоъгълните \\(ATI_B,BHF'\\) са подобни, така че \\(AT/BH=AI_B/BF'\\).\n\nЗаместваме \\(AI_B=2I_BM\\), \\(BH=BL/2\\) и получаваме \\(BD/BL=I_BM/FI_B\\). Ъглите \\(\\angle LBD\\) и \\(\\angle FI_BM\\) са равни на \\(90^\\circ+(\\angle BAC+\\angle ABC)/2\\). Значи \\(\\triangle FI_BM\\sim\\triangle DBL\\) и \\(\\angle FMI_B=\\angle LDB=\\angle DPE\\), което дава вписания четириъгълник.\n\nВторо решение. При стандартни означения за страните и ъглите нека \\(p\\) е полупериметърът. Вземаме \\(T\\) върху \\(PD\\) с \\(\\angle PTE=180^\\circ-\\gamma/2=\\angle FI_BM\\). Достатъчно е \\(PT/ET=I_BM/FI_B\\), защото тогава \\(\\triangle FI_BM\\sim\\triangle ETP\\) и \\(\\angle APE=\\angle FMI_B\\).\n\nЗа вписания център \\(I\\) избираме \\(X\\) на \\(BI\\) с \\(\\angle BAX=(\\alpha-\\beta)/2\\). Тогава \\(\\angle I_BCF=(\\alpha-\\beta)/2\\) и \\(\\angle I_BFC=\\angle ABX\\). От \\(\\triangle AXB\\sim\\triangle CI_BF\\) и \\(CF=BC\\) следва \\(I_BF/XB=a/c\\). От \\(\\triangle BAI_B\\sim\\triangle BIC\\) получаваме \\(AI_B/AB=CI/BI\\). Затова \\(I_BF/I_BM=2a\\cdot BX\\cdot BI/(c^2\\cdot CI)\\).\n\nПонеже \\(\\angle IAX=\\beta/2=\\angle ABX\\), правата \\(IA\\) е допирателна към описаната около \\(AXB\\) окръжност. Значи \\(AI^2=IX\\cdot IB=IB^2-BX\\cdot BI\\) и \\(BX\\cdot BI=(p-b)^2-(p-a)^2=c(a-b)\\). Така \\(I_BM/I_BF=c\\cdot CI/(2a(a-b))\\).\n\nПри \\(L=CI\\cap AB\\) имаме \\(\\angle DTE=\\gamma/2\\), \\(\\angle TDE=\\alpha\\), т.е. \\(\\triangle ALC\\sim\\triangle DET\\). От \\(AL=bc/(a+b)\\) получаваме \\(ET=LC\\cdot a(a+b)/(bc)\\) и \\(DT=a(a+b)/c\\). Понеже \\(CI=CL(a+b)/(a+b+c)\\) и \\(CL^2=ab(1-c^2/(a+b)^2)\\), имаме \\(CI\\cdot CL/2=ab(p-c)/(a+b)\\). Значи \\(ET\\cdot I_BM/I_BF=a(p-c)/(a-b)\\).\n\nНека \\(U=DE\\cap AC\\). От равнобедрения \\(\\triangle AUD\\) с основа \\(AD=p\\) имаме \\(AU=DU=p/(2\\cos\\alpha)=pbc/(b^2+c^2-a^2)\\). По Менелай за \\(ADU\\) и \\(PCE\\) получаваме \\(\\frac{PA}{PD}\\frac{DE}{EU}\\frac{UC}{CA}=1\\). Заместваме и използваме \\(PD=PA+p\\). Излиза \\(PA=\\frac{pbc-a(b^2+c^2-a^2)}{(a-b)c}=\\frac{pbc-ac^2}{(a-b)c}+DT\\). Следователно \\(PT=PD-DT=a(p-c)/(a-b)\\), както се иска.",
+      "responseType": "written",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2020-FINAL-01",
+      "paperId": "BMO-2020-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2020-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "83d9be632b7633097830978a8c0ccbc1ddfee382fc070e200d9338724f5f2728"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2020-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3b50b0d60f5ca3e608ee7870db84210b07d5201a17854a292f99953ac28f7edc"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2020-FINAL-02",
+      "paperId": "BMO-2020-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2020-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "83d9be632b7633097830978a8c0ccbc1ddfee382fc070e200d9338724f5f2728"
+        },
+        {
+          "label": "Решение, с. 5",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2020-9-12-klas-reshenia.pdf#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3b50b0d60f5ca3e608ee7870db84210b07d5201a17854a292f99953ac28f7edc"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2020-FINAL-03",
+      "paperId": "BMO-2020-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2020-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "83d9be632b7633097830978a8c0ccbc1ddfee382fc070e200d9338724f5f2728"
+        },
+        {
+          "label": "Решение, с. 7",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2020-9-12-klas-reshenia.pdf#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3b50b0d60f5ca3e608ee7870db84210b07d5201a17854a292f99953ac28f7edc"
+        },
+        {
+          "label": "Продължение, с. 8",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2020-9-12-klas-reshenia.pdf#page=8",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3b50b0d60f5ca3e608ee7870db84210b07d5201a17854a292f99953ac28f7edc"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2020-FINAL-04",
+      "paperId": "BMO-2020-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2020-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "83d9be632b7633097830978a8c0ccbc1ddfee382fc070e200d9338724f5f2728"
+        },
+        {
+          "label": "Решение, с. 9",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2020-9-12-klas-reshenia.pdf#page=9",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3b50b0d60f5ca3e608ee7870db84210b07d5201a17854a292f99953ac28f7edc"
+        },
+        {
+          "label": "Продължение, с. 10",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2020-9-12-klas-reshenia.pdf#page=10",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3b50b0d60f5ca3e608ee7870db84210b07d5201a17854a292f99953ac28f7edc"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2020-SELECTION-01",
+      "paperId": "BMO-2020-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · май 2020 г. · Станислав Чобанов · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "81cf7ef5231df8b996151f01c839dfa8ddfda21b420739ca4709f7eb9eb094ef"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f3e02b6ecb8f19e2e0cf457bb69d97b4780781ddfb14b9d9b5d144c31fb04cf5"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2020-SELECTION-02",
+      "paperId": "BMO-2020-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · май 2020 г. · Титу Андрееску · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "81cf7ef5231df8b996151f01c839dfa8ddfda21b420739ca4709f7eb9eb094ef"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f3e02b6ecb8f19e2e0cf457bb69d97b4780781ddfb14b9d9b5d144c31fb04cf5"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f3e02b6ecb8f19e2e0cf457bb69d97b4780781ddfb14b9d9b5d144c31fb04cf5"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2020-SELECTION-03",
+      "paperId": "BMO-2020-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · май 2020 г. · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "81cf7ef5231df8b996151f01c839dfa8ddfda21b420739ca4709f7eb9eb094ef"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f3e02b6ecb8f19e2e0cf457bb69d97b4780781ddfb14b9d9b5d144c31fb04cf5"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f3e02b6ecb8f19e2e0cf457bb69d97b4780781ddfb14b9d9b5d144c31fb04cf5"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2020-SELECTION-04",
+      "paperId": "BMO-2020-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · май 2020 г. · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "81cf7ef5231df8b996151f01c839dfa8ddfda21b420739ca4709f7eb9eb094ef"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f3e02b6ecb8f19e2e0cf457bb69d97b4780781ddfb14b9d9b5d144c31fb04cf5"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f3e02b6ecb8f19e2e0cf457bb69d97b4780781ddfb14b9d9b5d144c31fb04cf5"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2020-SELECTION-05",
+      "paperId": "BMO-2020-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · май 2020 г. · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "81cf7ef5231df8b996151f01c839dfa8ddfda21b420739ca4709f7eb9eb094ef"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f3e02b6ecb8f19e2e0cf457bb69d97b4780781ddfb14b9d9b5d144c31fb04cf5"
+        },
+        {
+          "label": "Решение, с. 5",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-reshenia.pdf#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f3e02b6ecb8f19e2e0cf457bb69d97b4780781ddfb14b9d9b5d144c31fb04cf5"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2020-SELECTION-06",
+      "paperId": "BMO-2020-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · май 2020 г. · Станислав Чобанов · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "81cf7ef5231df8b996151f01c839dfa8ddfda21b420739ca4709f7eb9eb094ef"
+        },
+        {
+          "label": "Решение, с. 5",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-reshenia.pdf#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f3e02b6ecb8f19e2e0cf457bb69d97b4780781ddfb14b9d9b5d144c31fb04cf5"
+        },
+        {
+          "label": "Решение, с. 6",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-reshenia.pdf#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f3e02b6ecb8f19e2e0cf457bb69d97b4780781ddfb14b9d9b5d144c31fb04cf5"
+        },
+        {
+          "label": "Решение, с. 7",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2020-9-12-klas-reshenia.pdf#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f3e02b6ecb8f19e2e0cf457bb69d97b4780781ddfb14b9d9b5d144c31fb04cf5"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "competition.schema.json",
+  "title": "Bulgarian Mathematical Archive • Competition",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "competitions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+$"
+          },
+          "category": {
+            "enum": [
+              "tournament",
+              "olympiad",
+              "contest"
+            ]
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "fullName": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "collectionIds": {
+            "$ref": "common.schema.json#/$defs/collectionIds"
+          },
+          "rounds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "status": {
+            "enum": [
+              "active",
+              "closed"
+            ]
+          },
+          "historicalNames": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "years": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "minimum": 1000,
+                    "maximum": 9999
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "name",
+                "years"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "closureReason": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "organizers": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "websites": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^https?://"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "category",
+          "name",
+          "fullName",
+          "aliases",
+          "collectionIds",
+          "rounds",
+          "status"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "$schema": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    }
+  },
+  "required": [
+    "version",
+    "competitions"
+  ],
+  "additionalProperties": false
+}

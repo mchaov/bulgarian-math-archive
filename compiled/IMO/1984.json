@@ -1,0 +1,231 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 1984,
+  "problems": [
+    {
+      "id": "IMO-1984-FINAL-01",
+      "title": "Произведения на три събираеми",
+      "topic": "Произведения на три събираеми",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "statement": "Докажете, че \\(0\\le yz+zx+xy-2xyz\\le7/27\\), където \\(x,y,z\\) са неотрицателни реални числа с \\(x+y+z=1\\).",
+      "answer": "Двете граници са 0 и \\(7/27\\).",
+      "solution": "Избираме \\(z\\) най-малко, така че \\(0\\le z\\le1/3\\). Изразът \\(F=z(1-z)+(1-2z)xy\\) е неотрицателен. От \\(xy\\le(1-z)^2/4\\) следва \\(F\\le(1+z^2-2z^3)/4\\). Последният израз расте до \\(1/3\\), понеже производната е \\(z(1-3z)/2\\), и там е \\(7/27\\). При \\((1,0,0)\\) имаме долната граница.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-1984-FINAL-02",
+      "title": "Седма степен на сбор",
+      "topic": "Седма степен на сбор",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E1",
+        "B5"
+      ],
+      "statement": "Намерете една двойка положителни цели числа \\(a,b\\), за която (i) \\(ab(a+b)\\) не се дели на 7 и (ii) \\((a+b)^7-a^7-b^7\\) се дели на \\(7^7\\). Обосновете отговора си.",
+      "answer": "\\(a=18,b=1\\).",
+      "solution": "По биномната формула разликата е \\(7ab(a+b)(a^2+ab+b^2)^2\\). При \\(a=18,b=1\\) последният множител е \\(343^2=7^6\\), а \\(18\\cdot19\\) не се дели на 7.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-1984-FINAL-03",
+      "title": "Цвят върху концентрична окръжност",
+      "topic": "Цвят върху концентрична окръжност",
+      "isWordProblem": false,
+      "type": "logic",
+      "problemTypes": [
+        "C6",
+        "B3",
+        "B5"
+      ],
+      "statement": "В равнината са дадени две различни точки \\(O,A\\). За всяка точка \\(X\\) от равнината, различна от \\(O\\), с \\(a(X)\\) означаваме мярката в радиани на ъгъла между \\(OA\\) и \\(OX\\), отчитан обратно на часовниковата стрелка от \\(OA\\) \\((0\\le a(X)<2\\pi)\\). Нека \\(C(X)\\) е окръжността с център \\(O\\) и радиус \\(OX+a(X)/OX\\). Всяка точка от равнината е оцветена в един от краен брой цветове. Докажете, че съществува точка \\(Y\\) с \\(a(Y)>0\\), чийто цвят се среща върху окръжността \\(C(Y)\\).",
+      "answer": "Такава точка винаги съществува.",
+      "solution": "На всяка окръжност с център \\(O\\) и радиус между 0 и 1 съпоставяме множеството от цветовете ѝ. Има само краен брой такива множества, затова две окръжности с радиуси \\(r<R\\) имат едно и също множество. Вземаме точката \\(Y\\) с радиус \\(r\\) и ъгъл \\(r(R-r)\\in(0,1)\\). Тогава \\(C(Y)\\) има радиус \\(R\\), следователно съдържа цвета на \\(Y\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-1984-FINAL-04",
+      "title": "Взаимно допиране на диаметрални окръжности",
+      "topic": "Взаимно допиране на диаметрални окръжности",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Нека \\(ABCD\\) е изпъкнал четириъгълник, за който правата \\(CD\\) е допирателна към окръжността с диаметър \\(AB\\). Докажете, че правата \\(AB\\) е допирателна към окръжността с диаметър \\(CD\\) тогава и само тогава, когато правите \\(BC\\) и \\(AD\\) са успоредни.",
+      "answer": "Критерият е \\(BC\\parallel AD\\).",
+      "solution": "При \\(AB\\parallel CD\\) второто допиране е равносилно на \\(AB=CD\\), т.е. на успоредник. Иначе нека \\(O=AB\\cap CD\\) и \\(M,N\\) са средите на \\(AB,CD\\). По изпъкналост \\(O\\) е извън двете страни. Нека \\(B,C\\) са по-близките върхове (при нужда обръщаме реда).\n\nЗа ъгъла между правите имаме \\(\\sin\\theta=AB/(2OM)\\). Другото допиране означава \\(\\sin\\theta=CD/(2ON)\\). Равенството на отношенията е \\((OA-OB)/(OA+OB)=(OD-OC)/(OD+OC)\\), т.е. \\(OB/OA=OC/OD\\), точно условието за успоредност по Талес.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-1984-FINAL-05",
+      "title": "Сума на диагоналите на многоъгълник",
+      "topic": "Сума на диагоналите на многоъгълник",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E2",
+        "B5"
+      ],
+      "statement": "Нека \\(d\\) е сумата на дължините на всички диагонали на равнинен изпъкнал многоъгълник с \\(n\\) върха \\((n>3)\\), а \\(p\\) е периметърът му. Докажете, че \\(n-3<2d/p<[n/2][(n+1)/2]-2\\), където \\([x]\\) означава най-голямото цяло число, ненадминаващо \\(x\\).",
+      "answer": "\\(n-3<2d/p<[n/2][(n+1)/2]-2\\).",
+      "solution": "За ориентиран диагонал \\(AX\\) нека \\(B,Y\\) следват \\(A,X\\) по обиколката. Диагоналите \\(AX,BY\\) се пресичат, затова \\(AX+BY>AB+XY\\) по неравенството на триъгълника. Сумираме по всички ориентирани диагонали и получаваме \\(4d>2(n-3)p\\).\n\nДиагонал през \\(r\\) стъпки е по-къс от пътя по тези \\(r\\) страни. При \\(n=2m+1\\) за \\(r=2,\\ldots,m\\) изчерпваме диагоналите по веднъж, така че \\(d<p\\sum_{r=2}^m r\\). При \\(n=2m\\) стъпката \\(m\\) брои два пъти всеки такъв диагонал и \\(d<p(\\sum_{r=2}^{m-1}r+m/2)\\). Това са търсените горни граници.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-1984-FINAL-06",
+      "title": "Две суми, равни на степени на двойката",
+      "topic": "Две суми, равни на степени на двойката",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "statement": "Нека \\(a,b,c,d\\) са нечетни цели числа с \\(0<a<b<c<d\\) и \\(ad=bc\\). Докажете, че ако \\(a+d=2^k\\) и \\(b+c=2^m\\) за някои цели числа \\(k,m\\), то \\(a=1\\).",
+      "answer": "\\(a=1\\).",
+      "solution": "От \\(a(d-c)=c(b-a)\\) следва \\(d-c>b-a\\), значи \\(k>m\\). Замяната на \\(d,c\\) дава \\((b-a)(b+a)=2^m(b-2^{k-m}a)\\). От двата множителя вляво точно един се дели на 2, но не и на 4. Следователно другият се дели на \\(2^{m-1}\\).\n\nПонеже \\(0<b-a<b<2^{m-1}\\) и \\(b+a<2^m\\), получаваме \\(b+a=2^{m-1}\\). Тогава \\(bc=(2^{m-1}-a)(2^{m-1}+a)=a(2^k-a)\\), откъдето \\(2^{2m-2}=2^ka\\). Нечетното \\(a\\) е 1.",
+      "responseType": "written",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-1984-FINAL-01",
+      "paperId": "IMO-1984-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · първи ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1984/1984_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bab14c4e3dc47f43905edd1d1cb82c456470f16a8a4379518346d8986afcc86d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1984-FINAL-02",
+      "paperId": "IMO-1984-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · първи ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1984/1984_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bab14c4e3dc47f43905edd1d1cb82c456470f16a8a4379518346d8986afcc86d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1984-FINAL-03",
+      "paperId": "IMO-1984-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · първи ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1984/1984_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bab14c4e3dc47f43905edd1d1cb82c456470f16a8a4379518346d8986afcc86d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1984-FINAL-04",
+      "paperId": "IMO-1984-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · втори ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1984/1984_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bab14c4e3dc47f43905edd1d1cb82c456470f16a8a4379518346d8986afcc86d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1984-FINAL-05",
+      "paperId": "IMO-1984-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · втори ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1984/1984_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bab14c4e3dc47f43905edd1d1cb82c456470f16a8a4379518346d8986afcc86d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1984-FINAL-06",
+      "paperId": "IMO-1984-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · втори ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1984/1984_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bab14c4e3dc47f43905edd1d1cb82c456470f16a8a4379518346d8986afcc86d"
+        }
+      ]
+    }
+  ]
+}

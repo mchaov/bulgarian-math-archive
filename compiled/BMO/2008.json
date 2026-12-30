@@ -1,0 +1,544 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2008,
+  "problems": [
+    {
+      "id": "BMO-2008-FINAL-01",
+      "title": "Четири точки на една окръжност при построение с ортоцентър",
+      "type": "geometry",
+      "topic": "Четири точки на една окръжност при построение с ортоцентър",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е разностранен остроъгълен триъгълник ABC с AC > BC. Нека F е петата на височината от C. Нека P е точка на правата AB, различна от A, такава че AF = PF. Нека H, O и M са съответно ортоцентърът, центърът на описаната окръжност и средата на [AC]. Нека X е пресечната точка на BC и HP. Нека Y е пресечната точка на OM и FX, а OF пресича AC в Z. Докажете, че F, M, Y, Z лежат на една окръжност.",
+      "responseType": "written",
+      "answer": "Точките F, M, Y и Z лежат на една окръжност.",
+      "solution": "Достатъчно е да се докаже OF ⟂ FX, защото OM ⟂ AC. Нека OE ⟂ AB. Тогава CH = 2OE. От PF = AF имаме PB = PF − BF = AF − BF.\n\nНека G е петата на височината от A. Имаме ∠XPB = ∠HAP и ∠HAP = ∠HCX, понеже AFGC е вписан четириъгълник. Освен това ∠BXP = ∠HXC, така че △XHC и △XBP са подобни.\n\nАко XL и XD са съответните им височини, \\(\\frac{XD}{XL}=\\frac{PB}{CH}=\\frac{AF-BF}{2OE}=\\frac{FE}{OE}\\). Следователно \\(XD/FD=FE/OE\\) и △XFD и △OEF са подобни. Получаваме ∠OFX = ∠OFC + ∠LFX = ∠FOE + ∠FXD = ∠XFD + ∠FXD = 90°. Значи ∠ZFY и ∠ZMY са прави.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2008-FINAL-01-solution-01.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2008-FINAL-01-solution-01.png",
+          "role": "solution",
+          "width": 882,
+          "height": 783,
+          "alt": "Построение с височини XL и XD, ортоцентър H и пресечни точки X, Y, Z."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2008-FINAL-02",
+      "title": "Ред с ограничени сборове на реципрочните стойности",
+      "type": "patterns",
+      "topic": "Ред с ограничени сборове на реципрочните стойности",
+      "problemTypes": [
+        "B1",
+        "E2",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "statement": "Съществува ли редица \\(a_1,a_2,\\ldots\\) от положителни реални числа, която удовлетворява едновременно следните неравенства за всички положителни цели числа n? а) \\(a_1+a_2+\\cdots+a_n\\le n^2\\). б) \\(\\frac1{a_1}+\\frac1{a_2}+\\cdots+\\frac1{a_n}\\le2008\\).",
+      "responseType": "written",
+      "answer": "Не.",
+      "solution": "За всяко цяло k ≥ 0 разглеждаме членовете с индекси от \\(2^k+1\\) до \\(2^{k+1}\\) включително. От неравенството между средно аритметично и средно хармонично произведението на сбора на тези членове и сбора на реципрочните им стойности е поне \\(2^{2k}\\).\n\nПървият сбор е строго по-малък от сбора до индекс \\(2^{k+1}\\), а той е най-много \\(2^{2k+2}\\). Следователно сборът на реципрочните стойности в групата е над 1/4. Като съберем за k от 0 до n − 1, получаваме \\(\\sum_{i=2}^{2^n}\\frac1{a_i}>n/4\\). Това противоречи на втората граница за достатъчно голямо n.",
+      "images": []
+    },
+    {
+      "id": "BMO-2008-FINAL-03",
+      "title": "Прави през върхове на единични квадрати",
+      "type": "geometry",
+      "topic": "Прави през върхове на единични квадрати",
+      "problemTypes": [
+        "C7",
+        "D2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n е положително цяло число. Разглеждаме правоъгълник с размери (90n + 1) × (90n + 5), съставен от единични квадрати. Нека S е множеството от върховете на тези квадрати. Докажете, че броят на различните прави, които минават през поне две точки от S, се дели на 4.",
+      "responseType": "written",
+      "answer": "Броят на правите е кратен на 4.",
+      "solution": "Нека m = 90n + 1. Хоризонталните и вертикалните прави са общо (m + 5) + (m + 1) = 2(m + 3), кратно на 4. Чрез осева симетрия съпоставяме на всеки положителен наклон противоположния. Достатъчно е правите с положителен наклон да са четен брой. Тези, които не минават през центъра O, се групират по двойки чрез централна симетрия.\n\nЗа права през O двете най-близки решетъчни точки от двете страни на O определят наклон p/q с взаимно прости положителни нечетни p и q. За различни p и q до m наклоните p/q и q/p се сдвояват. Остават наклон 1 и наклоните p/(m + 2), p/(m + 4), където p ≤ m е нечетно и взаимно просто със знаменателя.\n\nБроят им е \\(1+\\frac{\\varphi(m+2)}2+\\frac{\\varphi(m+4)}2-1\\). Тук φ е функцията на Ойлер, а при m + 4 се изключва числителят m + 2. Сборът \\(\\varphi(90n+3)+\\varphi(90n+5)\\) се дели на 4, следователно останалите прави са четен брой.",
+      "images": []
+    },
+    {
+      "id": "BMO-2008-FINAL-04",
+      "title": "Кога рекурентен израз е точна степен",
+      "type": "patterns",
+      "topic": "Кога рекурентен израз е точна степен",
+      "problemTypes": [
+        "B1",
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека c е положително цяло число. Редицата \\(a_1,a_2,\\ldots\\) е дефинирана чрез \\(a_1=c,\\ a_{n+1}=a_n^2+a_n+c^3\\) за всички положителни цели n. Намерете всички c, за които съществуват цели числа k ≥ 1 и m ≥ 2, такива че \\(a_k^2+c^3\\) е m-та степен на цяло число.",
+      "responseType": "written",
+      "answer": "\\(c=s^2-1\\), където s е цяло число, s ≥ 2.",
+      "solution": "\\(a_{n+1}^2+c^3=(a_n^2+c^3)(a_n^2+2a_n+1+c^3)\\). Общ прост делител на множителите би делил разликата \\(2a_n+1\\) и \\(4c^3+1\\).\n\nПо индукция тези две числа са взаимно прости. При n = 1 използваме \\(2(4c^3+1)=(2c+1)(4c^2-2c+1)+1\\). При прехода общ прост делител на \\(4c^3+1\\) и \\(2a_{n+1}+1\\) би делил \\(4a_{n+1}+2=(2a_n+1)^2+4c^3+1\\), противоречие.\n\nАко произведението е m-та степен, всеки от взаимно простите множители е m-та степен. Връщайки се назад, стигаме до \\(a_1^2+c^3=c^2(c+1)\\). При нечетно m ≥ 3 числата c и c + 1 биха били последователни положителни m-ти степени, което е невъзможно. При m = 2r и r ≥ 2 те биха били последователни r-ти степени. Остава m = 2 и c + 1 е квадрат. Обратно, за \\(c=s^2-1\\) вземаме k = 1 и m = 2.",
+      "images": []
+    },
+    {
+      "id": "BMO-2008-SELECTION-01",
+      "title": "Добър връх на многоъгълник",
+      "type": "extrema",
+      "topic": "Добър връх на многоъгълник",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "В k от върховете на правилен 2008-ъгълник е записано числото −1, а в останалите върхове е записано числото 1. Един връх се нарича “добър“, ако при последователно обхождане от този връх на върховете на многоъгълника (в коя да е от двете посоки) всички частични суми са положителни. Да се намери най-голямото число k, за което при произволно записване на −1 и 1 има “добър“ връх.",
+      "responseType": "written",
+      "answer": "669.",
+      "solution": "За 3t + 1 върха с t минуса правим индукция. При t = 1 средната единица е добра. Изтриваме две единици, между които има само минуси, и един от тези минуси. Добрият връх на останалите е добър и след връщането им, защото във всяка посока добавената тройка започва с единица, после следват −1 и 1. При t + 1 минуса записваме t блока 1, 1, −1 и още −1. Всяка единица е до минус. Сега 2008 = 3·669 + 1.",
+      "images": []
+    },
+    {
+      "id": "BMO-2008-SELECTION-02",
+      "title": "Аритметична производна на квадрат",
+      "type": "extrema",
+      "topic": "Аритметична производна на квадрат",
+      "problemTypes": [
+        "A5",
+        "B1",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Редицата \\(\\{a_n\\}_{n=1}^{\\infty}\\) е зададена чрез следните равенства: \\(a_1=0\\), \\(a_p=1\\) ако p е просто число и \\(a_{mn}=na_m+ma_n\\) за произволни естествени числа m и n. Да се намери най-малкото число n, за което числото \\(\\frac{a_{n^2}}{2008}\\) е точна степен на 2.",
+      "responseType": "written",
+      "answer": "\\(2^{251}\\).",
+      "solution": "От \\(a_{mn}/(mn)=a_m/m+a_n/n\\) следва \\(a_{n^2}=2n^2\\sum\\alpha_i/p_i\\) за простите множители с показатели α. Всеки от тях дели \\(2^{r+3}\\cdot251\\). При един прост множител получаваме n = 2ᵅ, където α е 251 по степен на две. При два множителя 251 участва веднъж и 251α + 2 е степен на две. Показателят на 2 по модул 251 е 50, така че α ≥ 2(2⁵⁰ − 1)/251 > 251.",
+      "images": []
+    },
+    {
+      "id": "BMO-2008-SELECTION-03",
+      "title": "Минимум на сума в ромб",
+      "type": "extrema",
+      "topic": "Минимум на сума в ромб",
+      "problemTypes": [
+        "C6",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е ромб ABCD. Да се намерят всички точки X и Y в равнината, за които сумата AX.AY + BX.BY + CX.CY + DX.DY е най-малка.",
+      "responseType": "written",
+      "answer": "X е на единия от двата диагонала, а Y е симетрична на X спрямо центъра.",
+      "solution": "В комплексни координати с начало центъра имаме c = −a, d = −b. Редуващата се сума на (x − v)(y − v) за върховете v е 2(a² − b²), затова търсената сума е поне 2|a² − b²|. Равенството изисква всички членове със знаците си да са неотрицателни кратни на a² − b². Разликите за срещуположните върхове дават 2a(x + y) и 2b(x + y) на една права. Понеже a/b не е реално, y = −x. Остава x² да лежи между a² и b². При реално a и чисто имагинерно b това са точно двата диагонала.",
+      "images": []
+    },
+    {
+      "id": "BMO-2008-SELECTION-04",
+      "title": "Показател по съставен модул",
+      "type": "arithmetic",
+      "topic": "Показател по съставен модул",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a ≥ 2 и m ≥ 2 са взаимнопрости естествени числа и k е показателят на a по модул m. Да се докаже, че ако нечетното естествено число t е такова, че всеки негов прост делител дели m, но не дели \\(\\frac{a^k-1}{m}\\), то показателят на a по модул mt е равен на kt.",
+      "responseType": "written",
+      "answer": "Показателят е kt.",
+      "solution": "Пишем \\(a^k=1+md\\). За прост делител r на t биномното разложение дава \\(a^{kr}\\equiv1\\) по модул mr. Показателят е кратен на k и дели kr, но не е k, защото r не дели d. Новото частно е d пъти \\(c=(1+a^k+\\cdots+a^{k(r-1)})/r\\). За друг прост делител на t имаме c ≡ 1 по неговия модул. За r записваме \\(a^k\\equiv1+br\\) по модул r², така че числителят е сравним с r + br·r(r − 1)/2 ≡ r по модул r². Значи и r не дели c и продължаваме индуктивно.",
+      "images": []
+    },
+    {
+      "id": "BMO-2008-SELECTION-05",
+      "title": "Делител, степен на две",
+      "type": "arithmetic",
+      "topic": "Делител, степен на две",
+      "problemTypes": [
+        "A5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички естествени числа x > 1 и y > 1, за които числото x + y³ = \\(2^l\\), l ∈ ℕ, дели x⁸ −1.",
+      "responseType": "written",
+      "answer": "x = 5, y = 3.",
+      "solution": "x е нечетно, ℓ ≥ 4. В (x − 1)(x + 1)(x² + 1)(x⁴ + 1) три множителя са кратни точно на 2. Затова \\(x=2^{l-3}t\\pm1\\) и \\(y^3\\pm1=(8-t)2^{l-3}\\) за 1 ≤ t ≤ 7. Нечетният множител y² ∓ y + 1 трябва да дели 8 − t. За y ≥ 4 това е невъзможно. Проверка при 2 и 3 оставя само y = 3, t = 1, ℓ = 5.",
+      "images": []
+    },
+    {
+      "id": "BMO-2008-SELECTION-06",
+      "title": "Шест проекции върху страните",
+      "type": "geometry",
+      "topic": "Шест проекции върху страните",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В остроъгълен △ABC са построени височините A\\(A_1\\), B\\(B_1\\) и C\\(C_1\\). През точките \\(A_1\\), \\(B_1\\) и \\(C_1\\) са спуснати перпендикуляри съответно към страните AB и AC, BA и BC, CA и CB. Да се докаже, че петите на тези шест перпендикуляра лежат на една окръжност.",
+      "responseType": "written",
+      "answer": "Шестте пети лежат на една окръжност.",
+      "solution": "Нека A′, A″ са проекциите от A₁ върху AB, AC и аналогично циклично. От окръжността с диаметър AA₁ получаваме A′A″ = AA₁ sin α = S/R = B′B″ = C′C″. Понеже BA′ = c cos²β и BC″ = a cos²β, A′C″ ∥ AC и C′A′C″A″ е равнобедрен трапец. От CA″·CC′ = b cos²γ·CC₁ sin α = a cos²γ·CC₁ sin β = CB′·CC″ следва, че B′ е на описаната окръжност. Аналогично и B″.",
+      "images": []
+    },
+    {
+      "id": "BMO-2008-SELECTION-07",
+      "title": "Дробни части на кратни на корен",
+      "type": "extrema",
+      "topic": "Дробни части на кратни на корен",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери най-голямото реално число c така, че n{n √14} > c за всяко естествено число n ({x} е дробната част на числото x).",
+      "responseType": "written",
+      "answer": "\\(5/(2\\sqrt{14})\\).",
+      "solution": "За m = [n√14] числото 14n² − m² е поне 5. Стойностите 1, 2, 4 отпадат по модул 7, а 3 по модул 9. Затова n{n√14} = (14n² − m²)/(√14 + m/n) > 5/(2√14). В решението се използват безбройните естествени решения на 14x² − y² = 5, за които y = [x√14] и y/x клони към √14. Така стойностите клонят към границата.",
+      "images": []
+    },
+    {
+      "id": "BMO-2008-SELECTION-08",
+      "title": "Множества, затворени относно разлики и граници",
+      "type": "algebra",
+      "topic": "Множества, затворени относно разлики и граници",
+      "problemTypes": [
+        "B1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички непразни множества A от реални числа със следните свойства: (1) ако a, b ∈ A, то a −b ∈ A; (2) ако \\(a_1\\), \\(a_2\\), … ∈ A и \\(\\lim_{n\\to\\infty}a_n\\) = a, то a ∈ A.",
+      "responseType": "written",
+      "answer": "ℝ и множествата {md | m ∈ ℤ} с d ∈ ℝ.",
+      "solution": "От (1) следват 0 ∈ A, −A = A и затвореност относно събиране. Ако A ≠ ℝ, по (2) има интервал без точки на A с ляв край c ∈ A, c ≥ 0. Изваждаме c и получаваме празнина след 0. Ако тя е неограничена, A = {0}. Иначе десният ѝ край d принадлежи на A по (2). Всички цели кратни на d принадлежат на A, а между последователните няма други по (1). Обратно, тези множества изпълняват и двете условия.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2008-FINAL-01",
+      "paperId": "BMO-2008-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2008-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fd45bb4096c50290cf17b4538330de97048f5ec0c761c005957097311f001de1"
+        },
+        {
+          "label": "Решение на английски, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2008-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9215133c842f40a4325440d87b95dbf77758862191436e97c82769b91b698840"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2008-FINAL-02",
+      "paperId": "BMO-2008-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2008-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fd45bb4096c50290cf17b4538330de97048f5ec0c761c005957097311f001de1"
+        },
+        {
+          "label": "Решение на английски, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2008-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9215133c842f40a4325440d87b95dbf77758862191436e97c82769b91b698840"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2008-FINAL-03",
+      "paperId": "BMO-2008-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2008-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fd45bb4096c50290cf17b4538330de97048f5ec0c761c005957097311f001de1"
+        },
+        {
+          "label": "Решение на английски, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2008-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9215133c842f40a4325440d87b95dbf77758862191436e97c82769b91b698840"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2008-FINAL-04",
+      "paperId": "BMO-2008-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2008-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fd45bb4096c50290cf17b4538330de97048f5ec0c761c005957097311f001de1"
+        },
+        {
+          "label": "Решение на английски, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2008-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9215133c842f40a4325440d87b95dbf77758862191436e97c82769b91b698840"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2008-SELECTION-01",
+      "paperId": "BMO-2008-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2008-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c1f2e7c583b601ff305153e01b39eb9443df8e0789b2e7a989e7f6fc3ed74ba0"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2008-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6ffdd9f03e3a1944ad2b4fc81145ba1942bc3f24d27d0dea39d07fb445c99304"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2008-SELECTION-02",
+      "paperId": "BMO-2008-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2008-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c1f2e7c583b601ff305153e01b39eb9443df8e0789b2e7a989e7f6fc3ed74ba0"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2008-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6ffdd9f03e3a1944ad2b4fc81145ba1942bc3f24d27d0dea39d07fb445c99304"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2008-SELECTION-03",
+      "paperId": "BMO-2008-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2008-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c1f2e7c583b601ff305153e01b39eb9443df8e0789b2e7a989e7f6fc3ed74ba0"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2008-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6ffdd9f03e3a1944ad2b4fc81145ba1942bc3f24d27d0dea39d07fb445c99304"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2008-SELECTION-04",
+      "paperId": "BMO-2008-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2008-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c1f2e7c583b601ff305153e01b39eb9443df8e0789b2e7a989e7f6fc3ed74ba0"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2008-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6ffdd9f03e3a1944ad2b4fc81145ba1942bc3f24d27d0dea39d07fb445c99304"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2008-SELECTION-05",
+      "paperId": "BMO-2008-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2008-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c1f2e7c583b601ff305153e01b39eb9443df8e0789b2e7a989e7f6fc3ed74ba0"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2008-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6ffdd9f03e3a1944ad2b4fc81145ba1942bc3f24d27d0dea39d07fb445c99304"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2008-SELECTION-06",
+      "paperId": "BMO-2008-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2008-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c1f2e7c583b601ff305153e01b39eb9443df8e0789b2e7a989e7f6fc3ed74ba0"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2008-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6ffdd9f03e3a1944ad2b4fc81145ba1942bc3f24d27d0dea39d07fb445c99304"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2008-SELECTION-07",
+      "paperId": "BMO-2008-SELECTION",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2008-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c1f2e7c583b601ff305153e01b39eb9443df8e0789b2e7a989e7f6fc3ed74ba0"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2008-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6ffdd9f03e3a1944ad2b4fc81145ba1942bc3f24d27d0dea39d07fb445c99304"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2008-SELECTION-08",
+      "paperId": "BMO-2008-SELECTION",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2008-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c1f2e7c583b601ff305153e01b39eb9443df8e0789b2e7a989e7f6fc3ed74ba0"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2008-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6ffdd9f03e3a1944ad2b4fc81145ba1942bc3f24d27d0dea39d07fb445c99304"
+        }
+      ]
+    }
+  ]
+}

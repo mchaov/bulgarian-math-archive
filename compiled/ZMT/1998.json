@@ -1,0 +1,661 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "ZMT",
+  "year": 1998,
+  "problems": [
+    {
+      "id": "ZMT-1998-MAIN-8-01",
+      "title": "Три равни отношения и максимум",
+      "topic": "Три равни отношения и максимум",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека три числа a, b и c са избрани така, че \\(\\frac ab=\\frac bc=\\frac ca\\).\n\nа) Докажете, че a = b = c.\n\nб) Намерете сбора x + y, ако \\(\\frac{x}{3y}=\\frac y{2x-5y}=\\frac{6x-15y}x\\) и изразът −4x² + 36y − 8 има най-голямата си стойност.",
+      "answer": "а) a = b = c. б) x + y = 2.",
+      "solution": "а) Очевидно a ≠ 0, b ≠ 0, c ≠ 0. От първото равенство имаме b² = ac, откъдето, като умножим двете страни по b, получаваме b³ = abc. Аналогично a³ = abc и c³ = abc. Следователно a³ = b³ = c³ и a = b = c.\n\nб) Като умножим числителя и знаменателя на втората дроб по 3 и използваме резултата от а), получаваме x = 3y. Тогава −4x² + 36y − 8 = −9(4y² − 4y + 1) + 1 = −9(2y − 1)² + 1 и най-голямата му стойност е 1 при 2y − 1 = 0. Следователно y = ½ и x = 3/2, т.е. x + y = 2.",
+      "images": []
+    },
+    {
+      "id": "ZMT-1998-MAIN-8-02",
+      "title": "Квадрат през петите на две височини",
+      "topic": "Квадрат през петите на две височини",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В остроъгълния △ABC с ∠BAC = 45° отсечките BE (E ∈ AC) и CF (F ∈ AB) са височини. Нека H, M и K са съответно ортоцентърът на ABC и средите на BC и AH.\n\nа) Докажете, че четириъгълникът MEKF е квадрат.\n\nб) Докажете, че диагоналите на четириъгълника MEKF се пресичат в средата на OH, където O е центърът на описаната около ABC окръжност.\n\nв) Намерете дължината на EF, когато радиусът на описаната около △ABC окръжност е 1.",
+      "answer": "а) MEKF е квадрат. б) S е средата на OH. в) EF = 1.",
+      "solution": "а) Отсечките EM и FM са медиани към хипотенузите на △BCE и △BCF и следователно EM = FM = ½BC. Аналогично за △AHE и △AHF получаваме EK = FK = ½AH. Тъй като ∠BAC = 45°, намираме, че △AEB и △CEH са равнобедрени. Следователно AE = BE и EC = EH, т.е. △AHE ≅ △BCE. Затова EK = EM. Следователно MEKF е ромб.\n\nОсвен това ∠MEK = ∠MEB + ∠HEK = ∠CBE + ∠HEK = ∠EAH + ∠HEK = ∠EAH + ∠AHE = 90°, т.е. четириъгълникът е квадрат.\n\nб) От а) следва, че пресечната точка S на диагоналите на четириъгълника MEKF е средата на двата диагонала. Тъй като △AEB е равнобедрен, E лежи на симетралата на отсечката AB и следователно EO ⊥ AB, т.е. EO ∥ FH. Аналогично FO ∥ EH. Така четириъгълникът EOFH е успоредник. От горното заключаваме, че S е средата на OH.\n\nв) От а) следва, че в остроъгълния △ABC с ортоцентър H и ∠BAC = 45° е изпълнено AH = BC. △AFE е от същия вид и следователно EF = AO = 1. (От б) следва, че O е ортоцентърът на този триъгълник.)",
+      "solutionSteps": [
+        {
+          "step": 2,
+          "images": [
+            "ZMT-1998-MAIN-8-02-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "ZMT-1998-MAIN-8-02-solution1.png",
+          "role": "solution",
+          "alt": "Квадратът MEKF и пресечната точка S.",
+          "width": 555,
+          "height": 459
+        }
+      ]
+    },
+    {
+      "id": "ZMT-1998-MAIN-8-03",
+      "title": "Покриване на 1998 точки с кръгове",
+      "topic": "Покриване на 1998 точки с кръгове",
+      "type": "extrema",
+      "problemTypes": [
+        "C6",
+        "B5",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Дадени са 1998 точки в равнината, такива че измежду всеки 17 от тях могат да се изберат 11, които лежат в кръг с диаметър 1. Намерете най-малкия брой кръгове с диаметър 2, достатъчни за покриването на всичките 1998 точки.\n\n(Казваме, че един кръг покрива определен брой точки, ако всички точки лежат във вътрешността му или върху неговата окръжност.)",
+      "answer": "7 кръга.",
+      "solution": "Да разгледаме правилен шестоъгълник със страна 3. Избираме 1998 точки по следния начин: шестте върха на шестоъгълника и 1992 точки в кръг с диаметър 1 с център в центъра на шестоъгълника. Ясно е, че горните 1998 точки удовлетворяват условието на задачата. Освен това всеки кръг с радиус 1 покрива най-много един от върховете на шестоъгълника. Следователно търсеният брой е не по-малък от 7 (в нашия случай 6 кръга за всеки от върховете и един кръг за останалите точки).\n\nСега ще докажем, че търсеният брой е не по-голям от 7. Избираме произволно 8 точки и добавяме други 9, общо 17. Ясно е, че съществува кръг с диаметър 1, покриващ поне 11 от тези 17 точки. Най-много 6 точки лежат извън кръга и следователно поне 2 от първоначално избраните 8 точки лежат в кръга. Разстоянието между тези две точки е не по-голямо от 1. Доказахме, че сред всеки 8 точки винаги съществуват 2 такива, че разстоянието между тях е не по-голямо от 1.\n\nСега избираме кръг с радиус 1 с център в една от точките. Ако останалите точки лежат в кръга, търсеният брой е 1 и следователно не по-голям от 7. Ако това не е така, избираме друга точка извън първия кръг. Ако всички точки лежат в двата кръга, търсеният брой е 2 и следователно не по-голям от 7. Продължавайки по този начин, или получаваме не повече от 7 кръга, покриващи всички точки, или имаме 7 кръга и точка, лежаща извън всички кръгове. Разглеждаме тази точка и центровете на избраните кръгове. Сред тези 8 точки има 2 точки, разстоянието между които е не по-голямо от 1. Но това е невъзможно поради начина, по който избрахме точките си.\n\nДвете части на доказателството заедно показват, че търсеният брой е 7.",
+      "images": []
+    },
+    {
+      "id": "ZMT-1998-MAIN-9-01",
+      "title": "Квадратни функции с цели коефициенти и три аргумента",
+      "topic": "Квадратни функции с цели коефициенти и три аргумента",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят всички квадратни функции f(x) = x² − ax + b с цели коефициенти, за които съществуват различни цели числа m, n, p в интервала [1, 9], за които |f(m)| = |f(n)| = |f(p)| = 7.",
+      "answer": "f(x) = x² − 11x + 17, f(x) = x² − 13x + 29, f(x) = x² − 7x − 1 и f(x) = x² − 9x + 7.",
+      "solution": "Нека f(x) е функция, удовлетворяваща условията на задачата. Такава функция не може да приема една и съща стойност за три различни аргумента (иначе бихме имали квадратно уравнение с три различни корена). Следователно две от числата f(m), f(n) и f(p) са равни на 7 (или −7), а третото е равно на −7 (или 7).\n\nСлучай 1. f(m) = f(n) = 7, f(p) = −7. Без ограничение на общността можем да предположим, че m > n. Тъй като m, n са корени на x² − ax + b − 7 = 0, получаваме, че a = m + n, b = mn + 7. Като извадим двете равенства\nm² − am + b = 7\np² − ap + b = −7,\nнамираме\n14 = m² − p² − a(m − p) = (m − p)(m + p − a) = (m − p)(p − n).\n\nТака числата m − p и p − n са или и двете положителни, или и двете отрицателни и тъй като m > n, те са положителни. Освен това са цели и следователно са равни на 1 и 14 или на 2 и 7. Но от m, n, p ∈ [1, 9] следва, че нито m − p, нито p − n е 14. Има два случая за разглеждане: m − p = 2, p − n = 7 и m − p = 7, p − n = 2, т.е. или m = p + 2, n = p − 7, или m = p + 7, n = p − 2. Очевидно и в двата случая поне едно от m, n, p е извън интервала [1, 9].\n\nСлучай 2. f(m) = f(n) = −7, f(p) = 7. Както в случай 1 получаваме a = m + n, b = mn − 7 и (m − p)(p − n) = −14. С подобни разсъждения получаваме, че или m − p = 2, p − n = −7, или m − p = −2, p − n = 7. (Без ограничение на общността предполагаме, че |m − p| < |p − n|.) Следователно двете възможности са m = p + 2, n = p + 7 и m = p − 2, n = p − 7. Прости пресмятания показват, че всички тройки (m, n, p), удовлетворяващи условията, са (3, 8, 1), (4, 9, 2), (6, 1, 8) и (7, 2, 9). Така функциите са f(x) = x² − 11x + 17, f(x) = x² − 13x + 29, f(x) = x² − 7x − 1 и f(x) = x² − 9x + 7.",
+      "images": []
+    },
+    {
+      "id": "ZMT-1998-MAIN-9-02",
+      "title": "Обща хорда на две описани окръжности",
+      "topic": "Обща хорда на две описани окръжности",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C3",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Три точки A₁, B₁ и C₁ лежат на страните BC, CA и AB на △ABC така, че AB₁ = C₁B₁ и BA₁ = C₁A₁. Нека D е симетричната на C₁ точка спрямо A₁B₁ (D ≠ C). Да се докаже, че правата CD е перпендикулярна на правата през центровете на описаните окръжности на △ABC и △A₁B₁C.",
+      "answer": "CD е перпендикулярна на правата през центровете на двете описани окръжности.",
+      "solution": "Достатъчно е да докажем, че D е втората пресечна точка на двете описани окръжности. Знаем, че\n∠A₁DB₁ = ∠A₁C₁B₁ = 180° − ∠BC₁A₁ − ∠AC₁B₁\n= 180° − ∠C₁BA₁ − ∠C₁AB₁ = ∠A₁CB₁.\n\nОт друга страна, A₁D = A₁C₁ = A₁B и B₁D = B₁C₁ = B₁A, което показва, че A₁ и B₁ са центровете на описаните окръжности на △BC₁D и △AC₁D. Следователно ∠ADB = ∠ADC₁ + ∠BDC₁ = ½∠AB₁C₁ + ½∠BA₁C₁ = 90° − ∠C₁AB₁ + 90° − ∠C₁BA₁ = ∠ACB. Тъй като C и D лежат в една и съща полуравнина както спрямо A₁B₁, така и спрямо AB, от ∠A₁DB₁ = ∠A₁CB₁ и ∠ADB = ∠ACB следва, че D е втората пресечна точка на описаните окръжности на △A₁B₁C и △ABC. С това доказателството завършва.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "ZMT-1998-MAIN-9-02-solution.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "ZMT-1998-MAIN-9-02-solution.png",
+          "alt": "Точките A₁, B₁, C₁ върху страните на △ABC и симетричната на C₁ точка D спрямо A₁B₁.",
+          "width": 845,
+          "height": 713,
+          "role": "solution"
+        }
+      ]
+    },
+    {
+      "id": "ZMT-1998-MAIN-9-03",
+      "title": "Най-малката сума в стълб на таблица с девет реда",
+      "topic": "Най-малката сума в стълб на таблица с девет реда",
+      "type": "logic",
+      "problemTypes": [
+        "B2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Всички естествени числа от 1 до 1998 включително са записани по 9 пъти (така че има 9 единици, 9 двойки и т.н.) в клетките на правоъгълна таблица с 9 реда и 1998 стълба така, че разликата между всеки два елемента, лежащи в един и същи стълб, е не по-голяма от 3. Да се намери най-голямата възможна стойност на най-малката сума измежду всичките 1998 суми на елементите, лежащи в един и същи стълб.",
+      "answer": "24.",
+      "solution": "Да разгледаме разполагането на единиците в стълбовете. Ако всички са в един стълб, минималната сума на елементите, лежащи в един стълб, е 9. Нека всички единици лежат в точно 2 стълба. Следователно има поне 5 единици в един стълб и така минималната сума е не по-голяма от 5 · 1 + 4 · 4 = 21.\n\nАко всички единици са разположени в точно 3 стълба, сумата на всички числа в тези три стълба е най-много 9 · 1 + 9 · 4 + 9 · 3 = 72. Следователно минималната сума е най-много 72 : 3 = 24. Ако всички единици са разположени в точно 4 стълба, сумата на всички числа в тези стълбове е най-много 9 · 1 + 9 · 4 + 9 · 3 + 9 · 2 = 90 и следователно минималната сума е най-много 90 : 4, т.е. 22. Не е възможно да има единици в повече от 4 стълба, защото в този случай общият брой на двойките, тройките и четворките не е достатъчен за запълване на оставащите клетки. Следователно търсената сума е най-много 24.\n\nСледният пример показва, че тази сума може да бъде 24, следователно отговорът е 24:",
+      "solutionSteps": [
+        {
+          "step": 3,
+          "images": [
+            "ZMT-1998-MAIN-9-03-solution.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "ZMT-1998-MAIN-9-03-solution.png",
+          "alt": "Примерна таблица с най-малка сума 24, в която първите три стълба съдържат по три единици, тройки и четворки.",
+          "width": 801,
+          "height": 541,
+          "role": "solution"
+        }
+      ]
+    },
+    {
+      "id": "ZMT-1998-MAIN-10-01",
+      "title": "Синуси на аргументи с корените на кубично уравнение",
+      "topic": "Синуси на аргументи с корените на кубично уравнение",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E2",
+        "E4",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят всички стойности на реалния параметър a, за които уравнението x³ − 3x² + (a² + 2)x − a² = 0 има три различни корена x₁, x₂ и x₃, такива че \\(\\sin\\left(\\frac{2\\pi}{3}x_1\\right)\\), \\(\\sin\\left(\\frac{2\\pi}{3}x_2\\right)\\) и \\(\\sin\\left(\\frac{2\\pi}{3}x_3\\right)\\) образуват (в някакъв ред) аритметична прогресия.",
+      "answer": "a = 0.",
+      "solution": "Тъй като x³ − 3x² + (a² + 2)x − a² = (x − 1)(x² − 2x + a²), за да има три различни реални корена, е необходимо D = 1 − a² > 0. Следователно a² < 1 и така \\(1\\ge\\sqrt{1-a^2}>0\\). Корените на нашето уравнение са \\(x_1=1,x_2=1+\\sqrt{1-a^2},x_3=1-\\sqrt{1-a^2}\\). Оттук следва, че x₂ + x₃ = 2 и 2 ≥ x₂ > 1 и 1 > x₃ ≥ 0.\n\nИма два случая за разглеждане:\n\n1. Вторият член на прогресията е \\(\\sin\\left(\\frac{2\\pi}{3}x_1\\right)\\). Тогава\n\\[\\sin\\left(\\frac{2\\pi}{3}x_2\\right)+\\sin\\left(\\frac{2\\pi}{3}x_3\\right)=2\\sin\\left(\\frac{2\\pi}3\\right)\\]\n\\[2\\sin\\left(\\frac{2\\pi}{3}\\left(\\frac{x_2+x_3}2\\right)\\right)\\cos\\left(\\frac{2\\pi}{3}\\left(\\frac{x_2-x_3}2\\right)\\right)=2\\sin\\left(\\frac{2\\pi}3\\right)\\]\n\\[\\cos\\left(\\frac\\pi3(x_2-x_3)\\right)=1.\\]\nНо \\(\\frac\\pi3|x_2-x_3|=\\frac{2\\pi}3\\sqrt{1-a^2}\\le\\frac{2\\pi}3\\), откъдето \\(\\frac\\pi3(x_2-x_3)\\in[-\\frac{2\\pi}3,\\frac{2\\pi}3]\\). Следователно \\(\\cos\\left(\\frac\\pi3(x_2-x_3)\\right)=1\\) при x₂ = x₃, което е невъзможно, тъй като корените са различни.\n\n2. Първият или третият член на прогресията е \\(\\sin\\left(\\frac{2\\pi}{3}x_1\\right)\\). Тогава\n\\[\\sin\\left(\\frac{2\\pi}3\\right)+\\sin\\left(\\frac{2\\pi}{3}x_i\\right)=2\\sin\\left(\\frac{2\\pi}3(2-x_i)\\right)\\]\nза i = 2 или 3. Следователно\n\\[\\sin\\frac{2\\pi}3+\\sin\\left(\\frac{2\\pi}{3}x_i\\right)=2\\sin\\frac{4\\pi}3\\cos\\left(\\frac{2\\pi}{3}x_i\\right)-2\\cos\\frac{4\\pi}3\\sin\\left(\\frac{2\\pi}{3}x_i\\right).\\]\n\nСлед прости пресмятания получаваме \\(\\cos\\left(\\frac{2\\pi}{3}x_i\\right)=-\\frac12\\). От ограниченията за x₂ и x₃ получаваме \\(x_i=1\\) или \\(x_i=2\\). В първия случай a² = 1, което е невъзможно, а във втория случай x₂ = 2, x₃ = 0 и a² = 0.\n\nТака a има единствена стойност и тя е a = 0.",
+      "images": []
+    },
+    {
+      "id": "ZMT-1998-MAIN-10-02",
+      "title": "Постоянна точка на ъглополовящите в окръжност",
+      "topic": "Постоянна точка на ъглополовящите в окръжност",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Точка C лежи върху окръжност. Две точки A и B са избрани в посока, обратна на часовниковата стрелка, от C така, че ако ∠CAB = α и ∠CBA = β, е изпълнено следното равенство:\n\\[2\\cos\\left(\\frac\\alpha2+\\beta\\right)=\\sin\\left(\\frac\\alpha2-\\beta\\right).\\]\nДа се докаже, че ъглополовящите на ∠CAB минават през постоянна точка.",
+      "answer": "Ъглополовящите минават през F, средата на OE.",
+      "solution": "Лесно се вижда, че α = 90°, β = 45° и \\(\\tan\\frac\\alpha2=\\frac12\\), β = 90° удовлетворяват условието за α и β. Следователно търсената точка е средата на OE – F (черт. 1).\n\nОт условията на задачата получаваме\n\\[2\\cos\\frac\\alpha2\\cos\\beta-2\\sin\\frac\\alpha2\\sin\\beta=\\sin\\frac\\alpha2\\cos\\beta-\\cos\\frac\\alpha2\\sin\\beta\\]\nи след деление на \\(\\cos\\frac\\alpha2\\cos\\beta\\) (\\(\\cos\\frac\\alpha2\\ne 0\\) (защо?), а ако cos β = 0, т.е. β = 90°, имаме един от двата вече разгледани случая) получаваме\n\\[\\tan\\frac\\alpha2(1+2\\tan\\beta)=2+\\tan\\beta.\\]\nОттук в частност следва, че ако α е фиксиран, β е еднозначно определен.\n\nДа предположим, че \\(\\tan\\frac\\alpha2>2\\). Тогава α/2 > 45° и следователно α > 90°. Ако tan β < 0, получаваме β > 90°, което е невъзможно, тъй като α + β < 180°. Ако tan β > 0, получаваме 2 + tan β > (1 + 2 tan β)2, т.е. tan β < 0, което е противоречие.\n\nСледователно \\(\\tan\\frac\\alpha2\\le2\\) и B лежи на дъгата CED, където ∠GCF = ∠FCD и tan ∠GCF = 2 (черт. 1).\n\nДа фиксираме точката B така, че α < 90°. Нека T е средата на дъгата CB и A₁ е пресечната точка на TF и окръжността. Ще покажем, че A₁ ≡ A. Получаваме ∠OA₁F = α/2 − (90° − β) = β + α/2 − 90° и ∠A₁FO = 45° − α/2 + β − 45° = β − α/2. От синусовата теорема за △A₁FO следва, че \\(\\frac{\\sin(\\beta-\\frac\\alpha2)}{\\sin(\\beta+\\frac\\alpha2-90^\\circ)}=2\\), което е еквивалентно на \\(2\\cos\\left(\\frac\\alpha2+\\beta\\right)=\\sin\\left(\\frac\\alpha2-\\beta\\right)\\). Следователно A₁ ≡ A.\n\nСлучаят α > 90° може да се разгледа по аналогия. Условието B да лежи на дъгата CED показва, че A₁ лежи между C и B (черт. 3).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "ZMT-1998-MAIN-10-02-solution.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "ZMT-1998-MAIN-10-02-solution.png",
+          "alt": "Чертежи 1, 2 и 3. Построяване на постоянната точка F и разположение на A₁ и T в двата случая.",
+          "width": 1251,
+          "height": 486,
+          "role": "solution"
+        }
+      ]
+    },
+    {
+      "id": "ZMT-1998-MAIN-10-03",
+      "title": "Редици с ограничени суми на последователни двойки",
+      "topic": "Редици с ограничени суми на последователни двойки",
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "B1",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека n е естествено число. Да се намери броят на редиците \\(a_1a_2\\ldots a_{2n}\\), където \\(a_i=+1\\) или \\(a_i=-1\\) за i = 1, 2, …, 2n, такива че \\[\\left|\\sum_{i=2k-1}^{2l}a_i\\right|\\le 2\\] за всички k и l, за които 1 ≤ k ≤ l ≤ n.",
+      "answer": "\\(2\\cdot3^n-2^n\\) редици.",
+      "solution": "Ясно е, че редица, за която \\(a_{2k-1}+a_{2k}=0\\) при 1 ≤ k ≤ n, удовлетворява условието на задачата, защото всяка сума от вида \\(\\sum_{i=2k-1}^{2l}a_i\\) е равна на нула. Има \\(2^n\\) такива редици.\n\nДа определим броя на редиците, за които съществува k, за което \\(a_{2k-1}+a_{2k}\\ne0\\). Нека \\(k_1,k_2,\\ldots,k_s\\) са всички k с горното свойство. Лесно се вижда, че ако \\(a_{2k_i-1}+a_{2k_i}=2\\) (−2), то \\(a_{2k_{i+1}-1}+a_{2k_{i+1}}=-2\\) (2). Следователно всички суми \\(a_{2k_i-1}+a_{2k_i}\\) (а значи и \\(a_{2k_i-1}a_{2k_i}\\)) се определят еднозначно от \\(a_{2k_1-1}+a_{2k_1}\\) (има две възможности за \\(a_{2k_1-1}a_{2k_1}\\)). За всяка от останалите n − s двойки (за които \\(a_{2t-1}+a_{2t}=0\\)) има две възможности. Следователно има\n\\[2^n+2\\cdot2^{n-1}\\binom n1+2\\cdot2^{n-2}\\binom n2+\\ldots+2\\cdot2^{n-k}\\binom nk+\\ldots+2\\cdot2\\binom n{n-1}+2\\cdot\\binom nn\\]\nредици с исканото свойство. Като прибавим и извадим \\(2^n\\) в горния израз, получаваме:\n\\[2\\left(2^n\\binom n0+2^{n-1}\\binom n1+2^{n-2}\\binom n2+\\ldots+2\\binom n{n-1}+\\binom nn\\right)-2^n=2\\cdot3^n-2^n.\\]\n\nТака има \\(2\\cdot3^n-2^n\\) редици.",
+      "images": []
+    },
+    {
+      "id": "ZMT-1998-MAIN-11-01",
+      "title": "Сума и разлика на четири квадратни корена",
+      "topic": "Сума и разлика на четири квадратни корена",
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да разгледаме функцията \\(f(x)=\\sqrt x+\\sqrt{x-4}-\\sqrt{x-1}-\\sqrt{x-3}\\), x ≥ 4.\n\nа) Да се намери \\(\\lim_{x\\to\\infty}f(x)\\).\n\nб) Да се докаже, че f(x) е растяща функция.\n\nв) Да се намери броят на реалните корени на уравнението \\(f(x)=a\\sqrt{\\frac{x-3}x}\\), където a е реален параметър.",
+      "answer": "а) 0. б) f(x) е растяща за x ≥ 4. в) Един корен при 2(1 − √3) ≤ a < 0, в останалите случаи няма корени.",
+      "solution": "а) Като групираме първия и третия корен и втория и четвъртия корен и рационализираме, получаваме, че при x > 4, \\(f(x)=\\frac1{\\sqrt x+\\sqrt{x-1}}-\\frac1{\\sqrt{x-4}+\\sqrt{x-3}}\\). Следователно \\(\\lim_{x\\to\\infty}f(x)=0\\).\n\nб) При x > 4,\n\n\\(f'(x)=\\frac1{2\\sqrt{x}}-\\frac1{2\\sqrt{x-1}}-\\frac1{2\\sqrt{x-3}}+\\frac1{2\\sqrt{x-4}}\\)\n\n\\(=\\frac1{2\\sqrt{x-3}\\sqrt{x-4}(\\sqrt{x-3}+\\sqrt{x-4})}-\\frac1{2\\sqrt{x}\\sqrt{x-1}(\\sqrt{x}+\\sqrt{x-1})}>0\\).\n\nСледователно f(x) е растяща функция, ако x ≥ 4.\n\nв) От а) и б) следва, че f(x) < 0 при x ≥ 4, т.е. уравнението може да има решение само ако a < 0. Нека a < 0. Функцията \\(g(x)=a\\sqrt{\\frac{x-3}x}=a\\sqrt{1-\\frac3x}\\) е намаляваща и непрекъсната и \\(\\lim_{x\\to\\infty}g(x)=a<0\\). Тъй като f(x) е растяща и непрекъсната функция и \\(\\lim_{x\\to\\infty}f(x)=0\\), съгласно теоремата на Болцано–Вайерщрас уравнението f(x) = g(x) има решение (и то единствено) точно когато f(4) ≤ g(4), т.е. ако 2(1 − √3) ≤ a < 0.",
+      "images": []
+    },
+    {
+      "id": "ZMT-1998-MAIN-11-02",
+      "title": "Три колинеарни среди във вписан четириъгълник",
+      "topic": "Три колинеарни среди във вписан четириъгълник",
+      "type": "geometry",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Изпъкналият четириъгълник ABCD е вписан в окръжност с център O. Нека E е пресечната точка на AC и BD. Да се докаже, че ако средите на AD, BC и OE лежат на една права, то AB = CD или ∠AEB = 90°.",
+      "answer": "AB = CD или ∠AEB = 90°.",
+      "solution": "Достатъчно е да докажем, че ако ∠AEB ≠ 90°, то AB = CD. Нека ∠AEB ≠ 90°. Ако O ≡ E, то ABCD е правоъгълник и следователно AB = CD. Да предположим, че O ≢ E. Нека M, N, P, Q са средите съответно на AD, BC, AC, BD и R е пресечната точка на правите през P и Q, перпендикулярни съответно на BD и AC.\n\nЯсно е, че MPNQ и OPRQ са успоредници. Следователно средите на MN и OR съвпадат със средата на PQ и тъй като средата на OE лежи на MN, получаваме, че RE ∥ MN. От друга страна R е ортоцентърът на △PQE и следователно RE ⊥ PQ. Ето защо MN ⊥ PQ, т.е. успоредникът MPNQ е ромб. Сега лесно се вижда, че AB = 2PN = 2NQ = CD, което решава задачата.\n\nЗабележка. Горното решение показва, че ако O е пресечната точка на симетралите на AC и BD, то твърдението на задачата и обратното му са верни и за четириъгълник, който не е вписан в окръжност. Това може да се докаже с помощта на комплексни числа или тригонометрия.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "ZMT-1998-MAIN-11-02-solution.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "ZMT-1998-MAIN-11-02-solution.png",
+          "role": "solution",
+          "alt": "Четириъгълникът ABCD с диагоналите, средите M, N, P, Q и успоредниците MPNQ и OPRQ.",
+          "width": 580,
+          "height": 948
+        }
+      ]
+    },
+    {
+      "id": "ZMT-1998-MAIN-11-03",
+      "title": "Членове с четни цифри, равни на дванадесет пъти индекса си",
+      "topic": "Членове с четни цифри, равни на дванадесет пъти индекса си",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A2",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека \\(\\{a_m\\}_{m=1}^{\\infty}\\) е редица от цели числа, чиито десетични записи се състоят от четни цифри (a₁ = 2, a₂ = 4, a₃ = 6, …). Да се намерят всички цели числа m, за които \\(a_m=12m\\).",
+      "answer": "m = 237 и m = 224.",
+      "solution": "Нека m е цяло число, за което m = b₀ + b₁ · 5 + ⋯ + bₙ · 5ⁿ. Да означим f(m) = 2b₀ + 2b₁ · 10 + ⋯ + 2bₙ · 10ⁿ. Ясно е, че {f(m) | m ∈ ℕ} е множеството от целите числа, които имат само четни цифри в десетичния си запис. Тъй като f(m₁) < f(m₂) ⇔ m₁ < m₂, следва, че \\(a_m=f(m)\\) за всяко m. Следователно е достатъчно да намерим всички m, за които\n\n12(b₀ + b₁ · 5 + ⋯ + bₙ · 5ⁿ) = 2b₀ + 2b₁ · 10 + ⋯ + 2bₙ · 10ⁿ,\n\nт.е.,\n\n(1) 6(b₀ + b₁ · 5 + ⋯ + bₙ · 5ⁿ) = b₀ + b₁ · 10 + ⋯ + bₙ · 10ⁿ.\n\nТъй като b₀ + b₁ · 5 + ⋯ + bₙ · 5ⁿ ≤ 5ⁿ⁺¹ − 1 и b₀ + b₁ · 10 + ⋯ + bₙ · 10ⁿ ≥ 10ⁿ, от (1) следва, че 6(5ⁿ⁺¹ − 1) ≥ 10ⁿ, т.е. 6 · 5ⁿ⁺¹ > 10ⁿ. Така 2ⁿ < 30 и следователно n ≤ 4. Ако n = 4, от (1) получаваме, че b₀ + 4b₁ + 10b₂ = 50b₃ + 1250b₄ ≥ 1250, което е невъзможно. По същия начин лесно се показва, че n ≥ 3, т.е. n = 3. В този случай b₀ + 4b₁ + 10b₂ = 50b₃. Очевидно b₃ = 1 и b₀ = b₁, защото b₀ − b₁ се дели на 5. В резултат получаваме уравнението b₀ + 2b₂ = 10 и неговите решения са b₀ = 2, b₂ = 4 и b₀ = 4, b₂ = 3. Следователно всички цели числа m с исканото свойство са m = 2 + 2 · 5 + 4 · 5² + 5³ = 237 и m = 4 + 4 · 5 + 3 · 5² + 5³ = 224.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "ZMT-1998-MAIN-8-01",
+      "paperId": "ZMT-1998-MAIN-8",
+      "position": "8.1",
+      "number": "8.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d6381194b4d0b9abd0529d8115a73227839fa5df384d94e05742e8a8e2c6267"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "dfdba05fb38df4fd6bdd83956539badbe91d6d0652083ec176b3b8825808098c"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-1998-MAIN-8-02",
+      "paperId": "ZMT-1998-MAIN-8",
+      "position": "8.2",
+      "number": "8.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d6381194b4d0b9abd0529d8115a73227839fa5df384d94e05742e8a8e2c6267"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "dfdba05fb38df4fd6bdd83956539badbe91d6d0652083ec176b3b8825808098c"
+        },
+        {
+          "label": "Продължение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-8-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "dfdba05fb38df4fd6bdd83956539badbe91d6d0652083ec176b3b8825808098c"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-1998-MAIN-8-03",
+      "paperId": "ZMT-1998-MAIN-8",
+      "position": "8.3",
+      "number": "8.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d6381194b4d0b9abd0529d8115a73227839fa5df384d94e05742e8a8e2c6267"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-8-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "dfdba05fb38df4fd6bdd83956539badbe91d6d0652083ec176b3b8825808098c"
+        },
+        {
+          "label": "Продължение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-8-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "dfdba05fb38df4fd6bdd83956539badbe91d6d0652083ec176b3b8825808098c"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-1998-MAIN-9-01",
+      "paperId": "ZMT-1998-MAIN-9",
+      "position": "9.1",
+      "number": "9.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a7795d146fb94364f62546be8c3f68fc8b1cb1a9a9852aadf4627e198c093c9b"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d8d1adc3a03b56b27a28d20407123e001f50dc3a58ff00c2203ffc3ee4299fba"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-1998-MAIN-9-02",
+      "paperId": "ZMT-1998-MAIN-9",
+      "position": "9.2",
+      "number": "9.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a7795d146fb94364f62546be8c3f68fc8b1cb1a9a9852aadf4627e198c093c9b"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-9-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d8d1adc3a03b56b27a28d20407123e001f50dc3a58ff00c2203ffc3ee4299fba"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-1998-MAIN-9-03",
+      "paperId": "ZMT-1998-MAIN-9",
+      "position": "9.3",
+      "number": "9.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a7795d146fb94364f62546be8c3f68fc8b1cb1a9a9852aadf4627e198c093c9b"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-9-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d8d1adc3a03b56b27a28d20407123e001f50dc3a58ff00c2203ffc3ee4299fba"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-9-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d8d1adc3a03b56b27a28d20407123e001f50dc3a58ff00c2203ffc3ee4299fba"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-1998-MAIN-10-01",
+      "paperId": "ZMT-1998-MAIN-10",
+      "position": "10.1",
+      "number": "10.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "57d61ecee7d5764147e0f837ffa9406ed3baeebaba43283131df60043630797c"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b9aaabb82dac656dd52c3928a25e93d954c6efc7469e9e59d741400cde5d6811"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-1998-MAIN-10-02",
+      "paperId": "ZMT-1998-MAIN-10",
+      "position": "10.2",
+      "number": "10.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "57d61ecee7d5764147e0f837ffa9406ed3baeebaba43283131df60043630797c"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-10-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b9aaabb82dac656dd52c3928a25e93d954c6efc7469e9e59d741400cde5d6811"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-10-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b9aaabb82dac656dd52c3928a25e93d954c6efc7469e9e59d741400cde5d6811"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-1998-MAIN-10-03",
+      "paperId": "ZMT-1998-MAIN-10",
+      "position": "10.3",
+      "number": "10.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "57d61ecee7d5764147e0f837ffa9406ed3baeebaba43283131df60043630797c"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-10-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b9aaabb82dac656dd52c3928a25e93d954c6efc7469e9e59d741400cde5d6811"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-1998-MAIN-11-01",
+      "paperId": "ZMT-1998-MAIN-11",
+      "position": "11.1",
+      "number": "11.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "002ff2afa71667091de6d5d724cd22b4d5d93cd3a0d9477439af0af2202d2f33"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "db78fcf08e15e96d89d4c1bdb500af4d23f15f80f8146d5c47ad916d582f0522"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-1998-MAIN-11-02",
+      "paperId": "ZMT-1998-MAIN-11",
+      "position": "11.2",
+      "number": "11.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "002ff2afa71667091de6d5d724cd22b4d5d93cd3a0d9477439af0af2202d2f33"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "db78fcf08e15e96d89d4c1bdb500af4d23f15f80f8146d5c47ad916d582f0522"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "db78fcf08e15e96d89d4c1bdb500af4d23f15f80f8146d5c47ad916d582f0522"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-1998-MAIN-11-03",
+      "paperId": "ZMT-1998-MAIN-11",
+      "position": "11.3",
+      "number": "11.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "002ff2afa71667091de6d5d724cd22b4d5d93cd3a0d9477439af0af2202d2f33"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "db78fcf08e15e96d89d4c1bdb500af4d23f15f80f8146d5c47ad916d582f0522"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-1998-11-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "db78fcf08e15e96d89d4c1bdb500af4d23f15f80f8146d5c47ad916d582f0522"
+        }
+      ]
+    }
+  ]
+}

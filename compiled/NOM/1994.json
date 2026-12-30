@@ -1,0 +1,617 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "NOM",
+  "year": 1994,
+  "problems": [
+    {
+      "id": "NOM-1994-MUN-3-01",
+      "title": "Четири знака плюс за сбор 100",
+      "topic": "Четири знака плюс за сбор 100",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Поставете четири знака \"+\" между цифрите 1 2 3 4 5 6 7, така че да се получи числото 100.\n\nВсяка задача се оценява със седем точки",
+      "answer": "1 + 2 + 34 + 56 + 7 = 100 или 1 + 23 + 4 + 5 + 67 = 100.",
+      "solution": "Сборът на седемте цифри е 28. Между тях има шест места, а поставяме само четири знака. Ако оставим две съседни места празни, ще получим трицифрено число, което дори в най-малкия случай е 123. Затова образуваме две двуцифрени числа.\n\nКогато записваме 23 вместо 2 + 3, сборът се увеличава с 9 · 2. Също така за всяка друга двойка увеличението е 9 пъти първата цифра. Трябва да прибавим 100 − 28 = 72, а 72 : 9 = 8. Десетиците трябва да дават сбор 8. Цифрата 7 е последна, така че може да използваме 2 и 6 или 3 и 5.\n\nПолучаваме 1 + 23 + 4 + 5 + 67 = 100 и 1 + 2 + 34 + 56 + 7 = 100.",
+      "images": []
+    },
+    {
+      "id": "NOM-1994-MUN-3-02",
+      "title": "Ударите на стенен часовник на обяд",
+      "topic": "Ударите на стенен часовник на обяд",
+      "type": "time",
+      "problemTypes": [
+        "C2",
+        "B4",
+        "A1"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Един стенен часовник бие на всеки час, като броят на ударите съответства на часа. Ако в 6 часа сутринта е бил в продължение на 15 сек, колко секунди ще бие той в 12 часа на обяд?\n\nВсяка задача се оценява със седем точки",
+      "answer": "33 секунди.",
+      "solution": "Между шестте удара има пет еднакви интервала. Всеки трае 15 : 5 = 3 секунди. На обяд между първия и дванадесетия удар има 11 интервала. Затова часовникът ще бие в продължение на 11 · 3 = 33 секунди.",
+      "images": []
+    },
+    {
+      "id": "NOM-1994-MUN-3-03",
+      "title": "Два триъгълника в хвърчило",
+      "topic": "Два триъгълника в хвърчило",
+      "type": "measurement",
+      "problemTypes": [
+        "C2",
+        "C6",
+        "A1"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Едно хвърчило е съставено от равностранен триъгълник ACD и равнобедрен триъгълник ABC (виж фигурата). Ако обиколката на равностранния триъгълник е 12 дм, а обиколката на хвърчилото е 28 дм, да се намери обиколката и страните на равнобедрения триъгълник.\n\nВсяка задача се оценява със седем точки",
+      "answer": "Обиколка 24 дм, AC = 4 дм, AB = BC = 10 дм.",
+      "solution": "Трите страни на равностранния триъгълник ACD са еднакви. Всяка е дълга 12 : 3 = 4 дм. Две от тях, AD и DC, участват в обиколката на хвърчилото. Общата страна AC е вътре в него.\n\nЗа равните бедра AB и BC остават 28 − 4 − 4 = 20 дм. Всяко е дълго 20 : 2 = 10 дм. Обиколката на триъгълник ABC е 10 + 10 + 4 = 24 дм.",
+      "images": [
+        {
+          "assetId": "NOM-1994-MUN-3-03-question.png",
+          "alt": "Хвърчило от триъгълници ACD и ABC с обща страна AC.",
+          "width": 168,
+          "height": 322,
+          "role": "question"
+        }
+      ]
+    },
+    {
+      "id": "NOM-1994-MUN-5-01",
+      "title": "Две произведения с разлика 64 540",
+      "topic": "Две произведения с разлика 64 540",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A1",
+        "E2"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Един ученик умножил естественото число m с 47, а друг умножил същото число с 19. Разликата между получените произведения била 64 540. Да се намери числото m.\n\nВсяка задача се оценява със седем точки",
+      "answer": "m = 2305.",
+      "solution": "Първият ученик е взел числото m като събираемо 47 пъти, а вторият – 19 пъти. Разликата е 47 − 19 = 28 пъти числото m. Получаваме 28 · m = 64 540, откъдето m = 64 540 : 28 = 2305.",
+      "images": []
+    },
+    {
+      "id": "NOM-1994-MUN-5-02",
+      "title": "Отсъстващи в час по математика",
+      "topic": "Отсъстващи в час по математика",
+      "type": "fractions",
+      "problemTypes": [
+        "A6",
+        "A5",
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "В час по математика в \\(V^{\\text{в}}\\) клас броят на отсъстващите ученици е \\(\\frac1{12}\\) от броя на присъстващите. Колко са учениците от \\(V^{\\text{в}}\\) клас, ако са повече от 13 и по-малко от 39 ?\n\nВсяка задача се оценява със седем точки",
+      "answer": "26 ученици.",
+      "solution": "На всеки отсъстващ ученик се падат 12 присъстващи. Следователно целият клас се дели на групи от по 1 + 12 = 13 ученици. Единственото кратно на 13, по-голямо от 13 и по-малко от 39, е 26. Двама ученици отсъстват и 24 присъстват.",
+      "images": []
+    },
+    {
+      "id": "NOM-1994-MUN-5-03",
+      "title": "Неоцветената част след премахване на кубчета",
+      "topic": "Неоцветената част след премахване на кубчета",
+      "type": "geometry",
+      "problemTypes": [
+        "C5",
+        "C8",
+        "C2",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "От 27 еднакви кубчета с ръб 1 см съставили куб и оцветили повърхността му. След това премахнали всички кубчета с ръб 1 см, точно две от стените на които са оцветени. Каква част от повърхнината на полученото тяло не е оцветена?\n\nВсяка задача се оценява със седем точки",
+      "answer": "\\(\\frac8{13}\\).",
+      "solution": "По всеки ръб на големия куб има 3 кубчета. Само средното има точно две оцветени стени. Ръбовете са 12, затова махаме 12 кубчета.\n\nГолемият куб е имал 6 · 3 · 3 = 54 оцветени квадратчета. От тях остават 54 − 12 · 2 = 30. Всяко премахнато кубче е допирало с останалите си четири стени кубчета, които остават на местата си. Така се откриват 12 · 4 = 48 неоцветени квадратчета.\n\nПолучената повърхнина е от 30 + 48 = 78 квадратчета, а неоцветената част е \\(\\frac{48}{78}=\\frac8{13}\\).",
+      "images": []
+    },
+    {
+      "id": "NOM-1994-MUN-6-03",
+      "title": "Бонбони за пет деца",
+      "topic": "Бонбони за пет деца",
+      "type": "fractions",
+      "problemTypes": [
+        "A6",
+        "A5",
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "На 5 деца били раздадени общо повече от 24 и по-малко от 50 бонбона. Бонбоните на първото, второто и третото дете се отнасяли както 3:2:2. Бонбоните на третото били \\(\\frac15\\) от бонбоните на четвъртото, а бонбоните на петото – 60% от бонбоните на четвъртото. Колко общо бонбони са били раздадени?\n\nВсяка задача се оценява със седем точки",
+      "answer": "46 бонбона.",
+      "solution": "Ако първите три деца са получили съответно 3, 2 и 2 равни части, четвъртото е получило 5 · 2 = 10 части. Петото е получило 60% от 10 части, т.е. 6 части.\n\nОбщият брой части е 3 + 2 + 2 + 10 + 6 = 23. Една част е разликата между бонбоните на първото и второто дете, затова съдържа цял брой бонбони. Единственото кратно на 23 между 24 и 50 е 46. За проверка децата са получили 6, 4, 4, 20 и 12 бонбона.",
+      "images": []
+    },
+    {
+      "id": "NOM-1994-MUN-10-01",
+      "title": "Пресичане с осите и лице на триъгълник при параметър три",
+      "type": "algebra",
+      "topic": "Пресичане с осите и лице на триъгълник при параметър три",
+      "problemTypes": [
+        "E1",
+        "E3",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Дадена е функцията \\(y=f(x)=x^2-(m+3)x+4m-4\\), където \\(m\\) е реален параметър.\n\nа) За кои стойности на параметъра \\(m\\) графиката на функцията \\(y=f(x)\\) пресича ординатната ос в положителната полуос?\n\nб) Да се намери лицето на триъгълника с върхове пресечните точки на графиката на функцията \\(y=f(x)\\) с координатните оси, ако \\(m=3\\).",
+      "answer": "а) \\(m>1\\). б) \\(8\\).",
+      "solution": "а) Пресечната точка с ординатната ос има ордината \\(f(0)=4m-4\\). Тя е положителна точно при \\(m>1\\).\n\nб) При \\(m=3\\) имаме \\(f(x)=x^2-6x+8=(x-2)(x-4)\\). Трите точки са \\((2;0),(4;0),(0;8)\\). За основа избираме отсечката между първите две точки. Тя има дължина 2, а разстоянието от третата точка до абсцисната ос е 8. Лицето е \\(\\frac12.2.8=8\\).",
+      "images": []
+    },
+    {
+      "id": "NOM-1994-MUN-10-02",
+      "title": "Общи членове на две прогресии с по 1994 члена",
+      "type": "patterns",
+      "topic": "Общи членове на две прогресии с по 1994 члена",
+      "problemTypes": [
+        "B1",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Някои от членовете на аритметичните прогресии \\(\\div13,17,21,25,\\ldots\\) и \\(\\div11,16,21,26,\\ldots\\) съвпадат. Какъв е броят им и каква е сумата на тези членове, ако и двете прогресии имат по 1994 члена?",
+      "answer": "399 общи члена със сума 1 596 399.",
+      "solution": "Първият общ член е 21. Разликата на всеки два общи члена се дели и на 4, и на 5. Най-малкото общо кратно е 20 и добавянето на 20 води до следващ общ член.\n\nПоследните членове са \\(13+1993.4=7985\\) и \\(11+1993.5=9976\\). Общите членове са от вида \\(21+20k\\le7985\\), където \\(k=0,1,\\ldots,398\\). Значи те са 399 и последният е \\(21+20.398=7981\\).\n\nСумата е \\(\\frac{399(21+7981)}2=399.4001=1\\,596\\,399\\).",
+      "images": []
+    },
+    {
+      "id": "NOM-1994-MUN-10-03",
+      "title": "Център на квадрат върху хипотенузата",
+      "type": "geometry",
+      "topic": "Център на квадрат върху хипотенузата",
+      "problemTypes": [
+        "C6",
+        "C7",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В правоъгълния триъгълник \\(ABC\\), \\(\\angle C=90^\\circ\\) и \\(AC+BC=m\\). Хипотенузата \\(AB\\) е страна на квадрат, който лежи по отношение на правата \\(AB\\) в полуравнината, несъдържаща \\(\\triangle ABC\\). Да се намери разстоянието от върха \\(C\\) на \\(\\triangle ABC\\) до центъра \\(O\\) на квадрата.",
+      "answer": "\\(CO=\\frac m{\\sqrt2}\\).",
+      "solution": "Избираме \\(C(0;0),\\ A(a;0),\\ B(0;b)\\) с \\(a,b>0\\) и \\(a+b=m\\). Средата на \\(AB\\) е \\(M(\\frac a2;\\frac b2)\\).\n\nВекторът от \\(M\\) до центъра на квадрата е перпендикулярен на \\(AB\\), има дължина \\(\\frac12 AB\\) и сочи към полуравнината без \\(C\\). Следователно координатите му са \\((\\frac b2;\\frac a2)\\), защото скаларното му произведение с \\((-a;b)\\) е нула.\n\nТака \\(O(\\frac{a+b}2;\\frac{a+b}2)\\) и \\(CO=\\sqrt{2(\\frac m2)^2}=\\frac m{\\sqrt2}\\).",
+      "images": []
+    },
+    {
+      "id": "NOM-1994-MUN-11-12-01",
+      "title": "Дефиниционна област на корен от логаритъм",
+      "type": "algebra",
+      "topic": "Дефиниционна област на корен от логаритъм",
+      "problemTypes": [
+        "E2",
+        "E3",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се определи дефиниционната област на функцията \\(f(x)=\\sqrt{\\log_{\\frac13}(5x^2-4x)}\\).",
+      "answer": "\\([-\\frac15;0)\\cup(\\frac45;1]\\).",
+      "solution": "Аргументът на логаритъма трябва да е положителен, а логаритъмът под корена – неотрицателен. Понеже основата е между 0 и 1, двете условия са \\(0<5x^2-4x\\le1\\).\n\nОт \\(x(5x-4)>0\\) получаваме \\(x<0\\) или \\(x>\\frac45\\). От \\((5x+1)(x-1)\\le0\\) получаваме \\(-\\frac15\\le x\\le1\\). Общите решения са \\([-\\frac15;0)\\cup(\\frac45;1]\\).",
+      "images": []
+    },
+    {
+      "id": "NOM-1994-MUN-11-12-02",
+      "title": "Хорда между продълженията на две височини",
+      "type": "geometry",
+      "topic": "Хорда между продълженията на две височини",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Продълженията на височините \\(AM\\) и \\(CN\\) на остроъгълния триъгълник \\(ABC\\) пресичат описаната около него окръжност съответно в точки \\(P\\) и \\(Q\\). Да се намери радиусът на описаната около триъгълника \\(ABC\\) окръжност, ако \\(PQ=a\\) и \\(\\cos\\angle ABC=\\frac35\\).",
+      "answer": "\\(R=\\frac{25a}{48}\\).",
+      "solution": "Нека \\(\\beta=\\angle ABC\\). От \\(AP\\perp BC\\) следва \\(\\angle PAB=90^\\circ-\\beta\\). От \\(CQ\\perp AB\\) получаваме \\(\\angle QCB=90^\\circ-\\beta\\). Вписаните ъгли \\(\\angle QAB\\) и \\(\\angle QCB\\) лежат на една и съща дъга \\(QB\\), следователно са равни.\n\nТочките \\(P\\) и \\(Q\\) са от различни страни на \\(AB\\), така че \\(\\angle PAQ=180^\\circ-2\\beta\\). По синусовата теорема в \\(\\triangle PAQ\\) имаме \\(a=2R\\sin2\\beta\\).\n\nПонеже ъгълът е остър, \\(\\sin\\beta=\\frac45\\). Тогава \\(\\sin2\\beta=2.\\frac45.\\frac35=\\frac{24}{25}\\) и \\(R=\\frac{25a}{48}\\).",
+      "images": []
+    },
+    {
+      "id": "NOM-1994-MUN-11-12-03",
+      "title": "Тетраедър с четири равни ръба и два прави двустенни ъгъла",
+      "type": "geometry",
+      "topic": "Тетраедър с четири равни ръба и два прави двустенни ъгъла",
+      "problemTypes": [
+        "C8",
+        "C6",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В тетраедъра \\(ABCD\\) двустенните ъгли с ръбове \\(BD\\) и \\(BA\\) са прави, а четири от ръбовете са с равни дължини. Нека \\(M\\) е центърът на описаната около триъгълника \\(BCD\\) окръжност.\n\nа) Да се намери ъгълът между правите \\(AM\\) и \\(BD\\).\n\nб) Да се намери радиусът на вписаната в триъгълника \\(ADC\\) окръжност, ако \\(AM=2\\).",
+      "answer": "а) \\(90^\\circ\\). б) \\(\\frac{\\sqrt7}{2\\sqrt2+1}\\).",
+      "solution": "Равнините \\(ABC\\) и \\(DBC\\) са перпендикулярни на \\((ABD)\\). Затова пресечницата им \\(BC\\) е перпендикулярна на \\((ABD)\\). В правоъгълния \\(\\triangle ABC\\) сред трите страни най-много две са равни, а тогава това са \\(AB,BC\\). Същото важи за \\(\\triangle DBC\\) и катетите \\(BD,BC\\).\n\nАко общата дължина на четирите ръба е различна от \\(BC\\), сред \\(AB,AC\\) и сред \\(DB,DC\\) може да участва най-много по един ръб, а заедно с \\(AD\\) това са най-много три. Значи единият от четирите е \\(BC\\). Тъй като \\(AC>BC\\) и \\(DC>BC\\), получаваме \\(AB=BD=AD=BC=s\\).\n\nа) В правоъгълния \\(\\triangle BCD\\) точката \\(M\\) е средата на \\(CD\\). Нека \\(N\\) е средата на \\(BD\\). Тогава \\(MN\\parallel BC\\), следователно \\(MN\\perp BD\\). В равностранния \\(\\triangle ABD\\) имаме и \\(AN\\perp BD\\). Значи \\(BD\\perp(AMN)\\) и \\(AM\\perp BD\\).\n\nб) Имаме \\(AC=DC=s\\sqrt2\\), така че в равнобедрения \\(\\triangle ADC\\) височината към \\(AD\\) е \\(\\frac{s\\sqrt7}2\\). От медианата \\(AM\\) намираме \\(AM^2=\\frac{2AD^2+2AC^2-CD^2}4=s^2\\). Значи \\(s=2\\).\n\nЛицето е \\(\\frac{s^2\\sqrt7}4\\), полупериметърът е \\(\\frac{s(2\\sqrt2+1)}2\\). Радиусът е отношението им, т.е. \\(r=\\frac{\\sqrt7}{2\\sqrt2+1}\\).",
+      "images": []
+    },
+    {
+      "id": "NOM-1994-MUN-7-01",
+      "title": "Израз A и уравнение с параметър b",
+      "topic": "Израз A и уравнение с параметър b",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "solution": "а) Изразът под квадрата е x − 1. Получаваме \\(A=2x+(x-1)^2-(x^2+2x-1)=2-2x\\).\n\nб) От 2 − 2x = 3 получаваме x = −1/2, а от 2 − 2x = −3 следва x = 5/2.\n\nв) Уравнението става (2 − b)x = 2. При b = 2 то е невъзможно. В останалите случаи делим двете страни на 2 − b.",
+      "answer": "а) A = 2 − 2x. б) −1/2 и 5/2. в) При b ≠ 2 имаме x = 2/(2 − b), при b = 2 няма решение.",
+      "statement": "Даден е изразът \\(A=2x+\\left(\\frac{3x-\\frac62}3\\right)^2-\\frac12\\left(\\frac{4x^2-3}2-\\frac{1-8x}2\\right)\\).\n\nа) Опростете израза A.\n\nб) Решете уравнението |A| = 3.\n\nв) Решете уравнението A + bx = 0, където b е параметър. (7 точки)",
+      "images": []
+    },
+    {
+      "id": "NOM-1994-MUN-7-02",
+      "title": "Последните три страници",
+      "topic": "Последните три страници",
+      "type": "fractions",
+      "problemTypes": [
+        "A6",
+        "E2"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "solution": "Увеличението е 1/6 от 18, т.е. 3 страници. Ако срокът е n дни, броят страници е едновременно 18n и 21(n − 1) + 3. Решаваме 18n = 21n − 18 и получаваме n = 6. Книгата има 6 · 18 = 108 страници.",
+      "answer": "6 дни, 108 страници.",
+      "statement": "Ученик решил да прочете една книга, като си определил срок за прочитането й. За да прочете книгата в този срок, той трябвало да прочита по 18 страници дневно, но тъй като му оставало свободно време, той прочитал всеки ден с \\(16\\frac23\\)% страници повече от предвиденото. За последния ден му останали да прочете последните 3 страници. Определете за колко дни ученикът е планирал да прочете книгата си и колко страници е имала. (7 точки)",
+      "images": []
+    },
+    {
+      "id": "NOM-1994-MUN-7-03",
+      "title": "Права и координатни оси",
+      "topic": "Права и координатни оси",
+      "type": "geometry",
+      "problemTypes": [
+        "E3",
+        "C7",
+        "C2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "solution": "При x = 0 имаме f(0) = 3. От f(x) = 0 получаваме x = 2. Правата и осите образуват правоъгълен триъгълник с катети 3 cm и 2 cm. Лицето му е 3 · 2 : 2 = 3 cm².",
+      "answer": "3 cm².",
+      "statement": "Докажете, че лицето на фигурата, заключена между графиката на функцията \\(f(x)=-\\frac32 x+3\\) и координатните оси, е 3 cm², ако единичната отсечка на координатната система е 1 cm. (7 точки)",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "NOM-1994-MUN-3-01",
+      "paperId": "NOM-1994-MUN-3",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "69e8fff073814ba5bf5a23e8b8fa5c00e973fc05b891ba4ce0ec158ef43f9700"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1994-MUN-3-02",
+      "paperId": "NOM-1994-MUN-3",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "69e8fff073814ba5bf5a23e8b8fa5c00e973fc05b891ba4ce0ec158ef43f9700"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1994-MUN-3-03",
+      "paperId": "NOM-1994-MUN-3",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "69e8fff073814ba5bf5a23e8b8fa5c00e973fc05b891ba4ce0ec158ef43f9700"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1994-MUN-5-01",
+      "paperId": "NOM-1994-MUN-5",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-5-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7a69ecea176adb067ddd1d7427966e0854cd009fd66f85fb2b23719232218934"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1994-MUN-5-02",
+      "paperId": "NOM-1994-MUN-5",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-5-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7a69ecea176adb067ddd1d7427966e0854cd009fd66f85fb2b23719232218934"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1994-MUN-5-03",
+      "paperId": "NOM-1994-MUN-5",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-5-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7a69ecea176adb067ddd1d7427966e0854cd009fd66f85fb2b23719232218934"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1994-MUN-6-03",
+      "paperId": "NOM-1994-MUN-6",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "20271fdb1c78b5868b5f2e4bc384dd8a3673f0eec45db47485adbe4cf5ba911c"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1994-MUN-10-01",
+      "paperId": "NOM-1994-MUN-10",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4c65038427598dd62188a4edddc8b459d221d0324388fbeb370a7a71188cb47b"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1994-MUN-10-02",
+      "paperId": "NOM-1994-MUN-10",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4c65038427598dd62188a4edddc8b459d221d0324388fbeb370a7a71188cb47b"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1994-MUN-10-03",
+      "paperId": "NOM-1994-MUN-10",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4c65038427598dd62188a4edddc8b459d221d0324388fbeb370a7a71188cb47b"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1994-MUN-11-12-01",
+      "paperId": "NOM-1994-MUN-11-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "044ece1c12230649fa869c89d2b8c9713287790fc92ee44ea1e99e88bf36fb8a"
+        },
+        {
+          "label": "Условие, обща тема за XI и XII клас, с. 1",
+          "roles": [
+            "question"
+          ],
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-12-klas-zadachi.pdf#page=1",
+          "documentId": "c3b5f581ccba6684371d0fa3f6406de2752587a037d66103ac0da3d7d3b6c72b"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1994-MUN-11-12-02",
+      "paperId": "NOM-1994-MUN-11-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "044ece1c12230649fa869c89d2b8c9713287790fc92ee44ea1e99e88bf36fb8a"
+        },
+        {
+          "label": "Условие, обща тема за XI и XII клас, с. 1",
+          "roles": [
+            "question"
+          ],
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-12-klas-zadachi.pdf#page=1",
+          "documentId": "c3b5f581ccba6684371d0fa3f6406de2752587a037d66103ac0da3d7d3b6c72b"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1994-MUN-11-12-03",
+      "paperId": "NOM-1994-MUN-11-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "044ece1c12230649fa869c89d2b8c9713287790fc92ee44ea1e99e88bf36fb8a"
+        },
+        {
+          "label": "Условие, обща тема за XI и XII клас, с. 1",
+          "roles": [
+            "question"
+          ],
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-12-klas-zadachi.pdf#page=1",
+          "documentId": "c3b5f581ccba6684371d0fa3f6406de2752587a037d66103ac0da3d7d3b6c72b"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1994-MUN-7-01",
+      "paperId": "NOM-1994-MUN-7",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6522963fb5e4d3e6bfe47b7f46b9a6f627cd34b9b64fb98a12bce27140c18977"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1994-MUN-7-02",
+      "paperId": "NOM-1994-MUN-7",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6522963fb5e4d3e6bfe47b7f46b9a6f627cd34b9b64fb98a12bce27140c18977"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1994-MUN-7-03",
+      "paperId": "NOM-1994-MUN-7",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1994-obshtinski-krag-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6522963fb5e4d3e6bfe47b7f46b9a6f627cd34b9b64fb98a12bce27140c18977"
+        }
+      ]
+    }
+  ]
+}

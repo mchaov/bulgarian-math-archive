@@ -1,0 +1,758 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "NOM",
+  "year": 2002,
+  "problems": [
+    {
+      "id": "NOM-2002-REG-9-12-01",
+      "title": "Сбор от два факториела",
+      "type": "algebra",
+      "topic": "Сбор от два факториела",
+      "problemTypes": [
+        "A5",
+        "E2",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се реши в естествени числа уравнението \\[x!+y!=15.2^{z!}.\\]",
+      "answer": "\\(x=4,y=3,z=1\\) или \\(x=3,y=4,z=1\\).",
+      "solution": "Решение. Ако \\(x\\ge6\\) и \\(y\\ge6\\), то лявата страна на уравнението се дели на 9, а дясната – не. Следователно можем да считаме, че \\(y\\le x\\) и \\(y\\le5\\). Тогава \\(\\frac{x!}{y!}+1=\\frac{15.2^{z!}}{y!}\\). Тъй като най-голямата степен на 2, която дели \\(y!\\), е 0, 1 или 3, а \\(z!\\ne0,3\\), то \\(\\frac{15.2^{z!}}{y!}\\) е нечетно само при \\(z=1\\). При \\(z=1\\) намираме, че \\(x!+y!=30\\), откъдето \\(x=4\\) и \\(y=3\\).\n\nАко \\(z\\ge2\\), то числото \\(\\frac{x!}{y!}\\) е нечетно, което показва, че или \\(x=y+1\\) и \\(y\\) е четно число, или \\(x=y\\). Ако \\(x=y\\), то 15 дели \\(y!\\), откъдето \\(y=5\\) и \\(z!=4\\), което е невъзможно. В другия случай имаме, че \\(y=2,x=3\\) или \\(y=4,x=5\\), откъдето също не получаваме решения. Окончателно \\(x=4,y=3,z=1\\) или \\(x=3,y=4,z=1\\).\n\nКритерии за оценяване: 1 т. за намиране на решенията; 2 т. за доказателство, че ако \\(y\\le x\\), то \\(y\\le5\\); 4 т. за довършване на решението.",
+      "images": []
+    },
+    {
+      "id": "NOM-2002-REG-9-12-02",
+      "title": "Перпендикулярни прави в успоредник",
+      "type": "geometry",
+      "topic": "Перпендикулярни прави в успоредник",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека \\(E\\) и \\(F\\) са точки съответно върху страните \\(AD\\) и \\(CD\\) на успоредник \\(ABCD\\) такива, че \\(\\angle AEB=\\angle AFB=90^\\circ\\), а \\(G\\) е точка върху \\(BF\\), за която \\(EG\\parallel AB\\). Да се докаже, че ако \\(H=AF\\cap BE\\) и \\(I=DH\\cap BC\\), то \\(FI\\perp GH\\).",
+      "answer": "\\(FI\\perp GH\\).",
+      "solution": "Решение. Нека \\(J=AF\\cap BC\\), а \\(K\\) е ортогоналната проекция на \\(I\\) върху \\(AF\\). От теоремата на Талес следва, че \\(\\frac{KF}{JF}=\\frac{IB}{JB}=\\frac{DE}{AE}=\\frac{FG}{BG}\\), откъде \\(\\frac{KF}{KJ}=\\frac{FG}{FB}\\).\n\nОт друга страна, \\(\\triangle IJK\\sim\\triangle HBF\\), защото \\(\\angle JKI=\\angle BFH=90^\\circ\\) и \\(\\angle IJK=90^\\circ-\\angle FBJ=\\angle HBF\\). Следователно \\(\\frac{KI}{KJ}=\\frac{FH}{FB}\\). Тогава \\(\\frac{KF}{FG}=\\frac{KJ}{FB}=\\frac{KI}{FH}\\) и понеже \\(\\angle FKI=\\angle GFH=90^\\circ\\), то \\(\\triangle FKI\\sim\\triangle GFH\\). Оттук \\(\\angle GHF=\\angle FIK=90^\\circ-\\angle KFI\\), т. е. \\(FI\\perp GH\\).\n\nКритерии за оценяване: 1 т. за построяване на точките \\(J\\) и \\(K\\); 2 т. за доказателство, че \\(\\frac{KF}{KJ}=\\frac{FG}{FB}\\); 1 т. за доказателство, че \\(\\triangle IJK\\sim\\triangle HBF\\); 2 т. за доказателство, че \\(\\triangle FKI\\sim\\triangle GFH\\); 1 т. за довършване на решението.",
+      "images": []
+    },
+    {
+      "id": "NOM-2002-REG-9-12-03",
+      "title": "Циклична система с обратни степени",
+      "type": "algebra",
+      "topic": "Циклична система с обратни степени",
+      "problemTypes": [
+        "E2",
+        "E3",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят всички естествени числа \\(n\\), за които съществуват реални числа \\(x,y\\) и \\(z\\) такива, че \\[x=y-\\frac1{y^n},\\quad y=z-\\frac1{z^n}\\quad\\text{и}\\quad z=x-\\frac1{x^n}.\\]",
+      "answer": "Всяко нечетно \\(n\\) е решение на задачата.",
+      "solution": "Решение. Ако \\(n\\) е четно, като съберем трите уравнения, получаваме \\(\\frac1{x^n}+\\frac1{y^n}+\\frac1{z^n}=0\\), което е невъзможно. Ще докажем, че всяко нечетно \\(n\\) е решение на задачата.\n\nНека \\(f(y)=y-\\frac1{y^n}\\) за \\(y\\in(0,1)\\) и \\(h(y)=f(f(f(y)))-y=f(y)-\\frac1{f^n(y)}-\\frac1{(f(y)-\\frac1{f^n(y)})^n}-y\\). Понеже \\(f(y)\\) е растяща функция в интервала \\((0,1)\\), то функцията \\(g(y)=f(y)-\\frac1{f^n(y)}\\) е също растяща. Тъй като \\(\\lim_{y\\to0,y>0}g(y)=-\\infty\\) и \\(\\lim_{y\\to1,y<1}g(y)=+\\infty\\), съгласно теоремата на Болцано-Вайерщрас съществува единствено \\(\\beta\\in(0,1)\\), за което \\(g(\\beta)=0\\).\n\nСледователно функцията \\(h(y)\\) е непрекъсната в \\((0,\\beta)\\). Понеже \\(\\lim_{y\\to0,y>0}h(y)=-\\infty\\) и \\(\\lim_{y\\to\\beta,y<\\beta}h(y)=+\\infty\\), то съществува \\(\\gamma\\in(0,\\beta)\\), за което \\(h(\\gamma)=0\\). Тогава числата \\(x=f(\\gamma)\\), \\(y=\\gamma\\) и \\(z=f(f(\\gamma))\\) изпълняват условието на задачата.\n\nКритерии за оценяване: 1 т. за доказателство, че \\(n\\) не може да бъде четно; 1 т. за разглеждане на функцията \\(h(y)\\); 2 т. за изследване на функцията \\(g(y)\\); 1 т. за доказателство, че \\(h(y)\\) е непрекъсната в \\((0,\\beta)\\); 2 т. за довършване на решението.",
+      "images": []
+    },
+    {
+      "id": "NOM-2002-REG-9-12-04",
+      "title": "Постоянна точка върху симетрала",
+      "type": "geometry",
+      "topic": "Постоянна точка върху симетрала",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Точки \\(A\\) и \\(B\\) лежат на окръжност, а точка \\(C\\) се мени върху нея, като \\(\\triangle ABC\\) е остроъгълен. Да се докаже, че ако \\(E\\) и \\(F\\) са ортогоналните проекции на средата на отсечката \\(AB\\) върху страните \\(AC\\) и \\(BC\\), то симетралата на отсечката \\(EF\\) минава през постоянна точка.",
+      "answer": "Симетралата на \\(EF\\) минава през \\(D\\).",
+      "solution": "Решение. Нека \\(M\\), \\(K\\) и \\(L\\) са средите съответно на отсечките \\(AB\\), \\(AM\\) и \\(BM\\). Нека \\(D\\) е точка върху симетралата на \\(AB\\), която лежи в полуравнината спрямо \\(AB\\), несъдържаща \\(C\\), и такава, че \\(\\angle DKL=\\angle ACB\\). Ще докажем, че симетралата на \\(EF\\) минава през \\(D\\). Ако \\(\\angle ABC=\\angle BAC\\), твърдението е очевидно. Следователно можем да считаме, че \\(\\angle BAC>\\angle ABC\\).\n\nТогава \\(\\angle DLF=\\angle DLK+\\angle KLF=\\angle ACB+2\\angle ABC\\) и \\(\\angle DKE=360^\\circ-\\angle DKL-\\angle LKE=360^\\circ-\\angle ACB-2\\angle BAC\\), откъдето \\(\\angle DLF=\\angle DKE\\). Следователно \\(\\triangle DLF\\cong\\triangle DKE\\), защото \\(DL=DK\\) и \\(LF=KE=\\frac{AB}4\\). Оттук \\(DF=DE\\), т.е. симетралата на \\(EF\\) минава през \\(D\\).\n\nЗабележка. Твърдението на задачата е вярно и без условието \\(\\triangle ABC\\) да е остроъгълен.\n\nКритерии за оценяване: 1 т. за определяне на положението на постоянната точка; 1 т. за разглеждане на случая \\(\\angle ABC=\\angle ACB\\); 3 т. за доказателство, че \\(\\angle DLF=\\angle DKE\\); 2 т. за довършване на решението.",
+      "images": []
+    },
+    {
+      "id": "NOM-2002-REG-9-12-05",
+      "title": "Условия за дължини на страни на триъгълник",
+      "type": "algebra",
+      "topic": "Условия за дължини на страни на триъгълник",
+      "problemTypes": [
+        "E2",
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се докаже, че ако \\(a,b\\) и \\(c\\) са положителни числа, за които \\[abc\\le\\frac14\\quad\\text{и}\\quad\\frac1{a^2}+\\frac1{b^2}+\\frac1{c^2}<9,\\] то те са дължини на страни на триъгълник.",
+      "answer": "\\(a,b\\) и \\(c\\) са дължини на страни на триъгълник.",
+      "solution": "Решение. Нека \\(a\\le b\\le c\\). Имаме да докажем, че \\(c<a+b\\). Да допуснем противното и да положим \\(d=\\frac1{4ab}\\). Тогава \\(d^2\\ge c^2\\ge(a+b)^2\\ge4ab=\\frac1d\\), откъдето \\(d\\ge1\\). Следователно \\[\\frac1{a^2}+\\frac1{b^2}+\\frac1{c^2}\\ge\\frac1{a^2}+\\frac1{b^2}+\\frac1{d^2}=(4(a+b)d)^2-8d+\\frac1{d^2}\\ge\\]\\[\\ge8d+\\frac1{d^2}=9+\\frac{(d-1)(8d^2-d-1)}{d^2}\\ge9,\\] което е противоречие.\n\nКритерии за оценяване: 1 т. за допускане на противното, 1 т. за въвеждане на числото \\(d\\); 1 т. за доказателство, че \\(d\\ge1\\); 4 т. за довършване на решението, от които 2 т. за доказателство на последното неравенство.",
+      "images": []
+    },
+    {
+      "id": "NOM-2002-REG-9-12-06",
+      "title": "Пермутации с положителни начални суми",
+      "type": "counting",
+      "topic": "Пермутации с положителни начални суми",
+      "problemTypes": [
+        "D2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека \\(n\\ge3\\) е дадено естествено число и \\(a_1,a_2,\\ldots,a_n\\) е \\(n\\)-орка от различни реални числа с положителна сума. Една пермутация \\(b_1,b_2,\\ldots,b_n\\) на тези числа наричаме „добра“, ако за всяко \\(k=1,2,\\ldots,n\\) е изпълнено \\(b_1+b_2+\\cdots+b_k>0\\). Колко най-малко могат да бъдат „добрите“ пермутации?",
+      "answer": "\\((n-1)!\\).",
+      "solution": "Решение. Ще докажем, че „добрите“ пермутации не могат да бъдат по-малко от \\((n-1)!\\) и съществуват числа \\(a_1,a_2,\\ldots,a_n\\), за които тези пермутации са точно \\((n-1)!\\).\n\nДа разположим числата във върховете на правилен \\(n\\)-ъгълник. Тъй като числата са различни, започвайки от кое да е число и движейки се по посока на часовниковата стрелка, получаваме \\(n\\) различни техни пермутации. Следователно, за да получим всички пермутации, са ни достатъчни \\((n-1)!\\) различни разположения.\n\nДа разгледаме едно разположение. Ще покажем, че съществува \\(a_i\\), от което, движейки се по посока на часовниковата стрелка, ще имаме „добра“ пермутация. От всички суми на няколко последователни числа да изберем онази, която приема най-малка стойност и нека това е \\(a_s+a_{s+1}+\\cdots+a_{s+t}\\) (индексите се взимат по модул \\(n\\)). Без ограничение можем да считаме, че \\(t\\) е възможно най-голямо.\n\nДа отбележим, че сумата \\(a_{s+t_1}+\\cdots+a_{s+t}\\) при \\(t_1\\le t\\) е неположителна, защото иначе \\(a_s+a_{s+1}\\cdots+a_{s+t_1-1}<a_s+a_{s+1}+\\cdots+a_{s+t}\\). Тогава пермутацията, започваща от \\(a_{s+t+1}\\), е „добра“. Наистина, ако допуснем, че някоя сума от вида \\(a_{s+t+1}+\\cdots+a_{s+t+k}\\) е неположителна, то лесно следва (трябва да се разгледат два случая – \\(a_{s+t+k}\\) е преди \\(a_s\\) и \\(a_{s+t+k}\\) е след \\(a_s\\)), че има сума на няколко последователни числа, която е по-малка от \\(a_s+a_{s+1}+\\cdots+a_{s+t}\\) или е равна на \\(a_s+a_{s+1}+\\cdots+a_{s+t}\\), но е с повече членове.\n\nНакрая да отбележим, че ако \\(a_i<0\\) за \\(i=1,2,\\ldots,n-1\\) и \\(a_n>0\\), то „добри“ са само пермутациите, започващи с \\(a_n\\) и следователно техния брой е \\((n-1)!\\).\n\nКритерии за оценяване: 1 т. за примера, че „добрите“ пермутации могат да бъдат \\((n-1)!\\); 1 т. за подреждане на числата по окръжност; 1 т. за разглеждане на минималната подсума на тези числа; 4 т. за доказателство на твърдението, че пермутацията, започваща от \\(a_{s+t+1}\\) е „добра“.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "NOM-2002-REG-9-12-01",
+      "paperId": "NOM-2002-REG-9-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Nikolai Nikolov, Emil Kolev · април 2002 г. · МОН · копие от „Заная“",
+      "citations": [
+        {
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b9f98abca2f35277c31b9f665c95040e93ba29f4cbd7a936c7a9287d8db4ba21"
+        },
+        {
+          "label": "9. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "832428336af3e6259cdd33ca439bc02ed34d31f7a878958d4edf634508c8f688"
+        },
+        {
+          "label": "9. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "832428336af3e6259cdd33ca439bc02ed34d31f7a878958d4edf634508c8f688"
+        },
+        {
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "120396e4276f7be41074a18b916d4349ea3b57ca3c9ab4fc2e92f812c5c89a65"
+        },
+        {
+          "label": "10. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3d323eab50e70203b65400a66cc0cfb8e13d7daeed24bdc14350ebc13e8f7ccf"
+        },
+        {
+          "label": "10. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3d323eab50e70203b65400a66cc0cfb8e13d7daeed24bdc14350ebc13e8f7ccf"
+        },
+        {
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "deaba18d802042c4d24d74f4110641b82cbc2df7fb66147f345b40afff436866"
+        },
+        {
+          "label": "11. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9c30a45cc9a3279fcccec5905869961e0fd407e9595001a8b2106d1923e58335"
+        },
+        {
+          "label": "11. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9c30a45cc9a3279fcccec5905869961e0fd407e9595001a8b2106d1923e58335"
+        },
+        {
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "312765279b6ef9041d365890cf692e7d5d6593d6481487aacc1cfe06e612265b"
+        },
+        {
+          "label": "12. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "07f3e8b19d7d1c21604bf2b48847565b549db9c6a17e8141240f9c30d9b47a5a"
+        },
+        {
+          "label": "12. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "07f3e8b19d7d1c21604bf2b48847565b549db9c6a17e8141240f9c30d9b47a5a"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-2002-REG-9-12-02",
+      "paperId": "NOM-2002-REG-9-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Ivailo Kortezov · април 2002 г. · МОН · копие от „Заная“",
+      "citations": [
+        {
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b9f98abca2f35277c31b9f665c95040e93ba29f4cbd7a936c7a9287d8db4ba21"
+        },
+        {
+          "label": "9. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "832428336af3e6259cdd33ca439bc02ed34d31f7a878958d4edf634508c8f688"
+        },
+        {
+          "label": "9. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "832428336af3e6259cdd33ca439bc02ed34d31f7a878958d4edf634508c8f688"
+        },
+        {
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "120396e4276f7be41074a18b916d4349ea3b57ca3c9ab4fc2e92f812c5c89a65"
+        },
+        {
+          "label": "10. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3d323eab50e70203b65400a66cc0cfb8e13d7daeed24bdc14350ebc13e8f7ccf"
+        },
+        {
+          "label": "10. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3d323eab50e70203b65400a66cc0cfb8e13d7daeed24bdc14350ebc13e8f7ccf"
+        },
+        {
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "deaba18d802042c4d24d74f4110641b82cbc2df7fb66147f345b40afff436866"
+        },
+        {
+          "label": "11. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9c30a45cc9a3279fcccec5905869961e0fd407e9595001a8b2106d1923e58335"
+        },
+        {
+          "label": "11. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9c30a45cc9a3279fcccec5905869961e0fd407e9595001a8b2106d1923e58335"
+        },
+        {
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "312765279b6ef9041d365890cf692e7d5d6593d6481487aacc1cfe06e612265b"
+        },
+        {
+          "label": "12. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "07f3e8b19d7d1c21604bf2b48847565b549db9c6a17e8141240f9c30d9b47a5a"
+        },
+        {
+          "label": "12. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "07f3e8b19d7d1c21604bf2b48847565b549db9c6a17e8141240f9c30d9b47a5a"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-2002-REG-9-12-03",
+      "paperId": "NOM-2002-REG-9-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Sava Grozdev · април 2002 г. · МОН · копие от „Заная“",
+      "citations": [
+        {
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b9f98abca2f35277c31b9f665c95040e93ba29f4cbd7a936c7a9287d8db4ba21"
+        },
+        {
+          "label": "9. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "832428336af3e6259cdd33ca439bc02ed34d31f7a878958d4edf634508c8f688"
+        },
+        {
+          "label": "9. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "832428336af3e6259cdd33ca439bc02ed34d31f7a878958d4edf634508c8f688"
+        },
+        {
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "120396e4276f7be41074a18b916d4349ea3b57ca3c9ab4fc2e92f812c5c89a65"
+        },
+        {
+          "label": "10. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3d323eab50e70203b65400a66cc0cfb8e13d7daeed24bdc14350ebc13e8f7ccf"
+        },
+        {
+          "label": "10. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3d323eab50e70203b65400a66cc0cfb8e13d7daeed24bdc14350ebc13e8f7ccf"
+        },
+        {
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "deaba18d802042c4d24d74f4110641b82cbc2df7fb66147f345b40afff436866"
+        },
+        {
+          "label": "11. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9c30a45cc9a3279fcccec5905869961e0fd407e9595001a8b2106d1923e58335"
+        },
+        {
+          "label": "11. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9c30a45cc9a3279fcccec5905869961e0fd407e9595001a8b2106d1923e58335"
+        },
+        {
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "312765279b6ef9041d365890cf692e7d5d6593d6481487aacc1cfe06e612265b"
+        },
+        {
+          "label": "12. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "07f3e8b19d7d1c21604bf2b48847565b549db9c6a17e8141240f9c30d9b47a5a"
+        },
+        {
+          "label": "12. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "07f3e8b19d7d1c21604bf2b48847565b549db9c6a17e8141240f9c30d9b47a5a"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-2002-REG-9-12-04",
+      "paperId": "NOM-2002-REG-9-12",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Alexander Ivanov · април 2002 г. · МОН · копие от „Заная“",
+      "citations": [
+        {
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b9f98abca2f35277c31b9f665c95040e93ba29f4cbd7a936c7a9287d8db4ba21"
+        },
+        {
+          "label": "9. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "832428336af3e6259cdd33ca439bc02ed34d31f7a878958d4edf634508c8f688"
+        },
+        {
+          "label": "9. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "832428336af3e6259cdd33ca439bc02ed34d31f7a878958d4edf634508c8f688"
+        },
+        {
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "120396e4276f7be41074a18b916d4349ea3b57ca3c9ab4fc2e92f812c5c89a65"
+        },
+        {
+          "label": "10. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3d323eab50e70203b65400a66cc0cfb8e13d7daeed24bdc14350ebc13e8f7ccf"
+        },
+        {
+          "label": "10. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3d323eab50e70203b65400a66cc0cfb8e13d7daeed24bdc14350ebc13e8f7ccf"
+        },
+        {
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "deaba18d802042c4d24d74f4110641b82cbc2df7fb66147f345b40afff436866"
+        },
+        {
+          "label": "11. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9c30a45cc9a3279fcccec5905869961e0fd407e9595001a8b2106d1923e58335"
+        },
+        {
+          "label": "11. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9c30a45cc9a3279fcccec5905869961e0fd407e9595001a8b2106d1923e58335"
+        },
+        {
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "312765279b6ef9041d365890cf692e7d5d6593d6481487aacc1cfe06e612265b"
+        },
+        {
+          "label": "12. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "07f3e8b19d7d1c21604bf2b48847565b549db9c6a17e8141240f9c30d9b47a5a"
+        },
+        {
+          "label": "12. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "07f3e8b19d7d1c21604bf2b48847565b549db9c6a17e8141240f9c30d9b47a5a"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-2002-REG-9-12-05",
+      "paperId": "NOM-2002-REG-9-12",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Oleg Mushkarov, Nikolai Nikolov · април 2002 г. · МОН · копие от „Заная“",
+      "citations": [
+        {
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b9f98abca2f35277c31b9f665c95040e93ba29f4cbd7a936c7a9287d8db4ba21"
+        },
+        {
+          "label": "9. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "832428336af3e6259cdd33ca439bc02ed34d31f7a878958d4edf634508c8f688"
+        },
+        {
+          "label": "9. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "832428336af3e6259cdd33ca439bc02ed34d31f7a878958d4edf634508c8f688"
+        },
+        {
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "120396e4276f7be41074a18b916d4349ea3b57ca3c9ab4fc2e92f812c5c89a65"
+        },
+        {
+          "label": "10. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3d323eab50e70203b65400a66cc0cfb8e13d7daeed24bdc14350ebc13e8f7ccf"
+        },
+        {
+          "label": "10. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3d323eab50e70203b65400a66cc0cfb8e13d7daeed24bdc14350ebc13e8f7ccf"
+        },
+        {
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "deaba18d802042c4d24d74f4110641b82cbc2df7fb66147f345b40afff436866"
+        },
+        {
+          "label": "11. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9c30a45cc9a3279fcccec5905869961e0fd407e9595001a8b2106d1923e58335"
+        },
+        {
+          "label": "11. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9c30a45cc9a3279fcccec5905869961e0fd407e9595001a8b2106d1923e58335"
+        },
+        {
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "312765279b6ef9041d365890cf692e7d5d6593d6481487aacc1cfe06e612265b"
+        },
+        {
+          "label": "12. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "07f3e8b19d7d1c21604bf2b48847565b549db9c6a17e8141240f9c30d9b47a5a"
+        },
+        {
+          "label": "12. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "07f3e8b19d7d1c21604bf2b48847565b549db9c6a17e8141240f9c30d9b47a5a"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-2002-REG-9-12-06",
+      "paperId": "NOM-2002-REG-9-12",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Aleksander Ivanov · април 2002 г. · МОН · копие от „Заная“",
+      "citations": [
+        {
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b9f98abca2f35277c31b9f665c95040e93ba29f4cbd7a936c7a9287d8db4ba21"
+        },
+        {
+          "label": "9. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "832428336af3e6259cdd33ca439bc02ed34d31f7a878958d4edf634508c8f688"
+        },
+        {
+          "label": "9. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-9-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "832428336af3e6259cdd33ca439bc02ed34d31f7a878958d4edf634508c8f688"
+        },
+        {
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "120396e4276f7be41074a18b916d4349ea3b57ca3c9ab4fc2e92f812c5c89a65"
+        },
+        {
+          "label": "10. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3d323eab50e70203b65400a66cc0cfb8e13d7daeed24bdc14350ebc13e8f7ccf"
+        },
+        {
+          "label": "10. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-10-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3d323eab50e70203b65400a66cc0cfb8e13d7daeed24bdc14350ebc13e8f7ccf"
+        },
+        {
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "deaba18d802042c4d24d74f4110641b82cbc2df7fb66147f345b40afff436866"
+        },
+        {
+          "label": "11. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9c30a45cc9a3279fcccec5905869961e0fd407e9595001a8b2106d1923e58335"
+        },
+        {
+          "label": "11. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-11-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9c30a45cc9a3279fcccec5905869961e0fd407e9595001a8b2106d1923e58335"
+        },
+        {
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "312765279b6ef9041d365890cf692e7d5d6593d6481487aacc1cfe06e612265b"
+        },
+        {
+          "label": "12. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "07f3e8b19d7d1c21604bf2b48847565b549db9c6a17e8141240f9c30d9b47a5a"
+        },
+        {
+          "label": "12. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-2002-oblasten-krag-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "07f3e8b19d7d1c21604bf2b48847565b549db9c6a17e8141240f9c30d9b47a5a"
+        }
+      ]
+    }
+  ]
+}

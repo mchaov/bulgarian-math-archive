@@ -1,0 +1,226 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2022,
+  "problems": [
+    {
+      "id": "BMO-2022-FINAL-01",
+      "title": "Успоредна права и среда на хорда",
+      "topic": "Успоредна права и среда на хорда",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "10 точки. Нека \\(ABC\\) е остроъгълен триъгълник с \\(CA\\ne CB\\), описана окръжност \\(\\omega\\) и център на описаната окръжност \\(O\\). Нека \\(t_A\\) и \\(t_B\\) са допирателните към \\(\\omega\\) съответно в \\(A\\) и \\(B\\), които се пресичат в \\(X\\). Нека \\(Y\\) е петата на перпендикуляра от \\(O\\) към отсечката \\(CX\\). Правата през \\(C\\), успоредна на правата \\(AB\\), пресича \\(t_A\\) в \\(Z\\). Докажете, че правата \\(YZ\\) минава през средата на отсечката \\(AC\\).",
+      "answer": "За \\(M=YZ\\cap AC\\) е изпълнено \\(AM=MC\\).",
+      "solution": "Точките \\(O,A,X,B\\) лежат на окръжност с диаметър \\(OX\\). Понеже \\(OY\\perp XC\\), и \\(Y\\) е върху нея. Тогава \\(\\angle AZC=\\angle XAB=\\angle ABX=\\angle AYX\\), следователно \\(C,Y,A,Z\\) лежат на окръжност.\n\nНека \\(M=YZ\\cap AC\\), а \\(CY\\) пресича повторно \\(\\omega\\) в \\(W\\). Получаваме \\(\\angle CYZ=\\angle CAZ=\\angle CWA\\), като второто равенство следва от допирателната \\(ZA\\). Значи \\(\\triangle CWA\\sim\\triangle CYM\\). Понеже \\(OY\\) е перпендикуляр от центъра към хордата \\(CW\\), точката \\(Y\\) е средата ѝ. От подобието \\(CM/CA=CY/CW=1/2\\).",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2022-FINAL-01-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2022-FINAL-01-solution1.png",
+          "role": "solution",
+          "alt": "Подобните триъгълници CWA и CYM и средите Y и M.",
+          "width": 978,
+          "height": 993
+        }
+      ]
+    },
+    {
+      "id": "BMO-2022-FINAL-02",
+      "title": "Подмножество от положителните делители",
+      "topic": "Подмножество от положителните делители",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "statement": "10 точки. Нека \\(a,b\\) и \\(n\\) са положителни цели числа с \\(a>b\\), за които са изпълнени всички условия: (i) \\(a^{2021}\\) дели \\(n\\), (ii) \\(b^{2021}\\) дели \\(n\\), (iii) 2022 дели \\(a-b\\). Докажете, че има подмножество \\(T\\) на множеството от положителните делители на числото \\(n\\), такова че сумата от елементите на \\(T\\) се дели на 2022, но не се дели на \\(2022^2\\).",
+      "answer": "При \\(1011\\mid a\\) вземаме \\(T=\\{1011,1011^2\\}\\), иначе \\(T=\\{a^kb^{2021-k}:0\\le k\\le2021\\}\\).",
+      "solution": "В първия случай и двата елемента делят \\(n\\), а сборът е \\(1011\\cdot1012\\), кратен на 2022, но не на \\(2022^2\\). Иначе поне едно от 3 и 337 не дели \\(a\\).\n\nЗа всяко \\(0\\le k\\le2021\\) числото \\(n^{2021}=n^kn^{2021-k}\\) се дели на \\((a^kb^{2021-k})^{2021}\\). Следователно всички 2022 различни елемента на второто множество делят \\(n\\). Сборът \\(S=(a^{2022}-b^{2022})/(a-b)\\) е сравним с \\(2022a^{2021}\\) по модул 2022.\n\nНека \\(p\\) е едно от простите числа 3 и 337, което не дели \\(a\\). То не дели и \\(b\\), но дели \\(a-b\\). Ако \\(p^t\\) е точната му степен в \\(a-b\\), по лемата за повишаване на показателя в \\(a^{2022}-b^{2022}\\) тя е \\(p^{t+1}\\), защото \\(2022=2\\cdot3\\cdot337\\). Значи \\(p^2\\) не дели \\(S\\) и \\(2022^2\\) също не го дели.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2022-FINAL-03",
+      "title": "Функционално уравнение с кубове",
+      "topic": "Функционално уравнение с кубове",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "B5"
+      ],
+      "statement": "10 точки. Намерете всички функции \\(f:(0,\\infty)\\to(0,\\infty)\\), за които \\(f(y(f(x))^3+x)=x^3f(y)+f(x)\\) за всички \\(x,y>0\\).",
+      "answer": "\\(f(x)=x\\).",
+      "solution": "С \\(y=t/f(x)^3\\) имаме \\(f(x+t)=x^3f(t/f(x)^3)+f(x)\\), значи \\(f\\) е строго растяща. Нека \\(c=f(1)\\). При \\(c<1\\) избираме \\(x=1,y=1/(1-c^3)\\) и получаваме \\(f(y)=f(y)+c\\), невъзможно.\n\nАко \\(c>1\\), нека \\(S_n=1+c^3+\\cdots+c^{3n}\\). От \\(S_n=1+c^3S_{n-1}\\) и уравнението при \\(x=1\\) по индукция \\(f(S_n)=(n+1)c\\). При \\(x=S_{n-1},t=c^{3n}\\) получаваме \\(f(c^{3n-3}/n^3)=c/S_{n-1}^3<c=f(1)\\) за \\(n>1\\). Тогава \\(c^{3n-3}/n^3<1\\), невъзможно за достатъчно голямо \\(n\\).\n\nЗначи \\(c=1\\) и \\(f(y+1)=f(y)+1\\), откъдето \\(f(n)=n\\) за естествените \\(n\\). При \\(x=n,y=m/n\\) имаме \\(mn^2+n=f(mn^2+n)=n^3f(m/n)+n\\), т.е. \\(f(m/n)=m/n\\). Поради строгата монотонност и гъстотата на рационалните числа \\(f(x)=x\\) за всички \\(x>0\\). Проверяваме със заместване.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2022-FINAL-04",
+      "title": "Жаби върху двуцветна решетка",
+      "topic": "Жаби върху двуцветна решетка",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "B3",
+        "B5"
+      ],
+      "statement": "10 точки. Дадена е решетка \\(n\\times n\\) от \\(n^2\\) единични клетки, където \\(n\\ge3\\) е дадено нечетно положително цяло число. Първо Дионис оцветява всяка клетка в червено или синьо. Известно е, че жаба може да скочи от една клетка в друга тогава и само тогава, когато клетките са с еднакъв цвят и имат поне един общ връх. След това Ксантий разглежда оцветяването и поставя върху клетките \\(k\\) жаби така, че всяка от \\(n^2\\) клетки да е достижима от жаба с краен брой скокове (възможно е и нула). Намерете най-малката стойност на \\(k\\), за която това винаги е възможно, независимо от избраното от Дионис оцветяване.",
+      "answer": "\\(k=(n+1)^2/4+1\\).",
+      "solution": "Разглеждаме граф върху \\((n+1)^2\\) възела на решетката. Включваме всяко единично ребро, което разделя клетки с различни цветове. Неизолираните компоненти са границите между едноцветни области, всяка достъпна от една жаба. Всяка такава компонента добавя една област, т.е. при \\(N\\) неизолирани компоненти са нужни \\(N+1\\) жаби.\n\nЪгловите върхове са изолирани, другите гранични имат степен 0 или 1, а вътрешните — 0, 2 или 4. Всяка неизолирана компонента има поне четири върха с изключение на границата на единична ъглова клетка, която има три. Има най-много четири такива изключения. Значи \\(4N-4+4\\le(n+1)^2\\).\n\nПри \\(n=2m+1\\) номерираме редовете и стълбовете от 0 до \\(2m\\). Оцветяваме в червено точно клетките с две четни координати, а останалите в синьо. Червените са \\((m+1)^2\\) отделни клетки, а сините образуват една свързана област. Така границата се достига.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 3,
+          "images": [
+            "BMO-2022-FINAL-04-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2022-FINAL-04-solution1.png",
+          "role": "solution",
+          "alt": "Оцветяването на решетката при n = 9 с 25 отделни клетки и една свързана област.",
+          "width": 405,
+          "height": 396
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2022-FINAL-01",
+      "paperId": "BMO-2022-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2022-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2a546e99ae693cdb096a889570b49d58aac6d3a877f8f55102b065998e6c5800"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2022-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c6fc47ec5de21df82122d72d62b610d17b6c21233afedc2d0a3f54068df44c13"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2022-FINAL-02",
+      "paperId": "BMO-2022-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2022-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2a546e99ae693cdb096a889570b49d58aac6d3a877f8f55102b065998e6c5800"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2022-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c6fc47ec5de21df82122d72d62b610d17b6c21233afedc2d0a3f54068df44c13"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2022-FINAL-03",
+      "paperId": "BMO-2022-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2022-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2a546e99ae693cdb096a889570b49d58aac6d3a877f8f55102b065998e6c5800"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2022-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c6fc47ec5de21df82122d72d62b610d17b6c21233afedc2d0a3f54068df44c13"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2022-FINAL-04",
+      "paperId": "BMO-2022-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2022-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2a546e99ae693cdb096a889570b49d58aac6d3a877f8f55102b065998e6c5800"
+        },
+        {
+          "label": "Решение, с. 6",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2022-9-12-klas-reshenia.pdf#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c6fc47ec5de21df82122d72d62b610d17b6c21233afedc2d0a3f54068df44c13"
+        },
+        {
+          "label": "Решение, с. 7",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2022-9-12-klas-reshenia.pdf#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c6fc47ec5de21df82122d72d62b610d17b6c21233afedc2d0a3f54068df44c13"
+        }
+      ]
+    }
+  ]
+}

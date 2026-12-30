@@ -1,0 +1,35 @@
+# KMS · Коледно математическо състезание
+
+Compare regional copies by content. Several issues have independent English-language papers. Preserve the printed date for grade 10 in 2014 separately from the other grades. A different regional URL can point to the same original.
+
+## Evidence to look for
+
+Recover the end of 2016 grade 6 question 10 and a legible 2015 grade 10 question 8. Verify the 2015 grade 4 date and the 2023 grade 7 key. Check older primary keys, particularly 2009–2016, and the 2006–2008 English papers. Revisit the 2019 links and seek evidence of editions for 2020 and 2021 before assigning positions.
+
+## Where to check
+
+- [СМБ – Плевен · архив на теми и отговори](https://smb-pleven.com/?page_id=207)
+- [СМБ – Изток · задачи и отговори](https://smbiztok.com/)
+- [СМБ – Бургас · издание 2026 г.](https://smbburgas.eu/?p=1771)
+- [Математика за шампиони – Пловдив · архив](https://mathforchamps.eu/kms/)
+- [СМБ – Русе · теми, отговори и решения за 2026 г.](https://smb-ruse.com/?p=2473)
+- [Математика за всеки · копия на теми и ключове за 2005–2018 г.](https://math-bg.com/състезания-и-олимпиади/коледно-математическо-състезание/)
+
+[Paper register](../../sources/papers/KMS.json) · [Document inventory](../../sources/documents.json)
+
+[Current review queue](../tracking.json) · [Source decisions](../../sources/scouting.json) · [Expected materials](../events.json)
+
+## Additional references
+
+These locators include supplementary evidence and unresolved leads. Check the edition and source status before use. Some URLs may be unavailable.
+
+### math-bg.com
+
+- [критериите](https://math-bg.com/wp-content/uploads/2010/01/KMS_2009_1klas.pdf#page=5)
+- [критериите](https://math-bg.com/wp-content/uploads/2013/11/KMS-2012-1_kl_OTG.pdf#page=1)
+- [отговорите](https://math-bg.com/wp-content/uploads/2015/11/KMS-2014-8-kl-Otg.pdf#page=2)
+
+### www.smb-ruse.com
+
+- [общия ключ от СМБ – Русе](https://www.smb-ruse.com/materials/otg_KMS16.pdf#page=1)
+- [общия ключ, с. 6](https://www.smb-ruse.com/materials/otg_KMS16.pdf#page=6)

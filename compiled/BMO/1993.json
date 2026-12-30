@@ -1,0 +1,444 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 1993,
+  "problems": [
+    {
+      "id": "BMO-1993-FINAL-01",
+      "title": "Най-голямата от шест променливи",
+      "type": "algebra",
+      "topic": "Най-голямата от шест променливи",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b, c, d, e и f са реални числа, за които a + b + c + d + e + f = 10, \\((a-1)^2+(b-1)^2+(c-1)^2+(d-1)^2+(e-1)^2+(f-1)^2=6\\). Да се намери най-голямата стойност, която може да приеме числото f.",
+      "responseType": "written",
+      "answer": "\\(f_{\\max}=\\frac{10}3\\) при \\(a=b=c=d=e=\\frac43\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1993-FINAL-01-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1993-FINAL-01-solution-02.png"
+          ]
+        }
+      ],
+      "solution": "Изразяваме сбора и сбора на квадратите на първите пет числа чрез f. Оценката за тях дава граница за f, която се достига при пет равни числа.\n\nС. 44 · 2/2",
+      "images": [
+        {
+          "assetId": "BMO-1993-FINAL-01-solution-01.png",
+          "role": "solution",
+          "width": 1137,
+          "height": 195,
+          "alt": "Доказателство към „Най-голямата от шест променливи“, с. 44, част 1 от 2."
+        },
+        {
+          "assetId": "BMO-1993-FINAL-01-solution-02.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 113,
+          "alt": "Доказателство към „Най-голямата от шест променливи“, с. 44, част 2 от 2."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1993-FINAL-02",
+      "title": "Монотонни числа с най-много 1993 цифри",
+      "type": "counting",
+      "topic": "Монотонни числа с най-много 1993 цифри",
+      "problemTypes": [
+        "D2",
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Едно естествено число с десетично представяне \\(a_N10^N+\\cdots+a_1 10+a_0\\), \\(a_i\\in\\{0,1,\\ldots,9\\}\\) се нарича монотонно, ако \\(a_N\\le a_{N-1}\\le\\cdots\\le a_1\\le a_0\\). Да се намери броят на всички монотонни числа с не повече от 1993 цифри.",
+      "responseType": "written",
+      "answer": "\\(\\binom{2002}{9}-1\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1993-FINAL-02-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1993-FINAL-02-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1993-FINAL-02-solution-03.png"
+          ]
+        }
+      ],
+      "solution": "Допълваме с начални нули до 1993 позиции. Броят на срещанията на всяка цифра определя записа и изключваме записа само от нули.\n\nС. 44 · 2/3\n\nС. 44 · 3/3",
+      "images": [
+        {
+          "assetId": "BMO-1993-FINAL-02-solution-01.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 240,
+          "alt": "Доказателство към „Монотонни числа с най-много 1993 цифри“, с. 44, част 1 от 3."
+        },
+        {
+          "assetId": "BMO-1993-FINAL-02-solution-02.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 198,
+          "alt": "Доказателство към „Монотонни числа с най-много 1993 цифри“, с. 44, част 2 от 3."
+        },
+        {
+          "assetId": "BMO-1993-FINAL-02-solution-03.png",
+          "role": "solution",
+          "width": 1138,
+          "height": 90,
+          "alt": "Доказателство към „Монотонни числа с най-много 1993 цифри“, с. 44, част 3 от 3."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1993-FINAL-03",
+      "title": "Обща допирателна и среда на хорда",
+      "type": "geometry",
+      "topic": "Обща допирателна и среда на хорда",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Окръжностите \\(C_1\\) и \\(C_2\\) с центрове съответно \\(O_1\\) и \\(O_2\\) се допират външно в точка T. Нека C е окръжност с център O такава, че \\(C_1\\) и \\(C_2\\) се допират вътрешно до C съответно в точки A и B. Общата допирателна на \\(C_1\\) и \\(C_2\\) в точката T пресича C в точки K и L. Ако D е средата на отсечката KL, да се докаже, че ∠\\(O_1OO_2\\) = ∠ADB.",
+      "responseType": "written",
+      "answer": "\\(\\angle O_1OO_2=\\angle ADB\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1993-FINAL-03-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1993-FINAL-03-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1993-FINAL-03-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-1993-FINAL-03-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-1993-FINAL-03-solution-05.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "BMO-1993-FINAL-03-solution-06.png"
+          ]
+        }
+      ],
+      "solution": "Вторите пресечни точки на AT и BT с C са краища на диаметър през D. Разпознаваме педален триъгълник и сравняваме ъглите.\n\nС. 45 · 2/6\n\nС. 45 · 3/6\n\nС. 45 · 4/6\n\nС. 45 · 5/6\n\nС. 45 · 6/6",
+      "images": [
+        {
+          "assetId": "BMO-1993-FINAL-03-solution-01.png",
+          "role": "solution",
+          "width": 699,
+          "height": 237,
+          "alt": "Доказателство към „Обща допирателна и среда на хорда“, с. 45, част 1 от 6."
+        },
+        {
+          "assetId": "BMO-1993-FINAL-03-solution-02.png",
+          "role": "solution",
+          "width": 699,
+          "height": 242,
+          "alt": "Доказателство към „Обща допирателна и среда на хорда“, с. 45, част 2 от 6."
+        },
+        {
+          "assetId": "BMO-1993-FINAL-03-solution-03.png",
+          "role": "solution",
+          "width": 699,
+          "height": 125,
+          "alt": "Доказателство към „Обща допирателна и среда на хорда“, с. 45, част 3 от 6."
+        },
+        {
+          "assetId": "BMO-1993-FINAL-03-solution-04.png",
+          "role": "solution",
+          "width": 417,
+          "height": 536,
+          "alt": "Доказателство към „Обща допирателна и среда на хорда“, с. 45, част 4 от 6."
+        },
+        {
+          "assetId": "BMO-1993-FINAL-03-solution-05.png",
+          "role": "solution",
+          "width": 1010,
+          "height": 174,
+          "alt": "Доказателство към „Обща допирателна и среда на хорда“, с. 45, част 5 от 6."
+        },
+        {
+          "assetId": "BMO-1993-FINAL-03-solution-06.png",
+          "role": "solution",
+          "width": 794,
+          "height": 107,
+          "alt": "Доказателство към „Обща допирателна и среда на хорда“, с. 45, част 6 от 6."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1993-FINAL-04",
+      "title": "Равенство на две степени със средно аритметично",
+      "type": "algebra",
+      "topic": "Равенство на две степени със средно аритметично",
+      "problemTypes": [
+        "E5",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека p е просто число и m ≥ 2 е естествено число. Да се докаже, че уравнението \\(\\frac{x^p+y^p}2=\\left(\\frac{x+y}2\\right)^m\\) има решение (x, y) ≠ (1, 1) в естествени числа само при m = p.",
+      "responseType": "written",
+      "answer": "Само при m = p. Тогава x = y > 1.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1993-FINAL-04-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1993-FINAL-04-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1993-FINAL-04-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-1993-FINAL-04-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-1993-FINAL-04-solution-05.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "BMO-1993-FINAL-04-solution-06.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "BMO-1993-FINAL-04-solution-07.png"
+          ]
+        },
+        {
+          "step": 8,
+          "images": [
+            "BMO-1993-FINAL-04-solution-08.png"
+          ]
+        }
+      ],
+      "solution": "Проверяваме случая x = y. За различни x и y изследваме простите делители на изразите в уравнението и стигаме до противоречие.\n\nС. 45 · 2/8\n\nС. 45 · 3/8\n\nС. 46 · 4/8\n\nС. 46 · 5/8\n\nС. 46 · 6/8\n\nС. 46 · 7/8\n\nС. 46 · 8/8",
+      "images": [
+        {
+          "assetId": "BMO-1993-FINAL-04-solution-01.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 211,
+          "alt": "Доказателство към „Равенство на две степени със средно аритметично“, с. 45, част 1 от 8."
+        },
+        {
+          "assetId": "BMO-1993-FINAL-04-solution-02.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 172,
+          "alt": "Доказателство към „Равенство на две степени със средно аритметично“, с. 45, част 2 от 8."
+        },
+        {
+          "assetId": "BMO-1993-FINAL-04-solution-03.png",
+          "role": "solution",
+          "width": 1146,
+          "height": 231,
+          "alt": "Доказателство към „Равенство на две степени със средно аритметично“, с. 45, част 3 от 8."
+        },
+        {
+          "assetId": "BMO-1993-FINAL-04-solution-04.png",
+          "role": "solution",
+          "width": 1139,
+          "height": 171,
+          "alt": "Доказателство към „Равенство на две степени със средно аритметично“, с. 46, част 4 от 8."
+        },
+        {
+          "assetId": "BMO-1993-FINAL-04-solution-05.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 212,
+          "alt": "Доказателство към „Равенство на две степени със средно аритметично“, с. 46, част 5 от 8."
+        },
+        {
+          "assetId": "BMO-1993-FINAL-04-solution-06.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 196,
+          "alt": "Доказателство към „Равенство на две степени със средно аритметично“, с. 46, част 6 от 8."
+        },
+        {
+          "assetId": "BMO-1993-FINAL-04-solution-07.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 210,
+          "alt": "Доказателство към „Равенство на две степени със средно аритметично“, с. 46, част 7 от 8."
+        },
+        {
+          "assetId": "BMO-1993-FINAL-04-solution-08.png",
+          "role": "solution",
+          "width": 1139,
+          "height": 79,
+          "alt": "Доказателство към „Равенство на две степени със средно аритметично“, с. 46, част 8 от 8."
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-1993-FINAL-01",
+      "paperId": "BMO-1993-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Кипър",
+      "citations": [
+        {
+          "label": "Условие, с. 10",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=10",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 44",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=44",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1993-FINAL-02",
+      "paperId": "BMO-1993-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · България",
+      "citations": [
+        {
+          "label": "Условие, с. 10",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=10",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 44",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=44",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1993-FINAL-03",
+      "paperId": "BMO-1993-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Гърция",
+      "citations": [
+        {
+          "label": "Условие, с. 10",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=10",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 45",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=45",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1993-FINAL-04",
+      "paperId": "BMO-1993-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Румъния",
+      "citations": [
+        {
+          "label": "Условие, с. 10",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=10",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 45",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=45",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,575 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2009,
+  "problems": [
+    {
+      "id": "BMO-2009-FINAL-01",
+      "title": "Разлика на степени на три и пет",
+      "type": "arithmetic",
+      "topic": "Разлика на степени на три и пет",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Решете уравнението \\(3^x-5^y=z^2\\) в положителни цели числа.",
+      "responseType": "written",
+      "answer": "Единственото решение е (x, y, z) = (2, 1, 2).",
+      "solution": "По решението на М. Андронаке, Б. Енеску и Д. Шварц. По модул 3 числото \\(-(-1)^y\\) е квадратичен остатък, следователно y е нечетно. По модул 4 числото \\((-1)^x-1\\) е квадратичен остатък, значи x = 2a е четно. Тогава \\(5^y=(3^a-z)(3^a+z)\\).\n\nПонеже 3 не дели z, а z е четно, двата множителя са взаимно прости. По-малкият е 1, по-големият е \\(5^y\\), т.е. \\(2\\cdot3^a=1+5^y\\). По втория довод в публикацията разлагаме дясната страна като \\(6(5^{y-1}-5^{y-2}+\\cdots-5+1)\\). Сборът в скобите е сравним с y по модул 3.\n\nПри a ≥ 2 следва, че 3 дели y, и тъй като y е нечетно, \\(y=3(2n+1)\\). Тогава \\(1+5^3=126\\) дели \\(1+5^y=2\\cdot3^a\\), което е невъзможно заради делителя 7. Значи a = 1, откъдето y = 1 и z = 2. Проверката дава 9 − 5 = 4.",
+      "images": []
+    },
+    {
+      "id": "BMO-2009-FINAL-02",
+      "title": "Две окръжности през пресечната точка на диагоналите на трапец",
+      "type": "geometry",
+      "topic": "Две окръжности през пресечната точка на диагоналите на трапец",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека MN е права, успоредна на страната BC на триъгълника ABC, като M е на страната AB, а N на страната AC. Правите BN и CM се пресичат в точка P. Описаните около триъгълниците BMP и CNP окръжности се пресичат в две различни точки P и Q. Докажете, че ∠BAQ = ∠CAP.",
+      "responseType": "written",
+      "answer": "∠BAQ = ∠CAP.",
+      "solution": "По решението в румънската публикация четириъгълниците BMPQ и CNPQ са вписани. Следователно ∠BQN = ∠BQP + ∠NQP = ∠PMA + ∠NCP = 180° − ∠MAC = 180° − ∠BAN. Значи ABQN е вписан.\n\nНека \\(r_1,r_2\\) са радиусите на окръжностите на △BMP и △CNP. Тогава \\(\\frac{\\sin\\angle BAQ}{\\sin\\angle CAQ}=\\frac{BQ}{NQ}=\\frac{2r_1\\sin\\angle BPQ}{2r_2\\sin\\angle NPQ}=\\frac{r_1}{r_2}\\). От MN ∥ BC имаме \\(\\frac{\\sin\\angle CAP}{\\sin\\angle MAP}=\\frac{PC}{MP}\\cdot\\frac{AM}{AC}=\\frac{BC}{MN}\\cdot\\frac{AM}{AC}=\\frac{AM}{AN}=\\frac{BM}{CN}=\\frac{r_1}{r_2}\\).\n\nНека α = ∠BAQ, β = ∠CAP и x = ∠PAQ. От равенството на отношенията следва \\(\\sin\\alpha\\sin(\\alpha+x)=\\sin\\beta\\sin(\\beta+x)\\), т.е. \\(\\cos(2\\alpha+x)=\\cos(2\\beta+x)\\). Понеже α + x + β = ∠BAC < 180°, получаваме α = β.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2009-FINAL-02-solution-01.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2009-FINAL-02-solution-01.png",
+          "role": "solution",
+          "width": 336,
+          "height": 240,
+          "alt": "Успоредна на BC права MN, пресечна точка P и втората обща точка Q на окръжностите."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2009-FINAL-03",
+      "title": "Централносиметричен обход на 96 червени точки",
+      "type": "logic",
+      "topic": "Централносиметричен обход на 96 червени точки",
+      "problemTypes": [
+        "D1",
+        "D5",
+        "C3"
+      ],
+      "isWordProblem": false,
+      "statement": "Правоъгълник с размери 9 × 12 е разделен на единични квадрати. Центровете на всички единични квадрати, с изключение на четирите ъглови квадрата и осемте квадрата, които имат обща страна с някой от тях, са оцветени в червено. Възможно ли е тези червени центрове да се означат с \\(C_1,C_2,\\ldots,C_{96}\\) така, че да са изпълнени и двете условия? (i) Разстоянията \\(C_1C_2,C_2C_3,\\ldots,C_{95}C_{96},C_{96}C_1\\) са равни на \\(\\sqrt{13}\\). (ii) Затворената начупена линия \\(C_1C_2\\ldots C_{96}C_1\\) има център на симетрия.",
+      "responseType": "written",
+      "answer": "Не, такъв централносиметричен обход не съществува.",
+      "solution": "По румънската публикация оцветяваме квадратите шахматно. При разстояние \\(\\sqrt{13}\\) измененията по двете координати са 2 и 3, т.е. цветовете се редуват. Центърът на симетрия трябва да е центърът на правоъгълника.\n\nС (i, j) означаваме центъра в ред i и стълб j. Нека A = (2, 2) и B = (8, 11). Двата пътя от A до B не могат да се разменят при симетрията, защото тогава всеки има 48 ребра, а A и B са с различни цветове. Следователно всеки път е симетричен на себе си и има нечетен брой ребра. Всеки съдържа ребро, което се преобразува в себе си. Единствените възможности са (4, 5)–(6, 8) и (6, 5)–(4, 8).\n\nТочката (2, 2) има само два възможни съседа, (5, 4) и (4, 5). Аналогично за (8, 2), (8, 11) и (2, 11) получаваме задължителния цикъл (4, 5)–(2, 2)–(5, 4)–(8, 2)–(6, 5)–(4, 8)–(2, 11)–(5, 9)–(8, 11)–(6, 8)–(4, 5). Той се затваря, преди да са обходени всички точки.",
+      "images": []
+    },
+    {
+      "id": "BMO-2009-FINAL-04",
+      "title": "Функция върху естествените числа и сбор на два квадрата с тегла",
+      "type": "algebra",
+      "topic": "Функция върху естествените числа и сбор на два квадрата с тегла",
+      "problemTypes": [
+        "E3",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека S е множеството на всички положителни цели числа. Намерете всички функции \\(f:S\\to S\\), за които \\(f(f(m)^2+2f(n)^2)=m^2+2n^2\\) за всички m, n ∈ S.",
+      "responseType": "written",
+      "answer": "Единствено f(k) = k за всяко k ∈ S.",
+      "solution": "По румънската публикация f е инективна. Наистина, ако \\(f(m_1)=f(m_2)\\), сравняваме уравненията с едно и също n и получаваме \\(m_1^2=m_2^2\\). Затова \\(f(m)^2+2f(n)^2=f(p)^2+2f(q)^2\\) точно когато \\(m^2+2n^2=p^2+2q^2\\).\n\nНека a = f(1). Тогава \\(f(3a^2)=3\\) и \\(f(5a^2)^2+2f(a^2)^2=3f(3a^2)^2=27\\). Единствените положителни решения на \\(x^2+2y^2=27\\) са (3, 3) и (5, 1). Инективността изключва първото, т.е. \\(f(a^2)=1,\\ f(5a^2)=5\\). По еквивалентността \\(2f(4a^2)^2-2f(2a^2)^2=25-1=24\\). От \\(x^2-y^2=12\\) получаваме (4, 2), т.е. \\(f(4a^2)=4,\\ f(2a^2)=2\\).\n\nОт \\((k+4)^2+2(k+1)^2=k^2+2(k+3)^2\\) следва \\(f((k+4)a^2)^2=2f((k+3)a^2)^2-2f((k+1)a^2)^2+f(ka^2)^2\\). По индукция \\(f(ka^2)=k\\). В частност \\(f(a^3)=a=f(1)\\), така че a = 1. Получената функция удовлетворява условието.",
+      "images": []
+    },
+    {
+      "id": "BMO-2009-SELECTION-01",
+      "title": "Тетракубове в кубична кутия",
+      "type": "geometry",
+      "topic": "Тетракубове в кубична кутия",
+      "problemTypes": [
+        "C8",
+        "D2",
+        "C4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Ще наричаме поликуб всяко тяло (не непременно изпъкнало), което е съставено от слепени по стените си кубчета с ръб 1. Кубична кутия с ръб 50 е запълнена с няколко поликуба 1×1×8 и два тетракуба (това са поликубове, съставени от 4 кубчета с ръб 1). Да се докаже, че двата тетракуба са еднакви.",
+      "responseType": "written",
+      "answer": "Двата тетракуба са еднакви.",
+      "solution": "Разделяме кутията на блокове 2×2×2 с осем еднакво разположени цвята и оцветяваме блоковете шахматно с черни ъгли. Пръчка 1×1×8 покрива четен брой клетки от всеки цвят във всеки вид блок. В черните блокове от всеки цвят има нечетен брой клетки. Значи осемте клетки на тетракубовете са по една от всеки цвят и все в черни блокове. Всеки тетракуб остава в един блок по свързаност. След транслация се допълват до куб 2×2×2, а и при трите разрязвания на такъв куб на два тетракуба те са еднакви.",
+      "images": []
+    },
+    {
+      "id": "BMO-2009-SELECTION-02",
+      "title": "Симетрични центрове",
+      "type": "geometry",
+      "topic": "Симетрични центрове",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълен △ABC. Нека M и N са такива точки съответно от страните AC и BC, че AN = BM = d, където d е диаметърът на окръжността, минаваща през C и средите на отсечките AM и BN. Да се докаже, че центровете на окръжностите, описани около △ABC и △MNC са симетрични относно правата MN.",
+      "responseType": "written",
+      "answer": "Центровете са симетрични спрямо MN.",
+      "solution": "Нека P,Q,S са средите на AM, BN, AB и T е пресечната точка на AN и BM. Тогава SP = SQ = d/2 и ∠ATB = ∠PSQ = 2∠ACB = ∠AOB за центъра O на ABC. Значи A,T,O,B са на една окръжност и △AON ≅ △BOM по две страни и ъгъла между тях. Следователно OM = ON и ∠MON = 2∠ACB = ∠MO₁N за центъра O₁ на MNC. Двата центъра са на симетралата на MN на равни разстояния от MN.",
+      "images": []
+    },
+    {
+      "id": "BMO-2009-SELECTION-03",
+      "title": "Числа, които не са лоши",
+      "type": "arithmetic",
+      "topic": "Числа, които не са лоши",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n ≥ 2009 е нечетно естествено число. Едно естествено число a се нарича “лошо“, ако \\(a^n-a\\) ≡ 0 (mod n²) и 1 ≤ a ≤ n/2009 + 1. Да се докаже, че за безбройно много стойности на n съществуват числа, които не са лоши.",
+      "responseType": "written",
+      "answer": "За безбройно много нечетни n има такива числа.",
+      "solution": "Сравнението се запазва при умножение на две решения. Но ако a е решение, за n − a биномното разложение дава остатък −n по модул n², защото n е нечетно. При n = 2009k + 1 с четно k ≥ 2009 числата 2008, k и k + 1 са в зададените граници. Те не могат да са едновременно лоши, понеже 2008k + (k + 1) = n.",
+      "images": []
+    },
+    {
+      "id": "BMO-2009-SELECTION-04",
+      "title": "Ограниченост на рекурентна редица",
+      "type": "patterns",
+      "topic": "Ограниченост на рекурентна редица",
+      "problemTypes": [
+        "B1",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Съществува ли неограничена редица \\(a_1\\), \\(a_2\\), … от положителни реални числа такива, че \\(a_{n+2}=\\frac1{2009}(a_n+\\frac1{a_{n+1}})\\) при n ≥ 1?",
+      "responseType": "written",
+      "answer": "Не.",
+      "solution": "Нека q = 1/2009, k = q/(1 − q) и \\(b_n=a_{n+1}a_n-k\\). Тогава \\(b_{n+1}=qb_n\\) и \\(a_{n+1}a_n=k+q^{n-1}b_1\\). При b₁ = 0 има период 2. Иначе \\(a_{n+1}/a_{n-1}=(q^{n-1}+c)/(q^{n-2}+c)\\) с c = k/b₁. В публикуваното решение четните и нечетните членове се разглеждат отделно като произведения на тези отношения. В единия случай множителите са под 1. В другия се оценяват чрез експоненти с показатели от сходяща геометрична прогресия, така че произведенията и двете подредици са ограничени.",
+      "images": []
+    },
+    {
+      "id": "BMO-2009-SELECTION-05",
+      "title": "Четвърта и седма степен",
+      "type": "arithmetic",
+      "topic": "Четвърта и седма степен",
+      "problemTypes": [
+        "A5",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че не съществуват цели числа x и y, за които уравнението x⁴ + y⁷ = 31¹⁰ е удовлетворено.",
+      "responseType": "written",
+      "answer": "Няма целочислени решения.",
+      "solution": "По модул 29 четвъртите степени са 0, 1, 7, 16, 20, 23, 24, 25, а седмите са 0, 1, 12, 17, 28. Дясната страна дава 2¹⁰ ≡ 9. Никоя сума от двата списъка не дава 9 по модул 29.",
+      "images": []
+    },
+    {
+      "id": "BMO-2009-SELECTION-06",
+      "title": "Десет лъча от вътрешна точка",
+      "type": "geometry",
+      "topic": "Десет лъча от вътрешна точка",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са окръжност k и точка P, вътрешна за k. Точките \\(A_{1}\\), \\(A_{2}\\), …, \\(A_{10}\\) са разположени по k така, че ∠\\(A_{1}\\)P\\(A_{2}\\) = ∠\\(A_{2}\\)P\\(A_{3}\\) = ⋯ = ∠\\(A_{9}\\)P\\(A_{10}\\) = 36°. Да се докаже, че P\\(A_{1}\\) + P\\(A_{3}\\) + P\\(A_{5}\\) + P\\(A_{7}\\) + P\\(A_{9}\\) = P\\(A_{2}\\) + P\\(A_{4}\\) + P\\(A_{6}\\) + P\\(A_{8}\\) + P\\(A_{10}\\)",
+      "responseType": "written",
+      "answer": "Двете суми са равни.",
+      "solution": "Концентричната окръжност през P пресича първите пет прави в B₁ до B₅, образуващи правилен петоъгълник. Избираме номерацията така, че точките са върху отсечките. Понеже B₁A₁ = PA₆ и аналогично за останалите, остава PB₁ + PB₃ + PB₅ = PB₂ + PB₄. При страна d и диагонал e теоремата на Птолемей дава e·PB₁ = e·PB₂ − d·PB₄, e·PB₃ = d·PB₂ + d·PB₄ и e·PB₅ = e·PB₄ − d·PB₂. Събираме и делим на e.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2009-SELECTION-06-solution.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2009-SELECTION-06-solution.png",
+          "role": "solution",
+          "width": 417,
+          "height": 432,
+          "alt": "Петоъгълникът върху концентричната окръжност и лъчите през P."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2009-SELECTION-07",
+      "title": "Връх, свързан с всички останали",
+      "type": "logic",
+      "topic": "Връх, свързан с всички останали",
+      "problemTypes": [
+        "D5"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е граф с n върха и k е естествено число, 1 < k ≤ n. Известно е, че измежду всеки k върха на графа съществува връх, свързан с останалите k −1 върха. Да се намерят всички стойности на n и k, за които в графа със сигурност има връх от степен n −1.",
+      "responseType": "written",
+      "answer": "При четно n — четно k. При нечетно n — всяко допустимо k.",
+      "solution": "За четно n и нечетно k пълният граф без ребрата на разбиение на двойки е контрапример, тъй като всяка нечетна група включва непълна двойка. При k = 2 графът е пълен. При k = 3 и нечетно n премахваме два несвързани върха. Всички останали са свързани с тях и прилагаме индукция от n = 3. За преход от k − 2 към k или условието е вярно за k − 2, или има лоша група от k − 2 върха. При добавяне на произволни два други те са свързани помежду си и един от тях с цялата група. Всички външни са взаимно свързани, значи този връх е търсеният.",
+      "images": []
+    },
+    {
+      "id": "BMO-2009-SELECTION-08",
+      "title": "Неравенство с ограничено произведение",
+      "type": "algebra",
+      "topic": "Неравенство с ограничено произведение",
+      "problemTypes": [
+        "E1",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че ако a, b и c са реални числа, за които a + b + c = 3 и abc ≥−4, то 5(ab + bc + ca) ≤ 12 + 3abc. Кога се достига равенство?",
+      "responseType": "written",
+      "answer": "Равенство за (1, 1, 1) и пермутациите на (−1, 2, 2).",
+      "solution": "Нека p = abc, q = ab + bc + ca. Полиномът x³ − 3x² + qx − p има три реални корена, затова q ≤ 3 и произведението от стойностите в критичните точки 1 ± √(1 − q/3) е неположително. След заместване 27(2 + p − q)² ≤ 4(3 − q)³. За q ≥ 0 получаваме 12 + 3p − 5q ≥ 2(3 − q)(1 − √(1 − q/3)) ≥ 0, а за q < 0 използваме p ≥ −4. Равенството изисква q = 3 или q = 0 и p = −4, откъдето следват посочените тройки.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2009-FINAL-01",
+      "paperId": "BMO-2009-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "credit": "БОМ · Гърция · превод от английски на български · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2009-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b926207d047e83e14b935a76e8ad4ea208a9a81fa352320e7095fbf70df33a8f"
+        },
+        {
+          "label": "Публикация с условието и решение от М. Андронаке, Б. Енеску и Д. Шварц, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2009-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "afeb49ccfaec5d1ec29598a11b0591fa0bec7732d6cc5aed92419884c0e6a501"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2009-FINAL-02",
+      "paperId": "BMO-2009-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "credit": "БОМ · Молдова · превод от английски на български · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2009-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b926207d047e83e14b935a76e8ad4ea208a9a81fa352320e7095fbf70df33a8f"
+        },
+        {
+          "label": "Публикация с условието и решение от М. Андронаке, Б. Енеску и Д. Шварц, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2009-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "afeb49ccfaec5d1ec29598a11b0591fa0bec7732d6cc5aed92419884c0e6a501"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2009-FINAL-03",
+      "paperId": "BMO-2009-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "credit": "БОМ · България · превод от английски на български · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2009-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b926207d047e83e14b935a76e8ad4ea208a9a81fa352320e7095fbf70df33a8f"
+        },
+        {
+          "label": "Публикация с условието и решение от М. Андронаке, Б. Енеску и Д. Шварц, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2009-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "afeb49ccfaec5d1ec29598a11b0591fa0bec7732d6cc5aed92419884c0e6a501"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2009-FINAL-04",
+      "paperId": "BMO-2009-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "credit": "БОМ · България · превод от английски на български · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2009-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b926207d047e83e14b935a76e8ad4ea208a9a81fa352320e7095fbf70df33a8f"
+        },
+        {
+          "label": "Публикация с условието и решение от М. Андронаке, Б. Енеску и Д. Шварц, с. 5",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2009-9-12-klas-reshenia.pdf#page=5",
+          "roles": [
+            "question"
+          ],
+          "documentId": "afeb49ccfaec5d1ec29598a11b0591fa0bec7732d6cc5aed92419884c0e6a501"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2009-SELECTION-01",
+      "paperId": "BMO-2009-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Николай Белухов · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2009-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "745298204dbe5a2104c368985a367a6072043841032fdd527091f51fd1b7451a"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2009-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1bca27ee8c634219c34c209ce6d4591e0d254eb989fc2df22acdff78e1d92aba"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2009-SELECTION-02",
+      "paperId": "BMO-2009-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Хаим Хаимов · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2009-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "745298204dbe5a2104c368985a367a6072043841032fdd527091f51fd1b7451a"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2009-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1bca27ee8c634219c34c209ce6d4591e0d254eb989fc2df22acdff78e1d92aba"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2009-SELECTION-03",
+      "paperId": "BMO-2009-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Български математически състезания · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2009-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "745298204dbe5a2104c368985a367a6072043841032fdd527091f51fd1b7451a"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2009-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1bca27ee8c634219c34c209ce6d4591e0d254eb989fc2df22acdff78e1d92aba"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2009-SELECTION-04",
+      "paperId": "BMO-2009-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Николай Николов · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2009-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "745298204dbe5a2104c368985a367a6072043841032fdd527091f51fd1b7451a"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2009-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1bca27ee8c634219c34c209ce6d4591e0d254eb989fc2df22acdff78e1d92aba"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2009-SELECTION-05",
+      "paperId": "BMO-2009-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Петър Бойваленков · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2009-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "745298204dbe5a2104c368985a367a6072043841032fdd527091f51fd1b7451a"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2009-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1bca27ee8c634219c34c209ce6d4591e0d254eb989fc2df22acdff78e1d92aba"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2009-SELECTION-06",
+      "paperId": "BMO-2009-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Николай Белухов · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2009-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "745298204dbe5a2104c368985a367a6072043841032fdd527091f51fd1b7451a"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2009-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1bca27ee8c634219c34c209ce6d4591e0d254eb989fc2df22acdff78e1d92aba"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2009-SELECTION-07",
+      "paperId": "BMO-2009-SELECTION",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Български математически състезания · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2009-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "745298204dbe5a2104c368985a367a6072043841032fdd527091f51fd1b7451a"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2009-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1bca27ee8c634219c34c209ce6d4591e0d254eb989fc2df22acdff78e1d92aba"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2009-SELECTION-08",
+      "paperId": "BMO-2009-SELECTION",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Николай Николов · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2009-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "745298204dbe5a2104c368985a367a6072043841032fdd527091f51fd1b7451a"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2009-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1bca27ee8c634219c34c209ce6d4591e0d254eb989fc2df22acdff78e1d92aba"
+        }
+      ]
+    }
+  ]
+}

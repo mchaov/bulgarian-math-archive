@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "export.schema.json",
+  "title": "Bulgarian Mathematical Archive • Export",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "language": {
+      "enum": [
+        "bg"
+      ]
+    },
+    "collections": {
+      "$ref": "collection.schema.json"
+    },
+    "competitions": {
+      "$ref": "competition.schema.json"
+    },
+    "classifications": {
+      "$ref": "classification.schema.json"
+    },
+    "responseTypes": {
+      "$ref": "response.schema.json"
+    },
+    "editions": {
+      "type": "array",
+      "items": {
+        "$ref": "edition.schema.json"
+      }
+    },
+    "registers": {
+      "type": "array",
+      "items": {
+        "$ref": "paper.schema.json"
+      }
+    },
+    "documents": {
+      "$ref": "document.schema.json"
+    },
+    "assets": {
+      "$ref": "asset.schema.json"
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "$schema": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    }
+  },
+  "required": [
+    "version",
+    "language",
+    "collections",
+    "competitions",
+    "classifications",
+    "responseTypes",
+    "editions",
+    "registers",
+    "documents",
+    "assets",
+    "counts",
+    "sha256"
+  ],
+  "additionalProperties": false
+}

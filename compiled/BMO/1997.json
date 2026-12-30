@@ -1,0 +1,282 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 1997,
+  "problems": [
+    {
+      "id": "BMO-1997-FINAL-01",
+      "title": "Четириъгълник със сбор на квадрати, равен на удвоеното лице",
+      "type": "geometry",
+      "topic": "Четириъгълник със сбор на квадрати, равен на удвоеното лице",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека O е вътрешна точка за изпъкнал четириъгълник ABCD с лице S така, че \\(OA^2+OB^2+OC^2+OD^2=2S\\). Да се докаже, че ABCD е квадрат с център O.",
+      "responseType": "written",
+      "answer": "ABCD е квадрат с център O.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1997-FINAL-01-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1997-FINAL-01-solution-02.png"
+          ]
+        }
+      ],
+      "solution": "Изразяваме лицето чрез четирите триъгълника с връх O. Равенството налага равни разстояния до върховете и четири прави ъгъла при O.\n\nС. 53 · 2/2",
+      "images": [
+        {
+          "assetId": "BMO-1997-FINAL-01-solution-01.png",
+          "role": "solution",
+          "width": 847,
+          "height": 227,
+          "alt": "Доказателство към „Четириъгълник със сбор на квадрати, равен на удвоеното лице“, с. 53, част 1 от 2."
+        },
+        {
+          "assetId": "BMO-1997-FINAL-01-solution-02.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 144,
+          "alt": "Доказателство към „Четириъгълник със сбор на квадрати, равен на удвоеното лице“, с. 53, част 2 от 2."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1997-FINAL-02",
+      "title": "Разделяне на двойки чрез подмножества",
+      "type": "counting",
+      "topic": "Разделяне на двойки чрез подмножества",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека S е множество с n ≥ 2 елемента и \\(A_1,A_2,\\ldots,A_m\\) (m ≥ 2) са подмножества на S със следното свойство: за всеки два различни елемента x и y на S съществува подмножество \\(A_i\\), което съдържа точно единия от тях. Да се докаже, че \\(2^m\\ge n\\).",
+      "responseType": "written",
+      "answer": "\\(2^m\\ge n\\).",
+      "solution": "Нека \\(S=\\{x_1,x_2,\\ldots,x_n\\}\\). На всеки елемент съпоставяме множеството от онези \\(A_i\\), които го съдържат. От условието следва, че на различни елементи съответстват различни множества. Броят на всички подмножества на множеството \\(\\{A_1,A_2,\\ldots,A_m\\}\\) е равен на \\(2^m\\) и този брой е не по-малък от броя n на елементите на S.",
+      "images": []
+    },
+    {
+      "id": "BMO-1997-FINAL-03",
+      "title": "Пресечна точка на допирателна и две прави",
+      "type": "geometry",
+      "topic": "Пресечна точка на допирателна и две прави",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(C_1\\) и \\(C_2\\) са две окръжности, които се допират външно в точка D, а Γ е окръжност, която се допира вътрешно до \\(C_1\\) и \\(C_2\\) съответно в точки B и C. Означаваме с A едната от двете пресечни точки на Γ с общата допирателна на \\(C_1\\) и \\(C_2\\) през D. Ако K и L са пресечните точки на AB и AC съответно с \\(C_1\\) и \\(C_2\\), а M и N са пресечните точки на BC съответно с \\(C_1\\) и \\(C_2\\), да се докаже, че правите AD, KM и LN се пресичат в една точка.",
+      "responseType": "written",
+      "answer": "Правите AD, KM и LN се пресичат в една точка.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1997-FINAL-03-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1997-FINAL-03-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1997-FINAL-03-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-1997-FINAL-03-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-1997-FINAL-03-solution-05.png"
+          ]
+        }
+      ],
+      "solution": "Прилагаме инверсия с център A и радиус AD. Използваме образите на окръжностите и правите, за да установим общата точка.\n\nС. 53 · 2/5\n\nС. 53 · 3/5\n\nС. 53 · 4/5\n\nС. 53 · 5/5",
+      "images": [
+        {
+          "assetId": "BMO-1997-FINAL-03-solution-01.png",
+          "role": "solution",
+          "width": 656,
+          "height": 237,
+          "alt": "Доказателство към „Пресечна точка на допирателна и две прави“, с. 53, част 1 от 5."
+        },
+        {
+          "assetId": "BMO-1997-FINAL-03-solution-02.png",
+          "role": "solution",
+          "width": 656,
+          "height": 242,
+          "alt": "Доказателство към „Пресечна точка на допирателна и две прави“, с. 53, част 2 от 5."
+        },
+        {
+          "assetId": "BMO-1997-FINAL-03-solution-03.png",
+          "role": "solution",
+          "width": 656,
+          "height": 45,
+          "alt": "Доказателство към „Пресечна точка на допирателна и две прави“, с. 53, част 3 от 5."
+        },
+        {
+          "assetId": "BMO-1997-FINAL-03-solution-04.png",
+          "role": "solution",
+          "width": 457,
+          "height": 505,
+          "alt": "Доказателство към „Пресечна точка на допирателна и две прави“, с. 53, част 4 от 5."
+        },
+        {
+          "assetId": "BMO-1997-FINAL-03-solution-05.png",
+          "role": "solution",
+          "width": 884,
+          "height": 44,
+          "alt": "Доказателство към „Пресечна точка на допирателна и две прави“, с. 53, част 5 от 5."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1997-FINAL-04",
+      "title": "Функция с аргумент xf(x) + f(y)",
+      "type": "algebra",
+      "topic": "Функция с аргумент xf(x) + f(y)",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички функции f : R → R такива, че f(xf(x) + f(y)) = \\((f(x))^2\\) + y за произволни x, y ∈ R.",
+      "responseType": "written",
+      "answer": "f(x) = x за всяко x или f(x) = −x за всяко x.",
+      "solution": "При x = 0 следва, че \\(f(f(y))=y+(f(0))^2\\). В частност, f(f(y)), а оттам и f(y), приема всяка стойност. Тогава, ако \\(f(x_0)=0\\) след заместване в уравнението получаваме, че f(f(y)) = y, откъдето f(0) = 0. Сега при y = 0 от условието получаваме, че \\(f(xf(x))=(f(x))^2\\). Следователно \\((f(x))^2=f(xf(x))=f(f(f(x))\\cdot f(x))=[f(f(x))]^2=x^2\\), и значи \\((f(x))^2=x^2\\).\n\nАко f(x) = x и f(y) = −y за някои x и y, от условието следва, че \\(f(x^2-y)=x^2+y\\). Оттук \\(\\pm(x^2-y)=x^2+y\\), т.е. x = 0 или y = 0. И така, f(x) = x за всяко x или f(x) = −x за всяко x, като очевидно и двете функции са решения.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-1997-FINAL-01",
+      "paperId": "BMO-1997-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Югославия",
+      "citations": [
+        {
+          "label": "Условие, с. 14",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=14",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 53",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=53",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1997-FINAL-02",
+      "paperId": "BMO-1997-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Югославия",
+      "citations": [
+        {
+          "label": "Условие, с. 14",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=14",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 53",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=53",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1997-FINAL-03",
+      "paperId": "BMO-1997-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Гърция",
+      "citations": [
+        {
+          "label": "Условие, с. 14",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=14",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 53",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=53",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1997-FINAL-04",
+      "paperId": "BMO-1997-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · България",
+      "citations": [
+        {
+          "label": "Условие, с. 14",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=14",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 54",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=54",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    }
+  ]
+}

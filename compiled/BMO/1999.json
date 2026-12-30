@@ -1,0 +1,352 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 1999,
+  "problems": [
+    {
+      "id": "BMO-1999-FINAL-01",
+      "title": "Симетрични точки на средата на дъга",
+      "type": "geometry",
+      "topic": "Симетрични точки на средата на дъга",
+      "problemTypes": [
+        "C6",
+        "C3"
+      ],
+      "isWordProblem": false,
+      "statement": "В остроъгълен △ABC точката D е средата на дъгата BC от описаната около триъгълника окръжност, несъдържаща точка A. Симетричните точки на D относно правата BC и центъра на описаната окръжност са означени съответно с E и F. Нека K е средата на отсечката EA. Да се докаже, че: а) точката K лежи на окръжността, минаваща през средите на страните на триъгълника; б) правата, минаваща през K и средата на BC, е перпендикулярна на AF.",
+      "responseType": "written",
+      "answer": "а) K лежи на окръжността през средите на страните. б) Правата през K и средата на BC е перпендикулярна на AF.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1999-FINAL-01-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1999-FINAL-01-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1999-FINAL-01-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-1999-FINAL-01-solution-04.png"
+          ]
+        }
+      ],
+      "solution": "Разглеждаме триъгълника от средите на страните. После използваме средна отсечка в △AED и факта, че DF е диаметър.\n\nС. 56 · 2/4\n\nС. 56 · 3/4\n\nС. 56 · 4/4",
+      "images": [
+        {
+          "assetId": "BMO-1999-FINAL-01-solution-01.png",
+          "role": "solution",
+          "width": 529,
+          "height": 239,
+          "alt": "Доказателство към „Симетрични точки на средата на дъга“, с. 56, част 1 от 4."
+        },
+        {
+          "assetId": "BMO-1999-FINAL-01-solution-02.png",
+          "role": "solution",
+          "width": 529,
+          "height": 240,
+          "alt": "Доказателство към „Симетрични точки на средата на дъга“, с. 56, част 2 от 4."
+        },
+        {
+          "assetId": "BMO-1999-FINAL-01-solution-03.png",
+          "role": "solution",
+          "width": 492,
+          "height": 443,
+          "alt": "Доказателство към „Симетрични точки на средата на дъга“, с. 56, част 3 от 4."
+        },
+        {
+          "assetId": "BMO-1999-FINAL-01-solution-04.png",
+          "role": "solution",
+          "width": 1139,
+          "height": 81,
+          "alt": "Доказателство към „Симетрични точки на средата на дъга“, с. 56, част 4 от 4."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1999-FINAL-02",
+      "title": "Числа, кратни на p, получени от квадрат и куб",
+      "type": "arithmetic",
+      "topic": "Числа, кратни на p, получени от квадрат и куб",
+      "problemTypes": [
+        "A5",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека p е просто число такова, че 3 дели p −2. Разглеждаме множеството \\(S=\\{y^2-x^3-1:0\\le x,y\\le p-1\\}\\). Да се докаже, че най-много p −1 елемента на S се делят на p.",
+      "responseType": "written",
+      "answer": "Най-много p − 1 елемента на S се делят на p.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1999-FINAL-02-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1999-FINAL-02-solution-02.png"
+          ]
+        }
+      ],
+      "solution": "При фиксирано y разглеждаме кубовете по модул p. Отчитаме, че различни двойки могат да определят един и същ елемент на S.\n\nС. 56 · 2/2",
+      "images": [
+        {
+          "assetId": "BMO-1999-FINAL-02-solution-01.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 199,
+          "alt": "Доказателство към „Числа, кратни на p, получени от квадрат и куб“, с. 56, част 1 от 2."
+        },
+        {
+          "assetId": "BMO-1999-FINAL-02-solution-02.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 83,
+          "alt": "Доказателство към „Числа, кратни на p, получени от квадрат и куб“, с. 56, част 2 от 2."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1999-FINAL-03",
+      "title": "Ортогонални проекции на медицентъра",
+      "type": "geometry",
+      "topic": "Ортогонални проекции на медицентъра",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "В остроъгълен △ABC точките M, N и P са петите на перпендикулярите от медицентъра G на триъгълника към страните му. Да се докаже, че \\(\\frac4{27}<\\frac{S_{MNP}}{S_{ABC}}\\le\\frac14\\).",
+      "responseType": "written",
+      "answer": "\\(\\frac4{27}<\\frac{S_{MNP}}{S_{ABC}}\\le\\frac14\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1999-FINAL-03-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1999-FINAL-03-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1999-FINAL-03-solution-03.png"
+          ]
+        }
+      ],
+      "solution": "Използваме формула на Ойлер за лицето на педалния триъгълник и положението на ортоцентъра в остроъгълния триъгълник.\n\nС. 56 · 2/3\n\nС. 56 · 3/3",
+      "images": [
+        {
+          "assetId": "BMO-1999-FINAL-03-solution-01.png",
+          "role": "solution",
+          "width": 1153,
+          "height": 243,
+          "alt": "Доказателство към „Ортогонални проекции на медицентъра“, с. 56, част 1 от 3."
+        },
+        {
+          "assetId": "BMO-1999-FINAL-03-solution-02.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 226,
+          "alt": "Доказателство към „Ортогонални проекции на медицентъра“, с. 56, част 2 от 3."
+        },
+        {
+          "assetId": "BMO-1999-FINAL-03-solution-03.png",
+          "role": "solution",
+          "width": 1138,
+          "height": 80,
+          "alt": "Доказателство към „Ортогонални проекции на медицентъра“, с. 56, част 3 от 3."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1999-FINAL-04",
+      "title": "Сборове за растяща редица и броя на членовете до k",
+      "type": "patterns",
+      "topic": "Сборове за растяща редица и броя на членовете до k",
+      "problemTypes": [
+        "B1",
+        "E2",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(0\\le x_0\\le x_1\\le\\cdots\\le x_n\\le\\ldots\\) е растяща редица от неотрицателни цели числа такава, че за всяко k ≥ 0 броят на членовете на редицата, които са по-малки или равни на k е краен. Означаваме този брой с \\(y_k\\). Да се докаже, че за всеки две положителни цели числа m и n e в сила неравенството \\(\\sum_{i=0}^{n} x_i+\\sum_{j=0}^m y_j\\ge(n+1)(m+1)\\).",
+      "responseType": "written",
+      "answer": "\\(\\sum_{i=0}^n x_i+\\sum_{j=0}^m y_j\\ge(n+1)(m+1)\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1999-FINAL-04-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1999-FINAL-04-solution-02.png"
+          ]
+        }
+      ],
+      "solution": "В сборника след i = липсва началният индекс. В Crux и в решението сумата започва от 0. Доказваме с индукция по m + n.\n\nС. 57 · 2/2",
+      "images": [
+        {
+          "assetId": "BMO-1999-FINAL-04-solution-01.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 229,
+          "alt": "Доказателство към „Сборове за растяща редица и броя на членовете до k“, с. 57, част 1 от 2."
+        },
+        {
+          "assetId": "BMO-1999-FINAL-04-solution-02.png",
+          "role": "solution",
+          "width": 1119,
+          "height": 242,
+          "alt": "Доказателство към „Сборове за растяща редица и броя на членовете до k“, с. 57, част 2 от 2."
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-1999-FINAL-01",
+      "paperId": "BMO-1999-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Турция",
+      "citations": [
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 56",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=56",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1999-FINAL-02",
+      "paperId": "BMO-1999-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · България",
+      "citations": [
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 56",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=56",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1999-FINAL-03",
+      "paperId": "BMO-1999-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Албания",
+      "citations": [
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 56",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=56",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1999-FINAL-04",
+      "paperId": "BMO-1999-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Румъния",
+      "citations": [
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 57",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=57",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Crux · условие, с. 8",
+          "url": "https://cms.math.ca/wp-content/uploads/crux-pdfs/CRUXv28n1.pdf#page=8",
+          "roles": [
+            "question"
+          ],
+          "documentId": "03d8fc924fbd927f0b6f9882e4866c0fcab9a0f7ab882c1f3f62d02a450b8979"
+        }
+      ]
+    }
+  ]
+}

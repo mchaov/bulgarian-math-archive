@@ -1,0 +1,665 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "PMS",
+  "year": 2000,
+  "problems": [
+    {
+      "id": "PMS-2000-MAIN-8-01",
+      "title": "Интервал с дължина две",
+      "topic": "Интервал с дължина две",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "E3"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека f(x) е линейна функция, за която f(0) = −5 и f(f(0)) = −15. Намерете всички стойности на m, за които множеството от решенията на неравенството f(x) · f(m − x) > 0 е интервал с дължина 2.",
+      "answer": "m = 3 и m = 7.",
+      "solution": "Нека f(x) = ax + b. От f(0) = −5 следва, че b = −5, а от f(f(0)) = −15, че a = 2. Следователно функцията е f(x) = 2x − 5. Разглеждаме неравенството (2x − 5)(2(m − x) − 5) > 0 ⇔ (2x − 5)(2m − 5 − 2x) > 0. Решението на последното неравенство е интервал с краища \\(\\frac52\\) и \\(\\frac{2m-5}2\\). Следователно \\(\\left|\\frac52-\\frac{2m-5}2\\right|=2\\), откъдето |5 − m| = 2. Накрая получаваме, че m = 3 и m = 7.",
+      "images": []
+    },
+    {
+      "id": "PMS-2000-MAIN-8-02",
+      "title": "Два ъгъла в равнобедрен правоъгълен триъгълник",
+      "topic": "Два ъгъла в равнобедрен правоъгълен триъгълник",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Даден е равнобедрен правоъгълен триъгълник ABC с ∠ACB = 90°. Точка P лежи върху BC, M е средата на AB, а L и N са точки от отсечката AP, за които CN ⟂ AP и AL = CN.\nа) Намерете ∠LMN.\nб) Ако лицето на △ABC е 4 пъти по-голямо от лицето на △LMN, намерете ∠CAP.",
+      "answer": "а) 90°. б) 15°.",
+      "solution": "а) Нека ∠CAP = α. Намираме ∠ACN = 90° − α и ∠MCN = ∠ACN − 45° = 45° − α = ∠LAM. Понеже AM = CM и AL = CN, следва, че △AML ≅ △CMN. Следователно ∠AML = ∠CMN и затова ∠LMN = 90° − ∠AML + ∠CMN = 90°.\n\nб) От △AML ≅ △CMN следва, че LM = MN, и тъй като ∠LMN = 90°, получаваме \\(S_{LMN}=\\frac{MN^2}2\\). Също \\(S_{ABC}=\\frac{AC^2}2\\). Сега от \\(\\frac{4MN^2}2=\\frac{AC^2}2\\) следва, че \\(MN=\\frac{AC}2\\). Да означим с Q средата на AC. Тогава \\(QM=QN=\\frac{AC}2=MN\\). Следователно △QMN е равностранен и ∠QNM = 60°, откъдето ∠QNA = 60° − 45° = 15°. Но AQ = QN и затова ∠CAP = ∠QNA = 15°.",
+      "images": []
+    },
+    {
+      "id": "PMS-2000-MAIN-8-03",
+      "title": "Замени на топки от три цвята",
+      "topic": "Замени на топки от три цвята",
+      "type": "logic",
+      "problemTypes": [
+        "B5",
+        "A5"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "В кутия има 2000 бели топки. Има и достатъчно много бели, зелени и червени топки. Разрешени са следните операции:\n1) Замяна на две бели топки с една зелена топка;\n2) Замяна на две червени топки с една зелена топка;\n3) Замяна на две зелени топки с една бяла и една червена топка;\n4) Замяна на една бяла и една зелена топка с една червена топка;\n5) Замяна на една зелена и една червена топка с една бяла топка;\nа) След краен брой от горните операции в кутията са останали три топки. Докажете, че поне една от тях е зелена.\nб) Възможно ли е след краен брой операции в кутията да остане само една топка?",
+      "answer": "а) Поне една топка е зелена. б) Не.",
+      "solution": "Разглеждаме кутия с x бели, y зелени и z червени топки. Чрез непосредствена проверка се установява, че след прилагане на която и да е от разрешените операции сумата x + 2y + 3z не се променя по модул 4. Понеже началните стойности са x = 2000, y = z = 0, получаваме, че тази сума е сравнима с 0 по модул 4.\n\nа) В кутията има 3 топки и следователно x + y + z = 3. Освен това x + 2y + 3z ≡ 0 (mod 4). Ако в кутията няма зелена топка, то y = 0, следователно x + z = 3 и x + 3z = x + 3(3 − x) ≡ 1 − 2x ≡ 0 (mod 4), което е невъзможно.\n\nб) Да допуснем, че в кутията е останала само една топка. Следователно x + y + z = 1 и x + 2y + 3z ≡ 0 (mod 4), което е невъзможно.",
+      "images": []
+    },
+    {
+      "id": "PMS-2000-MAIN-9-01",
+      "title": "Точно един неотрицателен корен",
+      "topic": "рационално уравнение с параметър и модул",
+      "type": "algebra",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Намерете всички стойности на m, за които уравнението \\((\\frac1{x+m}+\\frac m{x-m}-\\frac{2m}{m^2-x^2})(|x-m|-m)=0\\) има точно един неотрицателен корен.",
+      "answer": "m < 0 и m ≠ −1.",
+      "solution": "Решение: Уравнението \\(\\frac1{x+m}+\\frac m{x-m}-\\frac{2m}{m^2-x^2}=0\\) е еквивалентно (когато x ≠ ±m) на (m + 1)x = −m(m + 1). При m = −1 то има безбройно много корени – всички числа x ≠ ±1. Ако m ≠ −1, получаваме x = −m. Уравнението |x − m| − m = 0 има два корена: x = 0 и x = 2m при m > 0; единствен корен: x = 0 при m = 0 и няма корени при m < 0.\n\nНека m < 0 и m ≠ −1. В този случай уравнението има единствен корен x = −m и той е неотрицателен. Нека m = 0. Тогава уравнението става \\(\\frac1x|x|=0\\), което очевидно няма корени. Нека m > 0. Уравнението има три корена x = −m, x = 0, x = 2m и два от тях са неотрицателни.\n\nТака търсените стойности на m са m < 0 и m ≠ −1.",
+      "images": []
+    },
+    {
+      "id": "PMS-2000-MAIN-9-02",
+      "title": "Прав ъгъл между пети на перпендикуляри",
+      "topic": "геометрично място и вписани ъгли",
+      "type": "geometry",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Даден е остроъгълен триъгълник ABC и нека α, β и γ са ъглите му съответно при A, B и C. За произволна вътрешна точка M означете с A₁, B₁ и C₁ съответно петите на перпендикулярите от M към BC, CA и AB. Намерете геометричното място на точките M, за които триъгълникът A₁B₁C₁ е правоъгълен.",
+      "answer": "Обединението на трите дъги G₁ ∪ G₂ ∪ G₃.",
+      "solution": "Решение: Нека M е точка, такава че ∠A₁C₁B₁ = 90°. Понеже четириъгълникът AC₁MB₁ е вписан, имаме ∠B₁C₁M = ∠B₁AM = x. Аналогично ∠A₁C₁M = ∠A₁BM = y. Означаваме z = ∠AMB. От четириъгълника AMBC следва, че x + γ + y + (360° − z) = 360°. Понеже x + y = ∠A₁C₁B₁ = 90°, получаваме z = 90° + γ. Следователно ∠AMB = 90° + γ.\n\nТака геометричното място на точките M, за които ∠A₁C₁B₁ = 90°, е дъга G₁ във вътрешността на △ABC, от която отсечката AB се вижда под ъгъл 90° + γ. Аналогично може да се докаже, че геометричното място на точките M, за които ∠C₁B₁A₁ = 90°, е дъга G₂ във вътрешността на △ABC, от която AC се вижда под ъгъл 90° + β. Освен това геометричното място на точките M, за които ∠B₁A₁C₁ = 90°, е дъга G₃ във вътрешността на △ABC, от която BC се вижда под ъгъл 90° + α. Търсеното геометрично място е обединението на трите дъги G₁ ∪ G₂ ∪ G₃.",
+      "images": []
+    },
+    {
+      "id": "PMS-2000-MAIN-9-04",
+      "title": "Граници на израз с трети степени",
+      "topic": "дискриминанта и екстремни стойности",
+      "type": "extrema",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Реалните числа x и y са такива, че x² + xy + y² = 1. Ако F = x³y + xy³,\nа) докажете, че F ≥ −2;\nб) намерете най-голямата възможна стойност на F.",
+      "answer": "а) F ≥ −2. б) 2/9.",
+      "solution": "Решение: а) От условието на задачата следва, че (x + y)² = 1 + xy и следователно xy ≥ −1. От друга страна x² + y² = 1 − xy. Така xy ≤ 1, откъдето z = xy ∈ [−1; 1]. Следователно F = xy(x² + y²) = z(1 − z) и неравенството F ≥ −2 е еквивалентно на неравенството z² − z − 2 ≤ 0. Последното е вярно за всяко z ∈ [−1; 2].\n\nб) Да допуснем, че най-голямата стойност на F съществува, и да я означим с A. Това означава, че системата\n\n(1) \\(\\begin{cases}xy(x^2+y^2)=A\\\\xy+(x^2+y^2)=1\\end{cases}\\)\n\nима решение. Ясно е, че t₁ = xy и t₂ = x² + y² са корени на квадратното уравнение t² − t + A = 0. Но t₂ − t₁ = ½(x − y)² + ½(x + y)² ≥ 0 и равенството е невъзможно, понеже тогава x = y = 0, което противоречи на x² + xy + y² = 1. Следователно t₂ > t₁ и така D = 1 − 4A > 0, т.е. A < 1/4.\n\nСистемата (1) е еквивалентна на \\(\\begin{cases}xy=t_1\\\\x^2+y^2=t_2\\end{cases}\\), а последната е еквивалентна на \\(\\begin{cases}(x-y)^2=t_2-2t_1\\\\ (x+y)^2=t_2+2t_1\\end{cases}\\). Последната система има решение тогава и само тогава, когато са изпълнени неравенствата t₂ − 2t₁ ≥ 0 и t₂ + 2t₁ ≥ 0. Достатъчно е да се докаже, че когато A < 1/4, корените t₁ < t₂ на уравнението g(t) = t² − t + A удовлетворяват неравенствата t₂ − 2t₁ ≥ 0 и t₂ + 2t₁ ≥ 0.\n\nАко A = 0, то t₁ = 0 и t₂ = 1 и неравенствата са изпълнени. Ясно е, че можем да разгледаме само случая A ∈ (0; 1/4). Сега t₁ > 0, t₂ > 0 и неравенството t₂ + 2t₁ ≥ 0 е изпълнено. От друга страна t₁ + t₂ = 1 и неравенството t₂ − 2t₁ ≥ 0 е еквивалентно на t₂ ≥ 2/3. Същото неравенство е еквивалентно на t₁ ≤ 1/3.\n\nЗа корените t₁ и t₂ получаваме t₁ ≤ 1/3, t₂ ≥ 2/3, което е еквивалентно на \\(\\begin{cases}g(\\frac13)\\le 0\\\\g(\\frac23)\\le 0.\\end{cases}\\) Следователно A ≤ 2/9. Обратно, ако A = 2/9, то x = y = ±√3/3 удовлетворяват условието на задачата.",
+      "images": []
+    },
+    {
+      "id": "PMS-2000-MAIN-9-05",
+      "title": "Три отражения на права през ортоцентъра",
+      "topic": "осева симетрия и вписани ъгли",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "През ортоцентъра на остроъгълен триъгълник ABC е прекарана права l. Докажете, че правите, симетрични на l относно страните на триъгълника, се пресичат в една точка.",
+      "answer": "Трите прави се пресичат в една точка.",
+      "solution": "Решение: Нека пресечните точки на l със страните AC и BC са съответно Q и P, а пресечната точка на l с продължението на AB е R. Без ограничение на общността A лежи между R и B. Означаваме симетричните точки на H относно AC, BC и AB съответно с B₁, A₁ и C₁. Добре известно е, че A₁, B₁ и C₁ лежат на описаната около △ABC окръжност k. Ясно е също, че симетричните на l прави са B₁Q, A₁P и C₁R.\n\nНека B₁Q ∩ A₁P = S и B₁Q ∩ C₁R = T. Получаваме ∠CB₁Q + ∠CA₁P = ∠CHQ + ∠CHP = 180° и следователно SA₁CB₁ е вписан. Така S = k ∩ B₁Q. От друга страна ∠RC₁A = ∠RHA = ∠AB₁T и следователно B₁ATC₁ е вписан. Откъдето T = k ∩ B₁Q. Това означава, че T ≡ S, което показва, че трите прави се пресичат в една точка.",
+      "images": []
+    },
+    {
+      "id": "PMS-2000-MAIN-10-01",
+      "title": "Сбор от квадратен и кубичен корен",
+      "topic": "ирационално уравнение и монотонност",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "E3"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Решете уравнението \\(\\sqrt x+\\sqrt[3]{x+7}=\\sqrt[4]{x+80}\\).",
+      "answer": "x = 1.",
+      "solution": "Решение: Ясно е, че x ≥ 0. Да отбележим, че x = 1 е корен на уравнението. Ще докажем, че няма други корени. Като повдигнем уравнението на четвърта степен, получаваме\n\n\\(x^2+4(\\sqrt x)^3\\sqrt[3]{x+7}+6(\\sqrt x)^2(\\sqrt[3]{x+7})^2+4(\\sqrt x)(\\sqrt[3]{x+7})^3+(\\sqrt[3]{x+7})^4\\)\n\n= x + 80.\n\nНека \\(f(x)=4(\\sqrt x)^3\\sqrt[3]{x+7}+6(\\sqrt x)^2(\\sqrt[3]{x+7})^2+4(\\sqrt x)(\\sqrt[3]{x+7})^3+(\\sqrt[3]{x+7})^4\\). Очевидно f(x) е растяща функция. Ако x > 1, от неравенствата x² > x, f(x) > f(1) = 80 следва, че x² + f(x) > x + 80, противоречие. Ако x < 1, от неравенствата x² < x, f(x) < f(1) = 80 следва, че x² + f(x) < x + 80, противоречие. С това доказателството завършва.",
+      "images": []
+    },
+    {
+      "id": "PMS-2000-MAIN-10-02",
+      "title": "Допирателна към вписана окръжност и сбор от лица",
+      "topic": "синусова теорема и минимум на отсечка",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Вписаната в равнобедрен △ABC окръжност се допира до бедрата AC и BC съответно в точките M и N. Към по-малката от дъгите \\(\\widehat{MN}\\) е прекарана допирателна t и нека t пресича NC и MC съответно в точките P и Q. Нека T е пресечната точка на правите AP и BQ.\nа) Докажете, че T лежи върху отсечката MN;\nб) Докажете, че сборът от лицата на триъгълниците ATQ и BTP е най-малък, когато t е успоредна на AB.",
+      "answer": "а) T лежи върху отсечката MN. б) Сборът е най-малък при t ∥ AB.",
+      "solution": "Решение: а) Нека вписаната окръжност се допира до AB и PQ съответно в точките R и S. Нека MN и SR пресичат QB съответно в точките T₁ и T₂. Понеже ∠T₁MQ = ∠T₁NC = 180° − ∠T₁NB и ∠MT₁D = ∠BT₁N, от синусовата теорема за △MT₁D и △BT₁N следва, че \\(\\frac{DT_1}{MD}=\\frac{BT_1}{BN}\\), така че \\(\\frac{QT_1}{BT_1}=\\frac{MQ}{BN}\\). По аналогия \\(\\frac{QT_2}{BT_2}=\\frac{SQ}{BR}\\).\n\nСега от MQ = SQ и BN = BR следва, че \\(\\frac{QT_1}{BT_1}=\\frac{QT_2}{BT_2}\\), следователно T₁ = T₂. По същия начин може да се докаже, че AP минава през пресечната точка на MN и SR. Това означава, че AP, BQ, MN и SR се пресичат в T.\n\nб) Имаме \\(S_{ATQ}+S_{BPT}=S_{ABQ}+S_{ABP}-2S_{ABT}\\). Понеже △ABC е равнобедрен, получаваме MN ∥ AB и следователно \\(S_{ABT}\\) е постоянно. Така \\(S_{ATQ}+S_{BPT}\\) е минимален точно когато \\(S_{ABQ}+S_{ABP}\\) е минимален. Последният сбор е равен на\n\n\\(\\frac{AQ\\cdot AB\\sin \\alpha +BP\\cdot AB\\sin \\alpha }2=\\frac{(AQ+BP)AB\\sin \\alpha }2\\),\n\nкъдето α е ъгълът при основата на триъгълника. Следователно е достатъчно да намерим минимума на AQ + BP. Лесно се вижда, че AQ + BP = AM + BN + PQ и следователно трябва да намерим кога PQ е минимално.\n\nНека r е радиусът, а O е центърът на вписаната в △ABC окръжност. Като използваме, че PQ = r(cotg φ + cotg ψ), където φ = ∠OQP, ψ = ∠OPQ, от ABPQ получаваме, че 2φ + 2ψ + 2α = 360°. Следователно φ + ψ = 180° − α. Така PQ = 2r sin α / (cos(φ − ψ) + cos α). Сега е ясно, че PQ е минимално точно когато cos(φ − ψ) = 1, откъдето φ = ψ ⇒ PQ ∥ AB.",
+      "images": []
+    },
+    {
+      "id": "PMS-2000-MAIN-10-03",
+      "title": "Разстояния, кратни на три",
+      "topic": "косинусова теорема и двойно преброяване",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "D3",
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В равнината са дадени n ≥ 4 точки, такива че разстоянието между всеки две от тях е цяло число. Докажете, че поне 1/6 от разстоянията между тях се делят на 3.",
+      "answer": "Поне \\(\\frac16\\binom n2\\) разстояния се делят на 3.",
+      "solution": "Решение: Първо ще покажем, че твърдението от задачата е вярно за n = 4, т.е. за 4 точки с целочислени разстояния между тях поне едно разстояние се дели на 3. Означаваме точките с A, B, C и D (лесно се вижда, че без ограничение на общността ∠BAD = ∠BAC + ∠CAD). По косинусовата теорема за △ABC, △ACD, △ABD получаваме\n\nBC² = AB² + AC² − 2·AB·AC cos α\n\nCD² = AD² + AC² − 2·AD·AC cos β\n\nBD² = AB² + AD² − 2·AB·AD cos γ\n\nкъдето α = ∠BAC, β = ∠CAD, γ = ∠BAD = α + β.\n\nДа предположим, че всички разстояния са цели числа, които не се делят на 3. Следователно AB² ≡ AC² ≡ AD² ≡ BC² ≡ CD² ≡ BD² ≡ 1 (mod 3) и така 2·AB·AC cos α ≡ 2·AD·AC cos β ≡ 2·AB·AD cos γ ≡ 1 (mod 3). Така 2·AB·AC cos α·2·AD·AC cos β ≡ 4·AC²·AB·AD·cos α cos β ≡ AC²·AB·AD·cos α cos β ≡ 1 (mod 3).\n\nДа отбележим, че cos α, cos β и cos γ са рационални числа. Освен това, ако cos α = p/q, cos β = r/s, където p и q, както и r и s са взаимно прости, то p, q, r и s не се делят на 3. Така p² ≡ q² ≡ r² ≡ s² ≡ 1 (mod 3) и\n\n\\(\\cos \\gamma =\\cos \\alpha \\cos \\beta -\\sin \\alpha \\sin \\beta =\\cos \\alpha \\cos \\beta -\\frac{\\sqrt {q^2-p^2}}q\\frac{\\sqrt {s^2-r^2}}s\\).\n\nСледователно 2·AC²·AB·AD·sin α sin β се дели на 3 и след като умножим 2·AB·AD cos γ ≡ 1 (mod 3) по AC², получаваме 2·AC²·AB·AD·cos α cos β ≡ 1 (mod 3), противоречие с AC²·AB·AD·cos α cos β ≡ 1 (mod 3). Следователно поне едно от разстоянията се дели на 3.\n\nНека n ≥ 4. Понеже съществуват \\(\\binom n4\\) множества с по четири елемента, има поне \\(\\binom n4\\) разстояния (броени повече от веднъж), които се делят на 3. Всяко такова разстояние е преброено точно \\(\\binom{n-2}2\\) пъти и получаваме, че търсеният брой е поне \\(\\frac{\\binom n4}{\\binom{n-2}2}=\\frac16\\binom n2\\).",
+      "images": []
+    },
+    {
+      "id": "PMS-2000-MAIN-11-01",
+      "title": "Максимум на дробна функция и на степен",
+      "type": "algebra",
+      "topic": "Максимум на дробна функция и на степен",
+      "problemTypes": [
+        "E3",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека \\(f(x)=\\frac{x^2+4x+3}{x^2+7x+14}\\).\n\nа) Намерете най-голямата стойност на f(x);\n\nб) Намерете най-голямата стойност на функцията \\((\\frac{x^2-5x+10}{x^2+5x+20})^{f(x)}\\).",
+      "answer": "а) 2; б) 9. И двете стойности се достигат при x = −5.",
+      "solution": "Решение. а) Ще докажем, че най-голямата стойност на f(x) е равна на 2. Понеже x² + 7x + 14 > 0 за всяко x, получаваме f(x) ≤ 2 ⇒ (x + 5)² ≥ 0, като равенство се достига само когато x = −5.\n\nб) Нека \\(g(x)=\\frac{x^2-5x+10}{x^2+5x+20}\\). Понеже x² + 5x + 20 > 0 за всяко x, получаваме g(x) ≤ 3 ⇒ (x + 5)² ≥ 0, като равенство се достига само когато x = −5. Тъй като x² − 5x + 10 > 0 за всяко x, функцията \\(h(x)=g(x)^{f(x)}\\) е коректно дефинирана. Освен това, когато f(x) > 0, т.е. x ∈ [−3, −1], то h(x) ≤ 3² = 9. От друга страна, g(x) ≥ 1 ⇒ x ≤ −1 и следователно h(x) ≤ 1, когато f(x) ≤ 0. Така най-голямата стойност на h(x) е равна на 9 и h(x) = 9 при x = −5.",
+      "images": []
+    },
+    {
+      "id": "PMS-2000-MAIN-11-02",
+      "title": "Равни радиуси на вписани окръжности",
+      "type": "geometry",
+      "topic": "Равни радиуси на вписани окръжности",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "На страната BC на триъгълник ABC е избрана точка A₁ така, че радиусите на вписаните окръжности на △ABA₁ и △ACA₁ са равни. Означаваме диаметрите на вписаните окръжности на △ABA₁ и △ACA₁ с \\(d_a\\). По същия начин определяме \\(d_b\\), \\(d_c\\). Ако BC = a, CA = b, AB = c, p = (a + b + c)/2 и \\(h_a,h_b,h_c\\) са височините на триъгълника ABC, а d е диаметърът на вписаната окръжност на △ABC, докажете, че:\n\nа) \\(d_a+\\frac{\\sqrt{p(p-a)}}ad=h_a\\); б) \\(d_a+d_b+d_c+p\\ge h_a+h_b+h_c\\).",
+      "answer": "а) \\(d_a+\\frac{\\sqrt{p(p-a)}}ad=h_a\\); б) \\(d_a+d_b+d_c+p\\ge h_a+h_b+h_c\\).",
+      "solution": "Решение. а) Нека O₁ и O₂ са центровете на вписаните окръжности на △ABA₁ и △ACA₁, а p₁ и p₂ са полупериметрите на същите триъгълници. Имаме\n\n\\(S_{ABC}=S_{ABA_1}+S_{ACA_1}=r_a\\cdot p_1+r_a\\cdot p_2=r_c(p_1+p_2)=r_c\\cdot(p+CC_1)\\),\n\nкъдето \\(r_a=\\frac{d_a}2\\). Следователно \\(r_a(p+AA_1)=S_{ABC}\\). Ако P и Q са допирните точки на вписаните окръжности на △ABA₁ и △ACA₁ с BC, то четириъгълникът O₁PQO₂ е правоъгълник и следователно O₁O₂ = PQ = PA₁ + QA₁ = p₁ − AB + p₂ − AC = p₁ + p₂ − AC − BC = p + AA₁ − AC − BC. От подобието на △IO₁O₂ и △IBC, където I е центърът на вписаната окръжност на △ABC, следва, че\n\n\\(\\frac{O_1O_2}{BC}=\\frac{r-r_a}r\\) ⇒ \\(\\frac{AA_1+p-AC-BC}{BC}=\\frac{r-r_c}r\\).\n\nПолучаваме системата\n\n\\(\\begin{cases}r_a(p+AA_1)=S\\\\ \\frac{AA_1+AB-p}c=\\frac{r-r_a}r\\end{cases}\\)\n\nСледователно \\(AA_1=\\sqrt{p(p-a)}\\) и\n\n\\(r_a=\\frac{rp}{p+\\sqrt{p(p-a)}}=\\frac{r\\sqrt p(\\sqrt p-\\sqrt{p-a})}a=\\frac{h_a}2-\\frac{r\\sqrt{p(p-a)}}a\\),\n\nоткъдето следва а).\n\nб) От а) неравенството е еквивалентно на \\(\\frac{\\sqrt{p-a}}a+\\frac{\\sqrt{p-b}}b+\\frac{\\sqrt{p-c}}c\\le\\frac{\\sqrt p}d\\). По-нататък\n\n\\(\\frac{\\sqrt{p-a}}a+\\frac{\\sqrt{p-b}}b+\\frac{\\sqrt{p-c}}c=\\)\n\n\\(\\frac{\\sqrt{p-a}}{(p-b)+(p-c)}+\\frac{\\sqrt{p-b}}{(p-a)+(p-c)}+\\frac{\\sqrt{p-c}}{(p-a)+(p-b)}\\le\\)\n\n\\(\\frac{\\sqrt{p-a}}{2\\sqrt{p-b}\\sqrt{p-c}}+\\frac{\\sqrt{p-b}}{2\\sqrt{p-a}\\sqrt{p-c}}+\\frac{\\sqrt{p-c}}{2\\sqrt{p-a}\\sqrt{p-b}}=\\)\n\n\\(\\frac p{\\sqrt{(p-a)(p-b)(p-c)}}=\\frac{\\sqrt p}d\\).",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "PMS-2000-MAIN-8-01",
+      "paperId": "PMS-2000-MAIN-8",
+      "position": "8.1",
+      "number": "8.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "14918f2594e21162d35c7736d9aecafe490e54b95ffa025599e9541c93b72afa"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2556f9ca56d419cecc45745f1f2b6dedfd0aec35b384264952ac978f09d25d4b"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2000-MAIN-8-02",
+      "paperId": "PMS-2000-MAIN-8",
+      "position": "8.2",
+      "number": "8.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "14918f2594e21162d35c7736d9aecafe490e54b95ffa025599e9541c93b72afa"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2556f9ca56d419cecc45745f1f2b6dedfd0aec35b384264952ac978f09d25d4b"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2000-MAIN-8-03",
+      "paperId": "PMS-2000-MAIN-8",
+      "position": "8.3",
+      "number": "8.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "14918f2594e21162d35c7736d9aecafe490e54b95ffa025599e9541c93b72afa"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-8-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2556f9ca56d419cecc45745f1f2b6dedfd0aec35b384264952ac978f09d25d4b"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2000-MAIN-8-03",
+      "paperId": "PMS-2000-MAIN-9",
+      "position": "9a.3",
+      "number": "9a.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring Mathematical Tournament · Ямбол · копие от „Заная“ · Виж задача 8.3. · Вариант a",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "36a23043b285f2dd55af532d8096a014ccf1c76b03616749143f740567638a83"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2f065148204acfc3bec3755a1c05cdf24bbcf636d385ae06817e6caf75a1ce9e"
+        },
+        {
+          "label": "Решения, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-9-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2f065148204acfc3bec3755a1c05cdf24bbcf636d385ae06817e6caf75a1ce9e"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2000-MAIN-8-03",
+      "paperId": "PMS-2000-MAIN-9",
+      "position": "9b.3",
+      "number": "9b.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring Mathematical Tournament · Ямбол · копие от „Заная“ · Виж задача 8.3. · Вариант b",
+      "citations": [
+        {
+          "label": "Условия, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-9-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "36a23043b285f2dd55af532d8096a014ccf1c76b03616749143f740567638a83"
+        },
+        {
+          "label": "Решения, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-9-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2f065148204acfc3bec3755a1c05cdf24bbcf636d385ae06817e6caf75a1ce9e"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2000-MAIN-9-01",
+      "paperId": "PMS-2000-MAIN-9",
+      "position": "9a.1",
+      "number": "9a.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring Mathematical Tournament · Ямбол · копие от „Заная“ · Вариант a",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "36a23043b285f2dd55af532d8096a014ccf1c76b03616749143f740567638a83"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2f065148204acfc3bec3755a1c05cdf24bbcf636d385ae06817e6caf75a1ce9e"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2000-MAIN-9-02",
+      "paperId": "PMS-2000-MAIN-9",
+      "position": "9a.2",
+      "number": "9a.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring Mathematical Tournament · Ямбол · копие от „Заная“ · Вариант a",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "36a23043b285f2dd55af532d8096a014ccf1c76b03616749143f740567638a83"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2f065148204acfc3bec3755a1c05cdf24bbcf636d385ae06817e6caf75a1ce9e"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2000-MAIN-9-04",
+      "paperId": "PMS-2000-MAIN-9",
+      "position": "9b.1",
+      "number": "9b.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring Mathematical Tournament · Ямбол · копие от „Заная“ · Вариант b",
+      "citations": [
+        {
+          "label": "Условия, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-9-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "36a23043b285f2dd55af532d8096a014ccf1c76b03616749143f740567638a83"
+        },
+        {
+          "label": "Решения, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-9-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2f065148204acfc3bec3755a1c05cdf24bbcf636d385ae06817e6caf75a1ce9e"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2000-MAIN-9-05",
+      "paperId": "PMS-2000-MAIN-9",
+      "position": "9b.2",
+      "number": "9b.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring Mathematical Tournament · Ямбол · копие от „Заная“ · Вариант b",
+      "citations": [
+        {
+          "label": "Условия, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-9-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "36a23043b285f2dd55af532d8096a014ccf1c76b03616749143f740567638a83"
+        },
+        {
+          "label": "Решения, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-9-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2f065148204acfc3bec3755a1c05cdf24bbcf636d385ae06817e6caf75a1ce9e"
+        },
+        {
+          "label": "Решения, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-9-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2f065148204acfc3bec3755a1c05cdf24bbcf636d385ae06817e6caf75a1ce9e"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2000-MAIN-10-01",
+      "paperId": "PMS-2000-MAIN-10",
+      "position": "10.1",
+      "number": "10.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2a0db9dcad15466389058af499f6476ef4bd6e3a078db44aedb0f48fae906421"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d89f7acc1c06dd84eb165b9607b061030f7ef113dc8694385df605244a0ac202"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2000-MAIN-10-02",
+      "paperId": "PMS-2000-MAIN-10",
+      "position": "10.2",
+      "number": "10.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2a0db9dcad15466389058af499f6476ef4bd6e3a078db44aedb0f48fae906421"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d89f7acc1c06dd84eb165b9607b061030f7ef113dc8694385df605244a0ac202"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2000-MAIN-10-03",
+      "paperId": "PMS-2000-MAIN-10",
+      "position": "10.3",
+      "number": "10.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2a0db9dcad15466389058af499f6476ef4bd6e3a078db44aedb0f48fae906421"
+        },
+        {
+          "label": "Решения, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-10-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d89f7acc1c06dd84eb165b9607b061030f7ef113dc8694385df605244a0ac202"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2000-MAIN-10-03",
+      "paperId": "PMS-2000-MAIN-11",
+      "position": "11.3",
+      "number": "11.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОН, СМБ · Пролетен математически турнир, Ямбол · Превод от английски · копие от „Заная“ · Виж задача 10.3.",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "59fafdcf5f842a3abde24c0fa2cf50082c4bc5e452b2ae9e495a4968bcc1e25d"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "04e7ace17a0e182442d09f79a181128f5fbfae96d2830b0360d8420c48b722df"
+        },
+        {
+          "label": "Задача 10.3, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2a0db9dcad15466389058af499f6476ef4bd6e3a078db44aedb0f48fae906421"
+        },
+        {
+          "label": "Решение на задача 10.3, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-10-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d89f7acc1c06dd84eb165b9607b061030f7ef113dc8694385df605244a0ac202"
+        }
+      ],
+      "presentation": {
+        "statement": "В равнината са дадени n ≥ 4 точки, такива че разстоянието между всеки две от тях е цяло число. Докажете, че поне 1/6 от разстоянията между тях се делят на 3.",
+        "responseType": "written",
+        "answer": "Поне \\(\\frac16\\binom n2\\) разстояния се делят на 3.",
+        "solution": "Решение. Първо ще покажем, че твърдението на задачата е вярно при n = 4, т.е. за 4 точки с цели разстояния между тях поне едно разстояние се дели на 3. Означаваме точките с A, B, C и D (лесно се вижда, че без ограничение на общността ∠BAD = ∠BAC + ∠CAD). От косинусовата теорема за △ABC, △ACD, △ABD получаваме\n\nBC² = AB² + AC² − 2.AB.AC cos α\n\nCD² = AD² + AC² − 2.AD.AC cos β\n\nBD² = AB² + AD² − 2.AB.AD cos γ,\n\nкъдето α = ∠BAC, β = ∠CAD, γ = ∠BAD = α + β.\n\nДа предположим, че всички разстояния са цели числа, които не се делят на 3. Следователно AB² ≡ AC² ≡ AD² ≡ BC² ≡ CD² ≡ BD² ≡ 1 (mod 3) и така 2.AB.AC cos α ≡ 2.AD.AC cos β ≡ 2.AB.AD cos γ ≡ 1 (mod 3). Следователно 2.AB.AC cos α.2.AD.AC cos β ≡ 4.AC².AB.AD.cos α cos β ≡ AC².AB.AD.cos α cos β ≡ 1 (mod 3).\n\nДа отбележим, че cos α, cos β и cos γ са рационални числа. Освен това, ако cos α = p/q, cos β = r/s, където p и q и съответно r и s са взаимно прости, то p, q, r и s не се делят на 3. Следователно p² ≡ q² ≡ r² ≡ s² ≡ 1 (mod 3) и cos γ = cos α cos β − sin α sin β = cos α cos β − \\(\\frac{\\sqrt{q^2-p^2}}q\\frac{\\sqrt{s^2-r^2}}s\\). Следователно 2.AC².AB.AD.sin α sin β се дели на 3 и след като умножим 2.AB.AD cos γ ≡ 1 (mod 3) по AC², получаваме 2.AC².AB.AD.cos α cos β ≡ 1 (mod 3), което противоречи на AC².AB.AD.cos α cos β ≡ 1 (mod 3). Следователно поне едно от разстоянията се дели на 3.\n\nНека n ≥ 4. Понеже съществуват \\(\\binom n4\\) множества с по четири елемента, има поне \\(\\binom n4\\) разстояния (броени повече от веднъж), които се делят на 3. Всяко такова разстояние е преброено точно \\(\\binom{n-2}2\\) пъти и получаваме, че търсеният брой е поне \\(\\frac{\\binom n4}{\\binom{n-2}2}=\\frac16\\binom n2\\).",
+        "images": []
+      }
+    },
+    {
+      "problemId": "PMS-2000-MAIN-11-01",
+      "paperId": "PMS-2000-MAIN-11",
+      "position": "11.1",
+      "number": "11.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОН, СМБ · Пролетен математически турнир, Ямбол · Превод от английски · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "59fafdcf5f842a3abde24c0fa2cf50082c4bc5e452b2ae9e495a4968bcc1e25d"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "04e7ace17a0e182442d09f79a181128f5fbfae96d2830b0360d8420c48b722df"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2000-MAIN-11-02",
+      "paperId": "PMS-2000-MAIN-11",
+      "position": "11.2",
+      "number": "11.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОН, СМБ · Пролетен математически турнир, Ямбол · Превод от английски · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "59fafdcf5f842a3abde24c0fa2cf50082c4bc5e452b2ae9e495a4968bcc1e25d"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "04e7ace17a0e182442d09f79a181128f5fbfae96d2830b0360d8420c48b722df"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2000-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "04e7ace17a0e182442d09f79a181128f5fbfae96d2830b0360d8420c48b722df"
+        }
+      ]
+    }
+  ]
+}

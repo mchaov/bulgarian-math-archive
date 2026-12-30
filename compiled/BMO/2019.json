@@ -1,0 +1,238 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2019,
+  "problems": [
+    {
+      "id": "BMO-2019-FINAL-01",
+      "title": "Степени на прости стойности",
+      "type": "algebra",
+      "topic": "Степени на прости стойности",
+      "problemTypes": [
+        "E3",
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека P е множеството на всички прости числа. Намерете всички функции f от P в P, за които \\(f(p)^{f(q)}+q^p=f(q)^{f(p)}+p^q\\) за всички p, q от P.",
+      "answer": "f(p) = p за всяко просто число p.",
+      "solution": "При q = 2 и нечетно просто p, ако f(2) е нечетно, от четността на двете страни следва f(p) = 2. За две различни нечетни прости числа тогава \\(q^p=p^q\\), невъзможно. Следователно f(2) = 2.\n\nСега \\(2^p-p^2=2^{f(p)}-f(p)^2\\). За \\(g(n)=2^n-n^2\\) разликата \\(g(n+1)-g(n)=2^n-2n-1\\) е положителна за n ≥ 3, тъй като при 3 е 1 и после нараства. Освен това g(2) = 0, g(3) = −1 и g(4) = 0. Четири не е просто. Значи върху простите стойностите са различни. Тъждествената функция изпълнява условието.",
+      "images": []
+    },
+    {
+      "id": "BMO-2019-FINAL-02",
+      "title": "Наредена тройка с равни симетрични суми",
+      "type": "algebra",
+      "topic": "Наредена тройка с равни симетрични суми",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека a, b, c са реални числа, за които 0 ≤ a ≤ b ≤ c и a + b + c = ab + bc + ca > 0. Докажете, че \\(\\sqrt{bc}(a+1)\\ge2\\). Намерете всички тройки (a, b, c), за които има равенство.",
+      "answer": "Равенство има при (0, 2, 2) и (1, 1, 1).",
+      "solution": "Нека общата стойност е k. От k² ≥ 3k и k > 0 следва k ≥ 3. Понеже bc ≥ ca ≥ ab, имаме \\(t=\\sqrt{bc}\\ge1\\). Тогава \\(b+c\\ge2t\\) и \\(a=1-(bc-1)/(b+c-1)\\ge t(2-t)/(2t-1)\\).\n\nЗа t > 2 твърдението е строго. За t = 2 равенство изисква a = 0, откъдето b = c = 2. За t < 2 получаваме \\(at\\ge(2-t)t^2/(2t-1)\\ge2-t\\), защото \\(t^2\\ge2t-1\\). Равенството налага t = 1 и a = b = c = 1.",
+      "images": []
+    },
+    {
+      "id": "BMO-2019-FINAL-03",
+      "title": "Четири пети и три радикални оси",
+      "type": "geometry",
+      "topic": "Четири пети и три радикални оси",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека ABC е остроъгълен разностранен триъгълник. Нека X и Y са различни вътрешни точки на отсечката BC с ∠CAX = ∠YAB. 1) K и S са петите на перпендикулярите от B съответно към правите AX и AY. 2) T и L са петите на перпендикулярите от C съответно към правите AX и AY. Докажете, че KL и ST се пресичат върху правата BC.",
+      "answer": "KL и ST се пресичат върху BC.",
+      "solution": "От вписаните четириъгълници ABSK и ACTL и равните ъгли при A следва ∠BSK = ∠LTC. Заради правите ъгли ∠KSL = ∠KTL, тоест KLST е вписан. Нека M е средата на BC и K′ е симетричната на K спрямо M точка. В успоредника BKCK′ имаме CK′ ∥ BK ∥ CT. Понеже ∠KTK′ = 90°, MK = MT. Аналогично MS = ML. Значи M е център на окръжността през K, L, S и T.\n\nНека D е петата на височината от A. Тя лежи и на двете окръжности през ABKS и ACLT. От ∠ADT + ∠ACT = ∠ABS + ∠ADS = 180° и ∠ACT = ∠ABS следва, че AD е ъглополовяща на SDT, а DM е външната ъглополовяща. От MS = MT получаваме, че DMST е вписан. Аналогично DMLK е вписан. Радикалните оси ST, KL и DM на трите окръжности се пресичат в една точка.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2019-FINAL-03-solution-1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2019-FINAL-03-solution-1.png",
+          "role": "solution",
+          "alt": "Образите на точките при симетрията и четириъгълникът ATCL.",
+          "width": 1027,
+          "height": 1084
+        }
+      ]
+    },
+    {
+      "id": "BMO-2019-FINAL-04",
+      "title": "Пешка към изтривана граница",
+      "type": "logic",
+      "topic": "Пешка към изтривана граница",
+      "problemTypes": [
+        "B5",
+        "C7",
+        "D1"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Мрежа се състои от всички точки (m, n) с цели координати, за които ∣m∣ ≤ 2019, ∣n∣ ≤ 2019 и ∣m∣ + ∣n∣ < 4038. Гранични са точките с ∣m∣ = 2019 или ∣n∣ = 2019. Правите x = ±2019 и y = ±2019 са гранични. Две точки са съседни, ако са на разстояние 1. Анна и Боб играят на тази мрежа. Пешката на Анна започва в (0, 0). Двамата се редуват, като Боб е пръв. 1) На ход Боб изтрива най-много две гранични точки от всяка гранична права. 2) На ход Анна прави точно три стъпки, всяка от текущата точка до произволна неизтрита съседна точка. Щом Анна постави пешката на неизтрита гранична точка, играта завършва и тя печели. Има ли Анна печеливша стратегия?",
+      "answer": "Анна няма печеливша стратегия.",
+      "solution": "За всяка граница Боб прилага една и съща стратегия. На y = 2019 първо изтрива точките с абсциси 0 и −1. Ако Анна е намалила x, изтрива следващите две вляво. При увеличение изтрива две вдясно, при запазване по една от двете страни. Изключение е първото намаляване точно с 1, когато изтрива по една от двете страни.\n\nЛявата страна при огледални ходове е защитена поне колкото дясната. Нека Анна спечели в (k, 2019) при k > 0. Означаваме с m броя изтрити точки вдясно, а с Δ = 3m − (2x + y). Таблицата сравнява преместването, прираста на 3m и този на 2x + y. След ход на Анна и ответно изтриване Δ не намалява. При промяна на y с 1 или −2 расте поне с 1, а при първа промяна с 2 или −1 расте поне с 2.\n\nПри победа m ≤ k − 1 и k ≤ 2018, затова Δ ≤ k − 2022 ≤ −4. Последният ход трябва да е (1, 2) или (2, 1), понеже при (3, 0) Анна вече е била на границата. В първия случай преди хода y = 2017 и Δ = 0, невъзможно, понеже y не се дели на 3. Във втория y = 2018 и Δ ≤ 1, но остатъкът 2 изисква поне две увеличения с 1 или едно с 2. Получаваме противоречие.",
+      "solutionSteps": [
+        {
+          "step": 2,
+          "images": [
+            "BMO-2019-FINAL-04-solution-1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2019-FINAL-04-solution-1.png",
+          "role": "solution",
+          "alt": "Възможни ходове и стойностите на 2x + y.",
+          "width": 1529,
+          "height": 293
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2019-FINAL-01",
+      "paperId": "BMO-2019-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Албания · Кишинев · превод от английски · „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2019-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2f23772b54344727b143ee28ca3b89ba3651c048b532b32dae3c1e1c6a3bf73c"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2019-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d2421b8b0a62ecb1ed2551ae3197382f31e0122fb22af44e3fac85012ba63f90"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2019-FINAL-02",
+      "paperId": "BMO-2019-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Румъния · Кишинев · превод от английски · „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2019-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2f23772b54344727b143ee28ca3b89ba3651c048b532b32dae3c1e1c6a3bf73c"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2019-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d2421b8b0a62ecb1ed2551ae3197382f31e0122fb22af44e3fac85012ba63f90"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2019-FINAL-03",
+      "paperId": "BMO-2019-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Гърция · Кишинев · превод от английски · „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2019-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2f23772b54344727b143ee28ca3b89ba3651c048b532b32dae3c1e1c6a3bf73c"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2019-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d2421b8b0a62ecb1ed2551ae3197382f31e0122fb22af44e3fac85012ba63f90"
+        },
+        {
+          "label": "Продължение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2019-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d2421b8b0a62ecb1ed2551ae3197382f31e0122fb22af44e3fac85012ba63f90"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2019-FINAL-04",
+      "paperId": "BMO-2019-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Кипър · Кишинев · превод от английски · „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2019-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2f23772b54344727b143ee28ca3b89ba3651c048b532b32dae3c1e1c6a3bf73c"
+        },
+        {
+          "label": "Решение, с. 5",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2019-9-12-klas-reshenia.pdf#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d2421b8b0a62ecb1ed2551ae3197382f31e0122fb22af44e3fac85012ba63f90"
+        },
+        {
+          "label": "Продължение, с. 6",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2019-9-12-klas-reshenia.pdf#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d2421b8b0a62ecb1ed2551ae3197382f31e0122fb22af44e3fac85012ba63f90"
+        }
+      ]
+    }
+  ]
+}

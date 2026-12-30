@@ -1,0 +1,638 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2012,
+  "problems": [
+    {
+      "id": "BMO-2012-FINAL-01",
+      "title": "Обща допирателна през F",
+      "type": "geometry",
+      "topic": "Обща допирателна през F",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека A, B и C са точки върху окръжност Γ с център O, като ∠ABC > 90°. Нека D е пресечната точка на правата AB с правата през C, перпендикулярна на AC. Нека ℓ е правата през D, перпендикулярна на AO. Нека E е пресечната точка на ℓ и правата AC, а F е пресечната точка на Γ с ℓ, която лежи между D и E. Да се докаже, че окръжностите, описани около триъгълниците BFE и CFD, се допират в точката F.",
+      "answer": "Окръжностите се допират в F.",
+      "solution": "Нека K е пресечната точка на ℓ и AO, а AG е диаметър. От ∠ACG = 90° следва, че D, C и G са на една права. В триъгълника ADG височините AC и DK се пресичат в E. Затова GE ⟂ AD и G, E, B са колинеарни.\n\nПонеже ∠CDF = ∠GDK = ∠GAC = ∠GFC, FG допира описаната около CFD окръжност в F. Аналогично FG допира и описаната около BFE окръжност в F. Общата допирателна дава твърдението.",
+      "images": []
+    },
+    {
+      "id": "BMO-2012-FINAL-02",
+      "title": "Циклична сума с три корена",
+      "type": "algebra",
+      "topic": "Циклична сума с три корена",
+      "problemTypes": [
+        "E2",
+        "E1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се докаже, че \\(\\sum_{\\mathrm{cyc}}(x+y)\\sqrt{(z+x)(z+y)}\\ge 4(xy+yz+zx)\\) за произволни реални положителни числа x, y и z. Горният запис означава, че лявата страна е равна на \\((x+y)\\sqrt{(z+x)(z+y)}\\) \\(+(y+z)\\sqrt{(x+y)(x+z)}\\) \\(+(z+x)\\sqrt{(y+z)(y+x)}\\).",
+      "answer": "Сумата е поне 4(xy + yz + zx).",
+      "solution": "Първи начин. Достатъчно е да съберем трите циклични версии на \\((x+y)\\sqrt{(z+x)(z+y)}\\ge 2xy+yz+zx\\). Двете страни са положителни и след повдигане на квадрат разликата се свежда до \\((xy+yz+zx)(x-y)^2\\ge0\\).\n\nВтори начин. С повдигане на квадрат получаваме \\(\\sqrt{(z+x)(z+y)}\\ge z+\\sqrt{xy}\\). След трите замени остава \\(\\sum_{\\mathrm{cyc}}(x+y)\\sqrt{xy}\\ge2(xy+yz+zx)\\), което следва от \\(x+y\\ge2\\sqrt{xy}\\) и другите две аналогични неравенства.",
+      "images": []
+    },
+    {
+      "id": "BMO-2012-FINAL-03",
+      "title": "Приближение със сума на подмножество",
+      "type": "counting",
+      "topic": "Приближение със сума на подмножество",
+      "problemTypes": [
+        "D2",
+        "B5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека n е естествено число и \\(P_n=\\{2^n,2^{n-1}\\cdot3,2^{n-2}\\cdot3^2,\\ldots,3^n\\}\\). За произволно подмножество X на \\(P_n\\) означаваме с \\(S_X\\) сумата на всички елементи на X с уговорката, че \\(S_\\phi\\) = 0, където φ е празното множество. Нека y е реално число, за което \\(0\\le y\\le 3^{n+1}-2^{n+1}\\). Да се докаже, че съществува помножество Y на \\(P_n\\), за което \\(0\\le y-S_Y<2^n\\).",
+      "answer": "Винаги съществува такова Y.",
+      "solution": "Сумата на цялото множество е \\(3^{n+1}-2^{n+1}\\). Делим на \\(2^n\\) и полагаме \\(a=3/2\\), \\(x=y/2^n\\). За \\(Q_n=\\{1,a,\\ldots,a^n\\}\\) търсим сума, която не надхвърля x и се различава от него с по-малко от 1.\n\nПри n = 1 сумите са 0, 1, 3/2 и 5/2. Нека за n твърдението е вярно, а \\(T=1+a+\\cdots+a^n\\). За \\(x\\le T\\) прилагаме индукционното предположение. Ако \\(T<x\\le T+a^{n+1}\\), то \\(T=2(a^{n+1}-1)>a^{n+1}\\), значи \\(0<x-a^{n+1}\\le T\\). Прилагаме предположението за тази разлика и добавяме \\(a^{n+1}\\) към избраното подмножество. Умножението по \\(2^n\\) връща търсената оценка.",
+      "images": []
+    },
+    {
+      "id": "BMO-2012-FINAL-04",
+      "title": "Функция, която запазва факториела",
+      "type": "algebra",
+      "topic": "Функция, която запазва факториела",
+      "problemTypes": [
+        "E3",
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят всички функции f : N → N, за които са в сила следните две условия: (i) f(n!) = f(n)! за всяко естествено число n; (ii) m −n дели f(m) −f(n) за произволни различни естествени числа m и n.",
+      "answer": "f ≡ 1, f ≡ 2 или f(n) = n.",
+      "solution": "Ако \\(f(n_0)=n_0\\) за някое \\(n_0\\ge3\\), то и \\(n_k=n_{k-1}!\\) са неподвижни точки. За всяко m различните от нула \\(m-n_k\\) делят \\(f(m)-m\\). Делителите са неограничени, значи f(m) = m.\n\nОт f(1) = f(1)! и f(2) = f(2)! следва, че f(1), f(2) са 1 или 2. Понеже 4 дели f(3)! − f(2), имаме f(3) ≤ 3. Случаят f(3) = 3 вече е решен. Иначе при n > 3 числото n! − 3 дели f(n)! − f(3), така че 3 не дели f(n)! и отново стойностите са само 1 и 2.\n\nАко f(n) = 1 и f(m) = 2, за k = 2 + max{m,n} делимостта налага едновременно f(k) = f(n) и f(k) = f(m), противоречие. Двете константи и тъждествената функция удовлетворяват условията.",
+      "images": []
+    },
+    {
+      "id": "BMO-2012-SELECTION-01",
+      "title": "Три симетрични точки",
+      "type": "geometry",
+      "topic": "Три симетрични точки",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Четириъгълникът ABCD е вписан в окръжност. Точката E е симетричната на B спрямо пресечната точка на AD и BC, точката F е симетричната на B спрямо средата на CD и точката G е симетрична на A спрямо средата на CE. Да се докаже, че точките E, F, G и C лежат на една окръжност.",
+      "responseType": "written",
+      "answer": "E, F, G и C лежат на една окръжност.",
+      "solution": "Нека H е симетрична на A спрямо пресечната точка на AD и BC. Векторите CF и BD са равни, както и CG, AE и BH. Следователно △FCG ≅ △DBH. Оттук ∠CFG = ∠BDH = ∠ACB = ∠CEG, защото AEGC е успоредник. Това доказва твърдението.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2012-SELECTION-01-solution.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2012-SELECTION-01-solution.png",
+          "role": "solution",
+          "width": 524,
+          "height": 936,
+          "alt": "Четириъгълник ABCD и симетричните точки E, F, G и H."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2012-SELECTION-02",
+      "title": "Минимум на двойна сума",
+      "type": "extrema",
+      "topic": "Минимум на двойна сума",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(x_1,x_2,\\ldots,x_{2012}\\) са реални числа и \\(x_{12}=1\\). Да се намери най-малката възможна стойност на израза \\(\\sum_{i,j=1}^{2012}\\min(i,j)x_ix_j\\).",
+      "responseType": "written",
+      "answer": "1/2.",
+      "solution": "При разкриване на квадратите виждаме, че дадената сума е \\(\\sum_{i=1}^{2012}(\\sum_{j=i}^{2012}x_j)^2\\), тъй като всяка наредена двойка се отчита min(i,j) пъти. Нека s е сумата от 13-ия член нататък. Запазваме само квадратите с индекси 12 и 13 и получаваме (1 + s)² + s² ≥ 1/2. Равенство се достига при \\(x_{11}=x_{13}=-1/2\\) и нулеви останали членове извън тези и дванадесетия.",
+      "images": []
+    },
+    {
+      "id": "BMO-2012-SELECTION-03",
+      "title": "Неделимост на сума от степен и разлика",
+      "type": "arithmetic",
+      "topic": "Неделимост на сума от степен и разлика",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(a_1\\), \\(a_2\\), …, \\(a_n\\) са естествени числа и a > 1 е естествено число, което се дели на \\(a_1\\)\\(a_2\\) … \\(a_n\\). Да се докаже, че \\(a^{n+1}\\) + a −1 не се дели на (a + \\(a_1\\) −1)(a + \\(a_2\\) −1) … (a + \\(a_n\\) −1).",
+      "responseType": "written",
+      "answer": "Делимостта е невъзможна.",
+      "solution": "Ако някое \\(a_i=1\\), произведението се дели на a, а числото не. Иначе пишем \\(a=b\\prod a_i\\) и допускаме \\(a^{n+1}+a-1=c\\prod(a+a_i-1)\\). Тогава b и c са взаимнопрости и между 1 и a − 1, тъй като \\(c\\le(a^{n+1}+a-1)/(a+1)^n<a\\). По модул a − 1 имаме \\(b\\prod a_i\\equiv c\\prod a_i\\), т.е. b = c = 1. Но \\(\\prod(a+a_i-1)<a\\prod(a/a_i+1)\\le a(a/2+1)^n\\le a^{n+1}\\), противоречие.",
+      "images": []
+    },
+    {
+      "id": "BMO-2012-SELECTION-04",
+      "title": "Двойки атакуващи се царе",
+      "type": "extrema",
+      "topic": "Двойки атакуващи се царе",
+      "problemTypes": [
+        "D2",
+        "B3"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери максималният брой царе, които могат да се разположат върху шахматна дъска 12 × 12 така, че всеки от царете да атакува точно един друг цар.",
+      "responseType": "written",
+      "answer": "56 царе.",
+      "solution": "Допълваме с нулев ред и стълб до 13×13. На всеки цар на (i,j) съпоставяме четирите клетки с ред i или i − 1 и стълб j или j − 1. За различни двойки атакуващи се царе тези области не се пресичат. Публикуваната оценка с шест полета на двойка е 2[13²/6] = 56. Авторите оставят конструкцията с 56 царе на читателя.",
+      "images": []
+    },
+    {
+      "id": "BMO-2012-SELECTION-05",
+      "title": "Стойности в интервала от 2000 до 2012",
+      "type": "arithmetic",
+      "topic": "Стойности в интервала от 2000 до 2012",
+      "problemTypes": [
+        "A5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички стойности на функцията f(x, y) = 7x² + 5y³, x, y ∈ ℤ, които принадлежат на интервала [2000, 2012].",
+      "responseType": "written",
+      "answer": "Само 2007.",
+      "solution": "Ако 5 не дели x и 7 не дели y, остатъкът е ±2 както по модул 5, така и по модул 7. В интервала остава 2007 = 7·21² + 5(−6)³. Другите кандидати са кратни на 5 или 7. За 2000 последователно 5 дели x и y, после 25 дели x и се получава противоречие по модул 5⁴. За 2005 и 2010 делим на 5 и получаваме невъзможен куб по модул 7. За 2009 и y, и x се делят на 7, противоречие по модул 7³. За 2002 след деление на 7 трябва x² ≡ 286 по модул 7, невъзможно.",
+      "images": []
+    },
+    {
+      "id": "BMO-2012-SELECTION-06",
+      "title": "Допирателни и среда на хорда",
+      "type": "geometry",
+      "topic": "Допирателни и среда на хорда",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е четириъгълник ABCD. Окръжност k се допира до AD в точката D и до BC в точката C. Пресечните точки на страната AB и k са означени с K и L, като DL = CL. Да се докаже, че пресечната точка на AC и BD лежи на правата през K и средата на страната CD.",
+      "responseType": "written",
+      "answer": "Пресечната точка лежи на правата през K и средата на CD.",
+      "solution": "Нека E е средата на CD, X = AC ∩ DK и Y = BD ∩ CK. По Чева в DKC стига DX/XK = YC/KY. Чрез отношения на лица това е S(AKC)/S(DKB) = S(ACD)/S(DCB). От ∠ADC = ∠BCD и ∠AKD = ∠BKC остава AK·KC/(DK·KB) = AD/BC. Подобията ALD ∼ AKD и BKC ∼ BLC дават DL/DK = AD/AK и KC/CL = BK/BC. Умножаваме и използваме DL = CL.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2012-SELECTION-06-solution.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2012-SELECTION-06-solution.png",
+          "role": "solution",
+          "width": 648,
+          "height": 572,
+          "alt": "Допирателните AD и BC и правата през K, O и средата E."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2012-SELECTION-07",
+      "title": "Сума на степени на две",
+      "type": "algebra",
+      "topic": "Сума на степени на две",
+      "problemTypes": [
+        "E2",
+        "E5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че ако x < 0, то \\(2^x+2^{1/x}\\) ≤ 1.",
+      "responseType": "written",
+      "answer": "Неравенството е вярно, с равенство при x = −1.",
+      "solution": "След евентуална размяна с 1/x остава x < −1. С \\(t=2^x\\) получаваме 0 < t < 1/2 и равносилното f(t) ≤ f(1/2), където f(t) = ln t·ln(1 − t). За g(t) = t(1 − t)f′(t) = (1 − t)ln(1 − t) − t ln t имаме g″(t) = (2t − 1)/(t(1 − t)) < 0. От g(0+) = g(1/2) = 0 следва g > 0, т.е. f е растяща.",
+      "images": []
+    },
+    {
+      "id": "BMO-2012-SELECTION-08",
+      "title": "Мощност на множество от стоцифрени числа",
+      "type": "extrema",
+      "topic": "Мощност на множество от стоцифрени числа",
+      "problemTypes": [
+        "D2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека S е множество от 100-цифрени естествени числа. Едно число от S се нарича лошо, ако не се дели на сумата на никои две (не непременно различни) числа от S. Да се определи максималната възможна мощност на S, ако е известно, че S съдържа не повече от 10 лоши числа.",
+      "responseType": "written",
+      "answer": "В публикуваното решение е посочено \\(\\binom{19}{10}\\).",
+      "solution": "Всяко добро число се разлага чрез повторно заместване на сума от поне две и най-много девет лоши числа. В публикуваната оценка се броят сумите с повторения от j = 1 до 9, като за j = 1 се включват и лошите числа. Посочена е границата \\(\\binom{19}{10}\\).\n\nЗа конструкцията авторите избират десет числа последователно от интервала \\([10^{100},(10^{101}-1)/9]\\), така че всички суми с най-много девет събираеми да са различни. Изключват делителите на вече избраните числа и стойностите, водещи до съвпадение на суми. Оценката за забранените възможности е под \\(10^{21}\\). Включват и сумите с две до девет събираеми.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2012-FINAL-01",
+      "paperId": "BMO-2012-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Румъния · СМБ · Анталия",
+      "citations": [
+        {
+          "label": "Условие, с. 17",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=17",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 107",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=107",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Домакин, с. 1",
+          "url": "https://bmo2012.tubitak.gov.tr/sites/default/files/Bulgarian.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "67ff7ea43d792645b9163ab4c390984011be29ec00ae264a3462f5d76bed1868"
+        },
+        {
+          "label": "Официално решение, с. 1",
+          "url": "https://bmo2012.tubitak.gov.tr/sites/default/files/bmo2012solutions.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4d6cfb26dbcd3d5fa1b72a02b2bf0ff6fcff2f78ab47dfcd63bb35695cea88cc"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2012-FINAL-02",
+      "paperId": "BMO-2012-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Саудитска Арабия · СМБ · Анталия",
+      "citations": [
+        {
+          "label": "Условие, с. 17",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=17",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 107",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=107",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Продължение, с. 108",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=108",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Домакин, с. 1",
+          "url": "https://bmo2012.tubitak.gov.tr/sites/default/files/Bulgarian.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "67ff7ea43d792645b9163ab4c390984011be29ec00ae264a3462f5d76bed1868"
+        },
+        {
+          "label": "Официално решение, с. 2",
+          "url": "https://bmo2012.tubitak.gov.tr/sites/default/files/bmo2012solutions.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4d6cfb26dbcd3d5fa1b72a02b2bf0ff6fcff2f78ab47dfcd63bb35695cea88cc"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2012-FINAL-03",
+      "paperId": "BMO-2012-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Великобритания · СМБ · Анталия",
+      "citations": [
+        {
+          "label": "Условие, с. 17",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=17",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 108",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=108",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Домакин, с. 1",
+          "url": "https://bmo2012.tubitak.gov.tr/sites/default/files/Bulgarian.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "67ff7ea43d792645b9163ab4c390984011be29ec00ae264a3462f5d76bed1868"
+        },
+        {
+          "label": "Официално решение, с. 3",
+          "url": "https://bmo2012.tubitak.gov.tr/sites/default/files/bmo2012solutions.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4d6cfb26dbcd3d5fa1b72a02b2bf0ff6fcff2f78ab47dfcd63bb35695cea88cc"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2012-FINAL-04",
+      "paperId": "BMO-2012-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Саудитска Арабия · СМБ · Анталия",
+      "citations": [
+        {
+          "label": "Условие, с. 17",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=17",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 108",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=108",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Домакин, с. 1",
+          "url": "https://bmo2012.tubitak.gov.tr/sites/default/files/Bulgarian.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "67ff7ea43d792645b9163ab4c390984011be29ec00ae264a3462f5d76bed1868"
+        },
+        {
+          "label": "Официално решение, с. 4",
+          "url": "https://bmo2012.tubitak.gov.tr/sites/default/files/bmo2012solutions.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4d6cfb26dbcd3d5fa1b72a02b2bf0ff6fcff2f78ab47dfcd63bb35695cea88cc"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2012-SELECTION-01",
+      "paperId": "BMO-2012-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 15",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=15",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 100",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=100",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2012-SELECTION-02",
+      "paperId": "BMO-2012-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 15",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=15",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 101",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=101",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2012-SELECTION-03",
+      "paperId": "BMO-2012-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 15",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=15",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 102",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=102",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2012-SELECTION-04",
+      "paperId": "BMO-2012-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 15",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=15",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 102",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=102",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2012-SELECTION-05",
+      "paperId": "BMO-2012-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 15",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=15",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 103",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=103",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2012-SELECTION-06",
+      "paperId": "BMO-2012-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 15",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=15",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 103",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=103",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2012-SELECTION-07",
+      "paperId": "BMO-2012-SELECTION",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 15",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=15",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 104",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=104",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2012-SELECTION-08",
+      "paperId": "BMO-2012-SELECTION",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 15",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=15",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 104",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=104",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    }
+  ]
+}

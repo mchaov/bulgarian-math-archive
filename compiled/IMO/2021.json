@@ -1,0 +1,505 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 2021,
+  "problems": [
+    {
+      "id": "IMO-2021-FINAL-01",
+      "title": "Квадратни сборове в две купчини карти",
+      "topic": "Квадратни сборове в две купчини карти",
+      "isWordProblem": true,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "D2",
+        "B5"
+      ],
+      "statement": "7 точки. Нека n ⩾100 е естествено число. Иван написал числата n, n+1, …, 2n по веднъж, всяко на отделна карта. След това, той разбъркал тези n+1 карти и ги разделил на две части. Да се докаже, че поне в една от частите има две карти, такива че сумата от написаните върху тях числа е точен квадрат.",
+      "answer": "Поне една от частите съдържа такава двойка.",
+      "solution": "За \\(k\\ge 9\\) вземаме \\(2k^2-4k,2k^2+1,2k^2+4k\\). Сборовете им по двойки са \\((2k-1)^2,(2k)^2,(2k+1)^2\\). Числата са в \\([n,2n]\\), когато \\(k^2+2k\\le n\\le 2k^2-4k\\). При \\(k=9\\) интервалът започва от 99, а за \\(k\\ge 9\\) имаме \\((k+1)^2+2(k+1)\\le 2k^2-4k\\). Така обхващаме всички \\(n\\ge 100\\). Две от трите карти са в една част.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2021-FINAL-02",
+      "title": "Двойни суми от корени на абсолютни стойности",
+      "topic": "Двойни суми от корени на абсолютни стойности",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "statement": "7 точки. Да се докаже, че неравенството \\(\\sum_{i=1}^n\\sum_{j=1}^n\\sqrt{|x_i-x_j|}\\le \\sum_{i=1}^n\\sum_{j=1}^n\\sqrt{|x_i+x_j|}\\) е изпълнено за всички реални числа \\(x_1,\\ldots ,x_n\\).",
+      "answer": "Разликата дясна минус лява страна е неотрицателна.",
+      "solution": "Индукция по \\(n\\), ясно при 0 и 1. Прибавянето на \\(t\\) към всички числа не променя лявата страна. Дясната става \\(H(t)=\\sum_{i,j}\\sqrt{|x_i+x_j+2t|}\\). Между съседни точки \\(-(x_i+x_j)/2\\) тя е вдлъбната като сбор от вдлъбнати функции, а при \\(|t|\\to \\infty \\) расте неограничено. Минимумът следователно се достига при отместване, което дава две противоположни числа или нула.\n\nПремахването на нула намалява двата сбора еднакво. При двойка противоположни числа също, защото събираемите с всеки останал член се разменят, а вътрешният сбор на двойката е еднакъв от двете страни. Прилагаме индукцията за по-малкия брой числа.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2021-FINAL-03",
+      "title": "Пресечна точка с правата на два описани центъра",
+      "topic": "Пресечна точка с правата на два описани центъра",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Точка D е вътрешна за остроъгълен триъгълник ABC, AB > AC, и е такава, че ∠DAB = ∠CAD. Върху отсечката AC е взета точка E така че ∠ADE = ∠BCD. Върху отсечката AB е взета точка F така че ∠FDA = ∠DBC. Върху правата AC е взета точка X така че CX = BX. Нека \\(O_1\\) и \\(O_2\\) са центровете на описаните окръжности съответно за триъгълниците ADC и EXD. Да се докаже, че правите BC, EF и \\(O_1\\)\\(O_2\\) се пресичат в една точка.",
+      "answer": "\\(T=BC\\cap EF\\) лежи върху \\(O_1O_2\\).",
+      "solution": "Нека \\(Q\\) е изогонално спрегнатата на \\(D\\) точка в \\(ABC\\). Тя е на \\(AD\\). От \\(\\angle QBA=\\angle DBC=\\angle FDA\\) точките \\(Q,D,F,B\\) са на окръжност, аналогично \\(Q,D,E,C\\). Значи \\(AF\\cdot AB=AD\\cdot AQ=AE\\cdot AC\\) и \\(B,F,E,C\\) са на окръжност.\n\nИмаме \\(\\angle BDF=\\angle AFD-\\angle ABD=180^\\circ-\\angle FAD-\\angle ABC=\\angle EFD+\\angle DCB\\). Следователно окръжностите на \\(DEF,BDC\\) се допират в \\(D\\). Точката \\(T\\) има равни степени спрямо тях и е на общата допирателна. Значи \\(TD^2=TE\\cdot TF=TB\\cdot TC\\).\n\nНека \\(TA\\) пресича повторно описаната окръжност на \\(ABC\\) в \\(M\\). Тогава \\(TM\\cdot TA=TD^2\\), а \\(A,M,E,F\\) са на окръжност. Инверсията с център \\(T\\) и радиус \\(TD\\) разменя \\(M,A\\) и \\(B,C\\), като запазва \\(D\\). Значи разменя окръжностите на \\(MBD,ADC\\) и запазва другата им обща точка \\(K\\), така че \\(TK=TD\\).\n\nПравите \\(BM,DK,AC\\) са радикални оси на трите окръжности \\(ABCM,ACDK,BMDK\\) и се срещат в \\(P\\). По насочени ъгли \\(\\angle (EX,XB)=2\\angle (AC,CB)=\\angle (AC,CB)+\\angle (EF,FA)=\\angle (AM,BM)+\\angle (EM,MA)=\\angle (EM,BM)\\). Следователно \\(M,E,X,B\\) са на окръжност.\n\nОт \\(PE\\cdot PX=PM\\cdot PB=PK\\cdot PD\\) следва, че \\(E,K,D,X\\) са на окръжност. Така и двата центъра и \\(T\\) принадлежат на симетралата на \\(KD\\).",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2021-FINAL-03-solution1.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2021-FINAL-03-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2021-FINAL-03-solution1.png",
+          "role": "solution",
+          "alt": "Изогонално спрегнатите точки D и Q и общата допирателна през T.",
+          "width": 1080,
+          "height": 402
+        },
+        {
+          "assetId": "IMO-2021-FINAL-03-solution2.png",
+          "role": "solution",
+          "alt": "Двете окръжности с общи точки D и K.",
+          "width": 1314,
+          "height": 816
+        }
+      ]
+    },
+    {
+      "id": "IMO-2021-FINAL-04",
+      "title": "Равенство на два периметъра при описан четириъгълник",
+      "topic": "Равенство на два периметъра при описан четириъгълник",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Нека Γ е окръжност с център I, а ABCD е изпъкнал четириъгълник, за който всяка от отсечките AB, BC, CD и DA се допира до Γ. Нека Ω е окръжността, описана около триъгълника AIC. Продължението на BA след A пресича Ω в точка X, а продължението на BC след C пресича Ω в точка Z. Продълженията на AD и CD след D пресичат Ω съответно в точки Y и T. Да се докаже, че AD + DT + TX + XA = CD + DY + YZ + ZC.",
+      "answer": "\\(AD+DT+TX+XA=CD+DY+YZ+ZC\\).",
+      "solution": "Точката \\(I\\) е пресечната точка на външната ъглополовяща на \\(TCZ\\) с Ω, значи е средата на дъгата \\(TCZ\\) и \\(IT=IZ\\). Аналогично \\(IX=IY\\). Затова симетрията спрямо диаметъра през \\(I\\) разменя \\(X,Y\\) и \\(T,Z\\), откъдето \\(XT=YZ\\).\n\nНека \\(P,Q,R,S\\) са допирните точки със страните \\(AB,BC,CD,DA\\). Правоъгълните \\(IXP,IYS\\) са еднакви, понеже \\(IP=IS\\) и \\(IX=IY\\). Аналогично \\(IRT,IQZ\\). Значи \\(XP=YS\\), \\(RT=QZ\\). Чрез \\(AS=AP,CQ=CR,SD=DR\\) получаваме \\(XT+XA+AD+DT=XT+XP+RT=YZ+YS+QZ=YZ+YD+DC+CZ\\).",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 2,
+          "images": [
+            "IMO-2021-FINAL-04-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2021-FINAL-04-solution1.png",
+          "role": "solution",
+          "alt": "Допирните точки P, Q, R и S и равните хорди.",
+          "width": 891,
+          "height": 786
+        }
+      ]
+    },
+    {
+      "id": "IMO-2021-FINAL-05",
+      "title": "Скокливко пренарежда 2021 ореха",
+      "topic": "Скокливко пренарежда 2021 ореха",
+      "isWordProblem": true,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "B3",
+        "B5"
+      ],
+      "statement": "7 точки. Две катерички, Безделко и Скокливко, събрали общо 2021 ореха за зимата. Скокливко номерирал орехите от 1 до 2021 и изкопал в земята 2021 малки дупки по окръжност около тяхното любимо дърво. На следващата сутрин Скокливко забелязал, че Безделко е поставил по един орех във всяка от дупките, но не е обърнал внимание на номерацията. Разстроеният Скокливко решил да пренареди орехите чрез последователност от 2021 хода, като на k-тия ход разменя местата на двата ореха, съседни на ореха с номер k. Да се докаже, че съществува стойност на k, за която на k-тия ход Скокливко е разменил местата на орехи с номера a и b, такива че a < k < b.",
+      "answer": "Винаги има ход с \\(a<k<b\\).",
+      "solution": "Да допуснем обратното. Първоначално орехите са бели. На ход \\(k\\) оцветяваме централния орех \\(k\\) в черно. Съседите са или и двамата с по-малки номера, или и двамата с по-големи, т.е. еднакво оцветени. Затова при размяната само централната позиция сменя цвета си и всяка позиция е централна точно веднъж.\n\nОтделно оцветяваме централната дупка в червено, ако двата съседа са с по-малки номера, и в зелено иначе. За две съседни дупки с централни ходове \\(a<b\\) при ход \\(a\\) втората още е бяла, значи първата става зелена. При ход \\(b\\) първата вече е черна и втората става червена. Получихме редуване на два цвята по нечетен цикъл, противоречие.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2021-FINAL-06",
+      "title": "Подмножества със суми последователни степени",
+      "topic": "Подмножества със суми последователни степени",
+      "isWordProblem": false,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "E5",
+        "B5"
+      ],
+      "statement": "7 точки. Нека m ⩾2 е естествено число, A е крайно множество от (не непременно положителни) цели числа, а \\(B_1,B_2,B_3,\\ldots ,B_m\\) са подмножества на A. Известно е, че за всяко k = 1, 2, …, m сумата от елементите на \\(B_k\\) е \\(m^k\\). Да се докаже, че A съдържа поне m/2 елемента.",
+      "answer": "\\(|A|\\ge m/2\\).",
+      "solution": "Нека \\(A=\\{a_1,\\ldots ,a_k\\}\\). Разглеждаме \\(m^m\\) суми \\(\\sum_{i=1}^m c_i m^i\\) с \\(0\\le c_i<m\\) цели. Те са различни заради еднозначния запис в основа \\(m\\).\n\nЗаместваме \\(m^i\\) със сумата на елементите на \\(B_i\\). Получаваме \\(\\sum_{j=1}^k d_j a_j\\) с цели \\(0\\le d_j\\le m(m-1)\\). Възможните стойности са най-много \\((m(m-1)+1)^k<m^{2k}\\). Следователно при \\(k<m/2\\) има противоречие.",
+      "responseType": "written",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2021-SELECTION-01",
+      "paperId": "IMO-2021-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · 27 май 2021 г. · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2021-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "74f2cf78739917bf9b05e1c0f8eb10169b31d579cae221906e92cdd76deee2e4"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2021-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c200d6e79962a4974b8e9d69bf84b76d9a185c063f0a8e72542c8eabd51f2c6"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2021-SELECTION-02",
+      "paperId": "IMO-2021-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · 27 май 2021 г. · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2021-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "74f2cf78739917bf9b05e1c0f8eb10169b31d579cae221906e92cdd76deee2e4"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2021-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c200d6e79962a4974b8e9d69bf84b76d9a185c063f0a8e72542c8eabd51f2c6"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2021-SELECTION-03",
+      "paperId": "IMO-2021-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · 27 май 2021 г. · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2021-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "74f2cf78739917bf9b05e1c0f8eb10169b31d579cae221906e92cdd76deee2e4"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2021-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c200d6e79962a4974b8e9d69bf84b76d9a185c063f0a8e72542c8eabd51f2c6"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2021-SELECTION-04",
+      "paperId": "IMO-2021-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · 28 май 2021 г. · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2021-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "74f2cf78739917bf9b05e1c0f8eb10169b31d579cae221906e92cdd76deee2e4"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2021-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c200d6e79962a4974b8e9d69bf84b76d9a185c063f0a8e72542c8eabd51f2c6"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2021-SELECTION-05",
+      "paperId": "IMO-2021-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · 28 май 2021 г. · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2021-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "74f2cf78739917bf9b05e1c0f8eb10169b31d579cae221906e92cdd76deee2e4"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2021-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c200d6e79962a4974b8e9d69bf84b76d9a185c063f0a8e72542c8eabd51f2c6"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2021-SELECTION-06",
+      "paperId": "IMO-2021-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · 28 май 2021 г. · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2021-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "74f2cf78739917bf9b05e1c0f8eb10169b31d579cae221906e92cdd76deee2e4"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2021-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c200d6e79962a4974b8e9d69bf84b76d9a185c063f0a8e72542c8eabd51f2c6"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2021-FINAL-01",
+      "paperId": "IMO-2021-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "N2 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2021/2021_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "765b3fc2871fa2bad7a4a2c73d9a6e7c8fdf02854946f960fe64797ec93a316f"
+        },
+        {
+          "label": "Решение, с. 69",
+          "url": "https://www.imo-official.org/assets/documents/problems/2021/IMO2021SL.pdf#page=69",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c02d9f0d68fd38fb3b3136b19004d09fb8ee421a0f4da0c325e28b42a086ff45"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2021-FINAL-02",
+      "paperId": "IMO-2021-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "A4 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2021/2021_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "765b3fc2871fa2bad7a4a2c73d9a6e7c8fdf02854946f960fe64797ec93a316f"
+        },
+        {
+          "label": "Решение, с. 18",
+          "url": "https://www.imo-official.org/assets/documents/problems/2021/IMO2021SL.pdf#page=18",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c02d9f0d68fd38fb3b3136b19004d09fb8ee421a0f4da0c325e28b42a086ff45"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2021-FINAL-03",
+      "paperId": "IMO-2021-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "G7 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2021/2021_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "765b3fc2871fa2bad7a4a2c73d9a6e7c8fdf02854946f960fe64797ec93a316f"
+        },
+        {
+          "label": "Решение, с. 60",
+          "url": "https://www.imo-official.org/assets/documents/problems/2021/IMO2021SL.pdf#page=60",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c02d9f0d68fd38fb3b3136b19004d09fb8ee421a0f4da0c325e28b42a086ff45"
+        },
+        {
+          "label": "Решение, с. 61",
+          "url": "https://www.imo-official.org/assets/documents/problems/2021/IMO2021SL.pdf#page=61",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c02d9f0d68fd38fb3b3136b19004d09fb8ee421a0f4da0c325e28b42a086ff45"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2021-FINAL-04",
+      "paperId": "IMO-2021-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "G2 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2021/2021_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "765b3fc2871fa2bad7a4a2c73d9a6e7c8fdf02854946f960fe64797ec93a316f"
+        },
+        {
+          "label": "Решение, с. 44",
+          "url": "https://www.imo-official.org/assets/documents/problems/2021/IMO2021SL.pdf#page=44",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c02d9f0d68fd38fb3b3136b19004d09fb8ee421a0f4da0c325e28b42a086ff45"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2021-FINAL-05",
+      "paperId": "IMO-2021-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "C3 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2021/2021_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "765b3fc2871fa2bad7a4a2c73d9a6e7c8fdf02854946f960fe64797ec93a316f"
+        },
+        {
+          "label": "Решение, с. 28",
+          "url": "https://www.imo-official.org/assets/documents/problems/2021/IMO2021SL.pdf#page=28",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c02d9f0d68fd38fb3b3136b19004d09fb8ee421a0f4da0c325e28b42a086ff45"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2021-FINAL-06",
+      "paperId": "IMO-2021-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "A6 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2021/2021_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "765b3fc2871fa2bad7a4a2c73d9a6e7c8fdf02854946f960fe64797ec93a316f"
+        },
+        {
+          "label": "Решение, с. 21",
+          "url": "https://www.imo-official.org/assets/documents/problems/2021/IMO2021SL.pdf#page=21",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c02d9f0d68fd38fb3b3136b19004d09fb8ee421a0f4da0c325e28b42a086ff45"
+        }
+      ]
+    }
+  ]
+}

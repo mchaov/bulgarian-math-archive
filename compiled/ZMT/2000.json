@@ -1,0 +1,656 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "ZMT",
+  "year": 2000,
+  "problems": [
+    {
+      "id": "ZMT-2000-MAIN-8-01",
+      "title": "Параметър в неравенство за положителни числа",
+      "topic": "Параметър в неравенство за положителни числа",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Дадено е неравенството (n² − 1)x < −3n³ − 4n² + n + 2, където n е цяло число.\n\nа) Разложете на множители израза −3n³ − 4n² + n + 2.\n\nб) Намерете всички n, за които неравенството е вярно за всяко положително число x.",
+      "answer": "а) (n + 1)²(2 − 3n). б) n = 0.",
+      "solution": "а) −3n³ − 4n² + n + 2 = (n + 1)²(2 − 3n).\n\nб) Тъй като 0.x < 0 не е вярно за никое x, следва, че n ≠ −1. Ако n > −1, неравенството е еквивалентно на (n − 1)x < (n + 1)(2 − 3n). Ако n = 1, то 0.x < −2, което не е вярно за никое x. Нека n ≠ 1. Ако n − 1 > 0, то \\(\\frac{(n+1)(2-3n)}{n-1}<0\\) и неравенството не е вярно за никое положително x. Ако n − 1 < 0, то неравенството става \\(x>\\frac{(n+1)(2-3n)}{n-1}\\) и n = 0 е единственото решение.\n\nАко n < −1, то \\(\\frac{(n+1)(2-3n)}{n-1}>0\\) и съществува x > 0, което не е решение. Следователно неравенството няма решение при n < −1.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2000-MAIN-8-02",
+      "title": "Симетрични точки и две медиани",
+      "topic": "Симетрични точки и две медиани",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C3",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В равнобедрения △ABC (AC = BC) точките A₁, B₁ и C₁ са средите съответно на BC, AC и AB. Точките A₂ и B₂ са симетрични на A₁ и B₁ спрямо AB. Нека M е пресечната точка на CA₂ и A₁C₁, а N е пресечната точка на CB₂ и B₁C₁. Пресечната точка на AN и BM означаваме с P. Докажете, че AP = BP.",
+      "answer": "AP = BP.",
+      "solution": "Тъй като CC₁ ∥ A₁A₂ и CC₁ = A₁A₂, то CC₁A₂A₁ е успоредник. Така A₁M = C₁M. Но A₁B₁C₁B също е успоредник и следователно пресечната точка на BM и AC е B₁. Оттук P лежи на медианата BB₁. Аналогично P лежи на медианата AA₁. В равнобедрения △ABC медианите AA₁ и BB₁ са с еднаква дължина. Следователно AP = ⅔AA₁ = ⅔BB₁ = BP.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2000-MAIN-8-03",
+      "title": "Двойки прости числа с точен квадрат или степен на пет",
+      "topic": "Двойки прости числа с точен квадрат или степен на пет",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят всички двойки прости числа p и q, такива че p² + 3pq + q² е:\nа) точен квадрат;\nб) степен на 5.",
+      "answer": "а) (3, 7) и (7, 3). б) (5, 5).",
+      "solution": "а) Нека p² + 3pq + q² = r², където p и q са прости числа. Ако p ≠ 3, q ≠ 3, то p² + 3pq + q² ≡ 2 (mod 3) и r² ≡ 2 (mod 3), противоречие. Без ограничение на общността p = 3 и получаваме q² + 9q + 9 = r² и 4q² + 36q + 36 = (2r)². Следователно (2q − 2r + 9)(2q + 2r + 9) = 45. Можем да предположим, че r > 0 и така 2q + 2r + 9 = 15 или 2q + 2r + 9 = 45. В първия случай q + r = 3, което е невъзможно, а във втория случай, като решим системата\n\\[\\left|\\begin{aligned}q+r&=18\\\\2q-2r+9&=1\\end{aligned}\\right.,\\]\nнамираме q = 7. Поради симетрията единствените решения са p = 3, q = 7 и p = 7, q = 3.\n\nб) Нека \\(p^2+3pq+q^2=5^n\\), където n е естествено число. Тъй като p ≥ 2, q ≥ 2, имаме p² + 3pq + q² ≥ 20 и следователно n ≥ 2. Сега следва, че 25 ∣ (p² + 3pq + q²) и 5 ∣ (p² + 3pq + q²) = (p − q)² + 5pq. Така 5 ∣ (p − q)² и 25 ∣ (p − q)². Следователно 25 ∣ 5pq, което показва, че p = 5 или q = 5. Но ако p = 5, то q = 5 (и обратно). Получаваме p² + 3pq + q² = 125 = 5³. Единственото решение на задачата е p = q = 5.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2000-MAIN-9-01",
+      "title": "Уравнение с модули и съставно решение",
+      "topic": "Уравнение с модули и съставно решение",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Дадено е уравнението \\(\\frac1{|x-2|}=\\frac1{|x-52a|}\\), където a е параметър.\nа) Да се реши уравнението.\nб) Ако a е квадрат на просто число, да се докаже, че уравнението има решение, което е съставно цяло число.",
+      "answer": "а) При a = 1/26 всяко x ≠ 2, а при a ≠ 1/26 само x = 26a + 1. б) x = 26p² + 1 е съставно число.",
+      "solution": "След повдигане на квадрат и прости пресмятания получаваме (26a − 1)x = (26a − 1)(26a + 1).\n\nа) Ако a = 1/26, то всяко x ≠ 2 е решение. Ако a ≠ 1/26, то единственото решение е x = 26a + 1.\n\nб) Нека a = p², където p е просто число. Ако p = 3, то x = 235 не е просто число. Ако p ≠ 3, то p = 3k ± 1 и x = 26(3k ± 1)² + 1 = 3A + 27, което се дели на 3.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2000-MAIN-9-02",
+      "title": "Правоъгълник при вписан четириъгълник и диаметър",
+      "topic": "Правоъгълник при вписан четириъгълник и диаметър",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C3",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Четириъгълникът ABCD е вписан в окръжност с диаметър BD. Нека M е симетричната на A точка спрямо BD и N е пресечната точка на правите AM и BD. Правата през N, успоредна на AC, пресича CD и BC съответно в P и Q. Да се докаже, че точките P, C, Q и M са върхове на правоъгълник.",
+      "answer": "P, C, Q и M са върхове на правоъгълник.",
+      "solution": "От условието на задачата следва, че M лежи на описаната около ABCD окръжност. Тъй като \\(\\angle MAC=\\angle MBC=\\frac{\\widehat{MC}}2\\) и ∠MNQ = ∠MAC, т.е. ∠MNQ = ∠MBC, получаваме, че точките M, N, B и Q лежат на една окръжност. От ∠MNB = 90° заключаваме, че ∠BQM = 90°. Освен това, тъй като △BDC е правоъгълен триъгълник, имаме MQ ∥ PC.\n\nОт друга страна \\(\\angle MDC=\\angle MAC=\\frac{\\widehat{MC}}2\\), следователно ∠MDC = ∠MNQ, така че точките N, P, M и D лежат на една окръжност. Така ∠MPD = ∠MND = 90° и MP ∥ CQ. Следователно P, C, Q и M са върхове на правоъгълник.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2000-MAIN-9-04",
+      "title": "Система с параметър и минимален сбор на частни",
+      "topic": "Система с параметър и минимален сбор на частни",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Дадена е системата:\n\\[\\left|\\begin{aligned}\\frac{1}{x+y}+x&=a-1\\\\\\frac{x}{x+y}&=a-2\\end{aligned}\\right.,\\]\nкъдето a е реален параметър.\nа) Да се реши системата при a = 0.\nб) Да се намерят всички стойности на a, при които системата има единствено решение.\nв) Ако a ∈ (2, 3) и (x, y) е решение на системата, да се намерят всички стойности на a, за които изразът \\(\\frac xy+\\frac yx\\) приема минималната си стойност.",
+      "answer": "а) (1; −3/2) или (−2; 3). б) a = 2 или a = 3. в) a = 5/2.",
+      "solution": "Лесно следва, че x и \\(\\frac1{x+y}\\) са корени на уравнението t² − (a − 1)t + a − 2 = 0. Има два случая за разглеждане:\n\\[(1)\\quad\\left|\\begin{aligned}x&=1\\\\\\frac1{x+y}&=a-2\\end{aligned}\\right.\\iff\\left|\\begin{aligned}x&=1\\\\y&=\\frac{3-a}{a-2}\\end{aligned}\\right.,\\]\nкогато a ≠ 2, и\n\\[(2)\\quad\\left|\\begin{aligned}x&=a-2\\\\\\frac1{x+y}&=1\\end{aligned}\\right.\\iff\\left|\\begin{aligned}x&=a-2\\\\y&=3-a\\end{aligned}\\right..\\]\n\nа) Когато a = 0, имаме (x, y) = (1; −3/2) или (x, y) = (−2; 3).\n\nб) Системата има единствено решение (0, 1) при a = 2 и (1, 0) при a = 3.\n\nв) Ако (x, y) е решение и a ∈ (2; 3), то x/y и y/x са положителни. Освен това x/y + y/x ≥ 2 и равенство се достига, когато x/y = y/x. От (1) и (2) следва, че \\(\\frac xy=\\frac{a-2}{3-a}\\). Като използваме равенството \\(\\frac{a-2}{3-a}=\\frac{3-a}{a-2}\\), намираме единствената стойност a = 5/2.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2000-MAIN-9-05",
+      "title": "Пети на перпендикуляри от точка на ъглополовящата",
+      "topic": "Пети на перпендикуляри от точка на ъглополовящата",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Даден е остроъгълен △ABC. Ъглополовящата на ∠ACB пресича AB в точка L. Петите на перпендикулярите от L към AC и BC са означени съответно с M и N. Нека P е пресечната точка на AN и BM. Да се докаже, че CP ⊥ AB.",
+      "answer": "CP ⊥ AB.",
+      "solution": "Нека l е правата през C, успоредна на AB. Нека F и E са съответно пресечните точки на AN и BM с l. Пресечната точка на CP и AB означаваме с D. Получаваме \\(\\frac{AD}{CF}=\\frac{PD}{PC}=\\frac{BD}{CE}\\), така че \\(\\frac{AD}{BD}=\\frac{CF}{CE}\\). От друга страна \\(\\frac{AM}{CM}=\\frac{AB}{CE}\\) и \\(\\frac{BN}{CN}=\\frac{AB}{CF}\\). Но CM = CN и получаваме \\(\\frac{AM}{BN}=\\frac{CF}{CE}\\). Следователно \\(\\frac{AD}{BD}=\\frac{AM}{BN}\\), откъдето\n\\[(1)\\qquad \\frac{AM}{AD}=\\frac{BN}{BD}.\\]\n\nОсвен това ако CH ⊥ AB (H ∈ AB), то △ALM ∼ △AHC и така \\(\\frac{AL}{AC}=\\frac{AM}{AH}\\). По същия начин \\(\\frac{BL}{BC}=\\frac{BN}{BH}\\). Но CL е ъглополовяща и следователно \\(\\frac{AL}{AC}=\\frac{BL}{BC}\\), така че \\(\\frac{AM}{AH}=\\frac{BN}{BH}\\). Последното равенство заедно с (1) дава D ≡ H, откъдето CP ⊥ AB.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2000-MAIN-9-06",
+      "title": "Цифра на стотиците в сбор от степени на две",
+      "topic": "Цифра на стотиците в сбор от степени на две",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A2",
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се докаже, че цифрата на стотиците на \\(2^{1999}+2^{2000}+2^{2001}\\) е четна.",
+      "answer": "Цифрата на стотиците е четна.",
+      "solution": "Да запишем числото \\(2^{1999}+2^{2000}+2^{2001}\\) във вида\n\\[2^{1999}(1+2+4)=7\\cdot2^9\\cdot2^{1990}=7\\cdot2^9\\cdot2^{10}\\cdot2^{1980}=7\\cdot2^9\\cdot2^{10}\\cdot(2^{20})^{99}.\\]\nТъй като \\(2^9=512\\), \\(2^{10}=1024\\) и \\(2^{20}=(2^{10})^2\\), последните две цифри на \\(2^{20}\\) съвпадат с последните две цифри на 24², така че последните две цифри на \\(2^{20}\\) са 76. Освен това последните две цифри на 76 · 76 също са 76. Следователно последните две цифри на даденото число са последните две цифри на произведението 7 · 12 · 24 · 76, които са 1 и 6. Тъй като \\(2^{1999}+2^{2000}+2^{2001}\\) се дели на 8 и завършва на 16, цифрата на стотиците е четна.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2000-MAIN-10-01",
+      "title": "Тригонометрично уравнение с решения в аритметична прогресия",
+      "topic": "Тригонометрично уравнение с решения в аритметична прогресия",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "E4",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят всички стойности на реалния параметър a, при които неотрицателните решения на уравнението (2a − 1) sin x + (2 − a) sin 2x = sin 3x образуват безкрайна аритметична прогресия.",
+      "answer": "a = 0 и |a| > 2.",
+      "solution": "Тъй като sin 2x = 2 sin x cos x и sin 3x = sin x (4 cos² x − 1), можем да запишем уравнението във вида sin x (2 cos² x − (2 − a) cos x − a) = 0. Така sin x = 0, cos x = 1 или cos x = −a/2. Неотрицателните решения на уравненията sin x = 0 и cos x = 1 са съответно x = kπ и x = 2kπ, k = 0, 1, 2, …\n\nНека |a| > 2. В този случай уравнението cos x = −a/2 няма решение и следователно неотрицателните решения на първоначалното уравнение са 0, π, 2π, …, които образуват аритметична прогресия.\n\nНека сега |a| ≤ 2 и нека x₀ е единственото решение на уравнението cos x = −a/2 в интервала [0, π]. В този случай неотрицателните решения на последното уравнение са x = x₀ + 2kπ и x = 2π − x₀ + 2kπ. Сега е ясно, че неотрицателните решения образуват аритметична прогресия само когато x₀ = 0, x₀ = π/2 и x₀ = π, което дава a = −2, a = 0 и a = 2.\n\nСтойностите на a са a = 0 и |a| > 2.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2000-MAIN-10-02",
+      "title": "Окръжност през три забележителни точки в триъгълник",
+      "topic": "Окръжност през три забележителни точки в триъгълник",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека O, I и H са съответно центърът на описаната окръжност, центърът на вписаната окръжност и ортоцентърът на остроъгълен неравностранен △ABC. Да се докаже, че ако описаната около △OIH окръжност минава през един от върховете на △ABC, то тя минава през още един връх на △ABC.",
+      "answer": "Окръжността минава през още един връх на △ABC.",
+      "solution": "Да предположим, че O, I, H и C лежат на една окръжност. Известно е, че CI е ъглополовяща на ∠HCO. Така ∠IHO = ∠ICO = ∠ICH = ∠HOI и от △IHO следва, че IH = IO = t.\n\nЩе докажем, че ако ∠BAC ≠ 60°, то O, I, H и A лежат на една окръжност. Да означим с M и N проекциите на I съответно върху AO и AH. Нека O₁ и O₂ са такива, че IO₁ = IO₂ = t и O₁ лежи между A и M, а M лежи между O₁ и O₂. Аналогично нека H₁ и H₂ са такива, че IH₁ = IH₂ = t и H₁ лежи между A и N, а N лежи между H₁ и H₂.\n\nАко O ≡ O₁; H ≡ H₁ или O ≡ O₂; H ≡ H₂, то △AIO ∼ △AIH и следователно AO = AH. Но AH = 2AO cos ∠BAC и така ∠BAC = 60°. Ако O ≡ O₁; H ≡ H₂ или O ≡ O₂; H ≡ H₁, то от ∠IO₁O₂ = ∠IO₂O₁ = ∠IH₁H₂ = ∠IH₂H₁ следва, че AOIH е вписан.\n\nДа предположим сега, че A и B не лежат на описаната около △OIH окръжност. В този случай ∠BAC = ∠ABC = 60° и следователно △ABC е равностранен, което е противоречие.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2000-MAIN-10-03",
+      "title": "Таблица от модули на разлики между суми",
+      "topic": "Таблица от модули на разлики между суми",
+      "type": "algebra",
+      "problemTypes": [
+        "B2",
+        "E1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Във всяка клетка на таблица 3 × 3 е записано реално число. Елементът в i-тия ред и j-тия стълб е равен на модула на разликата между сумата на елементите от i-тия ред и сумата на елементите от j-тия стълб. Да се докаже, че всеки елемент на таблицата е равен или на сумата, или на разликата на два други елемента на таблицата.",
+      "answer": "Всеки елемент е сумата или разликата на два други елемента.",
+      "solution": "Нека p₁, p₂, p₃ и q₁, q₂, q₃ са сумите на елементите съответно в първия, втория и третия ред и в първия, втория и третия стълб. Ясно е, че p₁ + p₂ + p₃ = q₁ + q₂ + q₃. Следователно елементът в първия ред и първия стълб е равен на |p₁ − q₁|. От друга страна |p₁ − q₁| = |p₂ + p₃ − q₂ − q₃|, откъдето |p₁ − q₁| = ε₁|p₂ − q₂| + ε₂|p₃ − q₃|, където ε₁, ε₂ ∈ {+1, −1}.\n\nТъй като |p₁ − q₁| ≥ 0, ясно е, че ε₁ = ε₂ = −1 е невъзможно. Следователно |p₁ − q₁| е или сумата, или разликата на |p₂ − q₂| и |p₃ − q₃|. По аналогия всеки елемент на таблицата е сумата или разликата на два други елемента.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2000-MAIN-11-01",
+      "title": "Сходимост на редица с кубични корени",
+      "topic": "Сходимост на редица с кубични корени",
+      "type": "algebra",
+      "problemTypes": [
+        "B1",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се докаже, че за всяко положително число a редицата \\(\\{x_n\\}_{n=1}^{\\infty}\\), за която x₁ = 1, x₂ = a, \\(x_{n+2}=\\sqrt[3]{x_{n+1}^2 x_n}\\), n ≥ 1, е сходяща и да се намери границата ѝ.",
+      "answer": "Редицата е сходяща и \\(\\lim_{n\\to\\infty}x_n=a^{3/4}\\).",
+      "solution": "По индукция следва, че членовете на редицата \\(\\{x_n\\}_{n=1}^{\\infty}\\) могат да се представят като \\(x_n=a^{\\alpha_n}\\), където \\(\\{\\alpha_n\\}_{n=1}^{\\infty}\\) е редица, определена с α₁ = 0, α₂ = 1, \\(\\alpha_{n+2}=\\frac{2\\alpha_{n+1}+\\alpha_n}{3}\\), n ≥ 1. Така αₙ₊₂ − αₙ₊₁ = −⅓(αₙ₊₁ − αₙ) и следователно αₙ₊₂ − αₙ₊₁ = (−⅓)ⁿ(α₂ − α₁) = (−⅓)ⁿ.\n\nКато съберем равенствата αₖ₊₂ − αₖ₊₁ = (−⅓)ᵏ за k = 0, 1, …, n, след прости пресмятания получаваме \\(\\alpha_{n+2}-\\alpha_0=(-\\frac13)^0+(-\\frac13)^1+\\cdots+(-\\frac13)^n=\\frac{1-(-\\frac13)^{n+1}}{1+(\\frac13)}=\\frac34(1-(-\\frac13)^{n+1})\\).\n\nТъй като α₀ = 0 и \\(\\lim_{n\\to\\infty}(-\\frac13)^n=0\\), следва, че \\(\\lim_{n\\to\\infty}\\alpha_n=\\frac34\\). Това показва, че редицата \\(\\{x_n\\}_{n=1}^{\\infty}\\) е сходяща и \\(\\lim_{n\\to\\infty}x_n=a^{3/4}\\).",
+      "images": []
+    },
+    {
+      "id": "ZMT-2000-MAIN-11-02",
+      "title": "Страни и ъгли на четириъгълник с дадени отношения по диагоналите",
+      "topic": "Страни и ъгли на четириъгълник с дадени отношения по диагоналите",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Даден е изпъкнал четириъгълник ABCD, в който M е пресечната точка на диагоналите му. Известно е, че DB = 3DM, AM = MC.\n\nа) Да се изразят BC и CD чрез страните на △ABD.\n\nб) Да се докаже, че ако 2∠ADB − ∠ABD = 180°, то ∠DBC = 2∠BDC.",
+      "answer": "а) За DB = a, DA = b, AB = c имаме \\(BC^2=\\frac{4a^2+12b^2-3c^2}9\\), \\(CD^2=\\frac{3b^2+6c^2-2a^2}9\\). б) ∠DBC = 2∠BDC.",
+      "solution": "а) Да означим AB = c, BC = p, CD = q, DA = b и DB = a. От условието на задачата следва, че DM = ⅓a, MB = ⅔a. Формулата за медианата в триъгълник, приложена за △ABC и △ACD, дава\n\n(1) \\(\\frac{16}9a^2=2p^2+2c^2-4AM^2\\), \\(\\frac49a^2=2q^2+2b^2-4AM^2\\).\n\nНека ∠AMB = α. От косинусовата теорема за △AMB и △AMD получаваме\n\n\\(c^2=AM^2+\\frac{4a^2}9-\\frac43AM\\cdot a\\cos\\alpha\\), \\(b^2=AM^2+\\frac{a^2}9+\\frac23AM\\cdot a\\cos\\alpha\\).\n\nТака 2b² + c² = 3AM² + ⅔a² и заместването в (1) дава\n\n(2) \\(p^2=\\frac{4a^2+12b^2-3c^2}9\\), \\(q^2=\\frac{3b^2+6c^2-2a^2}9\\).",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "ZMT-2000-MAIN-8-01",
+      "paperId": "ZMT-2000-MAIN-8",
+      "position": "8.1",
+      "number": "8.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8e92b7446ef6d8bee67bb42168325b3e0de41400c4989b393b8361a2e0e6ec95"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "554ae830358779c587e39a0ef2ca9a7a978ebe90304f2775ba2e65d5c818396e"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2000-MAIN-8-02",
+      "paperId": "ZMT-2000-MAIN-8",
+      "position": "8.2",
+      "number": "8.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8e92b7446ef6d8bee67bb42168325b3e0de41400c4989b393b8361a2e0e6ec95"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "554ae830358779c587e39a0ef2ca9a7a978ebe90304f2775ba2e65d5c818396e"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2000-MAIN-8-03",
+      "paperId": "ZMT-2000-MAIN-8",
+      "position": "8.3",
+      "number": "8.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8e92b7446ef6d8bee67bb42168325b3e0de41400c4989b393b8361a2e0e6ec95"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "554ae830358779c587e39a0ef2ca9a7a978ebe90304f2775ba2e65d5c818396e"
+        },
+        {
+          "label": "Продължение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-8-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "554ae830358779c587e39a0ef2ca9a7a978ebe90304f2775ba2e65d5c818396e"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2000-MAIN-8-03",
+      "paperId": "ZMT-2000-MAIN-9",
+      "position": "9a.3",
+      "number": "9a.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Русе · превод на български от английското издание · копие от „Заная“ · В условието и решението № 9a.3 препраща към № 8.3.",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "449fbcff3a075317fcfdeb23ed3d0452ced3d5696458b1855d39cc509f52bafe"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "77096f08134b7c1ce0059e7b54beda0a26239e10de046cc33e8c5ab50eba624f"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-9-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "77096f08134b7c1ce0059e7b54beda0a26239e10de046cc33e8c5ab50eba624f"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2000-MAIN-9-01",
+      "paperId": "ZMT-2000-MAIN-9",
+      "position": "9a.1",
+      "number": "9a.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Русе · превод на български от английското издание · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "449fbcff3a075317fcfdeb23ed3d0452ced3d5696458b1855d39cc509f52bafe"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "77096f08134b7c1ce0059e7b54beda0a26239e10de046cc33e8c5ab50eba624f"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2000-MAIN-9-02",
+      "paperId": "ZMT-2000-MAIN-9",
+      "position": "9a.2",
+      "number": "9a.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Русе · превод на български от английското издание · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "449fbcff3a075317fcfdeb23ed3d0452ced3d5696458b1855d39cc509f52bafe"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "77096f08134b7c1ce0059e7b54beda0a26239e10de046cc33e8c5ab50eba624f"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2000-MAIN-9-04",
+      "paperId": "ZMT-2000-MAIN-9",
+      "position": "9b.1",
+      "number": "9b.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Русе · превод на български от английското издание · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-9-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "449fbcff3a075317fcfdeb23ed3d0452ced3d5696458b1855d39cc509f52bafe"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-9-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "77096f08134b7c1ce0059e7b54beda0a26239e10de046cc33e8c5ab50eba624f"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2000-MAIN-9-05",
+      "paperId": "ZMT-2000-MAIN-9",
+      "position": "9b.2",
+      "number": "9b.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Русе · превод на български от английското издание · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-9-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "449fbcff3a075317fcfdeb23ed3d0452ced3d5696458b1855d39cc509f52bafe"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-9-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "77096f08134b7c1ce0059e7b54beda0a26239e10de046cc33e8c5ab50eba624f"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2000-MAIN-9-06",
+      "paperId": "ZMT-2000-MAIN-9",
+      "position": "9b.3",
+      "number": "9b.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Русе · превод на български от английското издание · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-9-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "449fbcff3a075317fcfdeb23ed3d0452ced3d5696458b1855d39cc509f52bafe"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-9-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "77096f08134b7c1ce0059e7b54beda0a26239e10de046cc33e8c5ab50eba624f"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2000-MAIN-10-01",
+      "paperId": "ZMT-2000-MAIN-10",
+      "position": "10.1",
+      "number": "10.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8b4b29b79db99bdfe87cd40e6c35a33466b1fd41ceca249441ca78165a057817"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "675f10ddbc76b401e83c05707a125ebca718b41e2a3df5f9e6a07703e704b326"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2000-MAIN-10-02",
+      "paperId": "ZMT-2000-MAIN-10",
+      "position": "10.2",
+      "number": "10.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8b4b29b79db99bdfe87cd40e6c35a33466b1fd41ceca249441ca78165a057817"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "675f10ddbc76b401e83c05707a125ebca718b41e2a3df5f9e6a07703e704b326"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2000-MAIN-10-03",
+      "paperId": "ZMT-2000-MAIN-10",
+      "position": "10.3",
+      "number": "10.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8b4b29b79db99bdfe87cd40e6c35a33466b1fd41ceca249441ca78165a057817"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-10-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "675f10ddbc76b401e83c05707a125ebca718b41e2a3df5f9e6a07703e704b326"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2000-MAIN-10-03",
+      "paperId": "ZMT-2000-MAIN-11",
+      "position": "11.3",
+      "number": "11.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Русе · Превод от английски · копие от „Заная“ · Препратка към задача 10.3.",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d4e61bef7dcb47cdac133480a4020b85c6c3d2232a45fb340b1984919ab2f385"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "53a806cfc75fa93825eba1849651c23f6f348ce30acb1615aca2a3b4fbd5c046"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2000-MAIN-11-01",
+      "paperId": "ZMT-2000-MAIN-11",
+      "position": "11.1",
+      "number": "11.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Русе · Превод от английски · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d4e61bef7dcb47cdac133480a4020b85c6c3d2232a45fb340b1984919ab2f385"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "53a806cfc75fa93825eba1849651c23f6f348ce30acb1615aca2a3b4fbd5c046"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2000-MAIN-11-02",
+      "paperId": "ZMT-2000-MAIN-11",
+      "position": "11.2",
+      "number": "11.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Русе · Превод от английски · копие от „Заная“ · В изданието е дадено решение само на подточка а).",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d4e61bef7dcb47cdac133480a4020b85c6c3d2232a45fb340b1984919ab2f385"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2000-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "53a806cfc75fa93825eba1849651c23f6f348ce30acb1615aca2a3b4fbd5c046"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2001,
+  "problems": [
+    {
+      "id": "BMO-2001-FINAL-01",
+      "title": "Четен показател на двойката в разлагане",
+      "type": "arithmetic",
+      "topic": "Четен показател на двойката в разлагане",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че ако a, b и n са естествени числа по-големи от 1, за които \\(2^n-1=ab\\), то числото ab −a + b −1 може да се представи във вида \\(k\\cdot2^m\\), където k е нечетно, а m е четно естествено число.",
+      "responseType": "written",
+      "answer": "\\(ab-a+b-1=k\\cdot2^m\\) с нечетно k и четно m.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2001-FINAL-01-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2001-FINAL-01-solution-02.png"
+          ]
+        }
+      ],
+      "solution": "Разлагаме израза на множители и сравняваме показателите на двойката. Получаваме удвоения показател на 2 в a + 1.\n\nС. 59 · 2/2",
+      "images": [
+        {
+          "assetId": "BMO-2001-FINAL-01-solution-01.png",
+          "role": "solution",
+          "width": 1139,
+          "height": 193,
+          "alt": "Доказателство към „Четен показател на двойката в разлагане“, с. 59, част 1 от 2."
+        },
+        {
+          "assetId": "BMO-2001-FINAL-01-solution-02.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 119,
+          "alt": "Доказателство към „Четен показател на двойката в разлагане“, с. 59, част 2 от 2."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2001-FINAL-02",
+      "title": "Равноъгълен петоъгълник с рационални страни",
+      "type": "geometry",
+      "topic": "Равноъгълен петоъгълник с рационални страни",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че ако всички ъгли на изпъкнал петоъгълник са равни, а дължините на страните му са рационални числа, то той е правилен.",
+      "responseType": "written",
+      "answer": "Петоъгълникът е правилен.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2001-FINAL-02-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2001-FINAL-02-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-2001-FINAL-02-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-2001-FINAL-02-solution-04.png"
+          ]
+        }
+      ],
+      "solution": "Продължаваме страни и сравняваме отсечките в получените равнобедрени триъгълници. Ирационалността на sin 18° принуждава рационални разлики на страните да бъдат нула.\n\nС. 59 · 2/4\n\nС. 60 · 3/4\n\nС. 60 · 4/4",
+      "images": [
+        {
+          "assetId": "BMO-2001-FINAL-02-solution-01.png",
+          "role": "solution",
+          "width": 1138,
+          "height": 221,
+          "alt": "Доказателство към „Равноъгълен петоъгълник с рационални страни“, с. 59, част 1 от 4."
+        },
+        {
+          "assetId": "BMO-2001-FINAL-02-solution-02.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 158,
+          "alt": "Доказателство към „Равноъгълен петоъгълник с рационални страни“, с. 59, част 2 от 4."
+        },
+        {
+          "assetId": "BMO-2001-FINAL-02-solution-03.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 213,
+          "alt": "Доказателство към „Равноъгълен петоъгълник с рационални страни“, с. 60, част 3 от 4."
+        },
+        {
+          "assetId": "BMO-2001-FINAL-02-solution-04.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 157,
+          "alt": "Доказателство към „Равноъгълен петоъгълник с рационални страни“, с. 60, част 4 от 4."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2001-FINAL-03",
+      "title": "Оценка на сбор от квадрати чрез произведение",
+      "type": "algebra",
+      "topic": "Оценка на сбор от квадрати чрез произведение",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че ако a, b и c са положителни реални числа, за които a + b + c ≥ abc, то \\(a^2+b^2+c^2\\ge abc\\sqrt3\\).",
+      "responseType": "written",
+      "answer": "\\(a^2+b^2+c^2\\ge abc\\sqrt3\\).",
+      "solution": "Да допуснем, че \\(a^2+b^2+c^2<abc\\sqrt3\\). Тогава от неравенството между средно аритметично и средно геометрично следва, че \\(3\\sqrt[3]{a^2b^2c^2}\\le a^2+b^2+c^2<abc\\sqrt3\\). Значи \\(abc>3\\sqrt3\\) и тогава неравенството между средно аритметично и средно квадратично показва, че \\(\\frac{(abc)^2}3\\le\\frac{(a+b+c)^2}3\\le a^2+b^2+c^2<abc\\sqrt3\\). Следователно \\(abc<3\\sqrt3\\), което е противоречие.",
+      "images": []
+    },
+    {
+      "id": "BMO-2001-FINAL-04",
+      "title": "Размяна на тринадесет двойки кубчета",
+      "type": "logic",
+      "topic": "Размяна на тринадесет двойки кубчета",
+      "problemTypes": [
+        "D3",
+        "C8",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Куб с размери 3 × 3 × 3 е разделен на 27 еднакви кубични клетки. Една от тези клетки е празна, а останалите са запълнени с единични кубчета, номерирани по произволен начин с числата 1, 2, …, 26. Позволен ход е преместване на единичен куб в съседна празна клетка. Съществува ли крайна поредица от позволени ходове, след която за всяко k = 1, 2, …, 13 единичните кубчета с номера k и 27 −k са с разменени места? (Две клетки се наричат съседни, ако имат обща стена.)",
+      "responseType": "written",
+      "answer": "Не съществува такава поредица от ходове.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2001-FINAL-04-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2001-FINAL-04-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-2001-FINAL-04-solution-03.png"
+          ]
+        }
+      ],
+      "solution": "Използваме координати на клетките и следим четността при преместване на кубче. Тринадесетте размени са несъвместими с връщането на празната клетка на мястото ѝ.\n\nС. 60 · 2/3\n\nС. 60 · 3/3",
+      "images": [
+        {
+          "assetId": "BMO-2001-FINAL-04-solution-01.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 223,
+          "alt": "Доказателство към „Размяна на тринадесет двойки кубчета“, с. 60, част 1 от 3."
+        },
+        {
+          "assetId": "BMO-2001-FINAL-04-solution-02.png",
+          "role": "solution",
+          "width": 1142,
+          "height": 235,
+          "alt": "Доказателство към „Размяна на тринадесет двойки кубчета“, с. 60, част 2 от 3."
+        },
+        {
+          "assetId": "BMO-2001-FINAL-04-solution-03.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 196,
+          "alt": "Доказателство към „Размяна на тринадесет двойки кубчета“, с. 60, част 3 от 3."
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2001-FINAL-01",
+      "paperId": "BMO-2001-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Кипър",
+      "citations": [
+        {
+          "label": "Условие, с. 18",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=18",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 59",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=59",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2001-FINAL-02",
+      "paperId": "BMO-2001-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Молдова",
+      "citations": [
+        {
+          "label": "Условие, с. 18",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=18",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 59",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=59",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2001-FINAL-03",
+      "paperId": "BMO-2001-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Румъния",
+      "citations": [
+        {
+          "label": "Условие, с. 18",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=18",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 60",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=60",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2001-FINAL-04",
+      "paperId": "BMO-2001-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · България",
+      "citations": [
+        {
+          "label": "Условие, с. 18",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=18",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 60",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=60",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 1966,
+  "problems": [
+    {
+      "id": "IMO-1966-FINAL-01",
+      "title": "Ученици с една решена задача",
+      "type": "logic",
+      "topic": "Ученици с една решена задача",
+      "problemTypes": [
+        "B2",
+        "E2"
+      ],
+      "isWordProblem": true,
+      "statement": "На математическо състезание били поставени три задачи A, B, C. Сред участниците имало 25 ученици, всеки от които решил поне една задача. От всички състезатели, които не решили задача A, броят на решилите B бил два пъти броя на решилите C. Броят на учениците, решили само задача A, бил с един по-голям от броя на учениците, решили A и поне още една задача. От всички ученици, решили точно една задача, половината не решили задача A. Колко ученици решили само задача B?",
+      "responseType": "written",
+      "answer": "6 ученици.",
+      "solution": "Нека само A, само B, само C и точно B и C са решили съответно a, b, c и d ученици. Тогава \\(a=b+c,\\ b+d=2(c+d)\\), а \\(2a+d+a-1=25\\). Получаваме \\(d=26-3a,\\ 4a=3c+26\\). От \\(c,d\\ge0\\) следва \\(7\\le a\\le8\\). Само 8 дава цяло c, тогава \\(c=2,d=2,b=6\\).",
+      "images": []
+    },
+    {
+      "id": "IMO-1966-FINAL-02",
+      "title": "Условие с тангенси за равнобедрен триъгълник",
+      "type": "algebra",
+      "topic": "Условие с тангенси за равнобедрен триъгълник",
+      "problemTypes": [
+        "E4",
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b, c са дължините на страните на триъгълник, а α, β, γ са съответно ъглите срещу тези страни. Докажете, че ако \\(a+b=\\tan\\frac{\\gamma}{2}(a\\tan\\alpha+b\\tan\\beta)\\), триъгълникът е равнобедрен.",
+      "responseType": "written",
+      "answer": "\\(a=b\\).",
+      "solution": "Полагаме \\(t=(\\alpha+\\beta)/2\\). Понеже \\(\\tan(\\gamma/2)=\\cot t\\), имаме \\(a(\\tan\\alpha-\\tan t)+b(\\tan\\beta-\\tan t)=0\\). Умножаваме по \\(\\cos t\\) и получаваме \\(\\sin((\\alpha-\\beta)/2)(a/\\cos\\alpha-b/\\cos\\beta)=0\\). Ако вторият множител е нула, от синусовата теорема \\(\\tan\\alpha=\\tan\\beta\\). И в двата случая ъглите са равни.",
+      "images": []
+    },
+    {
+      "id": "IMO-1966-FINAL-03",
+      "title": "Сбор от разстояния до правилен тетраедър",
+      "type": "geometry",
+      "topic": "Сбор от разстояния до правилен тетраедър",
+      "problemTypes": [
+        "C8",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Докажете, че сборът от разстоянията на върховете на правилен тетраедър до центъра на описаната около него сфера е по-малък от сбора от разстоянията на тези върхове до всяка друга точка в пространството.",
+      "responseType": "written",
+      "answer": "Единственият минимум е в центъра O и е четири радиуса.",
+      "solution": "При начало O нека векторите на върховете са \\(Ru_i\\) с единични \\(u_i\\). Сборът на \\(u_i\\) е нула, тъй като O е и медицентър. За точка с вектор p разстоянието до i-тия връх е поне проекцията върху \\(u_i\\), т.е. \\(R-p\\cdot u_i\\). Сумирането дава поне \\(4R\\), а равенство изисква p да е успореден на всяко \\(u_i\\), възможно само при \\(p=0\\).",
+      "images": []
+    },
+    {
+      "id": "IMO-1966-FINAL-04",
+      "title": "Сума от реципрочни синуси",
+      "type": "algebra",
+      "topic": "Сума от реципрочни синуси",
+      "problemTypes": [
+        "E4",
+        "B1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Докажете, че за всяко естествено число n и всяко реално число \\(x\\ne k\\pi/2^t\\) (\\(t=0,1,\\ldots,n\\), k е произволно цяло число) е изпълнено \\(\\frac1{\\sin2x}+\\frac1{\\sin4x}+\\cdots+\\frac1{\\sin(2^nx)}=\\cot x-\\cot(2^nx)\\).",
+      "responseType": "written",
+      "answer": "Сборът е \\(\\cot x-\\cot(2^nx)\\).",
+      "solution": "Привеждането под общ знаменател дава \\(\\cot u-\\cot2u=\\sin(2u-u)/(\\sin u\\sin2u)=1/\\sin2u\\). Заместваме \\(u=x,2x,\\ldots,2^{n-1}x\\) и събираме. Междинните котангенси се унищожават, а знаменателите са ненулеви по условие.",
+      "images": []
+    },
+    {
+      "id": "IMO-1966-FINAL-05",
+      "title": "Линейна система с модули на разлики",
+      "type": "algebra",
+      "topic": "Линейна система с модули на разлики",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Решете системата \\(|a_1-a_2|x_2+|a_1-a_3|x_3+|a_1-a_4|x_4=1\\), \\(|a_2-a_1|x_1+|a_2-a_3|x_3+|a_2-a_3|x_3=1\\), \\(|a_3-a_1|x_1+|a_3-a_2|x_2=1\\), \\(|a_4-a_1|x_1+|a_4-a_2|x_2+|a_4-a_3|x_3=1\\), където \\(a_1,a_2,a_3,a_4\\) са четири различни реални числа.",
+      "responseType": "written",
+      "answer": "При \\(d_{ij}=|a_i-a_j|\\) и \\((c,e,g,f,h,j)=(d_{12},d_{13},d_{14},d_{23},d_{24},d_{34})\\) решенията са \\(x_1=t\\), \\(x_2=(1-et)/f\\), \\(x_3=(1-ct)/(2f)\\), \\(x_4=(1-cx_2-ex_3)/g\\) за всички t с \\((2fg-2eh-cj)t=2f-2h-j\\).",
+      "solution": "Следваме отпечатаните уравнения с двата еднакви члена във второто и само два члена в третото. Всички разлики по модул са положителни. За дадено \\(x_1=t\\) от третото, второто и първото уравнение последователно намираме посочените \\(x_2,x_3,x_4\\). Последното уравнение, умножено по \\(2f\\), дава точно условието за t. Делим на коефициента при t, ако е ненулев. При нулев коефициент и ненулева дясна страна няма решение, а при две нули t е произволно.",
+      "images": []
+    },
+    {
+      "id": "IMO-1966-FINAL-06",
+      "title": "Три ъглови триъгълника",
+      "type": "measurement",
+      "topic": "Три ъглови триъгълника",
+      "problemTypes": [
+        "C2",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Във вътрешността на страните BC, CA, AB на триъгълник ABC са избрани произволни точки съответно K, L, M. Докажете, че лицето поне на един от триъгълниците AML, BKM, CLK е по-малко или равно на една четвърт от лицето на триъгълника ABC.",
+      "responseType": "written",
+      "answer": "Поне едно от трите отношения на лицата е най-много \\(1/4\\).",
+      "solution": "Нека \\(x=AM/AB,\\ y=BK/BC,\\ z=CL/CA\\). По формулата за лице с две страни и включения ъгъл отношенията са \\(x(1-z),y(1-x),z(1-y)\\). Произведението им е най-много \\((1/4)^3\\), защото \\(t(1-t)=1/4-(t-1/2)^2\\). Следователно поне един множител е най-много \\(1/4\\).",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-1966-FINAL-01",
+      "paperId": "IMO-1966-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1966/1966_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0a742b1e667e92d5555878e2eab1b30a96914238742e8aefc2d54dcf71e882d9"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1966-FINAL-02",
+      "paperId": "IMO-1966-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1966/1966_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0a742b1e667e92d5555878e2eab1b30a96914238742e8aefc2d54dcf71e882d9"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1966-FINAL-03",
+      "paperId": "IMO-1966-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1966/1966_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0a742b1e667e92d5555878e2eab1b30a96914238742e8aefc2d54dcf71e882d9"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1966-FINAL-04",
+      "paperId": "IMO-1966-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1966/1966_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0a742b1e667e92d5555878e2eab1b30a96914238742e8aefc2d54dcf71e882d9"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1966-FINAL-05",
+      "paperId": "IMO-1966-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1966/1966_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0a742b1e667e92d5555878e2eab1b30a96914238742e8aefc2d54dcf71e882d9"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1966-FINAL-06",
+      "paperId": "IMO-1966-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/1966/1966_eng.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0a742b1e667e92d5555878e2eab1b30a96914238742e8aefc2d54dcf71e882d9"
+        }
+      ]
+    }
+  ]
+}

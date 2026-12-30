@@ -1,0 +1,1151 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "NOM",
+  "year": 1998,
+  "problems": [
+    {
+      "id": "NOM-1998-REG-7-01",
+      "title": "Проста стойност на многочлен по модул",
+      "topic": "разлагане на множители и прости числа",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят целите числа n, за които |2n⁴ + n³ + 3n² + 2n −2| е просто число.",
+      "answer": "n = 0.",
+      "solution": "Решение 1. Понеже 2n⁴ + n³ + 3n² + 2n −2 = (n + 1)(2n −1) (n² + 2) и n² + 2 ≥2, то единственото решение е n = 0.",
+      "images": []
+    },
+    {
+      "id": "NOM-1998-REG-7-02",
+      "title": "Четири ъгъла в четириъгълник",
+      "topic": "допълнително построение и еднакви триъгълници",
+      "type": "geometry",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Даден е четириъгълникът ABCD, в който ∠DAC = 40°, ∠BAC = 30° и ∠ACB = ∠ACD = 20°. Да се намери ∠DBC.",
+      "answer": "∠DBC = 80°.",
+      "solution": "Решение 2. Нека M е такава вътрешна точка за отсечката CD, че ∠CAM = ∠CAB. Тогава △BCM е равнобедрен и ∠BMC = 70°. От △ABC ≅ △AMC следва, че AM = AB и щом ∠MAB = 60°, то △ABM е равностранен. Следователно △ABP ≅ △MBQ (където BP ⊥AD и BQ ⊥CD), т.е. BP = BQ, което показва, че ∠ADB = ∠CDB = 60°. Тогава ∠DBC = 80°.",
+      "images": []
+    },
+    {
+      "id": "NOM-1998-REG-7-03",
+      "title": "Максимален коефициент в неравенство",
+      "topic": "сума от квадрати и горна граница",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намери най-голямото число k, за което неравенството a² + b² + 3c² + ab ≥kc(a + b) е вярно за всеки три числа a, b и c.",
+      "answer": "k = 3.",
+      "solution": "Решение 3. При a = b = c = 1 следва, че 6 ≥2k, т.е. k ≤3. Решението е k = 3, защото a² + b² + 3c² + ab −3ac −3bc = \\(3\\left(\\frac a2+\\frac b2-c\\right)^2+\\frac14(a-b)^2\\ge 0\\).",
+      "images": []
+    },
+    {
+      "id": "NOM-1998-REG-8-01",
+      "title": "Уравнение с три неизвестни и квадрати",
+      "topic": "неравенства и случаи на равенство",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се реши уравнението 4(x −1)y²z² + 4(y −1)z²x² + 4(z −1)x²y² = 3x²y²z².",
+      "answer": "(0, 0, t), (0, t, 0), (t, 0, 0) за произволно t и (2, 2, 2).",
+      "solution": "Решение 1. Ако x = 0, то −4y²z² = 0, откъдето y = 0 или z = 0. Така получаваме решенията x = 0, y = 0, z = t и x = 0, z = 0, y = t, t - произволно число. Ако y = 0 или z = 0 имаме още решенията y = 0, z = 0, x = t, t - произволно число.\n\nНека xyz ≠ 0. Тогава уравнението е равносилно на \\(\\frac{x-1}{x^2}+\\frac{y-1}{y^2}+\\frac{z-1}{z^2}=\\frac34\\). Понеже \\(\\frac{a-1}{a^2}\\le \\frac14\\), то \\(\\frac{x-1}{x^2}+\\frac{y-1}{y^2}+\\frac{z-1}{z^2}\\le \\frac34\\), като равенство се достига само при x = y = z = 2.",
+      "images": []
+    },
+    {
+      "id": "NOM-1998-REG-8-02",
+      "title": "Две височини към обща страна",
+      "topic": "ортоцентрове и перпендикуляри",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Отсечките AB и CD са взаимноперпендикулярни и се пресичат в точката O. Точките M и N лежат съответно на отсечките OC и OB, като ∠ACO = ∠OBM и ∠OBD = ∠OCN. Да се докаже, че AM∥DN.",
+      "answer": "DN и AM са перпендикулярни на BC.",
+      "solution": "Решение 2. Нека пресечните точки на CN и BM съответно с DB и AC означим с C′ и B′, а пресечните точки на DN и AM съответно с правата BC - с D′ и A′. От △CON имаме ∠OCN + ∠ONC = 90°. (1)\n\nПонеже ∠ONC = ∠BNC′ (връхни) и ∠OCN = ∠NBC′ (по условие), от (1) следва, че ∠BNC′ + ∠NBC′ = 90°. Следователно △NBC′ е правоъгълен, а тогава CC′ ⊥DB. Освен това BO ⊥CD (по условие), което означава, че CC′ и BO са височини. Следователно DD′ също е височина в △CBD. Оттук DD′ ⊥BC, т.е. DN ⊥BC.\n\nПо същия начин се доказва, че M е пресечната точка на височините в △ABC, откъдето следва, че AA′ ⊥BC, т.е. AM ⊥BC. Остава да отбележим, че след като DN и AM са перпендикулярни на BC, то AM∥BN.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "NOM-1998-REG-8-02-solution-1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "NOM-1998-REG-8-02-solution-1.png",
+          "role": "solution",
+          "width": 478,
+          "height": 438,
+          "alt": "Точките A′, B′, C′ и D′ по височините на двата триъгълника."
+        }
+      ]
+    },
+    {
+      "id": "NOM-1998-REG-8-03",
+      "title": "Диагонали на пресечен куб-октаедър",
+      "topic": "броене на ребра и вътрешни диагонали",
+      "type": "counting",
+      "problemTypes": [
+        "C8",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Стените на многостен са 12 квадрата, 8 правилни шестоъгълника и 6 правилни осмоъгълника. Всеки връх на многостена е едновременно и връх на един квадрат, един шестоъгълник и един осмоъгълник. Колко са диагоналите на многостена? (Ще считаме, че всички точки от диагонал на многостена, освен краищата, са само вътрешни точки за дадения многостен.)",
+      "answer": "840.",
+      "solution": "Решение 3. Да означим с v, e, d и i съответно броят на върховете, ръбовете, диагоналите на стените и диагоналите на многостена (тези, които са вътрешни за него). Имаме v = 4 · 12 = 6 · 8 = 8 · 6 = 48, защото всеки връх принадлежи точно на един квадрат, а квадратите са 12 или пък понеже всеки връх принадлежи точно на един шестоъгълник, а шестоъгълниците са 12, или пък понеже всеки връх принадлежи точно на един осмоъгълник, а те са 6.\n\nОт всеки връх излизат точно по три ръба. Тогава ръбовете са \\(e=\\frac12\\cdot 3v=72\\). (Това може да се пресметне и с формулата на Ойлер за многостените.)\n\nВсеки квадрат има по два диагонала, всеки шестоъгълник има по 9 диагонала, а всеки осмоъгълник - по 20 диагонала. Оттук d = 2 · 12 + 9 · 8 + 20 · 6 = 216. Всевъзможните отсечки с краища върхове на многостена са \\(\\frac{48\\cdot 47}2\\) = 1128. Тогава i = 1128 −d −e = 840.\n\nЗабележка. Такъв многостен се нарича пресечен куб-октаедър. Може да се получи по следния начин: от един куб изрязваме върховете с разрези през средите на ръбовете - получава се куб-октаедър; след това разделяме всеки ръб на куб-октаедъра на три равни части и изрязваме върховете му с разрези през точките на делене, най-близки до съответния връх.",
+      "images": []
+    },
+    {
+      "id": "NOM-1998-REG-9-12-01",
+      "title": "Двуцветно оцветяване на равноотдалечени точки",
+      "type": "logic",
+      "topic": "Двуцветно оцветяване на равноотдалечени точки",
+      "problemTypes": [
+        "D2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Намерете най-малкото положително цяло число \\(n\\) \\((n\\ge3)\\) със следното свойство: при всяко оцветяване в два цвята на \\(n\\) различни точки \\(A_1,A_2,\\ldots,A_n\\), които лежат на една права и за които \\(A_1A_2=A_2A_3=\\ldots=A_{n-1}A_n\\), има три точки \\(A_i,A_j,A_{2j-i}\\) \\((1\\le i<2j-i\\le n)\\) с един и същ цвят.",
+      "answer": "\\(n=9\\).",
+      "solution": "Решение. Нека двата цвята са бял и черен. Разглеждаме 8 точки, оцветени така: \\(A_1,A_2,A_5,A_6\\) (бели), \\(A_3,A_4,A_7,A_8\\) (черни). Очевидно няма три точки \\(A_i,A_j,A_{2j-i}\\) \\((1\\le i<2j-i\\le n)\\) с един и същ цвят и следователно \\(n\\ge9\\).\n\nДостатъчно е да покажем, че \\(n=9\\) има исканото свойство. Да предположим, че има 9 точки, оцветени в черно или бяло, и няма три точки \\(A_i,A_j,A_{2j-i}\\) \\((1\\le i<2j-i\\le n)\\) с един и същ цвят.\n\nНека първо за \\(i=3\\), \\(i=4\\) или \\(i=5\\) точките \\(A_i\\) и \\(A_{i+2}\\) са с един и същ цвят (например бял). Тогава точките \\(A_{i-2},A_{i+1},A_{i+4}\\) трябва да са черни (да отбележим, че \\(i-2\\ge1\\) и \\(i+4\\le9\\)), което е противоречие.\n\nНека сега за \\(i=3,4,5\\) точките \\(A_i\\) и \\(A_{i+2}\\) са с различни цветове. Без ограничение на общността приемаме, че \\(A_5\\) е бяла точка. Тогава \\(A_3\\) и \\(A_7\\) са черни. Поради симетрията можем да предположим, че \\(A_4\\) е бяла и \\(A_6\\) е черна. Следователно \\(A_8\\) е бяла, \\(A_2\\) е черна \\((2+8=2\\cdot5)\\) и \\(A_9\\) е бяла \\((7+9=2\\cdot8)\\). Значи \\(A_1\\) трябва да е едновременно бяла \\((1+3=2\\cdot2)\\) и черна \\((1+9=2\\cdot5)\\), което отново е противоречие.\n\nСледователно допускането не е вярно и \\(n=9\\).",
+      "images": []
+    },
+    {
+      "id": "NOM-1998-REG-9-12-02",
+      "title": "Права през връх и среда на страна на четириъгълник",
+      "type": "geometry",
+      "topic": "Права през връх и среда на страна на четириъгълник",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека \\(ABCD\\) е четириъгълник, за който \\(AD=CD\\) и \\(\\angle DAB=\\angle ABC<90^\\circ\\). Правата, минаваща през \\(D\\) и средата на отсечката \\(BC\\), пресича правата \\(AB\\) в точка \\(E\\). Докажете, че \\(\\angle BEC=\\angle DAC\\).",
+      "answer": "\\(\\angle BEC=\\angle DAC\\).",
+      "solution": "Решение. Нека \\(M\\) е средата на \\(BC\\), \\(AD\\) и \\(BC\\) се пресичат в точка \\(N\\), а \\(AN\\) и \\(EC\\) се пресичат в точка \\(P\\). От теоремата на Менелай, приложена за \\(\\triangle DMN\\) и \\(\\triangle DEN\\), следва, че \\(DP\\cdot NC\\cdot ME=PN\\cdot CM\\cdot ED\\) и \\(DA\\cdot NB\\cdot ME=AN\\cdot BM\\cdot ED\\). Като комбинираме горните равенства с \\(AN=BN\\), \\(BE=CE\\) и \\(AD=CD\\), получаваме \\(DP\\cdot NC=DC\\cdot PN\\). Следователно \\(CP\\) е ъглополовяща на \\(\\angle DCN\\).\n\nЗначи \\(\\angle ACP=\\angle ACD+\\angle DCP=\\frac12(\\angle NDC+\\angle DCN)=\\angle NAB\\), така че \\(\\angle DCP=\\angle CAB\\) и получаваме \\(\\angle BEC=\\angle ABC-\\angle BCE=\\angle BAD-\\angle DCP=\\angle DAC\\), което трябваше да се докаже.\n\nЗабележка. Твърдението е вярно и ако се пропусне условието \\(\\angle ABC<90^\\circ\\).",
+      "images": []
+    },
+    {
+      "id": "NOM-1998-REG-9-12-03",
+      "title": "Неравенство за функция с положителни стойности",
+      "type": "algebra",
+      "topic": "Неравенство за функция с положителни стойности",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека \\(\\mathbb R^+\\) е множеството на всички положителни реални числа. Докажете, че не съществува функция \\(f:\\mathbb R^+\\to\\mathbb R^+\\) такава, че \\[(f(x))^2\\ge f(x+y)(f(x)+y)\\] за произволни положителни реални числа \\(x\\) и \\(y\\).",
+      "answer": "Не съществува такава функция.",
+      "solution": "Решение. Да допуснем, че съществува функция, удовлетворяваща условията на задачата. Записваме началното равенство във вида \\[f(x)-f(x+y)\\ge\\frac{f(x)y}{f(x)+y}.\\]\n\nПърво ще докажем, че \\(f(x)-f(x+1)\\ge\\frac12\\) за \\(x>0\\). Очевидно \\(f\\) е (строго) монотонно ненарастваща функция. Фиксираме \\(x>0\\) и избираме естествено число \\(n\\), такова че \\(n\\cdot F(x+1)\\ge1\\). Когато \\(k=0,1,\\ldots,n-1\\), получаваме \\[f(x+\\frac kn)-f(x+\\frac{k+1}n)\\ge\\frac{f(x+\\frac kn)\\frac1n}{f(x+\\frac kn)+\\frac1n}\\ge\\frac1{2n}.\\]\n\nКато съберем горните неравенства, получаваме \\(f(x)-f(x+1)\\ge\\frac12\\).\n\nНека естественото число \\(m\\) е такова, че \\(m\\ge2f(x)\\). Следователно \\[f(x)-f(x+m)=\\sum_{i=0}^{m-1}(f(x+i)-f(x+i+1))\\ge\\frac m2\\ge f(x),\\] така че \\(f(x+m)\\le0\\). Но това противоречи на факта, че \\(f\\) е строго положителна.",
+      "images": []
+    },
+    {
+      "id": "NOM-1998-REG-9-12-04",
+      "title": "Брой корени на композиция на кубична функция",
+      "type": "algebra",
+      "topic": "Брой корени на композиция на кубична функция",
+      "problemTypes": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека \\(f(x)=x^3-3x+1\\). Намерете броя на различните реални решения на уравнението \\(f(f(x))=0\\).",
+      "answer": "Седем различни реални корена.",
+      "solution": "Решение. Понеже \\(f'(x)=3(x-1)(x+1)\\), следва, че \\(f\\) е строго монотонно ненамаляваща в интервалите \\((-\\infty,-1]\\) и \\([1,\\infty)\\) и строго монотонно ненарастваща в интервала \\([-1,1]\\). Освен това \\(\\lim_{x\\to\\pm\\infty}f(x)=\\pm\\infty\\), \\(f(-1)=3,f(1)=-1,f(3)=19>0\\) и затова уравнението \\(f(x)=0\\) има три различни корена \\(x_1,x_2,x_3\\), такива че \\(x_1<-1<x_2<1<x_3<3\\).\n\nСледователно \\(f(x)=x_1\\) има само един реален корен (по-малък от \\(-1\\)), а \\(f(x)=x_2\\) и \\(f(x)=x_3\\) имат по три различни реални корена (по един във всеки от интервалите \\((-\\infty,-1)\\), \\((-1,1)\\) и \\((1,\\infty)\\)). Понеже корените на \\(f(f(x))=0\\) са точно корените на тези три уравнения, заключаваме, че то има седем различни реални корена.",
+      "images": []
+    },
+    {
+      "id": "NOM-1998-REG-9-12-05",
+      "title": "Вписан петоъгълник и радиуси на вписани окръжности",
+      "type": "geometry",
+      "topic": "Вписан петоъгълник и радиуси на вписани окръжности",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Изпъкналият петоъгълник \\(ABCDE\\) е вписан в окръжност с радиус \\(R\\). Радиусите на вписаните окръжности на триъгълниците \\(ABC\\), \\(ABD\\), \\(AEC\\) и \\(AED\\) са означени с \\(r_{ABC},r_{ABD},r_{AEC}\\) и \\(r_{AED}\\). Докажете, че:\n\nа) \\(\\cos\\angle CAB+\\cos\\angle ABC+\\cos\\angle BCA=1+\\frac{r_{ABC}}R\\);\n\nб) ако \\(r_{ABC}=r_{AED}\\) и \\(r_{ABD}=r_{AEC}\\), то \\(\\triangle ABC\\cong\\triangle AED\\).",
+      "answer": "а) \\(\\cos\\angle CAB+\\cos\\angle ABC+\\cos\\angle BCA=1+\\frac{r_{ABC}}R\\). б) \\(\\triangle ABC\\cong\\triangle AED\\).",
+      "solution": "Решение. а) Като използваме стандартните означения за елементите на \\(\\triangle ABC\\), получаваме \\[\\frac rR=\\frac S{pR}=\\frac{4S^2}{pabc}=\\frac{4(p-a)(p-b)(p-c)}{abc}=\\]\\[=\\frac1{2abc}(a(b^2+c^2-a^2)+b(c^2+a^2-b^2)+c(a^2+b^2-c^2)-2abc)=\\]\\[=\\cos\\angle CAB+\\cos\\angle ABC+\\cos\\angle BCA-1.\\]\n\nб) Като прилагаме последователно равенството от а) и използваме факта, че \\(ABCDE\\) е вписан в окръжност изпъкнал петоъгълник, лесно виждаме, че \\[r_{ABC}+r_{AEC}+r_{EDC}=r_{AED}+r_{ABD}+r_{BCD}.\\]\n\nОт условието на задачата и горното равенство следва \\(r_{BCD}=r_{EDC}\\). Понеже \\(\\triangle BCD\\) и \\(\\triangle EDC\\) имат обща страна и равни радиуси на описаните окръжности, получаваме, че \\(\\triangle BCD\\cong\\triangle EDC\\) (докажете го, като използвате а)). В частност \\(BC=ED\\) и като използваме отново \\(r_{ABC}=r_{AED}\\), получаваме \\(\\triangle ABC\\cong\\triangle AED\\).",
+      "images": []
+    },
+    {
+      "id": "NOM-1998-REG-9-12-06",
+      "title": "Уравнение с произведение на два квадрата",
+      "type": "algebra",
+      "topic": "Уравнение с произведение на два квадрата",
+      "problemTypes": [
+        "E2",
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Докажете, че уравнението \\[x^2y^2=z^2(z^2-x^2-y^2)\\] няма решение в положителни цели числа.",
+      "answer": "Уравнението няма решение в положителни цели числа.",
+      "solution": "Решение. Нека \\(x,y,z\\) е решение, за което \\(\\frac{xy}z\\) (което е естествено число – защо?) има най-малката си стойност.\n\nЗаписваме \\(x,y,z\\) във вида \\(x=dx_1,y=dy_1,z=dz_1\\), където \\(d=(x,y,z)\\). Нашето уравнение е еквивалентно на \\(x_1^2y_1^2=z_1^2(z_1^2-x_1^2-y_1^2)\\). Нека \\(u=(x_1,z_1),v=(y_1,z_1),x_1=ut,y_1=vw\\). Тъй като \\(z_1\\) дели \\(x_1y_1\\), получаваме \\(z_1=uv\\). Заместването в последното равенство дава [в копието липсва продължението между с. 3 и 4].\n\nБез ограничение на общността можем да предположим, че е в сила първата двойка равенства. Лесно се вижда, че \\(v\\) и \\(u\\) са нечетни цели числа. Сега от \\(u^2+w^2=v^2\\) следва, че \\(u=m^2-n^2,w=2mn,v=m^2+n^2\\), където \\(m\\) и \\(n\\) са взаимно прости естествени числа (с различна четност). Заместването във \\(v^2+t^2=2u^2\\) показва, че \\(t^2+(2mn)^2=(m^2-n^2)^2\\), така че \\(t=p^2-q^2,mn=pq,m^2-n^2=p^2+q^2\\) за някои естествени числа \\(p\\) и \\(q\\). Следователно \\[p^2q^2=m^2(m^2-p^2-q^2),\\] което показва, че \\(p,q,m\\) е решение на първоначалното уравнение. Остава да се види, че \\(\\frac{pq}m=n<d(p^2-q^2)2mn=\\frac{xy}z\\), което противоречи на избора на \\(x,y,z\\).",
+      "images": []
+    },
+    {
+      "id": "NOM-1998-FINAL-9-12-01",
+      "title": "Съвпадения в двоични редици",
+      "type": "counting",
+      "topic": "Съвпадения в двоични редици",
+      "problemTypes": [
+        "D2",
+        "B5",
+        "A2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека n е естествено число. Да се намери най-малкото естествено число k, за което съществуват k редици от нули и единици с дължина 2n + 2 със следното свойство: произволна редица от нули и единици с дължина 2n + 2 съвпада на поне n + 2 места с някоя от тези k редици.",
+      "answer": "k = 4.",
+      "solution": "Ще докажем, че k = 4. Да допуснем, че k ≤ 3 и нека съответните редици са \\(a_1^i,a_2^i,…,a_{2n+2}^i\\) за i = 1, …, k. Понеже k ≤ 3, има редица \\(b_1,b_2,…,b_{2n+2}\\), такава че \\((b_{2l+1},b_{2l+2})\\ne(a_{2l+1}^i,a_{2l+2}^i)\\) за l = 0, 1, …, n и i = 1, …, k. Това е противоречие. За k = 4 лесно се вижда, че редиците 000…0, 011…1, 100…0, 111…1 имат исканото свойство.",
+      "images": []
+    },
+    {
+      "id": "NOM-1998-FINAL-9-12-02",
+      "title": "Симетрични полиноми на две променливи",
+      "type": "algebra",
+      "topic": "Симетрични полиноми на две променливи",
+      "problemTypes": [
+        "E1",
+        "B1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Полиномите \\(P_n(x,y)\\), n = 1, 2, … са дефинирани чрез\n\n\\(P_1(x,y)=1\\),\n\n\\(P_{n+1}(x,y)=(x+y-1)(y+1)P_n(x,y+2)+(y-y^2)P_n(x,y)\\).\n\nДа се докаже, че \\(P_n(x,y)=P_n(y,x)\\) за всички x, y и n.",
+      "answer": "\\(P_n(x,y)=P_n(y,x)\\).",
+      "solution": "Знаем, че \\(P_1(x,y)=1\\) и \\(P_2(x,y)=xy+x+y-1\\). Да допуснем, че \\(P_{n-1}(x,y)\\) и \\(P_n(x,y)\\) (n ≥ 2) са симетрични полиноми. Тогава\n\nи по индукция следва, че всички полиноми са симетрични.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "NOM-1998-FINAL-9-12-02-solution-1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "NOM-1998-FINAL-9-12-02-solution-1.png",
+          "alt": "Преобразуване на полинома с индекс n + 1 чрез рекурентната формула.",
+          "role": "solution",
+          "width": 1101,
+          "height": 507
+        }
+      ]
+    },
+    {
+      "id": "NOM-1998-FINAL-9-12-03",
+      "title": "Центрове на правилни многоъгълници",
+      "type": "geometry",
+      "topic": "Центрове на правилни многоъгълници",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Върху страните на триъгълник ABC без тъп ъгъл са построени външно квадрат, правилен n-ъгълник и правилен m-ъгълник (n, m > 5), така че центровете им са върхове на равностранен триъгълник. Да се докаже, че m = n = 6, и да се намерят ъглите на ABC.",
+      "answer": "m = n = 6, ∠C = 90°, ∠A = ∠B = 45°.",
+      "solution": "Нека квадратът, n-ъгълникът и m-ъгълникът са построени съответно върху страните AB, BC и CA. Да означим центровете им с \\(O_1,O_2\\) и \\(O_3\\), а с \\(A_1,B_1\\) и \\(C_1\\) — центровете на равностранните триъгълници, построени външно върху BC, CA и AB. Правите \\(O_1C_1,O_2A_1\\) и \\(O_3B_1\\) се пресичат в центъра O на описаната окръжност на \\(\\triangle ABC\\).\n\nТъй като \\(\\triangle A_1A_2A_3\\) е равностранен, непосредствено следва, че \\(\\triangle O_1O_2O_3\\) е равностранен тогава и само тогава, когато \\(C_1A_1\\parallel O_1O_2\\), \\(A_1B_1\\parallel O_2O_3\\) и \\(B_1C_1\\parallel O_1O_3\\). Това е еквивалентно на \\(\\frac{OC_1}{C_1O_1}=\\frac{OA_1}{A_1O_2}=\\frac{OB_1}{B_1O_3}=k\\).\n\nОт друга страна, \\(\\frac{OC_1}{C_1O_1}=\\frac{\\cot C+\\tan30°}{\\cot45°-\\tan30°}\\), \\(\\frac{OA_1}{A_1O_2}=\\frac{\\cot A+\\tan30°}{\\cot\\frac{180°}n-\\tan30°}\\), \\(\\frac{OB_1}{B_1O_3}=\\frac{\\cot B+\\tan30°}{\\cot\\frac{180°}m-\\tan30°}\\).\n\nПолагаме \\(\\cot\\frac{180°}n=x\\) и \\(\\cot\\frac{180°}m=y\\). От горните тъждества следва, че \\(\\cot A=kx-\\frac{k+1}{\\sqrt3}\\), \\(\\cot B=ky-\\frac{k+1}{\\sqrt3}\\), \\(\\cot C=k-\\frac{k+1}{\\sqrt3}\\). От тъждеството \\(\\cot A\\cot B+\\cot B\\cot C+\\cot C\\cot A=1\\) получаваме\n\n\\(k=\\frac{2(x+y+1-\\sqrt3)}{\\sqrt3xy+(\\sqrt3-2)(x+y)+\\sqrt3-2}\\), \\(\\cot C=\\frac{x+y-xy+3-2\\sqrt3}{\\sqrt3xy+(\\sqrt3-2)(x+y)+\\sqrt3-2}\\).\n\nПонеже m, n ≥ 6, следва, че \\(x,y\\ge\\sqrt3\\), т.е. \\(xy\\ge\\sqrt3(x+y)-3\\). Неравенството \\(\\cot C\\ge0\\) дава \\(x+y-xy+3-2\\sqrt3\\ge0\\) и следователно \\(x+y+3-2\\sqrt3\\ge xy\\ge\\sqrt3(x+y)-3\\), т.е. \\(x+y\\le2\\sqrt3\\). Това показва, че \\(x=y=\\sqrt3\\), т.е. m = n = 6. Оттук \\(\\cot C=0\\), \\(\\cot A=\\cot B=1\\), така че ∠C = 90°, ∠A = ∠B = 45°.",
+      "images": []
+    },
+    {
+      "id": "NOM-1998-FINAL-9-12-04",
+      "title": "Ненулев корен на уравнение с радикали",
+      "type": "algebra",
+      "topic": "Ненулев корен на уравнение с радикали",
+      "problemTypes": [
+        "E2",
+        "E3",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека \\(a_1,a_2,…,a_n\\) са реални числа, не всички равни на нула. Да се докаже, че уравнението\n\n\\[\\sqrt{1+a_1x}+\\sqrt{1+a_2x}+…+\\sqrt{1+a_nx}=n\\]\n\nима най-много един ненулев реален корен.",
+      "answer": "Най-много един ненулев реален корен.",
+      "solution": "Даденото уравнение е еквивалентно на \\(x\\sum_{i=1}^{n}\\frac{a_i}{\\sqrt{1+a_ix}}=n\\). Понеже функцията \\(\\frac{a_i}{\\sqrt{1+a_ix}}\\) (\\(a_i\\ne0\\)) е строго намаляваща, следва, че това уравнение има най-много един ненулев корен.",
+      "images": []
+    },
+    {
+      "id": "NOM-1998-FINAL-9-12-05",
+      "title": "Нечетно частно със степен на m + 3",
+      "type": "algebra",
+      "topic": "Нечетно частно със степен на m + 3",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека m и n са естествени числа, такива че \\(A=\\frac{(m+3)^n+1}{3m}\\) е цяло. Да се докаже, че A е нечетно цяло число.",
+      "answer": "A е нечетно цяло число.",
+      "solution": "Да допуснем, че A е четно цяло число, т.е. \\((m+3)^n+1=6km\\). Тогава m е четно цяло число. Освен това \\(m\\mid 3^n+1\\), което показва, че m = 3t + 2 и n е нечетно. Нека \\(m=2^\\alpha m_1\\), където \\(\\alpha\\ge1\\) и \\(m_1\\) е нечетно. Тогава \\(2^\\alpha\\mid3^n+1\\) и следователно \\(\\alpha\\le2\\).\n\nПонеже \\(m_1\\mid3^n+1\\), следва, че \\(m_1\\mid a^2+3\\), където \\(a=3^{\\frac{n+1}2}\\). Добре известно е, че в този случай \\(m_1=6t_1+1\\). Понеже \\(m=2^\\alpha(6t_1+1)\\) е от вида 3t + 2 и \\(1\\le\\alpha\\le2\\), виждаме, че \\(\\alpha=1\\). Тогава \\(m=12t_1+2\\) и от \\((m+3)^n+1=6km\\) следва \\(4\\mid5^n+1\\), което е невъзможно.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "NOM-1998-REG-7-01",
+      "paperId": "NOM-1998-REG-7",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94a02f8084eb5cb08589039ebb123a828ef25ea8a094787499b2a79f63168a9a"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5d2b2c4df576f338431c1ad53a444f6e76a932393afa94e8955565f13e5eb3fc"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1998-REG-7-02",
+      "paperId": "NOM-1998-REG-7",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94a02f8084eb5cb08589039ebb123a828ef25ea8a094787499b2a79f63168a9a"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5d2b2c4df576f338431c1ad53a444f6e76a932393afa94e8955565f13e5eb3fc"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1998-REG-7-03",
+      "paperId": "NOM-1998-REG-7",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94a02f8084eb5cb08589039ebb123a828ef25ea8a094787499b2a79f63168a9a"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5d2b2c4df576f338431c1ad53a444f6e76a932393afa94e8955565f13e5eb3fc"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1998-REG-8-01",
+      "paperId": "NOM-1998-REG-8",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fe45fee7cbfc3d688b3f0333091b81de1be9af1590c43b9511216d2ee1069a2d"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a6c28e9563324bb4d303cd85b741b162c6193086f9590453c52918c0aeada982"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1998-REG-8-02",
+      "paperId": "NOM-1998-REG-8",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fe45fee7cbfc3d688b3f0333091b81de1be9af1590c43b9511216d2ee1069a2d"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a6c28e9563324bb4d303cd85b741b162c6193086f9590453c52918c0aeada982"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1998-REG-8-03",
+      "paperId": "NOM-1998-REG-8",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fe45fee7cbfc3d688b3f0333091b81de1be9af1590c43b9511216d2ee1069a2d"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a6c28e9563324bb4d303cd85b741b162c6193086f9590453c52918c0aeada982"
+        },
+        {
+          "label": "Решения, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-8-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a6c28e9563324bb4d303cd85b741b162c6193086f9590453c52918c0aeada982"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1998-REG-9-12-01",
+      "paperId": "NOM-1998-REG-9-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3589ad2ee8a874d36a5832341ffcd6a2512b6fb4b68b66b631515bb25714d982"
+        },
+        {
+          "label": "9. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "42e62364498bc9cbc63e401a562f94ad4dc02bfe7be10a7ce203d4c7544a5726"
+        },
+        {
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bea1a601aab22422ef643224b46fef38c7a05705441ade1daaeaf8673a951ff2"
+        },
+        {
+          "label": "10. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c167019c34860e6635612d1b2266b13e53e0362078ea02397f0cfeadb23080bd"
+        },
+        {
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00108201fcd3e835a42b611f6624b54e933ab4e3221cd72fa72e4592d042ffb3"
+        },
+        {
+          "label": "11. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa5029c83c8eddd2b5d3a3e2a32548c796bb491952a57111756a99eaea39226d"
+        },
+        {
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "19980bc13524d8536102cb2f990402320d85158db649b53342ac48e826805d23"
+        },
+        {
+          "label": "12. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "720ee64e11f0277d73dc8e4c58afa379f0af175bbd96c35c6edec657321abb93"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1998-REG-9-12-02",
+      "paperId": "NOM-1998-REG-9-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3589ad2ee8a874d36a5832341ffcd6a2512b6fb4b68b66b631515bb25714d982"
+        },
+        {
+          "label": "9. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "42e62364498bc9cbc63e401a562f94ad4dc02bfe7be10a7ce203d4c7544a5726"
+        },
+        {
+          "label": "9. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-9-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "42e62364498bc9cbc63e401a562f94ad4dc02bfe7be10a7ce203d4c7544a5726"
+        },
+        {
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bea1a601aab22422ef643224b46fef38c7a05705441ade1daaeaf8673a951ff2"
+        },
+        {
+          "label": "10. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c167019c34860e6635612d1b2266b13e53e0362078ea02397f0cfeadb23080bd"
+        },
+        {
+          "label": "10. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-10-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c167019c34860e6635612d1b2266b13e53e0362078ea02397f0cfeadb23080bd"
+        },
+        {
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00108201fcd3e835a42b611f6624b54e933ab4e3221cd72fa72e4592d042ffb3"
+        },
+        {
+          "label": "11. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa5029c83c8eddd2b5d3a3e2a32548c796bb491952a57111756a99eaea39226d"
+        },
+        {
+          "label": "11. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa5029c83c8eddd2b5d3a3e2a32548c796bb491952a57111756a99eaea39226d"
+        },
+        {
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "19980bc13524d8536102cb2f990402320d85158db649b53342ac48e826805d23"
+        },
+        {
+          "label": "12. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "720ee64e11f0277d73dc8e4c58afa379f0af175bbd96c35c6edec657321abb93"
+        },
+        {
+          "label": "12. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "720ee64e11f0277d73dc8e4c58afa379f0af175bbd96c35c6edec657321abb93"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1998-REG-9-12-03",
+      "paperId": "NOM-1998-REG-9-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3589ad2ee8a874d36a5832341ffcd6a2512b6fb4b68b66b631515bb25714d982"
+        },
+        {
+          "label": "9. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-9-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "42e62364498bc9cbc63e401a562f94ad4dc02bfe7be10a7ce203d4c7544a5726"
+        },
+        {
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bea1a601aab22422ef643224b46fef38c7a05705441ade1daaeaf8673a951ff2"
+        },
+        {
+          "label": "10. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-10-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c167019c34860e6635612d1b2266b13e53e0362078ea02397f0cfeadb23080bd"
+        },
+        {
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00108201fcd3e835a42b611f6624b54e933ab4e3221cd72fa72e4592d042ffb3"
+        },
+        {
+          "label": "11. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa5029c83c8eddd2b5d3a3e2a32548c796bb491952a57111756a99eaea39226d"
+        },
+        {
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "19980bc13524d8536102cb2f990402320d85158db649b53342ac48e826805d23"
+        },
+        {
+          "label": "12. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "720ee64e11f0277d73dc8e4c58afa379f0af175bbd96c35c6edec657321abb93"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1998-REG-9-12-04",
+      "paperId": "NOM-1998-REG-9-12",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3589ad2ee8a874d36a5832341ffcd6a2512b6fb4b68b66b631515bb25714d982"
+        },
+        {
+          "label": "9. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-9-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "42e62364498bc9cbc63e401a562f94ad4dc02bfe7be10a7ce203d4c7544a5726"
+        },
+        {
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bea1a601aab22422ef643224b46fef38c7a05705441ade1daaeaf8673a951ff2"
+        },
+        {
+          "label": "10. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-10-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c167019c34860e6635612d1b2266b13e53e0362078ea02397f0cfeadb23080bd"
+        },
+        {
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00108201fcd3e835a42b611f6624b54e933ab4e3221cd72fa72e4592d042ffb3"
+        },
+        {
+          "label": "11. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa5029c83c8eddd2b5d3a3e2a32548c796bb491952a57111756a99eaea39226d"
+        },
+        {
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "19980bc13524d8536102cb2f990402320d85158db649b53342ac48e826805d23"
+        },
+        {
+          "label": "12. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "720ee64e11f0277d73dc8e4c58afa379f0af175bbd96c35c6edec657321abb93"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1998-REG-9-12-05",
+      "paperId": "NOM-1998-REG-9-12",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3589ad2ee8a874d36a5832341ffcd6a2512b6fb4b68b66b631515bb25714d982"
+        },
+        {
+          "label": "9. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-9-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "42e62364498bc9cbc63e401a562f94ad4dc02bfe7be10a7ce203d4c7544a5726"
+        },
+        {
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bea1a601aab22422ef643224b46fef38c7a05705441ade1daaeaf8673a951ff2"
+        },
+        {
+          "label": "10. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-10-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c167019c34860e6635612d1b2266b13e53e0362078ea02397f0cfeadb23080bd"
+        },
+        {
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00108201fcd3e835a42b611f6624b54e933ab4e3221cd72fa72e4592d042ffb3"
+        },
+        {
+          "label": "11. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-11-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa5029c83c8eddd2b5d3a3e2a32548c796bb491952a57111756a99eaea39226d"
+        },
+        {
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "19980bc13524d8536102cb2f990402320d85158db649b53342ac48e826805d23"
+        },
+        {
+          "label": "12. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "720ee64e11f0277d73dc8e4c58afa379f0af175bbd96c35c6edec657321abb93"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1998-REG-9-12-06",
+      "paperId": "NOM-1998-REG-9-12",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3589ad2ee8a874d36a5832341ffcd6a2512b6fb4b68b66b631515bb25714d982"
+        },
+        {
+          "label": "9. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-9-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "42e62364498bc9cbc63e401a562f94ad4dc02bfe7be10a7ce203d4c7544a5726"
+        },
+        {
+          "label": "9. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-9-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "42e62364498bc9cbc63e401a562f94ad4dc02bfe7be10a7ce203d4c7544a5726"
+        },
+        {
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bea1a601aab22422ef643224b46fef38c7a05705441ade1daaeaf8673a951ff2"
+        },
+        {
+          "label": "10. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-10-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c167019c34860e6635612d1b2266b13e53e0362078ea02397f0cfeadb23080bd"
+        },
+        {
+          "label": "10. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-10-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c167019c34860e6635612d1b2266b13e53e0362078ea02397f0cfeadb23080bd"
+        },
+        {
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00108201fcd3e835a42b611f6624b54e933ab4e3221cd72fa72e4592d042ffb3"
+        },
+        {
+          "label": "11. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-11-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa5029c83c8eddd2b5d3a3e2a32548c796bb491952a57111756a99eaea39226d"
+        },
+        {
+          "label": "11. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-11-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa5029c83c8eddd2b5d3a3e2a32548c796bb491952a57111756a99eaea39226d"
+        },
+        {
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "19980bc13524d8536102cb2f990402320d85158db649b53342ac48e826805d23"
+        },
+        {
+          "label": "12. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "720ee64e11f0277d73dc8e4c58afa379f0af175bbd96c35c6edec657321abb93"
+        },
+        {
+          "label": "12. клас · Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-oblasten-krag-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "720ee64e11f0277d73dc8e4c58afa379f0af175bbd96c35c6edec657321abb93"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1998-FINAL-9-12-01",
+      "paperId": "NOM-1998-FINAL-9-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-natsionalen-krag-9-12-klas-zadachi.pdf#page=1",
+          "documentId": "916cfcdbaac129697889808bc19cea3a69fae765870c4f5a9386fcdceb42ff25"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-natsionalen-krag-9-12-klas-reshenia.pdf#page=1",
+          "documentId": "d96a7558c30bcb178a195721b2300a886a1aca3cd0feb383e86bbdc8b328bd0f"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1998-FINAL-9-12-02",
+      "paperId": "NOM-1998-FINAL-9-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-natsionalen-krag-9-12-klas-zadachi.pdf#page=1",
+          "documentId": "916cfcdbaac129697889808bc19cea3a69fae765870c4f5a9386fcdceb42ff25"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-natsionalen-krag-9-12-klas-reshenia.pdf#page=1",
+          "documentId": "d96a7558c30bcb178a195721b2300a886a1aca3cd0feb383e86bbdc8b328bd0f"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1998-FINAL-9-12-03",
+      "paperId": "NOM-1998-FINAL-9-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-natsionalen-krag-9-12-klas-zadachi.pdf#page=1",
+          "documentId": "916cfcdbaac129697889808bc19cea3a69fae765870c4f5a9386fcdceb42ff25"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-natsionalen-krag-9-12-klas-reshenia.pdf#page=1",
+          "documentId": "d96a7558c30bcb178a195721b2300a886a1aca3cd0feb383e86bbdc8b328bd0f"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-natsionalen-krag-9-12-klas-reshenia.pdf#page=2",
+          "documentId": "d96a7558c30bcb178a195721b2300a886a1aca3cd0feb383e86bbdc8b328bd0f"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1998-FINAL-9-12-04",
+      "paperId": "NOM-1998-FINAL-9-12",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-natsionalen-krag-9-12-klas-zadachi.pdf#page=1",
+          "documentId": "916cfcdbaac129697889808bc19cea3a69fae765870c4f5a9386fcdceb42ff25"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-natsionalen-krag-9-12-klas-reshenia.pdf#page=2",
+          "documentId": "d96a7558c30bcb178a195721b2300a886a1aca3cd0feb383e86bbdc8b328bd0f"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1998-FINAL-9-12-05",
+      "paperId": "NOM-1998-FINAL-9-12",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-natsionalen-krag-9-12-klas-zadachi.pdf#page=1",
+          "documentId": "916cfcdbaac129697889808bc19cea3a69fae765870c4f5a9386fcdceb42ff25"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1998-natsionalen-krag-9-12-klas-reshenia.pdf#page=2",
+          "documentId": "d96a7558c30bcb178a195721b2300a886a1aca3cd0feb383e86bbdc8b328bd0f"
+        }
+      ]
+    }
+  ]
+}

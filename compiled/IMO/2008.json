@@ -1,0 +1,1068 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 2008,
+  "problems": [
+    {
+      "id": "IMO-2008-FINAL-01",
+      "title": "Шест диаметрални точки по страните",
+      "topic": "Шест диаметрални точки по страните",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Даден е остроъгълен триъгълник ABC с ортоцентър H. Окръжността с център средата на BC, минаваща през H, пресича правата BC в точки \\(A_1\\) и \\(A_2\\). Аналогично, окръжността с център средата на CA, минаваща през H, пресича правата CA в точки \\(B_1\\) и \\(B_2\\), и окръжността с център средата на AB, минаваща през H, пресича правата AB в точки \\(C_1\\) и \\(C_2\\). Да се докаже, че точките \\(A_1\\), \\(A_2\\), \\(B_1\\), \\(B_2\\), \\(C_1\\) и \\(C_2\\) лежат на една окръжност.",
+      "answer": "Общата окръжност има центъра \\(O\\) на описаната окръжност.",
+      "solution": "Нека \\(A_0,B_0\\) са средите на \\(BC,CA\\), а \\(K,L\\) на \\(AH,CH\\). Тогава \\(A_0L\\parallel BH\\parallel OB_0\\) и \\(B_0L\\parallel AH\\parallel OA_0\\), откъдето \\(OA_0LB_0\\) е успоредник. Значи \\(OA_0\\) е равна и успоредна на \\(B_0L\\), следователно и на \\(AK,KH\\).\n\nОт успоредника \\(AKA_0O\\) следва \\(A_0K=OA=R\\). В успоредника \\(HA_0OK\\) по формулата за диагоналите \\(2(OA_0^2+A_0H^2)=OH^2+R^2\\). По Питагор \\(OA_1^2=OA_0^2+A_0H^2=(OH^2+R^2)/2\\). Същото важи за останалите пет точки.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2008-FINAL-01-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2008-FINAL-01-solution1.png",
+          "role": "solution",
+          "alt": "Успоредниците с обща страна OA₀.",
+          "width": 720,
+          "height": 567
+        }
+      ]
+    },
+    {
+      "id": "IMO-2008-FINAL-02",
+      "title": "Рационални тройки при равенство",
+      "topic": "Рационални тройки при равенство",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "statement": "7 точки. а) Да се докаже, че \\(\\frac{x^2}{(x-1)^2}+\\frac{y^2}{(y-1)^2}+\\frac{z^2}{(z-1)^2}\\ge 1\\) за всички реални числа x, y, z, всяко от които е различно от 1 и за които xyz = 1. б) Да се докаже, че съществуват безбройно много тройки от рационални числа x, y, z, всяко от които е различно от 1 и за които xyz = 1, за които се достига равенство в а).",
+      "answer": "Долната граница 1 се достига безброй пъти и при рационални числа.",
+      "solution": "Нека \\(a=x/(x-1)\\) и аналогично \\(b,c\\). Условието дава \\((a-1)(b-1)(c-1)=abc\\), т.е. \\(ab+bc+ca=a+b+c-1\\). Значи \\(a^2+b^2+c^2-1=(a+b+c-1)^2\\ge 0\\).\n\nЗа равенство вземаме \\(c=1-a-b\\). Тогава \\(b^2+(a-1)b+a(a-1)=0\\) с дискриминанта \\((1-a)(1+3a)\\). За всяко цяло \\(k\\ge 2\\) избираме \\(m=k^2-k+1\\), \\(a=k/m\\). Числата \\(m-k=(k-1)^2\\) и \\(m+3k=(k+1)^2\\) са квадрати, затова \\(b,c\\) са рационални. Никое от \\(a,b,c\\) не е 1 или 0 поради равенствата и \\(0<a<1\\). Връщаме \\(x=a/(a-1)\\) и аналогично \\(y,z\\). Различните \\(a\\) дават различни тройки.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2008-FINAL-03",
+      "title": "Голям прост делител на квадрат плюс едно",
+      "topic": "Голям прост делител на квадрат плюс едно",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "statement": "7 точки. Да се докаже, че съществуват безбройно много естествени числа n, за които числото \\(n^2+1\\) има прост делител, по-голям от \\(2n+\\sqrt{2n}\\).",
+      "answer": "Има безбройно много такива \\(n\\).",
+      "solution": "Вземаме просто \\(p\\equiv1\\pmod8\\) и по-малкия корен \\(n\\) на \\(x^2\\equiv-1\\pmod p\\) между 1 и \\(p-1\\). Тогава \\(d=p-2n\\) е положително нечетно, \\(d^2+4=rp\\) и по модул 8 имаме \\(r\\equiv5\\). Значи \\(d^2\\ge 5p-4=10n+5d-4>10n\\), което стига. Прости от този вид има безбройно много, а всяко \\(n^2+1\\) има краен брой делители.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2008-FINAL-04",
+      "title": "Функция при равни произведения на положителни аргументи",
+      "topic": "Функция при равни произведения на положителни аргументи",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "B5"
+      ],
+      "statement": "7 точки. Да се намерят всички функции f : (0, ∞) →(0, ∞) (т.е. f е функция от реалните положителни числа към реалните положителни числа), такива, че \\(\\frac{(f(w))^2+(f(x))^2}{f(y^2)+f(z^2)}=\\frac{w^2+x^2}{y^2+z^2}\\) за всички реални положителни w, x, y и z, удовлетворяващи равенството wx = yz.",
+      "answer": "\\(f(x)=x\\) или \\(f(x)=1/x\\) за всяко \\(x>0\\).",
+      "solution": "При четири единици \\(f(1)=1\\). За \\((w,x,y,z)=(t,1,\\sqrt t,\\sqrt t)\\) следва \\((tf(t)-1)(f(t)-t)=0\\). Двете функции удовлетворяват равенството чрез \\(wx=yz\\).\n\nАко \\(f(a)=1/a\\ne a\\) и \\(f(b)=b\\ne 1/b\\), при \\((a,b,\\sqrt{ab},\\sqrt{ab})\\) получаваме \\(f(ab)=ab(a^{-2}+b^2)/(a^2+b^2)\\). Стойността \\(ab\\) налага \\(a=1\\), а \\(1/(ab)\\) налага \\(b=1\\). И двете са невъзможни.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2008-FINAL-05",
+      "title": "Редиците от превключвания на лампи",
+      "topic": "Редиците от превключвания на лампи",
+      "isWordProblem": true,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "B5"
+      ],
+      "statement": "7 точки. Нека n и k са естествени числа, за които k ≥n и k -n е четно число. Дадени са 2n лампи, означени съответно с 1, 2, …, 2n. Всяка от лампите може да бъде включена или изключена. В началото всички лампи са изключени. Разглеждаме редици от стъпки: на всяка стъпка една от лампите се превключва (от включена на изключена или от изключена на включена). Нека N е броят на редиците от k стъпки, които водят до следното състояние: лампите от 1 до n са включени, а лампите от n + 1 до 2n са изключени. Нека M е броят на редиците от k стъпки, които водят до същото състояние: лампите от 1 до n са включени, а лампите от n + 1 до 2n са изключени, като никоя от лампите от n + 1 до 2n не е включвана нито веднъж. Да се намери отношението N/M.",
+      "answer": "\\(N/M=2^{k-n}\\).",
+      "solution": "За редица от втория вид нека лампа \\(i\\le n\\) е превключена \\(k_i\\) пъти, непременно нечетно. Има такава редица, като всяка превключим веднъж, а първата още \\(k-n\\) пъти. Заместете четен брой от превключванията на \\(i\\) с превключвания на \\(n+i\\). За всяко \\(i\\) има \\(2^{k_i-1}\\) начина и изборите са независими. Получаваме \\(2^{k-n}\\) редици от първия вид. Всяка се получава еднозначно, защото обратната замяна на всички \\(n+i\\) с \\(i\\) възстановява изходната редица.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2008-FINAL-06",
+      "title": "Общи допирателни на две вписани окръжности",
+      "topic": "Общи допирателни на две вписани окръжности",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Нека ABCD е изпъкнал четириъгълник, за който |BA| ≠ |BC|. Вписаните в триъгълниците ABC и ADC окръжности са означени съответно с ω₁ и ω₂. Известно е, че съществува окръжност ω, която се допира до лъча BA в точка след A, до лъча BC в точка след C и до правите AD и CD. Да се докаже, че общите външни допирателни на ω₁ и ω₂ се пресичат върху ω.",
+      "answer": "Пресечната точка е върху ω.",
+      "solution": "Нека допирните точки на ω с \\(AB,BC,CD,DA\\) са \\(K,L,M,N\\). От равните допирателни \\(AB+AD=BK-AK+AN-DN=BL-CL+CM-DM=CB+CD\\). За допирните точки \\(P,Q\\) на двете вписани окръжности с \\(AC\\) следва \\(2AP=AC+AB-BC=AC+CD-AD=2CQ\\). Значи \\(Q\\) и \\(P\\) са и допирните точки на съответните външновписани окръжности с \\(AC\\), като \\(P\\ne Q\\).\n\nНека \\(PP',QQ'\\) са диаметри. Хомотетията с център \\(B\\), която праща допирателната през \\(P'\\) върху \\(AC\\), праща първата вписана окръжност в съответната външновписана, т.е. \\(B,P',Q\\) са колинеарни. Аналогично \\(D,Q',P\\).\n\nНека \\(T\\) е по-близкият до \\(AC\\) край на перпендикулярния на \\(AC\\) диаметър на ω. Положителната хомотетия от \\(B\\) към ω праща \\(P'\\) в \\(T\\), а отрицателната от \\(D\\) праща \\(Q'\\) в \\(T\\). Следователно \\(T=P'Q\\cap Q'P\\). Понеже \\(PP'\\parallel QQ'\\) и \\(T\\) е от страната на \\(Q\\) спрямо \\(PP'\\), диаметри и окръжности си съответстват при положителна хомотетия с център \\(T\\). Там се срещат общите външни допирателни.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2008-FINAL-06-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2008-FINAL-06-solution1.png",
+          "role": "solution",
+          "alt": "Точките на допиране и общият център на хомотетия T.",
+          "width": 960,
+          "height": 954
+        }
+      ]
+    },
+    {
+      "id": "IMO-2008-SELECTION-01",
+      "title": "Обиколка с пешка",
+      "topic": "Обиколка с пешка",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "B2",
+        "D1",
+        "D5",
+        "B5"
+      ],
+      "statement": "Нека n е естествено число. В едно от полетата на таблица n × n е разположена пешка. Пешката има право на всеки ход да се придвижи от произволно поле на k-тия стълб, k ∈{1, 2, . . . , n}, в произволно поле на k-тия ред. Да се докаже, че е възможно с поредица от n² хода пешката да посети всички полета на таблицата, завършвайки в изходното поле.",
+      "answer": "Да, има затворена обиколка с n² хода.",
+      "solution": "Представяме всяко поле чрез номерата на реда и стълба.\n\nС. 1 · 2/4\n\nС. 1 · 3/4\n\nС. 1 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2008-SELECTION-01-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2008-SELECTION-01-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2008-SELECTION-01-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2008-SELECTION-01-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2008-SELECTION-01-solution1.png",
+          "role": "solution",
+          "alt": "Обиколка с пешка · решение, с. 1, част 1 от 4.",
+          "width": 1632,
+          "height": 227
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-01-solution2.png",
+          "role": "solution",
+          "alt": "Обиколка с пешка · решение, с. 1, част 2 от 4.",
+          "width": 1631,
+          "height": 182
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-01-solution3.png",
+          "role": "solution",
+          "alt": "Обиколка с пешка · решение, с. 1, част 3 от 4.",
+          "width": 1281,
+          "height": 199
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-01-solution4.png",
+          "role": "solution",
+          "alt": "Обиколка с пешка · решение, с. 1, част 4 от 4.",
+          "width": 1632,
+          "height": 227
+        }
+      ]
+    },
+    {
+      "id": "IMO-2008-SELECTION-02",
+      "title": "Разстояния от точка до страните",
+      "topic": "Разстояния от точка до страните",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E2",
+        "B5"
+      ],
+      "statement": "Нека P е точка от вътрешността или от контура на △ABC. Означаваме с \\(d_a,d_b\\) и \\(d_c\\) разстоянията от P съответно до страните BC, CA и AB. Да се докаже, че max{AP, BP, CP} ≥ \\(\\sqrt{d_a^2+d_b^2+d_c^2}\\). Кога се достига равенство?",
+      "answer": "Равенство се достига при правоъгълен триъгълник със среда на хипотенузата P.",
+      "solution": "Започваме от най-голямото от трите разстояния до върховете.\n\nС. 1 · 2/7\n\nС. 1 · 3/7\n\nС. 1 · 4/7\n\nС. 2 · 5/7\n\nС. 2 · 6/7\n\nС. 2 · 7/7",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2008-SELECTION-02-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2008-SELECTION-02-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2008-SELECTION-02-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2008-SELECTION-02-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2008-SELECTION-02-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2008-SELECTION-02-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2008-SELECTION-02-solution7.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2008-SELECTION-02-solution1.png",
+          "role": "solution",
+          "alt": "Разстояния от точка до страните · решение, с. 1, част 1 от 7.",
+          "width": 1630,
+          "height": 132
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-02-solution2.png",
+          "role": "solution",
+          "alt": "Разстояния от точка до страните · решение, с. 1, част 2 от 7.",
+          "width": 1575,
+          "height": 161
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-02-solution3.png",
+          "role": "solution",
+          "alt": "Разстояния от точка до страните · решение, с. 1, част 3 от 7.",
+          "width": 1577,
+          "height": 182
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-02-solution4.png",
+          "role": "solution",
+          "alt": "Разстояния от точка до страните · решение, с. 1, част 4 от 7.",
+          "width": 1629,
+          "height": 192
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-02-solution5.png",
+          "role": "solution",
+          "alt": "Разстояния от точка до страните · решение, с. 2, част 5 от 7.",
+          "width": 1393,
+          "height": 239
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-02-solution6.png",
+          "role": "solution",
+          "alt": "Разстояния от точка до страните · решение, с. 2, част 6 от 7.",
+          "width": 1631,
+          "height": 225
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-02-solution7.png",
+          "role": "solution",
+          "alt": "Разстояния от точка до страните · решение, с. 2, част 7 от 7.",
+          "width": 1632,
+          "height": 234
+        }
+      ]
+    },
+    {
+      "id": "IMO-2008-SELECTION-03",
+      "title": "Положителна функция с параметър",
+      "topic": "Положителна функция с параметър",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "B5"
+      ],
+      "statement": "Нека ℝ⁺ е множеството на положителните реални числа. Да се намерят всички реални числа a, за които съществува функция f : ℝ⁺ →ℝ⁺, такава, че 3f²(x) = 2f(f(x)) + ax⁴ за всяко x > 0.",
+      "answer": "a ≤ 1.",
+      "solution": "Разглеждаме точната долна граница на f(x)/x² за x > 0.\n\nС. 2 · 2/4\n\nС. 2 · 3/4\n\nС. 2 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2008-SELECTION-03-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2008-SELECTION-03-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2008-SELECTION-03-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2008-SELECTION-03-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2008-SELECTION-03-solution1.png",
+          "role": "solution",
+          "alt": "Положителна функция с параметър · решение, с. 2, част 1 от 4.",
+          "width": 1627,
+          "height": 245
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-03-solution2.png",
+          "role": "solution",
+          "alt": "Положителна функция с параметър · решение, с. 2, част 2 от 4.",
+          "width": 1631,
+          "height": 191
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-03-solution3.png",
+          "role": "solution",
+          "alt": "Положителна функция с параметър · решение, с. 2, част 3 от 4.",
+          "width": 1631,
+          "height": 228
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-03-solution4.png",
+          "role": "solution",
+          "alt": "Положителна функция с параметър · решение, с. 2, част 4 от 4.",
+          "width": 1632,
+          "height": 172
+        }
+      ]
+    },
+    {
+      "id": "IMO-2008-SELECTION-04",
+      "title": "Първите цифри на степените на две",
+      "topic": "Първите цифри на степените на две",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A2",
+        "B1",
+        "E5",
+        "B5"
+      ],
+      "statement": "За всяко естествено число n означаваме с \\(a_n\\) първата цифра на \\(2^n\\). Рационално ли е числото \\(0,a_1a_2a_3\\ldots\\)?",
+      "answer": "Не.",
+      "solution": "Допускаме, че десетичният запис става периодичен.\n\nС. 2 · 2/7\n\nС. 3 · 3/7\n\nС. 3 · 4/7\n\nС. 3 · 5/7\n\nС. 3 · 6/7\n\nС. 3 · 7/7",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2008-SELECTION-04-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2008-SELECTION-04-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2008-SELECTION-04-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2008-SELECTION-04-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2008-SELECTION-04-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2008-SELECTION-04-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2008-SELECTION-04-solution7.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2008-SELECTION-04-solution1.png",
+          "role": "solution",
+          "alt": "Първите цифри на степените на две · решение, с. 2, част 1 от 7.",
+          "width": 1632,
+          "height": 226
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-04-solution2.png",
+          "role": "solution",
+          "alt": "Първите цифри на степените на две · решение, с. 2, част 2 от 7.",
+          "width": 1630,
+          "height": 81
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-04-solution3.png",
+          "role": "solution",
+          "alt": "Първите цифри на степените на две · решение, с. 3, част 3 от 7.",
+          "width": 1631,
+          "height": 89
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-04-solution4.png",
+          "role": "solution",
+          "alt": "Първите цифри на степените на две · решение, с. 3, част 4 от 7.",
+          "width": 1185,
+          "height": 231
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-04-solution5.png",
+          "role": "solution",
+          "alt": "Първите цифри на степените на две · решение, с. 3, част 5 от 7.",
+          "width": 1631,
+          "height": 192
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-04-solution6.png",
+          "role": "solution",
+          "alt": "Първите цифри на степените на две · решение, с. 3, част 6 от 7.",
+          "width": 1632,
+          "height": 203
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-04-solution7.png",
+          "role": "solution",
+          "alt": "Първите цифри на степените на две · решение, с. 3, част 7 от 7.",
+          "width": 1632,
+          "height": 88
+        }
+      ]
+    },
+    {
+      "id": "IMO-2008-SELECTION-05",
+      "title": "Две окръжности, допрени до хорда и дъга",
+      "topic": "Две окръжности, допрени до хорда и дъга",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "statement": "В △ABC са прекарани медианата AM (M ∈BC) и височините CC₁ (C₁ ∈AB) и BB₁ (B₁ ∈AC). Правата през A, перпендикулярна на AM, пресича правите BB₁ и CC₁ съответно в точки E и F. Означаваме с k описаната около △EFM окръжност. Нека k₁ и k₂ са окръжности, допиращи се до EF и до дъгата \\(\\widehat{EF}\\) от k, несъдържаща M. Ако P и Q са пресечните точки на k₁ и k₂, да се докаже, че точките P, Q и M лежат на една права.",
+      "answer": "P, Q и M са колинеарни.",
+      "solution": "От равните лица на ABM и ACM получаваме връзка между синусите при A.\n\nС. 3 · 2/4\n\nС. 3 · 3/4\n\nС. 3 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2008-SELECTION-05-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2008-SELECTION-05-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2008-SELECTION-05-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2008-SELECTION-05-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2008-SELECTION-05-solution1.png",
+          "role": "solution",
+          "alt": "Две окръжности, допрени до хорда и дъга · решение, с. 3, част 1 от 4.",
+          "width": 1627,
+          "height": 44
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-05-solution2.png",
+          "role": "solution",
+          "alt": "Две окръжности, допрени до хорда и дъга · решение, с. 3, част 2 от 4.",
+          "width": 1630,
+          "height": 259
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-05-solution3.png",
+          "role": "solution",
+          "alt": "Две окръжности, допрени до хорда и дъга · решение, с. 3, част 3 от 4.",
+          "width": 1631,
+          "height": 204
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-05-solution4.png",
+          "role": "solution",
+          "alt": "Две окръжности, допрени до хорда и дъга · решение, с. 3, част 4 от 4.",
+          "width": 1632,
+          "height": 86
+        }
+      ]
+    },
+    {
+      "id": "IMO-2008-SELECTION-06",
+      "title": "Достижими върхове на ориентиран граф",
+      "topic": "Достижими върхове на ориентиран граф",
+      "isWordProblem": false,
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "B1",
+        "B5"
+      ],
+      "statement": "Даден е ориентиран граф G с безбройно много върхове. Известно e, че за всеки връх броят на изходящите ребра е по-голям от броя на входящите ребра. Нека O е фиксиран връх на G. За произволно естествено число n с \\(V_n\\) означаваме броя на върховете, които могат да бъдат достигнати от O, минавайки по не повече от n ребра (самият връх O също се брои). Да се намери най-малката възможна стойност на \\(V_n\\).",
+      "answer": "\\(V_{2k-1}=k(k+1),\\ V_{2k}=(k+1)^2\\) са минималните стойности.",
+      "solution": "Разделяме върховете на слоеве според минималния брой ребра от O.\n\nС. 4 · 2/9\n\nС. 4 · 3/9\n\nС. 4 · 4/9\n\nС. 4 · 5/9\n\nС. 4 · 6/9\n\nС. 4 · 7/9\n\nС. 4 · 8/9\n\nС. 4 · 9/9",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2008-SELECTION-06-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2008-SELECTION-06-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2008-SELECTION-06-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2008-SELECTION-06-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2008-SELECTION-06-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2008-SELECTION-06-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2008-SELECTION-06-solution7.png"
+          ]
+        },
+        {
+          "step": 8,
+          "images": [
+            "IMO-2008-SELECTION-06-solution8.png"
+          ]
+        },
+        {
+          "step": 9,
+          "images": [
+            "IMO-2008-SELECTION-06-solution9.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2008-SELECTION-06-solution1.png",
+          "role": "solution",
+          "alt": "Достижими върхове на ориентиран граф · решение, с. 3, част 1 от 9.",
+          "width": 1628,
+          "height": 114
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-06-solution2.png",
+          "role": "solution",
+          "alt": "Достижими върхове на ориентиран граф · решение, с. 4, част 2 от 9.",
+          "width": 1632,
+          "height": 218
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-06-solution3.png",
+          "role": "solution",
+          "alt": "Достижими върхове на ориентиран граф · решение, с. 4, част 3 от 9.",
+          "width": 1629,
+          "height": 171
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-06-solution4.png",
+          "role": "solution",
+          "alt": "Достижими върхове на ориентиран граф · решение, с. 4, част 4 от 9.",
+          "width": 1630,
+          "height": 176
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-06-solution5.png",
+          "role": "solution",
+          "alt": "Достижими върхове на ориентиран граф · решение, с. 4, част 5 от 9.",
+          "width": 1261,
+          "height": 217
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-06-solution6.png",
+          "role": "solution",
+          "alt": "Достижими върхове на ориентиран граф · решение, с. 4, част 6 от 9.",
+          "width": 1631,
+          "height": 229
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-06-solution7.png",
+          "role": "solution",
+          "alt": "Достижими върхове на ориентиран граф · решение, с. 4, част 7 от 9.",
+          "width": 1631,
+          "height": 201
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-06-solution8.png",
+          "role": "solution",
+          "alt": "Достижими върхове на ориентиран граф · решение, с. 4, част 8 от 9.",
+          "width": 1628,
+          "height": 46
+        },
+        {
+          "assetId": "IMO-2008-SELECTION-06-solution9.png",
+          "role": "solution",
+          "alt": "Достижими върхове на ориентиран граф · решение, с. 4, част 9 от 9.",
+          "width": 1608,
+          "height": 46
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-2008-FINAL-01",
+      "paperId": "IMO-2008-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "G1 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2008/2008_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d191dc7ba0490c7386b276797129dc5c1760420e7a28fad8ceb603999bbf5fcc"
+        },
+        {
+          "label": "Решение, с. 30",
+          "url": "https://www.imo-official.org/assets/documents/problems/2008/IMO2008SL.pdf#page=30",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ef610b4fead4865d6cadbcea7ff7586553d1e1c4ba074b0c9f67a5694820b4fc"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2008-FINAL-02",
+      "paperId": "IMO-2008-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "A2 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2008/2008_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d191dc7ba0490c7386b276797129dc5c1760420e7a28fad8ceb603999bbf5fcc"
+        },
+        {
+          "label": "Решение, с. 10",
+          "url": "https://www.imo-official.org/assets/documents/problems/2008/IMO2008SL.pdf#page=10",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ef610b4fead4865d6cadbcea7ff7586553d1e1c4ba074b0c9f67a5694820b4fc"
+        },
+        {
+          "label": "Решение, с. 11",
+          "url": "https://www.imo-official.org/assets/documents/problems/2008/IMO2008SL.pdf#page=11",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ef610b4fead4865d6cadbcea7ff7586553d1e1c4ba074b0c9f67a5694820b4fc"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2008-FINAL-03",
+      "paperId": "IMO-2008-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "N6 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2008/2008_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d191dc7ba0490c7386b276797129dc5c1760420e7a28fad8ceb603999bbf5fcc"
+        },
+        {
+          "label": "Решение, с. 51",
+          "url": "https://www.imo-official.org/assets/documents/problems/2008/IMO2008SL.pdf#page=51",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ef610b4fead4865d6cadbcea7ff7586553d1e1c4ba074b0c9f67a5694820b4fc"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2008-FINAL-04",
+      "paperId": "IMO-2008-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "A1 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2008/2008_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d191dc7ba0490c7386b276797129dc5c1760420e7a28fad8ceb603999bbf5fcc"
+        },
+        {
+          "label": "Решение, с. 8",
+          "url": "https://www.imo-official.org/assets/documents/problems/2008/IMO2008SL.pdf#page=8",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ef610b4fead4865d6cadbcea7ff7586553d1e1c4ba074b0c9f67a5694820b4fc"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2008-FINAL-05",
+      "paperId": "IMO-2008-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "C4 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2008/2008_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d191dc7ba0490c7386b276797129dc5c1760420e7a28fad8ceb603999bbf5fcc"
+        },
+        {
+          "label": "Решение, с. 26",
+          "url": "https://www.imo-official.org/assets/documents/problems/2008/IMO2008SL.pdf#page=26",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ef610b4fead4865d6cadbcea7ff7586553d1e1c4ba074b0c9f67a5694820b4fc"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2008-FINAL-06",
+      "paperId": "IMO-2008-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "G7 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2008/2008_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d191dc7ba0490c7386b276797129dc5c1760420e7a28fad8ceb603999bbf5fcc"
+        },
+        {
+          "label": "Решение, с. 41",
+          "url": "https://www.imo-official.org/assets/documents/problems/2008/IMO2008SL.pdf#page=41",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ef610b4fead4865d6cadbcea7ff7586553d1e1c4ba074b0c9f67a5694820b4fc"
+        },
+        {
+          "label": "Решение, с. 42",
+          "url": "https://www.imo-official.org/assets/documents/problems/2008/IMO2008SL.pdf#page=42",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ef610b4fead4865d6cadbcea7ff7586553d1e1c4ba074b0c9f67a5694820b4fc"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2008-SELECTION-01",
+      "paperId": "IMO-2008-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2008-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d20dabda491ef057a0b45d5028c02cf316f2ca4eb8c5d93c3fab6ee83a5be82c"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2008-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6abc68c3c1800830736514dee25ea7d133c5b1fe28f8b3e75539c537083e193d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2008-SELECTION-02",
+      "paperId": "IMO-2008-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2008-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d20dabda491ef057a0b45d5028c02cf316f2ca4eb8c5d93c3fab6ee83a5be82c"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2008-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6abc68c3c1800830736514dee25ea7d133c5b1fe28f8b3e75539c537083e193d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2008-SELECTION-03",
+      "paperId": "IMO-2008-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2008-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d20dabda491ef057a0b45d5028c02cf316f2ca4eb8c5d93c3fab6ee83a5be82c"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2008-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6abc68c3c1800830736514dee25ea7d133c5b1fe28f8b3e75539c537083e193d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2008-SELECTION-04",
+      "paperId": "IMO-2008-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2008-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d20dabda491ef057a0b45d5028c02cf316f2ca4eb8c5d93c3fab6ee83a5be82c"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2008-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6abc68c3c1800830736514dee25ea7d133c5b1fe28f8b3e75539c537083e193d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2008-SELECTION-05",
+      "paperId": "IMO-2008-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2008-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d20dabda491ef057a0b45d5028c02cf316f2ca4eb8c5d93c3fab6ee83a5be82c"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2008-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6abc68c3c1800830736514dee25ea7d133c5b1fe28f8b3e75539c537083e193d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2008-SELECTION-06",
+      "paperId": "IMO-2008-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2008-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d20dabda491ef057a0b45d5028c02cf316f2ca4eb8c5d93c3fab6ee83a5be82c"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2008-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6abc68c3c1800830736514dee25ea7d133c5b1fe28f8b3e75539c537083e193d"
+        }
+      ]
+    }
+  ]
+}

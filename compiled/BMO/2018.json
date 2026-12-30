@@ -1,0 +1,553 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2018,
+  "problems": [
+    {
+      "id": "BMO-2018-FINAL-01",
+      "title": "Диаметър от ъглополовяща през диагоналите",
+      "type": "geometry",
+      "topic": "Диаметър от ъглополовяща през диагоналите",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Четириъгълник ABCD е вписан в окръжност k, като AB > CD и AB не е успоредна на CD. Диагоналите AC и BD се пресичат в M и перпендикулярът от M към AB пресича отсечката AB в E. Ако EM е ъглополовяща на ∠CED, докажете, че AB е диаметър на k.",
+      "answer": "AB е диаметър на k.",
+      "solution": "Както в решението означаваме E с H. Успоредната на AB през M пресича AD, DH, BC, CH в K, P, L, Q. От равнобедрения HPQ е MP = MQ. По подобие MP/BH = DM/DB = KM/AB и MQ/AH = CM/CA = ML/AB, значи AH/HB = KM/ML.\n\nНека S е пресечната точка на AD и BC. Ако SM пресича AB в H′, то AH′/H′B = KM/ML, затова H′ = H. Понеже ABCD не е трапец, AH ≠ BH. На лъча HB избираме A′ с HA′ = HA. Тогава ∠SA′M = ∠SAM = ∠SBM, следователно A′BSM е вписан. Получаваме ∠ABC = ∠A′BS = ∠A′MH = ∠AMH = 90° − ∠BAC. Значи ∠ACB = 90°.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2018-FINAL-01-solution-1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2018-FINAL-01-solution-1.png",
+          "role": "solution",
+          "alt": "Пресечните точки на правата през M и перпендикулярът SH.",
+          "width": 931,
+          "height": 935
+        }
+      ]
+    },
+    {
+      "id": "BMO-2018-FINAL-02",
+      "title": "Две мравки с променлива крачка",
+      "type": "counting",
+      "topic": "Две мравки с променлива крачка",
+      "problemTypes": [
+        "D1",
+        "E1",
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Нека q е положително рационално число. Две мравки тръгват от една и съща точка X в равнината. През n-тата минута (n = 1, 2, …) всяка избира дали да върви точно на север, изток, юг или запад и изминава \\(q^n\\) метра. След цял брой минути са в една и съща точка, не непременно X, без да са изминали напълно еднакви маршрути. Определете всички възможни стойности на q.",
+      "answer": "q = 1.",
+      "solution": "В поне една координата разликата на маршрутите дава ненулев полином с корен q и коефициенти 0, ±1, ±2. След съкращаване на обща степен на q числителят и знаменателят на несъкратимата дроб делят съответно свободния и старшия коефициент. Остават 1/2, 1 и 2. При 1 разменяме реда на стъпки на север и изток.\n\nЗа q = 1/2 след първото разминаване в минута k сумата от абсолютните разлики по координатите е \\(2q^k\\). В следващите минути общото изминато разстояние е по-малко от \\(2q^k\\), затова среща няма. При q = 2 чрез обръщане на маршрутите и подходящо мащабиране получаваме невъзможния случай q = 1/2.",
+      "images": []
+    },
+    {
+      "id": "BMO-2018-FINAL-03",
+      "title": "Игра с две купчини монети",
+      "type": "arithmetic",
+      "topic": "Игра с две купчини монети",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Алиса и Боб започват игра с две непразни купчини монети. Редуват се, като Алиса е първа. На ход играчът избира купчина с четен брой монети и премества половината от тях в другата купчина. Ако някой не може да направи ход, играта завършва и другият печели. Определете всички двойки положителни цели числа (a, b), за които Боб има печеливша стратегия при начални купчини от a и b монети.",
+      "answer": "Най-големите показатели на 2 в a и b съвпадат и са четни, включително нула.",
+      "solution": "При равни показатели k всеки ход ги намалява и двата с 1. При k = 0 ход няма. След точно k хода губи играчът на ход, затова Боб печели точно при четно k.\n\nНека показателите са k < ℓ. При нечетно k Алиса дели купчината с по-малък показател и оставя на Боб равни четни показатели k − 1. При четно k деленето на купчината с по-голям показател запазва различни показатели с минимум k. За ℓ > k + 1 това са k и ℓ − 1, а за ℓ = k + 1 другата купчина получава показател над k. Така Алиса може да избегне загуба. Ако Боб наруши тази стратегия, той оставя равни нечетни показатели и губи.",
+      "images": []
+    },
+    {
+      "id": "BMO-2018-FINAL-04",
+      "title": "Прости делители на сбор от степени",
+      "type": "arithmetic",
+      "topic": "Прости делители на сбор от степени",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Намерете всички прости числа p и q, за които \\(3p^{q-1}+1\\) дели \\(11^p+17^p\\).",
+      "answer": "(p, q) = (3, 3).",
+      "solution": "За p = 2 проверката на делителите на 410 не дава решение. За нечетно p означаваме \\(N=11^p+17^p\\), \\(D=3p^{q-1}+1\\). Имаме \\(N\\equiv4\\pmod8\\). При нечетен прост делител r на D имаме \\(r\\notin\\{3,11,17\\}\\). За \\(a=11/17\\) по модул r е \\(a^p\\equiv-1\\). Редът му е 2 или 2p. В първия случай r дели 11² − 17² и остава 7. Във втория r ≡ 1 по модул 2p.\n\nАко p = 7, то D не се дели на 7. Иначе \\(N/28\\equiv p\\cdot4^{p-1}\\pmod7\\), затова 7 участва най-много веднъж. При q = 2 число 3p + 1 не може да има делител от вида 2kp + 1, защото е четно и по-малко от 2(2p + 1). Никое от 2, 4, 14 и 28 не дава подходящо p.\n\nПри q > 2 имаме 4 ∣ D и D е равно на 4 или 28 по модул p. Но D дава остатък 1, значи p = 3. Остава \\(3^q+1\\) да дели 6244. Проверка на простите q с \\(3^q<6244\\) дава единствено q = 3 и 28 дели 6244.",
+      "images": []
+    },
+    {
+      "id": "BMO-2018-SELECTION-1-01",
+      "title": "Делител с основи единадесет и десет",
+      "topic": "Делител с основи единадесет и десет",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "statement": "Да се намерят всички естествени числа \\(k\\) и \\(n\\), за които \\(11^k-10^n\\) е естествен делител на \\(k^4+n^2\\).",
+      "answer": "\\(k=n=1\\).",
+      "solution": "При четно \\(k\\) разликата се дели на 3, значи \\(3\\mid k^4+n^2\\), откъдето \\(k=3a,n=3b\\). По формулата за разлика на кубове числото \\(11^{2a}+11^a10^b+10^{2b}\\) трябва да дели \\(81a^4+9b^2\\). Това е невъзможно, понеже по индукция \\(11^{2a}>81a^4\\) и \\(10^{2b}>9b^2\\).\n\nПри нечетно \\(k\\) и \\(n\\ge2\\) разликата е 3 по модул 4 и има прост делител \\(p\\equiv3\\pmod4\\). От \\(p\\mid k^4+n^2\\) следва \\(p\\mid k,p\\mid n\\), защото \\(-1\\) не е квадрат по модул \\(p\\). Пишем \\(k=pq,n=pr\\). При разлагане на разликата на \\(p\\)-ти степени вторият множител е по-голям от \\(11^{q(p-1)}+10^{r(p-1)}\\) и дели \\(p^4q^4+p^2r^2\\).\n\nНо \\(11^q>q^4\\) и \\(11^{p-1}>p^4\\). При \\(q>1\\) имаме \\(q(p-1)\\ge q+p-1\\), значи \\(11^{q(p-1)}>p^4q^4\\), а за \\(q=1\\) оценката е непосредствена. Аналогично \\(10^{r(p-1)}>p^2r^2\\), противоречие. При \\(n=1\\) се изисква \\(11^k\\le k^4+11\\), откъдето \\(k=1\\). Проверката дава делител 1.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2018-SELECTION-1-02",
+      "title": "Сравняване на два ъгъла",
+      "topic": "Сравняване на два ъгъла",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Даден е триъгълник \\(ABC\\) с височина \\(AH,H\\in BC\\). Точка \\(K\\) от отсечката \\(AH\\) е такава, че \\(AH=3KH\\). Нека \\(O\\) е центърът на описаната около \\(\\triangle ABC\\) окръжност, а \\(M\\) и \\(N\\) са съответно средите на страните \\(AC\\) и \\(AB\\). Правите \\(KO\\) и \\(MN\\) се пресичат в точка \\(Z\\), а правата през \\(Z\\), перпендикулярна на \\(OK\\), пресича правите \\(AC\\) и \\(AB\\) съответно в точки \\(X\\) и \\(Y\\). Да се докаже, че \\(\\angle XKY<\\angle CKB\\).",
+      "answer": "\\(\\angle XKY<\\angle CKB\\).",
+      "solution": "Нека \\(L\\) е средата на \\(BC\\), а \\(D\\) е проекцията на \\(L\\) върху \\(MN\\). Точките \\(L,O,D\\) са колинеарни. Разглеждаме въртящата хомотетия с център \\(O\\), изпращаща \\(D\\) в \\(Z\\). За образа \\(P'\\) на \\(P\\) имаме \\(\\triangle OPP'\\sim\\triangle ODD'\\), в частност \\(\\angle OPP'=90^\\circ\\).\n\nТака \\(\\angle OZM'=90^\\circ\\) и \\(\\angle OMM'=90^\\circ\\). Следователно \\(M'\\) лежи и на \\(XY\\), и на \\(AC\\), т.е. \\(M'=X\\). Аналогично \\(N'=Y\\). От \\(\\angle OLL'=90^\\circ\\) получаваме \\(L'\\in BC\\) и \\(L',Z,O,K\\) са колинеарни.\n\nТриъгълниците \\(L'XY\\) и \\(ABC\\) са подобни чрез средния триъгълник. Поради \\(MN\\parallel BC\\) точка \\(K\\) дели височините през \\(L'\\) и \\(A\\) в едно и също отношение \\(2:1\\), затова съответства на себе си. Оттук \\(\\triangle XKY\\sim\\triangle KBC\\) и следва търсеното.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2018-SELECTION-1-03",
+      "title": "Игра с коефициентите на полином",
+      "topic": "Игра с коефициентите на полином",
+      "isWordProblem": true,
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "A5",
+        "B5"
+      ],
+      "statement": "Дадени са естествени числа \\(m\\) и \\(b_1>b_2>\\ldots>b_{2017}\\). На дъската е написан изразът \\(*x^{b_1}+*x^{b_2}+\\ldots+*x^{b_{2017}}+*\\). На всеки ход играчът, който е на ход, замества някоя от звездичките с реално число. Иван играе първи и след това двамата се редуват, докато не бъдат заместени всички звездички. Мария печели, ако полученият накрая полином се дели на \\(x^m+1\\), в противен случай печели Иван. Кой от двамата има печелива стратегия в зависимост от числата \\(m\\) и \\(b_1,b_2,\\ldots,b_{2017}\\)?",
+      "answer": "Иван печели, ако сред \\(b_1,\\ldots,b_{2017},0\\) има клас по модул \\(m\\) с точно един елемент. Иначе печели Мария.",
+      "solution": "Слагаме \\(b_{2018}=0\\) и групираме по остатъка \\(i\\) при деление на \\(m\\). Ако в някоя група има само \\(b_e=qm+i\\), Иван поставя 1 пред съответната степен. Понеже \\(x^m\\equiv-1\\) по модул \\(x^m+1\\), в остатъка остава \\((-1)^qx^i\\).\n\nИначе всяка непразна група има поне два члена, а групите с нечетна мощност са четен брой и имат поне три члена. При първи ход на Иван в нечетна група Мария започва друга недокосната нечетна група. Така и в двете остават четен брой ходове. Във всички останали случаи тя отговаря в същата група, като с последния ход в нея занулява сумата на коефициентите със съответните знаци.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2018-SELECTION-1-04",
+      "title": "Замяна на блокове от цифри",
+      "topic": "Замяна на блокове от цифри",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A2",
+        "D2",
+        "B5"
+      ],
+      "statement": "Нека \\(a\\) е \\(n\\)-цифрено естествено число. Казваме, че естествените числа \\(b\\) и \\(c\\) съответно с \\(m\\) и \\(k\\) значещи цифри в десетична бройна система са заменени, ако за всяко естествено число \\(i\\): \\(\\left[\\frac a{10^i}\\right]\\equiv b\\pmod{10^m}\\iff\\left[\\frac a{10^i}\\right]\\equiv c\\pmod{10^k}\\). С \\(S(a)\\) означаваме най-големия брой естествени числа, никои две различни от които не са \\(a\\)-заменими. За \\(n\\ge2\\), измежду всички \\(n\\)-цифрени числа без нули в десетичната система запис да се намери максималната стойност на \\(S(a)\\).",
+      "answer": "\\(2n-1\\).",
+      "solution": "На всяко число \\(b\\) съпоставяме множеството от позициите \\(i\\in\\{0,\\ldots,n-1\\}\\), за които първото сравнение е изпълнено. Равни множества означават заменимост. Две пресичащи се множества са вложени, защото в обща позиция по-късият блок е край на по-дългия. При еднакви цифри получаваме \\(n\\) непразни начални отсечки и празното множество, общо \\(n+1\\le2n-1\\).\n\nПри поне две различни цифри добавяме корен \\(\\{0,\\ldots,n\\}\\) към непразните множества. Свързваме всяко с най-малкото множество, което го съдържа строго. То е единствено по вложеност. Коренът има поне две деца. Ако \\(u\\) върха имат най-много едно дете и \\(v\\) имат поне две, то броят на ребрата е \\(u+v-1\\ge2v\\).\n\nЗа лист избираме негов елемент, а за връх с едно дете — елемент извън детето. Поради вложеността тези елементи са различни и никой не е \\(n\\). Значи \\(u\\le n\\) и \\(u+v\\le2n-1\\). Заменяме корена с празното множество. Равенство се достига при \\(a=10^n-10^{n-1}-1\\) с числата \\(10^k-1\\), \\(10^{k+1}-10^k-1\\) за \\(1\\le k<n\\) и числото 1.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2018-SELECTION-2-05",
+      "title": "Прости стойности на кубичен полином",
+      "topic": "Прости стойности на кубичен полином",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "A5",
+        "B5"
+      ],
+      "statement": "За полином \\(f(x)\\) с цели коефициенти означаваме с \\(P(f)\\) множеството от цели числа \\(n\\), за които \\(f(n)=\\pm p\\), където \\(p\\) е просто число. Съществува ли полином \\(f(x)\\) от трета степен, за който \\(|P(f)|=5\\)?",
+      "answer": "Да, например \\(f(x)=x(x^2-7x+11)\\).",
+      "solution": "За да е прост модулът на произведението, единият от двата целочислени множителя трябва да е \\(1\\) или \\(-1\\). При \\(x=-1,1\\) получаваме съответно \\(-19,5\\).\n\nУравнението \\(x^2-7x+11=1\\) дава \\(x=2,5\\), а \\(x^2-7x+11=-1\\) дава \\(x=3,4\\). Само 4 не е просто. Значи \\(P(f)=\\{-1,1,2,3,5\\}\\) има точно пет елемента.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2018-SELECTION-2-06",
+      "title": "Произведение на две стойности на функция",
+      "topic": "Произведение на две стойности на функция",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "B5"
+      ],
+      "statement": "Нека \\(f:\\mathbb R^+\\to\\mathbb R^+\\) е такава функция, че \\(f(1+xf(y))>yf(x+y)\\quad\\forall x,y\\in\\mathbb R^+\\). Какви стойности може да приема изразът \\(f(2)f(1/2)\\)?",
+      "answer": "Всички стойности в \\((0,1)\\).",
+      "solution": "Ако \\(f(y)>1\\) при \\(y>1\\), за \\(x=(y-1)/(f(y)-1)\\) двата аргумента съвпадат, откъдето \\(1>y\\), противоречие. Значи лявата страна е най-много 1. При \\(0<y<z\\) слагаме \\(x=z-y\\) и получаваме \\(1>yf(z)\\), откъдето \\(zf(z)\\le1\\).\n\nАко \\(zf(z)=1\\), за \\(t=1+x/z\\) имаме \\(1/t\\ge f(t)>zf(tz)\\), т.е. \\(uf(u)<1\\) за всяко \\(u>z\\). Следователно равенство има за най-много една стойност и \\(f(2)f(1/2)<1\\). Обратно, за \\(0<a<1\\) функцията \\(f(x)=\\sqrt a/x\\) удовлетворява условието и дава произведение \\(a\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2018-SELECTION-2-07",
+      "title": "Ъглополовящи през вписания център",
+      "topic": "Ъглополовящи през вписания център",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C7",
+        "B5"
+      ],
+      "statement": "Даден е \\(\\triangle ABC\\) с център на вписаната окръжност \\(I\\). Точка \\(A_1\\) от дъгата \\(\\widehat{BC}\\) (несъдържаща \\(A\\)) на описаната около \\(\\triangle ABC\\) окръжност е такава, че \\(\\angle CA_1I=\\angle BA_1I\\). Аналогично се дефинират и точките \\(B_1\\) и \\(C_1\\). Да се докаже, че правите \\(AA_1\\), \\(BB_1\\) и \\(CC_1\\) се пресичат в една точка.",
+      "answer": "Трите прави се пресичат в една точка.",
+      "solution": "Пишем \\(a=BC,b=CA,c=AB\\). Нека \\(M\\) е средата на дъгата \\(BC\\), съдържаща \\(A\\). От условието за ъглополовящата \\(A_1,I,M\\) лежат на една права. В барицентрични координати \\(I=(a:b:c)\\). Точката \\(M\\) лежи на външната ъглополовяща при \\(A\\), значи \\(y:z=b:(-c)\\). Като използваме уравнението на описаната окръжност \\(a^2yz+b^2zx+c^2xy=0\\), получаваме \\(M=(-a^2:b(b-c):-c(b-c))\\). Формулата дава \\(M=A\\) и при \\(b=c\\).\n\nЗа \\(T=MI\\cap BC\\) събираме координатите на \\(M\\) и \\(aI\\), откъдето \\(T=(0:b(a+b-c):c(a-b+c))\\). По теоремата за ъглополовящата \\(A_1B/A_1C=BT/TC=c(a-b+c)/(b(a+b-c))\\). Произведението на трите циклични отношения е 1.\n\nПо теоремата за вписания ъгъл и формулата за хорда \\(A_1B/A_1C=\\sin\\angle BAA_1/\\sin\\angle A_1AC\\). Двете аналогични равенства и тригонометричната теорема на Чева дават твърдението.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2018-SELECTION-2-08",
+      "title": "Групи от взаимно познати жители",
+      "topic": "Групи от взаимно познати жители",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "D2",
+        "B5"
+      ],
+      "statement": "Дадено е естествено число \\(n\\ge3\\). В една държава има \\(n\\) града, във всеки от които живеят по \\(2n^2-2\\) души. Известно е, че всеки жител не познава най-много \\(n+1\\) от хората от кой да е град, различен от неговия. Да се докаже, че всички жители могат да се разпределят в непресичащи се групи от по \\(n\\) души така, че всеки двама от една и съща група да се познават.",
+      "answer": "Такова разпределение съществува.",
+      "solution": "Нека \\(N=2n^2-2\\). Започваме с \\(N\\) групи по един жител от първия град. Ако сме включили \\(k<n\\) града, свързваме всяка група с хората от следващия град, които познават всички в нея.\n\nВсяка група пропуска най-много \\(k(n+1)\\le n^2-1=N/2\\) души. И всеки нов човек пропуска най-много толкова групи, понеже от всеки включен град има по един човек във всяка група.\n\nЗа произволни \\(1\\le t\\le N/2\\) групи общо достъпните хора са поне \\(N/2\\ge t\\). При \\(t>N/2\\) всеки човек е свързан с поне една от тях. Теоремата на Хол дава пълно съчетание. Добавяме съответния човек към всяка група и продължаваме до последния град.",
+      "responseType": "written",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2018-FINAL-01",
+      "paperId": "BMO-2018-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://bmo2018.dms.rs/wp-content/uploads/2018/05/BMOproblems2018_English.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5c205fc30c362d3bcadbf854be6062abe137c9e046a6b69fae777cfe560f7848"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://bmo2018.dms.rs/wp-content/uploads/2018/05/Solutions.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7bfbcbc10a62e48246d1c408ffc71e37ed8c6b781a90dd7fd1f62c4655e97fda"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2018-FINAL-02",
+      "paperId": "BMO-2018-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://bmo2018.dms.rs/wp-content/uploads/2018/05/BMOproblems2018_English.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5c205fc30c362d3bcadbf854be6062abe137c9e046a6b69fae777cfe560f7848"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://bmo2018.dms.rs/wp-content/uploads/2018/05/Solutions.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7bfbcbc10a62e48246d1c408ffc71e37ed8c6b781a90dd7fd1f62c4655e97fda"
+        },
+        {
+          "label": "Продължение, с. 3",
+          "url": "https://bmo2018.dms.rs/wp-content/uploads/2018/05/Solutions.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7bfbcbc10a62e48246d1c408ffc71e37ed8c6b781a90dd7fd1f62c4655e97fda"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2018-FINAL-03",
+      "paperId": "BMO-2018-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://bmo2018.dms.rs/wp-content/uploads/2018/05/BMOproblems2018_English.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5c205fc30c362d3bcadbf854be6062abe137c9e046a6b69fae777cfe560f7848"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://bmo2018.dms.rs/wp-content/uploads/2018/05/Solutions.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7bfbcbc10a62e48246d1c408ffc71e37ed8c6b781a90dd7fd1f62c4655e97fda"
+        },
+        {
+          "label": "Продължение, с. 4",
+          "url": "https://bmo2018.dms.rs/wp-content/uploads/2018/05/Solutions.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7bfbcbc10a62e48246d1c408ffc71e37ed8c6b781a90dd7fd1f62c4655e97fda"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2018-FINAL-04",
+      "paperId": "BMO-2018-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://bmo2018.dms.rs/wp-content/uploads/2018/05/BMOproblems2018_English.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5c205fc30c362d3bcadbf854be6062abe137c9e046a6b69fae777cfe560f7848"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://bmo2018.dms.rs/wp-content/uploads/2018/05/Solutions.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7bfbcbc10a62e48246d1c408ffc71e37ed8c6b781a90dd7fd1f62c4655e97fda"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2018-SELECTION-1-01",
+      "paperId": "BMO-2018-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2018-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f07e706dadd8a6b18f5b5a5252b01da7d7d8f5b82a09f5d046b57e05536076b6"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2018-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d66954c71594baa1dfa2aa1b51f9fb953f57fa5df35a7c97d6761ee2eecd66d0"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2018-SELECTION-1-02",
+      "paperId": "BMO-2018-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2018-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f07e706dadd8a6b18f5b5a5252b01da7d7d8f5b82a09f5d046b57e05536076b6"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2018-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d66954c71594baa1dfa2aa1b51f9fb953f57fa5df35a7c97d6761ee2eecd66d0"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2018-SELECTION-1-03",
+      "paperId": "BMO-2018-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2018-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f07e706dadd8a6b18f5b5a5252b01da7d7d8f5b82a09f5d046b57e05536076b6"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2018-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d66954c71594baa1dfa2aa1b51f9fb953f57fa5df35a7c97d6761ee2eecd66d0"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2018-SELECTION-1-04",
+      "paperId": "BMO-2018-SELECTION-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2018-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f07e706dadd8a6b18f5b5a5252b01da7d7d8f5b82a09f5d046b57e05536076b6"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2018-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d66954c71594baa1dfa2aa1b51f9fb953f57fa5df35a7c97d6761ee2eecd66d0"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2018-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d66954c71594baa1dfa2aa1b51f9fb953f57fa5df35a7c97d6761ee2eecd66d0"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2018-SELECTION-2-05",
+      "paperId": "BMO-2018-SELECTION-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2018-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f07e706dadd8a6b18f5b5a5252b01da7d7d8f5b82a09f5d046b57e05536076b6"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2018-SELECTION-2-06",
+      "paperId": "BMO-2018-SELECTION-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2018-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f07e706dadd8a6b18f5b5a5252b01da7d7d8f5b82a09f5d046b57e05536076b6"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2018-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d66954c71594baa1dfa2aa1b51f9fb953f57fa5df35a7c97d6761ee2eecd66d0"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2018-SELECTION-2-07",
+      "paperId": "BMO-2018-SELECTION-2",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2018-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f07e706dadd8a6b18f5b5a5252b01da7d7d8f5b82a09f5d046b57e05536076b6"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2018-SELECTION-2-08",
+      "paperId": "BMO-2018-SELECTION-2",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2018-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f07e706dadd8a6b18f5b5a5252b01da7d7d8f5b82a09f5d046b57e05536076b6"
+        }
+      ]
+    }
+  ]
+}

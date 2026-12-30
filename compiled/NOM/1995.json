@@ -1,0 +1,1283 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "NOM",
+  "year": 1995,
+  "problems": [
+    {
+      "id": "NOM-1995-REG-7-01",
+      "title": "Неравенство с две двойки реципрочни числа",
+      "topic": "неотрицателен квадрат и преобразуване на произведения",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "а) Да се докаже, че ако x и y са положителни числа, такива че xy = 1, то x + y ≥2.\nб) Да се докаже, че ако a, b, c и d са положителни числа, такива че ab = 1 и cd = 1, то (a + c)(b + c)(a + d)(b + d) −(ad + bc)(ac + bd) ≥12.",
+      "answer": "а) x + y ≥ 2; б) A ≥ 1 + 2.2(c + d) + 2 + 1 ≥ 22.",
+      "solution": "Решение 1.\n\nа) Тъй като \\(x+y=x+\\frac1x=\\frac{x^2+1}x\\), то x + y ≥2 ⇔ \\(\\frac{x^2+1}x\\) ≥2 ⇔(x −1)² ≥0.\n\nб) Означаваме лявата страна на неравенството с A и го преобразуваме, като използваме, че ab = 1 и cd = 1. Получаваме A = (ab+(a+b)c+ c²) (ab + (a + b)d + d²)−(a²dc + abd² + abc² + b²cd) = (1 + (a + b)c + c²) (1 + (a + b)d + d²)−a² −b² −c² −d² = 1+(a+b)d+(a+b)c+(a+b)cd² +(a+b)c²d+ (a + b)² + c²d² −a² −b² = 1 + 2(a + b)c + 2(a + b)d + 2 + 1. Според доказаното в а) a + b ≥2 и c + d ≥2. Тогава A ≥1 + 2.2(c + d) + 2 + 1 ≥22.",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-REG-7-02",
+      "title": "Успоредна на страна през вътрешна точка",
+      "topic": "външен ъгъл и свойство на ъглополовящата",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В △ABC точката D е вътрешна за отсечката AB, а точката K лежи на лъча \\(AC^{\\to}\\) така, че C е между A и K и ∠BCK = ∠DCA.\nа) Да се докаже, че ∠ACB е тъп.\nб) През D е построена права успоредна на BC, която пресича AC в т. M. Ако 2 ∠CAB+3 ∠CBA = 180°, да се докаже, че BM е ъглополовяща на ∠ABC.",
+      "answer": "а) ∠ACB > 90°; б) BM е ъглополовяща на ∠ABC.",
+      "solution": "Решение 2.\n\nа) Тъй като ∠BCK е външен за △ABC, то ∠BCK = ∠BAC + ∠ABC. Означаваме ∠BAC = α и ∠ABC = β. Тогава ∠ACD = ∠BCK = α + β. Получаваме 180°= ∠CAB + ∠ABC + ∠ACB > ∠CAB + ∠ABC + ∠ACD = 2(α + β), т.е. α + β < 90° и значи ∠ACB > 90°.\n\nб) По условие DM∥BC и ∠ADM = ∠ABC = β. Тогава ∠DMC = ∠MAD + ∠MDA = α + β. Следователно △MCD е равнобедрен и ∠MDC = 180°−2 ∠DMC = 180°−2(α + β). От условието следва, че β = 180°−2(α+β), т.е. ∠MDC = β. Следователно DM е ъглополовяща на ∠ADC.\n\nАко P и Q са съответно петите на перпендикулярите от M към AD и DC, то MP = MQ. Отсечките MQ и CT, където T е петата на перпендикуляра от C към MD, са равни като височини към бедрата в равнобедрения △MCD. Ако R е петата на перпендикуляра от M към BC, то CT = MR, понеже BC и MD са успоредни. Получихме, че MP = MR, откъдето следва, че BM е ъглополовяща на ∠ABC.",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-REG-7-03",
+      "title": "Петцифрени числа, кратни на 89",
+      "topic": "цифров запис и делимост",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Разглеждаме всички 5-цифрени числа, на които първите две цифри са еднакви и последните две цифри са също еднакви. Да се намерят най-малкото и най-голямото от тях, които се делят на 89.",
+      "answer": "44055 и 88911.",
+      "solution": "Решение 3. Нека N = \\(\\overline{aabcc}\\) се дели на 89. Тогава N = 11000a+100b+11c = 11(21a+b+c)+89(11a+b). Следователно числото 21a + b + c трябва да се дели на 89.\n\nНай-малката възможност за a е a = 4. Тогава 21a + b + c = 84 + b + c и b + c = 5, откъдето следва, че най-малката възможност за b е b = 0. Най-малкото търсено число е 44055.\n\nНай-голямата възможност за a е a = 9. Тогава 189+b+c трябва да се дели на 89. Но 189 = 100 + 89 = 11 + 2.89, а нито 11 + b + c, нито 100 + b + c може да се дели на 89. Следователно a ≠ 9. Нека a = 8, тогава 168 + b + c трябва да се дели на 89. Понеже 2.89 = 178, то b + c = 10. Най-голямата възможност за b е b = 9, откъдето c = 1. Следователно най-голямото търсено число е 88911.",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-REG-8-01",
+      "title": "Два параметъра в уравнение с модули",
+      "topic": "делимост, абсолютна стойност и прости числа",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Дадено е уравнението |x −3a| + |x −b| = x + 1, където a и b са параметри, които са естествени числа.\nа) Да се намери b, ако \\(\\frac{b^2+b+1}{b+2}\\) е естествено число.\nб) Да се реши уравнението за намерената стойност на b. При какви стойности на a решението x на уравнението е такова число, че x² + 2 е просто число?",
+      "answer": "а) b = 1; б) x₁ = 3a − 2 и x₂ = 3a + 2. Само при a = 1 числото x² + 2 = 3 е просто.",
+      "solution": "Решение 1.\n\nа) От \\(\\frac{b^2+b+1}{b+2}\\) = \\(\\frac{(b+2)(b-1)+3}{b+2}\\) = b −1 + \\(\\frac{3}{b+2}\\) следва, че b + 2 е делител на 3, т.е. b + 2 = 1 или b + 2 = 3. Само b = 1 е решение.\n\nб) При b = 1 получаваме |x −3a| + |x −1| = x + 1. Но a е естествено число и 3a ≥3. Разглеждаме случаите x ∈(−∞, 1), x ∈[1, 3a], x ∈(3a, +∞). Получаваме съответно уравненията: −x+3a−x+1 = x + 1 ⇒x = a, което не е решение, защото a ≥1; 3a −x + x −1 = x + 1 ⇒x = 3a −2 и 3a −x + x −1 = x + 1 ⇒x = 3a + 2.\n\nДаденото уравнение има две решения x₁ = 3a −2 и x₂ = 3a + 2. Числото x₁² + 2 = (3a − 2)² + 2 = 3a(3a −4) + 3.2 при a = 1 е равно на 3, следователно е просто. При a > 1 то е по-голямо от 6 и се дели на 3. Числото x₂² + 2 = 9a² + 12a + 6 > 6 и се дели на 3, т.е. не е просто. Следователно, само при a = 1 числото x² + 2 = 3 е просто.",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-REG-8-02",
+      "title": "Височини и допирни точки на вписаната окръжност",
+      "topic": "вписани ъгли и център на вписана окръжност",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В остроъгълния △ABC отсечките AD и BE са височини. Вписаната окръжност се допира до страните BC, AC и AB съответно в точките M, N и P. Правата MN пресича ъглополовящите на ъглите BAC и ABC съответно в точките F и K. Да се докаже, че:\nа) точките A, B, D, E, F и K лежат на една окръжност;\nб) триъгълниците ABC и FKP имат общ център на вписаните в тях окръжности.",
+      "answer": "а) A, B, D, E, F и K са на окръжността с диаметър AB; б) O е общият център.",
+      "solution": "Решение 2.\n\nа) Отсечката BF се вижда от A и K под равни ъгли, т.е. A, B, F и K лежат на една окръжност. От друга страна, ако O е центърът на вписаната окръжност, то ∠OAN = α/2 = ∠OKN, т.е. около AONK може да се опише окръжност, диаметърът на която е равен на AO. Същата окръжност минава и през P, защото ∠APO = 90°. Така ∠OKP = ∠OAP = α/2 и OK е ъглополовяща на ∠FKP. Окръжността с диаметър AB минава през D и E, а също през F и K, защото ∠ADB = ∠AEB = ∠AKO = ∠AFB = 90°.\n\nб) Точката O е пресечна точка на ъглополовящите в △FKP.",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-REG-8-03",
+      "title": "Три разноцветни отсечки без общ край",
+      "topic": "оцветявания и принцип на Дирихле",
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В равнината са дадени 8 точки, никои три от които не лежат на една права. Всяка от отсечките, определена от дадените точки, е оцветена в бяло, зелено или червено така, че всеки триъгълник, върховете на който са измежду дадените точки, има поне две различно оцветени страни. Да се докаже, че измежду оцветените отсечки има бяла, зелена и червена, всеки две от които нямат общ край.",
+      "answer": "Има бяла, зелена и червена, всеки две от които нямат общ край.",
+      "solution": "Решение 3. Нека дадените точки са A₁, A₂, …, A₈. Ще докажем, че има точка, от която излизат бяла, зелена и червена отсечка. От всяка точка излизат 7 отсечки. Поне три от тях са оцветени еднакво. Нека например A₄A₁, A₄A₂ и A₄A₃ са бели. Тогава нито една от отсечките A₁A₂, A₁A₃ и A₂A₃ не е бяла (иначе ще има триъгълник с три бели страни). Две от страните на △A₁A₂A₃ са оцветени различно и можем да предположим, че A₁A₂ е зелена, а A₁A₃ е червена. Тогава от A₁ излиза бяла, зелена и червена отсечка.\n\nНека A₁A₂ е зелена, A₁A₃ е червена и A₁A₄ е бяла. Без ограничение предполагаме, че A₅A₆ е бяла. Ако A₇A₈ е зелена, то A₁A₃, A₅A₆ и A₇A₈ са търсените отсечки. Ако A₇A₈ е червена, то търсените отсечки са A₁A₂, A₅A₆ и A₇A₈.\n\nОстава A₇A₈ да е бяла. Една от отсечките A₄A₅, A₄A₆ не е бяла (иначе трите страни на △A₄A₅A₆ са бели). Нека например A₄A₅ не е бяла. Ако A₄A₅ е зелена, то търсените отсечки са A₁A₃, A₄A₅ и A₇A₈. Ако A₄A₅ е червена, то получаваме отсечките A₁A₂, A₄A₅ и A₇A₈.",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-REG-9-12-01",
+      "title": "Хорда на парабола и прав ъгъл",
+      "type": "geometry",
+      "topic": "Хорда на парабола и прав ъгъл",
+      "problemTypes": [
+        "C6",
+        "C7",
+        "E3",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека p и q са положителни числа, такива че параболата y = x² − 2px + q няма обща точка с абсцисната ос. Докажете, че върху параболата съществуват точки A и B, за които отсечката AB е успоредна на абсцисната ос и ∠AOB = 90° (O е началото на координатната система), тогава и само тогава, когато \\(p^2<q\\le\\frac14\\). Намерете стойностите на p и q, за които точките A и B се определят еднозначно.",
+      "answer": "\\(p^2<q\\le\\frac14\\). Еднозначност при \\(q=\\frac14\\) и \\(0<p<\\frac12\\).",
+      "solution": "Понеже параболата няма обща точка с абсцисната ос, корените на уравнението x² − 2px + q = 0 не са реални и следователно p² < q. Нека точките A(x₁, y₀) и B(x₂, y₀) (фиг. 1) имат исканите свойства. Тогава x₁ и x₂ са корените на уравнението x² − 2px + q − y₀ = 0 и y₀ > q − p², защото върхът на параболата има координати (p, q − p²). От друга страна OA² = x₁² + y₀², OB² = x₂² + y₀², AB² = (x₁ − x₂)² и от Питагоровата теорема следва, че y₀² + x₁x₂ = 0. Но x₁x₂ = q − y₀ и така y₀² − y₀ + q = 0.\n\nСледователно съществуването на точките A и B е еквивалентно на твърдението, че уравнението f(y) = y² − y + q = 0 има решение y₀ > q − p². (A и B се определят еднозначно, ако това е единственото решение.) Необходимо условие е дискриминантата на уравнението да е неотрицателна, т.е. \\(q\\le\\frac14\\). Последното условие е достатъчно, понеже f(q − p²) = (q − p²) + p² > 0 и \\(\\frac12>\\frac14\\ge q-p^2\\). Съответното решение y₀ е единствено тогава и само тогава, когато \\(q=\\frac14\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "NOM-1995-REG-9-12-01-solution.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "NOM-1995-REG-9-12-01-solution.png",
+          "role": "solution",
+          "alt": "Параболата, хордата AB и радиус-векторите OA и OB.",
+          "width": 480,
+          "height": 312
+        }
+      ]
+    },
+    {
+      "id": "NOM-1995-REG-9-12-02",
+      "title": "Лица на три правилни седмоъгълника",
+      "type": "geometry",
+      "topic": "Лица на три правилни седмоъгълника",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека A₁A₂A₃A₄A₅A₆A₇, B₁B₂B₃B₄B₅B₆B₇, C₁C₂C₃C₄C₅C₆C₇ са правилни седмоъгълници с лица съответно \\(S_A\\), \\(S_B\\) и \\(S_C\\). Нека A₁A₂ = B₁B₃ = C₁C₄. Докажете, че \\(\\frac12<\\frac{S_B+S_C}{S_A}<2-\\sqrt2\\).",
+      "answer": "\\(\\frac12<\\frac{S_B+S_C}{S_A}<2-\\sqrt2\\).",
+      "solution": "Нека A₁A₂ = a, A₁A₃ = b, A₁A₄ = c (фиг. 2). От теоремата на Птолемей за четириъгълника A₁A₃A₄A₅ следва, че ab + ac = bc, т.е. \\(\\frac ab+\\frac ac=1\\). Понеже △A₁A₂A₃ ≅ △B₁B₂B₃, то \\(\\frac{B_1B_2}{B_1B_3}=\\frac ab\\) и оттук \\(B_1B_2=\\frac{a^2}b\\). Аналогично \\(C_1C_2=\\frac{a^2}c\\). Следователно \\(\\frac{S_B+S_C}{S_A}=\\frac{a^2}{b^2}+\\frac{a^2}{c^2}\\).\n\nТогава \\(\\frac{a^2}b+\\frac{a^2}c>\\frac12(\\frac ab+\\frac ac)^2=\\frac12\\) (равенство е невъзможно, понеже \\(\\frac ab\\ne\\frac ac\\)). От друга страна\n\n\\[\\frac{a^2}{b^2}+\\frac{a^2}{c^2}=\\left(\\frac ab+\\frac ac\\right)^2-\\frac{2a^2}{bc}=1-\\frac{2a^2}{bc}.\\quad(1)\\]\n\nОт синусовата теорема получаваме\n\n\\[\\frac{a^2}{bc}=\\frac{\\sin^2\\frac\\pi7}{\\sin^2\\frac\\pi7\\sin\\frac{4\\pi}7}=\\frac1{4\\cos\\frac{2\\pi}7(1+\\cos\\frac{2\\pi}7)}.\\]\n\nПонеже \\(\\cos\\frac{2\\pi}7<\\cos\\frac\\pi4=\\frac{\\sqrt2}2\\), то \\(\\frac{a^2}{bc}>\\frac1{4\\frac{\\sqrt2}2(1+\\frac{\\sqrt2}2)}=\\sqrt2-1\\). Оттук и от (1) получаваме дясното неравенство от задачата.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "NOM-1995-REG-9-12-02-solution.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "NOM-1995-REG-9-12-02-solution.png",
+          "role": "solution",
+          "alt": "Седмоъгълникът с означени диагонали от първия връх.",
+          "width": 669,
+          "height": 645
+        }
+      ]
+    },
+    {
+      "id": "NOM-1995-REG-9-12-03",
+      "title": "Пермутации с точно едно спадане",
+      "type": "counting",
+      "topic": "Пермутации с точно едно спадане",
+      "problemTypes": [
+        "D2",
+        "B1",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека n > 1 е цяло число. Намерете броя на пермутациите \\((a_1,a_2,…,a_n)\\) на числата 1, 2, …, n със следното свойство. Съществува точно един индекс \\(i\\in\\{1,2,…,n-1\\}\\), за който \\(a_i>a_{i+1}\\).",
+      "answer": "\\(2^n-n-1\\).",
+      "solution": "Означаваме с \\(p_n\\) броя на пермутациите с дадените свойства. Очевидно p₁ = 0 и p₂ = 1. Нека n ≥ 2. Броят на пермутациите, за които \\(a_n=n\\), е равен на \\(p_{n-1}\\). Разглеждаме всички пермутации \\((a_1,a_2,…,a_n)\\) с \\(a_i=n\\), където 1 ≤ i ≤ n − 1 е фиксирано. Броят им е \\(\\binom{n-1}{i-1}\\). Следователно\n\n\\[p_n=p_{n-1}+\\sum_{i=1}^{n-1}\\binom{n-1}{i-1}=p_{n-1}+2^{n-1}-1.\\]\n\nОттук\n\n\\[p_n=(2^{n-1}-1)+(2^{n-2}-1)+…+(2-1)=2^n-n-1.\\]",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-REG-9-12-04",
+      "title": "Неравенство с циклична сума",
+      "type": "algebra",
+      "topic": "Неравенство с циклична сума",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека n ≥ 2 и \\(0\\le x_i\\le1\\) за i = 1, 2, …, n. Докажете неравенството\n\n\\[(x_1+x_2+…+x_n)-(x_1x_2+x_2x_3+…+x_{n-1}x_n+x_nx_1)\\le\\left[\\frac n2\\right].\\]\n\nКога има равенство?",
+      "answer": "При четно n равенство има тогава и само тогава, когато (x₁, x₂, …, xₙ) = (0, 1, 0, 1, …, 0, 1). При нечетно n равенство има тогава и само тогава, когато (x₁, x₂, …, xₙ) = (x, 0, 1, 0, 1, …, 0, 1), където x ∈ [0, 1] е произволно.",
+      "solution": "Означаваме със S(x₁, x₂, …, xₙ) лявата страна на неравенството. Тази функция е линейна по отношение на всяка от променливите \\(x_i\\). В частност\n\nS(x₁, x₂, …, xₙ) ≤ max (S(0, x₂, …, xₙ), S(1, x₂, …, xₙ)).\n\nОттук по индукция следва, че е достатъчно да докажем неравенството, когато всички \\(x_i\\) са равни на 0 или 1. От друга страна за произволни \\(x_i\\) имаме\n\n\\[2S(x_1,x_2,…,x_n)=n-(1-x_1)(1-x_2)-(1-x_2)(1-x_3)-…\\]\n\n\\[-(1-x_n)(1-x_1)-x_1x_2-x_2x_3-…-x_nx_1\\quad(∗)\\]\n\nт.е. \\(S(x_1,x_2,…,x_n)\\le\\frac n2\\), когато \\(x_i\\in[0,1]\\). Когато \\(x_i\\) са равни на 0 или 1, лявата страна на последното неравенство е цяло число. Следователно \\(S(x_1,x_2,…,x_n)\\le[\\frac n2]\\). От (∗) следва следното.\n\nПри четно n равенство има тогава и само тогава, когато (x₁, x₂, …, xₙ) = (0, 1, 0, 1, …, 0, 1). При нечетно n равенство има тогава и само тогава, когато (x₁, x₂, …, xₙ) = (x, 0, 1, 0, 1, …, 0, 1), където x ∈ [0, 1] е произволно.",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-REG-9-12-05",
+      "title": "Общ медицентър на два триъгълника",
+      "type": "geometry",
+      "topic": "Общ медицентър на два триъгълника",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Точките A₁, B₁, C₁ лежат съответно върху страните BC, CA, AB на триъгълника ABC и правите AA₁, BB₁, CC₁ имат обща точка M. Докажете, че ако точката M е медицентър на △A₁B₁C₁, то M е медицентър на △ABC.",
+      "answer": "M е медицентър на △ABC.",
+      "solution": "Нека M е медицентърът на △A₁B₁C₁. Нека A₂ е точка върху лъча MA, такава че B₁A₁C₁A₂ е успоредник. Точките B₂ и C₂ се построяват аналогично. Понеже A₁C₁ ∥ A₁B₁ ∥ C₁B₂, то точките A₂, C₁, B₂ лежат на една права и C₁ е средата на A₂B₂. Същото е вярно за точките A₂, B₁, C₂ и C₂, A₁, B₂. Ще покажем, че A₂ = A, B₂ = B и C₂ = C, което ще реши задачата.\n\nДа допуснем, че A₂ ≠ A и нека A е между A₂ и M. Тогава C₂ е между C и M, B е между B₂ и M и следователно A₂ е между A и M, което е противоречие.",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-REG-9-12-06",
+      "title": "Делител на 1995 като частно",
+      "type": "algebra",
+      "topic": "Делител на 1995 като частно",
+      "problemTypes": [
+        "A5",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Намерете всички двойки положителни цели числа (x, y), за които \\(\\frac{x^2+y^2}{x-y}\\) е цяло число, което е делител на 1995.",
+      "answer": "(3c, c), (2c, c), (c, 3c), (c, 2c), където c = 1, 3, 7, 19, 3·7, 3·19, 7·19, 3·7·19.",
+      "solution": "Достатъчно е да намерим всички двойки (x, y), за които x > y и x² + y² = k(x − y), където k дели 1995 = 3·5·7·19. Ще използваме следния добре известен факт. Ако p е просто число от вида 4q + 3 и дели x² + y², то p дели x и y. (За p = 3, 7, 19 това може да се докаже пряко.) Ако k се дели на 3, то x и y също се делят на 3. След съкращаване с 9 получаваме равенство x₁² + x₁² = k₁(x₁ − y₁), където k₁ дели 5·7·19. Като разгледаме 7 и 19 по аналогичен начин, получаваме равенство a² + b² = 5(a − b) (не е възможно да се получи равенство a² + b² = (a − b)), където a > b. Оттук (2a − 5)² + (2b − 5)² = 50, т.е. a = 3, b = 1 или a = 2, b = 1.\n\nГорните разсъждения показват, че търсените двойки са от вида (3c, c), (2c, c), (c, 3c), (c, 2c), където c = 1, 3, 7, 19, 3·7, 3·19, 7·19, 3·7·19.",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-MUN-4-01",
+      "title": "Квадрат с двойна обиколка",
+      "topic": "Квадрат с двойна обиколка",
+      "type": "measurement",
+      "problemTypes": [
+        "C2",
+        "A1"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Обиколката на квадрат е два пъти по-голяма от обиколката на равностранен триъгълник със страна 6 см. Намерете лицето на квадрата.",
+      "answer": "81 кв. см.",
+      "solution": "Равностранният триъгълник има три равни страни и обиколката му е 3 · 6 = 18 см. Квадратът има обиколка 2 · 18 = 36 см. Всяка от четирите му страни е дълга 36 : 4 = 9 см. Лицето му е 9 · 9 = 81 кв. см.",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-MUN-4-03",
+      "title": "Декоративните рибки на четири деца",
+      "topic": "Декоративните рибки на четири деца",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A1",
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Иван, Галя, Нели и Румен купили 23 декоративни рибки:\nа) Ако Иван, Нели и Румен получат по 6 рибки, колко рибки ще получи Галя.\nб) Иван, Галя и Румен получат по равен брой рибки, а Нели с три рибки повече. По колко рибки е получил всеки?",
+      "answer": "а) Галя – 5 рибки. б) Иван, Галя и Румен – по 5, Нели – 8 рибки.",
+      "solution": "а) Иван, Нели и Румен получават общо 3 · 6 = 18 рибки. За Галя остават 23 − 18 = 5 рибки.\n\nб) Отделяме трите рибки, които Нели получава в повече. Останалите 23 − 3 = 20 разпределяме поравно между четиримата. Всеки получава по 20 : 4 = 5 рибки, а заедно с отделените Нели получава 5 + 3 = 8 рибки.",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-MUN-5-01",
+      "title": "Разлика от смесени числа с неизвестно",
+      "topic": "Разлика от смесени числа с неизвестно",
+      "type": "fractions",
+      "problemTypes": [
+        "A1",
+        "A6",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Пресметнете стойността на израза:\n\\(\\left(x-2\\frac23\\right)\\cdot101+1\\frac15-1{,}02\\),\nкъдето с x е означено неизвестното число в равенството:\n\\(3+\\frac23=\\left(6\\frac38-\\frac1{24}\\right)-x\\)",
+      "answer": "0,18.",
+      "solution": "В скобите получаваме \\(6\\frac38-\\frac1{24}=6+\\frac9{24}-\\frac1{24}=6\\frac13\\).\n\nОт равенството намираме \\(x=6\\frac13-3\\frac23=2\\frac23\\). Тогава първият множител \\(x-2\\frac23\\) е нула. Остава \\(1\\frac15-1{,}02=1{,}20-1{,}02=0{,}18\\).",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-MUN-5-02",
+      "title": "Още една череша в кошницата",
+      "topic": "Още една череша в кошницата",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "В кошница има по-малко от 150 и повече от 100 череши. Ако добавим само още една череша, то броят им ще се дели на 2, на 3, на 4 и на 5. Намерете колко череши е имало в кошницата.",
+      "answer": "119 череши.",
+      "solution": "След добавянето броят на черешите трябва да е кратен на най-малкото общо кратно на 2, 3, 4 и 5. То е 4 · 3 · 5 = 60. Единственото кратно на 60 от 102 до 150 е 120. Преди да добавим черешата, е имало 120 − 1 = 119 череши.",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-MUN-5-03",
+      "title": "Двама работници и машина",
+      "topic": "Двама работници и машина",
+      "type": "fractions",
+      "problemTypes": [
+        "A6",
+        "C2"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Един работник свършва сам определена работа за 20 часа. Втори работник свършва сам същата работа за 15 часа. Машина свършва сама същата работа за 10 часа. Първият работник работил 2 часа, а вторият работник работил 3 часа. Останалата част от работата изработила машината. Намерете:\nа) Каква част от работата са извършили двамата работници заедно?\nб) Каква част от работата е свършила машината?\nв) Колко часа е работила машината?",
+      "answer": "а) \\(\\frac3{10}\\). б) \\(\\frac7{10}\\). в) 7 часа.",
+      "solution": "а) За 2 часа първият работник е свършил \\(\\frac2{20}=\\frac1{10}\\) от работата. За 3 часа вторият е свършил \\(\\frac3{15}=\\frac15\\). Двамата са свършили \\(\\frac1{10}+\\frac15=\\frac3{10}\\).\n\nб) За машината остават \\(1-\\frac3{10}=\\frac7{10}\\) от работата.\n\nв) За час машината извършва една десета от работата. За седем десети са ѝ необходими 7 часа.",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-MUN-6-01",
+      "title": "Умножение и деление на степени с променливи показатели",
+      "topic": "Умножение и деление на степени с променливи показатели",
+      "type": "algebra",
+      "problemTypes": [
+        "E5",
+        "E1",
+        "A1"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Дадени са алгебричните изрази\n\\(A=(-4\\cdot0{,}5^{2m-7})\\cdot[12\\cdot(\\frac12)^{10-2m}]\\) и \\(B=[27\\cdot(\\frac13)^{5n-1}]:[\\frac12\\cdot(\\frac13)^{5n-3}]\\),\nкъдето m и n са естествени числа. Стойността на кой израз е по-голяма и с колко.",
+      "answer": "Стойността на B е по-голяма с 12.",
+      "solution": "Понеже \\(0{,}5=\\frac12\\), при умножението в A събираме показателите: \\(2m-7+10-2m=3\\). Така \\(A=-4\\cdot12\\cdot(\\frac12)^3=-48:8=-6\\).\n\nПри делението в B изваждаме показателите: \\((5n-1)-(5n-3)=2\\). Получаваме \\(B=27:\\frac12\\cdot(\\frac13)^2=54:9=6\\).\n\nРазликата е B − A = 6 − (−6) = 12.",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-MUN-6-02",
+      "title": "Линейна функция през точка M и триъгълник с осите",
+      "topic": "Линейна функция през точка M и триъгълник с осите",
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "C7",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Дадена е функция f(x) = −2 + ax, където a е параметър.\nа) Намерете a, ако графиката на f(x) минава през т. M(1; −3);\nб) Намерете координатите на пресечните точки на f(x) с координатните оси;\nв) Намерете лицето на триъгълника образуван от f(x) и координатните оси.",
+      "answer": "а) a = −1. б) (−2; 0) и (0; −2). в) 2 кв. ед.",
+      "solution": "а) Точката M(1; −3) е от графиката, следователно −2 + a · 1 = −3. Получаваме a = −1 и f(x) = −2 − x.\n\nб) За пресечната точка с абсцисната ос решаваме −2 − x = 0 и получаваме (−2; 0). При x = 0 имаме f(0) = −2 и втората точка е (0; −2).\n\nв) Триъгълникът е правоъгълен с катети по 2 единици. Лицето му е 2 · 2 : 2 = 2 кв. ед.",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-MUN-6-03",
+      "title": "Височина и дял на трапец в успоредник",
+      "topic": "Височина и дял на трапец в успоредник",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Отсечката ДН е височина в успоредника АВСД (Н лежи на АВ).\nАВ:ВС:ДН = 6:4:3.\nа) Намерете ДН, ако дължината на страната АВ е с 4 сантиметра по-голяма от дължината на страната ВС;\nб) Ако точка М е от страната АВ и АМ:МВ = 2:1, намерете каква част е лицето на трапеца МВСД от лицето на успоредника АВСД.",
+      "answer": "а) ДН = 6 см. б) \\(\\frac23\\).",
+      "solution": "а) Разликата от 4 см съответства на 6 − 4 = 2 части. Една част е 2 см, така че ДН = 3 · 2 = 6 см.\n\nб) От АМ:МВ = 2:1 следва, че АМ е две трети от АВ. Триъгълникът АМД има същата височина ДН като успоредника. Затова лицето му е \\(\\frac12\\cdot\\frac23=\\frac13\\) от лицето на успоредника. След като го извадим, за трапеца МВСД остават \\(1-\\frac13=\\frac23\\).",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-MUN-7-01",
+      "title": "Три уравнения с дроби, модули и параметър",
+      "topic": "Три уравнения с дроби, модули и параметър",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "solution": "а) Умножаваме по 36. Получаваме −6x + 81 = 30 − x. Значи 5x = 51.\n\nб) Понеже |1 − 2x| = |2x − 1|, получаваме |2x − 1| = 1. Корените са 0 и 1. За a = 0 изразът е 0 − 1/3 − 1/3 = −2/3.\n\nв) Изнасяме общия множител и получаваме (в − 1)(x + 2) = 0. Ако в = 1, всеки x е решение, иначе x = −2.",
+      "answer": "а) x = 51/5. б) −2/3. в) При в = 1 всяко реално число, иначе x = −2.",
+      "statement": "Решете:\n\nа) уравнението: \\(\\frac7{12}(x+3)-\\frac{3x-2}4=\\frac13(2-\\frac{\\frac x2-3}6)\\)\n\nб) Изчислете стойността на израза: \\(|a|-(2a-1)^2:3-\\frac13\\), където a е равно на по-малкия корен на уравнението: \\(2|1-2x|+3=5|2x-1|\\).\n\nв) уравнението: (в−1)(x+3)=в−1, където в е параметър.",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-MUN-7-02",
+      "title": "Товарна кола и ремонт на пътя",
+      "topic": "Товарна кола и ремонт на пътя",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "A6",
+        "C2"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "solution": "а) Нека една четвърт от пътя е x км. В началото за час колата изминава x км, а след ремонта изминава x км за два часа. Намалението е 2/3 · 60 = 40 км/ч. От x − x/2 = 40 получаваме x = 80 и целият път е 320 км.\n\nб) При скорост 80 − 20 = 60 км/ч последните 80 км се изминават за 80 минути. Разликата до двата часа е 40 минути.",
+      "answer": "а) 320 км. б) 40 минути.",
+      "statement": "Товарна кола трябва да измине определено разстояние за 5 часа. Отначало се движела с по-голяма скорост от предвидената и изминала три четвърти от пътя за 3 часа. Поради ремонт на пътя се наложило да намали скоростта с \\(\\frac23\\) км/мин. и въпреки това пристигнала навреме.\n\nа) намерете разстоянието, което колата е изминала.\n\nб) с колко минути по-рано от определеното време ще пристигне колата, ако за изминаване на пътя, който е в ремонт шофьорът намали скоростта с 20 км/час.",
+      "images": []
+    },
+    {
+      "id": "NOM-1995-MUN-7-03",
+      "title": "Съседни ъгли и лъч OM",
+      "topic": "Съседни ъгли и лъч OM",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "A6",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "solution": "а) Съседните ъгли имат сбор 180°. От x + 1,25x = 180° намираме ∠AOB = 80° и ∠COB = 100°.\n\nб) Разликата е 20°, което е 20% от 100°.\n\nв) ∠MOB = 100° : 5 = 20°, а ∠BON = 80° : 2 = 40°. Сборът е ∠NOM = 60°.",
+      "answer": "а) 80°. б) 20%. в) 60°.",
+      "statement": "Ъгъл COB е с 25% по-голям от съседния му ъгъл AOB.\n\nа) Намерете градусната мярка на ъгъл AOB.\n\nб) Намерете с колко процента ъгъл AOB е по-малък от ъгъл COB.\n\nв) Ако лъч OM е вътрешен за ъгъл COB и е такъв, че ъгъл COM се отнася към ъгъл MOB както 4 към 1, а ON е ъглополовяща на ъгъл AOB, намерете градусната мярка на ъгъл NOM.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "NOM-1995-REG-7-01",
+      "paperId": "NOM-1995-REG-7",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6ed9c7ef3ffa1f41d4eb73b523bf6dd0131b90f43be232234917ce4cbb3fcd6f"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a411f3b41219564c14f340d93efdc20f0c023bd7926d46787dbd1a646ff446cb"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-REG-7-02",
+      "paperId": "NOM-1995-REG-7",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6ed9c7ef3ffa1f41d4eb73b523bf6dd0131b90f43be232234917ce4cbb3fcd6f"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a411f3b41219564c14f340d93efdc20f0c023bd7926d46787dbd1a646ff446cb"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-REG-7-03",
+      "paperId": "NOM-1995-REG-7",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6ed9c7ef3ffa1f41d4eb73b523bf6dd0131b90f43be232234917ce4cbb3fcd6f"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a411f3b41219564c14f340d93efdc20f0c023bd7926d46787dbd1a646ff446cb"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-REG-8-01",
+      "paperId": "NOM-1995-REG-8",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b792dcfdc9906529f5df7d5497f08cd7812d88983dc849a9bec77a006eeca7b3"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6e7a1b4e00d40b11b766a19c8d1524e67442e87cb4921a5eaa36ece96d77dd9e"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-REG-8-02",
+      "paperId": "NOM-1995-REG-8",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b792dcfdc9906529f5df7d5497f08cd7812d88983dc849a9bec77a006eeca7b3"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6e7a1b4e00d40b11b766a19c8d1524e67442e87cb4921a5eaa36ece96d77dd9e"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-REG-8-03",
+      "paperId": "NOM-1995-REG-8",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b792dcfdc9906529f5df7d5497f08cd7812d88983dc849a9bec77a006eeca7b3"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6e7a1b4e00d40b11b766a19c8d1524e67442e87cb4921a5eaa36ece96d77dd9e"
+        },
+        {
+          "label": "Решения, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-8-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6e7a1b4e00d40b11b766a19c8d1524e67442e87cb4921a5eaa36ece96d77dd9e"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-REG-9-12-01",
+      "paperId": "NOM-1995-REG-9-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "documentId": "d66a5a024e8515a7550ab8d40314f1596a5f77606fc47c90bb78c4f5c12bd80b"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "9. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-9-klas-reshenia.pdf#page=1",
+          "documentId": "6fa5fc4b9d8c203540b87c11cab38751863c9c76061d0c802f21719e9bfc5a39"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "documentId": "fc2bae7cd5e1252f87a7c79478ca696db45ed65406db5ba2a438f379e562f94c"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "10. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-10-klas-reshenia.pdf#page=1",
+          "documentId": "fecd3ae3b384ea1bd0f09a4714e9fcb648f4f7318cc422fa8cfb05ab3000a0ee"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "documentId": "4bdb2c60033e50f0a942dba1988e6573e7b7fb1088685fb0532ab3c07fca573b"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "11. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-11-klas-reshenia.pdf#page=1",
+          "documentId": "e6c4c23e8aeef4eb177d61dede57b7f7862c0a6697bd3d900ee9cd0d3734738c"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "documentId": "075217cfb461100da94fd5ffad8007e3f5bbe929318d4395d11e5492be7dcd9f"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "12. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-12-klas-reshenia.pdf#page=1",
+          "documentId": "617334ed0d69491c7aa46ef25b3a1cbbbf8e08620fd74432d29ce3a8be807bf4"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-REG-9-12-02",
+      "paperId": "NOM-1995-REG-9-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "documentId": "d66a5a024e8515a7550ab8d40314f1596a5f77606fc47c90bb78c4f5c12bd80b"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "9. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-9-klas-reshenia.pdf#page=1",
+          "documentId": "6fa5fc4b9d8c203540b87c11cab38751863c9c76061d0c802f21719e9bfc5a39"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "9. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-9-klas-reshenia.pdf#page=2",
+          "documentId": "6fa5fc4b9d8c203540b87c11cab38751863c9c76061d0c802f21719e9bfc5a39"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "documentId": "fc2bae7cd5e1252f87a7c79478ca696db45ed65406db5ba2a438f379e562f94c"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "10. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-10-klas-reshenia.pdf#page=1",
+          "documentId": "fecd3ae3b384ea1bd0f09a4714e9fcb648f4f7318cc422fa8cfb05ab3000a0ee"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "10. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-10-klas-reshenia.pdf#page=2",
+          "documentId": "fecd3ae3b384ea1bd0f09a4714e9fcb648f4f7318cc422fa8cfb05ab3000a0ee"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "documentId": "4bdb2c60033e50f0a942dba1988e6573e7b7fb1088685fb0532ab3c07fca573b"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "11. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-11-klas-reshenia.pdf#page=1",
+          "documentId": "e6c4c23e8aeef4eb177d61dede57b7f7862c0a6697bd3d900ee9cd0d3734738c"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "11. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-11-klas-reshenia.pdf#page=2",
+          "documentId": "e6c4c23e8aeef4eb177d61dede57b7f7862c0a6697bd3d900ee9cd0d3734738c"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "documentId": "075217cfb461100da94fd5ffad8007e3f5bbe929318d4395d11e5492be7dcd9f"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "12. клас · Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-12-klas-reshenia.pdf#page=1",
+          "documentId": "617334ed0d69491c7aa46ef25b3a1cbbbf8e08620fd74432d29ce3a8be807bf4"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "12. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-12-klas-reshenia.pdf#page=2",
+          "documentId": "617334ed0d69491c7aa46ef25b3a1cbbbf8e08620fd74432d29ce3a8be807bf4"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-REG-9-12-03",
+      "paperId": "NOM-1995-REG-9-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "documentId": "d66a5a024e8515a7550ab8d40314f1596a5f77606fc47c90bb78c4f5c12bd80b"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "9. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-9-klas-reshenia.pdf#page=2",
+          "documentId": "6fa5fc4b9d8c203540b87c11cab38751863c9c76061d0c802f21719e9bfc5a39"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "documentId": "fc2bae7cd5e1252f87a7c79478ca696db45ed65406db5ba2a438f379e562f94c"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "10. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-10-klas-reshenia.pdf#page=2",
+          "documentId": "fecd3ae3b384ea1bd0f09a4714e9fcb648f4f7318cc422fa8cfb05ab3000a0ee"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "documentId": "4bdb2c60033e50f0a942dba1988e6573e7b7fb1088685fb0532ab3c07fca573b"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "11. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-11-klas-reshenia.pdf#page=2",
+          "documentId": "e6c4c23e8aeef4eb177d61dede57b7f7862c0a6697bd3d900ee9cd0d3734738c"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "documentId": "075217cfb461100da94fd5ffad8007e3f5bbe929318d4395d11e5492be7dcd9f"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "12. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-12-klas-reshenia.pdf#page=2",
+          "documentId": "617334ed0d69491c7aa46ef25b3a1cbbbf8e08620fd74432d29ce3a8be807bf4"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-REG-9-12-04",
+      "paperId": "NOM-1995-REG-9-12",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "documentId": "d66a5a024e8515a7550ab8d40314f1596a5f77606fc47c90bb78c4f5c12bd80b"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "9. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-9-klas-reshenia.pdf#page=2",
+          "documentId": "6fa5fc4b9d8c203540b87c11cab38751863c9c76061d0c802f21719e9bfc5a39"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "documentId": "fc2bae7cd5e1252f87a7c79478ca696db45ed65406db5ba2a438f379e562f94c"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "10. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-10-klas-reshenia.pdf#page=2",
+          "documentId": "fecd3ae3b384ea1bd0f09a4714e9fcb648f4f7318cc422fa8cfb05ab3000a0ee"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "documentId": "4bdb2c60033e50f0a942dba1988e6573e7b7fb1088685fb0532ab3c07fca573b"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "11. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-11-klas-reshenia.pdf#page=2",
+          "documentId": "e6c4c23e8aeef4eb177d61dede57b7f7862c0a6697bd3d900ee9cd0d3734738c"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "documentId": "075217cfb461100da94fd5ffad8007e3f5bbe929318d4395d11e5492be7dcd9f"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "12. клас · Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-12-klas-reshenia.pdf#page=2",
+          "documentId": "617334ed0d69491c7aa46ef25b3a1cbbbf8e08620fd74432d29ce3a8be807bf4"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-REG-9-12-05",
+      "paperId": "NOM-1995-REG-9-12",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "documentId": "d66a5a024e8515a7550ab8d40314f1596a5f77606fc47c90bb78c4f5c12bd80b"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "9. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-9-klas-reshenia.pdf#page=3",
+          "documentId": "6fa5fc4b9d8c203540b87c11cab38751863c9c76061d0c802f21719e9bfc5a39"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "documentId": "fc2bae7cd5e1252f87a7c79478ca696db45ed65406db5ba2a438f379e562f94c"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "10. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-10-klas-reshenia.pdf#page=3",
+          "documentId": "fecd3ae3b384ea1bd0f09a4714e9fcb648f4f7318cc422fa8cfb05ab3000a0ee"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "documentId": "4bdb2c60033e50f0a942dba1988e6573e7b7fb1088685fb0532ab3c07fca573b"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "11. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-11-klas-reshenia.pdf#page=3",
+          "documentId": "e6c4c23e8aeef4eb177d61dede57b7f7862c0a6697bd3d900ee9cd0d3734738c"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "documentId": "075217cfb461100da94fd5ffad8007e3f5bbe929318d4395d11e5492be7dcd9f"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "12. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-12-klas-reshenia.pdf#page=3",
+          "documentId": "617334ed0d69491c7aa46ef25b3a1cbbbf8e08620fd74432d29ce3a8be807bf4"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-REG-9-12-06",
+      "paperId": "NOM-1995-REG-9-12",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "9. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-9-klas-zadachi.pdf#page=1",
+          "documentId": "d66a5a024e8515a7550ab8d40314f1596a5f77606fc47c90bb78c4f5c12bd80b"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "9. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-9-klas-reshenia.pdf#page=3",
+          "documentId": "6fa5fc4b9d8c203540b87c11cab38751863c9c76061d0c802f21719e9bfc5a39"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "10. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-10-klas-zadachi.pdf#page=1",
+          "documentId": "fc2bae7cd5e1252f87a7c79478ca696db45ed65406db5ba2a438f379e562f94c"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "10. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-10-klas-reshenia.pdf#page=3",
+          "documentId": "fecd3ae3b384ea1bd0f09a4714e9fcb648f4f7318cc422fa8cfb05ab3000a0ee"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "11. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-11-klas-zadachi.pdf#page=1",
+          "documentId": "4bdb2c60033e50f0a942dba1988e6573e7b7fb1088685fb0532ab3c07fca573b"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "11. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-11-klas-reshenia.pdf#page=3",
+          "documentId": "e6c4c23e8aeef4eb177d61dede57b7f7862c0a6697bd3d900ee9cd0d3734738c"
+        },
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "12. клас · Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-12-klas-zadachi.pdf#page=1",
+          "documentId": "075217cfb461100da94fd5ffad8007e3f5bbe929318d4395d11e5492be7dcd9f"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "12. клас · Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-oblasten-krag-12-klas-reshenia.pdf#page=3",
+          "documentId": "617334ed0d69491c7aa46ef25b3a1cbbbf8e08620fd74432d29ce3a8be807bf4"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-MUN-4-01",
+      "paperId": "NOM-1995-MUN-4",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-obshtinski-krag-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "cc781c2a4042c611f7fb18dc50505a48fea20b26dd5349147df83f8938eb73d5"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-MUN-4-03",
+      "paperId": "NOM-1995-MUN-4",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-obshtinski-krag-4-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "cc781c2a4042c611f7fb18dc50505a48fea20b26dd5349147df83f8938eb73d5"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-MUN-5-01",
+      "paperId": "NOM-1995-MUN-5",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-obshtinski-krag-5-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f966429e499c2c0235487456e25cab00fb8eed38f0f9a617fbc851d38f35336e"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-MUN-5-02",
+      "paperId": "NOM-1995-MUN-5",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-obshtinski-krag-5-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f966429e499c2c0235487456e25cab00fb8eed38f0f9a617fbc851d38f35336e"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-MUN-5-03",
+      "paperId": "NOM-1995-MUN-5",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-obshtinski-krag-5-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f966429e499c2c0235487456e25cab00fb8eed38f0f9a617fbc851d38f35336e"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-MUN-6-01",
+      "paperId": "NOM-1995-MUN-6",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-obshtinski-krag-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "22cf898d784660447df6044fc2df24cc2cdae686e73e66a6870033af4494599f"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-MUN-6-02",
+      "paperId": "NOM-1995-MUN-6",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-obshtinski-krag-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "22cf898d784660447df6044fc2df24cc2cdae686e73e66a6870033af4494599f"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-MUN-6-03",
+      "paperId": "NOM-1995-MUN-6",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-obshtinski-krag-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "22cf898d784660447df6044fc2df24cc2cdae686e73e66a6870033af4494599f"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-MUN-7-01",
+      "paperId": "NOM-1995-MUN-7",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-obshtinski-krag-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9944343e88f65e8864c7e320078a05694f547fee2588e2f142bb2485f149c6ef"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-MUN-7-02",
+      "paperId": "NOM-1995-MUN-7",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-obshtinski-krag-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9944343e88f65e8864c7e320078a05694f547fee2588e2f142bb2485f149c6ef"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1995-MUN-7-03",
+      "paperId": "NOM-1995-MUN-7",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1995-obshtinski-krag-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9944343e88f65e8864c7e320078a05694f547fee2588e2f142bb2485f149c6ef"
+        }
+      ]
+    }
+  ]
+}

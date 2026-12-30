@@ -1,0 +1,705 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "MO",
+  "year": 2003,
+  "problems": [
+    {
+      "id": "MO-2003-MAIN-1-2-01",
+      "title": "Триъгълници в правоъгълник",
+      "topic": "Триъгълници в правоъгълник",
+      "type": "counting",
+      "problemTypes": [
+        "C1"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Колко триъгълника виждаш на чертежа?",
+      "answer": "10 триъгълника.",
+      "solution": "Разглеждаме всяка страна на правоъгълника и търсим върховете, от които с две прави линии се стига до различни точки по нея. Когато един триъгълник има две страни по рамката, броим го само при първата. Започваме отгоре и продължаваме по часовника. Получаваме 3 отгоре, още 2 отдясно, 3 отдолу и 1 отляво. Остава малкият триъгълник между пресечната точка и отсечката, която стига от горния десен ъгъл до долната страна. Общо 3 + 2 + 3 + 1 + 1 = 10.",
+      "images": [
+        {
+          "assetId": "MO-2003-MAIN-1-2-01-question1.png",
+          "alt": "Триъгълници в правоъгълник – изображение 1",
+          "role": "question",
+          "width": 492,
+          "height": 316
+        }
+      ]
+    },
+    {
+      "id": "MO-2003-MAIN-1-2-02",
+      "title": "Бонбони поравно",
+      "topic": "Бонбони поравно",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Маша има 4 бонбона повече от Саша. Колко бонбона да даде на Саша, за да имат поравно?",
+      "answer": "2 бонбона.",
+      "solution": "Когато Маша даде 1 бонбон, тя има с 1 по-малко, а Саша с 1 повече. Разликата от 4 става 2. При още един бонбон тя става 0.",
+      "images": []
+    },
+    {
+      "id": "MO-2003-MAIN-1-2-03",
+      "title": "Братът на сестрите",
+      "topic": "Братът на сестрите",
+      "type": "logic",
+      "problemTypes": [
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "В едно семейство всяка от трите сестри има по един брат. Колко момчета, колко момичета и общо колко деца има в семейството?",
+      "answer": "1 момче, 3 момичета, общо 4 деца.",
+      "solution": "Едно и също момче е брат на всяка от трите сестри. Броим го веднъж и получаваме 3 + 1 = 4.",
+      "images": []
+    },
+    {
+      "id": "MO-2003-MAIN-1-2-04",
+      "title": "Четни в квадратите",
+      "topic": "Четни в квадратите",
+      "type": "logic",
+      "problemTypes": [
+        "B2",
+        "B4"
+      ],
+      "isWordProblem": false,
+      "responseType": "marking",
+      "statement": "Разположи числата от 1 до 9 по веднъж на чертежа. В триъгълниците трябва да има нечетни числа, а в квадратите четни. Всички неравенства трябва да са верни.",
+      "answer": "По редове отгоре надолу 7, 8, 1 / 3, 5, 6 / 2, 4, 9.",
+      "solution": "Най-голямото число 9 може да бъде само в долния десен триъгълник, другият връх на сравненията е квадрат с 8. По веригата от долния ляв квадрат нагоре и после надясно можем да сложим 2, 3, 5, 6. Вляво над 3 слагаме 7, под 5 пишем 4, над 6 пишем 1. По колони получаваме 7 > 3 > 2, 8 > 5 > 4 и 1 < 6 < 9.",
+      "images": [
+        {
+          "assetId": "MO-2003-MAIN-1-2-04-question1.png",
+          "alt": "Четни в квадратите – изображение 1",
+          "role": "question",
+          "width": 676,
+          "height": 688
+        },
+        {
+          "assetId": "MO-2003-MAIN-1-2-04-answer.png",
+          "alt": "По редове отгоре надолу 7, 8, 1 / 3, 5, 6 / 2, 4, 9. Броят точки показва числото.",
+          "role": "answer",
+          "width": 696,
+          "height": 736
+        }
+      ]
+    },
+    {
+      "id": "MO-2003-MAIN-1-2-05",
+      "title": "Монетите на Карлсон",
+      "topic": "Монетите на Карлсон",
+      "type": "logic",
+      "problemTypes": [
+        "B3",
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Карлсон е сложил в трите си джоба по една монета – медна, сребърна и бронзова. В най-големия няма медна монета, а сребърната не е в средния. В най-малкия няма нито медна, нито сребърна монета. Коя монета е във всеки джоб?",
+      "answer": "В големия е сребърната, в средния медната, в малкия бронзовата.",
+      "solution": "В малкия остава само бронзовата. Сребърната не е в средния, значи е в големия. Медната остава за средния.",
+      "images": []
+    },
+    {
+      "id": "MO-2003-MAIN-1-2-06",
+      "title": "Сини и червени букви на седем кубчета",
+      "topic": "Сини и червени букви на седем кубчета",
+      "type": "counting",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Ваня има 7 кубчета с букви в синьо или червено. На 5 кубчета има сини букви, на 4 червени. На колко са написани букви и в двата цвята?",
+      "answer": "На 2 кубчета.",
+      "solution": "От 7 кубчета 5 имат сини букви, остават 2 само с червени. На още 4 − 2 = 2 кубчета червените букви са заедно със сини.",
+      "images": []
+    },
+    {
+      "id": "MO-2003-MAIN-2-3-01",
+      "title": "Четири деветки за сто",
+      "topic": "Четири деветки за сто",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Постави знаци за действия и при нужда скоби между деветките, за да стане вярно равенството 9 9 9 9 = 100.",
+      "answer": "99 + 9 : 9 = 100.",
+      "solution": "Оставяме първите две деветки заедно като числото 99. Делението 9 : 9 дава липсващата единица и 99 + 1 = 100.",
+      "images": []
+    },
+    {
+      "id": "MO-2003-MAIN-2-3-02",
+      "title": "Сини и червени букви на седемнадесет кубчета",
+      "topic": "Сини и червени букви на седемнадесет кубчета",
+      "type": "counting",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "На 17 кубчета на Ваня има букви в синьо или червено. На 12 кубчета има сини букви, на 9 червени. На колко има букви и в двата цвята?",
+      "answer": "На 4 кубчета.",
+      "solution": "Общо 17 − 12 = 5 кубчета нямат сини букви, значи са само с червени. На останалите 9 − 5 = 4 кубчета с червени букви има и сини.",
+      "images": []
+    },
+    {
+      "id": "MO-2003-MAIN-2-3-03",
+      "title": "Забравеният подарък",
+      "topic": "Забравеният подарък",
+      "type": "time",
+      "problemTypes": [
+        "C2",
+        "A6"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Чебурашка тръгнал за рождения ден на крокодила Гена. На половината път се сетил, че е забравил подаръка, и се върнал вкъщи. Затова закъснял с 20 минути. За колко минути щял да стигне при Гена, ако не бил забравил подаръка?",
+      "answer": "За 20 минути.",
+      "solution": "Излишното ходене е половин път до Гена и същото разстояние обратно. Заедно това е точно един цял път. При еднакво темпо той отнема колкото закъснението, тоест 20 минути.",
+      "images": []
+    },
+    {
+      "id": "MO-2003-MAIN-2-3-04",
+      "title": "Пейката в Простоквашино",
+      "topic": "Пейката в Простоквашино",
+      "type": "logic",
+      "problemTypes": [
+        "B3",
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "На пейка в Простоквашино седят чичо Фьодор, котаракът Матроскин, кучето Шарик и пощальонът Печкин. Шарик е най-вляво. Ако се премести между Матроскин и Фьодор, най-вляво ще остане Фьодор. Как седят сега?",
+      "answer": "Отляво надясно Шарик, Фьодор, Матроскин и Печкин.",
+      "solution": "След като Шарик стане, най-вляво остава Фьодор, значи сега той е втори. За да седне Шарик между Фьодор и Матроскин, те трябва да са един до друг. Матроскин е трети, а Печкин четвърти.",
+      "images": []
+    },
+    {
+      "id": "MO-2003-MAIN-2-3-06",
+      "title": "Триъгълници в правоъгълник",
+      "topic": "Триъгълници в правоъгълник",
+      "type": "counting",
+      "problemTypes": [
+        "C1"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Колко триъгълника виждаш на чертежа?",
+      "answer": "25 триъгълника.",
+      "solution": "Разглеждаме всяка страна на правоъгълника и търсим върховете, от които с две прави линии се стига до различни точки по нея. Когато един триъгълник има две страни по рамката, броим го само при първата. Започвайки отгоре по часовника, получаваме 9, 2, 6 и 2. За останалите разглеждаме петте вътрешни отсечки. Всяка тройка от тях, които две по две се срещат в три различни точки, образува триъгълник. Двете отсечки от долния ляв ъгъл към горната точка и от горния десен ъгъл към долната точка, които нямат обща точка, не могат да участват заедно. От 10 тройки отпадат 3 с тази двойка и 1 с общ връх на долната страна. Така общо са 9 + 2 + 6 + 2 + 6 = 25.",
+      "images": [
+        {
+          "assetId": "MO-2003-MAIN-2-3-06-question1.png",
+          "alt": "Триъгълници в правоъгълник – изображение 1",
+          "role": "question",
+          "width": 488,
+          "height": 316
+        }
+      ]
+    },
+    {
+      "id": "MO-2003-MAIN-2-3-07",
+      "title": "Палачинките намаляват от дванадесет",
+      "topic": "Палачинките намаляват от дванадесет",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A6",
+        "A1"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Когато внукът се върнал от училище, в чинията имало 12 палачинки и той веднага започнал да яде. Докато той изяжда 3 палачинки, баба му успява да изпече 2. Колко е изял внукът, ако си е тръгнал, когато в чинията останали само 7?",
+      "answer": "15 палачинки.",
+      "solution": "След всеки 3 изядени палачинки в чинията намалява само 1, защото баба му добавя 2. Броят е намалял с 12 − 7 = 5. Внукът е изял 5 × 3 = 15 палачинки.",
+      "images": []
+    },
+    {
+      "id": "MO-2003-MAIN-3-4-01",
+      "title": "Нулите на произведението до единадесет",
+      "topic": "Нулите на произведението до единадесет",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Умножили всички цели числа от 1 до 11 включително. На колко нули завършва произведението? Обясни отговора си. Запиши отговора и обясни как го получи.",
+      "answer": "На 2 нули.",
+      "solution": "Всяка нула накрая изисква множител 10, тоест двойка и петица. В числата има само две петици като множители, в 5 и 10. Четните числа дават повече от две двойки, затова получаваме точно два множителя 10.",
+      "images": []
+    },
+    {
+      "id": "MO-2003-MAIN-3-4-05",
+      "title": "Триъгълници в правоъгълник",
+      "topic": "Триъгълници в правоъгълник",
+      "type": "counting",
+      "problemTypes": [
+        "C1"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Колко триъгълника виждаш на чертежа? Запиши отговора и обясни как го получи.",
+      "answer": "38 триъгълника.",
+      "solution": "Разглеждаме всяка страна на правоъгълника и търсим върховете, от които с две прави линии се стига до различни точки по нея. Когато един триъгълник има две страни по рамката, броим го само при първата. Започвайки отгоре по часовника, получаваме 12, 4, 10 и 2. За останалите избираме тройки измежду шестте вътрешни отсечки. От 20 тройки отпадат 4 с двете наклонени наляво отсечки, които не се срещат, и 4 с двете дълги спускащи се надясно отсечки, които също не се срещат. Още 2 тройки се събират в един връх на рамката. Общо има 12 + 4 + 10 + 2 + 10 = 38.",
+      "images": [
+        {
+          "assetId": "MO-2003-MAIN-3-4-05-question1.png",
+          "alt": "Триъгълници в правоъгълник – изображение 1",
+          "role": "question",
+          "width": 488,
+          "height": 320
+        }
+      ]
+    },
+    {
+      "id": "MO-2003-MAIN-3-4-06",
+      "title": "Две котки и една консерва",
+      "topic": "Две котки и една консерва",
+      "type": "time",
+      "problemTypes": [
+        "A6",
+        "C2"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Котката Мурка изяжда една консерва „Уискас“ за 6 минути, а котаракът Васка яде два пъти по-бързо. За колко минути ще изядат една такава консерва заедно? Запиши отговора и обясни как го получи.",
+      "answer": "За 2 минути.",
+      "solution": "Разделяме консервата на 6 равни порции. За минута Мурка изяжда 1, а Васка 2 порции. Двамата изяждат 3 порции за минута, значи 6 порции за 2 минути.",
+      "images": []
+    },
+    {
+      "id": "MO-2003-MAIN-3-4-07",
+      "title": "Палачинките намаляват от двадесет",
+      "topic": "Палачинките намаляват от двадесет",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A6",
+        "A1"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Баба пече палачинки. Внукът ѝ се върнал от училище и веднага започнал да яде. Докато той изяжда 3 палачинки, баба му изпича 2. При завръщането му в чинията имало 20 палачинки. Колко изял, ако си тръгнал, когато останали само 7? Запиши отговора и обясни как го получи.",
+      "answer": "39 палачинки.",
+      "solution": "След всеки 3 изядени палачинки намалението е с 1, защото се добавят 2 прясно изпечени. От 20 до 7 намалението е с 13, значи внукът е изял 13 × 3 = 39 палачинки.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "MO-2018-MAIN-4-01",
+      "paperId": "MO-2003-MAIN-2-3",
+      "position": "5",
+      "number": "5",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вдясно",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Един сладкиш струва колкото 2 пирожки, а 3 пирожки струват колкото 2 шоколада. Кое е по-скъпо, 2 сладкиша или 3 шоколада?",
+        "answer": "По-скъпи са 3 шоколада.",
+        "solution": "Сравняваме двойни количества. Четири сладкиша струват колкото 8 пирожки, а шест шоколада колкото 9 пирожки. И при наполовина по-малки покупки шоколадите са по-скъпи.",
+        "images": []
+      }
+    },
+    {
+      "problemId": "MO-2003-MAIN-1-2-01",
+      "paperId": "MO-2003-MAIN-1-2",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вляво",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-1-2-02",
+      "paperId": "MO-2003-MAIN-1-2",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вляво",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-1-2-03",
+      "paperId": "MO-2003-MAIN-1-2",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вляво",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-1-2-04",
+      "paperId": "MO-2003-MAIN-1-2",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вляво",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-1-2-05",
+      "paperId": "MO-2003-MAIN-1-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вляво",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-1-2-06",
+      "paperId": "MO-2003-MAIN-1-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вляво",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-2-3-01",
+      "paperId": "MO-2003-MAIN-2-3",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вдясно",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-2-3-02",
+      "paperId": "MO-2003-MAIN-2-3",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вдясно",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-2-3-02",
+      "paperId": "MO-2003-MAIN-3-4",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вляво",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "На 17 кубчета на Ваня има букви в синьо или червено. На 12 кубчета има сини букви, на 9 червени. На колко има букви и в двата цвята? Запиши отговора и обясни как го получи.",
+        "answer": "На 4 кубчета.",
+        "solution": "Общо 17 − 12 = 5 кубчета нямат сини букви, значи са само с червени. На останалите 9 − 5 = 4 кубчета с червени букви има и сини.",
+        "images": []
+      }
+    },
+    {
+      "problemId": "MO-2003-MAIN-2-3-03",
+      "paperId": "MO-2003-MAIN-2-3",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вдясно",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-2-3-03",
+      "paperId": "MO-2003-MAIN-3-4",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вляво",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Чебурашка тръгнал за рождения ден на крокодила Гена. На половината път се сетил, че е забравил подаръка, и се върнал вкъщи. Затова закъснял с 20 минути. За колко минути щял да стигне при Гена, ако не бил забравил подаръка? Запиши отговора и обясни как го получи.",
+        "answer": "За 20 минути.",
+        "solution": "Излишното ходене е половин път до Гена и същото разстояние обратно. Заедно това е точно един цял път. При еднакво темпо той отнема колкото закъснението, тоест 20 минути.",
+        "images": []
+      }
+    },
+    {
+      "problemId": "MO-2003-MAIN-2-3-04",
+      "paperId": "MO-2003-MAIN-2-3",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вдясно",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-2-3-04",
+      "paperId": "MO-2003-MAIN-3-4",
+      "position": "4",
+      "number": "4",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вляво",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "На пейка в Простоквашино седят чичо Фьодор, котаракът Матроскин, кучето Шарик и пощальонът Печкин. Шарик е най-вляво. Ако се премести между Матроскин и Фьодор, най-вляво ще остане Фьодор. Как седят сега? Запиши отговора и обясни как го получи.",
+        "answer": "Отляво надясно Шарик, Фьодор, Матроскин и Печкин.",
+        "solution": "След като Шарик стане, най-вляво остава Фьодор, значи сега той е втори. За да седне Шарик между Фьодор и Матроскин, те трябва да са един до друг. Матроскин е трети, а Печкин четвърти.",
+        "images": []
+      }
+    },
+    {
+      "problemId": "MO-2003-MAIN-2-3-06",
+      "paperId": "MO-2003-MAIN-2-3",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вдясно",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-2-3-07",
+      "paperId": "MO-2003-MAIN-2-3",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вдясно",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-3-4-01",
+      "paperId": "MO-2003-MAIN-3-4",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вляво",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-3-4-05",
+      "paperId": "MO-2003-MAIN-3-4",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вляво",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-3-4-06",
+      "paperId": "MO-2003-MAIN-3-4",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вляво",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-3-4-07",
+      "paperId": "MO-2003-MAIN-3-4",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2003_2.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вляво",
+          "documentId": "e439da3efb5a3d147932b08b24166788362c5b11b12cfad4461e943cb2e11d5f"
+        }
+      ]
+    }
+  ]
+}

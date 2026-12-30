@@ -1,0 +1,620 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2014,
+  "problems": [
+    {
+      "id": "BMO-2014-FINAL-01",
+      "title": "Три квадрата и условие за равенство",
+      "type": "algebra",
+      "topic": "Три квадрата и условие за равенство",
+      "problemTypes": [
+        "E2",
+        "E1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека x, y и z са положителни реални числа, такива че xy + yz + zx = 3xyz. Да се докаже неравенството x²y + y²z + z²x ≥ 2(x + y + z) −3 и да се определи кога се достига равенство.",
+      "answer": "Равенство се достига точно при x = y = z = 1.",
+      "solution": "Делим условието на xyz и получаваме 1/x + 1/y + 1/z = 3. Изваждаме дясната страна от лявата и заместваме 3 с тази сума. Получаваме \\(y(x-1/y)^2+z(y-1/z)^2+x(z-1/x)^2\\ge0\\). Трите квадрата се анулират точно при xy = yz = zx = 1, тоест при x = y = z = 1.",
+      "images": []
+    },
+    {
+      "id": "BMO-2014-FINAL-02",
+      "title": "Специални числа от кубове",
+      "type": "arithmetic",
+      "topic": "Специални числа от кубове",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Естественото число n ще наричаме специално, ако съществуват естествени числа a, b, c и d, такива че n = \\(\\frac{a^3+2b^3}{c^3+2d^3}\\). Да се докаже, че (а) съществуват безбройно много специални числа; (б) числото 2014 не е специално.",
+      "answer": "а) Всеки точен куб е специален. б) 2014 не е специално число.",
+      "solution": "За произволни естествени a, b и k имаме \\(k^3=((ka)^3+2(kb)^3)/(a^3+2b^3)\\). Така получаваме безброй много примери.\n\nНека \\(x^3+2y^3=2014(u^3+2v^3)\\) с минимална лява страна. Понеже 2014 = 2 · 19 · 53, имаме \\(x^3\\equiv-2y^3\\pmod{19}\\). Ако 19 не дели нито x, нито y, повдигането на шеста степен и малката теорема на Ферма дават \\(1\\equiv2^6\\pmod{19}\\), невъзможно. Ако дели едното, дели и другото.\n\nСлед замяна \\(x=19x_1,\\ y=19y_1\\) и съкращаване с 19 виждаме, че 19 дели и \\(u^3+2v^3\\). По същия начин 19 дели u и v. Делим и четирите числа на 19 и получаваме по-малка лява страна, противоречие.",
+      "images": []
+    },
+    {
+      "id": "BMO-2014-FINAL-03",
+      "title": "Радикални оси при вписан трапец",
+      "type": "geometry",
+      "topic": "Радикални оси при вписан трапец",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Трапецът ABCD е вписан в окръжност Γ с диаметър AB. Нека E е пресечната точка на диагоналите AC и BD. Окръжността с център B и радиус BE пресича Γ в точки K и L, като K и C са от една и съща страна на AB. Правата през E, перпендикулярна на BD, пресича CD в точка M. Да се докаже, че правата KM е перпендикулярна на DL.",
+      "answer": "KM ⟂ DL.",
+      "solution": "Вписаният трапец е равнобедрен. Нека EM пресича AB в Q. Понеже ∠ADB = ∠QEB = 90°, MQ ∥ AD и QBCM също е равнобедрен трапец.\n\nПравите QM, BC и KL са радикалните оси за Γ, окръжността с център B и радиус BE и окръжността с диаметър BE. Те се пресичат в радикалния център R, който по симетрия е на симетралата на QB. Понеже KL ⟂ QB, KL е симетрала и на MC. Така ∠MKL = ∠CKL = ∠CDL = 90° − ∠DLK, откъдето KM ⟂ DL.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2014-FINAL-03-solution-1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2014-FINAL-03-solution-1.png",
+          "role": "solution",
+          "alt": "Вписаният трапец, точките K и L и радикалният център R.",
+          "width": 582,
+          "height": 655
+        }
+      ]
+    },
+    {
+      "id": "BMO-2014-FINAL-04",
+      "title": "Шестоъгълници в триъгълна решетка",
+      "type": "geometry",
+      "topic": "Шестоъгълници в триъгълна решетка",
+      "problemTypes": [
+        "C1",
+        "C6",
+        "D2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Числото n е естествено. Правилен шестоъгълник със страна n е разделен на равностранни триъгълници със страна 1 чрез прави, успоредни на страните му. Да се намери броят на всички правилни шестоъгълници, чиито върхове са сред върховете на равностранните триъгълници.",
+      "answer": "\\(\\frac{n^2(n+1)^2}{4}\\).",
+      "solution": "Наричаме решетъчен шестоъгълник този със страни, успоредни на страните на дадения. Всеки търсен шестоъгълник има единствена решетъчна обвивка, както на фигурата. При страна m на обвивката има точно m възможности, според положението на връх по нейна страна, като двата края дават една и съща фигура.\n\nЦентровете на обвивките със страна m са решетъчните точки в концентричния шестоъгълник със страна n − m. Те са \\(1+6(1+2+\\cdots+(n-m))=1+3(n-m)(n-m+1)\\).\n\nСумираме \\(m[1+3(n-m)(n-m+1)]\\) за m от 1 до n. Получаваме \\((3n^2+3n+1)\\sum m-3(2n+1)\\sum m^2+3\\sum m^3\\). Заместваме трите суми съответно с \\(n(n+1)/2\\), \\(n(n+1)(2n+1)/6\\) и \\(n^2(n+1)^2/4\\). След опростяване остава \\(n^2(n+1)^2/4\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2014-FINAL-04-solution-1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2014-FINAL-04-solution-1.png",
+          "role": "solution",
+          "alt": "Решетъчният шестоъгълник обвива наклонения шестоъгълник.",
+          "width": 586,
+          "height": 514
+        }
+      ]
+    },
+    {
+      "id": "BMO-2014-SELECTION-01",
+      "title": "Разместване при подреждане",
+      "type": "algebra",
+      "topic": "Разместване при подреждане",
+      "problemTypes": [
+        "E1",
+        "B1",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека d, \\(a_{1}\\), \\(a_{2}\\), …, \\(a_{2014}\\) са реални числа, такива че |\\(a_{1}\\) −1| = |\\(a_{2}\\) −2| = |\\(a_{3}\\) −3| = ⋯ = |\\(a_{2014}\\) −2014| = d и \\(b_{1}\\) ≤\\(b_{2}\\) ≤⋯ ≤\\(b_{2014}\\) са числата \\(a_{1}\\), \\(a_{2}\\), …, \\(a_{2014}\\), подредени по големина. Да се докаже, че |\\(a_{k}\\) −\\(b_{k}\\)| ≤ 2d за всяко k = 1, 2, …, 2014.",
+      "responseType": "written",
+      "answer": "За всяко k разликата по абсолютна стойност е най-много 2d.",
+      "solution": "Ако \\(b_k<k-d\\), числата от \\(a_k\\) до \\(a_{2014}\\) са по-големи от \\(b_k\\), но могат да са най-много 2014 − k. Ако \\(b_k>k+d\\), първите k числа са по-малки от него, отново невъзможно. Следователно \\(|b_k-k|\\le d\\) и \\(|a_k-b_k|\\le|a_k-k|+|k-b_k|\\le2d\\).",
+      "images": []
+    },
+    {
+      "id": "BMO-2014-SELECTION-02",
+      "title": "Делители от двете страни на n",
+      "type": "arithmetic",
+      "topic": "Делители от двете страни на n",
+      "problemTypes": [
+        "A5",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека естественото число n е такова, че d₁ и d₂ са естествени делители на n² и d₁ < n < d₂. Да се докаже, че d₂ −d₁ ≥ \\(\\sqrt{4n+1}\\).",
+      "responseType": "written",
+      "answer": "Разликата е поне √(4n + 1).",
+      "solution": "Нека d₁ = n − k. Тогава n − k дели n², значи дели и k². От k² + k − n ≥ 0 получаваме k ≥ (√(4n + 1) − 1)/2. Аналогично за d₂ = n + s получаваме s² ≥ n + s, т.е. s ≥ (√(4n + 1) + 1)/2. Събираме. Равенство има при n = k(k + 1) за съответните гранични делители.",
+      "images": []
+    },
+    {
+      "id": "BMO-2014-SELECTION-03",
+      "title": "Външни ъглополовящи на четириъгълник",
+      "type": "geometry",
+      "topic": "Външни ъглополовящи на четириъгълник",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Четириъгълник ABCD е вписан в окръжност с център O и описан около окръжност с център I. Да се докаже, че четириъгълникът, образуван от правите през върховете A, B, C и D, перпендикулярни на AI, BI, CI и DI съответно, е вписан в окръжност, центърът на която лежи на правата IO.",
+      "responseType": "written",
+      "answer": "Полученият четириъгълник е вписан и центърът му лежи на IO.",
+      "solution": "Обозначаваме с MNPQ четириъгълника на външните ъглополовящи. Сумата на два срещуположни ъгъла е половината от сбора на четирите ъгъла на ABCD, т.е. 180°. Нека O₁ е центърът му, X = AD ∩ BC и Y = AB ∩ CD. При трапец изводът следва от симетрията.\n\nОт ∠DAI = ∠PCD = ∠PID следва, че PI е допирателна към окръжността ADI. Така диагоналът MP през I е радикална ос за ADI и BCI и съдържа X, понеже XA·XD = XB·XC. Аналогично NQ съдържа I и Y. Тогава XI² = XA·XD и аналогично за Y, така че OI ⊥ XY. Понеже MBCP е вписан, XM·XP = XB·XC и X лежи на радикалната ос на двете описани окръжности. Същото важи за Y, т.е. O₁O ⊥ XY.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2014-SELECTION-03-solution.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2014-SELECTION-03-solution.png",
+          "role": "solution",
+          "width": 1424,
+          "height": 1184,
+          "alt": "Външните ъглополовящи, двете описани окръжности и радикалната ос XY."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2014-SELECTION-04",
+      "title": "Таблица от двоични стълбове",
+      "type": "extrema",
+      "topic": "Таблица от двоични стълбове",
+      "problemTypes": [
+        "D2",
+        "B2"
+      ],
+      "isWordProblem": false,
+      "statement": "Таблица n × \\(2^n\\) e запълнена с нули и единици по такъв начин, че няма два еднакви стълба. Нека означим с \\(a_{ij}\\) числото записано в i-тия ред и j-тия стълб. Ако сумата \\(\\sum_{j=1}^{2^n}ja_{ij}\\) е една и съща за всяко i = 1, 2, …, n, то да се намери нейната минимална възможна стойност при: а) n = 3; б) n = 4.",
+      "responseType": "written",
+      "answer": "а) 13. б) 51.",
+      "solution": "Стълбовете са всички двоични вектори. Ако vⱼ е броят на единиците в стълб j, то nt е сумата на jvⱼ. Минимумът ѝ се получава при невъзходящи vⱼ. При n = 3 получаваме 3t ≥ 3 + 2(2 + 3 + 4) + 5 + 6 + 7 = 39. При n = 4 имаме 4t ≥ 4 + 14·3 + 51·2 + 54 = 202. Достигащите границите таблици имат следните редове.\n\nа) 11100010, 11010100, 10111000.\n\nб) 1111010100010010, 1110110010100100, 1101101100101000, 1011101011010000.",
+      "images": []
+    },
+    {
+      "id": "BMO-2014-SELECTION-05",
+      "title": "Функция с делимост за всяка степен",
+      "type": "algebra",
+      "topic": "Функция с делимост за всяка степен",
+      "problemTypes": [
+        "E3",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека k е фиксирано естествено число. Да се намерят всички функции f : ℕ →ℕ, такива, че \\(m^2+f(n^k)\\mid mf(m)+n^k\\) за всеки m, n ∈ℕ.",
+      "responseType": "written",
+      "answer": "f(n) = n.",
+      "solution": "От делимостта \\(m^2+f(n^k)\\le mf(m)+n^k\\). При n = 1 следва f(m) ≥ m. Заместваме \\(m=f(n^k)\\) и получаваме, че \\(f(n^k)\\) дели \\(n^k\\), т.е. двете са равни. Сега \\(m^2+n^k\\) дели m(f(m) − m) за произволно големи n, което изисква f(m) = m. Тази функция изпълнява условието.",
+      "images": []
+    },
+    {
+      "id": "BMO-2014-SELECTION-06",
+      "title": "Симетрали на височини",
+      "type": "geometry",
+      "topic": "Симетрали на височини",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е неравнобедрен остроъгълен △ABC с ортоцентър H и височини A\\(A_1\\) (\\(A_1\\) ∈ BC) и B\\(B_1\\) (\\(B_1\\) ∈ AC). Симетралите на A\\(A_1\\) и B\\(B_1\\) пресичат правата \\(A_1\\)\\(B_1\\) в точки P и Q съответно, а правите AP и BQ се пресичат в точка R. а) Да се докаже, че RH разполовява отсечката \\(A_1\\)\\(B_1\\); б) Да се намери ∠ACB, ако H\\(A_1\\)R\\(B_1\\) е успоредник.",
+      "responseType": "written",
+      "answer": "а) RH разполовява A₁B₁. б) 45°.",
+      "solution": "От ∠RAA₁ = ∠B₁A₁A = ∠B₁BA и ∠RBB₁ = ∠A₁B₁B = ∠A₁AB следва, че RA и RB са допирателни към окръжността ABH. Значи RH е симедиана, така че ∠RHB₁ = ∠AHM за средата M на AB. За N = RH ∩ A₁B₁ при подобието ABH ∼ A₁B₁H на медианата HM съответства HN.\n\nВторите пресечни точки A₂,B₂ на височините с описаната окръжност са симетрични на H спрямо A₁,B₁. В успоредника N е среда на HR, затова R е среда на A₂B₂. Симетралата RM на AB и тази на A₂B₂ са различни при AC ≠ BC и се пресичат в R, т.е. R е центърът O. Тогава 180° − 2∠ACB = ∠ARB = ∠AOB = 2∠ACB.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2014-SELECTION-06-solution.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2014-SELECTION-06-solution.png",
+          "role": "solution",
+          "width": 808,
+          "height": 760,
+          "alt": "Симедианата RH и средите M и N."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2014-SELECTION-07",
+      "title": "Разрязване на два вида квадрати",
+      "type": "geometry",
+      "topic": "Разрязване на два вида квадрати",
+      "problemTypes": [
+        "C4",
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Квадрат със страна естествено число N е разрязан на два вида квадрати със страни a и b, където a и b са взаимно прости естествени числа. Да се докаже, че поне едно от числата a и b дели N.",
+      "responseType": "written",
+      "answer": "a или b дели N.",
+      "solution": "Нека a не дели N. Всеки единичен стълб удовлетворява ax + by = N за броевете пресичащи го квадрати. Тогава y има един и същ ненулев остатък r по модул a. Ако \\(x_i\\) брои квадратите със страна b, започващи в стълб i, сумата на последните b броя е сравнима с r. Изваждаме съседни суми и получаваме \\(x_1\\equiv x_{b+1}\\equiv x_{2b+1}\\equiv r\\). При N = kb + ℓ, 0 < ℓ < b трябва \\(x_{kb+1}=0\\), противоречие.",
+      "images": []
+    },
+    {
+      "id": "BMO-2014-SELECTION-08",
+      "title": "Съвпадащи най-големи прости делители",
+      "type": "arithmetic",
+      "topic": "Съвпадащи най-големи прости делители",
+      "problemTypes": [
+        "A5",
+        "B1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че съществуват безбройно много естествени числа n, такива, че най-големият прост делител на n⁴ + n² + 1 е равен на най-големия прост делител на (n + 1)⁴ + (n + 1)² + 1.",
+      "responseType": "written",
+      "answer": "Има безбройно много такива n.",
+      "solution": "Нека \\(q_n\\) е най-големият прост делител на n² + n + 1. Понеже n⁴ + n² + 1 = (n² − n + 1)(n² + n + 1), най-големият му прост делител е \\(\\max(q_{n-1},q_n)\\). Съседните стойности на q са различни, тъй като множителите са взаимнопрости. Достатъчни са безброй строги локални максимуми. Един е при n = 3, с 7,13,7. След последен максимум редицата не може да намалява безкрайно, а след нарастване \\(q_k<q_{k+1}\\) не може и само да расте, защото \\(q_{(k+1)^2}=\\max(q_k,q_{k+1})=q_{k+1}\\). Следва нов максимум.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2014-FINAL-01",
+      "paperId": "BMO-2014-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Великобритания · СМБ · Плевен",
+      "citations": [
+        {
+          "label": "Условие, с. 50",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=50",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 205",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=205",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2014-FINAL-02",
+      "paperId": "BMO-2014-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Румъния · СМБ · Плевен",
+      "citations": [
+        {
+          "label": "Условие, с. 50",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=50",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 205",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=205",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Продължение, с. 206",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=206",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2014-FINAL-03",
+      "paperId": "BMO-2014-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Гърция · СМБ · Плевен",
+      "citations": [
+        {
+          "label": "Условие, с. 50",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=50",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 206",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=206",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2014-FINAL-04",
+      "paperId": "BMO-2014-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Великобритания · СМБ · Плевен",
+      "citations": [
+        {
+          "label": "Условие, с. 50",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=50",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 207",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=207",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2014-SELECTION-01",
+      "paperId": "BMO-2014-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Александър Иванов",
+      "citations": [
+        {
+          "label": "Условие, с. 47",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=47",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 197",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=197",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2014-SELECTION-02",
+      "paperId": "BMO-2014-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Петър Бойваленков",
+      "citations": [
+        {
+          "label": "Условие, с. 47",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=47",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 197",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=197",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2014-SELECTION-03",
+      "paperId": "BMO-2014-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Александър Иванов",
+      "citations": [
+        {
+          "label": "Условие, с. 47",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=47",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 197",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=197",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2014-SELECTION-04",
+      "paperId": "BMO-2014-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Емил Колев",
+      "citations": [
+        {
+          "label": "Условие, с. 47",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=47",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 199",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=199",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2014-SELECTION-05",
+      "paperId": "BMO-2014-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Стоян Боев",
+      "citations": [
+        {
+          "label": "Условие, с. 47",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=47",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 199",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=199",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2014-SELECTION-06",
+      "paperId": "BMO-2014-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Стоян Боев",
+      "citations": [
+        {
+          "label": "Условие, с. 47",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=47",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 200",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=200",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2014-SELECTION-07",
+      "paperId": "BMO-2014-SELECTION",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Александър Иванов",
+      "citations": [
+        {
+          "label": "Условие, с. 48",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=48",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 200",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=200",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2014-SELECTION-08",
+      "paperId": "BMO-2014-SELECTION",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Български математически състезания",
+      "citations": [
+        {
+          "label": "Условие, с. 48",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=48",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 201",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=201",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    }
+  ]
+}

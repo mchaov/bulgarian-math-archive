@@ -1,0 +1,225 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 1968,
+  "problems": [
+    {
+      "id": "IMO-1968-FINAL-01",
+      "title": "Удвоен ъгъл и последователни цели страни",
+      "type": "geometry",
+      "topic": "Удвоен ъгъл и последователни цели страни",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Докажете, че има един и само един триъгълник, дължините на чиито страни са последователни цели числа и един от ъглите на който е два пъти по-голям от друг.",
+      "responseType": "written",
+      "answer": "Страните са 4, 5 и 6.",
+      "solution": "Нека \\(B=2A\\). От синусовата и косинусовата теорема \\(b=2a\\cos A\\), т.е. \\(b^2=a(a+c)\\) след съкращаване на \\(a+c\\). Обратно, това равенство дава \\(\\sin B=\\sin2A\\), като при \\(B=180^\\circ-2A\\) бихме имали \\(C=A\\), невъзможно. Нека страните са \\(n,n+1,n+2\\) с \\(n\\ge2\\). Понеже \\(b>a\\), трите възможности за (a,b) са \\((n,n+1),(n,n+2),(n+1,n+2)\\). Условието дава съответно \\(n^2=1,\\ (n-4)(n+1)=0,\\ n^2-n-3=0\\). Само втората има допустим цял корен \\(n=4\\), който действително дава триъгълник.",
+      "images": []
+    },
+    {
+      "id": "IMO-1968-FINAL-02",
+      "title": "Произведение на цифри и квадрат",
+      "type": "arithmetic",
+      "topic": "Произведение на цифри и квадрат",
+      "problemTypes": [
+        "A2",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички естествени числа x, за които произведението на цифрите им в десетичен запис е равно на \\(x^2-10x-22\\).",
+      "responseType": "written",
+      "answer": "\\(x=12\\).",
+      "solution": "Произведението е неотрицателно и не надхвърля самото число. Последното следва по индукция, защото при дописване на цифра d към число m произведението става най-много \\(md\\le10m+d\\). Следователно \\(0\\le x^2-10x-22\\le x\\), което за положителни цели x дава само 12. При него двете страни са 2.",
+      "images": []
+    },
+    {
+      "id": "IMO-1968-FINAL-03",
+      "title": "Цикъл на квадратна функция",
+      "type": "algebra",
+      "topic": "Цикъл на квадратна функция",
+      "problemTypes": [
+        "E2",
+        "E3",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Разгледайте системата \\(ax_1^2+bx_1+c=x_2\\), \\(ax_2^2+bx_2+c=x_3,\\ldots\\), \\(ax_{n-1}^2+bx_{n-1}+c=x_n\\), \\(ax_n^2+bx_n+c=x_1\\) с неизвестни \\(x_1,x_2,\\ldots,x_n\\), където a, b, c са реални и \\(a\\ne0\\). Нека \\(\\Delta=(b-1)^2-4ac\\). Докажете, че за тази система а) ако \\(\\Delta<0\\), няма решение, б) ако \\(\\Delta=0\\), има точно едно решение, в) ако \\(\\Delta>0\\), има повече от едно решение.",
+      "responseType": "written",
+      "answer": "а) Няма решение. б) Всички неизвестни са \\((1-b)/(2a)\\). в) Има поне две решения.",
+      "solution": "Разликите \\(x_{i+1}-x_i\\) при циклични индекси са стойности на \\(g(t)=at^2+(b-1)t+c\\), а сборът им е нула. При отрицателна дискриминанта всички са строго с един знак, което е невъзможно. При нулева всички са неотрицателни или всички неположителни и трябва да са нули, т.е. всеки аргумент е двойният корен. При положителна дискриминанта всеки от двата реални корена дава постоянно решение.",
+      "images": []
+    },
+    {
+      "id": "IMO-1968-FINAL-04",
+      "title": "Три ръба от един връх",
+      "type": "geometry",
+      "topic": "Три ръба от един връх",
+      "problemTypes": [
+        "C8",
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Докажете, че във всеки тетраедър има връх, за който трите събиращи се там ръба имат дължини, които са страни на триъгълник.",
+      "responseType": "written",
+      "answer": "Поне един край на най-дълъг ръб има това свойство.",
+      "solution": "Нека AB е най-дълъг ръб. Ако и в двата му края условието не е изпълнено, \\(AC+AD\\le AB,\\ BC+BD\\le AB\\). Но събиране на неравенствата в стените ABC и ABD дава \\(AC+BC+AD+BD>2AB\\), противоречие.",
+      "images": []
+    },
+    {
+      "id": "IMO-1968-FINAL-05",
+      "title": "Периодичност от едно уравнение",
+      "type": "algebra",
+      "topic": "Периодичност от едно уравнение",
+      "problemTypes": [
+        "E3",
+        "E5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека f е реалнозначна функция, определена за всички реални числа x, такава, че за някоя положителна константа a равенството \\(f(x+a)=\\frac12+\\sqrt{f(x)-[f(x)]^2}\\) е изпълнено за всички x. а) Докажете, че f е периодична, т.е. съществува положително число b, за което \\(f(x+b)=f(x)\\) за всички x. б) За \\(a=1\\) дайте пример за непостоянна функция с исканите свойства.",
+      "responseType": "written",
+      "answer": "а) Период е \\(2a\\). б) Нека f е \\(1/2\\) при четна цяла част на x и 1 при нечетна.",
+      "solution": "От корена и заместване на \\(x-a\\) следва \\(1/2\\le f(x)\\le1\\). За \\(g(x)=f(x)-1/2\\) имаме \\(g(x)\\ge0\\) и \\(g(x+a)^2=1/4-g(x)^2\\). Повторението дава \\(g(x+2a)^2=g(x)^2\\), значи стойностите съвпадат. При \\(a=1\\) добавянето на 1 сменя четността на цялата част, а дясната страна разменя стойностите \\(1/2\\) и 1.",
+      "images": []
+    },
+    {
+      "id": "IMO-1968-FINAL-06",
+      "title": "Безкрайна сума от цели части",
+      "type": "arithmetic",
+      "topic": "Безкрайна сума от цели части",
+      "problemTypes": [
+        "A5",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "За всяко естествено число n пресметнете сбора \\(\\sum_{k=0}^{\\infty}\\left[\\frac{n+2^k}{2^{k+1}}\\right]\\) \\(=\\left[\\frac{n+1}{2}\\right]+\\left[\\frac{n+2}{4}\\right]+\\cdots+\\left[\\frac{n+2^k}{2^{k+1}}\\right]+\\cdots\\). Символът [x] означава най-голямото цяло число, което не надхвърля x.",
+      "responseType": "written",
+      "answer": "Сборът е n.",
+      "solution": "Членът с индекс k брои положителните нечетни кратни на \\(2^k\\) до n, защото те са \\(2^k,3\\cdot2^k,5\\cdot2^k,\\ldots\\). Всяко число от 1 до n се представя еднозначно като степен на две по нечетно число, тоест се брои точно веднъж. При \\(2^k>n\\) членовете вече са нули.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-1968-FINAL-01",
+      "paperId": "IMO-1968-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1968/1968_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "47848bd458bb9cdf695a158245921bba172ad59fdd7b96fde7ed21e6840aee78"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1968-FINAL-02",
+      "paperId": "IMO-1968-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1968/1968_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "47848bd458bb9cdf695a158245921bba172ad59fdd7b96fde7ed21e6840aee78"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1968-FINAL-03",
+      "paperId": "IMO-1968-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1968/1968_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "47848bd458bb9cdf695a158245921bba172ad59fdd7b96fde7ed21e6840aee78"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1968-FINAL-04",
+      "paperId": "IMO-1968-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1968/1968_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "47848bd458bb9cdf695a158245921bba172ad59fdd7b96fde7ed21e6840aee78"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1968-FINAL-05",
+      "paperId": "IMO-1968-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1968/1968_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "47848bd458bb9cdf695a158245921bba172ad59fdd7b96fde7ed21e6840aee78"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1968-FINAL-06",
+      "paperId": "IMO-1968-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/1968/1968_eng.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "47848bd458bb9cdf695a158245921bba172ad59fdd7b96fde7ed21e6840aee78"
+        }
+      ]
+    }
+  ]
+}

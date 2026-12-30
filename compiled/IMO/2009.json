@@ -1,0 +1,921 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 2009,
+  "problems": [
+    {
+      "id": "IMO-2009-FINAL-01",
+      "title": "Циклична делимост на произведения",
+      "topic": "Циклична делимост на произведения",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "statement": "7 точки. Нека n е естествено число и \\(a_1,\\ldots ,a_k\\) (k ≥2) са две по две различни числа от множеството {1, …, n} такива, че n дели \\(a_i(a_{i+1}-1)\\) за i = 1, …, k -1. Да се докаже, че n не дели \\(a_k(a_1-1)\\).",
+      "answer": "\\(n\\) не дели \\(a_k(a_1-1)\\).",
+      "solution": "Ако дели, имаме цикъл. За всяка последователна двойка \\(a,b\\) от \\(n\\mid a(b-1)\\) и \\(\\gcd(b,b-1)=1\\) следва \\(\\gcd(b,n)\\mid \\gcd(a,n)\\). По цикъла всички тези делители са един и същ \\(t\\). Тогава \\(t\\mid b\\) и \\(n/t\\mid b-1\\), така че \\(t\\) и \\(n/t\\) са взаимно прости. Двете сравнения определят еднозначно \\(b\\) по модул \\(n\\). Всички числа съвпадат, противоречие.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2009-FINAL-02",
+      "title": "Допирателна през средите на отсечки",
+      "topic": "Допирателна през средите на отсечки",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Нека ABC е триъгълник с център на описаната окръжност O. Точките P и Q са вътрешни съответно за страните CA и AB. С K, L и M са означени средите съответно на отсечките BP, CQ и PQ, а Γ е окръжността, минаваща през K, L и M. Нека правата PQ е допирателна към Γ. Да се докаже, че OP = OQ.",
+      "answer": "\\(OP=OQ\\).",
+      "solution": "От \\(CA\\parallel LM\\) и допирането в \\(M\\) имаме \\(\\angle QPA=\\angle LMP=\\angle LKM\\). Аналогично \\(AB\\parallel MK\\) дава \\(\\angle PQA=\\angle KLM\\). Следователно \\(APQ\\) и \\(MKL\\) са подобни, \\(AP/AQ=MK/ML=QB/PC\\). Така \\(AP\\cdot PC=AQ\\cdot QB\\), т.е. \\(P,Q\\) имат равни степени спрямо описаната окръжност и \\(OP=OQ\\).",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2009-FINAL-02-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2009-FINAL-02-solution1.png",
+          "role": "solution",
+          "alt": "Окръжността през K, L и M, допряна до PQ.",
+          "width": 702,
+          "height": 678
+        }
+      ]
+    },
+    {
+      "id": "IMO-2009-FINAL-03",
+      "title": "Аритметични прогресии с индекси от редицата",
+      "topic": "Аритметични прогресии с индекси от редицата",
+      "isWordProblem": false,
+      "type": "patterns",
+      "problemTypes": [
+        "B1",
+        "B5"
+      ],
+      "statement": "7 точки. Нека \\(s_1,s_2,s_3\\), … е строго растяща редица от естествени числа такава, че и двете подредици \\(s_{s_1},s_{s_2},s_{s_3}\\), … и \\(s_{s_1+1},s_{s_2+1},s_{s_3+1}\\), … са аритметични прогресии. Да се докаже, че редицата \\(s_1,s_2,s_3\\), … е също аритметична прогресия.",
+      "answer": "Всички последователни разлики са равни.",
+      "solution": "Нека \\(d_n=s_{n+1}-s_n\\). Разликата \\(D\\) на първата прогресия е сборът на \\(d_n\\) последователни разлики, започващ с \\(d_{s_n}\\). Значи \\(1\\le d_n\\le D\\). Нека минимумът и максимумът са \\(m,M\\). При \\(d_n=m\\) получаваме \\(D\\le mM\\), а при \\(d_n=M\\) получаваме \\(D\\ge Mm\\). Значи навсякъде в тези оценки има равенство и съответно \\(d_{s_n}=M\\) и \\(d_{s_n}=m\\). Но \\(d_{s_n}\\) е ограничена аритметична прогресия като разлика на дадените две, следователно е постоянна и \\(M=m\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2009-FINAL-04",
+      "title": "Ъгъл при върха и център на вписана окръжност",
+      "topic": "Ъгъл при върха и център на вписана окръжност",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Даден е триъгълник ABC, за който AB = AC. Ъглополовящите на ∠CAB и ∠ABC пресичат страните BC и CA съответно в точки D и E. Нека K е центърът на вписаната окръжност в триъгълник ADC. Да се намерят всички стойности на ∠CAB, за които ∠BEK = 45◦.",
+      "answer": "60° и 90°.",
+      "solution": "Нека \\(I\\) е вписаният център на \\(ABC\\), \\(F\\) е допирната точка с \\(AC\\), а \\(P,Q,R\\) са допирните точки на вписаната в \\(ADC\\) окръжност с \\(AD,DC,CA\\). Симетрията спрямо \\(CI\\) праща \\(ID\\) в \\(IF\\) и \\(P\\) в допирна точка \\(S\\). Така \\(KRFS\\) е квадрат и \\(\\angle IFK=\\angle KFC=45^\\circ\\).\n\nАко \\(E=F\\), ъглополовящата е височина и триъгълникът е равностранен. Обратно, тогава \\(\\angle BEK=45^\\circ\\). Ако \\(E\\ne F\\), от \\(\\angle IEK=\\angle IFK\\) точките \\(I,E,F,K\\) лежат на окръжност. При двата реда на \\(E,F\\) по страната следва \\(\\angle KIE=\\angle KFC=45^\\circ\\). Това е половината от сбора на двата ъгъла при основата, т.е. \\(\\angle BAC=90^\\circ\\).\n\nОбратно, при 90° е \\(\\angle AEI=\\angle EIA=67,5^\\circ\\). Симетрията спрямо ъглополовящата \\(AK\\) разменя \\(I\\) и \\(E\\), значи \\(\\angle BEK=\\angle KIE=45^\\circ\\).",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2009-FINAL-04-solution1.png",
+            "IMO-2009-FINAL-04-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2009-FINAL-04-solution1.png",
+          "role": "solution",
+          "alt": "Допирната точка съвпада с E.",
+          "width": 543,
+          "height": 495
+        },
+        {
+          "assetId": "IMO-2009-FINAL-04-solution2.png",
+          "role": "solution",
+          "alt": "Правоъгълен равнобедрен триъгълник и квадратът KRFS.",
+          "width": 822,
+          "height": 495
+        }
+      ]
+    },
+    {
+      "id": "IMO-2009-FINAL-05",
+      "title": "Функция, задаваща страните на триъгълник",
+      "topic": "Функция, задаваща страните на триъгълник",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "B5"
+      ],
+      "statement": "7 точки. Нека N е множеството на естествените числа. Да се намерят всички функции f : N →N такива, че за произволни a, b ∈N съществува неизроден триъгълник с дължини на страните a, f(b) и f(b + f(a) -1). (Един триъгълник е неизроден, ако върховете му не са колинеарни.)",
+      "answer": "\\(f(x)=x\\).",
+      "solution": "Ако \\(f(1)=1+m>1\\), при \\(a=1\\) имаме \\(f(b)=f(b+m)\\). Тогава функцията е периодична и ограничена, което е невъзможно за достатъчно голямо \\(a\\). Значи \\(f(1)=1\\) и при \\(b=1\\) получаваме \\(f(f(a))=a\\).\n\nАко \\(f(z)=w+1>z\\), то \\(f(t+w)\\le f(t)+z-1\\). Чрез повторение \\(f(t)\\le ct+M\\), където \\(c=(z-1)/w<1\\), \\(M=\\max_{i\\le w}f(i)\\). Тогава \\(t=f(f(t))\\le c^2t+(1+c)M\\), невъзможно за голямо \\(t\\). Така \\(f(t)\\le t\\), откъдето \\(t=f(f(t))\\le f(t)\\). Обратно, страните \\(a,b,a+b-1\\) изпълняват строгите неравенства.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2009-FINAL-06",
+      "title": "Скокове над забранени точки",
+      "topic": "Скокове над забранени точки",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "D1",
+        "D2",
+        "B5"
+      ],
+      "statement": "7 точки. Нека \\(a_1,a_2,\\ldots ,a_n\\) са две по две различни естествени числа и нека M е множество от n -1 естествени числа, различни от s = \\(a_1+a_2+\\ldots +a_n\\). Скакалец скача по реалната ос, започвайки от точката 0, като прави n скока надясно с дължини \\(a_1,a_2,\\ldots ,a_n\\) в някакъв ред. Да се докаже, че последователността на скоковете може да се избере така, че скакалецът никога да не попада в точка от M.",
+      "answer": "Винаги съществува подходящ ред.",
+      "solution": "Индукция по \\(n\\), очевидно за 1. Достатъчно е забранените точки в \\((0,s-\\min a_i]\\) да са най-много \\(n-1\\), защото по-нататък може да се кацне само в \\(s\\). Щом с \\(m\\) безопасни скока прескочим поне \\(m\\) забранени точки, довършваме по индукция. Подреждаме \\(a_1>\\ldots >a_n\\) и пишем \\(T_k=\\sum_{i=1}^k a_i\\).\n\nНека \\(h\\) е максимално, така че за всяко \\(k\\le h\\) можем да подредим първите \\(k\\) скока безопасно, с възможно изключение на последното кацане. Ако \\(h=n\\), готово. Иначе \\(T_h\\in M\\), защото в противен случай добавяме следващия скок. Под \\(T_h\\) има поне \\(h\\) забранени точки, иначе някое \\(T_{h+1}-a_j\\) за \\(j\\le h\\) е свободно и го достигаме по индукция, после добавяме \\(a_j\\).\n\nИзбираме най-малко \\(k\\le h\\) с \\(T_k\\in M\\) и \\(k+v\\ge k\\) забранени точки под \\(T_k\\). До \\(T_{k-1}\\) включително има най-много \\(k-1\\) такива по минималност или вече можем да довършим оттам. Има поне \\(v+2\\) индекса \\(r>k\\) със свободно \\(T_k+a_r\\), защото над \\(T_k\\) остават най-много \\(n-k-v-2\\) препятствия.\n\nРазликите \\(T_k+a_r-a_j\\) за тези \\(r\\) и \\(1\\le j\\le k\\) дават поне \\(k+v+1\\) различни точки под \\(T_k\\): вземаме най-малкото допустимо \\(a_r\\) с всички \\(j\\), а другите с \\(j=k\\). Някоя е свободна. Достигаме я по индукция с първите \\(k\\) скока, като заменяме \\(a_j\\) с \\(a_r\\), понеже сумата без най-малкия е \\(T_k-a_j\\le T_{k-1}\\). Добавяме \\(a_j\\) и вече сме прескочили поне \\(k+1\\) препятствия с \\(k+1\\) скока.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2009-SELECTION-01",
+      "title": "Три отсечки в изпъкнал многоъгълник",
+      "topic": "Три отсечки в изпъкнал многоъгълник",
+      "isWordProblem": false,
+      "type": "measurement",
+      "problemTypes": [
+        "C2",
+        "C6",
+        "B5"
+      ],
+      "statement": "Нека X е вътрешна точка за △ABC и \\(S_1=S_{XBC},\\ S_2=S_{XCA},\\ S_3=S_{XAB}\\). Да се намери възможно най-малкото лице на изпъкнал многоъгълник, съдържащ три отсечки, успоредни и равни на XA, XB, XC.",
+      "answer": "\\(\\max(S_1,S_2,S_3)\\).",
+      "solution": "Подреждаме трите лица и разглеждаме изпъкналата обвивка на две от отсечките.\n\nС. 1 · 2/4\n\nС. 1 · 3/4\n\nС. 1 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2009-SELECTION-01-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2009-SELECTION-01-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2009-SELECTION-01-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2009-SELECTION-01-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2009-SELECTION-01-solution1.png",
+          "role": "solution",
+          "alt": "Три отсечки в изпъкнал многоъгълник · решение, с. 1, част 1 от 4.",
+          "width": 1630,
+          "height": 225
+        },
+        {
+          "assetId": "IMO-2009-SELECTION-01-solution2.png",
+          "role": "solution",
+          "alt": "Три отсечки в изпъкнал многоъгълник · решение, с. 1, част 2 от 4.",
+          "width": 1630,
+          "height": 201
+        },
+        {
+          "assetId": "IMO-2009-SELECTION-01-solution3.png",
+          "role": "solution",
+          "alt": "Три отсечки в изпъкнал многоъгълник · решение, с. 1, част 3 от 4.",
+          "width": 1309,
+          "height": 162
+        },
+        {
+          "assetId": "IMO-2009-SELECTION-01-solution4.png",
+          "role": "solution",
+          "alt": "Три отсечки в изпъкнал многоъгълник · решение, с. 1, част 4 от 4.",
+          "width": 1631,
+          "height": 226
+        }
+      ]
+    },
+    {
+      "id": "IMO-2009-SELECTION-02",
+      "title": "Изтриване на цифри от степен",
+      "topic": "Изтриване на цифри от степен",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A2",
+        "E5",
+        "B5"
+      ],
+      "statement": "На дъската е записано в десетична бройна система числото M = \\(\\underline{99\\ldots9}_{2008}^{2009}\\). Да се докаже, че е възможно няколко от цифрите на M да бъдат изтрити така, че на дъската да се окаже записано числото \\(\\underline{99\\ldots9}_{2005}^{2009}\\).",
+      "answer": "Да, възможно е.",
+      "solution": "Използваме биномно разлагане на степента на число, съставено само от деветки.\n\nС. 1 · 2/5\n\nС. 1 · 3/5\n\nС. 1 · 4/5\n\nС. 2 · 5/5",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2009-SELECTION-02-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2009-SELECTION-02-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2009-SELECTION-02-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2009-SELECTION-02-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2009-SELECTION-02-solution5.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2009-SELECTION-02-solution1.png",
+          "role": "solution",
+          "alt": "Изтриване на цифри от степен · решение, с. 1, част 1 от 5.",
+          "width": 1263,
+          "height": 156
+        },
+        {
+          "assetId": "IMO-2009-SELECTION-02-solution2.png",
+          "role": "solution",
+          "alt": "Изтриване на цифри от степен · решение, с. 1, част 2 от 5.",
+          "width": 1432,
+          "height": 161
+        },
+        {
+          "assetId": "IMO-2009-SELECTION-02-solution3.png",
+          "role": "solution",
+          "alt": "Изтриване на цифри от степен · решение, с. 1, част 3 от 5.",
+          "width": 1632,
+          "height": 210
+        },
+        {
+          "assetId": "IMO-2009-SELECTION-02-solution4.png",
+          "role": "solution",
+          "alt": "Изтриване на цифри от степен · решение, с. 1, част 4 от 5.",
+          "width": 1632,
+          "height": 70
+        },
+        {
+          "assetId": "IMO-2009-SELECTION-02-solution5.png",
+          "role": "solution",
+          "alt": "Изтриване на цифри от степен · решение, с. 2, част 5 от 5.",
+          "width": 1632,
+          "height": 252
+        }
+      ]
+    },
+    {
+      "id": "IMO-2009-SELECTION-03",
+      "title": "Пътища между градове",
+      "topic": "Пътища между градове",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "D1",
+        "B5"
+      ],
+      "statement": "Някои от градовете в една държава са свързани с директни пътища. Нека t е наймалкото естествено число, за което съществува град, от който до всеки друг град може да се стигне, минавайки по най-много t пътя. Да се докаже, че съществуват градове \\(A_1,A_2,\\ldots,A_{2t-1}\\), за които за всеки i ≠ j, i ∈{1, 2, . . . , 2t −2}, j ∈{2, 3, . . . , 2t −1}, градовете \\(A_i\\) и \\(A_j\\) са свързани с път тогава и само тогава, когато i + 1 = j.",
+      "answer": "Такива градове съществуват.",
+      "solution": "Представяме градовете като върхове, а директните пътища като ребра.\n\nС. 2 · 2/4\n\nС. 2 · 3/4\n\nС. 2 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2009-SELECTION-03-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2009-SELECTION-03-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2009-SELECTION-03-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2009-SELECTION-03-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2009-SELECTION-03-solution1.png",
+          "role": "solution",
+          "alt": "Пътища между градове · решение, с. 2, част 1 от 4.",
+          "width": 1632,
+          "height": 227
+        },
+        {
+          "assetId": "IMO-2009-SELECTION-03-solution2.png",
+          "role": "solution",
+          "alt": "Пътища между градове · решение, с. 2, част 2 от 4.",
+          "width": 1632,
+          "height": 228
+        },
+        {
+          "assetId": "IMO-2009-SELECTION-03-solution3.png",
+          "role": "solution",
+          "alt": "Пътища между градове · решение, с. 2, част 3 от 4.",
+          "width": 1629,
+          "height": 216
+        },
+        {
+          "assetId": "IMO-2009-SELECTION-03-solution4.png",
+          "role": "solution",
+          "alt": "Пътища между градове · решение, с. 2, част 4 от 4.",
+          "width": 1628,
+          "height": 228
+        }
+      ]
+    },
+    {
+      "id": "IMO-2009-SELECTION-04",
+      "title": "Произведение на 2009 рационални числа",
+      "topic": "Произведение на 2009 рационални числа",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "A6",
+        "B5"
+      ],
+      "statement": "Дадено е безкрайно множество от рационални числа такива, че произведението на всеки 2009 от тях (различни) е цяло число, което не се дели на 2009-та степен на просто число. Да се докаже, че всички числа от M са цели.",
+      "answer": "Всички числа са цели.",
+      "solution": "Фиксираме 2008 елемента и записваме произведението им като несъкратима дроб.\n\nС. 2 · 2/3\n\nС. 2 · 3/3",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2009-SELECTION-04-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2009-SELECTION-04-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2009-SELECTION-04-solution3.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2009-SELECTION-04-solution1.png",
+          "role": "solution",
+          "alt": "Произведение на 2009 рационални числа · решение, с. 2, част 1 от 3.",
+          "width": 1632,
+          "height": 238
+        },
+        {
+          "assetId": "IMO-2009-SELECTION-04-solution2.png",
+          "role": "solution",
+          "alt": "Произведение на 2009 рационални числа · решение, с. 2, част 2 от 3.",
+          "width": 1632,
+          "height": 189
+        },
+        {
+          "assetId": "IMO-2009-SELECTION-04-solution3.png",
+          "role": "solution",
+          "alt": "Произведение на 2009 рационални числа · решение, с. 2, част 3 от 3.",
+          "width": 1442,
+          "height": 74
+        }
+      ]
+    },
+    {
+      "id": "IMO-2009-SELECTION-05",
+      "title": "Допирни точки на външновписани окръжности",
+      "topic": "Допирни точки на външновписани окръжности",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "В △ABC трите външновписани окръжности се допират до страните AB, BC и CA съответно в точките M, N и P. Да се докаже, че ако четириъгълникът AMNP е вписан, то: a) точките M, P и I са колинеарни, където I е центърът на вписаната в △ABC окръжност; б) точките I, O и N са колинеарни, където O е центърът на описаната за △ABC окръжност.",
+      "answer": "а) M, P и I са колинеарни. б) I, O и N са колинеарни.",
+      "solution": "Използваме теоремата на Карно за перпендикулярите от допирните точки.\n\nС. 3 · 2/2",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2009-SELECTION-05-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2009-SELECTION-05-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2009-SELECTION-05-solution1.png",
+          "role": "solution",
+          "alt": "Допирни точки на външновписани окръжности · решение, с. 3, част 1 от 2.",
+          "width": 1632,
+          "height": 227
+        },
+        {
+          "assetId": "IMO-2009-SELECTION-05-solution2.png",
+          "role": "solution",
+          "alt": "Допирни точки на външновписани окръжности · решение, с. 3, част 2 от 2.",
+          "width": 1632,
+          "height": 219
+        }
+      ]
+    },
+    {
+      "id": "IMO-2009-SELECTION-06",
+      "title": "Окръжност около всяка точка",
+      "topic": "Окръжност около всяка точка",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E2",
+        "B5"
+      ],
+      "statement": "На всяка точка X ∈ℝ² е съпоставено число \\(r_X\\) > 0 така, че 2 |\\(r_X\\) −\\(r_Y\\) | ≤|XY | за произволно Y ∈ℝ². Нека ∅≠ A ⊂ℝ² е такова множество, че ако X ∈A, Y ∈ℝ² и |XY | = \\(r_X\\), то Y ∈A. Да се докаже, че A = ℝ².",
+      "answer": "A = ℝ².",
+      "solution": "Различаваме отворения кръг от граничната му окръжност.\n\nС. 3 · 2/4\n\nС. 3 · 3/4\n\nС. 3 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2009-SELECTION-06-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2009-SELECTION-06-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2009-SELECTION-06-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2009-SELECTION-06-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2009-SELECTION-06-solution1.png",
+          "role": "solution",
+          "alt": "Окръжност около всяка точка · решение, с. 3, част 1 от 4.",
+          "width": 1632,
+          "height": 228
+        },
+        {
+          "assetId": "IMO-2009-SELECTION-06-solution2.png",
+          "role": "solution",
+          "alt": "Окръжност около всяка точка · решение, с. 3, част 2 от 4.",
+          "width": 1630,
+          "height": 217
+        },
+        {
+          "assetId": "IMO-2009-SELECTION-06-solution3.png",
+          "role": "solution",
+          "alt": "Окръжност около всяка точка · решение, с. 3, част 3 от 4.",
+          "width": 1670,
+          "height": 91
+        },
+        {
+          "assetId": "IMO-2009-SELECTION-06-solution4.png",
+          "role": "solution",
+          "alt": "Окръжност около всяка точка · решение, с. 3, част 4 от 4.",
+          "width": 854,
+          "height": 46
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-2009-FINAL-01",
+      "paperId": "IMO-2009-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Австралия · N1 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2009/2009_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "404944a1e7372870ba0340b6d892c7e464c7c903468712cbf1719222eb8a1bdb"
+        },
+        {
+          "label": "Решение, с. 71",
+          "url": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf#page=71",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2009-FINAL-02",
+      "paperId": "IMO-2009-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Русия · G2 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2009/2009_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "404944a1e7372870ba0340b6d892c7e464c7c903468712cbf1719222eb8a1bdb"
+        },
+        {
+          "label": "Решение, с. 52",
+          "url": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf#page=52",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2009-FINAL-03",
+      "paperId": "IMO-2009-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "САЩ · A6 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2009/2009_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "404944a1e7372870ba0340b6d892c7e464c7c903468712cbf1719222eb8a1bdb"
+        },
+        {
+          "label": "Решение, с. 23",
+          "url": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf#page=23",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2009-FINAL-04",
+      "paperId": "IMO-2009-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Белгия · G1 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2009/2009_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "404944a1e7372870ba0340b6d892c7e464c7c903468712cbf1719222eb8a1bdb"
+        },
+        {
+          "label": "Решение, с. 49",
+          "url": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf#page=49",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726"
+        },
+        {
+          "label": "Решение, с. 50",
+          "url": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf#page=50",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2009-FINAL-05",
+      "paperId": "IMO-2009-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Франция · A3 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2009/2009_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "404944a1e7372870ba0340b6d892c7e464c7c903468712cbf1719222eb8a1bdb"
+        },
+        {
+          "label": "Решение, с. 17",
+          "url": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf#page=17",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726"
+        },
+        {
+          "label": "Решение, с. 18",
+          "url": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf#page=18",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2009-FINAL-06",
+      "paperId": "IMO-2009-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Русия · C7, вариант 2 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2009/2009_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "404944a1e7372870ba0340b6d892c7e464c7c903468712cbf1719222eb8a1bdb"
+        },
+        {
+          "label": "Решение, с. 40",
+          "url": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf#page=40",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726"
+        },
+        {
+          "label": "Решение, с. 41",
+          "url": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf#page=41",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726"
+        },
+        {
+          "label": "Решение, с. 42",
+          "url": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf#page=42",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdee720406220b62aa274de2fa3149bc08afe1dd6affc6f91cf29fb2b44d726"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2009-SELECTION-01",
+      "paperId": "IMO-2009-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2009-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9c73402aeae610ede9a6e7870cd56e8e6146541ff7c53eab925aa77cc8f0ea02"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2009-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2283900040cfd4495ad6a8b9cc60334143c76d0994c9d07c87237ac9ea9e6894"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2009-SELECTION-02",
+      "paperId": "IMO-2009-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2009-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9c73402aeae610ede9a6e7870cd56e8e6146541ff7c53eab925aa77cc8f0ea02"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2009-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2283900040cfd4495ad6a8b9cc60334143c76d0994c9d07c87237ac9ea9e6894"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2009-SELECTION-03",
+      "paperId": "IMO-2009-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2009-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9c73402aeae610ede9a6e7870cd56e8e6146541ff7c53eab925aa77cc8f0ea02"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2009-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2283900040cfd4495ad6a8b9cc60334143c76d0994c9d07c87237ac9ea9e6894"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2009-SELECTION-04",
+      "paperId": "IMO-2009-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2009-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9c73402aeae610ede9a6e7870cd56e8e6146541ff7c53eab925aa77cc8f0ea02"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2009-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2283900040cfd4495ad6a8b9cc60334143c76d0994c9d07c87237ac9ea9e6894"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2009-SELECTION-05",
+      "paperId": "IMO-2009-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2009-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9c73402aeae610ede9a6e7870cd56e8e6146541ff7c53eab925aa77cc8f0ea02"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2009-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2283900040cfd4495ad6a8b9cc60334143c76d0994c9d07c87237ac9ea9e6894"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2009-SELECTION-06",
+      "paperId": "IMO-2009-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2009-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9c73402aeae610ede9a6e7870cd56e8e6146541ff7c53eab925aa77cc8f0ea02"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2009-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2283900040cfd4495ad6a8b9cc60334143c76d0994c9d07c87237ac9ea9e6894"
+        }
+      ]
+    }
+  ]
+}

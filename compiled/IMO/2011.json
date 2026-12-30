@@ -1,0 +1,858 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 2011,
+  "problems": [
+    {
+      "id": "IMO-2011-FINAL-01",
+      "title": "Двойки със сбор делител на общата сума",
+      "topic": "Двойки със сбор делител на общата сума",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "D2",
+        "B5"
+      ],
+      "statement": "7 точки. За всяко множество A = {\\(a_1,a_2,a_3,a_4\\)} от четири различни естествени числа полагаме \\(s_A\\) = \\(a_1+a_2+a_3+a_4\\). Нека \\(n_A\\) е броят на двойките (i, j), за които 1 ≤i < j ≤4 и \\(a_i+a_j\\) дели \\(s_A\\). Да се намерят всички множества A от четири различни естествени числа такива, че числото \\(n_A\\) е максимално.",
+      "answer": "\\(\\{d,5d,7d,11d\\}\\) и \\(\\{d,11d,19d,29d\\}\\) за естествено \\(d\\). Максимумът е 4.",
+      "solution": "Нека \\(a<b<c<d'\\) са числата. Всяка сума на двойка трябва да дели сумата на допълнителната двойка, за да се брои. Сумите \\(b+d',c+d'\\) са твърде големи. За 4 двойки е нужно \\(a+d'=b+c\\), \\(m(a+b)=c+d'\\), \\(n(a+c)=b+d'\\) с цели \\(m>n\\ge 2\\).\n\nТогава \\(n(a+c)=2b+c-a<3c\\), т.е. \\(n=2\\). Оттук \\(6a+2c=4b\\), а \\((m+1)a+(m-1)b=2c\\), т.е. \\((m+7)a=(5-m)b\\). Значи \\(m=3\\) или 4. Заместването дава съответно посочените две множества с \\(d=a\\), които изпълняват всички равенства.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2011-FINAL-02",
+      "title": "Мелница в крайно множество точки",
+      "topic": "Мелница в крайно множество точки",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "D2",
+        "B5"
+      ],
+      "statement": "7 точки. Нека S е крайно множество от поне две точки в равнината, никои три от които не са колинеарни. Мелница наричаме следния процес. Избираме начална права l, минаваща през точно една точка P от S. След това завъртаме правата по часовниковата стрелка около центъра P, докато не мине за първи път през друга точка от S. Избираме тази точка, Q, за нов център и сега въртим правата по часовниковата стрелка около Q, докато не срещне точка от S. Процесът продължава безкрайно. Да се докаже, че съществува точка P от S и права l през P така, че мелницата с начална права l има за център всяка точка от S безбройно много пъти.",
+      "answer": "Избираме началната права с възможно най-равномерно разпределение от двете страни.",
+      "solution": "Ориентираме правата. При смяна на центъра от \\(T\\) на \\(U\\) след смяната \\(T\\) попада от същата страна, от която е дошла \\(U\\). Броят точки от всяка страна остава постоянен между смените.\n\nПри \\(2n+1\\) точки през всяка точка има посока с по \\(n\\) от двете страни. При завъртане на 180° около тази точка броевете се разменят със стъпка 1. Аналогично при \\(2n\\) точки можем да получим \\(n\\) вляво и \\(n-1\\) вдясно. Избираме така началната права.\n\nЗа всяка точка фиксираме такава насочена права през нея, без други точки върху правата. Сред успоредните в тази посока единствено тя минава през точка с нужните бройки. Мелницата я достига при всеки пълен оборот. Възможните посоки при смяна са краен брой, така че оборотите продължават безкрайно.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2011-FINAL-02-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2011-FINAL-02-solution1.png",
+          "role": "solution",
+          "alt": "Смяната на центъра от T към U запазва броя от всяка страна.",
+          "width": 987,
+          "height": 393
+        }
+      ]
+    },
+    {
+      "id": "IMO-2011-FINAL-03",
+      "title": "Функционално неравенство с двойно прилагане",
+      "topic": "Функционално неравенство с двойно прилагане",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "B5"
+      ],
+      "statement": "7 точки. Нека f : R →R е такава функция, че f(x + y) ≤yf(x) + f(f(x)) за произволни x, y ∈R. Да се докаже, че f(x) = 0 за всяко x ≤0.",
+      "answer": "\\(f(x)=0\\) при \\(x\\le 0\\).",
+      "solution": "Пишем \\(f(t)\\le (t-x)f(x)+f(f(x))\\). Събираме за \\((t,x)=(f(a),b)\\) и \\((f(b),a)\\). Получаваме \\(2f(a)f(b)\\ge af(a)+bf(b)\\). С \\(b=2f(a)\\) следва \\(af(a)\\le 0\\), т.е. \\(f(a)\\ge 0\\) за \\(a<0\\). Ако някое \\(f(x)>0\\), първата оценка за достатъчно отрицателно \\(t\\) дава \\(f(t)<0\\), невъзможно. Следователно \\(f\\le 0\\) и \\(f(x)=0\\) за \\(x<0\\). При \\(t=x<0\\) следва \\(0\\le f(0)\\), което завършва доказателството.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2011-FINAL-04",
+      "title": "Подреждане върху две блюда на везна",
+      "topic": "Подреждане върху две блюда на везна",
+      "isWordProblem": true,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "B5"
+      ],
+      "statement": "7 точки. Нека n ∈N. Дадени са везна и n тежести с тегла \\(2^0,2^1,\\ldots ,2^{n-1}\\). Всичките n тежести се поставят на везната последователно за n хода, т.е. на всеки от ходовете се избира една от тежестите, която още не е поставена на везната, и тази тежест се слага на лявото или на дясното блюдо. При това тежестите се поставят така, че в нито един момент дясното блюдо не е по-тежко от лявото. Да се намери броят на начините, по които можем да изпълним тези n хода.",
+      "answer": "\\(1\\cdot 3\\cdot 5\\ldots (2n-1)\\).",
+      "solution": "Най-тежката поставена тежест надхвърля сбора на по-леките. Следователно при премахване на единицата допустимостта се запазва. Делим останалите тегла на 2 и получаваме \\(f(n-1)\\) варианта. Единицата може да е първа само вляво, а на останалите \\(n-1\\) места и от двете страни, понеже разликата без нея е поне 2. Така \\(f(n)=(2n-1)f(n-1)\\) и \\(f(1)=1\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2011-FINAL-05",
+      "title": "Делимост на стойностите на целочислена функция",
+      "topic": "Делимост на стойностите на целочислена функция",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E3",
+        "B5"
+      ],
+      "statement": "7 точки. Нека f : Z →N е такава функция, че f(m) -f(n) се дели на f(m -n) за всеки m, n ∈Z. Да се докаже, че за произволни m, n ∈Z, за които f(m) ≤f(n), числото f(n) се дели на f(m).",
+      "answer": "\\(f(m)\\mid f(n)\\).",
+      "solution": "При равенство е ясно. Иначе \\(0<f(m-n)\\le f(n)-f(m)<f(n)\\). Значи \\(|f(m)-f(m-n)|<f(n)\\). От условието за \\(m,m-n\\) тази разлика е кратна на \\(f(n)\\) и следователно е нула. Сега \\(f(m)=f(m-n)\\) дели \\(f(n)-f(m)\\), значи дели и \\(f(n)\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2011-FINAL-06",
+      "title": "Отражения на допирателна в страните",
+      "topic": "Отражения на допирателна в страните",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C3",
+        "B5"
+      ],
+      "statement": "7 точки. Нека Γ е описаната около остроъгълен △ABC окръжност. Нека l е допирателна към Γ, a \\(l_a,l_b\\) и \\(l_c\\) са симетричните прави на l относно BC, CA и AB. Да се докаже, че описаната окръжност около триъгълника, определен от \\(l_a,l_b\\) и \\(l_c\\), се допира до Γ.",
+      "answer": "Окръжностите се допират в центъра на хомотетията.",
+      "solution": "Използваме насочени ъгли по модул 180°. На чертежа \\(t=l\\). Нека \\(T\\) е допирната точка, \\(A'=l_b\\cap l_c\\), а \\(A''\\) е симетричната на \\(T\\) спрямо диаметъра през \\(A\\) точка. Определяме аналогично останалите върхове. Понеже \\(B,C\\) са среди на дъгите \\(TB'',TC''\\), имаме \\(\\angle (l,B''C'')=2(\\angle (l,TC)+\\angle (TC,BC))=2\\angle (l,BC)=\\angle (l,l_a)\\). Значи \\(B''C''\\parallel l_a\\) и циклично.\n\nТочката \\(X=B''C\\cap BC''\\) е отражението на \\(T\\) спрямо \\(BC\\), значи е на \\(l_a\\). За \\(I=BB'\\cap CC'\\) ще покажем, че е върху Γ. Нека \\(D=l\\cap BC,F=l\\cap AB\\). Правите \\(DB,FB\\) са ъглополовящи при \\(D,F\\) в \\(B'DF\\), затова \\(B\\) е вписан или външновписан център. Следва \\(\\angle (B'B,B'C')=90^\\circ-\\angle (BC,AB)\\) и аналогично \\(\\angle (C'C,B'C')=90^\\circ-\\angle (BC,AC)\\). Изваждаме и получаваме \\(\\angle (BI,CI)=\\angle (AB,AC)\\).\n\nНека \\(K\\) е втората пресечна точка на \\(B'B''\\) с Γ. По Паскал за \\(KB''CIBC''\\) точките \\(B',X,CI\\cap C''K\\) са колинеарни. Значи последната е \\(C'\\) и \\(K\\) е център на хомотетия между триъгълниците с успоредни страни и техните описани окръжности. Понеже \\(K\\) лежи върху Γ, там има допиране. Граничните положения следват по непрекъснатост.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2011-FINAL-06-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2011-FINAL-06-solution1.png",
+          "role": "solution",
+          "alt": "Отраженията на допирателната и построението с шестоъгълника върху окръжността.",
+          "width": 1440,
+          "height": 981
+        }
+      ]
+    },
+    {
+      "id": "IMO-2011-SELECTION-01",
+      "title": "Произведение на съседни взаимнопрости с n числа",
+      "topic": "Произведение на съседни взаимнопрости с n числа",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "statement": "Нека n ≥3 е нечетно естествено число и S = {k ∈ ℕ : (k, n) = (k + 1, n), 1 ≤k ≤n −1}. Да се намери остатъкът при делението на числото \\(\\prod_{k\\in S} k\\) на n.",
+      "answer": "Остатъкът е 1.",
+      "solution": "Общият делител на две последователни числа е 1. Съпоставяме елементите с обратните им по модул n.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2011-SELECTION-01-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2011-SELECTION-01-solution1.png",
+          "role": "solution",
+          "alt": "Произведение на съседни взаимнопрости с n числа · решение, с. 1, част 1 от 1.",
+          "width": 1631,
+          "height": 217
+        }
+      ]
+    },
+    {
+      "id": "IMO-2011-SELECTION-02",
+      "title": "Допирателни, успоредни на страните",
+      "topic": "Допирателни, успоредни на страните",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E2",
+        "B5"
+      ],
+      "statement": "В △ABC е вписана окръжност k. Права, успоредна на страната BC, се допира до k и пресича страните AB и AC в точки A₁ и A₂. Аналогично се дефинират и точките B₁, B₂ и C₁, C₂. Да се докаже, че 9 (AA₁ · AA₂ + BB₁ · BB₂ + CC₁ · CC₂) ≥AB² + BC² + CA².",
+      "answer": "Неравенството е вярно.",
+      "solution": "Въвеждаме допирните точки на окръжността със страните на триъгълника.\n\nС. 1 · 2/4\n\nС. 1 · 3/4\n\nС. 1 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2011-SELECTION-02-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2011-SELECTION-02-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2011-SELECTION-02-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2011-SELECTION-02-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2011-SELECTION-02-solution1.png",
+          "role": "solution",
+          "alt": "Допирателни, успоредни на страните · решение, с. 1, част 1 от 4.",
+          "width": 1631,
+          "height": 180
+        },
+        {
+          "assetId": "IMO-2011-SELECTION-02-solution2.png",
+          "role": "solution",
+          "alt": "Допирателни, успоредни на страните · решение, с. 1, част 2 от 4.",
+          "width": 1629,
+          "height": 221
+        },
+        {
+          "assetId": "IMO-2011-SELECTION-02-solution3.png",
+          "role": "solution",
+          "alt": "Допирателни, успоредни на страните · решение, с. 1, част 3 от 4.",
+          "width": 1146,
+          "height": 142
+        },
+        {
+          "assetId": "IMO-2011-SELECTION-02-solution4.png",
+          "role": "solution",
+          "alt": "Допирателни, успоредни на страните · решение, с. 1, част 4 от 4.",
+          "width": 1631,
+          "height": 199
+        }
+      ]
+    },
+    {
+      "id": "IMO-2011-SELECTION-03",
+      "title": "Различни точки в две редици",
+      "topic": "Различни точки в две редици",
+      "isWordProblem": false,
+      "type": "logic",
+      "problemTypes": [
+        "D1",
+        "D2",
+        "B1",
+        "C7",
+        "B5"
+      ],
+      "statement": "За дадено естествено число n да се намери броят на редиците \\(A_0,A_1,\\ldots,A_n\\) от две по две различни точки в равнината с неотрицателни целочислени първи координати и втори координати 0 или 1 такива, че A₀ = (0, 0) и \\(\\lvert x_{A_i}-x_{A_{i-1}}\\rvert+\\lvert y_{A_i}-y_{A_{i-1}}\\rvert=1\\) при 1 ≤i ≤n.",
+      "answer": "\\(\\frac{2}{\\sqrt5}(q^{n+1}-(1-q)^{n+1})-\\frac{1+(-1)^n}{2}\\), където \\(q=(1+\\sqrt5)/2\\).",
+      "solution": "Класифицираме редиците по последните им стъпки, за да получим рекурентна зависимост.\n\nС. 2 · 2/4\n\nС. 2 · 3/4\n\nС. 2 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2011-SELECTION-03-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2011-SELECTION-03-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2011-SELECTION-03-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2011-SELECTION-03-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2011-SELECTION-03-solution1.png",
+          "role": "solution",
+          "alt": "Различни точки в две редици · решение, с. 1, част 1 от 4.",
+          "width": 1633,
+          "height": 205
+        },
+        {
+          "assetId": "IMO-2011-SELECTION-03-solution2.png",
+          "role": "solution",
+          "alt": "Различни точки в две редици · решение, с. 2, част 2 от 4.",
+          "width": 1631,
+          "height": 218
+        },
+        {
+          "assetId": "IMO-2011-SELECTION-03-solution3.png",
+          "role": "solution",
+          "alt": "Различни точки в две редици · решение, с. 2, част 3 от 4.",
+          "width": 1382,
+          "height": 162
+        },
+        {
+          "assetId": "IMO-2011-SELECTION-03-solution4.png",
+          "role": "solution",
+          "alt": "Различни точки в две редици · решение, с. 2, част 4 от 4.",
+          "width": 607,
+          "height": 91
+        }
+      ]
+    },
+    {
+      "id": "IMO-2011-SELECTION-04",
+      "title": "Еднопосочни пътища и затворени маршрути",
+      "topic": "Еднопосочни пътища и затворени маршрути",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "D1",
+        "B5"
+      ],
+      "statement": "В държава с n града всеки два града са свързани с еднопосочен или двупосочен път. Колко най-много са еднопосочните пътища, ако е известно, че за всеки k града съществува затворен маршрут, който минава през всеки от тези k града точно по един път?",
+      "answer": "\\(\\min\\{n(n-1)/2,n(k-2)\\}\\).",
+      "solution": "Оценяваме броя на излизащите и влизащите еднопосочни пътища при всеки град.\n\nС. 2 · 2/4\n\nС. 2 · 3/4\n\nС. 2 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2011-SELECTION-04-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2011-SELECTION-04-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2011-SELECTION-04-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2011-SELECTION-04-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2011-SELECTION-04-solution1.png",
+          "role": "solution",
+          "alt": "Еднопосочни пътища и затворени маршрути · решение, с. 2, част 1 от 4.",
+          "width": 1632,
+          "height": 219
+        },
+        {
+          "assetId": "IMO-2011-SELECTION-04-solution2.png",
+          "role": "solution",
+          "alt": "Еднопосочни пътища и затворени маршрути · решение, с. 2, част 2 от 4.",
+          "width": 1631,
+          "height": 224
+        },
+        {
+          "assetId": "IMO-2011-SELECTION-04-solution3.png",
+          "role": "solution",
+          "alt": "Еднопосочни пътища и затворени маршрути · решение, с. 2, част 3 от 4.",
+          "width": 1631,
+          "height": 233
+        },
+        {
+          "assetId": "IMO-2011-SELECTION-04-solution4.png",
+          "role": "solution",
+          "alt": "Еднопосочни пътища и затворени маршрути · решение, с. 2, част 4 от 4.",
+          "width": 1632,
+          "height": 225
+        }
+      ]
+    },
+    {
+      "id": "IMO-2011-SELECTION-05",
+      "title": "Две равни отсечки и ъглополовяща",
+      "topic": "Две равни отсечки и ъглополовяща",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Равнобедрен △ABC (AC = BC) е вписан в окръжност k. Върху страната BC е избрана произволна точка M. Точка N от лъча \\(\\overrightarrow{AM}\\) (M е между A и N) е такава, че AN = AC. Описаната около △MCN окръжност пресича k в точки C и P, където P е от дъгата \\(\\widehat{BC}\\), която не съдържа A. Правите AB и CP се пресичат в точка Q. Да се докаже, че ∠QMB = ∠QMN.",
+      "answer": "∠QMB = ∠QMN.",
+      "solution": "Означаваме ъглите MAC и ACB и използваме вписаната окръжност.\n\nС. 2 · 2/2",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2011-SELECTION-05-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2011-SELECTION-05-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2011-SELECTION-05-solution1.png",
+          "role": "solution",
+          "alt": "Две равни отсечки и ъглополовяща · решение, с. 2, част 1 от 2.",
+          "width": 1632,
+          "height": 217
+        },
+        {
+          "assetId": "IMO-2011-SELECTION-05-solution2.png",
+          "role": "solution",
+          "alt": "Две равни отсечки и ъглополовяща · решение, с. 2, част 2 от 2.",
+          "width": 1401,
+          "height": 94
+        }
+      ]
+    },
+    {
+      "id": "IMO-2011-SELECTION-06",
+      "title": "Намаляване на броя функции",
+      "topic": "Намаляване на броя функции",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "B5"
+      ],
+      "statement": "Нека A е множество с n ≥2 елемента и \\(f_1,\\ldots,f_k\\) : A → ℝ са произволни функции. Да се докаже, че съществуват функции \\(g_1,\\ldots,g_{n-1}\\) : A → ℝ такива, че \\(\\max_{1\\le i\\le k}\\lvert f_i(x)-f_i(y)\\rvert=\\max_{1\\le i\\le n-1}\\lvert g_i(x)-g_i(y)\\rvert\\) за всеки x, y ∈A.",
+      "answer": "Достатъчни са n − 1 функции.",
+      "solution": "Номерираме елементите на A и разглеждаме максималната разлика като разстояние.\n\nС. 3 · 2/3\n\nС. 3 · 3/3",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2011-SELECTION-06-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2011-SELECTION-06-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2011-SELECTION-06-solution3.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2011-SELECTION-06-solution1.png",
+          "role": "solution",
+          "alt": "Намаляване на броя функции · решение, с. 3, част 1 от 3.",
+          "width": 1408,
+          "height": 223
+        },
+        {
+          "assetId": "IMO-2011-SELECTION-06-solution2.png",
+          "role": "solution",
+          "alt": "Намаляване на броя функции · решение, с. 3, част 2 от 3.",
+          "width": 1351,
+          "height": 205
+        },
+        {
+          "assetId": "IMO-2011-SELECTION-06-solution3.png",
+          "role": "solution",
+          "alt": "Намаляване на броя функции · решение, с. 3, част 3 от 3.",
+          "width": 819,
+          "height": 46
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-2011-FINAL-01",
+      "paperId": "IMO-2011-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "A1 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2011/2011_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e1004eedbcdb3e9646cfe68474f67e49849837002a33b5cbf594856a868ead8c"
+        },
+        {
+          "label": "Решение, с. 13",
+          "url": "https://www.imo-official.org/assets/documents/problems/2011/IMO2011SL.pdf#page=13",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1f7fae0cc74dba95dc556b5f78a5b429a8ecd70acbf7a5ffeb3018ea92331ab8"
+        },
+        {
+          "label": "Решение, с. 14",
+          "url": "https://www.imo-official.org/assets/documents/problems/2011/IMO2011SL.pdf#page=14",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1f7fae0cc74dba95dc556b5f78a5b429a8ecd70acbf7a5ffeb3018ea92331ab8"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2011-FINAL-02",
+      "paperId": "IMO-2011-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "C3 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2011/2011_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e1004eedbcdb3e9646cfe68474f67e49849837002a33b5cbf594856a868ead8c"
+        },
+        {
+          "label": "Решение, с. 32",
+          "url": "https://www.imo-official.org/assets/documents/problems/2011/IMO2011SL.pdf#page=32",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1f7fae0cc74dba95dc556b5f78a5b429a8ecd70acbf7a5ffeb3018ea92331ab8"
+        },
+        {
+          "label": "Решение, с. 33",
+          "url": "https://www.imo-official.org/assets/documents/problems/2011/IMO2011SL.pdf#page=33",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1f7fae0cc74dba95dc556b5f78a5b429a8ecd70acbf7a5ffeb3018ea92331ab8"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2011-FINAL-03",
+      "paperId": "IMO-2011-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "A6 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2011/2011_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e1004eedbcdb3e9646cfe68474f67e49849837002a33b5cbf594856a868ead8c"
+        },
+        {
+          "label": "Решение, с. 22",
+          "url": "https://www.imo-official.org/assets/documents/problems/2011/IMO2011SL.pdf#page=22",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1f7fae0cc74dba95dc556b5f78a5b429a8ecd70acbf7a5ffeb3018ea92331ab8"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2011-FINAL-04",
+      "paperId": "IMO-2011-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "C1 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2011/2011_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e1004eedbcdb3e9646cfe68474f67e49849837002a33b5cbf594856a868ead8c"
+        },
+        {
+          "label": "Решение, с. 28",
+          "url": "https://www.imo-official.org/assets/documents/problems/2011/IMO2011SL.pdf#page=28",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1f7fae0cc74dba95dc556b5f78a5b429a8ecd70acbf7a5ffeb3018ea92331ab8"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2011-FINAL-05",
+      "paperId": "IMO-2011-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "N5 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2011/2011_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e1004eedbcdb3e9646cfe68474f67e49849837002a33b5cbf594856a868ead8c"
+        },
+        {
+          "label": "Решение, с. 69",
+          "url": "https://www.imo-official.org/assets/documents/problems/2011/IMO2011SL.pdf#page=69",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1f7fae0cc74dba95dc556b5f78a5b429a8ecd70acbf7a5ffeb3018ea92331ab8"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2011-FINAL-06",
+      "paperId": "IMO-2011-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "G8 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2011/2011_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e1004eedbcdb3e9646cfe68474f67e49849837002a33b5cbf594856a868ead8c"
+        },
+        {
+          "label": "Решение, с. 61",
+          "url": "https://www.imo-official.org/assets/documents/problems/2011/IMO2011SL.pdf#page=61",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1f7fae0cc74dba95dc556b5f78a5b429a8ecd70acbf7a5ffeb3018ea92331ab8"
+        },
+        {
+          "label": "Решение, с. 62",
+          "url": "https://www.imo-official.org/assets/documents/problems/2011/IMO2011SL.pdf#page=62",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1f7fae0cc74dba95dc556b5f78a5b429a8ecd70acbf7a5ffeb3018ea92331ab8"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2011-SELECTION-01",
+      "paperId": "IMO-2011-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2011-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8244009ec9d3cc640d59b9b7688d41f1bf8e61535ba222209c340b01df3f364c"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2011-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f60b4d75e1adc677f6b07c02394ce9bb9642cd84c3277516d4fa46b95d84752d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2011-SELECTION-02",
+      "paperId": "IMO-2011-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2011-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8244009ec9d3cc640d59b9b7688d41f1bf8e61535ba222209c340b01df3f364c"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2011-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f60b4d75e1adc677f6b07c02394ce9bb9642cd84c3277516d4fa46b95d84752d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2011-SELECTION-03",
+      "paperId": "IMO-2011-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2011-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8244009ec9d3cc640d59b9b7688d41f1bf8e61535ba222209c340b01df3f364c"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2011-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f60b4d75e1adc677f6b07c02394ce9bb9642cd84c3277516d4fa46b95d84752d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2011-SELECTION-04",
+      "paperId": "IMO-2011-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2011-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8244009ec9d3cc640d59b9b7688d41f1bf8e61535ba222209c340b01df3f364c"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2011-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f60b4d75e1adc677f6b07c02394ce9bb9642cd84c3277516d4fa46b95d84752d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2011-SELECTION-05",
+      "paperId": "IMO-2011-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2011-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8244009ec9d3cc640d59b9b7688d41f1bf8e61535ba222209c340b01df3f364c"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2011-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f60b4d75e1adc677f6b07c02394ce9bb9642cd84c3277516d4fa46b95d84752d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2011-SELECTION-06",
+      "paperId": "IMO-2011-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2011-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8244009ec9d3cc640d59b9b7688d41f1bf8e61535ba222209c340b01df3f364c"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2011-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f60b4d75e1adc677f6b07c02394ce9bb9642cd84c3277516d4fa46b95d84752d"
+        }
+      ]
+    }
+  ]
+}

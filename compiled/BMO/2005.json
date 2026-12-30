@@ -1,0 +1,799 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2005,
+  "problems": [
+    {
+      "id": "BMO-2005-FINAL-01",
+      "title": "Ъглополовящи и равностранен триъгълник",
+      "type": "geometry",
+      "topic": "Ъглополовящи и равностранен триъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Вписаната в остроъгълен △ABC окръжност се допира до страните AB и AC съответно в точки D и E. Нека X и Y са пресечните точки на правата DE съответно с ъглополовящите на ∠ACB и ∠ABC, а Z e средата на страната BC. Да се докаже, че △XYZ е равностранен тогава и само тогава, когато ∠BAC = 60°.",
+      "responseType": "written",
+      "answer": "△XYZ е равностранен точно при ∠BAC = 60°.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2005-FINAL-01-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2005-FINAL-01-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-2005-FINAL-01-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-2005-FINAL-01-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-2005-FINAL-01-solution-05.png"
+          ]
+        }
+      ],
+      "solution": "Използваме центъра на вписаната окръжност и симетрията на допирните точки относно ъглополовящата при A. Сравняваме ъглите в построените триъгълници.\n\nС. 66 · 2/5\n\nС. 66 · 3/5\n\nС. 66 · 4/5\n\nС. 66 · 5/5",
+      "images": [
+        {
+          "assetId": "BMO-2005-FINAL-01-solution-01.png",
+          "role": "solution",
+          "width": 698,
+          "height": 79,
+          "alt": "Доказателство към „Ъглополовящи и равностранен триъгълник“, с. 66, част 1 от 5."
+        },
+        {
+          "assetId": "BMO-2005-FINAL-01-solution-02.png",
+          "role": "solution",
+          "width": 699,
+          "height": 227,
+          "alt": "Доказателство към „Ъглополовящи и равностранен триъгълник“, с. 66, част 2 от 5."
+        },
+        {
+          "assetId": "BMO-2005-FINAL-01-solution-03.png",
+          "role": "solution",
+          "width": 699,
+          "height": 117,
+          "alt": "Доказателство към „Ъглополовящи и равностранен триъгълник“, с. 66, част 3 от 5."
+        },
+        {
+          "assetId": "BMO-2005-FINAL-01-solution-04.png",
+          "role": "solution",
+          "width": 401,
+          "height": 358,
+          "alt": "Доказателство към „Ъглополовящи и равностранен триъгълник“, с. 66, част 4 от 5."
+        },
+        {
+          "assetId": "BMO-2005-FINAL-01-solution-05.png",
+          "role": "solution",
+          "width": 715,
+          "height": 114,
+          "alt": "Доказателство към „Ъглополовящи и равностранен триъгълник“, с. 66, част 5 от 5."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2005-FINAL-02",
+      "title": "Просто число и точен куб",
+      "type": "arithmetic",
+      "topic": "Просто число и точен куб",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички прости числа p, за които \\(p^2-p+1\\) е точен куб на цяло число.",
+      "responseType": "written",
+      "answer": "p = 19.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2005-FINAL-02-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2005-FINAL-02-solution-02.png"
+          ]
+        }
+      ],
+      "solution": "Записваме куба като \\(a^3\\) и разлагаме \\(p(p-1)=(a-1)(a^2+a+1)\\). Използваме простотата на p и ограниченията за множителите.\n\nС. 66 · 2/2",
+      "images": [
+        {
+          "assetId": "BMO-2005-FINAL-02-solution-01.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 124,
+          "alt": "Доказателство към „Просто число и точен куб“, с. 66, част 1 от 2."
+        },
+        {
+          "assetId": "BMO-2005-FINAL-02-solution-02.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 204,
+          "alt": "Доказателство към „Просто число и точен куб“, с. 66, част 2 от 2."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2005-FINAL-03",
+      "title": "Цикличен сбор на три дроби и случаи на равенство",
+      "type": "algebra",
+      "topic": "Цикличен сбор на три дроби и случаи на равенство",
+      "problemTypes": [
+        "E2",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b и c са положителни реални числа. Да се докаже неравенството \\(\\frac{a^2}b+\\frac{b^2}c+\\frac{c^2}a\\ge a+b+c+\\frac{4(a-b)^2}{a+b+c}\\). Кога се достига равенство?",
+      "responseType": "written",
+      "answer": "Равенство при a = b = c или \\(a=x_0^2b,\\ c=x_0b\\), където \\(x_0=\\frac{\\sqrt5-1}2\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2005-FINAL-03-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2005-FINAL-03-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-2005-FINAL-03-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-2005-FINAL-03-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-2005-FINAL-03-solution-05.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "BMO-2005-FINAL-03-solution-06.png"
+          ]
+        }
+      ],
+      "solution": "Преобразуваме в сбор от квадрати на разлики със знаменатели b, c и a. Прилагаме неравенството на Коши-Буняковски-Шварц и неравенството на триъгълника с условията им за равенство.\n\nС. 67 · 2/6\n\nС. 67 · 3/6\n\nС. 67 · 4/6\n\nС. 67 · 5/6\n\nС. 67 · 6/6",
+      "images": [
+        {
+          "assetId": "BMO-2005-FINAL-03-solution-01.png",
+          "role": "solution",
+          "width": 885,
+          "height": 161,
+          "alt": "Доказателство към „Цикличен сбор на три дроби и случаи на равенство“, с. 66, част 1 от 6."
+        },
+        {
+          "assetId": "BMO-2005-FINAL-03-solution-02.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 194,
+          "alt": "Доказателство към „Цикличен сбор на три дроби и случаи на равенство“, с. 67, част 2 от 6."
+        },
+        {
+          "assetId": "BMO-2005-FINAL-03-solution-03.png",
+          "role": "solution",
+          "width": 899,
+          "height": 225,
+          "alt": "Доказателство към „Цикличен сбор на три дроби и случаи на равенство“, с. 67, част 3 от 6."
+        },
+        {
+          "assetId": "BMO-2005-FINAL-03-solution-04.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 209,
+          "alt": "Доказателство към „Цикличен сбор на три дроби и случаи на равенство“, с. 67, част 4 от 6."
+        },
+        {
+          "assetId": "BMO-2005-FINAL-03-solution-05.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 240,
+          "alt": "Доказателство към „Цикличен сбор на три дроби и случаи на равенство“, с. 67, част 5 от 6."
+        },
+        {
+          "assetId": "BMO-2005-FINAL-03-solution-06.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 154,
+          "alt": "Доказателство към „Цикличен сбор на три дроби и случаи на равенство“, с. 67, част 6 от 6."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2005-FINAL-04",
+      "title": "Множество без делящи се и без взаимно прости двойки",
+      "type": "counting",
+      "topic": "Множество без делящи се и без взаимно прости двойки",
+      "problemTypes": [
+        "D2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека S е подмножество на множеството {1, 2, …, n}, n ≥ 2, такова, че S нe съдържа нито два елемента, единият от които дели другия, нито два елемента, които са взаимно прости числа. Колко е максималният възможен брой елементи на такова множество?",
+      "responseType": "written",
+      "answer": "Цялата част на \\(\\frac{n+2}4\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2005-FINAL-04-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2005-FINAL-04-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-2005-FINAL-04-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-2005-FINAL-04-solution-04.png"
+          ]
+        }
+      ],
+      "solution": "Избираме четните числа над n/2. За горната оценка заменяме подходящи малки числа с удвоените им стойности и използваме забраната за две съседни числа.\n\nС. 67 · 2/4\n\nС. 67 · 3/4\n\nС. 68 · 4/4",
+      "images": [
+        {
+          "assetId": "BMO-2005-FINAL-04-solution-01.png",
+          "role": "solution",
+          "width": 1164,
+          "height": 223,
+          "alt": "Доказателство към „Множество без делящи се и без взаимно прости двойки“, с. 67, част 1 от 4."
+        },
+        {
+          "assetId": "BMO-2005-FINAL-04-solution-02.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 205,
+          "alt": "Доказателство към „Множество без делящи се и без взаимно прости двойки“, с. 67, част 2 от 4."
+        },
+        {
+          "assetId": "BMO-2005-FINAL-04-solution-03.png",
+          "role": "solution",
+          "width": 1133,
+          "height": 90,
+          "alt": "Доказателство към „Множество без делящи се и без взаимно прости двойки“, с. 67, част 3 от 4."
+        },
+        {
+          "assetId": "BMO-2005-FINAL-04-solution-04.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 201,
+          "alt": "Доказателство към „Множество без делящи се и без взаимно прости двойки“, с. 68, част 4 от 4."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2005-SELECTION-01",
+      "title": "Цели части на произведения",
+      "type": "algebra",
+      "topic": "Цели части на произведения",
+      "problemTypes": [
+        "E1",
+        "A5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички положителни числа a и b такива, че [a[bn]] = n −1 за произволно естествено число n ([x] означава най-голямото цяло число, ненадминаващо x).",
+      "responseType": "written",
+      "answer": "ab = 1 и b > 1 е ирационално.",
+      "solution": "От x − 1 < [x] ≤ x следва abn − a − 1 < n − 1 ≤ abn. За произволно големи n това изисква ab = 1. Остава bn − b ≤ [bn] < bn. Дясното изключва рационално b. За b > 1 лявото е вярно, а при 0 < b < 1 за n = [1/(1 − b)] + 1 имаме [bn] = n − 2 < b(n − 1).",
+      "images": []
+    },
+    {
+      "id": "BMO-2005-SELECTION-02",
+      "title": "Ортоцентър и пети на перпендикуляри",
+      "type": "geometry",
+      "topic": "Ортоцентър и пети на перпендикуляри",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Точки P и Q от вътрешността на △ABC са такива, че ∠ACP = ∠BCQ и ∠CAP =∠BAQ. С D, E и F са означени петите на перпендикулярите от P съответно към правите BC, CA и AB. Да се докаже, че ако ∠DEF = 90°, то Q е ортоцентърът на △BDF.",
+      "responseType": "written",
+      "answer": "Q е ортоцентърът на △BDF.",
+      "solution": "∠BCQ = ∠ACP = ∠EDP, откъдето ED ⊥ CQ. Аналогично AQ ⊥ EF, значи ∠AQC = 90°. От ∠QCD = ∠ACP и DC/QC = PC cos ∠PCD/(AC cos ∠ACQ) = PC/AC следва △QCD ∼ △ACP. Значи ∠DQC = ∠PAC = ∠PFE и CQ ∥ EF дава DQ ∥ PF, т.е. DQ ⊥ AB. Аналогично FQ ⊥ BC.",
+      "images": []
+    },
+    {
+      "id": "BMO-2005-SELECTION-03",
+      "title": "Единствено представяне чрез разлика",
+      "type": "patterns",
+      "topic": "Единствено представяне чрез разлика",
+      "problemTypes": [
+        "B1",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Съществува ли строго растяща редица от естествени числа \\(a_1,\\ldots,a_n,\\ldots\\) така, че \\(a_n\\le n^3\\) за произволно n и всяко естествено число може да се представи по единствен начин като разлика на два члена на редицата?",
+      "responseType": "written",
+      "answer": "Да, такава редица съществува.",
+      "solution": "Започваме с 1 и 2. При 2k члена има d = k(2k − 1) различни положителни разлики. Нека m ≤ d + 1 е първата липсваща. Прибавяме x и x + m, като изключваме старите членове и отместванията им с ±m, както и стойностите, при които новите разлики със стар член повтарят стара разлика. Забранени са най-много 6k + 4kd стойности, така че x + m ≤ 6k + 4kd + d + 2 < (2k + 1)³. Подреждаме по големина и повтаряме. Границата се запазва, а всяка разлика се появява точно веднъж.",
+      "images": []
+    },
+    {
+      "id": "BMO-2005-SELECTION-04",
+      "title": "Числа във върховете на подобни многоъгълници",
+      "type": "geometry",
+      "topic": "Числа във върховете на подобни многоъгълници",
+      "problemTypes": [
+        "C6",
+        "E1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В равнината е даден изпъкнал многоъгълник P и на всяка точка от нея е съпоставено реално число. Известно е, че сумата от числата, съответстващи на върховете на произволен подобен на P многоъгълник, е равна на 0. Да се докаже, че всички числа са равни на 0.",
+      "responseType": "written",
+      "answer": "Всички числа са нули.",
+      "solution": "Около произволна точка O построяваме подобен на P n-ъгълник. На всяка отсечка от O до негов връх построяваме еднотипно ориентирано подобно копие на P. Съответните върхове на копията освен O образуват подобни на P многоъгълници чрез въртящи хомотетии с център O. Сумирането на равенствата за копията дава n пъти числото в O плюс нулеви суми за тези многоъгълници, значи числото е 0.",
+      "images": []
+    },
+    {
+      "id": "BMO-2005-SELECTION-05",
+      "title": "Двоични единици и граница",
+      "type": "patterns",
+      "topic": "Двоични единици и граница",
+      "problemTypes": [
+        "B1",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Ако \\(a_0=0\\) и \\(a_n=a_{[n/2]}+[\\frac n2]\\), n ≥ 1, да се намери \\(\\lim_{n\\to+\\infty}\\frac{a_n}{n}\\).",
+      "responseType": "written",
+      "answer": "1.",
+      "solution": "Нека w(n) брои единиците в двоичния запис. Имаме w(2k) = w(k) и w(2k + 1) = w(k) + 1. Индукция от 0 чрез двете равенства дава \\(a_n=n-w(n)\\). При t единици n ≥ 2ᵗ − 1 и затова w(n)/n клони към 0, независимо дали t е ограничено или расте.",
+      "images": []
+    },
+    {
+      "id": "BMO-2005-SELECTION-06",
+      "title": "Различни суми на подмножества",
+      "type": "counting",
+      "topic": "Различни суми на подмножества",
+      "problemTypes": [
+        "D2",
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са различни естествени числа \\(a_1\\), \\(a_2\\), …, \\(a_m\\). Да се докаже, че съществуват различни естествени числа \\(b_1\\), \\(b_2\\), …, \\(b_n\\), n ≤ m, за които са изпълнени следните две условия: (1) Всички подмножества на {\\(b_1\\), \\(b_2\\), …, \\(b_n\\)} имат различни суми на елементите си. (2) Всяко от числата \\(a_1\\), \\(a_2\\), …, \\(a_m\\) е сума на елементите на подмножество на {\\(b_1\\), \\(b_2\\), …, \\(b_n\\)}.",
+      "responseType": "written",
+      "answer": "Такива числа съществуват.",
+      "solution": "Индукция по сумата, с очевидна база 1. При четни числа делим всички на две и удвояваме получения набор. Иначе отделяме най-малкото нечетно a, изваждаме го от останалите нечетни и делим всички останали числа на две. За различните резултати прилагаме индукцията. Удвояваме получения набор и добавяме a. Така се получават всички искани суми, а при равни суми след премахване на общите членове a не участва по четност. Делението на две би противоречало на индукцията.",
+      "images": []
+    },
+    {
+      "id": "BMO-2005-SELECTION-07",
+      "title": "Ъгли в изпъкнал четириъгълник",
+      "type": "geometry",
+      "topic": "Ъгли в изпъкнал четириъгълник",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е изпъкнал четириъгълник ABCD, в който продълженията на страните AB и CD се пресичат в точка P, а продълженията на страните BC и AD се пресичат в точка Q. Точка O от вътрешността на четириъгълника е такава, че ∠BOP = ∠DOQ. Да се докаже, че ∠AOB + ∠COD = 180°",
+      "responseType": "written",
+      "answer": "∠AOB + ∠COD = 180°.",
+      "solution": "Нека φ = ∠BOP, x = φ + ∠AOD, y = φ + ∠AOB, z = ∠DOC − φ и t = ∠BOC − φ. По синусовата теорема в триъгълниците около O получаваме sin x/sin y = AQ·OD·BP/(AP·OB·QD) и sin z/sin t = QC·OB·PD/(PC·OD·QB). По Менелай за ADC и ABC с права PQ и L = PQ ∩ AC произведението е (AL/CL)(CL/AL) = 1. Значи sin x sin z = sin y sin t. Понеже сборът на четирите ъгъла е 360°, получаваме cos(x − z) = cos(y − t). Възможността x − z = t − y би поставила O на PQ, затова x − z = y − t и y + z = 180°.",
+      "images": []
+    },
+    {
+      "id": "BMO-2005-SELECTION-08",
+      "title": "Партньори за танц",
+      "type": "logic",
+      "topic": "Партньори за танц",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "В група от B младежи и G девойки е известно, че G ≥ 2B −1. Някои младежи познават някои девойки. Да се докаже, че в един танц всички младежи могат да танцуват с девойки по такъв начин, че всеки младеж, който не познава девойката, с която танцува, да познава само девойки, които не танцуват.",
+      "responseType": "written",
+      "answer": "Да, всички младежи могат да танцуват така.",
+      "solution": "Ако всяка група от s младежи познава поне s девойки, прилагаме теоремата на Хол. Иначе избираме най-голяма група S от s младежи с най-много s − 1 познати девойки L. Всяка група от t други младежи познава поне t + 1 девойки извън L по максималност на S. По Хол ги съчетаваме извън L. Остават поне G − (B − s) − (s − 1) ≥ B свободни девойки извън L. С тях танцуват младежите от S, а всички от L остават свободни.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2005-FINAL-01",
+      "paperId": "BMO-2005-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Гърция",
+      "citations": [
+        {
+          "label": "Условие, с. 22",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=22",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 66",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=66",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "СМБ, дата на финала, с. 46",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=46",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2005-FINAL-02",
+      "paperId": "BMO-2005-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Албания",
+      "citations": [
+        {
+          "label": "Условие, с. 22",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=22",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 66",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=66",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "СМБ, дата на финала, с. 46",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=46",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2005-FINAL-03",
+      "paperId": "BMO-2005-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Сърбия и Черна гора",
+      "citations": [
+        {
+          "label": "Условие, с. 22",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=22",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 66",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=66",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "СМБ, дата на финала, с. 46",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=46",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2005-FINAL-04",
+      "paperId": "BMO-2005-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Молдова",
+      "citations": [
+        {
+          "label": "Условие, с. 22",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=22",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 67",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=67",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "СМБ, дата на финала, с. 46",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=46",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2005-SELECTION-01",
+      "paperId": "BMO-2005-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 43",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=43",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 164",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=164",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2005-SELECTION-02",
+      "paperId": "BMO-2005-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 43",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=43",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 164",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=164",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2005-SELECTION-03",
+      "paperId": "BMO-2005-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 43",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=43",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 164",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=164",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2005-SELECTION-04",
+      "paperId": "BMO-2005-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 43",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=43",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 165",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=165",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2005-SELECTION-05",
+      "paperId": "BMO-2005-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 43",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=43",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 165",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=165",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2005-SELECTION-06",
+      "paperId": "BMO-2005-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 43",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=43",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 166",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=166",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2005-SELECTION-07",
+      "paperId": "BMO-2005-SELECTION",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 43",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=43",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 166",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=166",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2005-SELECTION-08",
+      "paperId": "BMO-2005-SELECTION",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 43",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=43",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 167",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=167",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    }
+  ]
+}

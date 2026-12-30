@@ -1,0 +1,235 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 1975,
+  "problems": [
+    {
+      "id": "IMO-1975-FINAL-01",
+      "title": "Минимална сума при еднаква подредба",
+      "type": "algebra",
+      "topic": "Минимална сума при еднаква подредба",
+      "problemTypes": [
+        "E2",
+        "D2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(x_i,y_i\\) за \\(i=1,2,\\ldots,n\\) са реални числа с \\(x_1\\ge x_2\\ge\\cdots\\ge x_n\\) и \\(y_1\\ge y_2\\ge\\cdots\\ge y_n\\). Докажете, че ако \\(z_1,z_2,\\ldots,z_n\\) е произволна пермутация на \\(y_1,y_2,\\ldots,y_n\\), то \\(\\sum_{i=1}^n(x_i-y_i)^2\\le\\sum_{i=1}^n(x_i-z_i)^2\\).",
+      "responseType": "written",
+      "answer": "Подреждането в еднаква посока минимизира сумата.",
+      "solution": "Ако \\(z_i<z_{i+1}\\), разменяме ги. Старата сума минус новата е \\(2(x_i-x_{i+1})(z_{i+1}-z_i)\\ge0\\). С краен брой съседни размени подреждаме z в ненарастващ ред и получаваме точно редицата y, без да увеличим сумата.",
+      "images": []
+    },
+    {
+      "id": "IMO-1975-FINAL-02",
+      "title": "Членове като положителни линейни комбинации",
+      "type": "arithmetic",
+      "topic": "Членове като положителни линейни комбинации",
+      "problemTypes": [
+        "A5",
+        "B1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(a_1,a_2,a_3,\\ldots\\) е безкрайна растяща редица от положителни цели числа. Докажете, че за всяко \\(p\\ge1\\) има безброй много членове \\(a_m\\), които могат да се запишат във вида \\(a_m=xa_p+ya_q\\) с положителни цели x и y и \\(q>p\\).",
+      "responseType": "written",
+      "answer": "Може дори да се фиксират q и \\(y=1\\).",
+      "solution": "След p има безкрайно много членове с един и същ остатък по модул \\(a_p\\), защото остатъците са краен брой. Избираме първия от тях за \\(a_q\\). За всеки следващ от същия клас \\(a_m-a_q\\) е положително кратно на \\(a_p\\). Вземаме това частно за x и 1 за y.",
+      "images": []
+    },
+    {
+      "id": "IMO-1975-FINAL-03",
+      "title": "Три външни триъгълника със зададени ъгли",
+      "type": "geometry",
+      "topic": "Три външни триъгълника със зададени ъгли",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "C3",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Върху страните на произволен триъгълник ABC са построени външно триъгълници ABR, BCP, CAQ с \\(\\angle CBP=\\angle CAQ=45^\\circ\\), \\(\\angle BCP=\\angle ACQ=30^\\circ\\), \\(\\angle ABR=\\angle BAR=15^\\circ\\). Докажете, че \\(\\angle QRP=90^\\circ\\) и \\(QR=RP\\).",
+      "responseType": "written",
+      "answer": "QRP е равнобедрен правоъгълен триъгълник с прав ъгъл при R.",
+      "solution": "В комплексната равнина полагаме \\(A=0,B=1,C=z\\) над реалната ос. От синусовата теорема \\(BP/BC=AQ/AC=\\sin30^\\circ/\\sin105^\\circ\\). Завъртаме съответните страни навън на \\(45^\\circ\\). С \\(h=(\\sqrt3-1)/2\\) получаваме \\(P=1+h(1-i)(z-1),\\ Q=h(1+i)z\\). От симетрията \\(R=(1-i\\tan15^\\circ)/2=(1-i(2-\\sqrt3))/2\\). Пряко заместване дава \\(P-R=-i(Q-R)\\), т.е. завъртане на прав ъгъл със запазване на дължината.",
+      "images": []
+    },
+    {
+      "id": "IMO-1975-FINAL-04",
+      "title": "Трикратно сумиране на цифри",
+      "type": "arithmetic",
+      "topic": "Трикратно сумиране на цифри",
+      "problemTypes": [
+        "A2",
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Когато \\(4444^{4444}\\) се запише в десетичната система, сборът от цифрите му е A. Нека B е сборът от цифрите на A. Намерете сбора от цифрите на B. (A и B се записват в десетичната система.)",
+      "responseType": "written",
+      "answer": "7.",
+      "solution": "Всяко сумиране запазва остатъка по модул 9. Числото 4444 има остатък 7, а \\(7^3\\) има остатък 1, така че при показател \\(4444=3\\cdot1481+1\\) остатъкът е 7. Степента има най-много \\(4\\cdot4444\\) цифри, значи \\(A\\le159984\\). Оттук \\(B\\le46\\), защото първата от шест цифри е най-много 1. Възможните B са 7,16,25,34,43 и всички имат сбор на цифрите 7.",
+      "images": []
+    },
+    {
+      "id": "IMO-1975-FINAL-05",
+      "title": "Рационални хорди на единична окръжност",
+      "type": "geometry",
+      "topic": "Рационални хорди на единична окръжност",
+      "problemTypes": [
+        "C6",
+        "A5",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Определете с доказателство може ли върху окръжност с единичен радиус да се намерят 1975 точки, за които разстоянието между всеки две е рационално число.",
+      "responseType": "written",
+      "answer": "Да, възможен е всеки краен брой.",
+      "solution": "Вземаме 1975 различни рационални t между 0 и 1 и определяме остри ъгли u чрез \\(\\cos u=(1-t^2)/(1+t^2)\\), \\(\\sin u=2t/(1+t^2)\\). Точките с полярни ъгли \\(2u\\) са различни, защото косинусът на u строго намалява по t. Хордата между две от тях има дължина \\(2|\\sin(u-v)|=2|\\sin u\\cos v-\\cos u\\sin v|\\), рационално число.",
+      "images": []
+    },
+    {
+      "id": "IMO-1975-FINAL-06",
+      "title": "Еднороден полином с циклична сума",
+      "type": "algebra",
+      "topic": "Еднороден полином с циклична сума",
+      "problemTypes": [
+        "E1",
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички полиноми P на две променливи със следните свойства: (i) за цяло положително n и всички реални t, x, y е изпълнено \\(P(tx,ty)=t^nP(x,y)\\) (т.е. P е еднороден от степен n), (ii) за всички реални a, b, c е изпълнено \\(P(b+c,a)+P(c+a,b)+P(a+b,c)=0\\), (iii) \\(P(1,0)=1\\).",
+      "responseType": "written",
+      "answer": "\\(P(x,y)=(x-2y)(x+y)^{n-1}\\) за всяко цяло \\(n\\ge1\\).",
+      "solution": "Фиксираме s и пишем \\(F(t)=P(s-t,t)\\). Тогава \\(F(a)+F(b)+F(s-a-b)=0\\). Сравняваме със същото равенство за \\(a+b,0\\). Получаваме, че \\(F(t)-F(0)\\) е адитивен полином, следователно линеен, както се вижда и от удвояване на аргумента. От еднородност \\(F(0)=s^n\\). Сборът за \\(s,0,0\\) дава \\(F(s)=-2s^n\\), т.е. за \\(s\\ne0\\) имаме \\(F(t)=s^n-3s^{n-1}t\\). При \\(s=x+y,t=y\\) получаваме формулата, която по непрекъснатост важи и за \\(s=0\\). В цикличния сбор общият множител е \\((a+b+c)^{n-1}\\), а линейните множители имат сбор нула. Останалите свойства са непосредствени.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-1975-FINAL-01",
+      "paperId": "IMO-1975-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1975/1975_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "91a631e26af8ebde2bfd38e215e94d6f9bf33759327127a7428c72855a10d712"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1975-FINAL-02",
+      "paperId": "IMO-1975-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1975/1975_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "91a631e26af8ebde2bfd38e215e94d6f9bf33759327127a7428c72855a10d712"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1975-FINAL-03",
+      "paperId": "IMO-1975-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1975/1975_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "91a631e26af8ebde2bfd38e215e94d6f9bf33759327127a7428c72855a10d712"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1975-FINAL-04",
+      "paperId": "IMO-1975-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1975/1975_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "91a631e26af8ebde2bfd38e215e94d6f9bf33759327127a7428c72855a10d712"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1975-FINAL-05",
+      "paperId": "IMO-1975-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1975/1975_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "91a631e26af8ebde2bfd38e215e94d6f9bf33759327127a7428c72855a10d712"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1975-FINAL-06",
+      "paperId": "IMO-1975-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1975/1975_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "91a631e26af8ebde2bfd38e215e94d6f9bf33759327127a7428c72855a10d712"
+        },
+        {
+          "label": "Условие на английски, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/1975/1975_eng.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "91a631e26af8ebde2bfd38e215e94d6f9bf33759327127a7428c72855a10d712"
+        }
+      ]
+    }
+  ]
+}

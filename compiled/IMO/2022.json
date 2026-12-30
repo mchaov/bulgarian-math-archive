@@ -1,0 +1,1294 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 2022,
+  "problems": [
+    {
+      "id": "IMO-2022-FINAL-01",
+      "title": "Преместване на вериги монети на Банката на Осло",
+      "topic": "Преместване на вериги монети на Банката на Осло",
+      "isWordProblem": true,
+      "type": "patterns",
+      "problemTypes": [
+        "B1",
+        "D2",
+        "B5"
+      ],
+      "statement": "7 точки. Банката на Осло разполага с два вида монети: алуминиеви (означени с A) и бронзови (означени с B). Петър разполага с n алуминиеви и n бронзови монети, наредени в редица по произволен начин. Ще наричаме верига последователност от монети от един и същи вид. За предварително зададено естествено число k ⩽2n Петър повтаря многократно следната операция: определя най-дългата верига, съдържаща \\(k\\)-тата монета отляво надясно, и премества всички монети от тази верига в левия край на редицата. Например, при n = 4, k = 4 и първоначална наредба AABBBABA, Петър ще получи: AABBBABA →BBBAAABA →AAABBBBA →BBBBAAAA →BBBBAAAA →… . Да се намерят всички двойки (n, k), 1 ⩽k ⩽2n, такива, че независимо от първоначалната наредба на монетите, ще се стигне до момент, в който n-те най-леви монети ще бъдат от един и същи вид.",
+      "answer": "\\(n\\le k\\le (3n+1)/2\\).",
+      "solution": "Блок е максимална верига. При \\(k<n\\) подредбата \\(A^{n-1}B^{n-1}AB\\) не се мени. При \\(k>(3n+1)/2\\) полагаме \\(a=k-n-1,b=2n-k+1\\). В \\(A^aB^bA^bB^a\\) винаги се мести последният блок, защото \\(k>2a+b,2b+a\\). Получава се цикъл от четири блока.\n\nВ посочения диапазон при повече от два блока не може да местим първия, защото \\(k\\ge n\\). Местене на вътрешен блок слива съседите му. При нечетен брой блокове местенето на последния го слива с първия. Значи без намаление на броя може да се продължи безкрайно само при четен брой \\(c\\ge 4\\) чрез завъртане на последния блок.\n\nЗа всяка дължина \\(a_i\\) тогава \\(k\\ge 2n+1-a_i\\). Сумираме: \\(k\\ge 2n+1-2n/c\\ge 3n/2+1\\), противоречие. Така неизбежно остават два блока.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2022-FINAL-02",
+      "title": "Единствен положителен партньор в неравенство",
+      "topic": "Единствен положителен партньор в неравенство",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "B5"
+      ],
+      "statement": "7 точки. Да означим с \\(\\mathbb R^+\\) множеството на положителните реални числа. Да се намерят всички функции f : \\(\\mathbb R^+\\) →\\(\\mathbb R^+\\), при които за всяко x ∈\\(\\mathbb R^+\\), съществува точно едно y ∈\\(\\mathbb R^+\\) удовлетворяващо xf(y) + yf(x) ⩽2.",
+      "answer": "\\(f(x)=1/x\\).",
+      "solution": "Ако \\(x\\ne y\\) изпълняват неравенството, по симетрия и единственост нито \\((x,x)\\), нито \\((y,y)\\) го изпълнява. Значи \\(xf(x)>1,yf(y)>1\\) и \\(xf(y)+yf(x)\\ge 2\\sqrt{xf(x)yf(y)}>2\\), противоречие. Така винаги партньорът е самото число и \\(xf(x)\\le 1\\).\n\nЗа \\(u=1/f(t)\\) имаме \\(f(u)\\le f(t)\\) и \\(tf(u)+uf(t)\\le tf(t)+1\\le 2\\). Значи \\(u=t\\), т.е. \\(f(t)=1/t\\). Обратно, \\(x/y+y/x\\ge 2\\) с равенство точно при \\(x=y\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2022-FINAL-03",
+      "title": "Окръжност от нечетни прости числа",
+      "topic": "Окръжност от нечетни прости числа",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "D2",
+        "B5"
+      ],
+      "statement": "7 точки. Нека k е естествено число, а S е крайно множество от нечетни прости числа. Да се докаже, че съществува най-много един начин (с точност до ротация и отражение) да разположим елементите на S в кръг, така че произведението на всеки две съседни числа да е от вида \\(x^2\\) + x + k за някое естествено число x.",
+      "answer": "Най-много една наредба с точност до посочените симетрии.",
+      "solution": "Допускаме и \\(x=0\\). Нека \\(r\\) е най-голямото просто число. За съсед \\(p<r\\) от \\(pr=x^2+x+k\\) следва \\(0\\le x<r\\). Квадратното сравнение \\(x^2+x+k\\equiv0\\pmod r\\) има най-много два корена, т.е. съседите са определени.\n\nЗа два такива съседа \\(p,q\\) със стойности \\(x,y\\) имаме \\(x+y=r-1\\) по Виет и \\(x-y=p-q\\) след изваждане. Значи \\(x=(r+p-q-1)/2\\) и \\(4k=2pq+2pr+2qr-p^2-q^2-r^2+1\\). По симетрия \\(pq=z^2+z+k\\) с цяло \\(z=(p+q-r-1)/2\\). При отрицателно \\(z\\) вземаме \\(-1-z\\).\n\nТака премахването на \\(r\\) оставя допустим кръг, а мястото му между \\(p,q\\) е еднозначно. Индукцията започва от множества с до три елемента. Следователно дори в разширения случай има най-много една наредба.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2022-FINAL-04",
+      "title": "Четири пресечни точки на продължения на страни",
+      "topic": "Четири пресечни точки на продължения на страни",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Даден е изпъкнал петоъгълник ABCDE, за който BC = DE. Точката T, вътрешна за ABCDE, е такава, че TB = TD, TC = TE и ∠ABT = ∠TEA. Нека правата AB пресича правите CD и CT съответно в точки P и Q, като точките P, B, A, Q върху правата са в такава последователност. Аналогично, нека правата AE пресича правите CD и DT съответно в точки R и S, като точките R, E, A, S върху правата са в такава последователност. Да се докаже, че точките P, S, Q, R лежат на една окръжност.",
+      "answer": "\\(P,S,Q,R\\) са на една окръжност.",
+      "solution": "По три страни \\(TBC\\) и \\(TDE\\) са еднакви, значи \\(\\angle BTC=\\angle DTE\\). В \\(TBQ,TES\\) имаме \\(\\angle TBQ=\\angle SET\\) и \\(\\angle QTB=180^\\circ-\\angle BTC=180^\\circ-\\angle DTE=\\angle ETS\\). От подобието \\(\\angle TSE=\\angle BQT\\) и \\(TD/TQ=TB/TQ=TE/TS=TC/TS\\).\n\nСледователно \\(TD\\cdot TS=TC\\cdot TQ\\) и \\(C,D,Q,S\\) са на окръжност. Оттук \\(\\angle DCQ=\\angle DSQ\\). В триъгълника \\(CQP\\) получаваме \\(\\angle RPQ=\\angle RCQ-\\angle PQC=\\angle DSQ-\\angle DSR=\\angle RSQ\\), което доказва твърдението.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2022-FINAL-04-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2022-FINAL-04-solution1.png",
+          "role": "solution",
+          "alt": "Еднаквите триъгълници и окръжността през C, D, Q и S.",
+          "width": 1323,
+          "height": 510
+        }
+      ]
+    },
+    {
+      "id": "IMO-2022-FINAL-05",
+      "title": "Проста степен, равна на факториел плюс простото число",
+      "topic": "Проста степен, равна на факториел плюс простото число",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "statement": "7 точки. Да се намерят всички тройки (a, b, p) от естествени числа, за които p е просто и \\(a^p=b!+p\\).",
+      "answer": "\\((2,2,2)\\) и \\((3,4,3)\\).",
+      "solution": "Ясно е \\(a>1\\). При \\(a<p\\) и \\(a\\le b\\) следва \\(a\\mid p\\), невъзможно. Ако \\(b<a<p\\), то \\(b!\\le a!<a^p-p\\).\n\nПри \\(a>p\\) е \\(b!=a^p-p>p^p-p\\ge p!\\), значи \\(b>p\\) и \\(p\\mid a\\). Тогава \\(p^2\\) не дели \\(b!\\), откъдето \\(b<2p\\). Ако \\(a<p^2\\), то \\(1<a/p<p\\) дели и \\(a^p\\), и \\(b!\\), значи дели \\(p\\), невъзможно. При \\(a\\ge p^2\\) получаваме \\(a^p\\ge p^{2p}>(2p-1)!+p\\ge b!+p\\), защото в \\((2p-1)!\\) всяка двойка \\(i,2p-i\\) има произведение под \\(p^2\\).\n\nОстава \\(a=p\\). При \\(p=2,3,5\\) проверката дава двете решения. За \\(p\\ge 7\\) е \\(b\\ge p+1\\). По формулата за показателя на 2 в разлика на степени показателят в \\(b!=p(p^{p-1}-1)\\) е равен на този в \\(((p-1)/2)(p-1)(p+1)\\). Това са три различни множителя в \\((p+1)!\\), който съдържа поне четири четни множителя, противоречие.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2022-FINAL-06",
+      "title": "Минимален брой изкачвания в Северен квадрат",
+      "topic": "Минимален брой изкачвания в Северен квадрат",
+      "isWordProblem": false,
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "D2",
+        "B3",
+        "B5"
+      ],
+      "statement": "7 точки. Дадено е естествено число n. Таблица n × n, чиито клетки са номерирани по произволен начин с числата от 1 до \\(n^2\\) ще наричаме Северен квадрат. Две клетки са съседни, ако имат обща страна. Ако всичките съседи на една клетка са с номера, по-големи от нейния, тя се нарича долина. Изкачване е последователност от една или повече клетки, такива че: (i) първата клетка е долина, (ii) всяка следваща клетка в изкачването е съседна на предходната, (iii) номерата на клетките в последователността нарастват. Да се намери, като функция на n, най-малкия брой на всички възможни изкачвания в Северен квадрат.",
+      "answer": "\\(2n^2-2n+1\\).",
+      "solution": "Записваме във всяка клетка броя изкачвания с край там. При долина той е 1, другаде е сборът от записите при съседите с по-малък номер. Има поне една долина. Във всяка от \\(2n(n-1)\\) съседни двойки клетката с по-малък номер допринася поне единица към записа в другата. Значи общият брой е поне \\(2n(n-1)+1\\).\n\nДостатъчно е да отбележим клетки, образуващи свързано дърво, а неотбелязаните да не са съседни. Номерираме дървото от корен навън и после останалите клетки. Долината е една и всяка отбелязана клетка има запис 1. Всяка двойка допринася точно единица.\n\nПри \\(n=1,2\\) отбелязваме една клетка или три във форма на Г. При \\(n\\ge 3\\) нека \\(s=1\\) за \\(n\\equiv1\\pmod3\\), иначе \\(s=2\\). В първата колона отбелязваме всички \\((1,j)\\) освен \\(j=6k+s\\), а във втората клетките \\((2,j)\\) за \\(j=6k+s-1,6k+s,6k+s+1\\). Получава се път.\n\nЗа всяка клетка \\((i,j)\\) от вида \\((2,6k+s)\\) или \\((1,6k+s+3)\\) продължаваме по реда с всички \\((l,j)\\) за \\(l>i\\) и отбелязваме \\((i+2h,j\\pm1)\\) за \\(h\\ge 0\\). Използваме само клетки в квадрата и \\(k\\ge 0\\). Добавят се клони с редуващи се странични листа. Понеже съседните клони започват в колони с различна четност, листата им не се допират и празните клетки също не са съседни. Така се постига границата.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 4,
+          "images": [
+            "IMO-2022-FINAL-06-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2022-FINAL-06-solution1.png",
+          "role": "solution",
+          "alt": "Построенията за размери от 3 до 7 и пример за номера и изкачвания при размер 5.",
+          "width": 1446,
+          "height": 315
+        }
+      ]
+    },
+    {
+      "id": "IMO-2022-SELECTION-01",
+      "title": "Делители и повторно логаритмуване",
+      "topic": "Делители и повторно логаритмуване",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E3",
+        "E5",
+        "E2",
+        "B5"
+      ],
+      "statement": "Нека τ : ℕ → ℕ и log∗: ℝ⁺ → ℕ са дефинирани чрез ∀n, τ(n) = |{k ∈ ℕ, k | n}| и ∀x ∈ ℝ⁺, log∗(x) = min{k ∈ ℕ, \\(\\underline{\\log_2\\ldots\\log_2}_{k\\text{ пъти}}(x)\\) ≤1}. Нека f : ℕ → ℕ е неограничена функция, удовлетворяваща f(τ(n)) = τ(f(n)) за всяко естествено число n. Да се докаже, че съществува b > 0 и безброй много естествени числа n, за които f(n) ≥ log∗(n) −b.",
+      "answer": "Съществува такова b > 0.",
+      "solution": "Разглеждаме най-малкото число с даден брой делители и последователните стойности на функцията τ.\n\nС. 1 · 2/3\n\nС. 1 · 3/3",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2022-SELECTION-01-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2022-SELECTION-01-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2022-SELECTION-01-solution3.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2022-SELECTION-01-solution1.png",
+          "role": "solution",
+          "alt": "Делители и повторно логаритмуване · решение, с. 1, част 1 от 3.",
+          "width": 1633,
+          "height": 221
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-01-solution2.png",
+          "role": "solution",
+          "alt": "Делители и повторно логаритмуване · решение, с. 1, част 2 от 3.",
+          "width": 976,
+          "height": 163
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-01-solution3.png",
+          "role": "solution",
+          "alt": "Делители и повторно логаритмуване · решение, с. 1, част 3 от 3.",
+          "width": 1631,
+          "height": 88
+        }
+      ]
+    },
+    {
+      "id": "IMO-2022-SELECTION-02",
+      "title": "Факториел като сбор на три степени",
+      "topic": "Факториел като сбор на три степени",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E2",
+        "E5",
+        "B5"
+      ],
+      "statement": "Да се докаже, че съществуват само краен брой четворки от естествени числа (a, b, c, n), за които е изпълнено n! = \\(a^{n-1}+b^{n-1}+c^{n-1}\\).",
+      "answer": "Четири четворки — (1, 1, 2, 3), (1, 2, 1, 3), (2, 1, 1, 3) и (2, 2, 2, 4).",
+      "solution": "При фиксирано n има краен брой възможности. При n > 100 средноаритметичното и средногеометричното дават a, b, c < (n − 1)/2. Следва пълният аргумент за простите делители и проверката за малки n.\n\nС. 1 · 2/12\n\nС. 1 · 3/12\n\nС. 1 · 4/12\n\nС. 1 · 5/12\n\nС. 2 · 6/12\n\nС. 2 · 7/12\n\nС. 2 · 8/12\n\nС. 2 · 9/12\n\nС. 2 · 10/12\n\nС. 2 · 11/12\n\nС. 2 · 12/12",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2022-SELECTION-02-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2022-SELECTION-02-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2022-SELECTION-02-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2022-SELECTION-02-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2022-SELECTION-02-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2022-SELECTION-02-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2022-SELECTION-02-solution7.png"
+          ]
+        },
+        {
+          "step": 8,
+          "images": [
+            "IMO-2022-SELECTION-02-solution8.png"
+          ]
+        },
+        {
+          "step": 9,
+          "images": [
+            "IMO-2022-SELECTION-02-solution9.png"
+          ]
+        },
+        {
+          "step": 10,
+          "images": [
+            "IMO-2022-SELECTION-02-solution10.png"
+          ]
+        },
+        {
+          "step": 11,
+          "images": [
+            "IMO-2022-SELECTION-02-solution11.png"
+          ]
+        },
+        {
+          "step": 12,
+          "images": [
+            "IMO-2022-SELECTION-02-solution12.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2022-SELECTION-02-solution1.png",
+          "role": "solution",
+          "alt": "Факториел като сбор на три степени · решение, с. 1, част 1 от 12.",
+          "width": 1632,
+          "height": 156
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-02-solution2.png",
+          "role": "solution",
+          "alt": "Факториел като сбор на три степени · решение, с. 1, част 2 от 12.",
+          "width": 1630,
+          "height": 219
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-02-solution3.png",
+          "role": "solution",
+          "alt": "Факториел като сбор на три степени · решение, с. 1, част 3 от 12.",
+          "width": 1204,
+          "height": 178
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-02-solution4.png",
+          "role": "solution",
+          "alt": "Факториел като сбор на три степени · решение, с. 1, част 4 от 12.",
+          "width": 1628,
+          "height": 174
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-02-solution5.png",
+          "role": "solution",
+          "alt": "Факториел като сбор на три степени · решение, с. 1, част 5 от 12.",
+          "width": 1631,
+          "height": 160
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-02-solution6.png",
+          "role": "solution",
+          "alt": "Факториел като сбор на три степени · решение, с. 2, част 6 от 12.",
+          "width": 1631,
+          "height": 218
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-02-solution7.png",
+          "role": "solution",
+          "alt": "Факториел като сбор на три степени · решение, с. 2, част 7 от 12.",
+          "width": 1631,
+          "height": 230
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-02-solution8.png",
+          "role": "solution",
+          "alt": "Факториел като сбор на три степени · решение, с. 2, част 8 от 12.",
+          "width": 1218,
+          "height": 178
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-02-solution9.png",
+          "role": "solution",
+          "alt": "Факториел като сбор на три степени · решение, с. 2, част 9 от 12.",
+          "width": 1632,
+          "height": 219
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-02-solution10.png",
+          "role": "solution",
+          "alt": "Факториел като сбор на три степени · решение, с. 2, част 10 от 12.",
+          "width": 1632,
+          "height": 235
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-02-solution11.png",
+          "role": "solution",
+          "alt": "Факториел като сбор на три степени · решение, с. 2, част 11 от 12.",
+          "width": 1632,
+          "height": 219
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-02-solution12.png",
+          "role": "solution",
+          "alt": "Факториел като сбор на три степени · решение, с. 2, част 12 от 12.",
+          "width": 1572,
+          "height": 117
+        }
+      ]
+    },
+    {
+      "id": "IMO-2022-SELECTION-03",
+      "title": "Допирателни към две окръжности през A",
+      "topic": "Допирателни към две окръжности през A",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Нека ω е описаната окръжност за триъгълник ABC и нека \\(\\Omega_A\\) е външновписаната му окръжност, която се допира до страната BC. Точките X и Y са пресечните точки на ω и \\(\\Omega_A\\). Точките P и Q са петите на перпендикулярите, спуснати от A към допирателните към \\(\\Omega_A\\) през точките X и Y съответно. Допирателната през P към описаната окръжност за триъгълник APX пресича допирателната през Q към описаната окръжност за триъгълник AQY в точка R. Да се докаже, че AR ⊥BC.",
+      "answer": "AR ⊥ BC.",
+      "solution": "През A прекарваме перпендикуляр към BC. Пресичаме го с успоредната на BC през края на диаметъра, срещуположен на допирната точка. Доказваме, че получената точка лежи на двете допирателни.\n\nС. 2 · 2/7\n\nС. 3 · 3/7\n\nС. 3 · 4/7\n\nС. 3 · 5/7\n\nС. 3 · 6/7\n\nС. 3 · 7/7",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2022-SELECTION-03-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2022-SELECTION-03-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2022-SELECTION-03-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2022-SELECTION-03-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2022-SELECTION-03-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2022-SELECTION-03-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2022-SELECTION-03-solution7.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2022-SELECTION-03-solution1.png",
+          "role": "solution",
+          "alt": "Допирателни към две окръжности през A · решение, с. 2, част 1 от 7.",
+          "width": 1630,
+          "height": 89
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-03-solution2.png",
+          "role": "solution",
+          "alt": "Допирателни към две окръжности през A · решение, с. 2, част 2 от 7.",
+          "width": 130,
+          "height": 36
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-03-solution3.png",
+          "role": "solution",
+          "alt": "Допирателни към две окръжности през A · решение, с. 3, част 3 от 7.",
+          "width": 915,
+          "height": 660
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-03-solution4.png",
+          "role": "solution",
+          "alt": "Допирателни към две окръжности през A · решение, с. 3, част 4 от 7.",
+          "width": 1630,
+          "height": 176
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-03-solution5.png",
+          "role": "solution",
+          "alt": "Допирателни към две окръжности през A · решение, с. 3, част 5 от 7.",
+          "width": 1549,
+          "height": 178
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-03-solution6.png",
+          "role": "solution",
+          "alt": "Допирателни към две окръжности през A · решение, с. 3, част 6 от 7.",
+          "width": 1630,
+          "height": 192
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-03-solution7.png",
+          "role": "solution",
+          "alt": "Допирателни към две окръжности през A · решение, с. 3, част 7 от 7.",
+          "width": 1630,
+          "height": 89
+        }
+      ]
+    },
+    {
+      "id": "IMO-2022-SELECTION-04",
+      "title": "Четири центъра на вписани окръжности",
+      "topic": "Четири центъра на вписани окръжности",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Даден е изпъкнал четириъгълник ABCD. Точките P и Q са вътрешни за него и са такива, че ∠PAD = ∠PCB, ∠PDA = ∠PBC, ∠QAB = ∠QCD, ∠QBA = ∠QDC. Нека I₁, I₂, I₃ и I₄ са центровете на вписаните окръжности на триъгълниците ADP, BCP, ABQ и CDQ, съответно. Да се докаже, че правите I₁I₂ и I₃I₄ са перпендикулярни.",
+      "answer": "I₁I₂ ⊥ I₃I₄.",
+      "solution": "Разглеждаме втората обща точка на описаните окръжности и използваме равенствата на ъглите.\n\nС. 3 · 2/3\n\nС. 4 · 3/3",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2022-SELECTION-04-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2022-SELECTION-04-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2022-SELECTION-04-solution3.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2022-SELECTION-04-solution1.png",
+          "role": "solution",
+          "alt": "Четири центъра на вписани окръжности · решение, с. 3, част 1 от 3.",
+          "width": 1632,
+          "height": 226
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-04-solution2.png",
+          "role": "solution",
+          "alt": "Четири центъра на вписани окръжности · решение, с. 3, част 2 от 3.",
+          "width": 1631,
+          "height": 178
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-04-solution3.png",
+          "role": "solution",
+          "alt": "Четири центъра на вписани окръжности · решение, с. 4, част 3 от 3.",
+          "width": 1632,
+          "height": 148
+        }
+      ]
+    },
+    {
+      "id": "IMO-2022-SELECTION-05",
+      "title": "Фокусник и редица от монети",
+      "topic": "Фокусник и редица от монети",
+      "isWordProblem": true,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "B5"
+      ],
+      "statement": "Очите на фокусник са завързани, докато един от зрителите избира естествено число n и подрежда 4n еднакви монети в редица, като 3n от тях сочат ези, а останалите - тура. После в залата влиза помощникът и по своя преценка преобръща m от монетите, сочещи ези. Фокусът е успешен, ако след развързване на очите на фокусника, той възстанови първоначалната редица. Да се намери най-голямото възможно m (в зависимост от n), при което фокусникът и помощникът могат да се договорят за такава стратегия, при която фокусът е винаги успешен. Забележка: Стратегията при максималната стойност на m да е експлицитна!",
+      "answer": "m = 2n.",
+      "solution": "Сравняваме броя на възможните редици преди и след преобръщането. За достигане на границата фокусникът и помощникът маркират двойки по един и същ начин.\n\nС. 4 · 2/5\n\nС. 4 · 3/5\n\nС. 4 · 4/5\n\nС. 4 · 5/5",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2022-SELECTION-05-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2022-SELECTION-05-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2022-SELECTION-05-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2022-SELECTION-05-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2022-SELECTION-05-solution5.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2022-SELECTION-05-solution1.png",
+          "role": "solution",
+          "alt": "Фокусник и редица от монети · решение, с. 4, част 1 от 5.",
+          "width": 1632,
+          "height": 214
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-05-solution2.png",
+          "role": "solution",
+          "alt": "Фокусник и редица от монети · решение, с. 4, част 2 от 5.",
+          "width": 1631,
+          "height": 233
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-05-solution3.png",
+          "role": "solution",
+          "alt": "Фокусник и редица от монети · решение, с. 4, част 3 от 5.",
+          "width": 1632,
+          "height": 218
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-05-solution4.png",
+          "role": "solution",
+          "alt": "Фокусник и редица от монети · решение, с. 4, част 4 от 5.",
+          "width": 1632,
+          "height": 224
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-05-solution5.png",
+          "role": "solution",
+          "alt": "Фокусник и редица от монети · решение, с. 4, част 5 от 5.",
+          "width": 1632,
+          "height": 131
+        }
+      ]
+    },
+    {
+      "id": "IMO-2022-SELECTION-06",
+      "title": "Заек и костенурка около кула",
+      "topic": "Заек и костенурка около кула",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "D1",
+        "A6",
+        "A5",
+        "B5"
+      ],
+      "statement": "Заек и костенурка започват да бягат около основата на квадратна кула едновременно, от един и същ връх, в една и съща посока, със скорости съответно 1 и 0 < x < 1. След време T > 0 двамата едновременно се озовават отново в същия първоначален връх. Да се намерят всички рационални стойности на x, за които по време на бягането, времето, през което костенурката вижда заека пред себе си, е xT.",
+      "answer": "1/8, 1/7, 1/5 и 3/23.",
+      "solution": "За несъкратима дроб x = p/q избираме времената за обиколка p и q. За pq минути има q − p изпреварвания, като броим старта. Според остатъка на q − p по модул 4 получаваме x = 1/8 или едно от равенствата 8p² = pq + 1 и 8p² = pq + 3.\n\nС. 4 · 2/22\n\nС. 5 · 3/22\n\nС. 5 · 4/22\n\nС. 5 · 5/22\n\nС. 5 · 6/22\n\nС. 5 · 7/22\n\nС. 5 · 8/22\n\nС. 5 · 9/22\n\nС. 5 · 10/22\n\nС. 5 · 11/22\n\nС. 5 · 12/22\n\nС. 5 · 13/22\n\nС. 6 · 14/22\n\nС. 6 · 15/22\n\nС. 6 · 16/22\n\nС. 6 · 17/22\n\nС. 6 · 18/22\n\nС. 6 · 19/22\n\nС. 6 · 20/22\n\nС. 6 · 21/22\n\nС. 6 · 22/22",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2022-SELECTION-06-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2022-SELECTION-06-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2022-SELECTION-06-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2022-SELECTION-06-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2022-SELECTION-06-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2022-SELECTION-06-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2022-SELECTION-06-solution7.png"
+          ]
+        },
+        {
+          "step": 8,
+          "images": [
+            "IMO-2022-SELECTION-06-solution8.png"
+          ]
+        },
+        {
+          "step": 9,
+          "images": [
+            "IMO-2022-SELECTION-06-solution9.png"
+          ]
+        },
+        {
+          "step": 10,
+          "images": [
+            "IMO-2022-SELECTION-06-solution10.png"
+          ]
+        },
+        {
+          "step": 11,
+          "images": [
+            "IMO-2022-SELECTION-06-solution11.png"
+          ]
+        },
+        {
+          "step": 12,
+          "images": [
+            "IMO-2022-SELECTION-06-solution12.png"
+          ]
+        },
+        {
+          "step": 13,
+          "images": [
+            "IMO-2022-SELECTION-06-solution13.png"
+          ]
+        },
+        {
+          "step": 14,
+          "images": [
+            "IMO-2022-SELECTION-06-solution14.png"
+          ]
+        },
+        {
+          "step": 15,
+          "images": [
+            "IMO-2022-SELECTION-06-solution15.png"
+          ]
+        },
+        {
+          "step": 16,
+          "images": [
+            "IMO-2022-SELECTION-06-solution16.png"
+          ]
+        },
+        {
+          "step": 17,
+          "images": [
+            "IMO-2022-SELECTION-06-solution17.png"
+          ]
+        },
+        {
+          "step": 18,
+          "images": [
+            "IMO-2022-SELECTION-06-solution18.png"
+          ]
+        },
+        {
+          "step": 19,
+          "images": [
+            "IMO-2022-SELECTION-06-solution19.png"
+          ]
+        },
+        {
+          "step": 20,
+          "images": [
+            "IMO-2022-SELECTION-06-solution20.png"
+          ]
+        },
+        {
+          "step": 21,
+          "images": [
+            "IMO-2022-SELECTION-06-solution21.png"
+          ]
+        },
+        {
+          "step": 22,
+          "images": [
+            "IMO-2022-SELECTION-06-solution22.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution1.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 4, част 1 от 22.",
+          "width": 1631,
+          "height": 247
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution2.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 4, част 2 от 22.",
+          "width": 1578,
+          "height": 103
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution3.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 5, част 3 от 22.",
+          "width": 1631,
+          "height": 199
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution4.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 5, част 4 от 22.",
+          "width": 1633,
+          "height": 237
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution5.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 5, част 5 от 22.",
+          "width": 1384,
+          "height": 209
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution6.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 5, част 6 от 22.",
+          "width": 1631,
+          "height": 207
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution7.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 5, част 7 от 22.",
+          "width": 1631,
+          "height": 225
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution8.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 5, част 8 от 22.",
+          "width": 1234,
+          "height": 141
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution9.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 5, част 9 от 22.",
+          "width": 1410,
+          "height": 205
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution10.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 5, част 10 от 22.",
+          "width": 1631,
+          "height": 239
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution11.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 5, част 11 от 22.",
+          "width": 1630,
+          "height": 157
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution12.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 5, част 12 от 22.",
+          "width": 1631,
+          "height": 196
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution13.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 5, част 13 от 22.",
+          "width": 1180,
+          "height": 114
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution14.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 6, част 14 от 22.",
+          "width": 1251,
+          "height": 223
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution15.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 6, част 15 от 22.",
+          "width": 1173,
+          "height": 194
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution16.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 6, част 16 от 22.",
+          "width": 1631,
+          "height": 244
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution17.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 6, част 17 от 22.",
+          "width": 1625,
+          "height": 179
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution18.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 6, част 18 от 22.",
+          "width": 1154,
+          "height": 182
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution19.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 6, част 19 от 22.",
+          "width": 1464,
+          "height": 162
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution20.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 6, част 20 от 22.",
+          "width": 1161,
+          "height": 154
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution21.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 6, част 21 от 22.",
+          "width": 1579,
+          "height": 84
+        },
+        {
+          "assetId": "IMO-2022-SELECTION-06-solution22.png",
+          "role": "solution",
+          "alt": "Заек и костенурка около кула · решение, с. 6, част 22 от 22.",
+          "width": 155,
+          "height": 42
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-2022-FINAL-01",
+      "paperId": "IMO-2022-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Франция · C2 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2022/2022_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2dd51b24a26bae9cecdf9df6e42fd9c109adef33f37e225e3b189d274e3feb59"
+        },
+        {
+          "label": "Решение, с. 27",
+          "url": "https://www.imo-official.org/assets/documents/problems/2022/IMO2022SL.pdf#page=27",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2ed31c9e5efecfcc796940719da86ec47edca41b7f7df75811d2269453dc86f5"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2022-FINAL-02",
+      "paperId": "IMO-2022-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Нидерландия · A3 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2022/2022_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2dd51b24a26bae9cecdf9df6e42fd9c109adef33f37e225e3b189d274e3feb59"
+        },
+        {
+          "label": "Решение, с. 13",
+          "url": "https://www.imo-official.org/assets/documents/problems/2022/IMO2022SL.pdf#page=13",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2ed31c9e5efecfcc796940719da86ec47edca41b7f7df75811d2269453dc86f5"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2022-FINAL-03",
+      "paperId": "IMO-2022-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "САЩ · N7 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2022/2022_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2dd51b24a26bae9cecdf9df6e42fd9c109adef33f37e225e3b189d274e3feb59"
+        },
+        {
+          "label": "Решение, с. 71",
+          "url": "https://www.imo-official.org/assets/documents/problems/2022/IMO2022SL.pdf#page=71",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2ed31c9e5efecfcc796940719da86ec47edca41b7f7df75811d2269453dc86f5"
+        },
+        {
+          "label": "Решение, с. 72",
+          "url": "https://www.imo-official.org/assets/documents/problems/2022/IMO2022SL.pdf#page=72",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2ed31c9e5efecfcc796940719da86ec47edca41b7f7df75811d2269453dc86f5"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2022-FINAL-04",
+      "paperId": "IMO-2022-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Словакия · G1 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2022/2022_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2dd51b24a26bae9cecdf9df6e42fd9c109adef33f37e225e3b189d274e3feb59"
+        },
+        {
+          "label": "Решение, с. 46",
+          "url": "https://www.imo-official.org/assets/documents/problems/2022/IMO2022SL.pdf#page=46",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2ed31c9e5efecfcc796940719da86ec47edca41b7f7df75811d2269453dc86f5"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2022-FINAL-05",
+      "paperId": "IMO-2022-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Белгия · N4 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2022/2022_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2dd51b24a26bae9cecdf9df6e42fd9c109adef33f37e225e3b189d274e3feb59"
+        },
+        {
+          "label": "Решение, с. 66",
+          "url": "https://www.imo-official.org/assets/documents/problems/2022/IMO2022SL.pdf#page=66",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2ed31c9e5efecfcc796940719da86ec47edca41b7f7df75811d2269453dc86f5"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2022-FINAL-06",
+      "paperId": "IMO-2022-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Сърбия · C8 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2022/2022_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2dd51b24a26bae9cecdf9df6e42fd9c109adef33f37e225e3b189d274e3feb59"
+        },
+        {
+          "label": "Решение, с. 40",
+          "url": "https://www.imo-official.org/assets/documents/problems/2022/IMO2022SL.pdf#page=40",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2ed31c9e5efecfcc796940719da86ec47edca41b7f7df75811d2269453dc86f5"
+        },
+        {
+          "label": "Решение, с. 41",
+          "url": "https://www.imo-official.org/assets/documents/problems/2022/IMO2022SL.pdf#page=41",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2ed31c9e5efecfcc796940719da86ec47edca41b7f7df75811d2269453dc86f5"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2022-SELECTION-01",
+      "paperId": "IMO-2022-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2022-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8167df66ab1a345172b95ae6ea26171ca3c42fe50839fad6293262993254e872"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2022-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9eda1e5fb6f162bdad0c3c62c1421ed12240085f3d490369131c29956fb93a44"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2022-SELECTION-02",
+      "paperId": "IMO-2022-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2022-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8167df66ab1a345172b95ae6ea26171ca3c42fe50839fad6293262993254e872"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2022-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9eda1e5fb6f162bdad0c3c62c1421ed12240085f3d490369131c29956fb93a44"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2022-SELECTION-03",
+      "paperId": "IMO-2022-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2022-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8167df66ab1a345172b95ae6ea26171ca3c42fe50839fad6293262993254e872"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2022-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9eda1e5fb6f162bdad0c3c62c1421ed12240085f3d490369131c29956fb93a44"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2022-SELECTION-04",
+      "paperId": "IMO-2022-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2022-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8167df66ab1a345172b95ae6ea26171ca3c42fe50839fad6293262993254e872"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2022-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9eda1e5fb6f162bdad0c3c62c1421ed12240085f3d490369131c29956fb93a44"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2022-SELECTION-05",
+      "paperId": "IMO-2022-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2022-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8167df66ab1a345172b95ae6ea26171ca3c42fe50839fad6293262993254e872"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2022-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9eda1e5fb6f162bdad0c3c62c1421ed12240085f3d490369131c29956fb93a44"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2022-SELECTION-06",
+      "paperId": "IMO-2022-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2022-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8167df66ab1a345172b95ae6ea26171ca3c42fe50839fad6293262993254e872"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2022-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9eda1e5fb6f162bdad0c3c62c1421ed12240085f3d490369131c29956fb93a44"
+        }
+      ]
+    }
+  ]
+}

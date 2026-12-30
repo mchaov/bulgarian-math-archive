@@ -1,0 +1,726 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "PMS",
+  "year": 2002,
+  "problems": [
+    {
+      "id": "PMS-2002-MAIN-8-01",
+      "title": "Две неравенства за положителни числа",
+      "topic": "Две неравенства за положителни числа",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се докаже, че\nа) Ако x > 0 и y > 0, то \\(\\frac{x^2}{x+y}\\ge\\frac{3x-y}4\\).\nб) Ако x > 0, y > 0 и z > 0, то \\(\\frac{x^3}{x+y}+\\frac{y^3}{y+z}+\\frac{z^3}{z+x}\\ge\\frac{xy+yz+zx}2\\)",
+      "answer": "И двете неравенства са изпълнени.",
+      "solution": "а) Имаме \\(\\frac{x^3}{x+y}-\\frac{3x-y}4=\\frac{4x^2-3x^2+xy-3xy+y^2}{4(x+y)}=\\frac{(x-y)^2}{4(x+y)}\\ge0.\\)\n\nб) От а) следва \\(\\frac{x^3}{x+y}\\ge\\frac{3x^2-xy}4\\). Аналогично \\(\\frac{y^3}{y+z}\\ge\\frac{3y^2-yz}4\\) и \\(\\frac{z^3}{z+x}\\ge\\frac{3z^2-zx}4\\). Събираме почленно и получаваме:\n\\(\\frac{x^3}{x+y}+\\frac{y^3}{y+z}+\\frac{z^3}{z+x}\\ge\\frac{3x^2-xy+3y^2-yz+3z^2-zx}4.\\)\n\nЩе използваме добре известното неравенство x² + y² + z² ≥ xy + yz + zx, което е в сила за произволни реални числа x, y и z. Тогава\n\\(\\frac{3(x^2+y^2+z^2)-xy-yz-zx}4\\ge\\frac{2(xy+yz+zx)}4=\\frac{xy+yz+zx}2,\\)\nс което задачата е решена.",
+      "images": []
+    },
+    {
+      "id": "PMS-2002-MAIN-8-02",
+      "title": "Ъгъл между двата центъра и връх",
+      "topic": "Ъгъл между двата центъра и връх",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В остроъгълния триъгълник ABC е известно, че AC > BC и AB = 2DE, където D и E са петите на височините през върховете A и B. Точките O и I са съответно центърът на описаната окръжност и центърът на вписаната окръжност на △ABC. Да се намери ∠AIO.",
+      "answer": "∠AIO = 30°.",
+      "solution": "Нека M е средата на AB. За медианите DM и EM на правоъгълните триъгълници ABD и ABE имаме MD = ME = ½ AB = ED. Следователно △MDE е равностранен. От друга страна\n∠EMD = 180° − (∠AME + ∠BMD) = 180° − [360° − 2(∠BAC + ∠ABC)] =\n= 2(∠ABC + ∠BAC) − 180° = 180° − 2∠ACB.\nОт 180° − 2∠ACB = 60° намираме ∠ACB = 60°.\n\nОттук получаваме ∠AOB = 2∠ACB = 120° и ∠AIB = 180° − ½ (∠CAB + ∠CBA) = 90° + ½ ∠ACB = 120°. Следователно A, O, I и B лежат на една окръжност. Тъй като AC > BC, то ∠ABI > ∠BAI, т.е. AI > BI. Тогава ∠AIO = ∠ABO = 30°.",
+      "images": []
+    },
+    {
+      "id": "PMS-2002-MAIN-8-03",
+      "title": "Шестнадесет делителя със сбор 4032",
+      "topic": "Шестнадесет делителя със сбор 4032",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят всички естествени числа, които притежават точно 16 делителя (включително 1 и самото число) и сборът на тези делители е 4032.",
+      "answer": "1722, 1794, 2002 и 2145.",
+      "solution": "Числото 4032 се разлага на прости множители по следния начин 4032 = 2⁶ · 3² · 7. Едно число има 16 делителя, ако има едно от следните разлагания на прости множители: p¹⁵, p⁷q, p³q³, p³qr, pqrs, където p, q, r и s са различни прости числа. Сборът на всички делители, който е 4032 = 2⁶ · 3² · 7, във всеки от петте случая се задава по следния начин:\n4032 = 1 + p + p² + … + p¹⁵ = (1 + p)(1 + p²)(1 + p⁴)(1 + p⁸)\n4032 = (1 + p + p² + … + p⁷)(1 + q) = (1 + p)(1 + p²)(1 + p⁴)(1 + q)\n4032 = (1 + p + p² + p³)(1 + q + q² + q³) = (1 + p)(1 + p²)(1 + q)(1 + q²)\n4032 = (1 + p + p² + p³)(1 + q)(1 + r) = (1 + p)(1 + p²)(1 + q)(1 + r)\n4032 = (1 + p)(1 + q)(1 + r)(1 + s)\n\nВ първите 4 случая срещаме множител 1 + p². Но числа от този вид не се делят нито на 3, нито на 4, нито на 7, а това означава, че тези случаи са невъзможни. Без ограничение ще приемем, че p < q < r < s. Да запишем първите няколко прости числа 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, … . Следователно числото 4032 трябва да се представя като произведение на четири от числата 3, 5, 6, 8, 12, 14, 18, 20, 24, 30, 32, 38, 42 … .\n\nНека p + 1 = 3. Тогава (1 + q)(1 + r)(1 + s) = 2⁶ · 3 · 7. Ако 1 + q = 4, то (1 + r)(1 + s) = 2⁴ · 3 · 7. Проверяваме 2⁴ · 3 · 7 = 6 · 56 = 8 · 42 = 12 · 28 = 14 · 24, откъдето получаваме две възможности 2 · 3 · 7 · 41 = 1722 и 2 · 3 · 13 · 23 = 1794. Ако 1 + q = 6, то (1 + r)(1 + s) = 2⁵ · 7. Проверяваме 2⁵ · 7 = 8 · 28 = 14 · 16, което не дава решение. Ако 1 + q = 8, то (1 + r)(1 + s) = 2³ · 3 · 7. Проверяваме 2³ · 3 · 7 = 12 · 14, което е единствена възможност, която дава решението 2 · 7 · 11 · 13 = 2002.\n\nНека p + 1 = 4. Тогава (1 + q)(1 + r)(1 + s) = 2⁴ · 3² · 7. Ако 1 + q = 6, то (1 + r)(1 + s) = 2³ · 3 · 7. Проверяваме 2³ · 3 · 7 = 8 · 21 = 12 · 14. От последното получаваме още едно решение 3 · 5 · 11 · 13 = 2145. Ако 1 + q ≥ 8, то (1 + q)(1 + r)(1 + s) ≥ 8 · 12 · 14 > 2⁴ · 3² · 7, което показва, че няма нови решения в този случай. Освен това поради 6 · 8 · 12 · 14 > 2⁶ · 3² · 7 следва, че освен намерените решения други няма. Следователно съществуват точно четири естествени числа с търсените свойства 1722, 1794, 2002 и 2145.",
+      "images": []
+    },
+    {
+      "id": "PMS-2002-MAIN-9-01",
+      "title": "Брой решения на уравнение с два модула",
+      "topic": "параметър и модул",
+      "type": "algebra",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Дадено е уравнението |4 − 2x| − |x + 1| = a − x.\nа) да се реши уравнението при a = 5;\nб) да се определи броят на решенията на уравнението в зависимост от реалния параметър a.",
+      "answer": "а) x ∈ (−∞; −1] ∪ {5}. б) Едно решение при a ∈ {−1} ∪ (5; +∞), две при a ∈ (−1; 5), безбройно много при a = 5, няма решение при a < −1.",
+      "solution": "Решение: а) При x ≥ 2 получаваме 2x − 4 − x − 1 = 5 − x, т.е. x = 5, което отговаря на условието на случая. При x ∈ (−1; 2) имаме 4 − 2x − x − 1 = 5 − x, т.е. x = −1, което не отговаря на x ∈ (−1; 2). При x ∈ (−1; 2) имаме 4 − 2x + x + 1 = 5 − x, чиито решения са всички x от разглеждания интервал. Отговор: x ∈ (−∞; −1] ∪ {5}.\n\nб) При x ≥ 2 получаваме 2x − 4 − x − 1 = a − x, т.е. x = (a + 5)/2, което отговаря на условието на случая при a ≥ −1. При x ∈ (−1; 2) имаме 4 − 2x − x − 1 = a − x, т.е. x = (3 − a)/2, което отговаря на x ∈ (−1; 2) при a ∈ (−1; 5). При x ∈ (−1; 2) имаме 4 − 2x + x + 1 = a − x, което има решения (и то безбройно много) само при a = 5.\n\nОтговор: Уравнението има едно решение при a ∈ {−1} ∪ (5; +∞), две решения при a ∈ (−1; 5) и безбройно много решения при a = 5; при a < −1 уравнението няма решение.",
+      "images": []
+    },
+    {
+      "id": "PMS-2002-MAIN-9-02",
+      "title": "Средни точки и пети на перпендикуляри в трапец",
+      "topic": "вписана и външно вписана окръжност",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Точки M и N са средите съответно на основите AB и CD на трапец ABCD, в който AD = BC = c. Ъглополовящите на ∠CAD и ∠ACB пресичат правата MN съответно в точки P и Q. Ако K и L са петите на перпендикулярите от P и Q към AC, да се докаже, че K, L, M и N лежат на една окръжност и да се определи радиусът ѝ.",
+      "answer": "K, L, M и N лежат на окръжност k с център O и радиус c/2.",
+      "solution": "Решение: Без ограничение на общността AB > CD. Нека O е среда на AC, а V е пресечната точка на правите AD и BC. Тогава MN е ъглополовящата на ∠AVB и значи P и Q са центровете на вписаната и на едната външно вписана окръжност на △ACV, а K и L са техните точки на допиране със страната му AC. По формулите за разстояние до точките на допиране имаме \\(AL=CK=\\frac{AC+CV-AV}2=\\frac{AC-c}2\\),\n\nоткъдето \\(OL=OK=\\frac{AC}2-\\frac{AC-c}2=\\frac c2\\). Но OM = c/2 = ON като средни отсечки в △ACD и △ABC, така че K, L, M и N лежат на окръжност k с център O и радиус c/2.",
+      "images": []
+    },
+    {
+      "id": "PMS-2002-MAIN-9-03",
+      "title": "Цяла и дробна част на квадратен корен",
+      "topic": "естествени числа и неравенства",
+      "type": "algebra",
+      "problemTypes": [
+        "E5",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят всички естествени числа n, за които е изпълнено равенството \\(n-[n\\{\\sqrt n\\}]=2\\), където [x] е цялата част на числото x (т.е. най-голямото цяло число, което не надминава x), а {x} е дробната част на числото x (т.е. {x} = x − [x]).",
+      "answer": "n = 2, 8, 15.",
+      "solution": "Решение: Ако n = p² за някое естествено число p, то √n = p и тогава \\([n\\{\\sqrt n\\}]=0\\), откъдето получаваме n = 2 – противоречие с n = p².\n\nСледователно съществува естествено число t, за което (t − 1)² < n < t². Тогава [√n] = t − 1 и като използваме, че ако a е цяло число, то [a + b] = a + [b], получаваме:\n\n\\(n-[n\\{\\sqrt n\\}]=n-[n(\\sqrt n-[\\sqrt n])]=n-[n(\\sqrt n-t+1)]=\\)\n\n\\(=n-[n\\sqrt n]+nt-n=nt-[n\\sqrt n]\\)\n\nСледователно nt = 2 + [n√n]. Нека n = t² − k и да допуснем, че k ≥ 2. Тогава \\(n\\sqrt {n+2}\\le nt\\) и тъй като 2 + [n√n] ≤ 2 + n√n, то \\(n\\sqrt {n+2}\\le 2+n\\sqrt n\\). Последното неравенство може да се запише във вида \\(n(\\sqrt {n+2}-\\sqrt n)\\le 2\\). Умножаваме двете страни с \\(\\sqrt {n+2}+\\sqrt n\\) и получаваме \\(n\\le \\sqrt {n+2}+\\sqrt n\\). Повдигаме на квадрат и като използваме, че \\(\\sqrt {n(n+2)}<n+1\\), намираме n² < 3(n + 1). Това неравенство е изпълнено само за n = 1, 2 или 3 и директна проверка показва, че само n = 2 е решение.\n\nСледователно k = 1 и тогава след аналогични преобразувания, получаваме \\(n\\le 2(\\sqrt {n+1}+\\sqrt n)\\). Тъй като \\(2(\\sqrt {n+1}+\\sqrt n)<4\\sqrt {n+1}\\), то \\(n<4\\sqrt {n+1}\\), откъдето n² − 16n − 16 < 0. Понеже n = t² − 1 получаваме n ≤ 15. Следователно възможните стойности за n са n = 3, n = 8 и n = 15. Директна проверка показва, че n = 8 и n = 15 удовлетворяват условието.",
+      "images": []
+    },
+    {
+      "id": "PMS-2002-MAIN-10-01",
+      "title": "Параметър пред първия от два радикала",
+      "topic": "необходимост и достатъчност за реално решение",
+      "type": "algebra",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят стойностите на реалния параметър a, за които уравнението \\(a\\sqrt {x^2-2x+4}-\\sqrt {x^2-2x+5}=1\\) има решение.",
+      "answer": "a ∈ (1, √3].",
+      "solution": "Решение: Ясно е, че x² − 2x + 4 > 0 и x² − 2x + 4 > 0 за всяко реално число x. Полагаме \\(u=\\sqrt {x^2-2x+4}\\). Тогава u > 0 и \\(au-1=\\sqrt {u^2+1}>0\\). Оттук (au − 1)² = u² + 1, т.е. \\(u=\\frac{2a}{a^2-1}\\), a ≠ ±1.\n\nСега от u > 0 и au − 1 > 0 следва, че a > 1. Уравнението x² − 2x + 4 = u² има реални корени при u² ≥ 3 откъдето u ≥ √3. Следователно търсените a са тези, за които a > 1 и \\(\\frac{2a}{a^2-1}\\ge \\sqrt 3\\). Оттук намираме, че a ∈ a ∈ (1, √3].",
+      "images": []
+    },
+    {
+      "id": "PMS-2002-MAIN-10-02",
+      "title": "Две ъглополовящи в изпъкнал четириъгълник",
+      "topic": "свойство на външна ъглополовяща",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Даден е изпъкнал четириъгълник ABCD, за който ∠CAD = 90°. Ъглополовящата на ∠ACD пресича BD в точка E. Да се докаже, че ако ∠BCE = 90°, то AC е ъглополовяща на ∠BAE.",
+      "answer": "AC е ъглополовяща на ∠BAE.",
+      "solution": "Решение: От условието следва, че BC е външна ъглополовяща на ∠ACD. Нека F = AC ∩ BD. Тогава \\(\\frac{DB}{FB}=\\frac{DC}{FC}=\\frac{DE}{FE}\\) (1).\n\nОт друга страна, ако точка E′ върху отсечката DF е такава, че AC е ъглополовяща на ∠BAE′, то AD е външна ъглополовяща на този ъгъл понеже ∠CAD = 90°. Следователно \\(\\frac{FE'}{FB}=\\frac{AE'}{AB}=\\frac{DE'}{DB}\\). Оттук и от (1) получаваме, че \\(\\frac{DE}{FE}=\\frac{DE'}{FE'}\\), т.е. E ≡ E′, което трябваше да докажем.",
+      "images": []
+    },
+    {
+      "id": "PMS-2002-MAIN-11-01",
+      "title": "Неравенство с най-много шест цели решения",
+      "type": "algebra",
+      "topic": "Неравенство с най-много шест цели решения",
+      "problemTypes": [
+        "E2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Намерете всички стойности на реалния параметър m, за които неравенството mx² + 8(m − 1)x + 7m − 16 ≤ 0 има най – много шест решения, които са цели числа и едно от тях е 2.",
+      "answer": "m ∈ (48/55; 32/27] ∖ {1}.",
+      "solution": "Решение: Да означим f(x) = mx² + 8(m − 1)x + 7m − 16. Неравенството f(x) ≤ 0 има краен брой цели решения точно когато m > 0. Числото 2 е негово решение тогава и само тогава, когато f(2) ≤ 0, откъдето получаваме m ≤ 32/27. Да забележим, че f(−1) = m − 8(m − 1) + 7m − 16 = −8 < 0, т.е. −1 винаги е решение на f(x) ≤ 0. Аналогично от f(−2) = −5m следва, че при m > 0 числото −2 е решение на f(x) ≤ 0.\n\nСледователно при m ∈ (0; 32/27] неравенството f(x) ≤ 0 има поне пет цели решения – числата −2, −1, 0, 1 и 2. Тъй като решенията се съдържат в затворен интервал, достатъчно е да анализираме възможностите числата −4, −3, 3 и 4 да са решения. Тъй като f(−3) = 8(1 − m) и f(3) = 40(m − 1), при m = 1 неравенството има седем цели решения. Следователно трябва да разгледаме два случая.\n\nСлучай 1. Нека m ∈ (0; 1). Тогава −3 не е, а 3 е решение. Освен това f(4) = 55m − 48 трябва да бъде положително за да не станат целите решения седем. Следователно в този случай решенията на задачата са m ∈ (48/55; 1].\n\nСлучай 2. Нека m ∈ (1; 32/27]. Тогава −3 е, а 3 не е решение. Освен това f(−4) = 16 − 9m > 0 в разглеждания интервал. Това означава, че всички стойности на m ∈ (1; 32/27] са измежду търсените.\n\nОкончателно получихме, че търсените стойности са m ∈ (48/55; 32/27] ∖ {1}.",
+      "images": []
+    },
+    {
+      "id": "PMS-2002-MAIN-11-02",
+      "title": "Прави през центъра на описаната окръжност",
+      "type": "geometry",
+      "topic": "Прави през центъра на описаната окръжност",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В остроъгълен △ABC точка O е център на описаната окръжност, а правите OA, OB и OC пресичат страните BC, CA и AB съответно в точките M, N и P, като ∠NMP = 90°.\n\nа) Докажете, че MP и MN са ъглополовящи съответно на ∠AMB и ∠AMC.\n\nб) Ако един от ъглите на △ABC е 60°, намерете другите два ъгъла.",
+      "answer": "а) MP и MN са ъглополовящи на ∠AMB и ∠AMC. б) 70° и 50°.",
+      "solution": "Решение: а) Ако ∠ANP = φ, от синусовата теорема за △AON и △CON получаваме\n\n\\(\\frac{AN}{\\sin2\\gamma}=\\frac{AO}{\\sin\\varphi}=\\frac{CO}{\\sin\\varphi}=\\frac{CN}{\\sin2\\alpha}\\), откъдето \\(\\frac{AN}{CN}=\\frac{\\sin2\\varphi}{\\sin2\\alpha}\\). Но \\(\\frac{AM}{CM}=\\frac{\\sin\\gamma}{\\cos\\beta}\\) от △ANC.\n\nОт последните две равенства намираме, че AN/CN > AM/CM ⇔ 2 cos γ cos β > sin 2α и AN/CN = AM/CM ⇔ 2 cos γ cos β = sin 2α. Аналогично AP/BP > AM/BM ⇔ 2 cos β cos β > sin 2α.\n\nАко допуснем, че AN/CN > AM/CM, то ще получим 2 cos γ cos β > sin 2α, откъдето AP/BP > AM/BM. Но тогава ∠AMN > ½∠AMC и ½∠AMP > ½∠AMB, което води до ∠NMP > 90°. Аналогично се получава противоречие и ако AN/CN < AM/CM. Следователно единствената възможност е AN/CN = AM/CM и AP/BP = AM/BM, което означава, че MP и MN са ъглополовящи на ∠AMB и ∠AMC.\n\nб) От а) следва, че 2 cos γ cos β > sin 2α. Ако α = 60° то cos(β − γ) = cos α + sin 2α = (√3 + 1)/2 > 1, което е противоречие. Ако α = 60° получаваме cos(120° − α) = sin 2α, откъдето cos(α − 30°) = sin 2α, т.е. α − 30° = 2α или α − 30° + 2α = 180°. Само от вторият случай получаваме α = 70°. Следователно другите два ъгъла са 70° и 50°.",
+      "images": []
+    },
+    {
+      "id": "PMS-2002-MAIN-11-03",
+      "title": "Целочислени точки върху окръжност",
+      "type": "geometry",
+      "topic": "Целочислени точки върху окръжност",
+      "problemTypes": [
+        "C7",
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В равнината е дадена правоъгълна координатна система Oxy с начало точка O. Една точка ще наричаме „целочислена“, ако и двете ѝ координати са цели числа. Нека A е целочислена точка, за която дължината на отсечката OA е степен на нечетно просто число. Да се докаже, че от произволно множество от целочислени точки върху окръжността с диаметър OA могат да се изберат поне половината, разстоянието между всеки две от които да е цяло число.",
+      "answer": "Поне половината имат характеристики с еднаква четност.",
+      "solution": "Решение: Нека \\(OA=p^n\\), n е естествено число. Ако координатите на A са x и y, то едното от x и y е четно, а другото – нечетно. Ако например x е нечетно, а y е четно, то лесно се вижда, че съществуват две диаметрално противоположни целочислени точки, за които диаметърът през тях е успореден на Ox. Нека тези точки са M и N, като \\(MN=d=p^n\\).\n\nНека P и Q са целочислени точки върху окръжността, а P₁ и Q₁ са техните проекции върху MN. От MP₁.NP₁ = PP₁² следва, че \\(MP_1=p^ax^2\\) и \\(NP_1=p^ay^2\\), където (x, y) = 1, а \\(p^a=(MP_1,NP_1)\\). Тогава MP² = MP₁.MN и следователно \\(MP=\\sqrt{p^a.d}.r\\) и \\(NP=\\sqrt{p^a.d}.y\\).\n\nАналогично, ако \\(MQ_1=p^b.z^2\\), \\(NQ_1=p^bt^2\\), то \\(MQ=\\sqrt{p^b.d}.z\\) и \\(NQ=\\sqrt{p^b.d}.t\\). От теоремата на Птоломей намираме PQ.d = MQ.PN − MP.NQ, откъдето \\(PQ=\\sqrt{p^{a+b}}(xz+yt)\\). Ако P и Q са в различни полуравнини, то \\(PQ=\\sqrt{p^{a+b}}(xz+yt)\\).\n\nСледователно можем да характеризираме всяка точка със съответната стапан на p в представянето по-горе, като разстоянието между две точки е цяло число точно когато степените са от една и съща четност. Характеристиката на M и N е числото n. Сега твърдението следва непосредствено от факта, че от произволно множество от цели числа, поне половината са с еднаква четност.",
+      "images": []
+    },
+    {
+      "id": "PMS-2002-MAIN-12-01",
+      "title": "Кубове на страните на триъгълник",
+      "type": "algebra",
+      "topic": "Кубове на страните на триъгълник",
+      "problemTypes": [
+        "E2",
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Дадено е неравенството a³ + b³ + c³ < k(a + b + c)(ab + bc + ca), където a, b, c са страни в триъгълник, а k е реално число.\n\nа) Да се докаже неравенството при k = 1.\n\nб) Да се намери възможно най-малката стойност на k, за която неравенството е изпълнено за всеки триъгълник.",
+      "answer": "Най-малката възможна стойност на k е 1.",
+      "solution": "Решение: а) Неравенството следва от тъждеството\n\na³ + b³ + c³ − (a + b + c)(ab + bc + ca) = a²(a − b − c) + b²(b − c − a) + c²(c − a − b) − 3abc.\n\nб) Ако a = b = 1, то \\(k>\\frac{2+c^3}{(2+c)(1+2c)}=1-\\frac{5t^2+2t-1}{2t^3+5t^2+2t}=1-f(t)\\), където t = 1/c.\n\nПонеже \\(\\lim_{t\\to x} f(t)=0\\), то заключаваме, че k ≥ 1.\n\nОт а) следва, че най-малката възможна стойност на k е 1.",
+      "images": []
+    },
+    {
+      "id": "PMS-2002-MAIN-12-02",
+      "title": "Медиани и ъглополовяща при единична хипотенуза",
+      "type": "geometry",
+      "topic": "Медиани и ъглополовяща при единична хипотенуза",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "E3",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Даден е правоъгълен триъгълник ABC с прав ъгъл при върха C и хипотенуза 1. Да се намери най-голямата възможна стойност на лицето на триъгълника, който се получава при пресичането на медианите през върховете A и B и ъглополовящата през върха C.",
+      "answer": "1/150.",
+      "solution": "Решение: Нека за определеност ∠BAC ≥ 45°. Да означим с T и K съответно средите на BC и AC, а ъглополовящата през C с l. Нека AT ∩ BK = N, AT ∩ l = M и BK ∩ l = P. Тогава от свойството на ъглополовящата получаваме \\(\\frac{S_{AMC}}{S_{ATC}}=\\frac{AM}{AT}=\\frac{2\\cos\\alpha}{2\\cos\\alpha+\\sin\\alpha}\\),\n\nоткъдето \\(S_{AMC}=\\frac{2\\cos\\alpha}{2\\cos\\alpha+\\sin\\alpha}\\cdot\\frac12 S_{ABC}\\). Аналогично \\(S_{BPC}=\\frac{2\\sin\\alpha}{2\\sin\\alpha+\\cos\\alpha}\\cdot\\frac12 S_{ABC}\\).\n\nТогава \\(S_{MNP}=\\frac23S_{ABC}-S_{AMC}-S_{BPC}=\\frac16\\cdot\\frac{\\sin2\\alpha-\\sin^2 2\\alpha}{5\\sin2\\alpha+4}\\). Следователно трябва да намерим максимума на функцията \\(f(t)=\\frac{1x-x^2}{65x+1}\\) при x ∈ (0; 1]. Тъй като производната на тази функция е \\(\\frac16\\cdot\\frac{-5x^2-8x+4}{(5x+4)^2}\\), то тя има максимум при x = 2/5.\n\nСледователно търсеният максимум е f(2/5) = 1/150.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "PMS-2002-MAIN-8-01",
+      "paperId": "PMS-2002-MAIN-8",
+      "position": "8.1",
+      "number": "8.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "abadf6376a40746dda832f953925b3d2781a12ccccfe82d37a3204e7f59b8eda"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "338a0f875e4d3bf360e189b536a81aabdc5b844ae3bb8449dd40bc969ce7a13e"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2002-MAIN-8-02",
+      "paperId": "PMS-2002-MAIN-8",
+      "position": "8.2",
+      "number": "8.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "abadf6376a40746dda832f953925b3d2781a12ccccfe82d37a3204e7f59b8eda"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "338a0f875e4d3bf360e189b536a81aabdc5b844ae3bb8449dd40bc969ce7a13e"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2002-MAIN-8-03",
+      "paperId": "PMS-2002-MAIN-8",
+      "position": "8.3",
+      "number": "8.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "abadf6376a40746dda832f953925b3d2781a12ccccfe82d37a3204e7f59b8eda"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-8-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "338a0f875e4d3bf360e189b536a81aabdc5b844ae3bb8449dd40bc969ce7a13e"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2002-MAIN-9-01",
+      "paperId": "PMS-2002-MAIN-9",
+      "position": "9.1",
+      "number": "9.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7fcae3a814365fee85836c07aae56b9a7bda0abddb6add8b94f21ea1faa548ad"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cbfa09efa958c77f4e6d6c45f5ebe5166ef5d410327ee15c8a1176e742b13756"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2002-MAIN-9-02",
+      "paperId": "PMS-2002-MAIN-9",
+      "position": "9.2",
+      "number": "9.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7fcae3a814365fee85836c07aae56b9a7bda0abddb6add8b94f21ea1faa548ad"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cbfa09efa958c77f4e6d6c45f5ebe5166ef5d410327ee15c8a1176e742b13756"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2002-MAIN-9-03",
+      "paperId": "PMS-2002-MAIN-9",
+      "position": "9.3",
+      "number": "9.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7fcae3a814365fee85836c07aae56b9a7bda0abddb6add8b94f21ea1faa548ad"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cbfa09efa958c77f4e6d6c45f5ebe5166ef5d410327ee15c8a1176e742b13756"
+        },
+        {
+          "label": "Решения, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-9-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cbfa09efa958c77f4e6d6c45f5ebe5166ef5d410327ee15c8a1176e742b13756"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2002-MAIN-9-03",
+      "paperId": "PMS-2002-MAIN-10",
+      "position": "10.3",
+      "number": "10.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Математически турнир „Атанас Радев“ · Ямбол · копие от „Заная“ · Виж задача 9.3.",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4261e71a8b74a0e12abf003fbda1028225050553a25d1ec2951c8af367935c69"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c6c338aa79f7b0d69c54d8189cb527711cf24f03bbfd11ff88e7943b87cd901"
+        },
+        {
+          "label": "Решения, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-10-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c6c338aa79f7b0d69c54d8189cb527711cf24f03bbfd11ff88e7943b87cd901"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2002-MAIN-10-01",
+      "paperId": "PMS-2002-MAIN-10",
+      "position": "10.1",
+      "number": "10.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Математически турнир „Атанас Радев“ · Ямбол · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4261e71a8b74a0e12abf003fbda1028225050553a25d1ec2951c8af367935c69"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c6c338aa79f7b0d69c54d8189cb527711cf24f03bbfd11ff88e7943b87cd901"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2002-MAIN-10-02",
+      "paperId": "PMS-2002-MAIN-10",
+      "position": "10.2",
+      "number": "10.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Математически турнир „Атанас Радев“ · Ямбол · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4261e71a8b74a0e12abf003fbda1028225050553a25d1ec2951c8af367935c69"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c6c338aa79f7b0d69c54d8189cb527711cf24f03bbfd11ff88e7943b87cd901"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2002-MAIN-11-01",
+      "paperId": "PMS-2002-MAIN-11",
+      "position": "11.1",
+      "number": "11.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Петър Бойваленков · МОН, СМБ · Математически турнир „Атанас Радев“ Ямбол · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "40021c2944f12ee4ef2ff8784f0acea5e5f89cf5015663609011eff4c23a14ec"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6952ec470d106b234d1d16435ccf49fd956f0932afa44e53e1bed9303e5657c0"
+        },
+        {
+          "label": "Автори, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdea465445f738e7fe215845e43e1710aadf906a9666e347825ce666c7db48c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2002-MAIN-11-02",
+      "paperId": "PMS-2002-MAIN-11",
+      "position": "11.2",
+      "number": "11.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Александър Иванов · МОН, СМБ · Математически турнир „Атанас Радев“ Ямбол · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "40021c2944f12ee4ef2ff8784f0acea5e5f89cf5015663609011eff4c23a14ec"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6952ec470d106b234d1d16435ccf49fd956f0932afa44e53e1bed9303e5657c0"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6952ec470d106b234d1d16435ccf49fd956f0932afa44e53e1bed9303e5657c0"
+        },
+        {
+          "label": "Автори, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdea465445f738e7fe215845e43e1710aadf906a9666e347825ce666c7db48c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2002-MAIN-11-03",
+      "paperId": "PMS-2002-MAIN-11",
+      "position": "11.3",
+      "number": "11.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Александър Иванов · МОН, СМБ · Математически турнир „Атанас Радев“ Ямбол · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "40021c2944f12ee4ef2ff8784f0acea5e5f89cf5015663609011eff4c23a14ec"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6952ec470d106b234d1d16435ccf49fd956f0932afa44e53e1bed9303e5657c0"
+        },
+        {
+          "label": "Автори, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdea465445f738e7fe215845e43e1710aadf906a9666e347825ce666c7db48c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2002-MAIN-11-03",
+      "paperId": "PMS-2002-MAIN-12",
+      "position": "12.3",
+      "number": "12.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Александър Иванов · МОН, СМБ · Математически турнир „Атанас Радев“ Ямбол · копие от „Заная“ · Виж задача 11.3.",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8d059fba6b15b3795fa89430c4cef48eb3460e86657b28644f555e5a68e0a9af"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdea465445f738e7fe215845e43e1710aadf906a9666e347825ce666c7db48c"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdea465445f738e7fe215845e43e1710aadf906a9666e347825ce666c7db48c"
+        },
+        {
+          "label": "Задача 11.3, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "40021c2944f12ee4ef2ff8784f0acea5e5f89cf5015663609011eff4c23a14ec"
+        },
+        {
+          "label": "Решение на задача 11.3, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6952ec470d106b234d1d16435ccf49fd956f0932afa44e53e1bed9303e5657c0"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2002-MAIN-12-01",
+      "paperId": "PMS-2002-MAIN-12",
+      "position": "12.1",
+      "number": "12.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Сава Гроздев и Светлозар Дойчев · МОН, СМБ · Математически турнир „Атанас Радев“ Ямбол · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8d059fba6b15b3795fa89430c4cef48eb3460e86657b28644f555e5a68e0a9af"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdea465445f738e7fe215845e43e1710aadf906a9666e347825ce666c7db48c"
+        },
+        {
+          "label": "Автори, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdea465445f738e7fe215845e43e1710aadf906a9666e347825ce666c7db48c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2002-MAIN-12-02",
+      "paperId": "PMS-2002-MAIN-12",
+      "position": "12.2",
+      "number": "12.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Александър Иванов · МОН, СМБ · Математически турнир „Атанас Радев“ Ямбол · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8d059fba6b15b3795fa89430c4cef48eb3460e86657b28644f555e5a68e0a9af"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdea465445f738e7fe215845e43e1710aadf906a9666e347825ce666c7db48c"
+        },
+        {
+          "label": "Автори, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bfdea465445f738e7fe215845e43e1710aadf906a9666e347825ce666c7db48c"
+        }
+      ]
+    }
+  ]
+}

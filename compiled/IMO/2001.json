@@ -1,0 +1,233 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 2001,
+  "problems": [
+    {
+      "id": "IMO-2001-FINAL-01",
+      "title": "Остър сбор от два ъгъла",
+      "topic": "Остър сбор от два ъгъла",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "statement": "7 точки. Нека \\(ABC\\) е остроъгълен триъгълник с център на описаната окръжност \\(O\\). Нека \\(P\\) върху \\(BC\\) е петата на височината от \\(A\\). Да предположим, че \\(\\angle BCA\\ge\\angle ABC+30^\\circ\\). Докажете, че \\(\\angle CAB+\\angle COP<90^\\circ\\).",
+      "answer": "\\(\\angle CAB+\\angle COP<90^\\circ\\).",
+      "solution": "Нека \\(M\\) е средата на \\(BC\\), а \\(R\\) е описаният радиус. По синусова теорема \\(BP=AB\\cos B=2R\\sin C\\cos B\\) и \\(BM=R\\sin A=R\\sin(B+C)\\). Значи \\(BP-BM=R\\sin(C-B)\\ge R/2\\). Тогава \\(OP\\ge MP\\ge R/2\\), а \\(PC=MC-MP<R/2\\) поради острия ъгъл при \\(A\\). В \\(COP\\) следва \\(\\angle COP<\\angle OCP=90^\\circ-A\\), както се иска.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2001-FINAL-02",
+      "title": "Сума на дроби с квадратни корени",
+      "topic": "Сума на дроби с квадратни корени",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "A6",
+        "B5"
+      ],
+      "statement": "7 точки. Докажете, че \\(\\frac{a}{\\sqrt{a^2+8bc}}+\\frac{b}{\\sqrt{b^2+8ca}}+\\frac{c}{\\sqrt{c^2+8ab}}\\ge1\\) за всички положителни реални числа \\(a,b,c\\).",
+      "answer": "Сумата е поне 1.",
+      "solution": "Нека \\(s=a+b+c\\). По изпъкналостта на \\(1/\\sqrt t\\) за \\(t>0\\) с тегла \\(a/s,b/s,c/s\\) лявата страна е поне \\(s^{3/2}/\\sqrt{a^3+b^3+c^3+24abc}\\). По неравенството между средните сборът \\(a^2b+a^2c+b^2a+b^2c+c^2a+c^2b\\) е поне \\(6abc\\). Затова след разкриване \\(s^3\\ge a^3+b^3+c^3+24abc\\), което е достатъчно.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2001-FINAL-03",
+      "title": "Обща задача на момичета и момчета",
+      "topic": "Обща задача на момичета и момчета",
+      "isWordProblem": true,
+      "type": "counting",
+      "problemTypes": [
+        "B2",
+        "D2",
+        "B5"
+      ],
+      "statement": "7 точки. Двадесет и едно момичета и двадесет и едно момчета участвали в математическо състезание. Всеки състезател решил най-много шест задачи. За всяко момиче и всяко момче имало поне една задача, решена и от двамата. Докажете, че имало задача, решена от поне три момичета и поне три момчета.",
+      "answer": "Такава задача непременно е имало.",
+      "solution": "В таблица \\(21\\times21\\) по момичета и момчета записваме за всяка двойка една обща задача. Всеки ред и стълб съдържа най-много шест различни номера. Да допуснем противното. В бяло оцветяваме номерата, срещащи се в поне три реда, а останалите в черно. Белите се срещат в най-много два стълба.\n\nВъв всеки ред някой номер е записан поне три пъти и е черен. Значи остават най-много пет бели номера по най-много два пъти. Във всеки стълб аналогично има поне един бял номер и до десет черни клетки. Общо получаваме най-много \\(21\\cdot10+21\\cdot10=420<441\\) клетки, противоречие.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2001-FINAL-04",
+      "title": "Две пермутации с еднакъв остатък",
+      "topic": "Две пермутации с еднакъв остатък",
+      "isWordProblem": false,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "A5",
+        "B5"
+      ],
+      "statement": "7 точки. Нека \\(n\\) е нечетно цяло число, по-голямо от 1, а \\(k_1,k_2,\\ldots,k_n\\) са дадени цели числа. За всяка от \\(n!\\) пермутации \\(a=(a_1,a_2,\\ldots,a_n)\\) на \\(1,2,\\ldots,n\\) полагаме \\(S(a)=\\sum_{i=1}^n k_ia_i\\). Докажете, че има две пермутации \\(b\\) и \\(c\\), \\(b\\ne c\\), такива че \\(n!\\) дели \\(S(b)-S(c)\\).",
+      "answer": "Има две различни пермутации с еднакъв остатък по модул \\(n!\\).",
+      "solution": "Нека \\(M=n!\\). Във всяка позиция всяко число се появява \\((n-1)!\\) пъти. Значи сборът на всички \\(S(a)\\) е \\(M(n+1)(\\sum k_i)/2\\), кратен на \\(M\\), защото \\(n\\) е нечетно. Ако остатъците бяха различни, сборът щеше да е сравним с \\(M(M-1)/2\\) по модул \\(M\\), което за четно \\(M\\) има остатък \\(M/2\\). Противоречие.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2001-FINAL-05",
+      "title": "Ъгли при равни суми на отсечки",
+      "topic": "Ъгли при равни суми на отсечки",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "E4",
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. В триъгълника \\(ABC\\) нека \\(AP\\) е ъглополовяща на \\(\\angle BAC\\) с \\(P\\) върху \\(BC\\), а \\(BQ\\) е ъглополовяща на \\(\\angle ABC\\) с \\(Q\\) върху \\(CA\\). Известно е, че \\(\\angle BAC=60^\\circ\\) и \\(AB+BP=AQ+QB\\). Какви са възможните ъгли на триъгълника \\(ABC\\)?",
+      "answer": "\\(A=60^\\circ,B=80^\\circ,C=40^\\circ\\).",
+      "solution": "Нека \\(AB=1\\), \\(x=B/2\\in(0^\\circ,60^\\circ)\\), \\(s=\\sin x,c=\\cos x\\). По синусова теорема \\(BP=\\sin30^\\circ/\\sin(150^\\circ-2x)\\), \\(AQ+QB=(\\sin x+\\sin60^\\circ)/\\sin(120^\\circ-x)\\).\n\nЗаместваме в равенството, умножаваме по знаменателите и разкриваме синусите. След съкращаване на \\(2c-1>0\\) се получава \\(\\sqrt3(2c^2-1)=2s(1-c)\\). Квадратирането и \\(s^2=1-c^2\\) дават \\((2c-1)(8c^3-6c+1)=0\\), т.е. \\(\\cos3x=-1/2\\).\n\nВ посочения интервал следва \\(x=40^\\circ\\). При него двете страни преди квадратирането са положителни и следователно равни. Така решението е допустимо и единствено.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2001-FINAL-06",
+      "title": "Съставен сбор от произведения",
+      "topic": "Съставен сбор от произведения",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E1",
+        "B5"
+      ],
+      "statement": "7 точки. Нека \\(a,b,c,d\\) са цели числа с \\(a>b>c>d>0\\). Да предположим, че \\(ac+bd=(b+d+a-c)(b+d-a+c)\\). Докажете, че \\(ab+cd\\) не е просто число.",
+      "answer": "\\(ab+cd\\) е съставно.",
+      "solution": "Нека \\(X=ab+cd,Y=ac+bd,Z=ad+bc\\). Разликите \\(X-Y=(a-d)(b-c)\\) и \\(Y-Z=(a-b)(c-d)\\) са положителни. От условието \\(a^2-ac+c^2=b^2+bd+d^2\\). Умножаваме дясната страна по \\(ac\\), а лявата по \\(bd\\) и събираме: \\(Y(b^2+bd+d^2)=XZ\\). Ако \\(X\\) е просто, то е взаимно просто с по-малкото \\(Y\\). Значи \\(Y\\) дели \\(Z\\), което е невъзможно при \\(0<Z<Y\\).",
+      "responseType": "written",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-2001-FINAL-01",
+      "paperId": "IMO-2001-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · първи ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2001/2001_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e96730ecd9049d2db09d9f9c2ea6710d36dc87c2ebd42221bdc3bdbf5d8f6446"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2001-FINAL-02",
+      "paperId": "IMO-2001-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · първи ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2001/2001_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e96730ecd9049d2db09d9f9c2ea6710d36dc87c2ebd42221bdc3bdbf5d8f6446"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2001-FINAL-03",
+      "paperId": "IMO-2001-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · първи ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2001/2001_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e96730ecd9049d2db09d9f9c2ea6710d36dc87c2ebd42221bdc3bdbf5d8f6446"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2001-FINAL-04",
+      "paperId": "IMO-2001-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · втори ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2001/2001_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e96730ecd9049d2db09d9f9c2ea6710d36dc87c2ebd42221bdc3bdbf5d8f6446"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2001-FINAL-05",
+      "paperId": "IMO-2001-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · втори ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2001/2001_eng.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e96730ecd9049d2db09d9f9c2ea6710d36dc87c2ebd42221bdc3bdbf5d8f6446"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2001-FINAL-06",
+      "paperId": "IMO-2001-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · втори ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2001/2001_eng.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e96730ecd9049d2db09d9f9c2ea6710d36dc87c2ebd42221bdc3bdbf5d8f6446"
+        }
+      ]
+    }
+  ]
+}

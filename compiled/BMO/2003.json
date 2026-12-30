@@ -1,0 +1,588 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2003,
+  "problems": [
+    {
+      "id": "BMO-2003-FINAL-01",
+      "title": "Сума на произволни 2003 от 4004 числа",
+      "type": "arithmetic",
+      "topic": "Сума на произволни 2003 от 4004 числа",
+      "problemTypes": [
+        "A5",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Съществува ли множество от 4004 естествени числа такова, че сумата на кои да са 2003 негови елемента не се дели на 2003?",
+      "responseType": "written",
+      "answer": "Да, например числата 2003k и 2003k + 1 за k от 1 до 2002.",
+      "solution": "Ще покажем, че множеството A = {2003k, 2003k + 1, k = 1, 2, …, 2002} има исканото свойство. Ако изберем t елемента с остатък 1 и 2003 − t елемента с остатък 0 при деление на 2003, то сумата на тези 2003 числа дава остатък t при деление на 2003 и понеже 1 ≤ t ≤ 2002, то t не се дели на 2003.",
+      "images": []
+    },
+    {
+      "id": "BMO-2003-FINAL-02",
+      "title": "Точки върху допирателна и симетрали",
+      "type": "geometry",
+      "topic": "Точки върху допирателна и симетрали",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е △ABC с AB ≠ AC. Допирателната през точка A към описаната около триъгълника окръжност пресича правата BC в точка D. Точките E и F съответно върху симетралите на страните AB и AC са такива, че BE и CF са перпендикулярни на BC. Да се докаже, че точките D, E и F лежат на една права.",
+      "responseType": "written",
+      "answer": "Точките D, E и F лежат на една права.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2003-FINAL-02-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2003-FINAL-02-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-2003-FINAL-02-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-2003-FINAL-02-solution-04.png"
+          ]
+        }
+      ],
+      "solution": "Изразяваме BE и CF чрез синуси, след което прилагаме синусовата теорема в △ABD и △ADC. Получаваме подобието на △DBE и △DCF.\n\nС. 63 · 2/4\n\nС. 63 · 3/4\n\nС. 63 · 4/4",
+      "images": [
+        {
+          "assetId": "BMO-2003-FINAL-02-solution-01.png",
+          "role": "solution",
+          "width": 699,
+          "height": 197,
+          "alt": "Доказателство към „Точки върху допирателна и симетрали“, с. 63, част 1 от 4."
+        },
+        {
+          "assetId": "BMO-2003-FINAL-02-solution-02.png",
+          "role": "solution",
+          "width": 699,
+          "height": 246,
+          "alt": "Доказателство към „Точки върху допирателна и симетрали“, с. 63, част 2 от 4."
+        },
+        {
+          "assetId": "BMO-2003-FINAL-02-solution-03.png",
+          "role": "solution",
+          "width": 699,
+          "height": 242,
+          "alt": "Доказателство към „Точки върху допирателна и симетрали“, с. 63, част 3 от 4."
+        },
+        {
+          "assetId": "BMO-2003-FINAL-02-solution-04.png",
+          "role": "solution",
+          "width": 406,
+          "height": 608,
+          "alt": "Доказателство към „Точки върху допирателна и симетрали“, с. 63, част 4 от 4."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2003-FINAL-03",
+      "title": "Функционално уравнение за рационални аргументи",
+      "type": "algebra",
+      "topic": "Функционално уравнение за рационални аргументи",
+      "problemTypes": [
+        "E3",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички функции f : Q → R такива, че: (i) f(x + y) −yf(x) −xf(y) = f(x)f(y) −x −y + xy за всички x, y ∈ Q; (ii) f(x) = 2f(x + 1) + 2 + x за всяко x ∈ Q; (iii) f(1) > −1. (Q е множеството на рационалните числа, а R е множеството на реалните числа.)",
+      "responseType": "written",
+      "answer": "\\(f(x)=2^{-x}-x\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2003-FINAL-03-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2003-FINAL-03-solution-02.png"
+          ]
+        }
+      ],
+      "solution": "Записваме първото равенство чрез сумата f(x) + x. Второто условие определя основата на степенната зависимост.\n\nС. 63 · 2/2",
+      "images": [
+        {
+          "assetId": "BMO-2003-FINAL-03-solution-01.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 237,
+          "alt": "Доказателство към „Функционално уравнение за рационални аргументи“, с. 63, част 1 от 2."
+        },
+        {
+          "assetId": "BMO-2003-FINAL-03-solution-02.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 135,
+          "alt": "Доказателство към „Функционално уравнение за рационални аргументи“, с. 63, част 2 от 2."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2003-FINAL-04",
+      "title": "Пресечни точки на диагонал с квадратна мрежа",
+      "type": "measurement",
+      "topic": "Пресечни точки на диагонал с квадратна мрежа",
+      "problemTypes": [
+        "C2",
+        "C6",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека m и n са взаимно прости нечетни естествени числа. Правоъгълник ABCD със страни AB = m и AD = n е разделен на mn единични квадратчета. С \\(A_1,A_2,\\ldots,A_k\\) са означени последователните пресечни точки на диагонала AC със страните на единичните квадратчета (\\(A_1=A,\\ A_k=C\\)). Да се докаже, че \\(\\sum_{i=1}^{k-1}(-1)^{i+1}A_iA_{i+1}=\\frac{\\sqrt{m^2+n^2}}{mn}\\).",
+      "responseType": "written",
+      "answer": "\\(\\frac{\\sqrt{m^2+n^2}}{mn}\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2003-FINAL-04-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2003-FINAL-04-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-2003-FINAL-04-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-2003-FINAL-04-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-2003-FINAL-04-solution-05.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "BMO-2003-FINAL-04-solution-06.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "BMO-2003-FINAL-04-solution-07.png"
+          ]
+        },
+        {
+          "step": 8,
+          "images": [
+            "BMO-2003-FINAL-04-solution-08.png"
+          ]
+        }
+      ],
+      "solution": "Разглеждаме последователните части от диагонала и групираме дължините им със съответния знак. Използваме, че m и n са взаимно прости и нечетни.\n\nС. 64 · 2/8\n\nС. 64 · 3/8\n\nС. 64 · 4/8\n\nС. 64 · 5/8\n\nС. 64 · 6/8\n\nС. 64 · 7/8\n\nС. 64 · 8/8",
+      "images": [
+        {
+          "assetId": "BMO-2003-FINAL-04-solution-01.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 199,
+          "alt": "Доказателство към „Пресечни точки на диагонал с квадратна мрежа“, с. 63, част 1 от 8."
+        },
+        {
+          "assetId": "BMO-2003-FINAL-04-solution-02.png",
+          "role": "solution",
+          "width": 1148,
+          "height": 237,
+          "alt": "Доказателство към „Пресечни точки на диагонал с квадратна мрежа“, с. 64, част 2 от 8."
+        },
+        {
+          "assetId": "BMO-2003-FINAL-04-solution-03.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 237,
+          "alt": "Доказателство към „Пресечни точки на диагонал с квадратна мрежа“, с. 64, част 3 от 8."
+        },
+        {
+          "assetId": "BMO-2003-FINAL-04-solution-04.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 215,
+          "alt": "Доказателство към „Пресечни точки на диагонал с квадратна мрежа“, с. 64, част 4 от 8."
+        },
+        {
+          "assetId": "BMO-2003-FINAL-04-solution-05.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 241,
+          "alt": "Доказателство към „Пресечни точки на диагонал с квадратна мрежа“, с. 64, част 5 от 8."
+        },
+        {
+          "assetId": "BMO-2003-FINAL-04-solution-06.png",
+          "role": "solution",
+          "width": 1138,
+          "height": 203,
+          "alt": "Доказателство към „Пресечни точки на диагонал с квадратна мрежа“, с. 64, част 6 от 8."
+        },
+        {
+          "assetId": "BMO-2003-FINAL-04-solution-07.png",
+          "role": "solution",
+          "width": 1067,
+          "height": 131,
+          "alt": "Доказателство към „Пресечни точки на диагонал с квадратна мрежа“, с. 64, част 7 от 8."
+        },
+        {
+          "assetId": "BMO-2003-FINAL-04-solution-08.png",
+          "role": "solution",
+          "width": 618,
+          "height": 93,
+          "alt": "Доказателство към „Пресечни точки на диагонал с квадратна мрежа“, с. 64, част 8 от 8."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2003-SELECTION-01",
+      "title": "Ъглополовяща към отсечката CE",
+      "type": "geometry",
+      "topic": "Ъглополовяща към отсечката CE",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Върху бедрото AC на равнобедрен триъгълник ABC с основа AB е избрана точка D, а върху отсечката BD е избрана точка E така, че BD = 2AD = 4BE. Да се докаже, че ∠EDC = 2∠CED.",
+      "responseType": "written",
+      "answer": "∠EDC = 2∠CED.",
+      "solution": "Нека DI е ъглополовяща в CDE, I ∈ CE. Твърдението е равносилно на DI = EI. Пишем BD = 4x и AC = BC = y. Имаме \\(DI^2=3x(y-2x)((x+y)^2-CE^2)/(x+y)^2\\) и \\(EI=3x\\cdot CE/(x+y)\\). За заместване прилагаме теоремата на Стюарт в BCD, по която \\(CE^2=(3y^2+(y-2x)^2)/4-3x^2\\). Така двете дължини са равни.",
+      "images": []
+    },
+    {
+      "id": "BMO-2003-SELECTION-02",
+      "title": "Циклична сума при сбор три",
+      "type": "algebra",
+      "topic": "Циклична сума при сбор три",
+      "problemTypes": [
+        "E1",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че ако a, b и c са неотрицателни числа със сума 3, то \\(\\frac{a}{b^2+1}+\\frac{b}{c^2+1}+\\frac{c}{a^2+1}\\ge\\frac32\\).",
+      "responseType": "written",
+      "answer": "Долната граница е 3/2.",
+      "solution": "Изваждаме лявата страна от a + b + c. Получаваме \\(ab\\frac b{b^2+1}+bc\\frac c{c^2+1}+ca\\frac a{a^2+1}\\le(ab+bc+ca)/2\\le(a+b+c)^2/6\\). Понеже сборът е 3, извадената сума е поне 3/2.",
+      "images": []
+    },
+    {
+      "id": "BMO-2003-SELECTION-03",
+      "title": "Средноаритметично в решетка",
+      "type": "geometry",
+      "topic": "Средноаритметично в решетка",
+      "problemTypes": [
+        "C7",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Във всяка точка от равнината с целочислени координати е записано по едно реално число от интервала (0; 1). Известно е, че числото, записано в дадена точка, е средно аритметично на числата, записани в четирите най-близки точки. Да се докаже, че всички числа са равни.",
+      "responseType": "written",
+      "answer": "Всички числа са равни.",
+      "solution": "Ако някои стойности на f се различават, има съседни такива. Завъртаме, за да е положителна някъде разликата g(x,y) = f(x+1,y) − f(x,y). Нека M е точната ѝ горна граница. И g е средноаритметично на четирите съседни стойности.\n\nПри \\(g(a,b)\\ge M-\\epsilon\\) следва \\(g(a+1,b)\\ge4(M-\\epsilon)-3M\\). По индукция \\(g(a+k,b)\\ge M-4^k\\epsilon\\). Избираме \\(n\\ge2/M\\), после \\(0<\\epsilon\\le M/(2\\cdot4^{n-1})\\) и съответните a,b. Тогава \\(f(a+n,b)-f(a,b)=\\sum_{k=0}^{n-1}g(a+k,b)\\ge nM/2\\ge1\\), противоречие.",
+      "images": []
+    },
+    {
+      "id": "BMO-2003-SELECTION-04",
+      "title": "Разлагане по взаимно прости показатели",
+      "type": "algebra",
+      "topic": "Разлагане по взаимно прости показатели",
+      "problemTypes": [
+        "E1",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "За всяко естествено число n означаваме \\(A_n=\\{j:1\\le j\\le n,\\text{НОД}(j,n)=1\\}\\). Да се намерят всички n, за които полиномът \\(P_n(x)=\\sum_{j\\in A_n}x^{j-1}\\) може да се представи като произведение на два неконстантни полинома с цели коефициенти.",
+      "responseType": "written",
+      "answer": "Публикуваният отговор е n = 1, 2, 3, 4, 6.",
+      "solution": "Публикуваното решение посочва тези пет стойности като търсени и доказва съществуване на собствен делител при n = 5 и n ≥ 7. За тях полиномите са 1, 1, x + 1, x² + 1, x⁴ + 1. За n ≥ 3 ще намерим множител \\(1+x^r\\). За просто нечетно n имаме \\((1+x)(1+x^2+\\ldots+x^{n-3})\\). При n = 4 твърдението е явно.\n\nНека n = mp, p просто и m ≥ 3. Ако p дели m, то \\(P_n=P_m\\sum_{i=0}^{p-1}x^{im}\\) и използваме индукция. Иначе от същото произведение изваждаме \\(x^{p-1}P_m(x^p)\\) за кратните на p. При нечетно p множителят \\(1+x^r\\) на \\(P_m\\) дели и \\(1+x^{pr}\\), следователно дели разликата. При p = 2 и съставно m избираме вместо него нечетен прост делител на m. За просто нечетно m имаме \\(P_n=(1+x^{m+1})(1+x^2+\\ldots+x^{m-3})\\). Във всички случаи извън 3, 4, 6 полученият делител при n ≥ 3 е собствен.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2003-FINAL-01",
+      "paperId": "BMO-2003-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Македония",
+      "citations": [
+        {
+          "label": "Условие, с. 20",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=20",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 63",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=63",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "СМБ, дата на финала, с. 10",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=10",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2003-FINAL-02",
+      "paperId": "BMO-2003-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Румъния",
+      "citations": [
+        {
+          "label": "Условие, с. 20",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=20",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 63",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=63",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "СМБ, дата на финала, с. 10",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=10",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2003-FINAL-03",
+      "paperId": "BMO-2003-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Гърция",
+      "citations": [
+        {
+          "label": "Условие, с. 20",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=20",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 63",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=63",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "СМБ, дата на финала, с. 10",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=10",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2003-FINAL-04",
+      "paperId": "BMO-2003-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · България",
+      "citations": [
+        {
+          "label": "Условие, с. 20",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=20",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 63",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=63",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "СМБ, дата на финала, с. 10",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=10",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2003-SELECTION-01",
+      "paperId": "BMO-2003-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Средиземноморско математическо състезание",
+      "citations": [
+        {
+          "label": "Условие, с. 8",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=8",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 72",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=72",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2003-SELECTION-02",
+      "paperId": "BMO-2003-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Средиземноморско математическо състезание",
+      "citations": [
+        {
+          "label": "Условие, с. 8",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=8",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 72",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=72",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2003-SELECTION-03",
+      "paperId": "BMO-2003-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Средиземноморско математическо състезание",
+      "citations": [
+        {
+          "label": "Условие, с. 8",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=8",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 72",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=72",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2003-SELECTION-04",
+      "paperId": "BMO-2003-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Amer. Math. Monthly",
+      "citations": [
+        {
+          "label": "Условие, с. 8",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=8",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 73",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=73",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    }
+  ]
+}

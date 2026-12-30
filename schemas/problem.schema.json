@@ -1,0 +1,466 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "problem.schema.json",
+  "title": "Bulgarian Mathematical Archive • Problem",
+  "$defs": {
+    "presentation": {
+      "type": "object",
+      "properties": {
+        "statement": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "answer": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "responseType": {
+          "enum": [
+            "choice",
+            "written",
+            "marking",
+            "drawing"
+          ]
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "assetId": {
+                "$ref": "common.schema.json#/$defs/assetId"
+              },
+              "role": {
+                "enum": [
+                  "question",
+                  "choice",
+                  "symbols",
+                  "answer",
+                  "solution"
+                ]
+              },
+              "alt": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "width": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "height": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "required": [
+              "assetId",
+              "role",
+              "alt",
+              "width",
+              "height"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "solution": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "solutionSteps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "step": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "images": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9_-]+[.]png$"
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "step",
+              "images"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "choices": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "image": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9_-]+[.]png$"
+              }
+            },
+            "required": [
+              "label"
+            ],
+            "additionalProperties": false,
+            "anyOf": [
+              {
+                "required": [
+                  "text"
+                ]
+              },
+              {
+                "required": [
+                  "image"
+                ]
+              }
+            ]
+          },
+          "minItems": 2
+        },
+        "correctChoice": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "acceptedChoices": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 2,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "statement",
+        "answer",
+        "responseType",
+        "images"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "responseType": {
+                "const": "choice"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "choices"
+            ],
+            "oneOf": [
+              {
+                "required": [
+                  "correctChoice"
+                ]
+              },
+              {
+                "required": [
+                  "acceptedChoices"
+                ]
+              }
+            ]
+          },
+          "else": {
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "choices"
+                  ]
+                },
+                {
+                  "required": [
+                    "acceptedChoices"
+                  ]
+                },
+                {
+                  "required": [
+                    "correctChoice"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "dependentRequired": {
+        "solutionSteps": [
+          "solution"
+        ]
+      }
+    }
+  },
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "topic": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "type": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "problemTypes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "isWordProblem": {
+      "type": "boolean"
+    },
+    "statement": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "answer": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "responseType": {
+      "enum": [
+        "choice",
+        "written",
+        "marking",
+        "drawing"
+      ]
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "assetId": {
+            "$ref": "common.schema.json#/$defs/assetId"
+          },
+          "role": {
+            "enum": [
+              "question",
+              "choice",
+              "symbols",
+              "answer",
+              "solution"
+            ]
+          },
+          "alt": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "width": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "height": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "assetId",
+          "role",
+          "alt",
+          "width",
+          "height"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "solution": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "solutionSteps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "step": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "images": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]+[.]png$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "step",
+          "images"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "choices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "image": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+[.]png$"
+          }
+        },
+        "required": [
+          "label"
+        ],
+        "additionalProperties": false,
+        "anyOf": [
+          {
+            "required": [
+              "text"
+            ]
+          },
+          {
+            "required": [
+              "image"
+            ]
+          }
+        ]
+      },
+      "minItems": 2
+    },
+    "correctChoice": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "acceptedChoices": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "minItems": 2,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "topic",
+    "type",
+    "problemTypes",
+    "isWordProblem",
+    "statement",
+    "answer",
+    "responseType",
+    "images"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "responseType": {
+            "const": "choice"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "choices"
+        ],
+        "oneOf": [
+          {
+            "required": [
+              "correctChoice"
+            ]
+          },
+          {
+            "required": [
+              "acceptedChoices"
+            ]
+          }
+        ]
+      },
+      "else": {
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "choices"
+              ]
+            },
+            {
+              "required": [
+                "acceptedChoices"
+              ]
+            },
+            {
+              "required": [
+                "correctChoice"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "dependentRequired": {
+    "solutionSteps": [
+      "solution"
+    ]
+  }
+}

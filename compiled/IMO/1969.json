@@ -1,0 +1,225 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 1969,
+  "problems": [
+    {
+      "id": "IMO-1969-FINAL-01",
+      "title": "Четвърта степен плюс константа",
+      "type": "arithmetic",
+      "topic": "Четвърта степен плюс константа",
+      "problemTypes": [
+        "A5",
+        "E1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Докажете, че има безброй много естествени числа a със свойството, че числото \\(z=n^4+a\\) не е просто за никое естествено число n.",
+      "responseType": "written",
+      "answer": "Подхождат всички \\(a=4k^4\\) с цяло \\(k\\ge2\\).",
+      "solution": "Разлагаме \\(n^4+4k^4=((n-k)^2+k^2)((n+k)^2+k^2)\\). И двата множителя са цели и поне 4. Различните положителни k дават различни a.",
+      "images": []
+    },
+    {
+      "id": "IMO-1969-FINAL-02",
+      "title": "Нули на претеглена сума от косинуси",
+      "type": "algebra",
+      "topic": "Нули на претеглена сума от косинуси",
+      "problemTypes": [
+        "E4",
+        "E3",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(a_1,a_2,\\ldots,a_n\\) са реални константи, x е реална променлива и \\(f(x)=\\cos(a_1+x)+\\frac12\\cos(a_2+x)\\) \\(+\\frac14\\cos(a_3+x)+\\cdots+\\frac1{2^{n-1}}\\cos(a_n+x)\\). Дадено е, че \\(f(x_1)=f(x_2)=0\\). Докажете, че \\(x_2-x_1=m\\pi\\) за някое цяло m.",
+      "responseType": "written",
+      "answer": "Разликата е цяло кратно на π.",
+      "solution": "При \\(x=-a_1\\) първото събираемо е 1, а сборът от модулите на останалите е най-много \\(1-2^{1-n}<1\\). Функцията не е тъждествено нула. По формулата за косинус на сбор тя има вида \\(A\\cos x+B\\sin x\\) с A и B неедновременно нули. Двете дадени равенства изискват нулева детерминанта, т.е. \\(\\sin(x_2-x_1)=0\\).",
+      "images": []
+    },
+    {
+      "id": "IMO-1969-FINAL-03",
+      "title": "Тетраедър с две дължини на ръбовете",
+      "type": "geometry",
+      "topic": "Тетраедър с две дължини на ръбовете",
+      "problemTypes": [
+        "C8",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "За всяка стойност \\(k=1,2,3,4,5\\) намерете необходимите и достатъчни условия за числото \\(a>0\\), за да съществува тетраедър с k ръба с дължина a и останалите \\(6-k\\) ръба с дължина 1.",
+      "responseType": "written",
+      "answer": "За k от 1 до 5 съответно \\(0<a<\\sqrt3\\), \\(0<a<\\sqrt{2+\\sqrt3}\\), всяко \\(a>0\\), \\(a>\\sqrt{2-\\sqrt3}\\), \\(a>1/\\sqrt3\\).",
+      "solution": "При един особен ръб краищата му са на окръжност с радиус \\(\\sqrt3/2\\) около средата на срещуположния единичен ръб. Хордата a трябва да е положителна и по-малка от диаметъра, което и стига. При два срещуположни ръба по a аналогично радиусът е \\(\\sqrt{1-a^2/4}\\) и условието е \\(a<\\sqrt2\\).\n\nПри \\(AB=AC=a\\) проектираме A и D върху средата на BC. Разстоянията им до нея са \\(\\sqrt{a^2-1/4}\\) и \\(\\sqrt3/2\\), а \\(AD=1\\). Трите дължини трябва и могат да образуват недегенериран триъгълник в перпендикулярната равнина, т.е. \\(2-\\sqrt3<a^2<2+\\sqrt3\\). Обединяваме двата случая. При три ръба по a равностранна основа със страна a и други ръбове 1 е възможна при \\(a<\\sqrt3\\) по описания радиус. Размяната на ролите дава \\(a>1/\\sqrt3\\), което допълва всички стойности. За k=4,5 делим дължините на a и прилагаме случаите k=2,1 за \\(1/a\\).",
+      "images": []
+    },
+    {
+      "id": "IMO-1969-FINAL-04",
+      "title": "Обща допирателна под полуокръжност",
+      "type": "geometry",
+      "topic": "Обща допирателна под полуокръжност",
+      "problemTypes": [
+        "C6",
+        "C7",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Построена е полуокръжност γ с диаметър AB. Точката C е на γ и е различна от A и B, а D е петата на перпендикуляра от C към AB. Разглеждаме три окръжности \\(\\gamma_1,\\gamma_2,\\gamma_3\\), допиращи се до правата AB. От тях \\(\\gamma_1\\) е вписана в ABC, а \\(\\gamma_2,\\gamma_3\\) се допират и до CD и до γ, по една от всяка страна на CD. Докажете, че \\(\\gamma_1,\\gamma_2,\\gamma_3\\) имат втора обща допирателна.",
+      "responseType": "written",
+      "answer": "Втората външна обща допирателна на двете странични окръжности допира и вписаната.",
+      "solution": "Избираме \\(A=(0,0),B=(1,0)\\), \\(AC=t,\\ BC=u\\), така че \\(t^2+u^2=1,\\ AD=t^2\\). За левия център \\((t^2-r,r)\\) вътрешното допиране дава \\((t^2-r-1/2)^2+r^2=(1/2-r)^2\\), откъдето \\(r=u-u^2\\). Аналогично десният център е \\((t^2+s,s)\\) със \\(s=t-t^2\\). Средата на двата центъра е \\(((1+t-u)/2,(t+u-1)/2)\\), точно вписаният център по формулите за допирателните отсечки и радиуса на правоъгълен триъгълник. Радиусът му е \\((r+s)/2\\). Разстоянието на средата до всяка външна обща допирателна също е \\((r+s)/2\\), понеже двата центъра са от една страна.",
+      "images": []
+    },
+    {
+      "id": "IMO-1969-FINAL-05",
+      "title": "Колко изпъкнали четириъгълника има",
+      "type": "counting",
+      "topic": "Колко изпъкнали четириъгълника има",
+      "problemTypes": [
+        "D2",
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са \\(n>4\\) точки в равнината, никои три от които не са колинеарни. Докажете, че има поне \\(\\binom{n-3}{2}\\) изпъкнали четириъгълника с върхове четири от дадените точки.",
+      "responseType": "written",
+      "answer": "Има поне \\(\\binom{n-3}{2}\\).",
+      "solution": "Всяка петица съдържа изпъкнала четворка. Ако обвивката има само три върха, правата през двете вътрешни точки оставя два върха от една страна. Те и двете вътрешни точки са изпъкнала четворка, защото вътрешните точки образуват опорна страна, а избраните върхове остават крайни. В останалите случаи вземаме четири върха на обвивката. Всяка четворка се среща в \\(n-4\\) петици. Получаваме поне \\(\\binom n5/(n-4)=n(n-1)(n-2)(n-3)/120\\). Това стига, защото \\(n(n-1)(n-2)-60(n-4)=(n-5)(n-6)(n+8)\\ge0\\).",
+      "images": []
+    },
+    {
+      "id": "IMO-1969-FINAL-06",
+      "title": "Неравенство с два положителни детерминанта",
+      "type": "algebra",
+      "topic": "Неравенство с два положителни детерминанта",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Докажете, че за всички реални числа \\(x_1,x_2,y_1,y_2,z_1,z_2\\), за които \\(x_1>0,x_2>0,x_1y_1-z_1^2>0,x_2y_2-z_2^2>0\\), е изпълнено \\(\\frac8{(x_1+x_2)(y_1+y_2)-(z_1+z_2)^2}\\le\\frac1{x_1y_1-z_1^2}+\\frac1{x_2y_2-z_2^2}\\). Дайте необходими и достатъчни условия за равенство.",
+      "responseType": "written",
+      "answer": "Равенство точно при \\(x_1=x_2,y_1=y_2,z_1=z_2\\).",
+      "solution": "Нека \\(d_i=x_iy_i-z_i^2\\). Замествайки \\(y_i=(d_i+z_i^2)/x_i\\), получаваме за знаменателя вляво \\(d_1+d_2+x_1d_2/x_2+x_2d_1/x_1+(x_1z_2-x_2z_1)^2/(x_1x_2)\\). Това е поне \\((\\sqrt{d_1}+\\sqrt{d_2})^2\\ge4\\sqrt{d_1d_2}\\), а дясната страна е поне \\(2/\\sqrt{d_1d_2}\\). Равенството изисква \\(d_1=d_2\\), равни средни членове и нулев квадрат, откъдето последователно следват равенствата на x, z и y. Те очевидно стигат.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-1969-FINAL-01",
+      "paperId": "IMO-1969-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1969/1969_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4eab8004fc58f5daea1d541ed2b6e6c6489d3eda8cd19ba210c78fa04c512442"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1969-FINAL-02",
+      "paperId": "IMO-1969-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1969/1969_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4eab8004fc58f5daea1d541ed2b6e6c6489d3eda8cd19ba210c78fa04c512442"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1969-FINAL-03",
+      "paperId": "IMO-1969-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1969/1969_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4eab8004fc58f5daea1d541ed2b6e6c6489d3eda8cd19ba210c78fa04c512442"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1969-FINAL-04",
+      "paperId": "IMO-1969-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1969/1969_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4eab8004fc58f5daea1d541ed2b6e6c6489d3eda8cd19ba210c78fa04c512442"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1969-FINAL-05",
+      "paperId": "IMO-1969-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1969/1969_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4eab8004fc58f5daea1d541ed2b6e6c6489d3eda8cd19ba210c78fa04c512442"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1969-FINAL-06",
+      "paperId": "IMO-1969-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1969/1969_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4eab8004fc58f5daea1d541ed2b6e6c6489d3eda8cd19ba210c78fa04c512442"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "PMS",
+  "year": 2004,
+  "problems": [
+    {
+      "id": "PMS-2004-MAIN-8-01",
+      "title": "Ъглополовящи и център на описана окръжност",
+      "type": "geometry",
+      "topic": "Ъглополовящи и център на описана окръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Ъглополовящите на ъглите при върховете A, B и C на △ABC пресичат описаната около триъгълника окръжност съответно в точки A₁, B₁ и C₁. Означаваме AA₁ ∩CC₁ = I, AA₁ ∩BC = N и BB₁ ∩A₁C₁ = P. Нека O е центърът на описаната около △IPC₁ окръжност и OP ∩BC = M. Ако BM = MN и ∠BAC = 2 ∠ABC, да се намерят ъглите на △ABC.",
+      "answer": "α = γ = 72° и β = 36°.",
+      "solution": "Нека ∠CAB = α, ∠ABC = β и ∠BCA = γ. Имаме \\(\\angle IPC_1=\\frac12(\\widehat{BA_1}+\\widehat{C_1B_1})=\\frac12(\\widehat{BA_1}+\\widehat{AC_1}+\\widehat{AB_1})=\\frac12(\\alpha+\\beta+\\gamma)=90^\\circ\\) и следователно O е средата на IC₁. Тогава ∠IOP = 2 ∠IC₁P = \\(\\widehat{CA_1}=\\alpha\\).\n\nСъщо така ∠CC₁B = α и значи OP∥C₁B. Понеже C₁O = OI и BM = MN, следва, че IN∥C₁B, т.е. ∠CIA₁ = α. От друга страна, ∠CIA₁ = \\(\\frac12(\\widehat{CA_1}+\\widehat{AC_1})=\\frac12(\\alpha+\\gamma)=90^\\circ-\\frac\\beta2\\).\n\nОттук \\(\\alpha=90^\\circ-\\frac\\beta2=\\frac{\\alpha+\\gamma}2\\), т.е. α = γ. Понеже α = 2β, то α = γ = 72° и β = 36°.",
+      "images": []
+    },
+    {
+      "id": "PMS-2004-MAIN-8-02",
+      "title": "Евро-африканска купа по волейбол",
+      "type": "counting",
+      "topic": "Евро-африканска купа по волейбол",
+      "problemTypes": [
+        "D2",
+        "E2"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "В турнира по волейбол за Евро-африканската купа участващите отбори от Европа били с 9 повече от тези от Африка и спечелили 9 пъти повече точки от африканските (всеки отбор играл срещу всеки веднъж, като за победа се давала 1 точка, а за загуба - 0 точки). Колко най-много точки може да е спечелил най-добрият африкански отбор?",
+      "answer": "11 точки.",
+      "solution": "Нека x е броят на африканските отбори. Тогава броят на европейските е x + 9. Африканците са изиграли помежду си \\(\\frac{(x-1)x}2\\) срещи и общият брой спечелени от тях точки е \\(\\frac{(x-1)x}2\\) + k, където k е броят на победите на африкански отбори над европейски. Тогава броят на спечелените точки от европейските отбори е \\(\\frac{(x+8)(x+9)}2\\) + x(x + 9) −k.\n\nСледователно \\(9\\left(\\frac{(x-1)x}2+k\\right)=\\frac{(x+8)(x+9)}2+x(x+9)-k\\), откъдето 3x² −22x + 10k −36 = 0.\n\nПоследното уравнение трябва да има за корен естествено число и значи дискриминантата му е точен квадрат, т.е. 121−3(10k−36) = 229−30k е точен квадрат. Тогава k ≤7 и с непосредствена проверка се вижда, че само при k = 2 и k = 6 се получават точни квадрати.\n\nПри k = 2 имаме x = 8 и следователно най-добрият африкански отбор може да е постигнал най-много 7 + 2 = 9 точки.\n\nПри k = 6 получаваме x = 6, като в турнира са участвали 6 отбора от Африка и 15 отбора от Европа. В този случай най-добрият африкански отбор е постигнал най-много 5 + 6 = 11 точки, като това може да се реализира така: този отбор е надиграл останалите африкански отбори и е единственият от тях с победи над европейски отбори, като тези победи са 6 (всички останали срещи са без значение). Окончателно, отговорът на задачата е 11.",
+      "images": []
+    },
+    {
+      "id": "PMS-2004-MAIN-8-03",
+      "title": "Различни сборове по редове и стълбове",
+      "type": "logic",
+      "topic": "Различни сборове по редове и стълбове",
+      "problemTypes": [
+        "B2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Във всяка от клетките на таблица с размери n × n е написано едно от числата −1, 0 и 1. Възможно ли е сборовете на написаните числа по редове и стълбове да бъдат две по две различни 2n на брой числа, ако: а) n = 4; б) n = 5?",
+      "answer": "а) Да. б) Не.",
+      "solution": "а) Да, например \\(\\begin{pmatrix}1&0&1&1\\\\ 1&-1&-1&-1\\\\ 1&-1&1&0\\\\ 1&-1&1&-1\\end{pmatrix}\\).\n\nб) Не. Имаме 11 възможности за 10-те сбора: 0, ±1, ±2, ±3, ±4 и ±5. Да означим с \\(a_i\\) сбора на числата в i-ия ред и с \\(b_j\\) - сбора на числата в j-ия стълб. Очевидно a₁ + a₂ + a₃ + a₄ + a₅ = b₁ + b₂ + b₃ + b₄ + b₅, което показва, че броят на нечетните числа \\(a_i\\) и броят на нечетните числа \\(b_j\\) имат еднаква четност. Следователно всичките нечетни сборове трябва да се реализират.\n\nБез ограничение можем да считаме, че b₁ = 5. Тогава никое \\(a_i\\) не може да е −5 и можем да приемем, че b₂ = −5. От възможните сборове 4 и −4 трябва да има поне един и нека той е 4. Това се реализира само ако в един стълб има 4 единици и 1 нула. Нека b₃ = 4 и нулата е в последния ред. Следователно \\(a_i\\) ≠ −3 за всяко i и можем да считаме, че b₄ = −3. Тогава в третия стълб има поне 3 минус единици.\n\nАко те са в първите четири реда, можем да приемем, че те са в първите три реда и получаваме, че a₁, a₂ и a₃ е пермутация на числата −1, 0 и 1. Следователно b₅ ≠ 3 и тъй като a₅ ≠ 3, то a₄ = 3, т.е. в двете последни клетки на четвъртия ред са написани единици. Тъй като b₄ = −3, то числото в последната клетка на четвъртия стълб е −1. Сега за всяка стойност на числото в петия ред и петия стълб стигаме до противоречие.\n\nОстава да разгледаме случая, когато в първите четири реда на четвъртия стълб има най-много две минус единици. Можем да считаме, че числата в четвъртия стълб са последователно −1, −1, 0, 0 и −1. Понеже сборовете на първите четири числа по редове са 0, 0, 1, 1 и −1, то никой от сборовете по редове не може да е 3 и следователно b₅ = 3. Това е възможно само когато числата в петия стълб са 1, 0, 1, 0, 1 и тогава a₁ = a₄ = 1, което отново е противоречие.",
+      "images": []
+    },
+    {
+      "id": "PMS-2004-MAIN-9-01",
+      "title": "Квадрати и реципрочни стойности в система",
+      "type": "algebra",
+      "topic": "Квадрати и реципрочни стойности в система",
+      "problemTypes": [
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Дадена е системата \\(\\begin{cases}x^2+y^2=a^2+2\\\\ \\frac1x+\\frac1y=a\\end{cases}\\), където a е реален параметър.\n\nа) Да се реши системата при a = 0.\n\nб) Да се намерят стойностите на a, за които системата има точно две решения.",
+      "answer": "а) \\((1,-1)\\) и \\((-1,1)\\). б) \\(a\\in(-\\sqrt2,\\sqrt2)\\).",
+      "solution": "а) При a = 0 следва, че x = −y и тогава 2x² = 2, откъдето (x, y) = (1, −1) или (x, y) = (−1, 1).\n\nб) От а) имаме, че a = 0 е решение. При a ≠ 0 полагаме x+y = p, xy = q и получаваме p = aq, p²−2q = a²+2. Оттук a²q²−2q−a²−2 = 0 и следователно (p, q) = (−a, −1) или (p, q) = \\(\\left(\\frac{a^2+2}a,\\frac{a^2+2}{a^2}\\right)\\), като очевидно двете двойки са различни.\n\nПървият случай x + y = −a, xy = −1 води до квадратното уравнение z² + az −1 = 0, което има два различни реални корена z₁ и z₂. Значи (x, y) = (z₁, z₂) и (x, y) = (z₂, z₁) са решения на дадената система.\n\nТака задачата се свежда до намиране на стойностите на a, за които вторият случай е невъзможен. Това означава, че дискриминантата на квадратното уравнение \\(z^2-\\frac{a^2+2}az+\\frac{a^2+2}{a^2}=0\\) е отрицателна, откъдето a ∈(− √2, √2)\\ {0}. Окончателно отоговорът на задачата е a ∈(− √2, √2).",
+      "images": []
+    },
+    {
+      "id": "PMS-2004-MAIN-9-02",
+      "title": "Най-малък ъгъл при центъра на вписана окръжност",
+      "type": "geometry",
+      "topic": "Най-малък ъгъл при центъра на вписана окръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека I е центърът на вписаната в △ABC окръжност, а M е средата на страната AB. Ако CI = MI, да се намери възможно най-малката мярка на ∠CIM.",
+      "answer": "150°.",
+      "solution": "Можем да считаме, че AC < BC. Понеже ∠ACI и ∠AMI са остри ъгли, то △ACI ≅ △AMI. Следователно AC = AM и ∠AIC =∠AIM, т.е. ∠CIM = 360°−2 ∠AIC = 180°−∠ABC. Имаме, че ∠ABC е най-голям, когато BC е допирателна към окръжността с център A и радиус AM. Тогава ∠ACB = 90°, ∠ABC = 30°, откъдето намираме, че отговорът на задачата е 150°.",
+      "images": []
+    },
+    {
+      "id": "PMS-2004-MAIN-9-03",
+      "title": "Нечетни прости делители на сума до 2004",
+      "type": "algebra",
+      "topic": "Нечетни прости делители на сума до 2004",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "(за наградата на СМБ) Да се намерят всички нечетни прости числа p, които делят числото \\(1^{p-1}+2^{p-1}+\\cdots+2004^{p-1}\\).",
+      "answer": "p = 2003 или p = 17.",
+      "solution": "Имаме \\(k^{p-1}\\) ≡0(mod p), ако k се дели на p и \\(k^{p-1}\\) ≡1(mod p) в противен случай. Тогава \\(0\\equiv 1^{p-1}+2^{p-1}+\\cdots+2004^{p-1}\\equiv 0\\cdot\\left[\\frac{2004}p\\right]+1\\cdot\\left(2004-\\left[\\frac{2004}p\\right]\\right)\\pmod p\\), откъдето 2004 ≡ \\(\\left[\\frac{2004}p\\right]\\) (mod p) (1) (в частност p < 2004).\n\nНека 2004 = qp + r, където 0 ≤r ≤p −1. Тогава \\(\\left[\\frac{2004}p\\right]\\) = \\(\\left[q+\\frac rp\\right]\\) = q и (1) е еквивалентно с r ≡q(mod p).\n\nПри q < p от последното сравнение получаваме r = q, откъдето 2004 = (p + 1)q ≤p² −1, т.е. p ≥ √2005. Следователно p ≥47 и тъй като p + 1 дели 2004 = 3·4·167, намираме p = 2003, което е решение на задачата.\n\nПри q ≥p имаме 2004 ≥pq ≥p², т.е. p ≤ √2004 и p ≤43. Директна проверка чрез (1) показва, че задачата има още едно решение p = 17.",
+      "images": []
+    },
+    {
+      "id": "PMS-2004-MAIN-10-01",
+      "title": "Парабола с неотрицателни стойности при цели аргументи",
+      "type": "algebra",
+      "topic": "Парабола с неотрицателни стойности при цели аргументи",
+      "problemTypes": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека f(x) = x² −ax + a² −4, където a е реален параметър. Да се намерят стойностите на a, за които:\n\nа) уравнението f(x) = 0 има реални корени x₁ и x₂ (не непременно различни) такива, че \\(|x_1^3-x_2^3|\\) ≤4;\n\nб) неравенството f(x) ≥0 е изпълнено за всяко цяло число x.",
+      "answer": "а) \\(a\\in\\left[-\\frac{4\\sqrt3}3,-\\sqrt5\\right]\\cup\\left[\\sqrt5,\\frac{4\\sqrt3}3\\right]\\). б) \\(a\\in\\left(-\\infty,\\frac{-1-\\sqrt{13}}2\\right]\\cup\\left[\\frac{1+\\sqrt{13}}2,+\\infty\\right)\\).",
+      "solution": "а) Тъй като \\(x_1^2+x_1x_2+x_2^2\\) = 4 (от формулите на Виет), получаваме \\(|x_1^3-x_2^3|\\) ≤4 ⇐⇒ |x₁ − x₂| ≤1. Следователно 0 ≤D = 16 −3a² ≤1, откъдето \\(a\\in\\left[-\\frac{4\\sqrt3}3,-\\sqrt5\\right]\\cup\\left[\\sqrt5,\\frac{4\\sqrt3}3\\right]\\).\n\nб) Ако D = 16 −3a² ≤0, т.е. \\(a\\in\\left(-\\infty,-\\frac{4\\sqrt3}3\\right]\\cup\\left[\\frac{4\\sqrt3}3,\\infty\\right)\\), то f(x) ≥ 0 за всяко x. Ако D > 0, условието |x₁ − x₂| ≤1 е необходимо, но не е достатъчно. Следователно \\(a\\in\\left[-\\frac{4\\sqrt3}3,-\\sqrt5\\right]\\cup\\left[\\sqrt5,\\frac{4\\sqrt3}3\\right]\\) и трябва да намерим стойностите на a в тези интервали, за които f(x) ≥0 за всяко цяло x.\n\nАко f(x) < 0 за някое цяло x, то върхът на параболата a/2 е на разстояние най-много ½ от x. Тъй като \\(-\\frac32<-\\frac{2\\sqrt3}3\\le\\frac a2\\le-\\frac{\\sqrt5}2<-1\\) или \\(\\frac32>\\frac{2\\sqrt3}3\\ge\\frac a2\\ge\\frac{\\sqrt5}2>1\\), заключаваме, че единствените възможни стойности на x са ±1. Следователно е достатъчно да бъдат изпълнени неравенствата f(−1) ≥0 и f(1) ≥0, откъдето намираме \\(a\\in\\left[-\\frac{4\\sqrt3}3,\\frac{-1-\\sqrt{13}}2\\right]\\cup\\left[\\frac{1+\\sqrt{13}}2,\\frac{4\\sqrt3}3\\right]\\).\n\nОкончателно, търсените стойности са \\(a\\in\\left(-\\infty,\\frac{-1-\\sqrt{13}}2\\right]\\cup\\left[\\frac{1+\\sqrt{13}}2,+\\infty\\right)\\).",
+      "images": []
+    },
+    {
+      "id": "PMS-2004-MAIN-10-02",
+      "title": "Вписани окръжности в триъгълници от цикличен четириъгълник",
+      "type": "geometry",
+      "topic": "Вписани окръжности в триъгълници от цикличен четириъгълник",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Четириъгълникът ABCD е вписан в окръжност. С I и J са означени съответно центровете на вписаните в △ABD и △BCD окръжности. Да се докаже, че ABCD е описан около окръжност четириъгълник тогава и само тогава, когато точките A, I, J и C лежат на една права или на една окръжност.",
+      "answer": "ABCD е описан тогава и само тогава, когато A, I, J и C лежат на една права или на една окръжност.",
+      "solution": "Ако A, I, J и C лежат на една права, то AB = AD и BC = CD, следователно ABCD е описан. Нека A, I, J и C лежат на една окръжност. Понеже ∠AIC >∠AIB или ∠AIC >∠AID, то ∠AIC > 90°. Аналогично ∠AJC > 90° и следователно ∠AIC+ ∠AJC > 180°. Това показва, че I и J лежат от една и съща страна на AC.\n\nНека AI и CJ се пресичат в точка S и пресичат описаната около ABCD окръжност съответно в точки P и Q. Тъй като P и Q са средите съответно на \\(\\widehat{BCD}\\) и \\(\\widehat{BAD}\\), то PQ ⊥BD.\n\nОт друга страна, ∠SJI =∠CAI =∠CQP, откъдето IJ∥PQ. Следователно IJ ⊥BD, което означава, че окръжностите, вписани в △ABD и △BCD се допират в точка T ∈BD. Тогава DT = (AD + BD −AB)/2 = (BD + CD − BC)/2 ⇐⇒AB + CD = BC + AD, т.е. ABCD е описан.\n\nОбратно, да предположим, че ABCD е описан. Ако I ∈AC, то J ∈AC. Нека I ∉AC. От AB + CD = BC + AD следва, че окръжностите, вписани в △ABD и △BCD се допират в точка от BD. Следователно IJ ⊥BD ⇒ IJ∥PQ ⇒∠SJI =∠CQP =∠CAI и значи ACJI е вписан четириъгълник.",
+      "images": []
+    },
+    {
+      "id": "PMS-2004-MAIN-11-01",
+      "title": "Две решения на уравнение с реципрочни логаритми",
+      "type": "algebra",
+      "topic": "Две решения на уравнение с реципрочни логаритми",
+      "problemTypes": [
+        "E2",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят стойностите на реалния параметър a, за които уравнението \\(\\log_{4ax}(x-3a)+\\frac12\\log_{x-3a}4ax=\\frac32\\) има точно две различни решения.",
+      "answer": "\\(a\\in(-\\infty,-\\frac12)\\cup(-\\frac12,0)\\cup(0,\\frac16)\\cup(\\frac16,\\frac14)\\).",
+      "solution": "Множеството от допустими стойности за x се задава с неравенствата 4ax > 0, 4ax ≠ 1, x −3a > 0 и x −3a ≠ 1.\n\nТъй като \\(\\log_{x-3a}4ax=\\frac1{\\log_{4ax}(x-3a)}\\), полагането t = \\(\\log_{4ax}(x-3a)\\) води до уравнението \\(t+\\frac1{2t}=\\frac32\\). Корените на това уравнение са t₁ = 1 и t₂ = ½.\n\nСега от \\(\\log_{4ax}(x-3a)\\) = 1 намираме x₁ = \\(\\frac{3a}{1-4a}\\) при a ≠ ¼, а от \\(\\log_{4ax}(x-3a)\\) = ½ получаваме уравнението x² −6ax + 9a² = 4ax с корени x₂ = 9a и x₃ = a.\n\nСледователно търсим стойностите на a, за които измежду числата x₁ = \\(\\frac{3a}{1-4a}\\) при a ≠ ¼, x₂ = 9a и x₃ = a има точно две различни решения на даденото уравнение. Ясно е, че a ≠ 0.\n\n1. Нека a > 0. Тогава x₃ −3a = −2a < 0, откъдето следва, че x₁ и x₂ трябва да бъдат двете решения. Следователно x₁ = \\(\\frac{3a}{1-4a}\\) трябва да принадлежи на допустимите стойности, откъдето 4ax₁ = \\(\\frac{12a^2}{1-4a}\\) > 0, 4ax₁ = \\(\\frac{12a^2}{1-4a}\\) ≠ 1, x₁ −3a = \\(\\frac{3a}{1-4a}\\) −3a > 0 и x₁ −3a = \\(\\frac{3a}{1-4a}\\) −3a ≠ 1. Оттук a < ¼ и a ≠ \\(\\frac16\\). Лесно се проверява, че при a ≠ \\(\\frac16\\) имаме x₁ ≠ x₂ и x₂ е от допустимите стойности. Окончателно в този случай a ∈(0, \\(\\frac16\\)) ∪(\\(\\frac16\\), ¼).\n\n2. Нека a < 0. Тогава x₂ −3a = 6a < 0, откъдето следва, че x₁ и x₃ трябва да бъдат двете решения. Следователно x₁ = \\(\\frac{3a}{1-4a}\\) трябва да принадлежи на допустимите стойности. Както в 1. получаваме a ≠ −½. Лесно се проверява, че при a ≠ −½ имаме x₁ ≠ x₃ и x₃ е от допустимите стойности. Окончателно в този случай a ∈(−∞, −½) ∪(−½, 0).\n\nИ така, решенията на задачата са a ∈(−∞, −½) ∪(−½, 0) ∪(0, \\(\\frac16\\)) ∪(\\(\\frac16\\), ¼).",
+      "images": []
+    },
+    {
+      "id": "PMS-2004-MAIN-11-02",
+      "title": "Средата на отсечката между два центъра в остроъгълен триъгълник",
+      "type": "geometry",
+      "topic": "Средата на отсечката между два центъра в остроъгълен триъгълник",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В остроъгълен △ABC точките A₁, B₁ и C₁ са петите на височините съответно от върховете A, B и C. Ако O е центърът на описаната около △ABC окръжност, а H₁ е ортоцентърът на △A₁B₁C₁, да се докаже, че средата на отсечката OH₁ съвпада с центъра на вписаната окръжност на триъгълника с върхове средите на страните на △A₁B₁C₁.",
+      "answer": "Средата на OH₁ съвпада с центъра на вписаната окръжност на триъгълника с върхове средите на страните на △A₁B₁C₁.",
+      "solution": "Да означим с H ортоцентъра на △ABC, с G₁ - медицентъра на △A₁B₁C₁ и с O₁ - средата на OH. Добре известно е, че O₁ е центърът на окръжността на деветте точки, на която лежат на A₁, B₁ и C₁, а H е центърът на вписаната окръжност в △A₁B₁C₁. Тъй като H₁, G₁ и O₁ са съответно ортоцентърът, медицентърът и центърът на описаната окръжност за △A₁B₁C₁, то те лежат на една права в този ред, като H₁G₁ : G₁O₁ = 2 : 1.\n\nДа разгледаме хомотетия с център G₁ и коефициент −½. Тъй като △A₁B₁C₁ се изобразява в триъгълника A₂B₂C₂, образуван от средите на B₁C₁, A₁C₁ и A₁B₁, то точката H се изобразява в центъра I₂ на вписаната окръжност за △A₂B₂C₂. Понеже G₁ е медицентърът на △OHH₁, то I₁ е среда на OH₁.",
+      "images": []
+    },
+    {
+      "id": "PMS-2004-MAIN-11-03",
+      "title": "Пермутации на числата от едно до сто",
+      "type": "counting",
+      "topic": "Пермутации на числата от едно до сто",
+      "problemTypes": [
+        "D2",
+        "D4"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "(за наградата на Атанас Радев) Нека k е естествено число, 1 < k < 100. За произволна пермутация \\(a_1,a_2,\\ldots,a_{100}\\) на естествените числа от 1 до 100 полагаме \\(a_{101}\\) = 0 и избираме минималното m > k, за което \\(a_m\\) е по-малко от поне k −1 от числата \\(a_1,a_2,\\ldots,a_k\\). Да се намерят всички k такива, че броят на пермутациите, за които \\(a_m\\) = 1, е равен на \\(\\frac{100!}4\\).",
+      "answer": "k = 45 или k = 55.",
+      "solution": "Разглеждаме по-общата задача за n + 1 вместо 100 и означаваме с \\(p_{k,n+1}\\) вероятността \\(a_m\\) да бъде 1. Ако 1 не е на последно място в пермутация на естествените числа от 1 до n + 1, то \\(a_m\\) = 1 с вероятност \\(p_{k,n}\\) (считаме \\(p_{n,n}\\) = 0). В противен случай \\(a_m\\) = 1 само когато 2 и 3 са измежду първите k числа от пермутацията. Тогава\n\n\\(p_{k,n+1}=\\frac{n}{n+1}p_{k,n}+\\frac1{n+1}\\cdot\\frac kn\\cdot\\frac{k-1}{n-1}\\).\n\nи оттук\n\n\\((n+1)p_{k,n+1}=\\sum_{j=k}^n((j+1)p_{k,j+1}-jp_{k,j})=k(k-1)\\sum_{j=k}^n\\frac1{j(j-1)}=\\frac{k(n+1-k)}n\\).\n\nСледователно \\(p_{k,n}=\\frac{k(n-k)}{n(n-1)}\\) и значи \\(p_{k,100}=\\frac14\\) само при k = 45 или k = 55.",
+      "images": []
+    },
+    {
+      "id": "PMS-2004-MAIN-12-01",
+      "title": "Общи допирателни и периметър на четириъгълник",
+      "type": "algebra",
+      "topic": "Общи допирателни и периметър на четириъгълник",
+      "problemTypes": [
+        "E3",
+        "C7",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят стойностите на реалния параметър a, за които графиките на функциите x² −2ax и −x² −1 имат две общи допирателни и периметърът на четириъгълника с върхове допирните точки е равен на 6.",
+      "answer": "\\(a=\\pm\\frac{\\sqrt2}2\\).",
+      "solution": "Уравнението на обща допирателна към графиките на функциите f(x) = x² −2ax и g(x) = −x² −1 в точките (x₁, f(x₁)) и (x₂, g(x₂)) има вида y = f(x₁) + f′(x₁)(x −x₁) = g(x₂) + g′(x₂)(x −x₂).\n\nОттук f′(x₁) = g′(x₂) и f(x₁) −f′(x₁)x₁ = g(x₂) −g′(x₂)x₂. Понеже f′(x) = 2x−2a и g′(x) = −2x, намираме, че x₁ +x₂ = a и \\(x_1^2+x_2^2\\) = 1. Тогава x₁x₂ = \\(\\frac{a^2-1}2\\) и значи x₁ и x₂ са корени на квадратното уравнение \\(x^2-ax+\\frac{a^2-1}2\\) = 0.\n\nТъй като графиките на функциите f(x) = x² −2ax и g(x) = −x² −1 имат две общи допирателни, следва, че x₁ ≠ x₂, т.е. a² < 2, и допирните точки M, N, P, Q имат координати (x₁, f(x₁)), (x₂, f(x₂)), (x₂, g(x₂)), (x₁, g(x₁)).\n\nСега пресмятаме \\(PQ^2=(x_1-x_2)^2+(g(x_1)-g(x_2))^2=\\)\n\n\\(=(x_1^2+x_2^2-2x_1x_2)^2(1+x_1+x_2)=(2-a^2)(1+a^2)\\),\n\n\\(MQ=|f(x_1)-g(x_1)|=|x_1^2-2ax_1+x_1^2+1|=2-a^2\\) и аналогично \\(MN^2=(2-a^2)(1+a^2)\\), \\(NP=2-a^2\\). Следователно \\(MNPQ\\) е успоредник с периметър \\(2(\\sqrt{(2-a^2)(1+a^2)}+2-a^2)=6\\). Оттук \\(\\sqrt{(2-a^2)(1+a^2)}=1+a^2\\), т.е. \\(a=\\pm\\frac{\\sqrt2}2\\).",
+      "images": []
+    },
+    {
+      "id": "PMS-2004-MAIN-12-02",
+      "title": "Една окръжност през допирни точки на три окръжности",
+      "type": "geometry",
+      "topic": "Една окръжност през допирни точки на три окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Вписаната окръжност в △ABC се допира до AC и BC, AC ≠ BC, в точки P и Q, а външновписаните окръжности към AC и BC се допират до AB в точки M и N. Ако M, N, P и Q лежат на една окръжност, да се намери ∠ACB.",
+      "answer": "∠ACB = 90°.",
+      "solution": "Симетралата на AB и ъглополовящата на ∠ACB се пресичат в средата D на дъгата \\(\\widehat{AB}\\), несъдържаща C от описаната окръжност около △ABC. Понеже AM = BN = CP = CQ = p−c, условието на задачата е еквивалентно на DM = DP.\n\nКато извадим равенствата \\(DP^2=DC^2+CP^2-2DC\\cdot CP\\cos\\frac{\\gamma}2\\), \\(DM^2=DA^2+AM^2+2DA\\cdot AM\\cos\\frac{\\gamma}2\\), получаваме DC −DA = 2(p −c) \\(\\cos\\frac\\gamma2\\). От теоремата на Птоломей имаме \\(DC=\\frac{(a+b)DA}c\\). Тъй като c = 2DA \\(\\cos\\frac\\gamma2\\), заключаваме, че \\(\\cos^2\\frac{\\gamma}2=\\frac12\\), т.е. γ = 90°.\n\nЗабележка. От горното решение следва, че M, N, P и Q лежат на една окръжност тогава и само тогава, когато AC = BC или ∠ACB = 90°.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "PMS-2004-MAIN-8-01",
+      "paperId": "PMS-2004-MAIN-8",
+      "position": "8.1",
+      "number": "8.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Чавдар Лозанов · Пролетен математически турнир „Атанас Радев“ · Ямбол",
+      "citations": [
+        {
+          "label": "Условие, с. 15",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=15",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 90",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=90",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2004-MAIN-8-02",
+      "paperId": "PMS-2004-MAIN-8",
+      "position": "8.2",
+      "number": "8.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Иван Тонов · Пролетен математически турнир „Атанас Радев“ · Ямбол",
+      "citations": [
+        {
+          "label": "Условие, с. 15",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=15",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 90",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=90",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 91",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=91",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2004-MAIN-8-03",
+      "paperId": "PMS-2004-MAIN-8",
+      "position": "8.3",
+      "number": "8.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Иван Тонов · Пролетен математически турнир „Атанас Радев“ · Ямбол",
+      "citations": [
+        {
+          "label": "Условие, с. 15",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=15",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 91",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=91",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2004-MAIN-9-01",
+      "paperId": "PMS-2004-MAIN-9",
+      "position": "9.1",
+      "number": "9.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Сава Гроздев, Светлозар Дойчев · Пролетен математически турнир „Атанас Радев“ · Ямбол",
+      "citations": [
+        {
+          "label": "Условие, с. 15",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=15",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 91",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=91",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 92",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=92",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2004-MAIN-9-02",
+      "paperId": "PMS-2004-MAIN-9",
+      "position": "9.2",
+      "number": "9.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Сава Гроздев, Светлозар Дойчев · Пролетен математически турнир „Атанас Радев“ · Ямбол",
+      "citations": [
+        {
+          "label": "Условие, с. 15",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=15",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 92",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=92",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2004-MAIN-9-03",
+      "paperId": "PMS-2004-MAIN-9",
+      "position": "9.3",
+      "number": "9.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Керопе Чакърян · Пролетен математически турнир „Атанас Радев“ · Ямбол",
+      "citations": [
+        {
+          "label": "Условие, с. 15",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=15",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 92",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=92",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2004-MAIN-9-03",
+      "paperId": "PMS-2004-MAIN-10",
+      "position": "10.3",
+      "number": "10.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Керопе Чакърян · Пролетен математически турнир „Атанас Радев“ · Ямбол",
+      "citations": [
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Условие, с. 15",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=15",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 94",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=94",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 92",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=92",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2004-MAIN-10-01",
+      "paperId": "PMS-2004-MAIN-10",
+      "position": "10.1",
+      "number": "10.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Петър Бойваленков · Пролетен математически турнир „Атанас Радев“ · Ямбол",
+      "citations": [
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 92",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=92",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 93",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=93",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2004-MAIN-10-02",
+      "paperId": "PMS-2004-MAIN-10",
+      "position": "10.2",
+      "number": "10.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Стоян Атанасов · Пролетен математически турнир „Атанас Радев“ · Ямбол",
+      "citations": [
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 93",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=93",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2004-MAIN-11-01",
+      "paperId": "PMS-2004-MAIN-11",
+      "position": "11.1",
+      "number": "11.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Емил Колев · Пролетен математически турнир „Атанас Радев“ · Ямбол",
+      "citations": [
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 94",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=94",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2004-MAIN-11-02",
+      "paperId": "PMS-2004-MAIN-11",
+      "position": "11.2",
+      "number": "11.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Александър Иванов · Пролетен математически турнир „Атанас Радев“ · Ямбол",
+      "citations": [
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 95",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=95",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2004-MAIN-11-03",
+      "paperId": "PMS-2004-MAIN-11",
+      "position": "11.3",
+      "number": "11.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Петър Бойваленков, Емил Колев, Николай Николов · Пролетен математически турнир „Атанас Радев“ · Ямбол",
+      "citations": [
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 95",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=95",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2004-MAIN-11-03",
+      "paperId": "PMS-2004-MAIN-12",
+      "position": "12.3",
+      "number": "12.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Петър Бойваленков, Емил Колев, Николай Николов · Пролетен математически турнир „Атанас Радев“ · Ямбол",
+      "citations": [
+        {
+          "label": "Условие, с. 17",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=17",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 96",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=96",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 95",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=95",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2004-MAIN-12-01",
+      "paperId": "PMS-2004-MAIN-12",
+      "position": "12.1",
+      "number": "12.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Олег Мушкаров, Николай Николов · Пролетен математически турнир „Атанас Радев“ · Ямбол",
+      "citations": [
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Условие, с. 17",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=17",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 95",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=95",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 96",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=96",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2004-MAIN-12-02",
+      "paperId": "PMS-2004-MAIN-12",
+      "position": "12.2",
+      "number": "12.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Олег Мушкаров, Николай Николов · Пролетен математически турнир „Атанас Радев“ · Ямбол",
+      "citations": [
+        {
+          "label": "Условие, с. 17",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=17",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 96",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=96",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    }
+  ]
+}

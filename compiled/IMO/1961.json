@@ -1,0 +1,225 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 1961,
+  "problems": [
+    {
+      "id": "IMO-1961-FINAL-01",
+      "title": "Система със сбор на квадрати и геометрично средно",
+      "type": "algebra",
+      "topic": "Система със сбор на квадрати и геометрично средно",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Решете системата \\(x+y+z=a,\\ x^2+y^2+z^2=b^2,\\ xy=z^2\\), където a и b са константи. Посочете условията за a и b, при които решенията x, y, z са различни положителни числа.",
+      "responseType": "written",
+      "answer": "При a ≠ 0 поставяме \\(z=(a^2-b^2)/(2a)\\). Тогава \\(x,y=(a-z\\pm\\sqrt{(a-3z)(a+z)})/2\\) с противоположни знаци при неотрицателно подкоренно число. При a = b = 0 получаваме само нули, а при a = 0, b ≠ 0 няма решение. Различни положителни числа се получават при \\(a>0,\\ a^2/3<b^2<a^2\\).",
+      "solution": "От xy = z² следва \\(b^2=(x+y)^2-z^2=a^2-2az\\). При a = 0 това налага b = 0 и трите квадрата са нули. Иначе намираме z и решаваме \\(t^2-(a-z)t+z^2=0\\) за x и y.\n\nЗа различни положителни x, y имаме \\(x+y>2\\sqrt{xy}=2z\\). Обратно, ако 0 < 3z < a, корените са различни, със сбор и произведение положителни, а z е строго между тях. Заместването дава посочените граници.",
+      "images": []
+    },
+    {
+      "id": "IMO-1961-FINAL-02",
+      "title": "Квадрати на страните и лице на триъгълник",
+      "type": "measurement",
+      "topic": "Квадрати на страните и лице на триъгълник",
+      "problemTypes": [
+        "C2",
+        "C6",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b, c са страните на триъгълник, а T е лицето му. Докажете, че \\(a^2+b^2+c^2\\ge4\\sqrt3T\\). В кой случай има равенство?",
+      "responseType": "written",
+      "answer": "Равенство има точно за равностранен триъгълник.",
+      "solution": "Нека γ е ъгълът между a и b. По косинусовата теорема и \\(2T=ab\\sin\\gamma\\) разликата между двете страни е \\(2(a-b)^2+4ab(1-\\cos(\\gamma-60^\\circ))\\ge0\\). Тя се анулира точно за a = b и γ = 60°.",
+      "images": []
+    },
+    {
+      "id": "IMO-1961-FINAL-03",
+      "title": "Разлика на равни степени на косинус и синус",
+      "type": "algebra",
+      "topic": "Разлика на равни степени на косинус и синус",
+      "problemTypes": [
+        "E4",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Решете уравнението \\(\\cos^n x-\\sin^n x=1\\), където n е естествено число.",
+      "responseType": "written",
+      "answer": "За четно n получаваме \\(x=k\\pi\\). За нечетно n получаваме \\(x=2k\\pi\\) или \\(x=-\\pi/2+2k\\pi\\), k ∈ ℤ.",
+      "solution": "При четно n първият член е най-много 1, а вторият е неотрицателен, затова sin x = 0. За n = 1 от \\(\\sqrt2\\cos(x+\\pi/4)=1\\) получаваме посочените две серии. За нечетно n ≥ 3 имаме \\(\\cos^nx-\\sin^nx\\le\\lvert\\cos x\\rvert^n+\\lvert\\sin x\\rvert^n\\le\\cos^2x+\\sin^2x=1\\). За равенство единият модул е 0, а другият е 1. Знаците налагат cos x = 1 или sin x = −1.",
+      "images": []
+    },
+    {
+      "id": "IMO-1961-FINAL-04",
+      "title": "Три отношения от вътрешна точка на триъгълник",
+      "type": "geometry",
+      "topic": "Три отношения от вътрешна точка на триъгълник",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "A6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Разгледайте триъгълник \\(P_1P_2P_3\\) и точка P във вътрешността му. Правите \\(P_1P,P_2P,P_3P\\) пресичат срещуположните страни съответно в точките \\(Q_1,Q_2,Q_3\\). Докажете, че от числата \\(\\frac{P_1P}{PQ_1},\\frac{P_2P}{PQ_2},\\frac{P_3P}{PQ_3}\\) поне едно е ≤ 2 и поне едно е ≥ 2.",
+      "responseType": "written",
+      "answer": "Най-малкото отношение е ≤ 2, а най-голямото е ≥ 2.",
+      "solution": "Нека S е лицето на триъгълника и \\(S_i\\) е лицето на триъгълника с връх P и основа срещу \\(P_i\\). От отношението на височините \\(S_i/S=PQ_i/P_iQ_i\\), следователно \\(P_iP/PQ_i=S/S_i-1\\). Трите лица имат сбор S, затова поне едно е ≥ S/3 и поне едно ≤ S/3. Заместваме.",
+      "images": []
+    },
+    {
+      "id": "IMO-1961-FINAL-05",
+      "title": "Конструкция по две страни и ъгъл при средата",
+      "type": "geometry",
+      "topic": "Конструкция по две страни и ъгъл при средата",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Постройте триъгълник ABC по дадени AC = b, AB = c и ∠AMB = ω, където M е средата на отсечката BC и ω < 90°. Докажете, че решение съществува тогава и само тогава, когато \\(b\\tan\\frac\\omega2\\le c<b\\). Кога има равенство?",
+      "responseType": "written",
+      "answer": "При \\(b\\tan(\\omega/2)\\le c<b\\). Равенството е при MA = MB, т.е. ∠BAC = 90°.",
+      "solution": "Първо строим подобен триъгълник. Вземаме MA = 1, отразяваме A в M до A′ и пускаме от M лъч под ъгъл ω към MA. За B върху него с MB = t > 0 и симетричната му точка C е изпълнено \\(AC=A'B\\), следователно \\(c^2/b^2=(t+1/t-2\\cos\\omega)/(t+1/t+2\\cos\\omega)\\).\n\nЧислото t + 1/t приема всички стойности от 2 до безкрайност, а дробта нараства от \\(\\tan^2(\\omega/2)\\) към 1, без да я достига. Минимумът изисква t = 1. За допустимо c/b пресичаме лъча с Аполониевата окръжност за AB/A′B = c/b, чийто диаметър свързва точките на вътрешно и външно делене на AA′ в това отношение. Построяваме C и мащабираме до AC = b.",
+      "images": []
+    },
+    {
+      "id": "IMO-1961-FINAL-06",
+      "title": "Медицентър на триъгълник от среди в пространството",
+      "type": "geometry",
+      "topic": "Медицентър на триъгълник от среди в пространството",
+      "problemTypes": [
+        "C8",
+        "C7"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са равнина ε и три неколинеарни точки A, B, C от една и съща страна на ε. Равнината на тези три точки не е успоредна на ε. В равнината ε вземаме три произволни точки A′, B′, C′. Нека L, M, N са средите на отсечките AA′, BB′, CC′ и G е медицентърът на триъгълника LMN. Не разглеждаме положения, при които L, M, N не образуват триъгълник. Какво е геометричното място на G, когато A′, B′, C′ се движат независимо в равнината ε?",
+      "responseType": "written",
+      "answer": "Успоредна на ε равнина от страната на A на разстояние една шеста от сбора на разстоянията на A, B и C до ε.",
+      "solution": "Нека ε има уравнение z = 0. Височините на L, M, N са фиксирани и са половините на съответните височини на A, B, C. Височината на G е средната им стойност. Хоризонталните проекции на L, M, N са произволни, понеже избраните точки в ε се движат независимо. За всяка желана проекция на G вземаме три неколинеарни проекции с този медицентър, например върховете на равностранен триъгълник около нея. Обратното отразяване дава A′, B′, C′.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-1961-FINAL-01",
+      "paperId": "IMO-1961-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1961/1961_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "65ae54152555e7348e67e9cc3f91f250317acd0e8bd1812582298121beb69633"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1961-FINAL-02",
+      "paperId": "IMO-1961-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1961/1961_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "65ae54152555e7348e67e9cc3f91f250317acd0e8bd1812582298121beb69633"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1961-FINAL-03",
+      "paperId": "IMO-1961-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1961/1961_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "65ae54152555e7348e67e9cc3f91f250317acd0e8bd1812582298121beb69633"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1961-FINAL-04",
+      "paperId": "IMO-1961-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1961/1961_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "65ae54152555e7348e67e9cc3f91f250317acd0e8bd1812582298121beb69633"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1961-FINAL-05",
+      "paperId": "IMO-1961-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1961/1961_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "65ae54152555e7348e67e9cc3f91f250317acd0e8bd1812582298121beb69633"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1961-FINAL-06",
+      "paperId": "IMO-1961-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/1961/1961_eng.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "65ae54152555e7348e67e9cc3f91f250317acd0e8bd1812582298121beb69633"
+        }
+      ]
+    }
+  ]
+}

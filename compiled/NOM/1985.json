@@ -1,0 +1,313 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "NOM",
+  "year": 1985,
+  "problems": [
+    {
+      "id": "NOM-1985-FINAL-9-12-01",
+      "title": "Прости множители на последователни стойности",
+      "type": "algebra",
+      "topic": "Прости множители на последователни стойности",
+      "problemTypes": [
+        "E1",
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека f(x) е неконстантен полином с цели коефициенти и n и k са фиксирани естествени числа. Да се докаже, че съществуват n последователни естествени числа a, a + 1, . . . , a + n − 1, за които всяко от числата f(a), f(a + 1), . . . , f(a + n − 1) има поне k прости множители.\n\nЗабележка. За числото \\(d=p_1^{\\alpha_1}p_2^{\\alpha_2}\\ldots p_s^{\\alpha_s}\\), където \\(p_1,\\ldots,p_s\\) са прости числа, казваме, че има \\(\\alpha_1+\\alpha_2+\\ldots+\\alpha_s\\) прости множители.",
+      "answer": "Съществува такова естествено число a, че f(x) е строго растяща функция в интервала [a, +∞), f(a) > 0, и всяко от числата f(a), f(a + 1), . . . , f(a + n − 1) има поне k прости множители.",
+      "solution": "Един естествен подход е да се използва индукция относно k. Както и в много други случаи, оказва се, че е по-удобно да докажем индуктивно по-силно твърдение. Предварително ще отбележим, че ако h(x) = \\(b_0x^5+b_1x^{5-1}+\\ldots+b_s\\) е полином с реални коефициенти и b₀ > 0, съществува такова x₀ ∈ ℝ, че h(x) е строго растяща функция в интервала [x₀, +∞). Доказателството предоставяме на читателя. \n\nБез ограничение можем да считаме, че коефициентът пред най-високата степен на f(x) е положителен (в противен случай ще разгледаме полинома −f(x)). Задачата ще бъде решена, ако докажем следното твърдение: \n\nСъществува такова естествено число a, че f(x) е строго растяща функция в интервала [a, +∞), f(a) > 0, и всяко от числата f(a), f(a + 1), . . . , f(a + n − 1) има поне k прости множители. \n\nПри k = 1 това твърдение е изпълнено - достатъчно е да изберем такова естествено a, че f(x) > 1 за x  ≥ a и f(x) е строго растяща функция в интервала [a, +∞). Този избор на a възможен поради това, че \\(\\lim_{x\\to+\\infty}f(x)\\) = +∞ и поради направената в началото бележка. \n\nНека k  ≥ 2 е естествено число. Да предположим, че съществува естествено a, за което f(x) е строго растяща функция в [a, +∞), f(a) > 0 и всяко от числата mᵢ = f(a + i), i = 0, 1, . . . , n − 1, има поне k прости множители. Полагаме M = \\(m_0m_1\\ldots m_{n-1}\\) п a′ = a + M. Ще докажем, че всяко от числата f (a′ + i) , i = 0, 1, . . . , n− 1, има поне k+1 прости множители. За целта забелязваме, че за произволни x и y е в сила равенството (∗) f(x + y) = f(x) + y · g(x, y), където g(x, y) е полином на x и y с цели коефициенти. Тогава за всяко i = 0, 1, . . . , n − 1 получаваме f (a′ + i) = f(a + M + i) = f(a + i) + M.g(a + i, M) = mᵢ + M.g(a + i, M) = = mᵢ (1 + \\(m_0\\ldots m_{i-1}m_{i+1}\\ldots m_{n-1}g(a+i,M)\\)) . \n\nПо предположение mᵢ има поне k прости множители, следователно е достатъчно да се провери, че числото q = 1 + \\(m_0\\ldots m_{i-1}m_{i+1}\\ldots m_{n-1}g(a+i,M)\\) има поне един прост множител. Тъй като f (a′ + i) > f(a) > 0, това ще бъде доказано, ако се убедим, че g(a + i, M) ≠ 0. Да допуснем противното. Тогава от (∗) следва, че f(a + i + M) = f(a + i), което противоречи на предположението, че f(x) е строго растяща функция в интервала [a, +∞). \n\nОт друга страна, f (a′) = f(a + M) > f(a) > 0 и f(x) е растяща функция в [a′, +∞). С това индуктивното доказателство е завършено. \n\nЗабележка. Задачата може да се реши още с китайската теорема за остатъците, както и с помощта на други съображения.",
+      "images": []
+    },
+    {
+      "id": "NOM-1985-FINAL-9-12-02",
+      "title": "Шест корена на симетричен полином",
+      "type": "algebra",
+      "topic": "Шест корена на симетричен полином",
+      "problemTypes": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят всички стойности на реалния параметър a, за които корените на уравнението\n\n\\[x^6+3x^5+(6-a)x^4+(7-2a)x^3+(6-a)x^2+3x+1=0\\]\n\nса реални.",
+      "answer": "\\(a\\ge\\frac{27}4\\).",
+      "solution": "Ако запишем даденото уравнение във вида \\(\\frac{(x^2+x+1)^3}{x^2(x+1)^2}=a\\) и изследваме функцията \\(f(x)=\\frac{(x^2+x+1)^3}{x^2(x+1)^2}\\) в \\(D=(-\\infty,-1)\\cup(-1,0)\\cup(0,+\\infty)\\), ще получим, че тя притежава три локални минимума при \\(x=-2\\), \\(x=-\\frac12\\) и x = 1. При това стойностите на трите минимума са равни на \\(\\frac{27}4\\). Вече е ясно, че корените на уравнението са реални тогава и само тогава, когато \\(a\\ge\\frac{27}4\\).",
+      "images": []
+    },
+    {
+      "id": "NOM-1985-FINAL-9-12-03",
+      "title": "Две сечения на пирамида около сфера",
+      "type": "geometry",
+      "topic": "Две сечения на пирамида около сфера",
+      "problemTypes": [
+        "C8",
+        "C2",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Около сфера с центьр O e описана четириъгълна пирамида MABCD с връх M. Центьрът O лежи на височината MH на пирамидата. Всяка от равнините (ACM), (BDM) и (ABO) дели околната повърхнина на пирамидата на две равнолицеви части. Лицата на сеченията на пирамидата с равнините (ACM) и (ABO) се отнасят както \\((\\sqrt2+2)\\) : 4. Да се намерят ъгълът δ между равнините (ACM) и (ABO) и ъгълът между равнините (ABCD) и (MAB).",
+      "answer": "\\(\\cos\\delta=\\frac{\\sqrt2}4\\), \\(\\varepsilon=\\frac\\pi4\\).",
+      "solution": "Да означим с P, R, Q и T петите на перпендикулярите, спуснати от H към AB, BC, CD, DA и е P₁, R₁, Q₁ и T₁ петите на перпендикулярите от O към MP, MR, MQ и MT (черт. 1). Тъй като правата AB е перпендикулярна на равнината (MPH), лесно се вижда, че OP₁ ⊥(ABM), т. е. OP₁ е радиусът на сферата. Същият извод е верен и за OR₁, OQ₁, OT₁, откъдето следва, че триъгълниците MOP₁, MOR₁, MOQ₁, MOT₁ са еднакви. От друга страна, от подобието на триъгълниците MPH и MOP₁ получаваме, че \\(MP=\\frac{MH.MO}{MP_1}\\), а оттук MP = MR = MQ = MT, както и PH = RH = QH = TH. Последното равенство показва, че в четириъгълника ABCD може да се впише окръжност с център H, откъдето\n\n(1) AB + CD = BC + AD.\n\nОт условието \\(S_{ABM}+S_{BCM}=S_{ADM}+S_{CDM}\\) получаваме\n\n(2) AB + BC = AD + CD.\n\nАналогично от второто условие за равнолицевост намираме\n\n(3) AB + AD = BC + CD.\n\nОт (1), (2) и (3) следва, че ABCD е ромб и AC ∩ BD = H, AC ⊥ BD. Равнината (ABO) е ъглополовяща на двустенния ъгъл с ръб AB и пресича равнината (MCD) в отсечката C₁D₁, успоредна на CD. От друга страна, понеже MA = MC и MB = MD, околните стени са еднакви триъгълници, така че \\(S_{BCC_1}=S_{ADD_1}\\) и \\(S_{BCM_1}=S_{AMD_1}\\). Да означим \\(S_1=S_{ABM},S_2=S_{BC_1M},S_3=S_{C_1D_1M}\\). От условието получаваме\n\n\\(S_1+2S_2+S_3=2(S_1+2(S_1-S_2))\\) или \\(S_1=2S_2+S_3\\).\n\nАко (A₁B₁C₁D₁) е сечението на пирамидата с равнина през C₁D₁, успоредна на основата, и θ е ъгълът при върха M на всяка от околните стени, то\n\n\\(S_2=\\frac12 MA\\cdot MD_1\\sin\\theta\\), \\(S_1=\\frac12 MA\\cdot MB\\sin\\theta\\), \\(S_3=\\frac12 MC_1\\cdot MD_1\\sin\\theta\\),\n\nоткъдето поради подобието на триъгълниците MCD и MC₁D₁ получаваме \\(S_2^2=S_1S_3\\). Тогава \\(S_1-2\\sqrt{S_1S_3}-S_3=0\\) или \\(\\sqrt{\\frac{S_1}{S_3}}=1+\\sqrt2\\).\n\nДа означим с ε двустенния ъгъл с ръб AB. Очевидно ε = ∠MPQ = ∠MQP и ∠MPO = ∠QPO = ε/2. Ако PO ∩ MQ = U, от синусовата теорема за триъгълника MPU получаваме \\(MP:MU=\\sin(\\varepsilon+\\frac\\varepsilon2):\\sin\\frac\\varepsilon2\\) и понеже MP = MQ и \\(\\frac{MQ}{MU}=\\frac{CD}{C_1D_1}=\\sqrt{\\frac{S_1}{S_3}}=1+\\sqrt2\\), намираме \\(\\sin(\\varepsilon+\\frac\\varepsilon2)=(1+\\sqrt2)\\sin\\frac\\varepsilon2\\). От това уравнение следва, че \\(\\varepsilon=\\frac\\pi4\\).\n\nНека \\(S=S_{ABC_1D_1}\\) и \\(S^*=S_{ACM}\\). По условие \\(\\frac{S^*}S=\\frac{\\sqrt2+2}4\\), а ортогоналната проекция на ABC₁D₁ върху (ACM) е AHC₁H₁. Но \\(S_{AHC_1H_1}=\\frac12 S_{ACC_1A_1}\\) и \\(S_{ACC_1A_1}=S^*-S_{A_1C_1M}\\), а освен това\n\n\\[\\frac{S_{A_1C_1M}}{S^*}=\\left(\\frac{A_1C_1}{AC}\\right)^2=\\left(\\frac{C_1D_1}{CD}\\right)^2=\\frac{S_3}{S_1}=\\left(\\frac1{1+\\sqrt2}\\right)^2,\\]\n\nоткъдето \\(S_{A_1C_1M}=(3-2\\sqrt2)S^*\\) или \\(S_{ACC_1A_1}=2(\\sqrt2-1)S^*\\). Тогава\n\n\\[\\cos\\delta=\\frac{S_{AHC_1H_1}}S=\\frac{(\\sqrt2-1)S^*}S=\\frac{(\\sqrt2-1)(\\sqrt2+2)}4=\\frac{\\sqrt2}4.\\]",
+      "images": [
+        {
+          "assetId": "NOM-1985-FINAL-9-12-03-solution-1.png",
+          "alt": "Черт. 1. Сеченията на пирамидата и проекциите на центъра на сферата.",
+          "role": "solution",
+          "width": 474,
+          "height": 534
+        }
+      ]
+    },
+    {
+      "id": "NOM-1985-FINAL-9-12-04",
+      "title": "Едноцветни триъгълници без обща страна",
+      "type": "logic",
+      "topic": "Едноцветни триъгълници без обща страна",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В пространството са дадени 7 точки, никои четири от които не лежат в една равнина. Всяка от отсечките, определена от дадените точки, е оцветена черно или червено. Да се докаже, че има два едноцветни триъгълника без обща страна, които могат да бъдат и от различен цвят. Вярно ли е аналогично твърдение за 6 точки? Забележка. Казваме, че един триъгълник е едноцветен, когато и трите му страни са оцветени в един и същ цвят.",
+      "answer": "За 7 точки твърдението е вярно. Случаят с 6 точки е невъзможен.",
+      "solution": "Нека дадените точки са A₁, A₂, A₃, A₄, A₅, A₆, A₇. Очевидно поне три от отсечките A₁A₂, A₁A₃, . . . , A₁A₇ са оцветени өднакво, например нека A₁A₂, A₁A₃ и A₁A₄ са черни. Ако някоя от страните на триъгълник A₂A₃A₄ е черна, ще получим един черен триъгълник. В противен случай триъгълникът A₂A₃A₄ ще бъде червен. С това доказахме, че съществува поне един едноцветен триъгълиик. За определеност да приемем, че триъгълникът A₁A₂A₃ е черен. Разглеждаме отсечките A₁A₄, A₁A₅, A₁A₆, A₁A₇. Ако три от тях са оцветени еднакво, както по-горе ще намерим още един едноцветен триъгълник, който заедно с едноцветния триъгълник A₁A₂A₃ ще даде решение на задачата. \n\nЗатова да предположим, че A₁A₄ и A₁A₅ са черни, а A₁A₆ и A₁A₇ червени. Ако A₄A₅ е черна или A₆A₇ червена, задачата ще бъде решена. Затова нека A₄A₅ е червена (на черт. 2а с пунктир), а A₆A₇ черна. Ако A₃A₄ и A₂A₅ са едновременно черни, ще сьществуват два черни триьгллника A₁A₃A₄ и A₁A₂A₅, които имат само общ връх. Следователно без ограничение можем да считаме, че A₃A₄ е червена. \n\nАко двете отсечки A₄A₆ и A₄A₇ са черни, ще имаме черен триъгъникк A₄A₆A₇. Ето защо можем да приемем, че например A₄A₆ е червена. Разглеждаме триъгълника A₃A₅A₆. Ако поне една от страните му е червена, получаваме червен триъгълник. В противен случай този триъгълник е черен, а това решава задачата. Случаят с 6 точки е невъзможен, което се вижда от черт. 2б.",
+      "images": [
+        {
+          "assetId": "NOM-1985-FINAL-9-12-04-solution-1.png",
+          "alt": "Черт. 2. Двата случая при оцветяване на отсечките.",
+          "role": "solution",
+          "width": 624,
+          "height": 330
+        }
+      ]
+    },
+    {
+      "id": "NOM-1985-FINAL-9-12-05",
+      "title": "Ъглополовящи и точка върху медианата",
+      "type": "geometry",
+      "topic": "Ъглополовящи и точка върху медианата",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Върху медианата CM на триъгълика ABC(AC ≠ BC) с остър ъгъл γ =∠ACB е взета такава точка P, че ъглополовящите на вътрешите ъгли PAC и PBC се пресичат в точка Q от медианата CM. Да се намерят ъглите APB и AQB.",
+      "answer": "∠APB = π − γ, \\(\\angle AQB=\\frac\\pi2\\).",
+      "solution": "Означаваме с N пресечната точка на CM с описаната около триъгълника ABC окръжност (черт. 3). От свойствата на ъглополовящите имаме \\(\\frac{QP}{QC}=\\frac{AP}{AC}=\\frac{BP}{BC}\\) или \\(\\frac{AP}{BP}=\\frac ba\\). Да означим MP = k.MC.\n\nПрилагаме косинусовата теорема за триъгълниците BMP и AMP и получаваме\n\n\\(BP^2=\\frac{c^2}4+m^2k^2+kcm\\cos\\theta\\), \\(AP^2=\\frac{c^2}4+m^2k^2+kcm\\cos\\theta\\),\n\nкъдето m = MC, θ = ∠BMP. Понеже \\(\\frac{BP^2}{AP^2}=\\frac{a^2}{b^2}\\), от горните равенства следва, че\n\n\\[k^2m^2(a^2-b^2)+kcm(a^2+b^2)\\cos\\theta+\\frac{c^2}4(a^2-b^2)=0.\\]\n\nЗаместваме \\(mc\\cos\\theta=\\frac{c^2}4+m^2-a^2\\) и \\(4m^2=2a^2+2b^2-c^2\\) и получаваме\n\n\\[k^2(2a^2+2b^2-c^2)(a^2-b^2)+2k(b^2-a^2)(a^2+b^2)+c^2(a^2-b^2)=0.\\]\n\nТъй като a ≠ b, достигаме до квадратното уравнение \\(k^2(2a^2+2b^2-c^2)+2k(a^2+b^2)+c^2=0\\) то очевидно има корен k = 1, който няма геометричен смисъл. Остава \\(k=\\frac{c^2}{2a^2+2b^2-c^2}=\\frac{c^2}{4m^2}\\), откъдето \\(PM.CM=\\frac{c^2}4=MN.CM\\). Оттук получаваме, че PM = MN, т. е. четириъгълникът ANBP е успоредник и значи ∠APB = ∠ANB = π − γ. Освен това\n\n∠BAQ + ∠ABQ = ∠BAP + ∠PAQ + ∠ABP + ∠PBQ =\n\n\\(=(\\angle BAP+\\angle PBA)+\\frac12(\\angle PAC+\\angle PBC)\\)\n\n\\(=\\gamma+\\frac12(2\\pi-\\gamma-(2\\pi-(\\pi-\\gamma)))=\\frac\\pi2\\).",
+      "images": [
+        {
+          "assetId": "NOM-1985-FINAL-9-12-05-solution-1.png",
+          "alt": "Черт. 3. Медианата CM и точките P, Q и N.",
+          "role": "solution",
+          "width": 447,
+          "height": 471
+        }
+      ]
+    },
+    {
+      "id": "NOM-1985-FINAL-9-12-06",
+      "title": "Граница на сбор с най-големи нечетни делители",
+      "type": "patterns",
+      "topic": "Граница на сбор с най-големи нечетни делители",
+      "problemTypes": [
+        "B1",
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека a е естествено число и \\(\\alpha_a\\) е най-големият нечетен делител на a, като при нечетно a, то \\(\\alpha_a=a\\). Означаваме\n\n\\[S_b=\\sum_{a=1}^b\\frac{\\alpha_a}a.\\]\n\nДа се докаже, че редицата \\(\\left\\{\\frac{S_b}b\\right\\}_{b=1}^{\\infty}\\) е сходяща и да се пресметне нейната граница при \\(b\\to+\\infty\\).",
+      "answer": "\\(\\lim_{b\\to\\infty}\\frac{S_b}b=\\frac23\\).",
+      "solution": "Понеже \\(\\alpha_a\\) е най-големият нечетен делител на a, то \\(\\frac{\\alpha_a}a=\\frac1{2^{n_a}}\\) за някое естествено число \\(n_a\\). Получаваме \\(S_b=\\sum_{a=1}^b\\frac{\\alpha_a}a=\\sum_{a=1}^b\\frac1{2^{n_a}}\\). Измежду числата 1, 2, …, b има точно \\(b-\\left[\\frac b2\\right]\\) нечетни; броят на тези, които се делят на 2, но не се делят на 4, е \\(\\left[\\frac b2\\right]-\\left[\\frac b4\\right]\\) и т. н. Тогава\n\n\\[\\begin{aligned}S_b={}&1\\cdot\\left(b-\\left[\\frac b2\\right]\\right)+\\frac1{2^1}\\left(\\left[\\frac b2\\right]-\\left[\\frac b4\\right]\\right)+\\ldots\\\\&+\\frac1{2^k}\\left(\\left[\\frac b{2^k}\\right]-\\left[\\frac b{2^{k+1}}\\right]\\right)+\\ldots\\\\={}&b-\\frac12\\left[\\frac b2\\right]-\\frac1{2^2}\\left[\\frac b{2^2}\\right]-\\ldots-\\frac1{2^k}\\left[\\frac b{2^k}\\right]-\\ldots\\end{aligned}\\]\n\nНо \\(\\frac b{2^k}-1\\le\\left[\\frac b{2^k}\\right]\\le\\frac b{2^k}\\) при k = 1, 2, …, така че\n\n\\[b-\\sum_{k=1}^{\\infty}\\frac1{2^k}\\cdot\\frac b{2^k}\\le S_b\\le b-\\sum_{k=1}^{\\infty}\\frac1{2^k}\\left(\\frac b{2^k}-1\\right).\\]\n\nОттук следва двойното неравенство\n\n\\[b-\\frac13 b\\le S_b\\le b-\\frac13 b+1\\Leftrightarrow\\frac23\\le\\frac{S_b}b\\le\\frac23+\\frac1b,\\]\n\nкоето показва, че \\(\\lim_{b\\to\\infty}\\frac{S_b}b=\\frac23\\).",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "NOM-1985-FINAL-9-12-01",
+      "paperId": "NOM-1985-FINAL-9-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1985-natsionalen-krag-9-12-klas-zadachi.pdf#page=1",
+          "documentId": "276178dbe3a59f7f2d3d9fd1dd3c38b0b201f79c505e804b2ceb4c30b5cbcfd3"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1985-natsionalen-krag-9-12-klas-reshenia.pdf#page=1",
+          "documentId": "aaeae0f5512aa60d5eedaad74727181e54a5ffaa6760ef19194cc10b84f83a9a"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1985-FINAL-9-12-02",
+      "paperId": "NOM-1985-FINAL-9-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1985-natsionalen-krag-9-12-klas-zadachi.pdf#page=1",
+          "documentId": "276178dbe3a59f7f2d3d9fd1dd3c38b0b201f79c505e804b2ceb4c30b5cbcfd3"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1985-natsionalen-krag-9-12-klas-reshenia.pdf#page=2",
+          "documentId": "aaeae0f5512aa60d5eedaad74727181e54a5ffaa6760ef19194cc10b84f83a9a"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1985-FINAL-9-12-03",
+      "paperId": "NOM-1985-FINAL-9-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1985-natsionalen-krag-9-12-klas-zadachi.pdf#page=1",
+          "documentId": "276178dbe3a59f7f2d3d9fd1dd3c38b0b201f79c505e804b2ceb4c30b5cbcfd3"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1985-natsionalen-krag-9-12-klas-reshenia.pdf#page=2",
+          "documentId": "aaeae0f5512aa60d5eedaad74727181e54a5ffaa6760ef19194cc10b84f83a9a"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1985-natsionalen-krag-9-12-klas-reshenia.pdf#page=3",
+          "documentId": "aaeae0f5512aa60d5eedaad74727181e54a5ffaa6760ef19194cc10b84f83a9a"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1985-FINAL-9-12-04",
+      "paperId": "NOM-1985-FINAL-9-12",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1985-natsionalen-krag-9-12-klas-zadachi.pdf#page=2",
+          "documentId": "276178dbe3a59f7f2d3d9fd1dd3c38b0b201f79c505e804b2ceb4c30b5cbcfd3"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1985-natsionalen-krag-9-12-klas-reshenia.pdf#page=3",
+          "documentId": "aaeae0f5512aa60d5eedaad74727181e54a5ffaa6760ef19194cc10b84f83a9a"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1985-natsionalen-krag-9-12-klas-reshenia.pdf#page=4",
+          "documentId": "aaeae0f5512aa60d5eedaad74727181e54a5ffaa6760ef19194cc10b84f83a9a"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1985-FINAL-9-12-05",
+      "paperId": "NOM-1985-FINAL-9-12",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1985-natsionalen-krag-9-12-klas-zadachi.pdf#page=2",
+          "documentId": "276178dbe3a59f7f2d3d9fd1dd3c38b0b201f79c505e804b2ceb4c30b5cbcfd3"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1985-natsionalen-krag-9-12-klas-reshenia.pdf#page=4",
+          "documentId": "aaeae0f5512aa60d5eedaad74727181e54a5ffaa6760ef19194cc10b84f83a9a"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1985-FINAL-9-12-06",
+      "paperId": "NOM-1985-FINAL-9-12",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1985-natsionalen-krag-9-12-klas-zadachi.pdf#page=2",
+          "documentId": "276178dbe3a59f7f2d3d9fd1dd3c38b0b201f79c505e804b2ceb4c30b5cbcfd3"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 5",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1985-natsionalen-krag-9-12-klas-reshenia.pdf#page=5",
+          "documentId": "aaeae0f5512aa60d5eedaad74727181e54a5ffaa6760ef19194cc10b84f83a9a"
+        }
+      ]
+    }
+  ]
+}

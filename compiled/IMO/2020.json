@@ -1,0 +1,541 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 2020,
+  "problems": [
+    {
+      "id": "IMO-2020-FINAL-01",
+      "title": "Две вътрешни ъглополовящи и симетрала на AB",
+      "topic": "Две вътрешни ъглополовящи и симетрала на AB",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Даден е изпъкналият четириъгълник ABCD. Точката P е вътрешна за ABCD. В сила са следните отношения: ∠PAD : ∠PBA : ∠DPA = 1 : 2 : 3 = ∠CBP : ∠BAP : ∠BPC. Да се докаже, че следните три прави се пресичат в една точка: вътрешните ъглополовящи на ъглите ∠ADP и ∠PCB и симетралата на отсечката AB.",
+      "answer": "Общата точка е описаният център за \\(ABP\\).",
+      "solution": "Нека \\(\\phi=\\angle PAD\\). Избираме \\(X\\) на \\(AD\\) с \\(\\angle XPA=\\phi\\). Тогава \\(\\angle PXD=\\angle PAX+\\angle XPA=2\\phi=\\angle DPA-\\angle XPA=\\angle DPX\\). Значи \\(DX=DP\\) и ъглополовящата при \\(D\\) е симетрала на \\(XP\\). Аналогично за \\(Y\\) на \\(BC\\) с \\(\\angle BPY=\\angle CBP\\) получаваме симетралата на \\(YP\\).\n\nНо \\(\\angle AXP=180^\\circ-2\\phi=180^\\circ-\\angle PBA\\). Значи \\(X\\) е на описаната окръжност на \\(ABP\\), аналогично и \\(Y\\). Трите симетрали минават през нейния център.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2020-FINAL-01-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2020-FINAL-01-solution1.png",
+          "role": "solution",
+          "alt": "Точките X и Y са върху окръжността през A, B и P.",
+          "width": 642,
+          "height": 582
+        }
+      ]
+    },
+    {
+      "id": "IMO-2020-FINAL-02",
+      "title": "Строго неравенство с четири претеглени степени",
+      "topic": "Строго неравенство с четири претеглени степени",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "statement": "7 точки. Реалните числа a, b, c, d са такива, че a ≥b ≥c ≥d > 0 и a + b + c + d = 1. Да се докаже, че \\((a+2b+3c+4d)a^ab^bc^cd^d<1\\).",
+      "answer": "Неравенството е строго.",
+      "solution": "По претегленото неравенство между средните с тегла \\(a,b,c,d\\) е \\(a^ab^bc^cd^d\\le a^2+b^2+c^2+d^2\\). Нека \\(s=a+b+c+d\\). При разкриване на \\(s^3\\) освен положителните произведения на три различни числа получаваме сумата на \\(x^2(3s-2x)\\) за четирите члена \\(x\\).\n\nЗа всеки от тях \\(3s-2x\\ge 3s-2a=a+3b+3c+3d\\ge a+2b+3c+4d\\). Значи \\(1=s^3>(a^2+b^2+c^2+d^2)(a+2b+3c+4d)\\) и твърдението следва.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2020-FINAL-03",
+      "title": "Две купчини с еднакво тегло и равни цветове",
+      "topic": "Две купчини с еднакво тегло и равни цветове",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "D2",
+        "B5"
+      ],
+      "statement": "7 точки. Имаме 4n камъчета с тегла 1, 2, 3, …, 4n. Всяко камъче е оцветено в един от n цвята, като от всеки цвят има по точно четири камъчета. Да се покаже, че камъчетата могат да се подредят в две купчини, като следните условия са едновременно изпълнени: • Общото тегло в двете купчини е едно и също. • Всяка купчина съдържа по две камъчета от всеки цвят.",
+      "answer": "Такова разпределение винаги има.",
+      "solution": "Групираме по две камъчетата с общо тегло \\(4n+1\\). Строим мултиграф с връх за всеки цвят и ребро за всяка двойка между цветовете ѝ. Допускаме примки. Всеки връх има степен 4.\n\nВъв всяка свързана компонента има Ойлеров цикъл и броят ребра е два пъти броя върхове. Разпределяме последователните ребра на цикъла последователно в първата и втората купчина. Понеже цикълът е четен, всяко влизане и излизане дава по едно камъче от този цвят на всяка купчина. Всяка получава по две от цвят и по \\(n\\) двойки с равна сума.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2020-FINAL-04",
+      "title": "Свързани станции на две лифтени компании",
+      "topic": "Свързани станции на две лифтени компании",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "D2",
+        "B5"
+      ],
+      "statement": "7 точки. Дадено е цяло число n > 1. Върху склона на планина се намират \\(n^2\\) станции, всички на различна надморска височина. Всяка от две лифтени компании, A и B, обслужва по k въжени линии; като всяка въжена линия осигурява директен превоз от една от станциите до по-висока такава (без междинни спирки). Всички k въжени линии на A тръгват от k различни начални станции и стигат до k различни крайни станции, при това въжена линия, която тръгва от по-висока начална станция стига до по-висока крайна станция. Същите условия са в сила и за B. Ще казваме, че две станции са свързани чрез лифтена компания, ако човек може да тръгне от по-ниската и да стигне до по-високата, използвайки една или повече въжени линии на компанията (други придвижвания между станциите не са позволени). Да се определи най-малкото естествено число k, за което винаги има две станции, свързани и от двете компании.",
+      "answer": "\\(k=n^2-n+1\\).",
+      "solution": "Номерираме станциите отдолу нагоре. За \\(k=n^2-n\\) компания A свързва \\(i\\) с \\(i+1\\) за \\(n\\) неделящо \\(i\\), а B свързва \\(i\\) с \\(i+n\\) за \\(1\\le i\\le n^2-n\\). Първата свързва в блокове от \\(n\\) поредни номера, втората само при еднакви остатъци по модул \\(n\\). Няма обща двойка и можем и да изтриваме линии.\n\nПри \\(k=n^2-n+1\\) всяка компания разделя станциите на неприпокриващи се вериги, включително единични станции. Всяка верига започва в станция без входяща линия, така че веригите са \\(n^2-k=n-1\\). На всяка станция съответства двойка вериги. Понеже \\((n-1)^2<n^2\\), две станции са в едни и същи две вериги.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2020-FINAL-05",
+      "title": "Средни аритметични и геометрични в тесте",
+      "topic": "Средни аритметични и геометрични в тесте",
+      "isWordProblem": true,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E2",
+        "B5"
+      ],
+      "statement": "7 точки. Дадено е тесте от n > 1 карти. Върху всяка карта е написано естествено число. Тестето има свойството, че средното аритметично на числата върху всяка двойка карти е равно на средното геометрично на числата върху група от една или повече карти. За кои n от горното условие следва, че числата върху всички карти са равни?",
+      "answer": "За всяко цяло \\(n>1\\).",
+      "solution": "Делим всички числа на най-големия им общ делител, което запазва условието. Ако са различни, избираме най-голямото \\(M\\ge 2\\), прост делител \\(p\\) на \\(M\\) и най-голямото число \\(K\\), неделимо на \\(p\\). Такова има и \\(K<M\\).\n\nСредното \\((M+K)/2\\) превишава \\(K\\), затова група със същото геометрично средно трябва да съдържа число, делимо на \\(p\\). Но за група с размер \\(r\\) това би дало \\((M+K)^r\\) равно на \\(2^r\\) по произведението на групата, т.е. делимо на \\(p\\), противоречие.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2020-FINAL-06",
+      "title": "Разделяща права на разстояние от множество точки",
+      "topic": "Разделяща права на разстояние от множество точки",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E2",
+        "B5"
+      ],
+      "statement": "7 точки. Да се докаже, че съществува положителна константа c, за която следното твърдение е вярно: За всяко естествено число n > 1 и всяко множество S от n точки в равнината, такива че разстоянието между всеки две различни точки от S е поне 1, съществува права ℓ, разделяща S, такава че разстоянието от всяка точка от S до ℓ е поне \\(cn^{-1/3}\\). (Права ℓ разделя множество от точки S, ако отсечка, свързваща две от точките на S, пресича ℓ.) Забележка. По-слаби резултати от \\(cn^{-1/3}\\) от вида \\(cn^{-\\alpha}\\) е възможно да получат точки в зависимост от стойността на константата α > 1/3.",
+      "answer": "Достатъчно е \\(c=1/8\\).",
+      "solution": "Нека \\(\\delta=n^{-1/3}/8\\). Ако в някоя ортогонална проекция върху права има празнина поне \\(2\\delta\\) между съседни проекции, симетралата на тази празнина върши работа. Допускаме обратното. За диаметър \\(AB=M\\ge 1\\) на множеството всички проекции върху \\(AB\\) са между краищата, следователно \\(M<2n\\delta\\).\n\nВ ивицата от перпендикуляра през \\(A\\) до успоредната права на разстояние \\(1/2\\) към \\(B\\) има \\(t\\ge 1/(4\\delta)\\) точки, поради ограничението на празнините. Те са в кръга с център \\(B\\) и радиус \\(M\\). Проекциите им върху перпендикуляра през \\(A\\) са в отсечка с дължина \\(2\\sqrt{M^2-(M-1/2)^2}<2\\sqrt M\\).\n\nПо Питагор разстоянието между две от тези проекции е поне \\(\\sqrt3/2\\). Така \\(t<1+4\\sqrt M/\\sqrt3<4\\sqrt M\\). Следователно \\(1/(4\\delta)<4\\sqrt{2n\\delta}\\), т.е. \\(512n\\delta^3>1\\), противоречие.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 2,
+          "images": [
+            "IMO-2020-FINAL-06-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2020-FINAL-06-solution1.png",
+          "role": "solution",
+          "alt": "Ивицата с ширина една втора и кръговият сегмент до A.",
+          "width": 810,
+          "height": 366
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2020-SELECTION-01",
+      "paperId": "IMO-2020-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · май 2020 г. · Станислав Чобанов · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7ac8a1a59dc3cfa4be5efa768e520a3d4ebfeaf092c2f04350adbc8053853b73"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4647b9d55bf454f7123a1b4707b2b8b05d135dcb7bffc16d9c05ec9228acb54e"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2020-SELECTION-02",
+      "paperId": "IMO-2020-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · май 2020 г. · Титу Андрееску · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7ac8a1a59dc3cfa4be5efa768e520a3d4ebfeaf092c2f04350adbc8053853b73"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4647b9d55bf454f7123a1b4707b2b8b05d135dcb7bffc16d9c05ec9228acb54e"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4647b9d55bf454f7123a1b4707b2b8b05d135dcb7bffc16d9c05ec9228acb54e"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2020-SELECTION-03",
+      "paperId": "IMO-2020-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · май 2020 г. · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7ac8a1a59dc3cfa4be5efa768e520a3d4ebfeaf092c2f04350adbc8053853b73"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4647b9d55bf454f7123a1b4707b2b8b05d135dcb7bffc16d9c05ec9228acb54e"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4647b9d55bf454f7123a1b4707b2b8b05d135dcb7bffc16d9c05ec9228acb54e"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2020-SELECTION-04",
+      "paperId": "IMO-2020-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · май 2020 г. · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7ac8a1a59dc3cfa4be5efa768e520a3d4ebfeaf092c2f04350adbc8053853b73"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4647b9d55bf454f7123a1b4707b2b8b05d135dcb7bffc16d9c05ec9228acb54e"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4647b9d55bf454f7123a1b4707b2b8b05d135dcb7bffc16d9c05ec9228acb54e"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2020-SELECTION-05",
+      "paperId": "IMO-2020-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · май 2020 г. · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7ac8a1a59dc3cfa4be5efa768e520a3d4ebfeaf092c2f04350adbc8053853b73"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4647b9d55bf454f7123a1b4707b2b8b05d135dcb7bffc16d9c05ec9228acb54e"
+        },
+        {
+          "label": "Решение, с. 5",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-reshenia.pdf#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4647b9d55bf454f7123a1b4707b2b8b05d135dcb7bffc16d9c05ec9228acb54e"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2020-SELECTION-06",
+      "paperId": "IMO-2020-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · май 2020 г. · Станислав Чобанов · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7ac8a1a59dc3cfa4be5efa768e520a3d4ebfeaf092c2f04350adbc8053853b73"
+        },
+        {
+          "label": "Решение, с. 5",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-reshenia.pdf#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4647b9d55bf454f7123a1b4707b2b8b05d135dcb7bffc16d9c05ec9228acb54e"
+        },
+        {
+          "label": "Решение, с. 6",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-reshenia.pdf#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4647b9d55bf454f7123a1b4707b2b8b05d135dcb7bffc16d9c05ec9228acb54e"
+        },
+        {
+          "label": "Решение, с. 7",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2020-9-12-klas-reshenia.pdf#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4647b9d55bf454f7123a1b4707b2b8b05d135dcb7bffc16d9c05ec9228acb54e"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2020-FINAL-01",
+      "paperId": "IMO-2020-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Полша · G2 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2020/2020_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ffed0e60406a41d557e07902de2d24f7d299315573077acbe76b06c9312cd080"
+        },
+        {
+          "label": "Решение, с. 52",
+          "url": "https://www.imo-official.org/assets/documents/problems/2020/IMO2020SL.pdf#page=52",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a42248a040d7d011b1c1ad58351207350af9dd8bd8f2ac347ba4e216323081f4"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2020-FINAL-02",
+      "paperId": "IMO-2020-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Белгия · A4 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2020/2020_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ffed0e60406a41d557e07902de2d24f7d299315573077acbe76b06c9312cd080"
+        },
+        {
+          "label": "Решение, с. 22",
+          "url": "https://www.imo-official.org/assets/documents/problems/2020/IMO2020SL.pdf#page=22",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a42248a040d7d011b1c1ad58351207350af9dd8bd8f2ac347ba4e216323081f4"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2020-FINAL-03",
+      "paperId": "IMO-2020-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Унгария · C6 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2020/2020_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ffed0e60406a41d557e07902de2d24f7d299315573077acbe76b06c9312cd080"
+        },
+        {
+          "label": "Решение, с. 40",
+          "url": "https://www.imo-official.org/assets/documents/problems/2020/IMO2020SL.pdf#page=40",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a42248a040d7d011b1c1ad58351207350af9dd8bd8f2ac347ba4e216323081f4"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2020-FINAL-04",
+      "paperId": "IMO-2020-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Индия · C3 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2020/2020_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ffed0e60406a41d557e07902de2d24f7d299315573077acbe76b06c9312cd080"
+        },
+        {
+          "label": "Решение, с. 35",
+          "url": "https://www.imo-official.org/assets/documents/problems/2020/IMO2020SL.pdf#page=35",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a42248a040d7d011b1c1ad58351207350af9dd8bd8f2ac347ba4e216323081f4"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2020-FINAL-05",
+      "paperId": "IMO-2020-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Естония · N3 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2020/2020_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ffed0e60406a41d557e07902de2d24f7d299315573077acbe76b06c9312cd080"
+        },
+        {
+          "label": "Решение, с. 76",
+          "url": "https://www.imo-official.org/assets/documents/problems/2020/IMO2020SL.pdf#page=76",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a42248a040d7d011b1c1ad58351207350af9dd8bd8f2ac347ba4e216323081f4"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2020-FINAL-06",
+      "paperId": "IMO-2020-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Тайван · G9 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2020/2020_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ffed0e60406a41d557e07902de2d24f7d299315573077acbe76b06c9312cd080"
+        },
+        {
+          "label": "Решение, с. 69",
+          "url": "https://www.imo-official.org/assets/documents/problems/2020/IMO2020SL.pdf#page=69",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a42248a040d7d011b1c1ad58351207350af9dd8bd8f2ac347ba4e216323081f4"
+        },
+        {
+          "label": "Решение, с. 70",
+          "url": "https://www.imo-official.org/assets/documents/problems/2020/IMO2020SL.pdf#page=70",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a42248a040d7d011b1c1ad58351207350af9dd8bd8f2ac347ba4e216323081f4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,627 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2016,
+  "problems": [
+    {
+      "id": "BMO-2016-FINAL-01",
+      "title": "Инекция и ограничена претеглена сума",
+      "type": "algebra",
+      "topic": "Инекция и ограничена претеглена сума",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Намерете всички инективни функции \\(f:\\mathbb R\\to\\mathbb R\\), за които за всяко реално число x и всяко положително цяло число n е изпълнено \\[\\left\\vert \\sum_{i=1}^{n} i\\big(f(x+i+1)-f(f(x+i))\\big)\\right\\vert <2016.\\]",
+      "answer": "f(x) = x + 1.",
+      "solution": "Означаваме сумата със \\(S_n(x)\\) и полагаме \\(S_0(x)=0\\). От \\(\\vert S_n\\vert <2016\\) и \\(\\vert S_{n-1}\\vert <2016\\) следва \\(\\vert S_n-S_{n-1}\\vert <4032\\). Лявата страна е \\(n\\vert f(x+n+1)-f(f(x+n))\\vert \\).\n\nЗа произволно y избираме x = y − n. Получаваме \\(\\vert f(y+1)-f(f(y))\\vert <4032/n\\) за всяко n, затова разликата е нула. От инективността f(y) = y + 1. При тази функция всички събираеми са нула.",
+      "images": []
+    },
+    {
+      "id": "BMO-2016-FINAL-02",
+      "title": "Ойлерови окръжности през средата на страна",
+      "type": "geometry",
+      "topic": "Ойлерови окръжности през средата на страна",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Във вписан четириъгълник ABCD е дадено AB < CD. Диагоналите му се пресичат във F, а правите AD и BC се пресичат в E. Нека K и L са ортогоналните проекции на F съответно върху AD и BC, а M, S и T са средите съответно на EF, CF и DF. Докажете, че втората пресечна точка на описаните около триъгълниците MKT и MLS окръжности лежи на отсечката CD.",
+      "answer": "Втората пресечна точка е средата N на CD.",
+      "solution": "Нека Q е средата на EC. Описаната около MLS окръжност е Ойлеровата окръжност на EFC и минава през Q. В правоъгълния FLC медианата LS е равна на SC, откъдето ∠SLC = ∠SCL = ∠ACB.\n\nПонеже SN ∥ FD и QN ∥ ED, ъгълът QNS е равен или допълнителен на EDB. Но ∠EDB = ∠ACB от вписания четириъгълник. Следователно L, N, S и Q са на една окръжност и N лежи на окръжността през MLS. По същия начин точката N е и на окръжността през MKT.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2016-FINAL-02-solution-1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2016-FINAL-02-solution-1.png",
+          "role": "solution",
+          "alt": "Вписаният четириъгълник и средите M, S, T, N и Q.",
+          "width": 1125,
+          "height": 1110
+        }
+      ]
+    },
+    {
+      "id": "BMO-2016-FINAL-03",
+      "title": "Полином и факториел по прост модул",
+      "type": "algebra",
+      "topic": "Полином и факториел по прост модул",
+      "problemTypes": [
+        "E1",
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Намерете всички нормирани полиноми f с цели коефициенти със следното свойство. Съществува положително цяло число N, такова че p дели \\(2(f(p)!)+1\\) за всяко просто число p > N, за което f(p) е положително цяло число. Забележка. Нормиран е полином със старши коефициент 1.",
+      "answer": "f(x) = x − 3.",
+      "solution": "Единственият константен полином със старши коефициент 1 е 1 и не удовлетворява условието. За достатъчно голямо просто p имаме 0 < f(p) < p, защото иначе p дели факториела и трябва да дели 1. При степен над 1 за големи p би било f(p) > p. Следователно f(x) = x − a с положително цяло a.\n\nПо теоремата на Уилсън \\(2(p-3)!\\equiv-1\\pmod p\\). Сравняваме с \\(2(p-a)!\\equiv-1\\pmod p\\). От \\((p-1)!\\equiv-1\\pmod p\\) получаваме \\((-1)^a(a-1)!\\equiv-2\\pmod p\\). Това важи за произволно големи прости p и значи \\((-1)^a(a-1)!=-2\\), откъдето a = 3. Същото сравнение потвърждава отговора.",
+      "images": []
+    },
+    {
+      "id": "BMO-2016-FINAL-04",
+      "title": "Оцветяване на безкрайна мрежа с 1201 цвята",
+      "type": "logic",
+      "topic": "Оцветяване на безкрайна мрежа с 1201 цвята",
+      "problemTypes": [
+        "B2",
+        "B5",
+        "C4",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Две семейства успоредни прави разделят равнината на единични квадрати и образуват безкрайна мрежа. Всеки квадрат е оцветен с един от 1201 цвята, така че никой правоъгълник с периметър 100 не съдържа два квадрата с еднакъв цвят. Докажете, че никой правоъгълник с размери 1 × 1201 или 1201 × 1 не съдържа два квадрата с еднакъв цвят. Счита се, че страните на всеки правоъгълник лежат върху прави от мрежата.",
+      "answer": "Всеки такъв ред или стълб съдържа точно по едно квадратче от всеки цвят.",
+      "solution": "Избираме целочислени координати за центровете на квадратчетата. Ромбът ∣x∣ + ∣y∣ ≤ 24 и всяко негово целочислено преместване съдържат 24² + 25² = 1201 клетки. Всеки две попадат в правоъгълник с периметър 100, така че всички цветове се срещат точно по веднъж.\n\nПоставяме ромб с център във всяка зелена клетка. Два не могат да се застъпят, защото тогава центровете им ще попаднат в ромба около обща клетка. Покриват цялата равнина, защото ромбът около произволна клетка съдържа зелен център. Съседните ромбове трябва да се напасват точно, иначе при върховете остават две непокриваеми клетки, както на фигурата.\n\nТака до преместване и отражение покритието е единствено. Центровете му удовлетворяват \\(24x+25y\\equiv0\\pmod{1201}\\). Понеже 24 и 25 са взаимнопрости с 1201, две зелени клетки на един ред или стълб са на разстояние поне 1201. Същото важи за всеки цвят. На фигурата е аналог с по-малки ромбове.",
+      "solutionSteps": [
+        {
+          "step": 2,
+          "images": [
+            "BMO-2016-FINAL-04-solution-1.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-2016-FINAL-04-solution-2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2016-FINAL-04-solution-1.png",
+          "role": "solution",
+          "alt": "При неправилно напасване на два ромба остават две непокрити клетки.",
+          "width": 628,
+          "height": 787
+        },
+        {
+          "assetId": "BMO-2016-FINAL-04-solution-2.png",
+          "role": "solution",
+          "alt": "Еднослойно покритие с по-малки ромбове.",
+          "width": 1099,
+          "height": 855
+        }
+      ]
+    },
+    {
+      "id": "BMO-2016-SELECTION-01",
+      "title": "Медиани на равностранен триъгълник",
+      "topic": "Медиани на равностранен триъгълник",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E2",
+        "B5"
+      ],
+      "statement": "Ако при стандартни означения за \\(\\triangle ABC\\) е известно, че \\(m_b(a+c)+m_a(b-2a)+m_c(b-2c)=0\\), то да се докаже, че \\(\\triangle ABC\\) е равностранен.",
+      "answer": "\\(\\triangle ABC\\) е равностранен.",
+      "solution": "Нека \\(M\\) е медицентърът, а \\(A_1,B_1,C_1\\) са средите на съответните страни. От теоремата на Птолемей за \\(CA_1MB_1\\) следва \\(\\frac{m_b}3\\frac a2+\\frac{m_a}3\\frac b2\\ge\\frac{2m_c}3\\frac c2\\), т.е. \\(m_ba+m_ab\\ge2m_cc\\). Аналогично \\(m_bc+m_cb\\ge2m_aa\\).\n\nСборът на двете разлики е нула по условие, следователно и в двете има равенство. Съответните четириъгълници са вписани. Това е еквивалентно на \\(M\\) да е ортоцентър, т.е. \\(\\triangle ABC\\) е равностранен.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2016-SELECTION-02",
+      "title": "Предаване на информация",
+      "topic": "Предаване на информация",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "D2",
+        "B5"
+      ],
+      "statement": "Нека \\(k\\) е естествено число. След като някои от участниците в състезание по планинско ориентиране разменили телефонните си номера, се оказало, че всеки двама от тях могат по точно \\(k\\) различни начина да предадат информация един на друг, без тази информация да бъде чута повече от веднъж от някой друг. Възможно ли е а) \\(k=3\\); б) \\(k=5\\)?",
+      "answer": "а) Не. б) Да.",
+      "solution": "Участниците са върхове, а разменените номера дават ребрата на граф. Между всяка двойка върхове трябва да има точно \\(k\\) прости пътя.\n\nа) При \\(k=3\\) има цикъл, понеже между два върха има повече от един път. Между два върха от цикъла освен двете дъги има трети път. Нека той напуска цикъла в \\(w\\) и за първи път се връща в \\(t\\). Между \\(w\\) и \\(t\\) се получават три пътя без общи вътрешни върхове. Поне два имат вътрешни върхове, да изберем по един от тях \\(x,y\\). Между тях има четири пътя — през \\(w\\), през \\(t\\), през \\(w\\) и после \\(t\\) по третия път и в обратния ред. Противоречие.\n\nб) В пълния граф с четири върха имаме един пряк път, два през един междинен връх и два през двата в различен ред.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2016-SELECTION-03",
+      "title": "Допирателни и диаметър",
+      "topic": "Допирателни и диаметър",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Две окръжности \\(k_1\\) и \\(k_2\\) с центрове съответно \\(O_1\\) и \\(O_2\\) се пресичат в точките \\(A\\) и \\(B\\). През \\(B\\) е построена произволна права, която пресича \\(k_1\\) и \\(k_2\\) за втори път в точките \\(C\\) и \\(D\\) съответно. Допирателните към \\(k_1\\) в точката \\(C\\) и към \\(k_2\\) в точката \\(D\\) се пресичат в точка \\(E\\). Ако описаната около \\(\\triangle AO_1O_2\\) окръжност \\(k\\) е с диаметър \\(d\\) и \\(AE\\) пресича за втори път \\(k\\) точка \\(F\\), то да се докаже, че \\(EF=d\\).",
+      "answer": "\\(EF=d\\).",
+      "solution": "Нека \\(P=CO_1\\cap DO_2\\). Тогава \\(\\angle O_1PO_2=180^\\circ-\\angle PCB-\\angle PDB=180^\\circ-\\angle O_1BC-\\angle O_2BD=\\angle O_1BO_2=\\angle O_1AO_2\\), т.е. \\(P\\in k\\).\n\nОт друга страна \\(\\angle PCA=2\\angle PO_1A=2\\angle PO_2A=\\angle PDA\\). Следователно \\(C,E,D,A,P\\) лежат на окръжност с диаметър \\(PE\\), защото \\(\\angle PCE=\\angle PDE=90^\\circ\\). Тогава \\(\\angle AFP=\\angle AO_2P=2\\angle ADP=2\\angle AEP\\), откъдето \\(\\triangle PEF\\) е равнобедрен и \\(EF=PF=d\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2016-SELECTION-04",
+      "title": "Правоъгълни числа",
+      "topic": "Правоъгълни числа",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "C6",
+        "E2",
+        "B5"
+      ],
+      "statement": "Естественото число \\(n\\) се нарича правоъгълно, ако съществува правоъгълен триъгълник с рационални страни и лице \\(n\\). Да се докаже, че числото \\(n\\) е правоъгълно тогава и само тогава, когато уравнението \\(y^2=x\\left(x^2-n^2\\right)\\) има рационално решение \\((x,y)\\ne(0,0)\\).",
+      "answer": "Посочената в условието еквивалентност.",
+      "solution": "Нека \\(a,b,c\\) са рационални, \\(a^2+b^2=c^2\\) и \\(ab=2n\\). Поставяме \\(x=a(a+c)/2\\), \\(y=a^2(a+c)/2\\). Тогава \\(x(x^2-n^2)=a^3(a+c)((a+c)^2-b^2)/8=a^4(a+c)^2/4=y^2\\).\n\nОбратно, в решението за \\((x,y)\\ne(0,0)\\) се взимат \\(a=|y/x|\\), \\(b=2n|x/y|\\), \\(c=(x^2+n^2)/|y|\\). Тогава \\(a^2+b^2=\\frac{x^2-n^2}x+\\frac{4n^2x}{x^2-n^2}=\\frac{(x^2+n^2)^2}{y^2}=c^2\\) и \\(ab=2n\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2016-SELECTION-05",
+      "title": "Четириъгълни подмножества",
+      "topic": "Четириъгълни подмножества",
+      "isWordProblem": false,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "C6",
+        "B1",
+        "B5"
+      ],
+      "statement": "Нека \\(n\\ge4\\) е естествено число и \\(A=\\{a_1,a_2,\\ldots,a_n\\}\\) е множество от \\(n\\) различни положителни числа. Едно \\(k\\)-елементно подмножество на \\(A\\) наричаме \\(k\\)-ъгълно, ако елементите му са дължини на страните на неизроден \\(k\\)-ъгълник (не непременно изпъкнал). Ако \\(A\\) няма 3-ъгълни подмножества, то колко най-много 4-ъгълни подмножества може да има?",
+      "answer": "\\(\\frac{(n-3)(n-2)}2\\).",
+      "solution": "Подреждаме \\(a_1<\\cdots<a_n\\). Липсата на триъгълници означава \\(a_{i+2}\\ge a_{i+1}+a_i\\). Четири дължини с индекси \\(i>j>k>l\\) образуват четириъгълник точно когато \\(a_i<a_j+a_k+a_l\\).\n\nАко \\(j<i-1\\), сборът вдясно е най-много \\(a_{i-2}+a_{i-3}+a_{i-4}\\le2a_{i-2}<a_{i-2}+a_{i-1}\\le a_i\\), противоречие. Значи \\(j=i-1\\). Ако \\(k<i-2\\), имаме \\(a_{i-2}\\le a_i-a_{i-1}<a_k+a_l\\le a_{i-3}+a_{i-4}\\le a_{i-2}\\), невъзможно.\n\nТака \\(k=i-2\\) и за \\(l\\) остават \\(i-3\\) избора. Сумата за \\(i=4,\\ldots,n\\) е \\((n-3)(n-2)/2\\). При \\(a_1=1,a_2=2,a_{i+2}=a_{i+1}+a_i\\) всички тези избори са възможни.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2016-SELECTION-06",
+      "title": "Четност на сините отсечки",
+      "topic": "Четност на сините отсечки",
+      "isWordProblem": false,
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "A5",
+        "B5"
+      ],
+      "statement": "Страните и диагоналите на правилен \\(2n+1\\)-ъгълник са оцветени в два цвята - син и червен. За един ход избираме връх и променяме цветовете на всички отсечки с край този връх. а) Да се докаже, че с няколко хода може да се получи оцветяване, при което от всеки връх да излизат четен брой сини отсечки. б) Да се докаже, че оцветяването от а) се определя еднозначно от първоначалното оцветяване.",
+      "answer": "а) Възможно е. б) Полученото оцветяване е единствено.",
+      "solution": "Нека \\(a_i\\) е броят на сините отсечки при връх \\(i\\), а \\(X\\) е множеството от върховете с нечетно \\(a_i\\). Сборът на всички \\(a_i\\) е два пъти броя на сините отсечки, значи \\(|X|\\) е четно. Ход при \\(i\\) заменя \\(a_i\\) с \\(2n-a_i\\) и променя четността при всеки друг връх.\n\nа) Правим по един ход при всеки връх от \\(X\\). Четността при върховете в \\(X\\) се сменя нечетен брой пъти, а извън \\(X\\) — четен.\n\nб) Нека са направени \\(b_i\\) хода при \\(i\\) и \\(B=\\sum b_i\\). Тогава \\(a_i+B-b_i\\) е четно за всеки връх. При четно \\(B\\) само върховете от \\(X\\) са избрани нечетен брой пъти. Два хода при един връх се унищожават. При нечетно \\(B\\) добавяме по един ход при всеки връх. Така обръщаме всяка отсечка два пъти и свеждаме случая до четно \\(B\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2016-SELECTION-07",
+      "title": "Разстояния до върховете на вписан триъгълник",
+      "topic": "Разстояния до върховете на вписан триъгълник",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E1",
+        "E2",
+        "B5"
+      ],
+      "statement": "Даден е \\(\\triangle ABC\\), вписан в окръжност с център \\(O\\) и радиус \\(R\\). Да се докаже, че за всяка точка \\(X\\) от равнината на триъгълника е изпълнено неравенството \\(\\frac{XB\\cdot XC}{AB\\cdot AC}+\\frac{XC\\cdot XA}{BC\\cdot BA}+\\frac{XA\\cdot XB}{CA\\cdot CB}\\ge\\frac{XO^2}{R^2}\\).",
+      "answer": "Неравенството е изпълнено за всяка точка \\(X\\).",
+      "solution": "С начало \\(O\\) нека \\(a,b,c,x\\) са афиксите на съответните точки. Интерполационната формула на Лагранж за квадрата дава \\(a^2\\frac{(x-b)(x-c)}{(a-b)(a-c)}+b^2\\frac{(x-c)(x-a)}{(b-c)(b-a)}+c^2\\frac{(x-a)(x-b)}{(c-a)(c-b)}=x^2\\). Вземаме модули, прилагаме неравенството на триъгълника и делим на \\(R^2\\), понеже \\(|a|=|b|=|c|=R\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2016-SELECTION-08",
+      "title": "Функция и сбор от два квадрата",
+      "topic": "Функция и сбор от два квадрата",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "A5",
+        "B5"
+      ],
+      "statement": "Определете всички функции \\(f:\\mathbb N_0\\to\\mathbb N_0\\), такива, че \\(f(a+b)=f(a)+f(b)+f(c)+f(d)\\) за произволни неотрицателни цели числа \\(a,b,c\\) и \\(d\\), за които \\(2ab=c^2+d^2\\).",
+      "answer": "\\(f(k)=ck^2\\) за произволно \\(c\\in\\mathbb N_0\\).",
+      "solution": "С индукция по \\(k\\) доказваме \\(f(kn)=k^2f(n)\\). При \\(k=0,1,2\\) използваме \\((a,b,c,d)=(n,n,n,n)\\), включително \\(n=0\\). Ако \\(k=t^2>2\\), то \\(f(kn)=f(t(tn))=t^2f(tn)=k^2f(n)\\).\n\nАко \\(k\\) не е квадрат, по теоремата на Лагранж \\(k=A+B\\), където \\(A,B\\) са положителни суми на два квадрата. Произведението на суми на два квадрата пак е такава сума, значи \\(2AB=C^2+D^2\\). При това \\(C,D\\le\\sqrt{2AB}\\le k/\\sqrt2<k\\), а \\(A,B<k\\).\n\nЗамествайки \\((An,Bn,Cn,Dn)\\), получаваме \\(f(kn)=(A^2+B^2+C^2+D^2)f(n)=(A+B)^2f(n)\\). При \\(n=1\\) следва формулата, която удовлетворява условието поради \\(2ab=c^2+d^2\\).",
+      "responseType": "written",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2016-FINAL-01",
+      "paperId": "BMO-2016-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2016-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5b7fb08bf55cc3daf4178fb76bef7fc29774c149af40ab8cd6f9c05b00ed1e99"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2016-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "20e78b8ff4f6fa759fd586cc0b8b6676d2d0257b9145c117dd94dd6c73d6cbbc"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2016-FINAL-02",
+      "paperId": "BMO-2016-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2016-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5b7fb08bf55cc3daf4178fb76bef7fc29774c149af40ab8cd6f9c05b00ed1e99"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2016-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "20e78b8ff4f6fa759fd586cc0b8b6676d2d0257b9145c117dd94dd6c73d6cbbc"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2016-FINAL-03",
+      "paperId": "BMO-2016-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2016-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5b7fb08bf55cc3daf4178fb76bef7fc29774c149af40ab8cd6f9c05b00ed1e99"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2016-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "20e78b8ff4f6fa759fd586cc0b8b6676d2d0257b9145c117dd94dd6c73d6cbbc"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2016-FINAL-04",
+      "paperId": "BMO-2016-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2016-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5b7fb08bf55cc3daf4178fb76bef7fc29774c149af40ab8cd6f9c05b00ed1e99"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2016-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "20e78b8ff4f6fa759fd586cc0b8b6676d2d0257b9145c117dd94dd6c73d6cbbc"
+        },
+        {
+          "label": "Втора фигура, с. 5",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2016-9-12-klas-reshenia.pdf#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "20e78b8ff4f6fa759fd586cc0b8b6676d2d0257b9145c117dd94dd6c73d6cbbc"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2016-SELECTION-01",
+      "paperId": "BMO-2016-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Александър Иванов · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90ac31be8df9ef3db78acb7cb11edc12e4fa716fa9450b882c53023059226476"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "27c8d745e6ca9a6f68a285d8a5fdd508b407aebcb44c756dae8fbc3916fcdc31"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2016-SELECTION-02",
+      "paperId": "BMO-2016-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Александър Макелов · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90ac31be8df9ef3db78acb7cb11edc12e4fa716fa9450b882c53023059226476"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "27c8d745e6ca9a6f68a285d8a5fdd508b407aebcb44c756dae8fbc3916fcdc31"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2016-SELECTION-03",
+      "paperId": "BMO-2016-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Александър Макелов · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90ac31be8df9ef3db78acb7cb11edc12e4fa716fa9450b882c53023059226476"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "27c8d745e6ca9a6f68a285d8a5fdd508b407aebcb44c756dae8fbc3916fcdc31"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "27c8d745e6ca9a6f68a285d8a5fdd508b407aebcb44c756dae8fbc3916fcdc31"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2016-SELECTION-04",
+      "paperId": "BMO-2016-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Петър Бойваленков · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90ac31be8df9ef3db78acb7cb11edc12e4fa716fa9450b882c53023059226476"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "27c8d745e6ca9a6f68a285d8a5fdd508b407aebcb44c756dae8fbc3916fcdc31"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2016-SELECTION-05",
+      "paperId": "BMO-2016-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Александър Макелов · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90ac31be8df9ef3db78acb7cb11edc12e4fa716fa9450b882c53023059226476"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "27c8d745e6ca9a6f68a285d8a5fdd508b407aebcb44c756dae8fbc3916fcdc31"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "27c8d745e6ca9a6f68a285d8a5fdd508b407aebcb44c756dae8fbc3916fcdc31"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2016-SELECTION-06",
+      "paperId": "BMO-2016-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Емил Колев · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90ac31be8df9ef3db78acb7cb11edc12e4fa716fa9450b882c53023059226476"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "27c8d745e6ca9a6f68a285d8a5fdd508b407aebcb44c756dae8fbc3916fcdc31"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "27c8d745e6ca9a6f68a285d8a5fdd508b407aebcb44c756dae8fbc3916fcdc31"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2016-SELECTION-07",
+      "paperId": "BMO-2016-SELECTION",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Николай Николов · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90ac31be8df9ef3db78acb7cb11edc12e4fa716fa9450b882c53023059226476"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "27c8d745e6ca9a6f68a285d8a5fdd508b407aebcb44c756dae8fbc3916fcdc31"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2016-SELECTION-08",
+      "paperId": "BMO-2016-SELECTION",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Александър Иванов · „Български математически състезания“ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90ac31be8df9ef3db78acb7cb11edc12e4fa716fa9450b882c53023059226476"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2016-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "27c8d745e6ca9a6f68a285d8a5fdd508b407aebcb44c756dae8fbc3916fcdc31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 1960,
+  "problems": [
+    {
+      "id": "IMO-1960-FINAL-01",
+      "title": "Число и сбор от квадратите на неговите цифри",
+      "type": "arithmetic",
+      "topic": "Число и сбор от квадратите на неговите цифри",
+      "problemTypes": [
+        "A2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Определете всички трицифрени числа N, които се делят на 11 и за които N/11 е равно на сбора от квадратите на цифрите на N.",
+      "responseType": "written",
+      "answer": "550 и 803.",
+      "solution": "За цифри a, b, c числото a − b + c е 0 или 11, т.е. \\(b=a+c-11t\\) при t = 0 или 1. Тогава \\(N/11=9a+b+t\\), следователно \\(b(b-1)+c^2=a(9-a)+t\\le21\\). Значи c ≤ 4 и b ≤ 5.\n\nЗа всяко c = 0, 1, 2, 3, 4 и t = 0, 1 заместваме a = b − c + 11t и проверяваме b от 0 до 5, като изискваме 1 ≤ a ≤ 9. При c = 0 остава (a, b) = (5, 5), при c = 3 остава (8, 0), а при останалите няма двойки. Наистина 550/11 = 50 и 803/11 = 73.",
+      "images": []
+    },
+    {
+      "id": "IMO-1960-FINAL-02",
+      "title": "Неравенство с корен в знаменателя",
+      "type": "algebra",
+      "topic": "Неравенство с корен в знаменателя",
+      "problemTypes": [
+        "E2",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "За кои стойности на променливата x е изпълнено неравенството \\(\\frac{4x^2}{(1-\\sqrt{1+2x})^2}<2x+9\\)?",
+      "responseType": "written",
+      "answer": "\\([-1/2,0)\\cup(0,45/8)\\).",
+      "solution": "Нужни са x ≥ −1/2 и x ≠ 0. С \\(t=\\sqrt{1+2x}\\) имаме \\(2x=(t-1)(t+1)\\), така че неравенството става \\((t+1)^2<t^2+8\\), т.е. \\(t<7/2\\). Оттук \\(x<45/8\\) при посочените ограничения.",
+      "images": []
+    },
+    {
+      "id": "IMO-1960-FINAL-03",
+      "title": "Ъгъл над средната част на хипотенузата",
+      "type": "geometry",
+      "topic": "Ъгъл над средната част на хипотенузата",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В даден правоъгълен триъгълник ABC хипотенузата BC с дължина a е разделена на n равни части (n е нечетно цяло число). Нека α е острият ъгъл, под който от A се вижда частта, съдържаща средата на хипотенузата. Нека h е дължината на височината към хипотенузата. Докажете, че \\(\\tan\\alpha=\\frac{4nh}{(n^2-1)a}\\).",
+      "responseType": "written",
+      "answer": "\\(\\tan\\alpha=\\frac{4nh}{(n^2-1)a}\\).",
+      "solution": "Нека M е средата на BC, а X и Y са краищата на разглежданата част. Тогава AM = a/2 и MX = MY = a/(2n). От лицето \\(AX\\cdot AY\\sin\\alpha=ah/n\\). От скаларното произведение \\(AX\\cdot AY\\cos\\alpha=AM^2-MX^2=a^2(1-1/n^2)/4\\). Делим първото на второто. Острият ъгъл изключва n = 1.",
+      "images": []
+    },
+    {
+      "id": "IMO-1960-FINAL-04",
+      "title": "Построение по две височини и медиана",
+      "type": "geometry",
+      "topic": "Построение по две височини и медиана",
+      "problemTypes": [
+        "C6",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "statement": "Постройте триъгълник ABC по дадени \\(h_a,h_b\\) (височините от A и B) и \\(m_a\\), медианата от върха A.",
+      "responseType": "written",
+      "answer": "Върхът C се получава от пресичането на правата BC с мястото на точките, за които \\(MC/AC=h_b/(2h_a)\\), а B е симетричната на C спрямо M точка.",
+      "solution": "Избираме права и точка M върху нея. На разстояние \\(h_a\\) построяваме успоредна права и я пресичаме с окръжността с център M и радиус \\(m_a\\), за да получим A. При \\(m_a<h_a\\) няма решение.\n\nОт двете формули за лицето \\(2MC\\cdot h_a=AC\\cdot h_b\\). За отношение \\(h_b/(2h_a)\\ne1\\) построяваме точките на вътрешно и външно делене на MA в това отношение. Окръжността с диаметър между тях е Аполониевата окръжност за C. При отношение 1 използваме симетралата на MA. Всяко пресичане с избраната права дава C и чрез симетрия спрямо M дава B. Равенството за лицето гарантира втората височина. При липса на пресичане решение няма.",
+      "images": []
+    },
+    {
+      "id": "IMO-1960-FINAL-05",
+      "title": "Отсечки между диагонали на срещуположни стени на куб",
+      "type": "geometry",
+      "topic": "Отсечки между диагонали на срещуположни стени на куб",
+      "problemTypes": [
+        "C8",
+        "C7"
+      ],
+      "isWordProblem": false,
+      "statement": "Разгледайте куб ABCDA′B′C′D′ (със стена ABCD точно над стената A′B′C′D′). а) Намерете геометричното място на средите на отсечките XY, където X е произволна точка от AC, а Y е произволна точка от B′D′. б) Намерете геометричното място на точките Z от отсечките XY в а), за които ZY = 2XZ.",
+      "responseType": "written",
+      "answer": "При ръб a се получават а) квадрат със страна \\(a\\sqrt2/2\\) на половината височина и б) правоъгълник със страни \\(2a\\sqrt2/3,\\ a\\sqrt2/3\\) на a/3 под горната стена. И двете области включват границата.",
+      "solution": "Направленията AC и B′D′ са перпендикулярни. При \\(Z=(1-t)X+tY\\) височината под горната стена е ta, а координатите по двете направления се изменят независимо в интервали с дължини \\((1-t)a\\sqrt2\\) и \\(ta\\sqrt2\\). Значи получаваме целия правоъгълник с център на оста през центровете на стените. В а) t = 1/2, а в б) t = 1/3.",
+      "images": []
+    },
+    {
+      "id": "IMO-1960-FINAL-06",
+      "title": "Конус и цилиндър около една сфера",
+      "type": "geometry",
+      "topic": "Конус и цилиндър около една сфера",
+      "problemTypes": [
+        "C8",
+        "C2",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Разгледайте прав кръгов конус с вписана сфера, допираща се до основата на конуса. Около сферата е описан цилиндър, едната основа на който лежи в основата на конуса. Нека \\(V_1\\) е обемът на конуса, а \\(V_2\\) — обемът на цилиндъра. а) Докажете, че \\(V_1\\ne V_2\\). б) Намерете най-малкото число k, за което \\(V_1=kV_2\\), и в този случай постройте ъгъла, под който от върха на конуса се вижда диаметър на основата му.",
+      "responseType": "written",
+      "answer": "а) \\(V_1>V_2\\). б) \\(k=4/3\\). Ъгълът е \\(2\\arcsin(1/3)\\).",
+      "solution": "Нека сферата има радиус r, а конусът радиус R и височина h. От лицето и полупериметъра на осевото сечение \\(r=Rh/(R+\\sqrt{R^2+h^2})\\). След повдигане на квадрат \\(R^2=r^2h/(h-2r)\\).\n\nЦилиндърът има радиус r и височина 2r. С t = h/r > 2 получаваме \\(V_1/V_2=t^2/(6(t-2))=4/3+(t-4)^2/(6(t-2))\\). Минимумът е при h = 4r. Тогава разстоянието от върха до центъра на сферата е 3r. В правоъгълен триъгълник с хипотенуза 3r и катет r построяваме ъгъла срещу този катет и го удвояваме.",
+      "images": []
+    },
+    {
+      "id": "IMO-1960-FINAL-07",
+      "title": "Прави ъгли към бедрата на трапец",
+      "type": "geometry",
+      "topic": "Прави ъгли към бедрата на трапец",
+      "problemTypes": [
+        "C6",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е равнобедрен трапец с основи a и c и височина h. а) Намерете върху оста му на симетрия всички точки P, от които двете бедра се виждат под прави ъгли. б) Пресметнете разстоянието на P до всяка основа. в) Определете при какви условия съществуват такива точки P. Разгледайте различните възможни случаи.",
+      "responseType": "written",
+      "answer": "Разстоянията са \\((h\\pm\\sqrt{h^2-ac})/2\\) и \\((h\\mp\\sqrt{h^2-ac})/2\\). Има две точки при \\(h^2>ac\\), една при равенство и нито една при \\(h^2<ac\\).",
+      "solution": "Пресичаме оста с окръжността с диаметър едното бедро. По Талес и симетрия получаваме точно търсените точки. В координати краищата на бедрото са (a/2, 0) и (c/2, h), а P = (0, t). Перпендикулярността дава \\(ac/4-t(h-t)=0\\), т.е. \\(t=(h\\pm\\sqrt{h^2-ac})/2\\). Всеки реален корен е между 0 и h, така че разстоянията са t и h − t.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-1960-FINAL-01",
+      "paperId": "IMO-1960-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1960/1960_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ac7230389ed49c776407b288ea9a973cfdefdac671b300a8e9846fd3e4d11581"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1960-FINAL-02",
+      "paperId": "IMO-1960-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1960/1960_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ac7230389ed49c776407b288ea9a973cfdefdac671b300a8e9846fd3e4d11581"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1960-FINAL-03",
+      "paperId": "IMO-1960-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1960/1960_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ac7230389ed49c776407b288ea9a973cfdefdac671b300a8e9846fd3e4d11581"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1960-FINAL-04",
+      "paperId": "IMO-1960-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1960/1960_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ac7230389ed49c776407b288ea9a973cfdefdac671b300a8e9846fd3e4d11581"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1960-FINAL-05",
+      "paperId": "IMO-1960-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1960/1960_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ac7230389ed49c776407b288ea9a973cfdefdac671b300a8e9846fd3e4d11581"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1960-FINAL-06",
+      "paperId": "IMO-1960-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1960/1960_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ac7230389ed49c776407b288ea9a973cfdefdac671b300a8e9846fd3e4d11581"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1960-FINAL-07",
+      "paperId": "IMO-1960-FINAL",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/1960/1960_eng.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ac7230389ed49c776407b288ea9a973cfdefdac671b300a8e9846fd3e4d11581"
+        }
+      ]
+    }
+  ]
+}

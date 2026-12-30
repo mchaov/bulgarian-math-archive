@@ -1,0 +1,862 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 2003,
+  "problems": [
+    {
+      "id": "IMO-2003-FINAL-01",
+      "title": "Сто непресичащи се премествания",
+      "topic": "Сто непресичащи се премествания",
+      "isWordProblem": false,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "A5",
+        "B5"
+      ],
+      "statement": "Нека \\(A\\) е подмножество на множеството \\(S=\\{1,2,\\ldots,10^6\\}\\), което има точно 101 елемента. Да се докаже, че съществуват числа \\(t_1,t_2,\\ldots,t_{100}\\) от \\(S\\), за които всеки две от множествата \\(A_j=\\{x+t_j\\mid x\\in A\\}\\), \\(j=1,2,\\ldots,100\\), не се пресичат.",
+      "answer": "Можем да изберем 100 такива числа.",
+      "solution": "Ако \\(x+t_i=y+t_j\\) за \\(x,y\\in A\\), то \\(t_j-t_i=x-y\\) и обратно. Следователно избираме числата така, че никоя тяхна разлика да не е разлика на елементи от \\(A\\).\n\nИзбираме \\(t_1\\) произволно. Когато имаме \\(k\\le99\\) числа, всяко от тях забранява най-много \\(101\\cdot100+1=10101\\) стойности, защото това е горна граница за броя на различните разлики, включително нулата. Но \\(10101k\\le999999\\), така че винаги можем да изберем следващото.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2003-FINAL-02",
+      "title": "Естествени стойности на дроб с куб",
+      "topic": "Естествени стойности на дроб с куб",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E2",
+        "B5"
+      ],
+      "statement": "Намерете всички двойки \\((a,b)\\) от естествени числа, за които \\(\\frac{a^2}{2ab^2-b^3+1}\\) е естествено число.",
+      "answer": "\\((2k,1)\\), \\((k,2k)\\) и \\((8k^4-k,2k)\\) за естествено \\(k\\).",
+      "solution": "Знаменателят е \\(b^2(2a-b)+1>0\\), затова \\(2a\\ge b\\). При \\(2a>b\\) от \\(b^2(2a-b)+1\\le a^2\\) следва \\(b<a\\). При \\(b=1\\) получаваме \\((2k,1)\\).\n\nНека \\(b>1\\) и стойността е \\(x\\). Тогава \\(a\\) е корен на \\(a^2-2xb^2a+(b^3-1)x=0\\). Корените са \\(a_1=xb^2+t,a_2=xb^2-t\\), където \\(t^2=x^2b^4-xb^3+x>0\\). По Виет и двата са естествени. За по-малкия \\(a_2=x(b^3-1)/a_1<b\\). Значи задължително \\(2a_2=b\\).\n\nПишем \\(a_2=k,b=2k\\). От уравнението \\(x=b^2/4\\), следователно \\(a_1=2xb^2-a_2=(b^4-b)/2=8k^4-k\\). Всички посочени двойки дават естествено частно.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2003-FINAL-03",
+      "title": "Разстояния между среди на срещуположни страни",
+      "topic": "Разстояния между среди на срещуположни страни",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E2",
+        "B5"
+      ],
+      "statement": "Даден е изпъкнал шестоъгълник, в който всяка двойка срещуположни страни притежава свойството: отношението на разстоянието между средите на тези страни и сумата от дължините им е равно на \\(\\frac{\\sqrt3}{2}\\). Да се докаже, че всички ъгли на шестоъгълника са равни.",
+      "answer": "Всички ъгли са по \\(120^\\circ\\).",
+      "solution": "В триъгълник \\(PQR\\) с \\(\\angle QPR\\ge60^\\circ\\) медианата от \\(P\\) е най-много \\(QR\\sqrt3/2\\), с равенство точно за равностранен триъгълник. Действително \\(QR^2\\ge PQ^2+PR^2-PQ\\cdot PR\\ge(PQ^2+PR^2)/2\\), оттук прилагаме формулата за медианата.\n\nНомерираме върховете \\(A,B,C,D,E,F\\). Нека \\(P=AD\\cap BE\\) и без ограничение \\(\\angle APB\\ge60^\\circ\\) (от трите ъгъла между последователните главни диагонали поне един е такъв, защото имат сбор \\(180^\\circ\\)). За средите \\(M,N\\) на \\(AB,DE\\) имаме \\(MN=(AB+DE)\\sqrt3/2\\ge PM+PN\\ge MN\\). Следователно \\(APB\\) и \\(DPE\\) са равностранни.\n\nПравата \\(CF\\) сключва с един от двата диагонала съответен ъгъл поне \\(60^\\circ\\). Нека при \\(Q=AD\\cap CF\\) това е \\(\\angle AQF\\). Аналогично \\(AQF\\) и \\(CQD\\) са равностранни. За \\(R=BE\\cap CF\\) триъгълникът \\(PQR\\) е равностранен или трите точки съвпадат. И в двата случая \\(\\angle BRC=60^\\circ\\), затова \\(BRC\\) и \\(EFR\\) също са равностранни. Главните диагонали разполовяват ъглите на шестоъгълника на по два ъгъла от \\(60^\\circ\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2003-FINAL-04",
+      "title": "Равни отсечки между пети на перпендикуляри",
+      "topic": "Равни отсечки между пети на перпендикуляри",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "statement": "Нека \\(ABCD\\) е вписан четириъгълник, а \\(P\\), \\(Q\\) и \\(R\\) са петите на перпендикулярите от точка \\(D\\) съответно към правите \\(BC\\), \\(CA\\) и \\(AB\\). Да се докаже, че \\(PQ=QR\\) тогава и само тогава, когато ъглополовящите на \\(\\angle ABC\\) и \\(\\angle ADC\\) се пресичат върху \\(AC\\).",
+      "answer": "И двете условия са равносилни на \\(AD/CD=AB/BC\\).",
+      "solution": "Точките \\(A,Q,R,D\\) лежат на окръжността с диаметър \\(AD\\). От формулата за дължина на хорда \\(QR=AD\\sin\\angle BAC\\). Аналогично за окръжността с диаметър \\(CD\\) получаваме \\(PQ=CD\\sin\\angle ACB\\). При продължения на страните използваме равенството на синусите на допълнителните ъгли.\n\nПо синусова теорема в \\(ABC\\) имаме \\(\\sin\\angle ACB/\\sin\\angle BAC=AB/BC\\). Оттук \\(AD/CD=(QR/PQ)(AB/BC)\\). Равенството \\(AD/CD=AB/BC\\) е необходимо и достатъчно двете ъглополовящи да делят \\(AC\\) в еднакво отношение, т.е. да се пресичат върху нея.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2003-FINAL-05",
+      "title": "Разлики в наредена редица",
+      "topic": "Разлики в наредена редица",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "B1",
+        "B5"
+      ],
+      "statement": "Нека \\(n\\) е естествено число и \\(x_1,x_2,\\ldots,x_n\\) са реални числа, за които \\(x_1\\ge x_2\\ge\\cdots\\ge x_n\\). а) Да се докаже неравенството \\(\\left(\\sum_{i,j=1}^n|x_i-x_j|\\right)^2\\le\\frac{2(n^2-1)}3\\sum_{i,j=1}^n(x_i-x_j)^2\\). б) Да се докаже, че равенство се достига тогава и само тогава, когато \\(x_1,x_2,\\ldots,x_n\\) образуват аритметична прогресия.",
+      "answer": "Равенство има точно за аритметична прогресия.",
+      "solution": "За \\(n=1\\) твърдението е непосредствено. Иначе всички суми са за \\(i,j\\) от 1 до \\(n\\). По Коши–Буняковски \\(\\sum(x_i-x_j)^2\\ge(\\sum(j-i)(x_i-x_j))^2/\\sum(i-j)^2\\), където \\(\\sum(i-j)^2=n^2(n^2-1)/6\\).\n\nПоради наредбата \\(\\sum(j-i)(x_i-x_j)=\\frac n2\\sum|x_i-x_j|\\): от двете страни коефициентът на \\(x_i\\) е \\(n(n+1-2i)\\). Заместването дава исканата оценка. Равенството по Коши–Буняковски означава, че \\((x_i-x_j)/(i-j)\\) е константа за \\(i\\ne j\\), точно условието за аритметична прогресия.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2003-FINAL-06",
+      "title": "Прост делител, който не се среща",
+      "topic": "Прост делител, който не се среща",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "statement": "Нека \\(p\\) е просто число. Да се докаже, че съществува просто число \\(q\\), такова, че за всяко цяло \\(n\\) числото \\(n^p-p\\) не се дели на \\(q\\).",
+      "answer": "При \\(p=2\\) работи \\(q=3\\). При нечетно \\(p\\) вземаме прост делител \\(q\\) на \\(1+p+\\cdots+p^{p-1}\\) с \\(q\\bmod p^2\\ne1\\).",
+      "solution": "Квадратите по модул 3 са 0 и 1, което решава случая \\(p=2\\). При нечетно \\(p\\) числото \\(N=1+p+\\cdots+p^{p-1}\\) е сравнимо с \\(1+p\\) по модул \\(p^2\\). Значи има прост делител \\(q\\bmod p^2\\ne1\\), иначе и произведението би било сравнимо с 1.\n\nЯсно е, че \\(q\\ne p\\). Ако \\(q\\) дели \\(p-1\\), то \\(N\\equiv p\\pmod q\\), невъзможно. От \\((p-1)N=p^p-1\\) следва \\(p^p\\equiv1\\pmod q\\).\n\nАко \\(n^p\\equiv p\\pmod q\\), то \\(n^{p^2}\\equiv1\\pmod q\\). Редът на \\(n\\) по модул \\(q\\) дели едновременно \\(p^2\\) и \\(q-1\\). Второто не се дели на \\(p^2\\), затова редът дели \\(p\\). Получаваме \\(n^p\\equiv1\\pmod q\\), противоречие.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2003-SELECTION-01",
+      "title": "Правоъгълници в триъгълник",
+      "topic": "Правоъгълници в триъгълник",
+      "isWordProblem": false,
+      "type": "measurement",
+      "problemTypes": [
+        "C2",
+        "C4",
+        "B5"
+      ],
+      "statement": "От остроъгълен △ABC да се изрежат 2003 правоъгълника, всеки от които има страна, успоредна на AB, и сумата от лицата им е максимална.",
+      "answer": "\\(\\frac{2003}{2004}S_{ABC}\\).",
+      "solution": "Доказваме по индукция оценката за k правоъгълника и избираме височините така, че да има равенство.\n\nС. 75 · 2/7\n\nС. 75 · 3/7\n\nС. 75 · 4/7\n\nС. 75 · 5/7\n\nС. 75 · 6/7\n\nС. 75 · 7/7",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2003-SELECTION-01-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2003-SELECTION-01-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2003-SELECTION-01-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2003-SELECTION-01-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2003-SELECTION-01-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2003-SELECTION-01-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2003-SELECTION-01-solution7.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2003-SELECTION-01-solution1.png",
+          "role": "solution",
+          "alt": "Правоъгълници в триъгълник · решение, с. 75, част 1 от 7.",
+          "width": 1144,
+          "height": 243
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-01-solution2.png",
+          "role": "solution",
+          "alt": "Правоъгълници в триъгълник · решение, с. 75, част 2 от 7.",
+          "width": 1137,
+          "height": 224
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-01-solution3.png",
+          "role": "solution",
+          "alt": "Правоъгълници в триъгълник · решение, с. 75, част 3 от 7.",
+          "width": 1136,
+          "height": 219
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-01-solution4.png",
+          "role": "solution",
+          "alt": "Правоъгълници в триъгълник · решение, с. 75, част 4 от 7.",
+          "width": 1136,
+          "height": 117
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-01-solution5.png",
+          "role": "solution",
+          "alt": "Правоъгълници в триъгълник · решение, с. 75, част 5 от 7.",
+          "width": 905,
+          "height": 170
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-01-solution6.png",
+          "role": "solution",
+          "alt": "Правоъгълници в триъгълник · решение, с. 75, част 6 от 7.",
+          "width": 659,
+          "height": 231
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-01-solution7.png",
+          "role": "solution",
+          "alt": "Правоъгълници в триъгълник · решение, с. 75, част 7 от 7.",
+          "width": 629,
+          "height": 81
+        }
+      ]
+    },
+    {
+      "id": "IMO-2003-SELECTION-02",
+      "title": "Функция с аргумент квадрат и сума",
+      "topic": "Функция с аргумент квадрат и сума",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "B5"
+      ],
+      "statement": "Да се намерят всички функции f : ℝ → ℝ такива, че f(x² + y + f(y)) = 2y + (f(x))² за произволни x, y ∈ ℝ.",
+      "answer": "f(x) = x.",
+      "solution": "Първо установяваме, че функцията приема всяка реална стойност. После сравняваме стойностите в x и −x.\n\nС. 76 · 2/6\n\nС. 76 · 3/6\n\nС. 76 · 4/6\n\nС. 76 · 5/6\n\nС. 76 · 6/6",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2003-SELECTION-02-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2003-SELECTION-02-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2003-SELECTION-02-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2003-SELECTION-02-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2003-SELECTION-02-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2003-SELECTION-02-solution6.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2003-SELECTION-02-solution1.png",
+          "role": "solution",
+          "alt": "Функция с аргумент квадрат и сума · решение, с. 75, част 1 от 6.",
+          "width": 801,
+          "height": 116
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-02-solution2.png",
+          "role": "solution",
+          "alt": "Функция с аргумент квадрат и сума · решение, с. 76, част 2 от 6.",
+          "width": 1138,
+          "height": 241
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-02-solution3.png",
+          "role": "solution",
+          "alt": "Функция с аргумент квадрат и сума · решение, с. 76, част 3 от 6.",
+          "width": 979,
+          "height": 183
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-02-solution4.png",
+          "role": "solution",
+          "alt": "Функция с аргумент квадрат и сума · решение, с. 76, част 4 от 6.",
+          "width": 919,
+          "height": 183
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-02-solution5.png",
+          "role": "solution",
+          "alt": "Функция с аргумент квадрат и сума · решение, с. 76, част 5 от 6.",
+          "width": 1139,
+          "height": 195
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-02-solution6.png",
+          "role": "solution",
+          "alt": "Функция с аргумент квадрат и сума · решение, с. 76, част 6 от 6.",
+          "width": 1137,
+          "height": 85
+        }
+      ]
+    },
+    {
+      "id": "IMO-2003-SELECTION-03",
+      "title": "Отсечки без пресичане",
+      "topic": "Отсечки без пресичане",
+      "isWordProblem": false,
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "C6",
+        "B5"
+      ],
+      "statement": "Някои от върховете на изпъкнал n-ъгълник са съединени с отсечки, всеки две от които нямат обща вътрешна точка. Да се докаже, че за за произволни n точки, никои три от които не лежат на една права, съществува взаимно еднозначно съответствие между върховете на n-ъгълника и тези точки така, че всеки две отсечки, съответстващи на прекарани отсечки между върховете на n-ъгълника, нямат обща вътрешна точка.",
+      "answer": "Исканото съответствие съществува.",
+      "solution": "Разглеждаме върховете и дадените отсечки като граф. Тъй като той вече е начертан без пресичания с всички върхове по границата на външната стена, той е външнопланарен.\n\nПрилагаме теоремата за праволинейно влагане на външнопланарни графи върху произволно множество точки в общо положение. Тя изисква колкото върха, толкова и точки, без три колинеарни. И двете условия са изпълнени. Полученото влагане дава исканата биекция, а ребрата му са именно отсечки без общи вътрешни точки.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2003-SELECTION-04",
+      "title": "Пермутация без средна стойност",
+      "topic": "Пермутация без средна стойност",
+      "isWordProblem": false,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "B1",
+        "B5"
+      ],
+      "statement": "Вярно ли е, че за всяка пермутация \\(a_1,a_2,\\ldots,a_{2002}\\) на числата 1, 2, . . . , 2002 съществуват естествени числа m и n с еднаква четност, за които 1 ≤m < n ≤2002 и \\(a_m+a_n=2a_{(m+n)/2}\\).",
+      "answer": "Не.",
+      "solution": "По индукция построяваме пермутация без посоченото свойство.\n\nС. 76 · 2/6\n\nС. 76 · 3/6\n\nС. 77 · 4/6\n\nС. 77 · 5/6\n\nС. 77 · 6/6",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2003-SELECTION-04-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2003-SELECTION-04-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2003-SELECTION-04-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2003-SELECTION-04-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2003-SELECTION-04-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2003-SELECTION-04-solution6.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2003-SELECTION-04-solution1.png",
+          "role": "solution",
+          "alt": "Пермутация без средна стойност · решение, с. 76, част 1 от 6.",
+          "width": 1150,
+          "height": 248
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-04-solution2.png",
+          "role": "solution",
+          "alt": "Пермутация без средна стойност · решение, с. 76, част 2 от 6.",
+          "width": 1139,
+          "height": 202
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-04-solution3.png",
+          "role": "solution",
+          "alt": "Пермутация без средна стойност · решение, с. 76, част 3 от 6.",
+          "width": 1138,
+          "height": 87
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-04-solution4.png",
+          "role": "solution",
+          "alt": "Пермутация без средна стойност · решение, с. 77, част 4 от 6.",
+          "width": 1138,
+          "height": 228
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-04-solution5.png",
+          "role": "solution",
+          "alt": "Пермутация без средна стойност · решение, с. 77, част 5 от 6.",
+          "width": 1138,
+          "height": 208
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-04-solution6.png",
+          "role": "solution",
+          "alt": "Пермутация без средна стойност · решение, с. 77, част 6 от 6.",
+          "width": 895,
+          "height": 199
+        }
+      ]
+    },
+    {
+      "id": "IMO-2003-SELECTION-05",
+      "title": "Проекция на центъра върху диагонал",
+      "topic": "Проекция на центъра върху диагонал",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "statement": "Четириъгълник ABCD е описан около окръжност с център O. Ако P е проекцията на O върху диагонала AC, да се докаже, че ∠APB = ∠APD.",
+      "answer": "∠APB = ∠APD.",
+      "solution": "Сравняваме синусите на ъглите в триъгълниците с общ връх P.\n\nС. 77 · 2/4\n\nС. 77 · 3/4\n\nС. 77 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2003-SELECTION-05-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2003-SELECTION-05-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2003-SELECTION-05-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2003-SELECTION-05-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2003-SELECTION-05-solution1.png",
+          "role": "solution",
+          "alt": "Проекция на центъра върху диагонал · решение, с. 77, част 1 от 4.",
+          "width": 1138,
+          "height": 250
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-05-solution2.png",
+          "role": "solution",
+          "alt": "Проекция на центъра върху диагонал · решение, с. 77, част 2 от 4.",
+          "width": 1138,
+          "height": 229
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-05-solution3.png",
+          "role": "solution",
+          "alt": "Проекция на центъра върху диагонал · решение, с. 77, част 3 от 4.",
+          "width": 1137,
+          "height": 222
+        },
+        {
+          "assetId": "IMO-2003-SELECTION-05-solution4.png",
+          "role": "solution",
+          "alt": "Проекция на центъра върху диагонал · решение, с. 77, част 4 от 4.",
+          "width": 1138,
+          "height": 81
+        }
+      ]
+    },
+    {
+      "id": "IMO-2003-SELECTION-06",
+      "title": "Две произведения на последователни числа",
+      "topic": "Две произведения на последователни числа",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E1",
+        "B5"
+      ],
+      "statement": "Да се докаже, че не съществуват естествени числа m и n, за които m(m + 1)(m + 2)(m + 3) = n(n + 1)²(n + 2)³(n + 3)⁴.",
+      "answer": "Не съществуват такива естествени числа.",
+      "solution": "Прибавяме 1 от двете страни. Получаваме квадрат \\((m^2+3m+1)^2=(x^2-1)B^2+1=N\\), където \\(x=n+1,\\ B=x(x+1)(x+2)^2\\).\n\nПри x от 2 до 20 включително N е неквадратичен остатък съответно по модул 7, 11, 11, 17, 17, 11, 13, 7, 19, 23, 23, 11, 11, 11, 7, 23, 11, 17, 29. Това се проверява чрез сравняване с квадратите от 0 до (p−1)/2 за дадения модул p.\n\nЗа \\(x\\ge21\\) полагаме \\(T=xB-(x+1)(x+2)^2/2-(x+5)/8\\) и \\(U=B(x-1/(2x)-1/(8x^3))\\). Тогава \\(T-U=1/x+1/(2x^2)\\), а \\(U^2-N=B^2(1/(8x^4)+1/(64x^6))-1>0\\).\n\nПонеже \\(U>xB/2\\) и \\(B<2x^4\\), имаме \\(0<U-\\sqrt N<(9/32)B/x^5<9/(16x)\\). Следователно \\(0<T-\\sqrt N<1/8\\). Но 8T е цяло число. Между две съседни осмини не може да има цяло число.",
+      "responseType": "written",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-2003-FINAL-01",
+      "paperId": "IMO-2003-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "МОМ 2003 · Бразилия · СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 11",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=11",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 80",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=80",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2003-FINAL-02",
+      "paperId": "IMO-2003-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "МОМ 2003 · България, Александър Иванов · СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 11",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=11",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 80",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=80",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2003-FINAL-03",
+      "paperId": "IMO-2003-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "МОМ 2003 · Полша · СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 11",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=11",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 80",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=80",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2003-FINAL-04",
+      "paperId": "IMO-2003-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "МОМ 2003 · Финландия · СМБ и ИМИ–БАН · Буквите на петите в решението са съгласувани с реда им в българското условие.",
+      "citations": [
+        {
+          "label": "Условие, с. 11",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=11",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 81",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=81",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Международно условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2003/2003_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "af5d5c538beb1566d90733f08ee7f735c2745a433a3ec8d1f6223bf879950fa5"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2003-FINAL-05",
+      "paperId": "IMO-2003-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "МОМ 2003 · Ирландия · СМБ и ИМИ–БАН · В българското условие горната граница на втората сума е отпечатана като 2. Решението и международният текст сумират по всички индекси.",
+      "citations": [
+        {
+          "label": "Условие, с. 11",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=11",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 81",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=81",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Международно условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2003/2003_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "af5d5c538beb1566d90733f08ee7f735c2745a433a3ec8d1f6223bf879950fa5"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2003-FINAL-06",
+      "paperId": "IMO-2003-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "МОМ 2003 · Франция · СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 12",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=12",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 82",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=82",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2003-SELECTION-01",
+      "paperId": "IMO-2003-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 9",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=9",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 75",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=75",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2003-SELECTION-02",
+      "paperId": "IMO-2003-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 9",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=9",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 75",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=75",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2003-SELECTION-03",
+      "paperId": "IMO-2003-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 9",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=9",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2003-SELECTION-04",
+      "paperId": "IMO-2003-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 9",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=9",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 76",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=76",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2003-SELECTION-05",
+      "paperId": "IMO-2003-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 9",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=9",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 77",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=77",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2003-SELECTION-06",
+      "paperId": "IMO-2003-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 9",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=9",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,726 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2006,
+  "problems": [
+    {
+      "id": "BMO-2006-FINAL-01",
+      "title": "Цикличен сбор на реципрочни произведения",
+      "type": "algebra",
+      "topic": "Цикличен сбор на реципрочни произведения",
+      "problemTypes": [
+        "E2",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b и c са положителни реални числа. Да се докаже, че \\(\\frac1{a(1+b)}+\\frac1{b(1+c)}+\\frac1{c(1+a)}\\ge\\frac3{1+abc}\\).",
+      "responseType": "written",
+      "answer": "Сборът е поне \\(\\frac3{1+abc}\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2006-FINAL-01-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2006-FINAL-01-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-2006-FINAL-01-solution-03.png"
+          ]
+        }
+      ],
+      "solution": "Привеждаме под общ знаменател, разкриваме скобите и групираме членовете в сбор от неотрицателни изрази.\n\nС. 68 · 2/3\n\nС. 68 · 3/3",
+      "images": [
+        {
+          "assetId": "BMO-2006-FINAL-01-solution-01.png",
+          "role": "solution",
+          "width": 1138,
+          "height": 214,
+          "alt": "Доказателство към „Цикличен сбор на реципрочни произведения“, с. 68, част 1 от 3."
+        },
+        {
+          "assetId": "BMO-2006-FINAL-01-solution-02.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 194,
+          "alt": "Доказателство към „Цикличен сбор на реципрочни произведения“, с. 68, част 2 от 3."
+        },
+        {
+          "assetId": "BMO-2006-FINAL-01-solution-03.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 149,
+          "alt": "Доказателство към „Цикличен сбор на реципрочни произведения“, с. 68, част 3 от 3."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2006-FINAL-02",
+      "title": "Успоредни хорди през върховете на триъгълник",
+      "type": "geometry",
+      "topic": "Успоредни хорди през върховете на триъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В окръжност k е вписан △ABC. Права пресича страните му AB и AC и продължението на BC съответно в точки D, F и E, като C е между B и E. Хордите AA′, BB′ и CC′ на k са успоредни на DE. Да се докаже, че правите A′E, B′F и C′D минават през една точка.",
+      "responseType": "written",
+      "answer": "Правите A′E, B′F и C′D минават през една точка.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2006-FINAL-02-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2006-FINAL-02-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-2006-FINAL-02-solution-03.png"
+          ]
+        }
+      ],
+      "solution": "Вземаме втората пресечна точка P на A′E с окръжността. Чрез вписани ъгли и успоредностите установяваме и другите две колинеарности.\n\nС. 68 · 2/3\n\nС. 68 · 3/3",
+      "images": [
+        {
+          "assetId": "BMO-2006-FINAL-02-solution-01.png",
+          "role": "solution",
+          "width": 697,
+          "height": 43,
+          "alt": "Доказателство към „Успоредни хорди през върховете на триъгълник“, с. 68, част 1 от 3."
+        },
+        {
+          "assetId": "BMO-2006-FINAL-02-solution-02.png",
+          "role": "solution",
+          "width": 699,
+          "height": 186,
+          "alt": "Доказателство към „Успоредни хорди през върховете на триъгълник“, с. 68, част 2 от 3."
+        },
+        {
+          "assetId": "BMO-2006-FINAL-02-solution-03.png",
+          "role": "solution",
+          "width": 410,
+          "height": 536,
+          "alt": "Доказателство към „Успоредни хорди през върховете на триъгълник“, с. 68, част 3 от 3."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2006-FINAL-03",
+      "title": "Рационални тройки с три цели сбора",
+      "type": "arithmetic",
+      "topic": "Рационални тройки с три цели сбора",
+      "problemTypes": [
+        "A5",
+        "A6",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички тройки положителни рационални числа (m, n, p), за които числата \\(m+\\frac1{np}\\), \\(n+\\frac1{mp}\\) и \\(p+\\frac1{mn}\\) са цели.",
+      "responseType": "written",
+      "answer": "Общо 10 решения. (1, 1, 1), (2, 1, 1/2), (4, 1/2, 1/2) и всичките им пермутации.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2006-FINAL-03-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2006-FINAL-03-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-2006-FINAL-03-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-2006-FINAL-03-solution-04.png"
+          ]
+        }
+      ],
+      "solution": "Разглеждаме произведението на трите цели числа чрез mnp. След ограничаването на това произведение разглеждаме възможните разлагания.\n\nС. 68 · 2/4\n\nС. 69 · 3/4\n\nС. 69 · 4/4",
+      "images": [
+        {
+          "assetId": "BMO-2006-FINAL-03-solution-01.png",
+          "role": "solution",
+          "width": 698,
+          "height": 212,
+          "alt": "Доказателство към „Рационални тройки с три цели сбора“, с. 68, част 1 от 4."
+        },
+        {
+          "assetId": "BMO-2006-FINAL-03-solution-02.png",
+          "role": "solution",
+          "width": 698,
+          "height": 160,
+          "alt": "Доказателство към „Рационални тройки с три цели сбора“, с. 68, част 2 от 4."
+        },
+        {
+          "assetId": "BMO-2006-FINAL-03-solution-03.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 177,
+          "alt": "Доказателство към „Рационални тройки с три цели сбора“, с. 69, част 3 от 4."
+        },
+        {
+          "assetId": "BMO-2006-FINAL-03-solution-04.png",
+          "role": "solution",
+          "width": 1138,
+          "height": 90,
+          "alt": "Доказателство към „Рационални тройки с три цели сбора“, с. 69, част 4 от 4."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2006-FINAL-04",
+      "title": "Периодична редица с деление на две или прибавяне на m",
+      "type": "patterns",
+      "topic": "Периодична редица с деление на две или прибавяне на m",
+      "problemTypes": [
+        "B1",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадено е естествено число m. Да се намерят всички естествени числа a, за които редицата, дефинирана чрез равенствата \\(a_0=a\\) и \\(a_{n+1}=\\frac{a_n}2\\), ако \\(a_n\\) е четно число, \\(a_{n+1}=a_n+m\\), ако \\(a_n\\) е нечетно число, n = 0, 1, … , е периодична.",
+      "responseType": "written",
+      "answer": "При четно m няма решения. При нечетно m са възможни всички числа от 1 до m и четните от m + 1 до 2m.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2006-FINAL-04-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2006-FINAL-04-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-2006-FINAL-04-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-2006-FINAL-04-solution-04.png"
+          ]
+        }
+      ],
+      "solution": "За четно m след деленията по две редицата нараства неограничено. За нечетно m проверяваме кога е ограничена и първият ѝ член се среща отново.\n\nС. 69 · 2/4\n\nС. 69 · 3/4\n\nС. 69 · 4/4",
+      "images": [
+        {
+          "assetId": "BMO-2006-FINAL-04-solution-01.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 209,
+          "alt": "Доказателство към „Периодична редица с деление на две или прибавяне на m“, с. 69, част 1 от 4."
+        },
+        {
+          "assetId": "BMO-2006-FINAL-04-solution-02.png",
+          "role": "solution",
+          "width": 1152,
+          "height": 242,
+          "alt": "Доказателство към „Периодична редица с деление на две или прибавяне на m“, с. 69, част 2 от 4."
+        },
+        {
+          "assetId": "BMO-2006-FINAL-04-solution-03.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 229,
+          "alt": "Доказателство към „Периодична редица с деление на две или прибавяне на m“, с. 69, част 3 от 4."
+        },
+        {
+          "assetId": "BMO-2006-FINAL-04-solution-04.png",
+          "role": "solution",
+          "width": 1137,
+          "height": 107,
+          "alt": "Доказателство към „Периодична редица с деление на две или прибавяне на m“, с. 69, част 4 от 4."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2006-SELECTION-01",
+      "title": "Шест ъгъла в прогресия",
+      "type": "patterns",
+      "topic": "Шест ъгъла в прогресия",
+      "problemTypes": [
+        "B1",
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Възможно ли е ъглите на два триъгълника, взети в някакъв ред, да образуват аритметична прогресия с разлика, различна от 0?",
+      "responseType": "written",
+      "answer": "Не.",
+      "solution": "Нека ъглите са α + kd за k от 0 до 5. От равните суми в двата триъгълника при d ≠ 0 индексите трябва да се разделят на две тройки с равна сума, а общата им сума 15 е нечетна.",
+      "images": []
+    },
+    {
+      "id": "BMO-2006-SELECTION-02",
+      "title": "Медиана и две ъглополовящи",
+      "type": "geometry",
+      "topic": "Медиана и две ъглополовящи",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В △ABC, AC > BC, са построени съответно вътрешната и външната ъглополовящи CL и CK при върха C и медианата CM. Върху CM е избрана точка P, за която точките C, \\(A_1\\), \\(B_1\\) и P лежат на една окръжност, където \\(A_1\\) = \\(\\overrightarrow{AP}\\)∩BC и \\(B_1\\) = \\(\\overrightarrow{BP}\\)∩AC. Да се докаже, че точките C, K, L и P лежат на една окръжност.",
+      "responseType": "written",
+      "answer": "C, K, L и P лежат на окръжността с диаметър KL.",
+      "solution": "По Чева и AM = BM получаваме CB₁/B₁A = CA₁/A₁B, т.е. A₁B₁ ∥ AB. Тогава ∠APM = ∠A₁PC = ∠A₁B₁C = ∠BAC. Значи △PAM ∼ △ACM и аналогично △PBM ∼ △BCM. Оттук AP/AC = AM/CM = BM/CM = BP/BC. Така AP/BP = AC/BC = AL/BL = AK/BK, т.е. PL и PK са вътрешна и външна ъглополовяща при P, следователно перпендикулярни.",
+      "images": []
+    },
+    {
+      "id": "BMO-2006-SELECTION-03",
+      "title": "Неравенство с дробни степени",
+      "type": "algebra",
+      "topic": "Неравенство с дробни степени",
+      "problemTypes": [
+        "E2",
+        "E5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че ако x, y и a са реални числа от интервала (0, 1), то е в сила неравенството \\(\\frac{|x-y|}{1-xy}\\le\\frac{|x^a-y^a|}{1-x^ay^a}\\).",
+      "responseType": "written",
+      "answer": "Неравенството е вярно.",
+      "solution": "За x ≥ y и a = p/q полагаме \\(u=x^{1/q}, v=y^{1/q}\\). Достатъчно е \\(F(k)=(u^k-v^k)/(1-(uv)^k)\\) да намалява. След привеждане под общ знаменател F(k + 1) ≤ F(k) се свежда до \\(\\sum_{j=1}^k(u^j+u^{-j})\\le\\sum_{j=1}^k(v^j+v^{-j})\\). То следва почленно, защото t + 1/t намалява до 1. По непрекъснатост се преминава към всяко a.",
+      "images": []
+    },
+    {
+      "id": "BMO-2006-SELECTION-04",
+      "title": "Цена на въпросите",
+      "type": "extrema",
+      "topic": "Цена на въпросите",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Иван и Петър играят следната игра: Иван избира число от множеството A = {1, 2, …, 90}, Петър избира подмножество B на A и Иван казва дали избраното число принадлежи на B или не. При всеки отговор ”да” Петър дава на Иван по 2 лева, а при всеки отговор ”не” - по 1 лев. Колко най-малко лева са необходими на Петър, за да може със сигурност да познае числото на Иван?",
+      "responseType": "written",
+      "answer": "11 лева.",
+      "solution": "Нека \\(F_0=F_1=1\\). С 0 или 1 лев може да се разпознае само една възможност. С n лева клонът „да“ позволява най-много \\(F_{n-2}\\) числа, а „не“ — \\(F_{n-1}\\). Разделянето на точно такива групи достига сбора им, така че по индукция максимумът е \\(F_n\\). Имаме \\(F_{10}=89<90\\le F_{11}\\).",
+      "images": []
+    },
+    {
+      "id": "BMO-2006-SELECTION-05",
+      "title": "Максимум при кубично ограничение",
+      "type": "extrema",
+      "topic": "Максимум при кубично ограничение",
+      "problemTypes": [
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Реалните числа a и b удовлетворяват неравенството b³ + b ≤ a −a³. Да се намери най-голямата възможна стойност на a + b.",
+      "responseType": "written",
+      "answer": "\\(\\sqrt[4]{4/3}\\).",
+      "solution": "С c = a + b условието е 3ca² − (3c² + 2)a + c³ + c ≤ 0. За c > 0 дискриминантата 4 − 3c⁴ трябва да е неотрицателна. Границата се достига при двойния корен за a и b = c − a.",
+      "images": []
+    },
+    {
+      "id": "BMO-2006-SELECTION-06",
+      "title": "Три нечетни степени",
+      "type": "arithmetic",
+      "topic": "Три нечетни степени",
+      "problemTypes": [
+        "A5",
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери броят на всички двойки (m, n) от естествени числа, ненадминаващи 2006, и такива, че уравнението (x −m)¹³ = (x −y)²⁵ + (y −n)³⁷ има решение в цели числа x, y.",
+      "responseType": "written",
+      "answer": "2006 двойки.",
+      "solution": "По малката теорема на Ферма всяка от степените 13, 25, 37 е сравнима с основата по модул всяко от числата 2, 3, 5, 7 и 13, тъй като показателите са с 1 повече от кратни на 12. Следователно n − m се дели на 2730, но е между −2005 и 2005. Значи m = n и всяка такава двойка допуска x = y = m.",
+      "images": []
+    },
+    {
+      "id": "BMO-2006-SELECTION-07",
+      "title": "Диаметрално противоположни на допирните точки",
+      "type": "geometry",
+      "topic": "Диаметрално противоположни на допирните точки",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Вписаната в △ABC окръжност k се допира до страните AB, BC и CA съответно в точки \\(C_1\\), \\(A_1\\) и \\(B_1\\). Точките \\(C_2\\), \\(A_2\\) и \\(B_2\\) са диаметрално противоположни в k съответно на \\(C_1\\), \\(A_1\\) и \\(B_1\\). a) Да се докаже, че правите A\\(A_2\\), B\\(B_2\\) и C\\(C_2\\) се пресичат в една точка. б) Ако A\\(A_2\\) пресича k в точка \\(A_3\\), да се намери отношението, в което допирателната към k в \\(A_3\\) дели страната BC.",
+      "responseType": "written",
+      "answer": "а) Правите се пресичат в една точка. б) 1 : 1.",
+      "solution": "Нека A₄ = AA₂ ∩ BC. Допирателната в A₂ пресича AB и AC в X и Y. Тя е успоредна на BC и k е външновписана за AXY. От подобието с ABC следва BA₄ = p − c и CA₄ = p − b за полупериметъра p. Цикличните отношения дават твърдението по Чева. Нека Z е пресечната точка от б). От ∠A₁A₃A₄ = 90° и ZA₃ = ZA₁ следва ZA₄ = ZA₁. Понеже CA₁ = BA₄, получаваме CZ = BZ.",
+      "images": []
+    },
+    {
+      "id": "BMO-2006-SELECTION-08",
+      "title": "Цикли от победи",
+      "type": "logic",
+      "topic": "Цикли от победи",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "След изиграването на всички срещи в турнир по волейбол с участието на n отбора се оказало, че за всеки два отбора A и B, за които A е победен от B, съществуват естествено число t и отбори \\(C_1\\), \\(C_2\\), …, \\(C_t\\), за които A е победил \\(C_1\\), \\(C_1\\) е победил \\(C_2\\) и т.н., \\(C_t\\) е победил B. Да се докаже, че за всяко k = 3, 4, …, n съществуват k отбора \\(A_1\\), \\(A_2\\), …, \\(A_k\\) (\\(A_i\\) ≠ \\(A_j\\) за i ≠ j), за които \\(A_1\\) е победил \\(A_2\\), \\(A_2\\) е победил \\(A_3\\) и т.н., \\(A_{k-1}\\) е победил \\(A_k\\) и \\(A_k\\) е победил \\(A_1\\).",
+      "responseType": "written",
+      "answer": "Съществува цикъл с всяка дължина от 3 до n.",
+      "solution": "Най-късият цикъл има дължина 3, иначе срещата между първия и третия дава триъгълник или съкращаване. При цикъл с k < n отбора външен отбор с победа и загуба срещу него се вмъква между две поредни подходящи места. Иначе всеки външен отбор побеждава целия цикъл или губи от целия. По условие има и от двата вида и някой губещ V побеждава някой печелещ U, иначе липсва обратен път. Тогава U, първите k − 1 отбора и V образуват цикъл с дължина k + 1.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2006-FINAL-01",
+      "paperId": "BMO-2006-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Гърция",
+      "citations": [
+        {
+          "label": "Условие, с. 23",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=23",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 68",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=68",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2006-FINAL-02",
+      "paperId": "BMO-2006-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Гърция",
+      "citations": [
+        {
+          "label": "Условие, с. 23",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=23",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 68",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=68",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2006-FINAL-03",
+      "paperId": "BMO-2006-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Румъния",
+      "citations": [
+        {
+          "label": "Условие, с. 23",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=23",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 68",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=68",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2006-FINAL-04",
+      "paperId": "BMO-2006-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · България",
+      "citations": [
+        {
+          "label": "Условие, с. 23",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=23",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 69",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=69",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2006-SELECTION-01",
+      "paperId": "BMO-2006-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2006-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "88ea68533b6fafe34159e3b17e448256bfc451bac53f6b3a1a2bb7e5788ec1b7"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2006-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fa48cf1a68d5c5402d0fdd4d9017cc9a1f1aee1e9a87af958f16e4cc7a17bb8c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2006-SELECTION-02",
+      "paperId": "BMO-2006-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2006-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "88ea68533b6fafe34159e3b17e448256bfc451bac53f6b3a1a2bb7e5788ec1b7"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2006-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fa48cf1a68d5c5402d0fdd4d9017cc9a1f1aee1e9a87af958f16e4cc7a17bb8c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2006-SELECTION-03",
+      "paperId": "BMO-2006-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2006-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "88ea68533b6fafe34159e3b17e448256bfc451bac53f6b3a1a2bb7e5788ec1b7"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2006-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fa48cf1a68d5c5402d0fdd4d9017cc9a1f1aee1e9a87af958f16e4cc7a17bb8c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2006-SELECTION-04",
+      "paperId": "BMO-2006-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2006-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "88ea68533b6fafe34159e3b17e448256bfc451bac53f6b3a1a2bb7e5788ec1b7"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2006-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fa48cf1a68d5c5402d0fdd4d9017cc9a1f1aee1e9a87af958f16e4cc7a17bb8c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2006-SELECTION-05",
+      "paperId": "BMO-2006-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2006-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "88ea68533b6fafe34159e3b17e448256bfc451bac53f6b3a1a2bb7e5788ec1b7"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2006-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fa48cf1a68d5c5402d0fdd4d9017cc9a1f1aee1e9a87af958f16e4cc7a17bb8c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2006-SELECTION-06",
+      "paperId": "BMO-2006-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2006-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "88ea68533b6fafe34159e3b17e448256bfc451bac53f6b3a1a2bb7e5788ec1b7"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2006-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fa48cf1a68d5c5402d0fdd4d9017cc9a1f1aee1e9a87af958f16e4cc7a17bb8c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2006-SELECTION-07",
+      "paperId": "BMO-2006-SELECTION",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2006-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "88ea68533b6fafe34159e3b17e448256bfc451bac53f6b3a1a2bb7e5788ec1b7"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2006-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fa48cf1a68d5c5402d0fdd4d9017cc9a1f1aee1e9a87af958f16e4cc7a17bb8c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2006-SELECTION-08",
+      "paperId": "BMO-2006-SELECTION",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2006-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "88ea68533b6fafe34159e3b17e448256bfc451bac53f6b3a1a2bb7e5788ec1b7"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2006-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fa48cf1a68d5c5402d0fdd4d9017cc9a1f1aee1e9a87af958f16e4cc7a17bb8c"
+        }
+      ]
+    }
+  ]
+}

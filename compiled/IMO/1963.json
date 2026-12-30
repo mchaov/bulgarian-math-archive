@@ -1,0 +1,220 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 1963,
+  "problems": [
+    {
+      "id": "IMO-1963-FINAL-01",
+      "title": "Вложени корени с параметър",
+      "type": "algebra",
+      "topic": "Вложени корени с параметър",
+      "problemTypes": [
+        "E2",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички реални корени на уравнението \\(\\sqrt{x^2-p+2\\sqrt{x^2-1}}=x\\), където p е реален параметър.",
+      "responseType": "written",
+      "answer": "За \\(p\\ge0\\) единствен корен е \\(x=\\sqrt{1+p^2/4}\\). За \\(p<0\\) няма корени.",
+      "solution": "Дясната страна е неотрицателна и \\(x^2\\ge1\\), значи \\(x\\ge1\\). След повдигане на квадрат получаваме \\(2\\sqrt{x^2-1}=p\\). Нужно е \\(p\\ge0\\), а тогава второ повдигане на квадрат дава \\(x^2=1+p^2/4\\). Положителният корен удовлетворява и двете условия и при заместване дава равенство.",
+      "images": []
+    },
+    {
+      "id": "IMO-1963-FINAL-02",
+      "title": "Върхове на прави ъгли в пространството",
+      "type": "geometry",
+      "topic": "Върхове на прави ъгли в пространството",
+      "problemTypes": [
+        "C8"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са точка A и отсечка BC. Определете геометричното място на точките в пространството, които са върхове на прави ъгли, едното рамо на които минава през A, а другото пресича отсечката BC.",
+      "responseType": "written",
+      "answer": "Точките X извън BC и различни от A, които са в едното затворено кълбо с диаметър AB или AC и извън вътрешността на другото. Върху BC се включват \\(X\\ne A\\) с \\(AX\\perp BC\\).",
+      "solution": "Равнината през X, перпендикулярна на AX, трябва да съдържа точка от BC, различна от X. За \\(X\\notin BC\\) това е равносилно на противоположни знаци или нула при скаларните произведения на вектора XA с XB и с XC. Първото е \\(XM^2-AB^2/4\\), където M е средата на AB, а второто има същия вид за AC. Така се получава условието с кълбата. Ако X лежи на BC, равнината трябва да съдържа цялата права BC, което дава посочения отделен случай.",
+      "images": []
+    },
+    {
+      "id": "IMO-1963-FINAL-03",
+      "title": "Равноъгълен многоъгълник с подредени страни",
+      "type": "geometry",
+      "topic": "Равноъгълен многоъгълник с подредени страни",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В n-ъгълник, всички вътрешни ъгли на който са равни, дължините на поредните страни удовлетворяват \\(a_1\\ge a_2\\ge\\cdots\\ge a_n\\). Докажете, че \\(a_1=a_2=\\cdots=a_n\\).",
+      "responseType": "written",
+      "answer": "Всички страни са равни.",
+      "solution": "Всяка следваща посока се получава чрез завъртане на \\(2\\pi/n\\). В комплексната равнина нека \\(z=\\cos(2\\pi/n)+i\\sin(2\\pi/n)\\). Затвореността дава \\(a_1+a_2z+\\cdots+a_nz^{n-1}=0\\). Умножаваме по \\(1-z\\) и използваме \\(z^n=1\\). Получаваме \\(a_1-a_n=\\sum_{k=1}^{n-1}(a_k-a_{k+1})z^k\\). Вземаме реалните части и изваждаме. Сумата на \\((a_k-a_{k+1})(1-\\cos(2k\\pi/n))\\) е нула. Първите множители са неотрицателни, а вторите положителни, следователно всички разлики са нула.",
+      "images": []
+    },
+    {
+      "id": "IMO-1963-FINAL-04",
+      "title": "Пет неизвестни в циклична система",
+      "type": "algebra",
+      "topic": "Пет неизвестни в циклична система",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички решения \\(x_1,x_2,x_3,x_4,x_5\\) на системата \\(x_5+x_2=yx_1\\), \\(x_1+x_3=yx_2\\), \\(x_2+x_4=yx_3\\), \\(x_3+x_5=yx_4\\), \\(x_4+x_1=yx_5\\), където y е параметър.",
+      "responseType": "written",
+      "answer": "При \\(y=2\\) всички числа са равни. При \\(y^2+y=1\\) решенията са \\((a,b,yb-a,-y(a+b),ya-b)\\) с произволни a и b. Иначе решението е само нулевото.",
+      "solution": "При \\(y=2\\) поредните разлики са равни и имат сбор нула. Иначе сборът на уравненията дава \\(\\sum x_i=0\\). При циклични индекси \\(x_{i-2}+x_{i+2}=(y^2-2)x_i\\). Събираме с \\(x_i\\) и двата му съседа и получаваме \\((y^2+y-1)x_i=0\\). При нулев коефициент полагаме \\(x_1=a,x_2=b\\), откъдето второто, третото и първото уравнение последователно определят останалите числа. Последните две равенства следват при заместване от \\(y^2=1-y\\).",
+      "images": []
+    },
+    {
+      "id": "IMO-1963-FINAL-05",
+      "title": "Косинуси на седмини от π",
+      "type": "algebra",
+      "topic": "Косинуси на седмини от π",
+      "problemTypes": [
+        "E4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Докажете, че \\(\\cos\\frac{\\pi}{7}-\\cos\\frac{2\\pi}{7}+\\cos\\frac{3\\pi}{7}=\\frac12\\).",
+      "responseType": "written",
+      "answer": "Стойността е \\(1/2\\).",
+      "solution": "Поставяме \\(t=\\pi/7\\). От сумата на седемте седми корена на единицата получаваме \\(1+2(\\cos2t+\\cos4t+\\cos6t)=0\\), защото те образуват геометрична прогресия със сбор нула. Сега \\(\\cos4t=-\\cos3t\\) и \\(\\cos6t=-\\cos t\\), откъдето следва твърдението.",
+      "images": []
+    },
+    {
+      "id": "IMO-1963-FINAL-06",
+      "title": "Две прогнози за класирането",
+      "type": "logic",
+      "topic": "Две прогнози за класирането",
+      "problemTypes": [
+        "B2",
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Петима ученици A, B, C, D, E участвали в състезание. Според една прогноза състезателите щели да завършат в ред ABCDE. Тази прогноза била много лоша. Всъщност никой състезател не завършил на предвиденото място и никои двама състезатели, за които било предвидено да завършат непосредствено един след друг, не завършили така. Втора прогноза предвиждала ред DAECB. Тя била по-добра. Точно двама състезатели завършили на предвидените места и две непресичащи се двойки ученици, за които било предвидено да завършат непосредствено един след друг, наистина завършили така. Определете реда на класиране.",
+      "responseType": "written",
+      "answer": "EDACB.",
+      "solution": "Запазваме реда в предвидените двойки. Двете двойки и останалият ученик като три блока могат да са DA, EC, B или DA, CB, E или AE, CB, D. За всеки ред разместваме трите блока по шест начина и задраскваме тези с вярно място от ABCDE или с AB, BC, CD, DE. Остават съответно DAECB и BDAEC, DAECB и EDACB, само DAECB. С втората прогноза DAECB съвпада изцяло, BDAEC няма съвпадения по места, а EDACB има точно две, C и B.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-1963-FINAL-01",
+      "paperId": "IMO-1963-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1963/1963_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "025864e1fa8cb7cb05d7d2aeebe0801ee1bc0ef25f7d378ebb499770d104831d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1963-FINAL-02",
+      "paperId": "IMO-1963-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1963/1963_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "025864e1fa8cb7cb05d7d2aeebe0801ee1bc0ef25f7d378ebb499770d104831d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1963-FINAL-03",
+      "paperId": "IMO-1963-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1963/1963_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "025864e1fa8cb7cb05d7d2aeebe0801ee1bc0ef25f7d378ebb499770d104831d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1963-FINAL-04",
+      "paperId": "IMO-1963-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1963/1963_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "025864e1fa8cb7cb05d7d2aeebe0801ee1bc0ef25f7d378ebb499770d104831d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1963-FINAL-05",
+      "paperId": "IMO-1963-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1963/1963_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "025864e1fa8cb7cb05d7d2aeebe0801ee1bc0ef25f7d378ebb499770d104831d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1963-FINAL-06",
+      "paperId": "IMO-1963-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/1963/1963_eng.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "025864e1fa8cb7cb05d7d2aeebe0801ee1bc0ef25f7d378ebb499770d104831d"
+        }
+      ]
+    }
+  ]
+}

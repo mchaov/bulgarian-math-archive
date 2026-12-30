@@ -1,0 +1,684 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "PMS",
+  "year": 2001,
+  "problems": [
+    {
+      "id": "PMS-2001-MAIN-8-01",
+      "title": "Дължина на интервала с решения",
+      "topic": "Дължина на интервала с решения",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека a е реален параметър, за който 0 ≤ a ≤ 1. Докажете, че решенията на неравенството \\(|x|+\\left|ax+\\frac12\\right|\\le 1\\) образуват интервал с дължина, по-голяма или равна на 1.",
+      "answer": "Дължината е поне 1.",
+      "solution": "Ако a = 0, всички числа от интервала \\(\\left[\\frac12,-\\frac12\\right]\\) с дължина 1 са решения на задачата. Ако a = 1, неравенството става \\(|x|+\\left|x+\\frac12\\right|\\le1\\). Решенията на това неравенство са всички числа от интервала \\(\\left[-\\frac34,\\frac14\\right]\\), който е с дължина 1.\n\nНека сега 0 < a < 1 и x ≥ 0. В този случай \\(ax+\\frac12>0\\) и следователно решенията са \\(x\\le\\frac1{2(1+a)}\\). Нека x < 0. Ако \\(ax+\\frac12\\ge0\\), т.е. \\(x\\ge-\\frac12\\), решенията удовлетворяват \\(x\\ge-\\frac1{2(1-a)}\\). Ако \\(ax+\\frac12<0\\), т.е. \\(x<-\\frac1{2a}\\), решенията удовлетворяват \\(x\\ge-\\frac1{3(1+a)}\\).\n\nНека \\(a\\le\\frac12\\). Тогава \\(-\\frac1{2(1-a)}\\ge-\\frac1{2a}\\) и затова всички числа \\(x\\ge-\\frac1{2(1-a)}\\) са решения на неравенството. Тъй като \\(-\\frac1{3(1+a)}>-\\frac1{2a}\\), то няма други решения. Следователно всички решения образуват интервал \\(\\left[-\\frac1{2(1-a)},\\frac1{2(1+a)}\\right]\\) с дължина \\(\\frac1{2(1+a)}+\\frac1{2(1-a)}=\\frac1{1-a^2}>1\\).\n\nНека \\(a>\\frac12\\). Тогава \\(-\\frac3{2(1+a)}<-\\frac1{2a}\\) и решенията са \\(x\\ge-\\frac3{2(1+a)}\\) (\\(x\\ge-\\frac1{2a}\\) или \\(x\\in\\left[-\\frac3{2(1+a)},-\\frac1{2a}\\right]\\)). Следователно всички решения образуват интервал \\(\\left[-\\frac3{2(1+a)},\\frac1{2(1+a)}\\right]\\) с дължина \\(\\frac2{1+a}\\ge1\\).",
+      "images": []
+    },
+    {
+      "id": "PMS-2001-MAIN-8-02",
+      "title": "Геометрично място на петата на перпендикуляр",
+      "topic": "Геометрично място на петата на перпендикуляр",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Даден е квадрат ABCD със страна 1. Точките M ∈ BC и N ∈ CD са такива, че обиколката на △MCN е 2.\nа) Намерете ∠MAN.\nб) Ако P е петата на перпендикуляра от A към MN, намерете геометричното място на точката P.",
+      "answer": "а) 45°. б) Дъга от окръжност с център A и радиус 1 без точките B и D.",
+      "solution": "а) Нека K е точка върху продължението на CB, за която BK = DN. Тогава MK = MB + BK = MB + DN = 1 − CM + 1 − CN = 2 − (CM + CN) = MN (тъй като CM + CN + MN = 2). Понеже △ABK ≅ △ADN, имаме AK = AN. Следователно △AMN ≅ △AMK и оттук ∠MAN = ∠MAK, т.е. ∠MAN = ½ ∠KAN. Освен това ∠KAB = ∠NAD, откъдето ∠KAN = ∠BAD = 90°. Следователно ∠MAN = 45°.\n\nб) От △AMN ≅ △AMK следва, че ∠AMN = ∠AMK. Така △APM ≅ △ABM и AP = AB = 1. Следователно P лежи върху окръжност с център A и радиус 1. Накрая, геометричното място на P е дъга от окръжност с център A и радиус 1 без точките B и D.",
+      "images": []
+    },
+    {
+      "id": "PMS-2001-MAIN-8-03",
+      "title": "Средно аритметично на квадрати",
+      "topic": "Средно аритметично на квадрати",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "а) Докажете, че\n\\(1^2+2^2+\\cdots+n^2=\\frac{n(n+1)(2n+1)}6\\)\nза всяко положително цяло число n.\nб) Намерете най-малкото цяло число n, n > 1, за което\n\\(\\frac{1^2+2^2+\\cdots+n^2}{n}\\)\nе точен квадрат.",
+      "answer": "а) Равенството е вярно за всяко положително цяло n. б) n = 337.",
+      "solution": "а) Чрез непосредствена проверка се установява, че\n\\(\\frac{n(n+1)(2n+1)}6+(n+1)^2=\\frac{(n+1)(n+2)(2n+3)}6\\)\nза всяко цяло n. С помощта на това равенство доказателството лесно се извършва по индукция.\n\nб) От а) следва, че n(n + 1)(2n + 1) = 6m². Тъй като 2n + 1 е нечетно, то n + 1 е четно, т.е. n е нечетно. Нека n = 2k − 1. Тогава k(4k − 1) = 3m². Следователно 3 дели k или 3 дели 4k − 1, т.е. 3 дели k или 3 дели k − 1. Нека k = 3l. Тогава l(12l − 1) = m². Тъй като (l, 12l − 1) = 1, имаме l = n² и 12l − 1 = v². Последното равенство е невъзможно (противоречие както по модул 4, така и по модул 3).\n\nНека k = 3l + 1. Тогава (3l + 1)(4l + 1) = m². Понеже (3l + 1, 4l + 1) = 1, получаваме 3l + 1 = u², 4l + 1 = v², u > 1, v > 1. Като проверяваме последователно за v = 3, 5, 7, 9, 11, 13, …, получаваме l = 2, 6, 12, 20, 30, 42, 56, … . Следователно 3l + 1 = 7, 19, 37, 61, 91, 127, 169 (първи точен квадрат). Значи най-малкото n е 2k − 1, където k = 3l + 1 = 3 · 56 + 1 = 169 и следователно n = 337.",
+      "images": []
+    },
+    {
+      "id": "PMS-2001-MAIN-9-01",
+      "title": "Корени на квадратен тричлен и минимум на израз",
+      "topic": "квадратна функция и параметър",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "E3"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека f(x) = x² + 6ax − a, където a е реален параметър.\nа) Намерете всички стойности на a, за които уравнението f(x) = 0 има поне един реален корен.\nб) Ако x₁ и x₂ са реалните корени на f(x) = 0 (не непременно различни), намерете най-малката стойност на израза \\(A=\\frac{9a-4a^2}{(1+x_1)(1+x_2)}-\\frac{70a^3+1}{(1-6a-x_1)(1-6a-x_2)}\\).",
+      "answer": "а) a ∈ (−∞, −1/9] ∪ [0, +∞). б) −89/81.",
+      "solution": "Решение: а) Дискриминантата на f(x) е D = 4(9a² + a). Следователно уравнението f(x) = 0 има поне един реален корен тогава и само тогава, когато 9a² + a ≥ 0, откъдето a ∈ (−∞, −1/9] ∪ [0, +∞).\n\nб) Понеже f(x) = (x − x₁)(x − x₂), получаваме f(−1) = (−1 − x₁)(−1 − x₂) = (1 + x₁)(1 + x₂) = (−1)² + 6a(−1) − a = 1 − 7a и f(1 − 6a) = (1 − 6a − x₁)(1 − 6a − x₂) = (1 − 6a)² + 6a(1 − 6a) − a = 1 − 7a. Следователно знаменателите на двете дроби в A са равни на 1 − 7a и\n\n\\(A=\\frac{-70a^3-4a^2+9a-1}{1-7a}=\\frac{(1-7a)(10a^2+2a-1)}{1-7a}=10a^2+2a-1\\).\n\nКвадратната функция g(a) = 10a² + 2a − 1 достига най-малката си стойност при a = −1/10 ∉ (−∞, −1/9] ∪ [0, +∞). Следователно най-малката стойност на A е равна на по-малкото от числата g(0) и g(−1/9), т.е. тази стойност е g(−1/9) = −89/81.",
+      "images": []
+    },
+    {
+      "id": "PMS-2001-MAIN-9-02",
+      "title": "Ъглополовяща през пресечна точка с окръжност",
+      "topic": "диагонали и вписан четириъгълник",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Даден е изпъкнал четириъгълник ABCD, за който \\(OA=\\frac{OB\\cdot OD}{OC+OD}\\), където O е пресечната точка на диагоналите му. Описаната около △ABC окръжност пресича правата BD в точка Q. Докажете, че CQ е ъглополовящата на ∠DCA.",
+      "answer": "CQ е ъглополовящата на ∠DCA.",
+      "solution": "Решение: Нека CQ₁, Q₁ ∈ BD, е ъглополовящата на ∠DCO. Следователно\n\n\\(\\frac{DQ_1}{Q_1O}=\\frac{DC}{CO}\\).\n\nТова равенство заедно с условието на задачата дава\n\n\\(OA(OC+OD)=OB\\cdot OD\\iff OA\\frac{Q_1O+DQ_1}{Q_1O}CD=OB\\cdot OD\\)\n\n\\(\\iff OA\\cdot CO\\cdot \\frac{DO}{Q_1O}=OB\\cdot OD\\iff OA\\cdot CO=Q_1O\\cdot OB\\).\n\nСледователно четириъгълникът ABCQ₁ е вписан. Така Q₁ ≡ Q.",
+      "images": []
+    },
+    {
+      "id": "PMS-2001-MAIN-9-03",
+      "title": "Осем последователни непредставими числа",
+      "topic": "остатъци по модули 13 и 17",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Докажете, че съществуват осем последователни положителни цели числа, нито едно от които не може да се запише във вида |7x² + 9xy − 5y²|, където x и y са цели числа.",
+      "answer": "12, 13, …, 19.",
+      "solution": "Решение: Означаваме f(x, y) = 7x² + 9xy − 5y². Понеже f(0, 0) = 0, f(0, 1) = 5, f(1, 0) = 7, f(1, 1) = 11 и f(0, 2) = 20, първата възможна редица от осем положителни цели числа е 12, 13, …, 19. Ще докажем, че никое от тези цели числа не може да се запише във вида |7x² + 9xy − 5y²|, където x и y са цели числа.\n\nНека f(x, y) = ±k, където x и y са цели числа. Достатъчно е да докажем, че f(x, y) = ±k няма решения за k ∈ {12, 13, …, 19}.\n\nДа предположим, че k е четно. Тогава x и y също са четни. Ако x = 2x₁ и y = 2y₁, получаваме равенството 4f(x₁, y₁) = ±k, от което следва, че k се дели на 4. Следователно k ≠ 14 и k ≠ 18. Нека k = 16 и разгледаме уравнението 4f(x₁, y₁) = ±16, което е еквивалентно на f(x₁, y₁) = ±4. Както по-горе заключаваме, че x₁ и y₁ са четни и нека x₁ = 2x₂ и y₁ = 2y₂. Следователно f(x, y) = ±1. По аналогия, ако k = 12, получаваме уравнението f(x, y) = ±3.\n\nУмножаваме уравнението f(x, y) = ±k по 28 и го записваме във вида\n\n(14x + 9y)² − 221y² = ±28k.\n\nПонеже 221 = 13·17, подходящо е да разгледаме модули 13 и 17.\n\nОзначаваме t = 14x + 9y и разглеждаме всички възможности за k, т.е. k ∈ {1, 3, 13, 15, 17, 19}.\n\n1) Ако k = 13, то t² ≡ ±28·13 (mod 17) и следователно t² ≡ ±7 (mod 17). Като повдигнем това сравнение на осма степен, получаваме \\(t^{16}\\) ≡ (±7)⁸ ≡ −1 (mod 17), което противоречи на теоремата на Ферма. Следователно k ≠ 13.\n\n2) Ако k = 15, то t² ≡ ±28·15 ≡ ∓5 (mod 17). Повдигането на осма степен дава \\(t^{16}\\) ≡ (∓5)⁸ ≡ −1 (mod 17), противоречие.\n\nСлучаите k = 17, 19, 1, 3 се разглеждат аналогично.",
+      "images": []
+    },
+    {
+      "id": "PMS-2001-MAIN-10-01",
+      "title": "Съвпадащи по-големи корени",
+      "topic": "сравнение на корени с параметри",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека a и b са положителни числа, такива че и двете уравнения (a + b − x)² = a − b и (ab + 1 − x)² = ab − 1 имат по два различни реални корена. Докажете, че ако двата по-големи корена са равни, то двата по-малки корена също са равни.",
+      "answer": "Двата по-малки корена също са равни.",
+      "solution": "Решение: Нека a и b удовлетворяват условието на задачата. Двете уравнения имат по два различни корена тогава и само тогава, когато a > b и ab > 1. Понеже a > 0, следва, че a² > ab > 1, т.е. a > 1. Следователно a > b > 1/a и a > 1. От условието на задачата следва, че \\(a+b+\\sqrt {a-b}=ab+1+\\sqrt {ab-1}\\), т.е. \\(\\sqrt {a-b}=(a-1)(b-1)+\\sqrt {ab-1}\\).\n\nАко a > b ≥ 1, то \\(\\sqrt {a-b}\\ge \\sqrt {ab-1}\\iff (a+1)(b-1)\\le 0\\iff b\\le 1\\). Следователно b = 1. Обратно, ако 1/a < b ≤ 1, то \\(\\sqrt {a-b}\\le \\sqrt {ab-1}\\iff (a+1)(b-1)\\ge 0\\iff b\\ge 1\\), т.е. b = 1.\n\nТака двата по-големи корена са равни тогава и само тогава, когато b = 1 и a > 1. В този случай двата по-малки корена също са равни.",
+      "images": []
+    },
+    {
+      "id": "PMS-2001-MAIN-10-02",
+      "title": "Равни отсечки през точка от страна на триъгълник",
+      "topic": "ъглополовящи и теореми на Чева и Менелай",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека A₁ и B₁ са точки съответно върху страните BC и AC на △ABC, D = AA₁ ∩ BB₁ и E = A₁B₁ ∩ CD. Докажете, че ако ∠A₁EC = 90° и точките A, B, A₁, E лежат на една окръжност, то AA₁ = BA₁.",
+      "answer": "AA₁ = BA₁.",
+      "solution": "Решение: Нека F = AE ∩ BC. Ще докажем, че EA₁ е ъглополовящата на ∠BEF, което решава задачата. Наистина, тогава имаме ∠BAA₁ = ∠BEA₁ = ∠FEA₁ = ∠ABA₁, т.е. AA₁ = BA₁.\n\nКато използваме теоремите на Чева и Менелай за △AA₁C, получаваме\n\n\\(\\frac{AD}{A_1D}\\cdot \\frac{A_1F}{CF}\\cdot \\frac{CB_1}{AB_1}=1\\), \\(\\frac{AD}{A_1D}\\cdot \\frac{A_1B}{CB}\\cdot \\frac{CB_1}{AB_1}=1\\) и следователно\n\n(1) \\(\\frac{A_1F}{A_1B}=\\frac{CF}{CB}\\).\n\nНека B′ е точка върху лъча A₁B→, такава че ∠B′EA₁ = ∠A₁EF. Тогава EA₁ е ъглополовящата на ∠B′EF и понеже ∠A₁EC = 90°, следва, че EC е външната ъглополовяща на същия ъгъл. Следователно \\(\\frac{A_1F}{A_1B'}=\\frac{CF}{CB'}\\) и от (1) следва, че \\(\\frac{A_1B}{CB}=\\frac{A_1B'}{CB'}\\), т.е. B = B′, с което доказателството завършва.",
+      "images": []
+    },
+    {
+      "id": "PMS-2001-MAIN-10-03",
+      "title": "Дроб с кубове и неотрицателна цяла стойност",
+      "topic": "дискриминанта и точни квадрати",
+      "type": "algebra",
+      "problemTypes": [
+        "E5",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Намерете всички положителни цели числа x и y, за които \\(\\frac{x^3+y^3-x^2y^2}{(x+y)^2}\\) е неотрицателно цяло число.",
+      "answer": "x = y = 2.",
+      "solution": "Решение: Нека x и y са положителни цели числа, такива че\n\n\\(z=\\frac{x^3+y^3-x^2y^2}{(x+y)^2}\\)\n\nе неотрицателно цяло число. Заместваме a = x + y и b = xy и записваме израза във вида b² + 3ab − a²(a − z) = 0. Дискриминантата на това квадратно уравнение a²(4a + 9 − 4z) е точен квадрат, следователно (4a + 9 − 4z) = (2t + 1)². Така a = t² + t + z − 2 и от уравнението за b получаваме b = a(t − 1).\n\nПонеже t ≥ 2, имаме (x − y)² = a² − 4a(t − 1) < (a − 2(t − 1))². От друга страна a ≥ t² и следователно a² − 4a(t − 1) ≥ (a − 2(t − 1) − 2)². Понеже a² − 4a(t − 1) ≠ (a − 2(t − 1) − 1)² (двете числа са с различна четност), следва, че (x − y)² = a² − 4a(t − 1) = (a − 2(t − 1) − 2)².\n\nТака a = t², т.е. t + z = 2 и следователно t = 2, z = 0, откъдето a = b = 4. Следователно x = y = 2 и това са единствените положителни цели числа, удовлетворяващи условието на задачата.",
+      "images": []
+    },
+    {
+      "id": "PMS-2001-MAIN-10-04",
+      "title": "Логаритми на сбор и разлика на синус и косинус",
+      "topic": "тригонометрично уравнение и допустими стойности",
+      "type": "algebra",
+      "problemTypes": [
+        "E4",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Решете уравнението: \\(3^{\\log_3(\\cos x+\\sin x)+\\frac12}-2^{\\log_2(\\cos x-\\sin x)}=\\sqrt 2\\).",
+      "answer": "x = 15° ± k360°.",
+      "solution": "Решение: Да отбележим, че допустими са тези стойности на x, за които cos x + sin x > 0, cos x − sin x > 0. След прости пресмятания уравнението придобива вида\n\n(√3 − 1) cos x + (√3 + 1) sin x = √2.\n\nТова уравнение е еквивалентно на\n\n\\(\\frac{\\sqrt 6-\\sqrt 2}4\\cos x+\\frac{\\sqrt 6+\\sqrt 2}4\\sin x=\\frac12\\).\n\nПонеже \\(\\cos 15^\\circ =\\frac{\\sqrt 6+\\sqrt 2}4\\) и \\(\\sin 15^\\circ =\\frac{\\sqrt 6-\\sqrt 2}4\\), имаме\n\nsin(x + 15°) = 1/2.\n\nОт корените на последното уравнение само x = 15° ± k360° са допустими. Следователно корените са x = 15° ± k360°.",
+      "images": []
+    },
+    {
+      "id": "PMS-2001-MAIN-10-05",
+      "title": "Три прави през вътрешни точки на ъглите",
+      "topic": "теорема на Чева и вписани ъгли",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Даден е триъгълник ABC. Нека M е такава вътрешна точка на ∠BAC, че ∠MAB = ∠MCA и ∠MAC = ∠MBA. Аналогично нека N е такава вътрешна точка на ∠ABC, че ∠NBA = ∠NCB и ∠NBC = ∠NAB, а P е такава вътрешна точка на ∠ACB, че ∠PCA = ∠PBC и ∠PCB = ∠PAC. Докажете, че правите AM, BN и CP се пресичат в точка от описаната около △MNP окръжност.",
+      "answer": "AM, BN и CP се пресичат в точка от описаната около △MNP окръжност.",
+      "solution": "Решение: Да предположим, че ∠C < 90°. Случаят ∠C > 90° се разглежда аналогично. Означаваме пресечната точка на правата CP и отсечката AB с C₁. Понеже PC₁ е ъглополовящата на ∠APB (∠APC₁ = ∠BPC₁ = γ = ∠ACB), получаваме \\(\\frac{AC_1}{BC_1}=\\frac{AP}{BP}\\). Триъгълниците APC и BPC са подобни, откъдето \\(\\frac{AP}{CP}=\\frac{AC}{BC}\\) и \\(\\frac{BP}{CP}=\\frac{BC}{AC}\\Rightarrow \\frac{AP}{BP}=\\frac{AC^2}{BC^2}=\\frac{b^2}{a^2}\\).\n\nПо аналогия, ако A₁ и B₁ са пресечните точки на AM и BN съответно с BC и AC, то \\(\\frac{BA_1}{A_1C}=\\frac{c^2}{b^2}\\) и \\(\\frac{CB_1}{B_1A}=\\frac{a^2}{c^2}\\).\n\nТака \\(\\frac{AC_1\\cdot BA_1\\cdot CA_1}{C_1B\\cdot A_1C\\cdot B_1A}=1\\), т.е. съгласно теоремата на Чева правите AM, BN и CP се пресичат в една точка. Означаваме тази точка с K. Понеже ∠APB = ∠AOB = 2γ, където O е центърът на описаната около △ABC окръжност, получаваме, че A, P, O и B лежат на една окръжност и PC₁ пресича дъгата \\(\\widehat{AB}\\) в средата ѝ C₁. Следователно OC₂ е диаметър на тази окръжност и ∠OPC₂ = ∠OPC = 90°. Сега лесно следва, че M, N и P лежат на окръжност с диаметър OK.",
+      "images": []
+    },
+    {
+      "id": "PMS-2001-MAIN-10-06",
+      "title": "Думи без шест забранени поддуми",
+      "topic": "крайни множества от думи и повторение",
+      "type": "counting",
+      "problemTypes": [
+        "D3",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Разгледайте множество P от шест четирибуквени думи над азбука от две букви a и b. Означете с \\(Q_P\\) множеството от всички думи над същата азбука, които не съдържат като поддуми думите от P. Докажете, че:\nа) ако \\(Q_P\\) е крайно, то не съдържа думи с дължина ≥ 11;\nб) съществува множество P, такова че \\(Q_P\\) е крайно и съдържа дума с дължина 10.",
+      "answer": "а) Няма думи с дължина ≥ 11. б) P = {0000, 1000, 1001, 1010, 1101, 1111}, 0001011100 ∈ \\(Q_P\\).",
+      "solution": "Решение: а) Да предположим, че \\(Q_P\\) съдържа дума с дължина 11. Ще покажем, че \\(Q_P\\) съдържа думи с произволна дължина. Нека ω е дума с дължина 11. Има 9 поддуми на ω с дължина 3. Понеже има 8 различни думи с дължина 3, следва, че съществува дума α, която се среща два пъти като поддума на ω. Нека α = α₁α₂α₃, където \\(\\alpha _i\\in \\{a,b\\}\\).\n\nРазглеждаме поддумата на ω, получена след второто появяване на α, т.е. разглеждаме думата\n\n…α₁α₂α₃γ₁…α₁α₂α₃\n\nЗаписваме γ₁ след α₃. Очевидно новата дума не съдържа поддуми от P.\n\n…α₂α₃γ₁γ₂…α₂α₃γ₁\n\nПо аналогия записваме γ₂ и т.н. Така намираме думи с произволна дължина без поддуми от P. Това противоречие показва, че в \\(Q_P\\) няма думи с дължина ≥ 11.\n\nб) Директна проверка показва, че множеството\n\nP = {0000, 1000, 1001, 1010, 1101, 1111,}\n\nе такова, че \\(Q_P\\) е крайно и 0001011100 ∈ \\(Q_P\\).",
+      "images": []
+    },
+    {
+      "id": "PMS-2001-MAIN-11-01",
+      "title": "Две единствени числа между нула и едно",
+      "type": "algebra",
+      "topic": "Две единствени числа между нула и едно",
+      "problemTypes": [
+        "E4",
+        "E3",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Докажете, че съществуват единствени числа α и β, такива че cos α = α², β tg β = 1 и 0 < α < β < 1.",
+      "answer": "Съществуват единствени α и β, като 0 < α < β < 1.",
+      "solution": "Решение. Функцията f(x) = cos x − x² е непрекъсната в интервала (0; 1), f(0) = 1 > 0 и f(1) = cos 1 − 1 < 0. Следователно съществува α такова, че cos α = α². В интервала (0; 1) функцията cos x е намаляваща, докато функцията x² е растяща. Следователно съществува единствено α ∈ (0; 1) такова, че cos α = α².\n\nСега ще покажем, че в интервала [0; 1] съществува единствено β такова, че g(β) = 0, където g(x) = x tg x − 1. Функцията g(x) е растяща, защото x tg x е растяща като произведение на две растящи функции. Освен това tg(π/4) = π/4 − 1 < 0, g(1) = tg 1 − 1 = tg 1 − tg(π/4) > 0 и оттук следва единствеността на β. Тъй като sin x < x за положително x, следва, че g(α) = α tg α − 1 = (sin α)/α − 1 < 0. Освен това g(x) е растяща в интервала [0; 1] и следователно α < β.",
+      "images": []
+    },
+    {
+      "id": "PMS-2001-MAIN-11-02",
+      "title": "Два центъра на описани окръжности и права през C",
+      "type": "geometry",
+      "topic": "Два центъра на описани окръжности и права през C",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека AA₁ и BB₁ са височините на тъпоъгълен неравнобедрен △ABC, а O и O₁ са центровете на описаните окръжности съответно на △ABC и △A₁B₁C. Права през C пресича отсечките AB и A₁B₁ съответно в точките D и D₁, а E е точка на правата OO₁ такава, че ∠ECD = 90°. Докажете, че EO₁/EO = CD₁/CD.",
+      "answer": "EO₁/EO = CD₁/CD.",
+      "solution": "Решение. Нека F и F₁ са петите на перпендикулярите от O и O₁ към CD. Тъй като CO₁ ⊥ AB, имаме\n\n(1) \\(\\frac{EO_1}{EO}=\\frac{CF_1}{CF}=\\frac{CO_1\\cos\\angle O_1CF_1}{CO\\cos\\angle OCF}=\\frac{CO_1\\sin\\angle BDC}{CO\\sin(\\angle DCB+\\angle BAC)}\\).\n\nОт друга страна, синусовата теорема за △A₁B₁C, △ABC, △A₁D₁C и △BDC дава\n\n(2) \\(CO_1=\\frac{A_1C}{2\\sin\\angle A_1B_1C}=\\frac{A_1C}{2\\sin\\angle ABC}\\)\n\n(3) \\(CO=\\frac{BC}{2\\sin\\angle BAC}\\)\n\n(4) \\(CD_1=CA_1\\frac{\\sin\\angle B_1A_1C}{\\sin(\\angle B_1A_1C+\\angle D_1CA_1)}=\\frac{CA_1\\sin\\angle BAC}{\\sin(\\angle BAC+\\angle DCB)}\\)\n\n(5) \\(CD=\\frac{BC\\sin\\angle ABC}{\\sin\\angle BDC}\\).\n\nСега от (1), (2), (3), (4) и (5) следва, че\n\n\\(\\frac{EO_1}{EO}=\\frac{A_1C}{BC}\\frac{\\sin\\angle BAC\\sin\\angle BDC}{\\sin\\angle ABC\\sin(\\angle BAC+\\angle DCB)}=\\frac{CD_1}{CD}\\),\n\nкоето завършва доказателството.",
+      "images": []
+    },
+    {
+      "id": "PMS-2001-MAIN-11-03",
+      "title": "Преки автобусни линии между 2001 града",
+      "type": "logic",
+      "topic": "Преки автобусни линии между 2001 града",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "В една страна има 2001 града, всеки от които е свързан с поне 1600 града с пряка автобусна линия. Намерете най-голямото n, за което съществуват n града, всеки два от които са свързани с пряка автобусна линия.",
+      "answer": "n = 5.",
+      "solution": "Решение. Нека S₁ и S₁ са два града, свързани с пряка автобусна линия. Ако k е броят на градовете, свързани с автобусна линия и със S₁, и със S₂, то (1599 − k) + (1599 − k) + k ≤ 1999, откъдето k ≥ 1198. Следователно съществува град S₃, свързан и със S₁, и със S₂. Нека сега k е броят на градовете, свързани и с трите града S₁, S₂ и S₃. Следователно (1197 − k) + (1598 − k) + k ≤ 1998, откъдето k ≥ 797. Следователно съществува град S₄, свързан и с трите града S₁, S₂ и S₃. По аналогия нека k е броят на градовете, свързани и с четирите града S₁, S₂, S₃ и S₄. Имаме (796 − k) + (1597 − k) + k ≤ 1997, откъдето k ≥ 396. Следователно съществува S₅, свързан и с четирите града S₁, S₂, S₃ и S₄. За числото n от условието на задачата получаваме n ≥ 5.\n\nЩе покажем, че n = 5. За целта номерираме градовете със S₁, S₂, …, \\(S_{2001}\\) и свързваме \\(S_k\\) и \\(S_m\\) с пряка линия за всички k и m, за които k ≢ m (mod 5). Понеже [2001/5] = 400, всеки град е свързан с 1600 или 1601 други града, т.е. условието на задачата е изпълнено.\n\nЗа произволни 6 града номерата на поне два от тях са равни по модул 5 и следователно тези два града не са свързани помежду си. Следователно n < 6 и така n = 5.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "PMS-2001-MAIN-8-01",
+      "paperId": "PMS-2001-MAIN-8",
+      "position": "8.1",
+      "number": "8.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9392293dce5f9fb2edcb4f065f51a802a72a52aeb4ba9c23ce8f881596ac5e42"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7df3d46cf0c054fc8b65f58cabf3f84083af7f6e18b8c187d4adbb286620ea8c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2001-MAIN-8-02",
+      "paperId": "PMS-2001-MAIN-8",
+      "position": "8.2",
+      "number": "8.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9392293dce5f9fb2edcb4f065f51a802a72a52aeb4ba9c23ce8f881596ac5e42"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-8-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7df3d46cf0c054fc8b65f58cabf3f84083af7f6e18b8c187d4adbb286620ea8c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2001-MAIN-8-03",
+      "paperId": "PMS-2001-MAIN-8",
+      "position": "8.3",
+      "number": "8.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9392293dce5f9fb2edcb4f065f51a802a72a52aeb4ba9c23ce8f881596ac5e42"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-8-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7df3d46cf0c054fc8b65f58cabf3f84083af7f6e18b8c187d4adbb286620ea8c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2001-MAIN-9-01",
+      "paperId": "PMS-2001-MAIN-9",
+      "position": "9.1",
+      "number": "9.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d56f3f46cb4e65204cdf28a3168859bda3adce0e0f8baeedf3eaad53d980e168"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d5291d47789e56cff8d84b0991c9d08cdd11f75a6dee61a9cba56674f69339e8"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2001-MAIN-9-02",
+      "paperId": "PMS-2001-MAIN-9",
+      "position": "9.2",
+      "number": "9.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d56f3f46cb4e65204cdf28a3168859bda3adce0e0f8baeedf3eaad53d980e168"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d5291d47789e56cff8d84b0991c9d08cdd11f75a6dee61a9cba56674f69339e8"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2001-MAIN-9-03",
+      "paperId": "PMS-2001-MAIN-9",
+      "position": "9.3",
+      "number": "9.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d56f3f46cb4e65204cdf28a3168859bda3adce0e0f8baeedf3eaad53d980e168"
+        },
+        {
+          "label": "Решения, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-9-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d5291d47789e56cff8d84b0991c9d08cdd11f75a6dee61a9cba56674f69339e8"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2001-MAIN-10-01",
+      "paperId": "PMS-2001-MAIN-10",
+      "position": "10a.1",
+      "number": "10a.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring mathematics tournament · Казанлък · копие от „Заная“ · Вариант a",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9d1f191ea60f6a6025d449a45e23a8bf1fea82adc070f8ca9d8bd424af10ebc4"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "281ffef9faa8759e511c564cf3b11adc8d03775ebb84b43d7e6b028b5b1dc604"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2001-MAIN-10-02",
+      "paperId": "PMS-2001-MAIN-10",
+      "position": "10a.2",
+      "number": "10a.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring mathematics tournament · Казанлък · копие от „Заная“ · Вариант a",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9d1f191ea60f6a6025d449a45e23a8bf1fea82adc070f8ca9d8bd424af10ebc4"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "281ffef9faa8759e511c564cf3b11adc8d03775ebb84b43d7e6b028b5b1dc604"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2001-MAIN-10-03",
+      "paperId": "PMS-2001-MAIN-10",
+      "position": "10a.3",
+      "number": "10a.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring mathematics tournament · Казанлък · копие от „Заная“ · Вариант a",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9d1f191ea60f6a6025d449a45e23a8bf1fea82adc070f8ca9d8bd424af10ebc4"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "281ffef9faa8759e511c564cf3b11adc8d03775ebb84b43d7e6b028b5b1dc604"
+        },
+        {
+          "label": "Решения, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-10-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "281ffef9faa8759e511c564cf3b11adc8d03775ebb84b43d7e6b028b5b1dc604"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2001-MAIN-10-04",
+      "paperId": "PMS-2001-MAIN-10",
+      "position": "10b.1",
+      "number": "10b.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring mathematics tournament · Казанлък · копие от „Заная“ · Вариант b",
+      "citations": [
+        {
+          "label": "Условия, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-10-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9d1f191ea60f6a6025d449a45e23a8bf1fea82adc070f8ca9d8bd424af10ebc4"
+        },
+        {
+          "label": "Решения, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-10-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "281ffef9faa8759e511c564cf3b11adc8d03775ebb84b43d7e6b028b5b1dc604"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2001-MAIN-10-05",
+      "paperId": "PMS-2001-MAIN-10",
+      "position": "10b.2",
+      "number": "10b.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring mathematics tournament · Казанлък · копие от „Заная“ · Вариант b",
+      "citations": [
+        {
+          "label": "Условия, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-10-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9d1f191ea60f6a6025d449a45e23a8bf1fea82adc070f8ca9d8bd424af10ebc4"
+        },
+        {
+          "label": "Решения, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-10-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "281ffef9faa8759e511c564cf3b11adc8d03775ebb84b43d7e6b028b5b1dc604"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2001-MAIN-10-06",
+      "paperId": "PMS-2001-MAIN-10",
+      "position": "10b.3",
+      "number": "10b.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring mathematics tournament · Казанлък · копие от „Заная“ · Вариант b",
+      "citations": [
+        {
+          "label": "Условия, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-10-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9d1f191ea60f6a6025d449a45e23a8bf1fea82adc070f8ca9d8bd424af10ebc4"
+        },
+        {
+          "label": "Решения, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-10-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "281ffef9faa8759e511c564cf3b11adc8d03775ebb84b43d7e6b028b5b1dc604"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2001-MAIN-11-01",
+      "paperId": "PMS-2001-MAIN-11",
+      "position": "11.1",
+      "number": "11.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e82971f51b1a2866ec14ceb203a3aae0c2417a9de6f9e6e4229b5485c7e73c86"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "748b4981b37095c84dfbdb96de69a09a8dc319604e01bcc3e90b7222eeba70ec"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2001-MAIN-11-02",
+      "paperId": "PMS-2001-MAIN-11",
+      "position": "11.2",
+      "number": "11.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e82971f51b1a2866ec14ceb203a3aae0c2417a9de6f9e6e4229b5485c7e73c86"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "748b4981b37095c84dfbdb96de69a09a8dc319604e01bcc3e90b7222eeba70ec"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "748b4981b37095c84dfbdb96de69a09a8dc319604e01bcc3e90b7222eeba70ec"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2001-MAIN-11-03",
+      "paperId": "PMS-2001-MAIN-11",
+      "position": "11.3",
+      "number": "11.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e82971f51b1a2866ec14ceb203a3aae0c2417a9de6f9e6e4229b5485c7e73c86"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2001-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "748b4981b37095c84dfbdb96de69a09a8dc319604e01bcc3e90b7222eeba70ec"
+        }
+      ]
+    }
+  ]
+}

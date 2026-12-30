@@ -1,0 +1,238 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "paper.schema.json",
+  "title": "Bulgarian Mathematical Archive • Paper",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "competitionId": {
+      "type": "string",
+      "pattern": "^[A-Z]+$"
+    },
+    "papers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/$defs/paperId"
+          },
+          "year": {
+            "type": "integer",
+            "minimum": 1000,
+            "maximum": 9999
+          },
+          "roundCode": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "collectionIds": {
+            "$ref": "common.schema.json#/$defs/collectionIds"
+          },
+          "positions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "position": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "status": {
+                  "enum": [
+                    "published",
+                    "duplicate",
+                    "missing-paper",
+                    "ambiguous",
+                    "missing-date",
+                    "excluded",
+                    "missing-key"
+                  ]
+                },
+                "problemId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "question": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "key": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "next": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "checkedUrls": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^https?://"
+                  }
+                },
+                "missingEvidence": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                }
+              },
+              "required": [
+                "position",
+                "status"
+              ],
+              "additionalProperties": false,
+              "if": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "published",
+                      "duplicate"
+                    ]
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "problemId"
+                ]
+              },
+              "else": {
+                "required": [
+                  "reason"
+                ],
+                "not": {
+                  "required": [
+                    "problemId"
+                  ]
+                }
+              }
+            }
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "period": {
+            "$ref": "common.schema.json#/$defs/period"
+          },
+          "dateLabel": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "key": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "documentIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "urls": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^https?://"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "round": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "edition": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "variant": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "credit": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "authors": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "year",
+          "roundCode",
+          "collectionIds",
+          "positions"
+        ],
+        "additionalProperties": false,
+        "not": {
+          "required": [
+            "date",
+            "period"
+          ]
+        }
+      }
+    },
+    "$schema": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    }
+  },
+  "required": [
+    "version",
+    "competitionId",
+    "papers"
+  ],
+  "additionalProperties": false
+}

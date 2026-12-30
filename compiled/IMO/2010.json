@@ -1,0 +1,1022 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 2010,
+  "problems": [
+    {
+      "id": "IMO-2010-FINAL-01",
+      "title": "Цели части във функционално уравнение",
+      "topic": "Цели части във функционално уравнение",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "B5"
+      ],
+      "statement": "7 точки. Да се намерят всички функции \\(f:\\mathbb R\\to \\mathbb R\\) такива, че \\(f([x]y)=f(x)[f(y)]\\) за произволни x, y \\(\\in \\mathbb R\\). ([z] е най-голямото цяло число, ненадминаващо z.)",
+      "answer": "Константите 0 и \\(1\\le C<2\\).",
+      "solution": "За \\(x=0\\) е \\(f(0)=f(0)[f(y)]\\). Ако \\(f(0)\\ne 0\\), то \\([f(y)]=1\\), а при \\(y=0\\) получаваме \\(f(x)=f(0)\\). Ако \\(f(0)=0\\) и за някое \\(0<t<1\\) имаме \\(f(t)\\ne 0\\), при \\(x=t\\) следва \\([f(y)]=0\\) за всяко \\(y\\), а при \\(x=1\\) и \\(f(y)=0\\), противоречие. Значи \\(f\\) е нула върху \\([0,1)\\). Всяко реално число е \\(Nt\\) за цяло \\(N\\) и \\(t\\) в този интервал, значи \\(f(Nt)=f(N)[f(t)]=0\\). Всички посочени константи работят.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2010-FINAL-02",
+      "title": "Права през средата на IF",
+      "topic": "Права през средата на IF",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Нека I е центърът на вписаната окръжност в △ABC, а Γ е неговата описана окръжност. Правата AI пресича Γ в точка D. Точка E от дъгата \\(\\widehat{BDC}\\) и точка F от страната BC са такива, че ∠BAF = ∠CAE < \\(\\frac12\\angle BAC\\). Нека G е средата на отсечката IF. Да се докаже, че правите DG и EI се пресичат върху Γ.",
+      "answer": "\\(DG\\) минава през другата пресечна точка \\(X\\) на \\(EI\\) с Γ.",
+      "solution": "Нека \\(L=AI\\cap BC\\), \\(T=DX\\cap AF\\), \\(G'=DX\\cap IF\\) и \\(K\\) е втората пресечна точка на \\(AF\\) с Γ. От равните дъги \\(BK,CE\\) е \\(KE\\parallel BC\\). Понеже \\(\\angle IAT=\\angle DAK=\\angle EAD=\\angle IXT\\), точките \\(I,A,X,T\\) са на окръжност. Така \\(\\angle ITA=\\angle IXA=\\angle EXA=\\angle EKA\\) и \\(IT\\parallel BC\\).\n\nТогава \\(TF/AT=IL/AI=CL/AC\\), последното по ъглополовящата \\(CI\\) в \\(ACL\\). От \\(\\angle DCL=\\angle DAB=\\angle CAD\\) следва \\(DCL\\sim DAC\\), т.е. \\(CL/AC=DC/AD=ID/AD\\), понеже средата на дъгата \\(BC\\) е равноотдалечена от \\(B,C,I\\). Менелай за \\(AIF\\) и \\(DX\\) дава \\((G'F/IG')(TF/AT)(AD/ID)=1\\), следователно \\(G'=G\\).",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2010-FINAL-02-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2010-FINAL-02-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2010-FINAL-02-solution1.png",
+          "role": "solution",
+          "alt": "Точките X, T и G′ на DX.",
+          "width": 624,
+          "height": 660
+        },
+        {
+          "assetId": "IMO-2010-FINAL-02-solution2.png",
+          "role": "solution",
+          "alt": "Ъглополовящата и равните отсечки DI и DC.",
+          "width": 468,
+          "height": 660
+        }
+      ]
+    },
+    {
+      "id": "IMO-2010-FINAL-03",
+      "title": "Функция с произведение точен квадрат",
+      "topic": "Функция с произведение точен квадрат",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E3",
+        "B5"
+      ],
+      "statement": "7 точки. Да се намерят всички функции \\(g:\\mathbb N\\to \\mathbb N\\) такива, че \\((g(m)+n)(m+g(n))\\) е точен квадрат за произволни m, n ∈N. (N е множеството на естествените числа.)",
+      "answer": "\\(g(n)=n+c\\) за цяло \\(c\\ge 0\\).",
+      "solution": "Ако просто \\(p\\) дели \\(g(k)-g(l)\\), то дели и \\(k-l\\). Наистина избираме голямо \\(D\\), неделимо на \\(p\\), и \\(n=p^eD-g(k)\\), където \\(e=1\\) при \\(p^2\\mid g(k)-g(l)\\), иначе \\(e=3\\). В \\(n+g(k)\\) и \\(n+g(l)\\) степените на \\(p\\) са нечетни. Значи и \\(g(n)+k,g(n)+l\\) се делят на \\(p\\), което доказва твърдението.\n\nРавни стойности налагат \\(k=l\\), защото тогава разликата се дели на всички прости. Разликата на съседни стойности няма прости делители, т.е. е \\(\\pm1\\). Знакът не се сменя поради инективността, а отрицателен е невъзможен поради положителността. Остават посочените функции с произведение \\((m+n+c)^2\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2010-FINAL-04",
+      "title": "Равни хорди и допирателна от S",
+      "topic": "Равни хорди и допирателна от S",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Нека P е точка от вътрешността на △ABC. Правите AP, BP и CP пресичат описаната около △ABC окръжност Γ съответно в точки K, L и M. Допирателната към Γ в точката C пресича правата AB в точка S. Да се докаже, че ако SC = SP, то MK = ML.",
+      "answer": "\\(MK=ML\\).",
+      "solution": "Нека \\(CA>CB\\), иначе разменяме \\(A,B\\). От \\(PKM\\sim PCA\\) и \\(PLM\\sim PCB\\) получаваме \\(LM/KM=(CB/CA)(PA/PB)\\). Нека \\(E\\) е петата на ъглополовящата от \\(C\\). Окръжността на Аполоний \\(XA/XB=CA/CB\\) минава през \\(C,E\\) и има център върху \\(AB\\).\n\nНо \\(\\angle CES=\\angle CAE+\\angle ACE=\\angle BCS+\\angle ECB=\\angle ECS\\), значи \\(SC=SE\\) и центърът е \\(S\\). От \\(SP=SC\\) следва \\(PA/PB=CA/CB\\) и търсеното равенство.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2010-FINAL-04-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2010-FINAL-04-solution1.png",
+          "role": "solution",
+          "alt": "Окръжността на Аполоний през C, E и P с център S.",
+          "width": 975,
+          "height": 612
+        }
+      ]
+    },
+    {
+      "id": "IMO-2010-FINAL-05",
+      "title": "Шест кутии и степенна кула от монети",
+      "topic": "Шест кутии и степенна кула от монети",
+      "isWordProblem": true,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "E5",
+        "B5"
+      ],
+      "statement": "7 точки. В шест кутии \\(B_1\\), \\(B_2\\), \\(B_3\\), \\(B_4\\), \\(B_5\\), \\(B_6\\) първоначално има по една монета. Разрешени са следните две операции: Операция 1: Избираме непразна кутия \\(B_j\\), 1 ≤j ≤5, премахваме една монета от \\(B_j\\) и добавяме две монети в \\(B_{j+1}\\). Операция 2: Избираме непразна кутия \\(B_k\\), 1 ≤k ≤4, премахваме една монета от \\(B_k\\) и разменяме съдържанието (възможно празно) на кутията \\(B_{k+1}\\) и съдържанието (възможно празно) на кутията \\(B_{k+2}\\). Съществува ли крайна последователност от операции, след които кутиите \\(B_1\\), \\(B_2\\), \\(B_3\\), \\(B_4\\), \\(B_5\\) са празни, а кутията \\(B_6\\) съдържа точно \\(2010^{2010^{2010}}\\) монети? (\\(a^{b^c}=a^{(b^c)}\\).)",
+      "answer": "Да.",
+      "solution": "В три съседни кутии \\((a,0,0)\\to (0,2^a,0)\\). Започваме с операция 1 от първата. После прехвърляме цялата втора в третата с удвояване и чрез операция 2 от първата я връщаме във втората, докато първата се изпразни.\n\nНека \\(P_1=2\\), \\(P_{k+1}=2^{P_k}\\). В четири кутии получаваме \\((a,0,0,0)\\to (0,P_a,0,0)\\) по същия начин, като удвояването от втората към третата заменим с предходната конструкция.\n\nПравим операция 1 от петата, после операция 2 от четвъртата, третата, втората и първата. Всички 3 монети са във втората. Чрез конструкцията получаваме \\(P_3=16\\) в третата, после \\(P_{16}\\) в четвъртата. Целта \\(A=2010^{2010^{2010}}<2^{2^{2^{15}}}<P_{16}\\), защото \\(2010<2^{11}\\) и \\(11\\cdot 2011<2^{15}\\). С операция 2 намаляваме четвъртата до \\(A/4\\), разменяйки празни кутии. С операция 1 удвояваме два пъти до шестата.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2010-FINAL-06",
+      "title": "Устойчива стъпка в рекурентен максимум",
+      "topic": "Устойчива стъпка в рекурентен максимум",
+      "isWordProblem": false,
+      "type": "patterns",
+      "problemTypes": [
+        "B1",
+        "E2",
+        "B5"
+      ],
+      "statement": "7 точки. Нека \\(a_1,a_2,a_3\\), … е редица от положителни реални числа. Известно е, че съществува естествено число s такова, че \\(a_n=\\max\\{a_k+a_{n-k}:1\\le k\\le n-1\\}\\) за всяко n > s. Да се докаже, че съществуват естествени числа ℓ и N, за които ℓ≤s и \\(a_n=a_{l}+a_{n-l}\\) за произволно n ≥N.",
+      "answer": "Избираме ℓ с максимално \\(a_i/i\\) за \\(i\\le s\\) и \\(N=s^2l+2s\\).",
+      "solution": "Разгъваме рекурсията за \\(n>s\\). Получаваме \\(a_n\\) като максимум на суми от \\(a_{i_j}\\) с индекси до \\(s\\) и сбор на индексите \\(n\\), първите два със сбор над \\(s\\). Наистина последното разгъване дава такава двойка, а обратно всяка такава сума е най-много \\(a_n\\) чрез последователно обединяване.\n\nПри \\(n\\ge N\\) в максимална сума има поне \\(sl+2\\) члена. След първите два някой индекс \\(j\\) се среща поне ℓ пъти. Заменяме ℓ негови копия с \\(j\\) копия на ℓ. Сборът на индексите не се мени, стойността не намалява по избора на ℓ и следователно остава максимална. Изваждаме един такъв член и получаваме \\(a_n\\le a_{n-l}+a_{l}\\). Обратното следва от рекурсията.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2010-SELECTION-01",
+      "title": "Сбор от цели части",
+      "topic": "Сбор от цели части",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E2",
+        "B5"
+      ],
+      "statement": "Да се намерят всички естествени числа n, за които съществува реално число x, такова, че [x] + [2x] + · · · + [nx] = n ([x] е най-голямото цяло число, ненадминаващо x).",
+      "answer": "Всички n, за които n + 1 не се дели на 3.",
+      "solution": "Сравняваме целите части при различните възможни остатъци на n по модул 3.\n\nС. 1 · 2/5\n\nС. 1 · 3/5\n\nС. 1 · 4/5\n\nС. 1 · 5/5",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2010-SELECTION-01-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2010-SELECTION-01-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2010-SELECTION-01-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2010-SELECTION-01-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2010-SELECTION-01-solution5.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2010-SELECTION-01-solution1.png",
+          "role": "solution",
+          "alt": "Сбор от цели части · решение, с. 1, част 1 от 5.",
+          "width": 1631,
+          "height": 237
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-01-solution2.png",
+          "role": "solution",
+          "alt": "Сбор от цели части · решение, с. 1, част 2 от 5.",
+          "width": 1579,
+          "height": 188
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-01-solution3.png",
+          "role": "solution",
+          "alt": "Сбор от цели части · решение, с. 1, част 3 от 5.",
+          "width": 1631,
+          "height": 247
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-01-solution4.png",
+          "role": "solution",
+          "alt": "Сбор от цели части · решение, с. 1, част 4 от 5.",
+          "width": 1632,
+          "height": 197
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-01-solution5.png",
+          "role": "solution",
+          "alt": "Сбор от цели части · решение, с. 1, част 5 от 5.",
+          "width": 1626,
+          "height": 231
+        }
+      ]
+    },
+    {
+      "id": "IMO-2010-SELECTION-02",
+      "title": "Пети степени на четири дроби",
+      "topic": "Пети степени на четири дроби",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "A6",
+        "B5"
+      ],
+      "statement": "Нека a, b, c и d са реални положителни числа. Да се докаже неравенството \\((\\frac{a}{a+b})^5+(\\frac{b}{b+c})^5+(\\frac{c}{c+d})^5+(\\frac{d}{d+a})^5\\ge\\frac18\\).",
+      "answer": "Сборът е поне 1/8.",
+      "solution": "Означаваме лявата страна с A и въвеждаме отношенията на съседните числа.\n\nС. 1 · 2/5\n\nС. 1 · 3/5\n\nС. 2 · 4/5\n\nС. 2 · 5/5",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2010-SELECTION-02-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2010-SELECTION-02-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2010-SELECTION-02-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2010-SELECTION-02-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2010-SELECTION-02-solution5.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2010-SELECTION-02-solution1.png",
+          "role": "solution",
+          "alt": "Пети степени на четири дроби · решение, с. 1, част 1 от 5.",
+          "width": 1628,
+          "height": 162
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-02-solution2.png",
+          "role": "solution",
+          "alt": "Пети степени на четири дроби · решение, с. 1, част 2 от 5.",
+          "width": 1631,
+          "height": 184
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-02-solution3.png",
+          "role": "solution",
+          "alt": "Пети степени на четири дроби · решение, с. 1, част 3 от 5.",
+          "width": 1390,
+          "height": 203
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-02-solution4.png",
+          "role": "solution",
+          "alt": "Пети степени на четири дроби · решение, с. 2, част 4 от 5.",
+          "width": 1054,
+          "height": 180
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-02-solution5.png",
+          "role": "solution",
+          "alt": "Пети степени на четири дроби · решение, с. 2, част 5 от 5.",
+          "width": 1378,
+          "height": 198
+        }
+      ]
+    },
+    {
+      "id": "IMO-2010-SELECTION-03",
+      "title": "Проекция на допирна точка",
+      "topic": "Проекция на допирна точка",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Външновписаната окръжност към страната BC на △ABC се допира до BC, AB и AC съответно в точки D, E и F. Нека P е ортогоналната проекция на D върху EF. Да се докаже, че описаната около △ABC окръжност минава през точка P тогава и само тогава, когато минава и през средата на отсечката EF.",
+      "answer": "Двете условия са равносилни.",
+      "solution": "Първо установяваме подобието на BEP и CFP.\n\nС. 2 · 2/4\n\nС. 2 · 3/4\n\nС. 2 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2010-SELECTION-03-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2010-SELECTION-03-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2010-SELECTION-03-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2010-SELECTION-03-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2010-SELECTION-03-solution1.png",
+          "role": "solution",
+          "alt": "Проекция на допирна точка · решение, с. 2, част 1 от 4.",
+          "width": 1542,
+          "height": 492
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-03-solution2.png",
+          "role": "solution",
+          "alt": "Проекция на допирна точка · решение, с. 2, част 2 от 4.",
+          "width": 1530,
+          "height": 205
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-03-solution3.png",
+          "role": "solution",
+          "alt": "Проекция на допирна точка · решение, с. 2, част 3 от 4.",
+          "width": 1632,
+          "height": 204
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-03-solution4.png",
+          "role": "solution",
+          "alt": "Проекция на допирна точка · решение, с. 2, част 4 от 4.",
+          "width": 1631,
+          "height": 232
+        }
+      ]
+    },
+    {
+      "id": "IMO-2010-SELECTION-04",
+      "title": "Петоъгълник с четири равни ъгъла",
+      "topic": "Петоъгълник с четири равни ъгъла",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "E2",
+        "B5"
+      ],
+      "statement": "Нека ABCDE е петоъгълник, за който ∠A = ∠B = ∠C = ∠D = 120°. Да се намери минималната възможна стойност на израза \\(\\frac{AC\\cdot BD}{AE\\cdot ED}\\).",
+      "answer": "3/4, при AB = BC = CD и DE = EA = 2AB.",
+      "solution": "Изразяваме DE и EA чрез останалите страни и използваме косинусовата теорема.\n\nС. 2 · 2/2",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2010-SELECTION-04-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2010-SELECTION-04-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2010-SELECTION-04-solution1.png",
+          "role": "solution",
+          "alt": "Петоъгълник с четири равни ъгъла · решение, с. 2, част 1 от 2.",
+          "width": 1632,
+          "height": 212
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-04-solution2.png",
+          "role": "solution",
+          "alt": "Петоъгълник с четири равни ъгъла · решение, с. 2, част 2 от 2.",
+          "width": 1630,
+          "height": 176
+        }
+      ]
+    },
+    {
+      "id": "IMO-2010-SELECTION-05",
+      "title": "Разбиване на целите числа на тройки",
+      "topic": "Разбиване на целите числа на тройки",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "D2",
+        "B5"
+      ],
+      "statement": "Вярно ли е, че множеството на целите числа може да бъде разбито на наредени тройки (a, b, c), за които |a³b + b³c + c³a| е точен квадрат на естествено число?",
+      "answer": "Да.",
+      "solution": "Започваме от тройки с нулев сбор и преобразуваме цикличния израз.\n\nС. 3 · 2/2",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2010-SELECTION-05-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2010-SELECTION-05-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2010-SELECTION-05-solution1.png",
+          "role": "solution",
+          "alt": "Разбиване на целите числа на тройки · решение, с. 3, част 1 от 2.",
+          "width": 1363,
+          "height": 180
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-05-solution2.png",
+          "role": "solution",
+          "alt": "Разбиване на целите числа на тройки · решение, с. 3, част 2 от 2.",
+          "width": 1632,
+          "height": 174
+        }
+      ]
+    },
+    {
+      "id": "IMO-2010-SELECTION-06",
+      "title": "Степени на две в добра таблица",
+      "topic": "Степени на две в добра таблица",
+      "isWordProblem": false,
+      "type": "logic",
+      "problemTypes": [
+        "B2",
+        "B5",
+        "E5"
+      ],
+      "statement": "В клетките на таблица 2010 × 2010 са записани цели числа. Ход се нарича прибавянето на 1 към всички числа от даден ред или стълб. Ще казваме, че една таблица е добра, ако от нея след краен брой ходове можем да получим таблица от равни числа. a) Да се намери най-голямото естествено число n, за което има добра таблица, съдържаща числата \\(2^0,2^1,\\ldots,2^n\\). б) За това n, да се намери най-голямото число, което може да се съдържа в такава таблица.",
+      "answer": "а) 4018. б) \\(2^{4019}-2^{2010}+1\\).",
+      "solution": "Първо решаваме задачата за произволен размер m × m и доказваме границата 2m − 2.\n\nС. 3 · 2/13\n\nС. 3 · 3/13\n\nС. 3 · 4/13\n\nС. 3 · 5/13\n\nС. 3 · 6/13\n\nС. 3 · 7/13\n\nС. 4 · 8/13\n\nС. 4 · 9/13\n\nС. 4 · 10/13\n\nС. 4 · 11/13\n\nС. 4 · 12/13\n\nС. 4 · 13/13",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2010-SELECTION-06-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2010-SELECTION-06-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2010-SELECTION-06-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2010-SELECTION-06-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2010-SELECTION-06-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2010-SELECTION-06-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2010-SELECTION-06-solution7.png"
+          ]
+        },
+        {
+          "step": 8,
+          "images": [
+            "IMO-2010-SELECTION-06-solution8.png"
+          ]
+        },
+        {
+          "step": 9,
+          "images": [
+            "IMO-2010-SELECTION-06-solution9.png"
+          ]
+        },
+        {
+          "step": 10,
+          "images": [
+            "IMO-2010-SELECTION-06-solution10.png"
+          ]
+        },
+        {
+          "step": 11,
+          "images": [
+            "IMO-2010-SELECTION-06-solution11.png"
+          ]
+        },
+        {
+          "step": 12,
+          "images": [
+            "IMO-2010-SELECTION-06-solution12.png"
+          ]
+        },
+        {
+          "step": 13,
+          "images": [
+            "IMO-2010-SELECTION-06-solution13.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2010-SELECTION-06-solution1.png",
+          "role": "solution",
+          "alt": "Степени на две в добра таблица · решение, с. 3, част 1 от 13.",
+          "width": 1631,
+          "height": 183
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-06-solution2.png",
+          "role": "solution",
+          "alt": "Степени на две в добра таблица · решение, с. 3, част 2 от 13.",
+          "width": 1633,
+          "height": 203
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-06-solution3.png",
+          "role": "solution",
+          "alt": "Степени на две в добра таблица · решение, с. 3, част 3 от 13.",
+          "width": 1631,
+          "height": 172
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-06-solution4.png",
+          "role": "solution",
+          "alt": "Степени на две в добра таблица · решение, с. 3, част 4 от 13.",
+          "width": 1632,
+          "height": 211
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-06-solution5.png",
+          "role": "solution",
+          "alt": "Степени на две в добра таблица · решение, с. 3, част 5 от 13.",
+          "width": 1631,
+          "height": 233
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-06-solution6.png",
+          "role": "solution",
+          "alt": "Степени на две в добра таблица · решение, с. 3, част 6 от 13.",
+          "width": 1631,
+          "height": 190
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-06-solution7.png",
+          "role": "solution",
+          "alt": "Степени на две в добра таблица · решение, с. 3, част 7 от 13.",
+          "width": 1629,
+          "height": 72
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-06-solution8.png",
+          "role": "solution",
+          "alt": "Степени на две в добра таблица · решение, с. 4, част 8 от 13.",
+          "width": 1631,
+          "height": 168
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-06-solution9.png",
+          "role": "solution",
+          "alt": "Степени на две в добра таблица · решение, с. 4, част 9 от 13.",
+          "width": 1631,
+          "height": 204
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-06-solution10.png",
+          "role": "solution",
+          "alt": "Степени на две в добра таблица · решение, с. 4, част 10 от 13.",
+          "width": 1632,
+          "height": 207
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-06-solution11.png",
+          "role": "solution",
+          "alt": "Степени на две в добра таблица · решение, с. 4, част 11 от 13.",
+          "width": 1631,
+          "height": 234
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-06-solution12.png",
+          "role": "solution",
+          "alt": "Степени на две в добра таблица · решение, с. 4, част 12 от 13.",
+          "width": 1629,
+          "height": 85
+        },
+        {
+          "assetId": "IMO-2010-SELECTION-06-solution13.png",
+          "role": "solution",
+          "alt": "Степени на две в добра таблица · решение, с. 4, част 13 от 13.",
+          "width": 1364,
+          "height": 43
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-2010-FINAL-01",
+      "paperId": "IMO-2010-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Франция · A1 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2010/2010_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c17094eaaa573d43998a9375a0d25a7582faaa23580b82a3918cf8152186e098"
+        },
+        {
+          "label": "Решение, с. 8",
+          "url": "https://www.imo-official.org/assets/documents/problems/2010/IMO2010SL.pdf#page=8",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8b22e58d9559699baa1adcd2d2ddbadb3b5f3a4fc8ef75d5d0e2d4864597783d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2010-FINAL-02",
+      "paperId": "IMO-2010-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Хонконг · G4 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2010/2010_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c17094eaaa573d43998a9375a0d25a7582faaa23580b82a3918cf8152186e098"
+        },
+        {
+          "label": "Решение, с. 53",
+          "url": "https://www.imo-official.org/assets/documents/problems/2010/IMO2010SL.pdf#page=53",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8b22e58d9559699baa1adcd2d2ddbadb3b5f3a4fc8ef75d5d0e2d4864597783d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2010-FINAL-03",
+      "paperId": "IMO-2010-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "САЩ · N5 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2010/2010_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c17094eaaa573d43998a9375a0d25a7582faaa23580b82a3918cf8152186e098"
+        },
+        {
+          "label": "Решение, с. 72",
+          "url": "https://www.imo-official.org/assets/documents/problems/2010/IMO2010SL.pdf#page=72",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8b22e58d9559699baa1adcd2d2ddbadb3b5f3a4fc8ef75d5d0e2d4864597783d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2010-FINAL-04",
+      "paperId": "IMO-2010-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Полша · G2 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2010/2010_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c17094eaaa573d43998a9375a0d25a7582faaa23580b82a3918cf8152186e098"
+        },
+        {
+          "label": "Решение, с. 47",
+          "url": "https://www.imo-official.org/assets/documents/problems/2010/IMO2010SL.pdf#page=47",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8b22e58d9559699baa1adcd2d2ddbadb3b5f3a4fc8ef75d5d0e2d4864597783d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2010-FINAL-05",
+      "paperId": "IMO-2010-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Нидерландия · C4 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2010/2010_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c17094eaaa573d43998a9375a0d25a7582faaa23580b82a3918cf8152186e098"
+        },
+        {
+          "label": "Решение, с. 31",
+          "url": "https://www.imo-official.org/assets/documents/problems/2010/IMO2010SL.pdf#page=31",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8b22e58d9559699baa1adcd2d2ddbadb3b5f3a4fc8ef75d5d0e2d4864597783d"
+        },
+        {
+          "label": "Решение, с. 32",
+          "url": "https://www.imo-official.org/assets/documents/problems/2010/IMO2010SL.pdf#page=32",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8b22e58d9559699baa1adcd2d2ddbadb3b5f3a4fc8ef75d5d0e2d4864597783d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2010-FINAL-06",
+      "paperId": "IMO-2010-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Иран · A7 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2010/2010_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c17094eaaa573d43998a9375a0d25a7582faaa23580b82a3918cf8152186e098"
+        },
+        {
+          "label": "Решение, с. 18",
+          "url": "https://www.imo-official.org/assets/documents/problems/2010/IMO2010SL.pdf#page=18",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8b22e58d9559699baa1adcd2d2ddbadb3b5f3a4fc8ef75d5d0e2d4864597783d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2010-SELECTION-01",
+      "paperId": "IMO-2010-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2010-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "18e0a8ac133723b993b8a773d0c4a258be3acacdb336b93c2154c030f9ebe173"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2010-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78e6957e7c77ebe2702f483707dbc8f163d8a1397877be63fc21d30fd7dcba99"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2010-SELECTION-02",
+      "paperId": "IMO-2010-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2010-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "18e0a8ac133723b993b8a773d0c4a258be3acacdb336b93c2154c030f9ebe173"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2010-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78e6957e7c77ebe2702f483707dbc8f163d8a1397877be63fc21d30fd7dcba99"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2010-SELECTION-03",
+      "paperId": "IMO-2010-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2010-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "18e0a8ac133723b993b8a773d0c4a258be3acacdb336b93c2154c030f9ebe173"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2010-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78e6957e7c77ebe2702f483707dbc8f163d8a1397877be63fc21d30fd7dcba99"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2010-SELECTION-04",
+      "paperId": "IMO-2010-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2010-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "18e0a8ac133723b993b8a773d0c4a258be3acacdb336b93c2154c030f9ebe173"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2010-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78e6957e7c77ebe2702f483707dbc8f163d8a1397877be63fc21d30fd7dcba99"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2010-SELECTION-05",
+      "paperId": "IMO-2010-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2010-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "18e0a8ac133723b993b8a773d0c4a258be3acacdb336b93c2154c030f9ebe173"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2010-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78e6957e7c77ebe2702f483707dbc8f163d8a1397877be63fc21d30fd7dcba99"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2010-SELECTION-06",
+      "paperId": "IMO-2010-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2010-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "18e0a8ac133723b993b8a773d0c4a258be3acacdb336b93c2154c030f9ebe173"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2010-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78e6957e7c77ebe2702f483707dbc8f163d8a1397877be63fc21d30fd7dcba99"
+        }
+      ]
+    }
+  ]
+}

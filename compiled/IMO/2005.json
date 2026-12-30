@@ -1,0 +1,918 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 2005,
+  "problems": [
+    {
+      "id": "IMO-2005-FINAL-01",
+      "title": "Три симетрали в равностранен шестоъгълник",
+      "topic": "Три симетрали в равностранен шестоъгълник",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Върху страните на равностранен триъгълник \\(ABC\\) са избрани шест точки \\(A_1,A_2\\) върху \\(BC\\); \\(B_1,B_2\\) върху \\(CA\\); \\(C_1,C_2\\) върху \\(AB\\). Тези точки са върхове на изпъкнал шестоъгълник \\(A_1A_2B_1B_2C_1C_2\\) с равни страни. Да се докаже, че правите \\(A_1B_2\\), \\(B_1C_2\\) и \\(C_1A_2\\) се пресичат в една точка.",
+      "answer": "В центъра на описаната около \\(A_2B_2C_2\\) окръжност.",
+      "solution": "Нека \\(a\\) е страната на \\(ABC\\), а \\(b\\) е страната на шестоъгълника. Имаме \\(AC_1+BC_2=BA_1+CA_2=CB_1+AB_2=a-b\\). В равностранен триъгълник \\(XYZ\\) със страна \\(a-b\\) избираме \\(M\\in XY,K\\in YZ,L\\in ZX\\) с \\(XM=AC_1,YK=BA_1,ZL=CB_1\\). Тогава \\(MY=BC_2,KZ=CA_2,LX=AB_2\\).\n\nПо еднаквост с ъгловите триъгълници при \\(A,B,C\\) получаваме \\(LM=MK=KL=b\\). От \\(\\angle XML+60^\\circ+\\angle YMK=180^\\circ\\) и \\(\\angle MKY+60^\\circ+\\angle YMK=180^\\circ\\) следва \\(\\angle XML=\\angle MKY\\), аналогично \\(\\angle MKY=\\angle KLZ\\). Значи \\(XML,YKM,ZLK\\) са еднакви.\n\nСледователно \\(AC_1B_2,BA_1C_2,CB_1A_2\\) са еднакви, а оттук и \\(AC_2B_2,BA_2C_2,CB_2A_2\\). Значи \\(A_2B_2C_2\\) е равностранен. От \\(A_1A_2=A_1C_2\\) и \\(B_2A_2=B_2C_2\\) правата \\(A_1B_2\\) е симетрала на \\(A_2C_2\\). Аналогично другите две прави са останалите симетрали.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2005-FINAL-02",
+      "title": "Различни остатъци на всяка начална част",
+      "topic": "Различни остатъци на всяка начална част",
+      "isWordProblem": false,
+      "type": "patterns",
+      "problemTypes": [
+        "A5",
+        "B1",
+        "B5"
+      ],
+      "statement": "Нека \\(a_1,a_2,\\ldots\\) е редица от цели числа с безбройно много положителни и безбройно много отрицателни членове. Известно е, че за всяко естествено число \\(n\\) числата \\(a_1,a_2,\\ldots,a_n\\) дават \\(n\\) различни остатъка при деление на \\(n\\). Да се докаже, че всяко цяло число се среща точно един път като член на редицата.",
+      "answer": "Всяко цяло число се среща точно веднъж.",
+      "solution": "При \\(i<j\\) равенство \\(a_i=a_j\\) противоречи на условието за \\(n=j\\). Нещо повече, \\(t=|a_j-a_i|<j\\), защото иначе сред първите \\(t\\) члена има два еднакви остатъка по модул \\(t\\).\n\nПо индукция първите \\(n\\) члена са блок от последователни цели числа в някакъв ред. За \\(n=1\\) е ясно. Числото \\(a_{n+1}\\) е различно от тях и на разстояние най-много \\(n\\) от всеки край на блока, следователно може да е само съседното число отляво или отдясно.\n\nПонеже няма повторения, безбройно многото отрицателни и положителни членове не са ограничени съответно отдолу и отгоре. За всяко цяло \\(x\\) има \\(a_i<x<a_j\\). Блокът до индекс \\(\\max(i,j)\\) съдържа и \\(x\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2005-FINAL-03",
+      "title": "Три дроби с пети степени",
+      "topic": "Три дроби с пети степени",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "A6",
+        "B5"
+      ],
+      "statement": "Нека \\(x\\), \\(y\\) и \\(z\\) са положителни реални числа, за които \\(xyz\\ge1\\). Да се докаже, че \\(\\frac{x^5-x^2}{x^5+y^2+z^2}+\\frac{y^5-y^2}{y^5+z^2+x^2}+\\frac{z^5-z^2}{z^5+x^2+y^2}\\ge0\\).",
+      "answer": "Сумата е неотрицателна.",
+      "solution": "Нека \\(S=x^2+y^2+z^2\\). За първото събираемо имаме \\(\\frac{x^5-x^2}{x^5+y^2+z^2}\\ge\\frac{x^2-1/x}{S}\\), защото разликата е \\(\\frac{(x^3-1)^2(y^2+z^2)}{x(x^5+y^2+z^2)S}\\ge0\\).\n\nСъбираме трите аналогични оценки и използваме \\(1/x\\le yz\\), \\(1/y\\le zx\\), \\(1/z\\le xy\\). Получаваме долна граница \\((S-yz-zx-xy)/S=((x-y)^2+(x-z)^2+(y-z)^2)/(2S)\\ge0\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2005-FINAL-04",
+      "title": "Взаимна простота с всички членове на редица",
+      "topic": "Взаимна простота с всички членове на редица",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B1",
+        "B5"
+      ],
+      "statement": "Нека \\(a_n=2^n+3^n+6^n-1\\) \\((n=1,2,\\ldots)\\). Да се намерят всички естествени числа, които са взаимно прости с всеки от членовете на редицата \\(a_1,a_2,\\ldots\\).",
+      "answer": "Единствено числото 1.",
+      "solution": "Понеже \\(a_2=48\\), числата с делител 2 или 3 отпадат. За произволно просто \\(p>3\\) имаме \\(6a_{p-2}=3\\cdot2^{p-1}+2\\cdot3^{p-1}+6^{p-1}-6\\). По малката теорема на Ферма остатъкът по модул \\(p\\) е \\(3+2+1-6=0\\). Понеже \\(p\\) и 6 са взаимно прости, \\(p\\) дели \\(a_{p-2}\\). Всяко число над 1 има прост делител, който дели член на редицата. Остава 1.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2005-FINAL-05",
+      "title": "Обща точка на променливи окръжности",
+      "topic": "Обща точка на променливи окръжности",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Нека \\(ABCD\\) е изпъкнал четириъгълник, чиито страни \\(BC\\) и \\(AD\\) са равни и не са успоредни. Нека \\(E\\) и \\(F\\) са вътрешни точки съответно върху страните \\(BC\\) и \\(AD\\), за които \\(BE=DF\\). Правите \\(AC\\) и \\(BD\\) се пресичат в точка \\(P\\), правите \\(BD\\) и \\(EF\\) се пресичат в точка \\(Q\\) и правите \\(EF\\) и \\(AC\\) се пресичат в точка \\(R\\). Разглеждаме всички триъгълници \\(PQR\\), когато \\(E\\) и \\(F\\) се променят. Да се докаже, че описаните около тези триъгълници окръжности имат обща точка, различна от \\(P\\).",
+      "answer": "Пресечната точка \\(O\\) на симетралите на \\(BD\\) и \\(AC\\).",
+      "solution": "Понеже \\(OB=OD,OC=OA,BC=AD\\), триъгълниците \\(OBC\\) и \\(ODA\\) са еднакви. Следователно \\(\\angle BOC=\\angle DOA\\), откъдето \\(\\angle BOD=\\angle AOC\\). Значи равнобедрените триъгълници \\(BOD\\) и \\(AOC\\) са подобни. При \\(O=P\\) двата диагонала биха се разполовявали, противно на \\(BC\\) и \\(AD\\) неуспоредни.\n\nОсвен това \\(OBE\\) и \\(ODF\\) са еднакви по \\(OB=OD\\), \\(BE=DF\\) и \\(\\angle OBE=\\angle ODF\\). Следователно \\(OE=OF\\) и \\(\\angle EOF=\\angle BOD\\). Получаваме още един подобен триъгълник \\(EOF\\).\n\nОт равните ъгли при основите \\(\\angle OEQ=\\angle OBQ=\\angle OCR\\) с насочени ъгли по модул \\(180^\\circ\\). Следователно \\(OBEQ\\) и \\(OECR\\) са вписани. Оттук \\(\\angle OQB=\\angle OEB=\\angle ORC=\\angle ORP\\), значи \\(PQOR\\) е вписан. Така всички разглеждани окръжности минават през неподвижната точка \\(O\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2005-FINAL-06",
+      "title": "Двама участници с по пет решени задачи",
+      "topic": "Двама участници с по пет решени задачи",
+      "isWordProblem": true,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "D5",
+        "B5"
+      ],
+      "statement": "На участниците в математическо състезание били предложени шест задачи. За всеки две от задачите броят на участниците, решили и двете задачи, е по-голям от \\(\\frac25\\) от общия брой на участниците. Никой не решил и шестте задачи. Да се докаже, че поне двама от участниците са решили точно по пет задачи.",
+      "answer": "Поне двама са решили точно по пет задачи.",
+      "solution": "Нека участниците са \\(n\\) и най-много един е решил пет задачи. Броим тройките от две различни задачи и участник, решил и двете. Получаваме \\(15(\\lfloor2n/5\\rfloor+1)\\le\\sum_i\\binom{a_i}2\\le\\binom52+(n-1)\\binom42=6n+4\\), където \\(a_i\\) е броят на задачите, решени от участник \\(i\\).\n\nПри \\(n=5k+l\\) за \\(l=0,1,2,3,4\\) след изваждане на \\(30k\\) долните граници са 15, 15, 15, 30, 30, а горните 4, 10, 16, 22, 28. Остава \\(n=5k+2\\). Само една единица разлика налага един участник с пет задачи и всички други с по четири, защото всяко намаляване би струвало поне три единици.\n\nВърху ребрата на пълния граф на шестте задачи записваме броя участници, решили двойката. При \\(t=2k+1\\) точно едно ребро има \\(t+1\\), а останалите \\(t\\). Избираме решена от отличилия се участник задача извън краищата на това ребро. Сборът по петте ѝ ребра е \\(5t\\) и е от вида \\(3s+4\\), значи \\(5t\\equiv1\\pmod3\\).\n\nЗа единствената нерешена от този участник задача сборът е \\(5t\\) или \\(5t+1\\). Той трябва да се дели на 3, тъй като всеки решил я участник добавя три. Нито една от възможностите не се дели на 3. Противоречие.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2005-SELECTION-01",
+      "title": "Перпендикуляри от вътрешна точка",
+      "topic": "Перпендикуляри от вътрешна точка",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Даден е остроъгълен триъгълник ABC. Да се намери геометричното място на точка M от вътрешността на триъгълника за която AB −FG = \\(\\frac{MF.AG+MG.BF}{CM}\\), където F и G са петите на перпендикулярите от M съответно към правите BC и AC.",
+      "answer": "Отсечката CP, където O е центърът на описаната окръжност, а P е пресечната точка на OC и AB.",
+      "solution": "Проектираме A и B върху FG. Вписаният четириъгълник CFMG дава нужните подобни триъгълници.\n\nС. 169 · 2/3\n\nС. 169 · 3/3",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2005-SELECTION-01-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2005-SELECTION-01-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2005-SELECTION-01-solution3.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2005-SELECTION-01-solution1.png",
+          "role": "solution",
+          "alt": "Перпендикуляри от вътрешна точка · решение, с. 169, част 1 от 3.",
+          "width": 1168,
+          "height": 194
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-01-solution2.png",
+          "role": "solution",
+          "alt": "Перпендикуляри от вътрешна точка · решение, с. 169, част 2 от 3.",
+          "width": 1138,
+          "height": 194
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-01-solution3.png",
+          "role": "solution",
+          "alt": "Перпендикуляри от вътрешна точка · решение, с. 169, част 3 от 3.",
+          "width": 1137,
+          "height": 82
+        }
+      ]
+    },
+    {
+      "id": "IMO-2005-SELECTION-02",
+      "title": "Подмножества с остатък 2006",
+      "topic": "Подмножества с остатък 2006",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "D2",
+        "B5"
+      ],
+      "statement": "Да се намери броят на подмножествата B на множеството {1, 2, . . . , 2005} със свойството: сумата от елементите на B при деление на 2048 дава остатък 2006.",
+      "answer": "\\(2^{1994}\\).",
+      "solution": "Отделяме степените на 2 от 1 до 1024. С техни суми се получава всеки остатък точно веднъж.\n\nС. 169 · 2/3\n\nС. 169 · 3/3",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2005-SELECTION-02-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2005-SELECTION-02-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2005-SELECTION-02-solution3.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2005-SELECTION-02-solution1.png",
+          "role": "solution",
+          "alt": "Подмножества с остатък 2006 · решение, с. 169, част 1 от 3.",
+          "width": 1168,
+          "height": 248
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-02-solution2.png",
+          "role": "solution",
+          "alt": "Подмножества с остатък 2006 · решение, с. 169, част 2 от 3.",
+          "width": 1139,
+          "height": 164
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-02-solution3.png",
+          "role": "solution",
+          "alt": "Подмножества с остатък 2006 · решение, с. 169, част 3 от 3.",
+          "width": 1136,
+          "height": 119
+        }
+      ]
+    },
+    {
+      "id": "IMO-2005-SELECTION-03",
+      "title": "Функция върху ненулевите числа",
+      "topic": "Функция върху ненулевите числа",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "B5"
+      ],
+      "statement": "Нека ℝ∗е множеството от ненулевите реални числа. Да се намерят всички функции f : ℝ∗→ℝ∗такива, че \\(f(x^2+y)=f^2(x)+\\frac{f(xy)}{f(x)}\\) при x, y ∈ℝ∗, y ≠ −x².",
+      "answer": "f(x) = x.",
+      "solution": "Означаваме f(1) с α и сравняваме заместванията y = 1 и x = 1.\n\nС. 169 · 2/10\n\nС. 170 · 3/10\n\nС. 170 · 4/10\n\nС. 170 · 5/10\n\nС. 170 · 6/10\n\nС. 170 · 7/10\n\nС. 170 · 8/10\n\nС. 170 · 9/10\n\nС. 170 · 10/10",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2005-SELECTION-03-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2005-SELECTION-03-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2005-SELECTION-03-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2005-SELECTION-03-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2005-SELECTION-03-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2005-SELECTION-03-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2005-SELECTION-03-solution7.png"
+          ]
+        },
+        {
+          "step": 8,
+          "images": [
+            "IMO-2005-SELECTION-03-solution8.png"
+          ]
+        },
+        {
+          "step": 9,
+          "images": [
+            "IMO-2005-SELECTION-03-solution9.png"
+          ]
+        },
+        {
+          "step": 10,
+          "images": [
+            "IMO-2005-SELECTION-03-solution10.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2005-SELECTION-03-solution1.png",
+          "role": "solution",
+          "alt": "Функция върху ненулевите числа · решение, с. 169, част 1 от 10.",
+          "width": 766,
+          "height": 220
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-03-solution2.png",
+          "role": "solution",
+          "alt": "Функция върху ненулевите числа · решение, с. 169, част 2 от 10.",
+          "width": 1135,
+          "height": 186
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-03-solution3.png",
+          "role": "solution",
+          "alt": "Функция върху ненулевите числа · решение, с. 170, част 3 от 10.",
+          "width": 830,
+          "height": 149
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-03-solution4.png",
+          "role": "solution",
+          "alt": "Функция върху ненулевите числа · решение, с. 170, част 4 от 10.",
+          "width": 1136,
+          "height": 141
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-03-solution5.png",
+          "role": "solution",
+          "alt": "Функция върху ненулевите числа · решение, с. 170, част 5 от 10.",
+          "width": 1130,
+          "height": 215
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-03-solution6.png",
+          "role": "solution",
+          "alt": "Функция върху ненулевите числа · решение, с. 170, част 6 от 10.",
+          "width": 1138,
+          "height": 223
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-03-solution7.png",
+          "role": "solution",
+          "alt": "Функция върху ненулевите числа · решение, с. 170, част 7 от 10.",
+          "width": 1137,
+          "height": 217
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-03-solution8.png",
+          "role": "solution",
+          "alt": "Функция върху ненулевите числа · решение, с. 170, част 8 от 10.",
+          "width": 1137,
+          "height": 224
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-03-solution9.png",
+          "role": "solution",
+          "alt": "Функция върху ненулевите числа · решение, с. 170, част 9 от 10.",
+          "width": 1140,
+          "height": 209
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-03-solution10.png",
+          "role": "solution",
+          "alt": "Функция върху ненулевите числа · решение, с. 170, част 10 от 10.",
+          "width": 1138,
+          "height": 85
+        }
+      ]
+    },
+    {
+      "id": "IMO-2005-SELECTION-04",
+      "title": "Положителни коефициенти в 2005 неравенства",
+      "topic": "Положителни коефициенти в 2005 неравенства",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "statement": "Нека \\(a_1,a_2,\\ldots,a_{2005},b_1,b_2,\\ldots,b_{2005}\\) са такива реални числа, че неравенството \\((a_i x-b_i)^2\\ge\\sum_{j=1,j\\ne i}^{2005}(a_jx-b_j)\\) вярно за всяко реално число x и всяко i = 1, 2, . . . , 2005. Колко най-много от числата \\(a_i\\) и \\(b_i\\), i = 1, 2, . . . , 2005 могат да бъдат положителни?",
+      "answer": "4009.",
+      "solution": "Доказваме, че поне едно от числата в първата редица не е положително, и даваме пример за достигане на границата.\n\nС. 171 · 2/3\n\nС. 171 · 3/3",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2005-SELECTION-04-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2005-SELECTION-04-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2005-SELECTION-04-solution3.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2005-SELECTION-04-solution1.png",
+          "role": "solution",
+          "alt": "Положителни коефициенти в 2005 неравенства · решение, с. 171, част 1 от 3.",
+          "width": 1168,
+          "height": 250
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-04-solution2.png",
+          "role": "solution",
+          "alt": "Положителни коефициенти в 2005 неравенства · решение, с. 171, част 2 от 3.",
+          "width": 1135,
+          "height": 158
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-04-solution3.png",
+          "role": "solution",
+          "alt": "Положителни коефициенти в 2005 неравенства · решение, с. 171, част 3 от 3.",
+          "width": 1137,
+          "height": 115
+        }
+      ]
+    },
+    {
+      "id": "IMO-2005-SELECTION-05",
+      "title": "Два прави ъгъла",
+      "topic": "Два прави ъгъла",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "В остроъгълен ABC с ортоцентър H и център на вписаната окръжност I е дадено, че AC ≠ BC. Правите CH и CI пресичат описаната окръжност около △ABC за втори път съответно в точки D и L. Да се докаже, че ∠CIH = 90◦тогава и само тогава, когато ∠IDL = 90◦.",
+      "answer": "∠CIH = 90° ⇔ ∠IDL = 90°.",
+      "solution": "Използваме описаната окръжност и ортогонална проекция.\n\nС. 171 · 2/8\n\nС. 171 · 3/8\n\nС. 171 · 4/8\n\nС. 171 · 5/8\n\nС. 172 · 6/8\n\nС. 172 · 7/8\n\nС. 172 · 8/8",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2005-SELECTION-05-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2005-SELECTION-05-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2005-SELECTION-05-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2005-SELECTION-05-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2005-SELECTION-05-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2005-SELECTION-05-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2005-SELECTION-05-solution7.png"
+          ]
+        },
+        {
+          "step": 8,
+          "images": [
+            "IMO-2005-SELECTION-05-solution8.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2005-SELECTION-05-solution1.png",
+          "role": "solution",
+          "alt": "Два прави ъгъла · решение, с. 171, част 1 от 8.",
+          "width": 1169,
+          "height": 230
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-05-solution2.png",
+          "role": "solution",
+          "alt": "Два прави ъгъла · решение, с. 171, част 2 от 8.",
+          "width": 1138,
+          "height": 238
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-05-solution3.png",
+          "role": "solution",
+          "alt": "Два прави ъгъла · решение, с. 171, част 3 от 8.",
+          "width": 713,
+          "height": 202
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-05-solution4.png",
+          "role": "solution",
+          "alt": "Два прави ъгъла · решение, с. 171, част 4 от 8.",
+          "width": 986,
+          "height": 183
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-05-solution5.png",
+          "role": "solution",
+          "alt": "Два прави ъгъла · решение, с. 171, част 5 от 8.",
+          "width": 682,
+          "height": 82
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-05-solution6.png",
+          "role": "solution",
+          "alt": "Два прави ъгъла · решение, с. 172, част 6 от 8.",
+          "width": 802,
+          "height": 199
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-05-solution7.png",
+          "role": "solution",
+          "alt": "Два прави ъгъла · решение, с. 172, част 7 от 8.",
+          "width": 931,
+          "height": 219
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-05-solution8.png",
+          "role": "solution",
+          "alt": "Два прави ъгъла · решение, с. 172, част 8 от 8.",
+          "width": 1136,
+          "height": 223
+        }
+      ]
+    },
+    {
+      "id": "IMO-2005-SELECTION-06",
+      "title": "Шестима познати",
+      "topic": "Шестима познати",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "statement": "В група от 6 човека няма четирима, всеки двама от които се познават. Да се докаже, че групата може да се раздели на четири части така, че във всяка група да няма познати.",
+      "answer": "Да, разделянето е възможно.",
+      "solution": "Съединяваме с ребро всеки двама непознати. Ако има две ребра без общ връх, образуваме от тях две двойки, а останалите двама оставяме поотделно.\n\nВ противен случай ребрата се пресичат по двойки. Те или имат общ връх, или образуват триъгълник. Действително, при ребра AB и AC всяко ребро без A е BC. В първия случай останалите петима се познават взаимно, което противоречи на условието. Във втория вземаме тримата от триъгълника заедно и всеки от останалите поотделно.",
+      "responseType": "written",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-2005-FINAL-01",
+      "paperId": "IMO-2005-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "МОМ 2005 · Румъния · СМБ и ИМИ–БАН · В последния ред за симетралата е използвано доказаното равенство B₂A₂ = B₂C₂.",
+      "citations": [
+        {
+          "label": "Условие, с. 47",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=47",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 176",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=176",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2005-FINAL-02",
+      "paperId": "IMO-2005-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "МОМ 2005 · Холандия · СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 47",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=47",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 176",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=176",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2005-FINAL-03",
+      "paperId": "IMO-2005-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "МОМ 2005 · Корея · СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 47",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=47",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 177",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=177",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2005-FINAL-04",
+      "paperId": "IMO-2005-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "МОМ 2005 · Полша · СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 47",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=47",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 177",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=177",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2005-FINAL-05",
+      "paperId": "IMO-2005-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "МОМ 2005 · Полша · СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 47",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=47",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 177",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=177",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2005-FINAL-06",
+      "paperId": "IMO-2005-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "МОМ 2005 · Румъния · СМБ и ИМИ–БАН · Целочислената граница е изписана по разглеждането на петте случая в сборника.",
+      "citations": [
+        {
+          "label": "Условие, с. 47",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=47",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Продължение на условие, с. 48",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=48",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 178",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=178",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2005-SELECTION-01",
+      "paperId": "IMO-2005-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Петър Бойваленков, Николай Николов · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 44",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=44",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 169",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=169",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2005-SELECTION-02",
+      "paperId": "IMO-2005-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Емил Колев · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 44",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=44",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 169",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=169",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2005-SELECTION-03",
+      "paperId": "IMO-2005-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Александър Иванов · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 44",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=44",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 169",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=169",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2005-SELECTION-04",
+      "paperId": "IMO-2005-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Назар Агаханов, Николай Николов · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 44",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=44",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 171",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=171",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2005-SELECTION-05",
+      "paperId": "IMO-2005-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Стоян Атанасов · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 44",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=44",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 171",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=171",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2005-SELECTION-06",
+      "paperId": "IMO-2005-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "credit": "Емил Колев · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 45",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=45",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    }
+  ]
+}

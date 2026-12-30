@@ -1,0 +1,315 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "NOM",
+  "year": 1987,
+  "problems": [
+    {
+      "id": "NOM-1987-FINAL-9-12-01",
+      "title": "Корен в отворен интервал",
+      "type": "algebra",
+      "topic": "Корен в отворен интервал",
+      "problemTypes": [
+        "E1",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека \\(f(x)=x^n+a_1x^{n-1}+\\ldots+a_n\\), \\(n\\ge3\\), е полином с реални коефициенти, който има n реални корена. Дадено е, че \\(\\frac{a_{n-1}}{a_n}>n+1\\) и \\(a_{n-2}=0\\). Да се докаже, че поне един от корените на f лежи в интервала \\(\\left(-\\frac12,\\frac1{n+1}\\right)\\).",
+      "answer": "Даденият полином има корен в интервала \\(\\left(-\\frac{n}{2(n+1)},0\\right]\\).",
+      "solution": "Да означим с α₁, α₂, …, αₙ корените на f. Ако някой от тях е 0, задачата е решена. Ако αᵢ ≠ 0 за всяко i = 1, 2, …, n, полагаме \\(\\beta_i=\\frac1{\\alpha_i}\\), i = 1, 2, …, n. Тогава от формулите на Виет и от условието следва, че\n\n\\[\\sum_{1\\le i<j\\le n}\\beta_i\\beta_j=\\sum_{1\\le i<j\\le n}\\frac1{\\alpha_i a_j}=\\frac{a_{n-2}}{a_n}=0,\\]\n\n\\[\\sum_{i=1}^n\\beta_i=\\sum_{i=1}^n\\frac1{\\alpha_i}=-\\frac{a_{n-1}}{a_n}<-(n+1).\\]\n\nЩе решим задачата, като използваме следното твърдение: Нека x₁, x₂, …, xₙ, n ≥ 3, са различни от 0 реални числа, за които\n\n(1) \\(\\sum_{1\\le i<j\\le n}x_ix_j=0\\), \\(\\sum_{i=1}^n x_i=S<0\\).\n\nТогава най-малкото от числата x₁, x₂, …, xₙ не надминава \\(\\frac{2S}{n}\\).\n\nЕто и доказателството. Тъй като между числата x₁, x₂, …, xₙ има положителни и отрицателни, можем да предполагаме, че \\(x_1\\le\\ldots\\le x_k<0<x_{k+1}\\le\\ldots\\le x_n\\), където 1 ≤ k ≤ n − 1. Нека \\(\\sigma=x_{k+1}+\\ldots+x_n\\). Тогава \\(S=\\sum_{i=1}^n x_i\\ge kx_1+\\sigma\\), откъдето получаваме\n\n(2) \\(0<\\sigma\\le S-kx_1\\).\n\nОсвен това \\(S^2=(\\sum_{i=1}^n x_i)^2=\\sum_{i=1}^n x_i^2+2\\sum_{1\\le i<j\\le n}x_ix_j=\\sum_{i=1}^n x_i^2\\), следователно\n\n\\[S^2=\\sum_{i=1}^n x_1^2\\le kx_i^2+\\sum_{i=k+1}^n x_i^2\\le kx_1^2+\\left(\\sum_{i=k+1}^n x_i\\right)^2=kx_1^2+\\sigma^2.\\]\n\nОт (2) и (3) следва, че \\(S^2\\le kx_1^2+\\sigma^2\\le kx_1^2+(S-kx_1)^2\\), \\(2Sx_1\\le x_1^2+kx_1^2\\le nx_1^2\\). Тъй като x₁ < 0, неравенството \\(2Sx_1\\le nx_1^2\\) показва, че \\(x_1\\le\\frac{2S}n\\).\n\nЗа всяко S < 0 съществуват различни от 0 числа x₁, x₂, …, xₙ, n ≥ 3, свс свойствата (1), най-малкото от които е равно на \\(\\frac{2S}n\\). Такива са числата \\(x_1=x_2=\\ldots=x_{n-1}=\\frac{2S}n\\), \\(x_n=-\\frac{(n-2)S}n\\).\n\nСега да се върнем към решението на задачата. Прилагаме доказаното твърдение на числата β₁, β₂, …, βₙ. Тъй като S = β₁ + β₂ + … + βₙ < −(n + 1), получаваме, че за някое i = 1, 2, …, n са изпълнени неравенствата \\(\\beta_i\\le\\frac{2S}n<-\\frac{2(n+1)}n<0\\). Тогава \\(0>\\alpha_i=\\frac1{\\beta_i}>-\\frac n{2(n+1)}>-\\frac12\\), с което задачата е решена. Нещо повече, успяхме да докажем, че даденият полином има корен в интервала \\(\\left(-\\frac n{2(n+1)},0\\right]\\).",
+      "images": []
+    },
+    {
+      "id": "NOM-1987-FINAL-9-12-02",
+      "title": "Две ротации на многоъгълник",
+      "type": "geometry",
+      "topic": "Две ротации на многоъгълник",
+      "problemTypes": [
+        "C3",
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Даден е многоъгълникът P, който се изобразява в себе си при две ротации: ρ₁ с център O₁ на ъгъл ω₁ и ρ₂ с център O₂ на ъгъл ω₂, като \\(\\omega_i\\ne2\\pi\\) за \\(i\\in\\{1,2\\}\\). Да се докаже, че числото \\(\\frac{\\omega_1}{\\omega_2}\\) е рационално.",
+      "answer": "Всяко от числата ω₁ и ω₂ е рационално кратно на π.",
+      "solution": "Достатъчно е да покажем, че всяко от числата ω₁ и ω₂ е рационално кратно на π. Разглеждаме произволен връх A₁ на P, различен от O₁. Тъй като ρ₁ изобразява всеки връх на P във връх на многоъгълника ρ₁(P), който съвпада с P, редицата от точки\n\n\\(A_1,A_2=\\rho_1(A_1),A_3=\\rho_1(A_2),\\ldots,A_n=\\rho_1(A_{n-1}),\\ldots\\)\n\nсе състои от върхове на P. Но множеството от върховете на P е крайно. Ето защо съществуват естествени числа k и l, за които \\(1\\le k<l\\) и \\(A_k=A_l\\). Последното равенство означава, че ротацията ρ′₁ с център O₁ на ъгъл (l − k)ω₁ изобразява Aₖ в Aₖ. Следователно съществува цяло положително число s, за което (l − k)ω₁ = s.2π, т. е. \\(\\omega_1=\\frac{2s}{l-k}\\pi\\). Така доказахме, че ω₁ е рационално кратно на π.\n\nС аналогични разсъждения се убеждаваме, че същото е вярно и за ω₂. Задачата е решена.",
+      "images": []
+    },
+    {
+      "id": "NOM-1987-FINAL-9-12-03",
+      "title": "Най-голямата сфера в пирамида",
+      "type": "geometry",
+      "topic": "Най-голямата сфера в пирамида",
+      "problemTypes": [
+        "C8",
+        "C2",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека MABCD е пирамида със следните свойства: основата ABCD е квадрат; MA = MD; MA² + AB² = MB²; лицето на триъгълника ADM е равно на 1. Да се намери радиусът на най-голямата сфера, която се съдържа в някоя пирамида от разглеждания вид.",
+      "answer": "\\(\\sqrt2-1\\).",
+      "solution": "Ще използваме едно планиметрично твърдение, чието доказателство предоставяме на читателя: радиусът на всяка окръжност, която се съдържа в даден триъгълник, не надминава радиуса на окръжността, вписана в този триъгълник. \n\nНека MABCD е една от разглежданите пирамиди (черт. 1). От условието следва, че AB ⊥AD и AB ⊥MA. Тогава правата AB е перпендикулярна на равнината (ADM). Същото е вярно и за правата CD, която е успоредна на AB. Ето защо равнините (ABCD), (ABM) и (CDM) са перпендикулярни на равнината (ADM) всяка от тях съдържа поне една от правите AB и CD, перпендикулярни на (ADM). Триъгълниците ABM и DCM са еднакви, така че MB = MC. Да означим с K и L средите съответно на AD и BC. Тъй като триъгълниците ADM и BCM са равнобедрени, то AD ⊥MK, BC ⊥ML. Освен това AD ⊥KL, BC ⊥KL. Вече можем както по-горе да направим извода, че всяка от равнините (ABCD), (ADM) и (BCM) е перпендикулярна на равнината (KLM). \n\nСега да разгледаме произволна сфера σ, която се съдържа в пирамидата (MABCD). Ортогоналната проекция на σ в равнината (ADM) е окръжност, която се съдържа в △ADM, тъй като направлението на проектиране е успоредно на всяка от равнините (ABCD),(ABM) и (CDM), а равнината (ADM) е перпендикулярна на това направление. Следователно радиусът на σ не надминава радиуса R на окръжността, внисана в △ADM. По същия начин можем да се убедим, че ортогоналната проекция на σ в равнината (KLM) е окръжност, която лежи в △KLM. В такъв случай радиусът на σ не надминава радиуса r на вписаната в △KLM окръжност. За да сравним R и r, полагаме KL = x и MK = y. Тъй като △KLM е правоъгълен, защото ∠MKL е линеен ъгъл на двустенния ъгъл между перпендикулярните равнини (ADM) и (ABCD), то \\(ML=\\sqrt{x^2+y^2}\\), \\(S_{KLM}=\\frac12xy\\) и \\(r=\\frac{xy}{x+y+\\sqrt{x^2+y^2}}\\).\n\nОсвен това \\(AM=DM=\\frac12\\sqrt{x^2+4y^2}\\), \\(S_{ADM}=\\frac12xy\\) и \\(R=\\frac{xy}{x+\\sqrt{x^2+4y^2}}\\). Вече не е трудно да се докаже, че r < R, понеже \\(y+\\sqrt{x^2+y^2}>\\sqrt{x^2+4y^2}\\). Неравенството r < R показва още, че сферата с радиус r, чийто център съвпада с центъра на вписаната в △KLM окръжност, се съдържа в пирамидата MABCD. Всяка от разглежданите пирамиди се определя еднозначно от числата x = KL и y = MK, за които xy = 2SADM = 2. От направените разсъждения е ясно, че при дадени x и y радиусът на най-голямата сфера, съдържаща се в съответната пирамида, е равен на \\(r(x,y)=\\frac{xy}{x+y+\\sqrt{x^2+y^2}}=\\frac2{x+y+\\sqrt{x^2+y^2}}\\).\n\nОстава да намерим най-голямата стойност на r(x, y) при условията x > 0, y > 0, xy = 2. Тъй като \\(x+y\\ge2\\sqrt{xy}=2\\sqrt2\\), \\(\\sqrt{x^2+y^2}\\ge\\sqrt{2xy}=2\\), имаме\n\n\\[r(x,y)=\\frac{2}{x+y+\\sqrt{x^2+y^2}}\\le\\frac{2}{2\\sqrt2+2}=\\sqrt2-1.\\]\n\nРавенство се достига единствено при \\(x=y=\\sqrt2\\). Търсеният максимален радиус е \\(\\sqrt2-1\\).",
+      "images": [
+        {
+          "assetId": "NOM-1987-FINAL-9-12-03-solution-1.png",
+          "alt": "Черт. 1. Пирамидата MABCD и сечението KLM.",
+          "role": "solution",
+          "width": 432,
+          "height": 342
+        }
+      ]
+    },
+    {
+      "id": "NOM-1987-FINAL-9-12-04",
+      "title": "Точни квадрати в рекурентна редица",
+      "type": "algebra",
+      "topic": "Точни квадрати в рекурентна редица",
+      "problemTypes": [
+        "A5",
+        "B1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Редицата \\(x_1,x_2,\\ldots,x_n,\\ldots\\) е зададена чрез равенствата \\(x_1=x_2=1\\), \\(x_{n+2}=14x_{n+1}-x_n-4\\) за всяко n ≥ 1. Да се докаже, че всички членове на тази редица са точни квадрати на цели числа.",
+      "answer": "\\(x_n=u_n^2\\) за всяко n = 1, 2, …",
+      "solution": "Разглеждаме редицата \\(u_1,u_2,\\ldots,u_n,\\ldots\\), дефинирана с равенствата\n\n\\(u_1=u_2=1\\), \\(u_{n+2}=4u_{n+1}-u_n\\), n ≥ 1.\n\nЛесно се проверява, че \\(u_{n+2}u_n-u_{n+1}^2=2\\) за всяко n ≥ 1. Наистина,\n\n\\[\\begin{aligned}u_{n+2}u_n-u_{n+1}^2&=(4u_{n+1}-u_n)u_n-(4u_n-u_{n-1})u_{n+1}\\\\&=u_{n+1}u_{n-1}-u_n^2=\\ldots=u_3u_1-u_2^2=2.\\end{aligned}\\]\n\nТогава, тъй като за всяко n = 1, 2, … имаме \\((u_{n+2}+u_n)^2=16u_{n+1}^2\\), то \\(u_{n+2}^2+2(2+u_{n+1}^2)+u_n^2=16u_{n+1}^2\\) или \\(u_{n+2}^2=14u_{n+1}^2-u_n^2-4\\), n ≥ 1.\n\nОсвен това очевидно \\(u_1^2=u_2^2=1\\). Сега по индукция не е трудно да се докаже, че \\(x_n=u_n^2\\) за всяко n = 1, 2, … Остава да отбележим, че всички членове на редицата \\(u_1,u_2,\\ldots,u_n,\\ldots\\) са цели числа, с което твърдението е доказано.",
+      "images": []
+    },
+    {
+      "id": "NOM-1987-FINAL-9-12-05",
+      "title": "Три пети на перпендикуляри на една права",
+      "type": "geometry",
+      "topic": "Три пети на перпендикуляри на една права",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "От точката E, лежаща на медианата AD на триъглника ABC, с спуснат перпендикуляр EF към страната BC. От точката M, лежаща на EF, са спуснати перпендикулярите MN и MP съответно към страните AC и AB. Да се докаже, че ако точките N, E и P лежат на една права, то M лежи на вътрешната ълополовяща на ъгъла BAC.",
+      "answer": "M лежи на ъглополовящата на ∠BAC.",
+      "solution": "През точката E построяваме права, успоредна на BC. Нека тя пресича AB и AC съответно в точките B₁ и C₁ (черт.2). Правата EF е перпендикулярна на B₁C₁, понеже по условие EF ⊥BC, а B₁C₁∥BC. Освен това не е трудно да се съобрази, че E е средата на B₁C₁. Следователно △B₁C₁M е равнобедрен, тьй като ME е едновременно негова височина и медиана. \n\nПърви подход. Тъй като ∠MNC₁ = ∠MEC₁ = 90◦, точките M, N, C₁, E лежат на една окръжност. Аналогично се доказва, че и точките M, B₁, P, E лежат на една окръжност. Предлагаме на читателя да се убеди, че във всички случаи точките N и C₁ са в една и съща полуравнина относно правата . Същото е вярно и за точките P и B₁. Ето защо ∠ENM = ∠EC₁M = ∠EB₁M = ∠EPM. Но точките N, E и P лежат на една права, така че ∠PNM = ∠ENM, ∠NPM = ∠EPM. Тогава доказаните равенства показват, че ∠PNM = ∠NPM, т. е. ∠NPM е равнобедрен. Вече е ясно, че M лежи на ъглополовящата на ∠BAC, тъй като тя е равноотдалечена от раменете на този ъгъл. \n\nВтори подход. Можем да завършим решението и с разсъждения, свързани с правата на Симсън. Да разгледаме точката M и триъгълника AB₁C₁. Петите P, E и N на перпендикулярите от M съответно към правите AB₁, B₁C₁ и C₁A лежат на една права. Тогава M лежи на окръжността k, описана около △AB₁C₁ (вж. например задача 3.11 в ”555 задачи по геометрия”). В такъв случай ъглите B₁AM и C. AM са вписани в k и се измерват съответно с половинките от дъгите B₁M и C₁M. Но по-горе доказахме, че △B₁C₁M е равнобедрен, така че B₁M = C₁M. Следователно B₁M = C₁M, откъдето получаваме, че ∠B₁AM = ∠C₁AM, т. е. M лежи на ъглополовящата на ∠BAC.",
+      "images": [
+        {
+          "assetId": "NOM-1987-FINAL-9-12-05-solution-1.png",
+          "alt": "Черт. 2. Точките E, M, N и P и успоредната права през E.",
+          "role": "solution",
+          "width": 426,
+          "height": 282
+        }
+      ]
+    },
+    {
+      "id": "NOM-1987-FINAL-9-12-06",
+      "title": "Повтарящи се вписани триъгълници",
+      "type": "geometry",
+      "topic": "Повтарящи се вписани триъгълници",
+      "problemTypes": [
+        "C6",
+        "A5",
+        "B1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека ∆ е множеството на всички триъгълици, вписани в дадена окръжност, чиито ыгли се измерват с цели числа градуси, различни от 45°, 90° и 135°. За всеки триъгълник T ∈∆ да означим с f(T) триъгълника с върхове пресечните точки на височините на T (или техните продължения) с дадената окръжност.\n\na) Да се докаже, че съществува такова естествено число n, че за всеки триъ ълник T ∈∆ измежду триъълниците T, f(T), f²(T) = f(f(T)) . . . , fⁿ(T) = f (fⁿ⁻¹(T)) има поне два еднакви.\n\nб) Да се намери най-малкото естествено число n със свойството, посочено в а).",
+      "answer": "а) Триъгълниците f²(T) и f¹⁴(T) са еднакви. б) n = 14.",
+      "solution": "Нека T е триъгълник от ∆ с ъгли α, β, γ. Не е трудно да се съобрази, че: \n\n1) ако T е остроъглен, ъглите на T₁ = f(T) са равни на α₁ = 180°−2α, β₁ = 180°−2β, γ₁ = 180°−2γ. \n\n2) ако T е тъпоъгълен и тъпият му ъгъл е α, ъглите на T₁ = f(T) са α₁ = 2α −180°, β₁ = 2β, γ₁ = 2γ.\n\nДа разгледаме редицата от триъгълници \\(T,f(T),f^2(T),\\ldots,f^k(T),\\ldots\\) и да означим с \\(\\alpha_k,\\beta_k,\\gamma_k\\) ъглите на \\(f^k(T)\\), k = 1, 2, … От казаното по-горе следва, че за всяко k ≥ 1 са в сила сравненията\n\n(1) \\(\\alpha_k\\equiv\\varepsilon_k\\cdot2^k\\alpha\\) (mod 180), \\(\\beta_k\\equiv\\varepsilon_k\\cdot2^k\\beta\\) (mod 180), \\(\\gamma_k\\equiv\\varepsilon_k\\cdot2^k\\gamma\\) (mod 180),\n\nкъдето εₖ = 1 или εₖ = −1 (числото εₖ зависи от броя на остроъгълните и тыпоъълните триъгълници в редицата T, f(T), f²(T), . . . , fᵏ(T)  . \n\nНепосредствено се проверява, че най-малкото естествено число l, за което 2ˡ ≡1(mod45), т. е. показателят на 2 по модул 45, е равно на 12. Можем да съкратим проверката, като се позовем на следното твърдение: ако m и n са взаимно прости цели положителни числа, x е показателят на естественото число a по модул m, а y е показателят на a по модул n, то показателят на a по модул mn е равен на най-малкото общо кратно на x и y. Показателят на 2 по модул 5 е равен на 4 , а показателят на 2 по модул 9 е 6 , следователно пс хазателят на 2 по модул 45 е равен на HOK(4, 6) = 12. \n\nСега от сравненията (1) следва, че за всяно k = 1, 2, . . . имаме αₖ₊₁₂ ≡δₖαₖ(mod45), βₖ₊₁₂ ≡δₖβₖ(mod45), γₖ₊₁₂ ≡δₖγₖ(mod45), където δₖ = 1 или δₖ = −1. Освен това при k ≧2 всяко от числата αₖ, βₖ, γₖ се дели на 4, така че αₖ₊₁₂ ≡δₖαₖ(mod180), βₖ₊₁₂ ≡δₖβₖ(mod180), γₖ₊₁₂ ≡δₖγₖ(mod180) за произволно k = 2, 3, . . . В частност (2) α₁₄ ≡δ₂α₂(mod180), β₁₄ ≡δ₂β₂(mod180), γ₁₄ ≡δ₂γ₂(mod180). \n\nЩе покажем, че δ₂ = 1. Наистина, ако δ₂ = −1, поради неравенствата 0 < α₂ < 180°, 0 < α₁₄ < 180° от (2) получаваме α₁₄ = 180°−α₂. Аналогично се вижда, че β₁₄ = 180°−β₂ и γ₁₄ = 180°−γ₂. Тогава α₁₄ + β₁₄ + γ₁₄ = 3.180°−(α₂ + β₂ + γ₂) = 360°, което е невъзможно. Убедихме се, че δ₂ = 1, откъдето лесно следва, че α₁₄ = α₂, β₁₄ = β₂, γ₁₄ = γ₂. Триъгълниците f²(T) и f¹⁴(T) имат съответно равни ъгли и тъй като са вписани в една и съща окръжност, те са еднакви. \n\nС това е доказано твърдението а). От направените разсъждения е ясно, че търсеното в б) минимално число n не надминава 14. С непосредствена проверка се вижда, че ако ъглите на триъгълника T за T ∈∆ са равни на 1°, 1°и 178°, измежду триъгълниците T, f(T), f²(T), . . . , f¹³(T) няма два еднакви. Следователiно търсената стойност на n е 14 .",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "NOM-1987-FINAL-9-12-01",
+      "paperId": "NOM-1987-FINAL-9-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1987-natsionalen-krag-9-12-klas-zadachi.pdf#page=1",
+          "documentId": "cdfa0584bb548845f0c858f5f6ee7cf167aac1feecf342ccb7c6ac2bbd8b1396"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1987-natsionalen-krag-9-12-klas-reshenia.pdf#page=1",
+          "documentId": "d77af8517772991609729211307849cbbe55dcfbd2c6c1d458ab5e57c36f0f00"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1987-natsionalen-krag-9-12-klas-reshenia.pdf#page=2",
+          "documentId": "d77af8517772991609729211307849cbbe55dcfbd2c6c1d458ab5e57c36f0f00"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1987-FINAL-9-12-02",
+      "paperId": "NOM-1987-FINAL-9-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1987-natsionalen-krag-9-12-klas-zadachi.pdf#page=1",
+          "documentId": "cdfa0584bb548845f0c858f5f6ee7cf167aac1feecf342ccb7c6ac2bbd8b1396"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1987-natsionalen-krag-9-12-klas-reshenia.pdf#page=2",
+          "documentId": "d77af8517772991609729211307849cbbe55dcfbd2c6c1d458ab5e57c36f0f00"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1987-FINAL-9-12-03",
+      "paperId": "NOM-1987-FINAL-9-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1987-natsionalen-krag-9-12-klas-zadachi.pdf#page=1",
+          "documentId": "cdfa0584bb548845f0c858f5f6ee7cf167aac1feecf342ccb7c6ac2bbd8b1396"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1987-natsionalen-krag-9-12-klas-reshenia.pdf#page=2",
+          "documentId": "d77af8517772991609729211307849cbbe55dcfbd2c6c1d458ab5e57c36f0f00"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1987-natsionalen-krag-9-12-klas-reshenia.pdf#page=3",
+          "documentId": "d77af8517772991609729211307849cbbe55dcfbd2c6c1d458ab5e57c36f0f00"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1987-FINAL-9-12-04",
+      "paperId": "NOM-1987-FINAL-9-12",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1987-natsionalen-krag-9-12-klas-zadachi.pdf#page=2",
+          "documentId": "cdfa0584bb548845f0c858f5f6ee7cf167aac1feecf342ccb7c6ac2bbd8b1396"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1987-natsionalen-krag-9-12-klas-reshenia.pdf#page=3",
+          "documentId": "d77af8517772991609729211307849cbbe55dcfbd2c6c1d458ab5e57c36f0f00"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1987-FINAL-9-12-05",
+      "paperId": "NOM-1987-FINAL-9-12",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1987-natsionalen-krag-9-12-klas-zadachi.pdf#page=2",
+          "documentId": "cdfa0584bb548845f0c858f5f6ee7cf167aac1feecf342ccb7c6ac2bbd8b1396"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1987-natsionalen-krag-9-12-klas-reshenia.pdf#page=4",
+          "documentId": "d77af8517772991609729211307849cbbe55dcfbd2c6c1d458ab5e57c36f0f00"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-1987-FINAL-9-12-06",
+      "paperId": "NOM-1987-FINAL-9-12",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "roles": [
+            "question"
+          ],
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1987-natsionalen-krag-9-12-klas-zadachi.pdf#page=2",
+          "documentId": "cdfa0584bb548845f0c858f5f6ee7cf167aac1feecf342ccb7c6ac2bbd8b1396"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1987-natsionalen-krag-9-12-klas-reshenia.pdf#page=4",
+          "documentId": "d77af8517772991609729211307849cbbe55dcfbd2c6c1d458ab5e57c36f0f00"
+        },
+        {
+          "roles": [
+            "solution"
+          ],
+          "label": "Решение, с. 5",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/nacionalna-olimpiada-po-matematika/nacionalna-olimpiada-po-matematika-1987-natsionalen-krag-9-12-klas-reshenia.pdf#page=5",
+          "documentId": "d77af8517772991609729211307849cbbe55dcfbd2c6c1d458ab5e57c36f0f00"
+        }
+      ]
+    }
+  ]
+}

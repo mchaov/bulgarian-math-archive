@@ -1,0 +1,572 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2010,
+  "problems": [
+    {
+      "id": "BMO-2010-FINAL-01",
+      "title": "Цикличен сбор с разлики и квадрати",
+      "type": "algebra",
+      "topic": "Цикличен сбор с разлики и квадрати",
+      "problemTypes": [
+        "E2",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b и c са положителни реални числа. Докажете, че \\(\\frac{a^2b(b-c)}{a+b}+\\frac{b^2c(c-a)}{b+c}+\\frac{c^2a(a-b)}{c+a}\\ge0\\).",
+      "responseType": "written",
+      "answer": "Сборът е неотрицателен. Равенство се достига точно при a = b = c.",
+      "solution": "По публикувания сборник лявата страна след привеждане под общ знаменател има положителен знаменател (a + b)(b + c)(c + a) и числител \\(a^3b^3+b^3c^3+c^3a^3-a^3b^2c-b^3c^2a-c^3a^2b\\).\n\nОт неравенството между средно аритметично и средно геометрично \\(2a^3b^3+a^3c^3\\ge3\\sqrt[3]{a^3b^3\\cdot a^3b^3\\cdot a^3c^3}=3a^3b^2c\\). Събираме това неравенство и другите две, получени чрез циклична смяна на буквите. След деление на 3 числителят е неотрицателен. За равенство трябва и е достатъчно a = b = c.",
+      "images": []
+    },
+    {
+      "id": "BMO-2010-FINAL-02",
+      "title": "Описан център на триъгълник от три проекции",
+      "type": "geometry",
+      "topic": "Описан център на триъгълник от три проекции",
+      "problemTypes": [
+        "C6",
+        "C3"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABC е остроъгълен триъгълник с ортоцентър H и нека M е средата на AC. Точката \\(C_1\\) на AB е такава, че \\(CC_1\\) е височина на триъгълника ABC. Нека \\(H_1\\) е симетричната на H точка спрямо AB. Ортогоналните проекции на \\(C_1\\) върху правите \\(AH_1\\), AC и BC са съответно P, Q и R. Нека \\(M_1\\) е точката, за която центърът на описаната около триъгълника PQR окръжност е средата на отсечката \\(MM_1\\). Докажете, че \\(M_1\\) лежи на отсечката \\(BH_1\\).",
+      "responseType": "written",
+      "answer": "\\(M_1\\) е средата на \\(BH_1\\).",
+      "solution": "По сборника с решения използваме лема за вписан четириъгълник \\(A_1A_2A_3A_4\\), чиито диагонали се пресичат под прав ъгъл в X. Нека \\(B_i\\) е средата на страната \\(A_iA_{i+1}\\) и \\(X_i\\) е проекцията на X върху нея, като \\(A_5=A_1\\). Четирите среди образуват правоъгълник, понеже страните му са успоредни на диагоналите. От \\(\\angle B_3XA_3=\\angle A_4A_3A_1=\\angle A_4A_2A_1=\\angle A_1XX_1\\) следва, че \\(B_3,X,X_1\\) са колинеарни. Затова \\(X_1\\) лежи на окръжността с диаметър \\(B_1B_3\\). Същото важи за останалите три проекции.\n\nТочката \\(H_1\\) лежи на описаната около ABC окръжност. Прилагаме лемата към \\(ACBH_1\\) с \\(X=C_1\\). Точките P, Q, R са на окръжността с диаметър MN, където N е средата на \\(BH_1\\). Значи центърът на тази окръжност е средата на MN, откъдето \\(M_1=N\\). В чертежа на сборника с \\(M_1\\) е означен самият център, а с N е означена търсената точка от условието.",
+      "solutionSteps": [
+        {
+          "step": 2,
+          "images": [
+            "BMO-2010-FINAL-02-solution-01.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2010-FINAL-02-solution-01.png",
+          "role": "solution",
+          "width": 489,
+          "height": 432,
+          "alt": "Точките P, Q, R и средите M, N на окръжността с център M₁."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2010-FINAL-03",
+      "title": "Покриване на крайно множество от точки с ивица",
+      "type": "geometry",
+      "topic": "Покриване на крайно множество от точки с ивица",
+      "problemTypes": [
+        "C6",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Ивица с широчина w е множеството от всички точки, които лежат върху или между две успоредни прави на разстояние w една от друга. Нека S е множество от n (n ≥ 3) точки в равнината, такова че всеки три различни точки от S могат да се покрият с ивица с широчина 1. Докажете, че S може да се покрие с ивица с широчина 2.",
+      "responseType": "written",
+      "answer": "Винаги е възможно покриване с ивица с широчина 2.",
+      "solution": "Ако точките са колинеарни, твърдението е непосредствено. Иначе, както в сборника, избираме триъгълник ABC с най-голямо лице сред триъгълниците с върхове в S. Нека A′, B′, C′ са симетричните точки на A, B, C спрямо средите съответно на BC, CA, AB.\n\nВсички точки на S лежат във или върху △A′B′C′. Иначе за някоя точка X извън него, след евентуална смяна на буквите, X и BC са от различни страни на B′C′. Тогава височината към BC в △BCX е по-голяма от тази в △ABC, което противоречи на избора.\n\nТриъгълникът ABC се покрива с ивица с широчина 1. Подобният му с коефициент 2 триъгълник A′B′C′ се покрива с ивица с широчина 2, а с това и цялото S.",
+      "images": []
+    },
+    {
+      "id": "BMO-2010-FINAL-04",
+      "title": "Сбор на числата с общ делител с n",
+      "type": "arithmetic",
+      "topic": "Сбор на числата с общ делител с n",
+      "problemTypes": [
+        "A5",
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "За всяко цяло число n (n ≥ 2) нека f(n) означава сбора на всички положителни цели числа, които не надминават n и не са взаимно прости с n. Докажете, че f(n + p) ≠ f(n) за всяко такова n и всяко просто число p.",
+      "responseType": "written",
+      "answer": "За всички n ≥ 2 и прости p е изпълнено f(n + p) ≠ f(n).",
+      "solution": "По публикувания сборник означаваме с φ функцията на Ойлер. Сред числата от 0 до n има \\(n+1-\\varphi(n)\\) числа, които не са взаимно прости с n. На всяко r съответства n − r, така че \\(2f(n)=n(n+1-\\varphi(n))\\). Ако f(n) = f(n + p), и n, и n + p делят \\(2f(n)<n(n+p)\\). Значи не са взаимно прости и n = kp.\n\nОт взаимната простота на k и k + 1 имаме \\(kp+1-\\varphi(kp)=(k+1)x\\) и \\(kp+p+1-\\varphi(kp+p)=kx\\) за цяло 0 < x < p. Изваждаме и получаваме \\(x=\\varphi(kp+p)-\\varphi(kp)-p\\). И двете стойности на φ се делят на p − 1, т.е. \\(x\\equiv-1\\pmod{p-1}\\).\n\nПри p = 2 имаме x = 1 и \\(\\varphi(2k+2)=k+3>k+1\\), невъзможно. При p = 3 също x = 1 и \\(\\varphi(3k+3)=2k+4>2k+2\\), невъзможно. Затова p ≥ 5 и x = p − 2. Получаваме \\(\\varphi(kp)=2k+3-p\\) и \\(\\varphi(kp+p)=2k+1+p\\). Ако p дели k, първата стойност се дели на p, т.е. p дели 3. Аналогично p не дели и k + 1.\n\nПоставяме \\(h=(p-1)/2\\ge2\\). От мултипликативността следва \\(k+1=h(\\varphi(k)+1)=h(\\varphi(k+1)-1)\\). Двете стойности на φ се различават с 2, затова поне една не се дели на 4. За съответното t = k или k + 1 това означава t = 1, 2, 4 или \\(t=q^i,2q^i\\) с нечетно просто q и i ≥ 1. При t = 1, 2, 4 пряката проверка не дава цяло h ≥ 2, удовлетворяващо и двете равенства.\n\nРазписваме последните случаи. Ако \\(k=q^i\\), тогава \\(\\varphi(k)\\ge2k/3\\), така че \\(h(\\varphi(k)+1)>k+1\\). Ако \\(k=2q^i\\), тогава \\(\\varphi(k)\\ge k/3\\), значи h < 3. При h = 2 обаче k + 1 би било четно.\n\nАко \\(k+1=q^i\\) или \\(2q^i\\), то нечетното число \\(q^{i-1}(q-1)-1\\) дели \\(2q^i\\). При i ≥ 2 то е по-голямо от 1 и взаимно просто с 2q, което е невъзможно. При i = 1 получаваме, че q − 2 дели 2q, следователно q = 3. Тогава k + 1 е 3 или 6, но нито в един от тези случаи разликата \\(\\varphi(k+1)-\\varphi(k)\\) не е 2. Полученото противоречие завършва доказателството.",
+      "images": []
+    },
+    {
+      "id": "BMO-2010-SELECTION-01",
+      "title": "Просто число и куб",
+      "type": "arithmetic",
+      "topic": "Просто число и куб",
+      "problemTypes": [
+        "A5",
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички естествени числа n и всички прости числа p, за които е изпълнено n³ − p⁵ = p⁶ + 3n −2.",
+      "responseType": "written",
+      "answer": "n = 10 и p = 3.",
+      "solution": "Пишем (n − 1)²(n + 2) = p⁵(p + 1). При p = 3 намираме n = 10, а p = 2 отпада пряко. Иначе p⁵ дели един от двата множителя, понеже n − 1 и n + 2 се различават с 3. Значи p⁵ ≤ (n − 1)² < n², така че n > p². Но p³ − p² − p − 3 > 0 дава n(p⁵ − 3) > p⁶ + p⁵ − 2 и n³ > np⁵, противоречие.",
+      "images": []
+    },
+    {
+      "id": "BMO-2010-SELECTION-02",
+      "title": "Разлики на хорди",
+      "type": "geometry",
+      "topic": "Разлики на хорди",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Изпъкналият четириъгълник ABCD е вписан в окръжност с диаметър AC. Известно е, че точката A лежи върху по-малката дъга BD. Да се докаже, че |AB −AD| ≥|CB −CD|.",
+      "responseType": "written",
+      "answer": "Неравенството е изпълнено.",
+      "solution": "В остроъгълния BCD с ортоцентър H триъгълниците BDH и DBA са еднакви. От включването на BDH в BCD следва по периметри BA + AD ≤ BC + CD. Понеже AC е диаметър, AB² + BC² = AD² + DC². Следователно |AB − AD|(AB + AD) = |CB − CD|(CB + CD). Делим и използваме неравенството.",
+      "images": []
+    },
+    {
+      "id": "BMO-2010-SELECTION-03",
+      "title": "Сума без делими събираеми",
+      "type": "arithmetic",
+      "topic": "Сума без делими събираеми",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички взаимнопрости естествени числа a и b със следното свойство: Съществува естествено число N, такова, че всяко естествено число, по-голямо от N, се представя във вида \\(\\sum a^ib^j\\), където i и j са цели неотрицателни числа и нито едно събираемо в сумата не дели друго събираемо.",
+      "responseType": "written",
+      "answer": "2 и 3, с точност до размяна.",
+      "solution": "За 2 и 3 използваме индукция от 1, 2, 3. При четно M удвояваме представянето на M/2. При нечетно вземаме най-голямата степен 3ᵏ ≤ M и представяме четната разлика чрез удвояване. Всички членове са четни и с показател на 3 под k, така че добавяме 3ᵏ. Обратно, ако M не се представя, то и \\(Ma^nb^n\\) не се представя. Показателите на всяка основа са различни, затова най-малките са поне n и можем да съкратим. Значи и 2 и 3 трябва да са представими, което определя основите.",
+      "images": []
+    },
+    {
+      "id": "BMO-2010-SELECTION-04",
+      "title": "Функция върху положителните рационални числа",
+      "type": "algebra",
+      "topic": "Функция върху положителните рационални числа",
+      "problemTypes": [
+        "E3",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички функции f : ℚ⁺ →ℚ⁺ такива, че \\(f(m^{2010}+f(n))=m^{10}f^{40}(m^{50})+n\\) за произволни m, n ∈ℚ⁺ (ℚ⁺ е множеството на рационалните положителни числа).",
+      "responseType": "written",
+      "answer": "f(n) = n.",
+      "solution": "Нека a = 2010, b = 40, c = 50, d = 10, α = f(1) и β = αᵇ + 1. Две замествания с m = 1 дават f(n + β) = f(n) + β и така за всяко цяло кратно. По биномната формула избираме естествено e с \\(D_j=(m+e)^j-m^j\\) кратно на β за j = a,c. Сравняваме уравненията за m и m + e при n = 1 и получаваме \\(D_a=(m+e)^d(x+D_c)^b-m^dx^b\\) за \\(x=f(m^c)\\). Дясната страна е строго растяща по x ≥ 0 и равенството важи за x = mᶜ, защото a = bc + d. Значи f(mᶜ) = mᶜ и f(mᵃ + f(n)) = mᵃ + n. С n = 1 и индукция f(1 + kmᵃ) = 1 + kmᵃ. Всяко p/q е такова kmᵃ при m = 1/q, k = pqᵃ⁻¹. От β = 2 пренасяме резултата и под 1. Проверката е пряка.",
+      "images": []
+    },
+    {
+      "id": "BMO-2010-SELECTION-05",
+      "title": "Ъглополовяща през допирна точка",
+      "type": "geometry",
+      "topic": "Ъглополовяща през допирна точка",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е правоъгълен △ABC с прав ъгъл при върха C и височина CH (H ∈ AB). Окръжност k се допира до отсечката BH в точка D, до височината CH и до описаната около △ABC окръжност. Да се докаже, че CD е ъглополовяща на ∠BCH.",
+      "responseType": "written",
+      "answer": "CD е ъглополовяща на ∠BCH.",
+      "solution": "Нека E,F са допирните точки с CH и описаната окръжност, а C₁ е втората ѝ пресечна точка с CH. Дъгите AC и AC₁ са равни. Дъгата EF в k е 2∠FEC, т.е. равна по мярка на сбора на дъгите CF и AC₁, значи на AF. По допирането A,E,F са колинеарни. Имаме ∠AFC = ∠ACE и △ACE ∼ △AFC. Значи AC² = AE·AF = AD². Тогава ∠HCD = ∠ACD − ∠ACH = ∠ADC − ∠ABC = ∠BCD.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2010-SELECTION-05-solution.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2010-SELECTION-05-solution.png",
+          "role": "solution",
+          "width": 532,
+          "height": 468,
+          "alt": "Височината CH, окръжността k и допирните точки D, E и F."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2010-SELECTION-06",
+      "title": "Нечетна степен след добавяне на единица",
+      "type": "arithmetic",
+      "topic": "Нечетна степен след добавяне на единица",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички естествени числа x и y, за които числото \\(3^x7^y\\) + 1 е нечетна степен, по-голяма от 1, на естествено число.",
+      "responseType": "written",
+      "answer": "x = 2, y = 1.",
+      "solution": "Пишем \\(3^x7^y=(z-1)A\\) за \\(A=1+z+\\cdots+z^{n-1}\\). Ако n се дели на 3 или 7, свеждаме до съответната степен. При n = 3 имаме z ≡ 1 по модул 3 и A ≡ 3 по модул 9. Понеже НОД(z − 1,A) = 3 и A > 3, следва \\(z-1=3^{x-1}\\) и \\(3^{x-1}(3^{x-2}+1)=7^y-1\\). За x = 2 получаваме y = 1. За x > 2 по модул 9 следва 3 дели y, значи 19 дели дясната страна. Показателят на 3 по модул 19 е 18, така че x − 2 ≡ 9 по модул 18. Тогава 3⁹ + 1 дели левия израз и е кратно на 7, противоречие. При n = 7 имаме z ≡ 1 по модули 3 и 7 и A ≡ 7 по модул 49, A ≡ 1 по модул 3, което изисква A = 7. В останалия случай n е взаимнопросто с 6 и 7. По Ферма z ≡ 1 по модули 3 и 7, значи A ≡ n и не се дели на никое от двете числа.",
+      "images": []
+    },
+    {
+      "id": "BMO-2010-SELECTION-07",
+      "title": "Циклична сума на корени",
+      "type": "algebra",
+      "topic": "Циклична сума на корени",
+      "problemTypes": [
+        "E1",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че ако a, b и c са страни на триъгълник, то \\(\\sqrt{\\frac ab}-\\sqrt{\\frac ba}+\\sqrt{\\frac bc}-\\sqrt{\\frac cb}+\\sqrt{\\frac ca}-\\sqrt{\\frac ac}<\\frac1{10}\\).",
+      "responseType": "written",
+      "answer": "Сумата е по-малка от 1/10.",
+      "solution": "След циклична смяна и мащабиране c = 1, x = √a, y = √b ≤ 1 и x ≤ 1. Сумата е (x − y)(1 − x)(1 − y)/(xy). При x ≤ y сме готови. Иначе x² + y² > 1 ограничава сумата отгоре с (x − y)xy/((1 + x)(1 + y)). Понеже (x − 1)(2x + 1 − y) ≤ 0, имаме (x − y)x/(1 + x) ≤ (1 − y)/2. Така получаваме y(1 − y)/(2(1 + y)) ≤ 3/2 − √2 < 1/10 от (y − √2 + 1)² ≥ 0.",
+      "images": []
+    },
+    {
+      "id": "BMO-2010-SELECTION-08",
+      "title": "Десни завои на куц топ",
+      "type": "logic",
+      "topic": "Десни завои на куц топ",
+      "problemTypes": [
+        "D1",
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Куц топ е шахматна фигура, която от всяко поле може да направи ход само в друго поле, което има обща страна с първото. За 100 хода куц топ преминал през всички полета на шахматна дъска 10 × 10 точно по веднъж, връщайки се с последния си ход в първоначалното поле. Да се докаже, че някои два последователни хода на топа са били завои надясно.",
+      "responseType": "written",
+      "answer": "Има два последователни десни завоя.",
+      "solution": "Свързваме центровете и оцветяваме вътрешността на контура в бяло, а останалото от квадрата 9×9 в черно. Ако всяко бяло квадратче има поне два бели съседа, получаваме цикъл от квадратчета. Той би изолирал вътрешни точки от пътя, противно на обхождането. Значи има висящо бяло квадратче с един съсед. Аналогично има висящо черно, при това и извън периферията, иначе черните области биха разделили белите. Двата цвята се обхождат в противоположни посоки. Висящо квадратче от цвета, обхождан по часовника, дава два поредни десни завоя.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2010-FINAL-01",
+      "paperId": "BMO-2010-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "credit": "БОМ · Саудитска Арабия · превод от английски на български · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2010-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3ae90c4a058f670e7549f7699b18fb5c8b8018301450ecc0f1695b4eba5f99cd"
+        },
+        {
+          "label": "Издание с условия и дата, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2010-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bcd19718b5372e86ad23de655f45dc3e312f9f33a1c5474aa4143c1badf9d720"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2010-FINAL-02",
+      "paperId": "BMO-2010-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "credit": "БОМ · Сърбия · превод от английски на български · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2010-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3ae90c4a058f670e7549f7699b18fb5c8b8018301450ecc0f1695b4eba5f99cd"
+        },
+        {
+          "label": "Издание с условия и дата, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2010-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bcd19718b5372e86ad23de655f45dc3e312f9f33a1c5474aa4143c1badf9d720"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2010-FINAL-03",
+      "paperId": "BMO-2010-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "credit": "БОМ · Румъния · превод от английски на български · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2010-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3ae90c4a058f670e7549f7699b18fb5c8b8018301450ecc0f1695b4eba5f99cd"
+        },
+        {
+          "label": "Издание с условия и дата, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2010-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bcd19718b5372e86ad23de655f45dc3e312f9f33a1c5474aa4143c1badf9d720"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2010-FINAL-04",
+      "paperId": "BMO-2010-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "credit": "БОМ · Турция · превод от английски на български · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2010-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3ae90c4a058f670e7549f7699b18fb5c8b8018301450ecc0f1695b4eba5f99cd"
+        },
+        {
+          "label": "Издание с условия и дата, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2010-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bcd19718b5372e86ad23de655f45dc3e312f9f33a1c5474aa4143c1badf9d720"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2010-SELECTION-01",
+      "paperId": "BMO-2010-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Петьр Бойваленков · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2010-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "318afa4562ea94f958e15d8db62f7a31f645c656e8d6722832db266b62d3586a"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2010-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "abd85ba2a9e44bfb286b50a4dd96931240ee449f75d710325703bf2d904ea20d"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2010-SELECTION-02",
+      "paperId": "BMO-2010-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Николай Белухов · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2010-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "318afa4562ea94f958e15d8db62f7a31f645c656e8d6722832db266b62d3586a"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2010-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "abd85ba2a9e44bfb286b50a4dd96931240ee449f75d710325703bf2d904ea20d"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2010-SELECTION-03",
+      "paperId": "BMO-2010-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Емил Колев · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2010-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "318afa4562ea94f958e15d8db62f7a31f645c656e8d6722832db266b62d3586a"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2010-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "abd85ba2a9e44bfb286b50a4dd96931240ee449f75d710325703bf2d904ea20d"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2010-SELECTION-04",
+      "paperId": "BMO-2010-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Николай Николов · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2010-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "318afa4562ea94f958e15d8db62f7a31f645c656e8d6722832db266b62d3586a"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2010-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "abd85ba2a9e44bfb286b50a4dd96931240ee449f75d710325703bf2d904ea20d"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2010-SELECTION-05",
+      "paperId": "BMO-2010-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Български математически състезания · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2010-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "318afa4562ea94f958e15d8db62f7a31f645c656e8d6722832db266b62d3586a"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2010-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "abd85ba2a9e44bfb286b50a4dd96931240ee449f75d710325703bf2d904ea20d"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2010-SELECTION-06",
+      "paperId": "BMO-2010-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Стоян Боев · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2010-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "318afa4562ea94f958e15d8db62f7a31f645c656e8d6722832db266b62d3586a"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2010-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "abd85ba2a9e44bfb286b50a4dd96931240ee449f75d710325703bf2d904ea20d"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2010-SELECTION-07",
+      "paperId": "BMO-2010-SELECTION",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Николай Николов · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2010-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "318afa4562ea94f958e15d8db62f7a31f645c656e8d6722832db266b62d3586a"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2010-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "abd85ba2a9e44bfb286b50a4dd96931240ee449f75d710325703bf2d904ea20d"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2010-SELECTION-08",
+      "paperId": "BMO-2010-SELECTION",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Николай Белухов · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2010-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "318afa4562ea94f958e15d8db62f7a31f645c656e8d6722832db266b62d3586a"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2010-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "abd85ba2a9e44bfb286b50a4dd96931240ee449f75d710325703bf2d904ea20d"
+        }
+      ]
+    }
+  ]
+}

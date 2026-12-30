@@ -1,0 +1,576 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2013,
+  "problems": [
+    {
+      "id": "BMO-2013-FINAL-01",
+      "title": "Проекции върху две допирни хорди",
+      "type": "geometry",
+      "topic": "Проекции върху две допирни хорди",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В △ABC външновписаната окръжност срещу върха A се допира до AB в точка P и до AC в точка Q, а външновписаната окръжност срещу върха B се допира до BA в точка M и до BC в точка N. Нека K е ортогоналната проекция на C върху MN и L е ортогоналната проекция на C върху PQ. Да се докаже, че четириъгълникът MKLP е вписан.",
+      "answer": "MKLP е вписан четириъгълник.",
+      "solution": "Нека I е център на вписаната окръжност, а T е проекцията му върху AB. От AI ⟂ PQ и BI ⟂ MN следва AI ∥ CL и BI ∥ CK. Значи ∠KCL = ∠AIB, ∠QCL = ∠QAI = ∠IAT и ∠NCK = ∠NBI = ∠IBT.\n\nОт подобията QCL ∼ IAT и NCK ∼ IBT имаме CL/CQ = AT/AI и CK/CN = BT/BI. При полупериметър p, CQ = BT = p − b и CN = AT = p − a, откъдето CL · AI = CK · BI. Тогава KCL ∼ AIB и ∠KLP + ∠PMK = (90° + ∠ABI) + (90° − ∠ABI) = 180°.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2013-FINAL-01-solution-1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2013-FINAL-01-solution-1.png",
+          "role": "solution",
+          "alt": "Ортогоналните проекции K, L и T и допирните точки на двете външновписани окръжности.",
+          "width": 966,
+          "height": 696
+        }
+      ]
+    },
+    {
+      "id": "BMO-2013-FINAL-02",
+      "title": "Пета степен и степен на четири",
+      "type": "arithmetic",
+      "topic": "Пета степен и степен на четири",
+      "problemTypes": [
+        "A5",
+        "E2",
+        "E5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят всички естествени числа x, y и z, за които \\(x^5+4^y=2013^z\\).",
+      "answer": "Няма решения в естествени числа.",
+      "solution": "По модул 11 степените на 4 дават 4, 5, 9, 3 и 1, а петите степени дават 0, 1 или 10. Значи \\(4^y\\equiv1\\pmod{11}\\), тоест y = 5t. Слагаме \\(a=4^t\\) и разлагаме \\(x^5+a^5=(x+a)(x^4-ax^3+a^2x^2-a^3x+a^4)\\).\n\nПонеже x е нечетно, x и a са взаимнопрости. Общ делител на множителите дели \\(5a^4\\), а 5 не дели 2013. По модул 3 вторият множител е \\(5a^4\\), тъй като 3 дели x + a. Значи \\(3^z\\) дели x + a. Ако x + a няма делител 11 или 61, то \\(x+a=3^z\\) и \\(2013^z<(x+a)^5=243^z\\), невъзможно. Иначе \\(x+a\\ge33^z\\) и \\(2013^z\\ge(x+a)^5/16\\ge33^{5z}/16>2013^z\\), пак противоречие.",
+      "images": []
+    },
+    {
+      "id": "BMO-2013-FINAL-03",
+      "title": "Функция на три положителни променливи",
+      "type": "algebra",
+      "topic": "Функция на три положителни променливи",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека S е множеството от реалните положителни числа. Да се намерят всички функции f : S³ → S, за които за всички реални положителни числа x, y, z и k са изпълнени следните три условия: a) xf(x, y, z) = zf(z, y, x); b) f(x, ky, k²z) = kf(x, y, z); c) f(1, k, k + 1) = k + 1.",
+      "answer": "\\(f(x,y,z)=\\frac{y+\\sqrt{y^2+4xz}}{2x}\\).",
+      "solution": "От b) и c) имаме \\(f(1,tk,t^2(k+1))=t(k+1)\\). За произволни положителни a и b поставяме \\(tk=a,\\ t^2(k+1)=b\\). Тогава \\(t=(-a+\\sqrt{a^2+4b})/2>0\\), \\(k=a/t\\) и \\(f(1,a,b)=a+t\\).\n\nПо a) получаваме \\(f(b,a,1)=(a+\\sqrt{a^2+4b})/(2b)\\). По b) \\(f(b,a,c)=\\sqrt c\\,f(b,a/\\sqrt c,1)\\), което дава формулата. Заместването в трите равенства я потвърждава.",
+      "images": []
+    },
+    {
+      "id": "BMO-2013-FINAL-04",
+      "title": "Слабо-приятелски цикли и три стаи",
+      "type": "logic",
+      "topic": "Слабо-приятелски цикли и три стаи",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Някои от участниците в математическо състезание са приятели, като приятелството е взаимно, т.е. ако A е приятел на B, то и B е приятел на A. Ще казваме, че n различни участници \\(A_1,A_2\\ldots,A_n,\\ n\\ge3\\), образуват слабо-приятелски цикъл, ако \\(A_i\\) не е приятел на \\(A_{i+1}\\) за всяко 1 ≤i ≤n (\\(A_{n+1}=A_1\\)), а всички останали двойки в цикъла са приятели. Известно е, че е в сила следното: за всеки участник C и за всеки слабо-приятелски цикъл S от участници, който не включва C, множеството D ⊂S от участници, които не са приятели на C, има най-много един елемент. Да се докаже, че участниците в това състезание могат да бъдат разположени в три стаи така, че всеки двама в една и съща стая са приятели.",
+      "answer": "Участниците могат да се разпределят в три стаи.",
+      "solution": "Свързваме точно участниците, които не са приятели. Ще докажем, че в графа има връх със степен най-много 2. Иначе избираме най-дълъг индуциран път P. Единият му край u има поне двама съседи извън пътя, например \\(u_1,u_2\\). Всеки има и друг съсед по P, защото иначе удължаваме пътя.\n\nНека \\(w_i\\) е най-близкият до u такъв друг съсед на \\(u_i\\). Можем да приемем, че \\(w_1\\) е преди или съвпада с \\(w_2\\). Участъкът от u до \\(w_2\\) с върха \\(u_2\\) е индуциран цикъл, а \\(u_1\\) има в него поне двама съседи, u и \\(w_1\\). Това противоречи на условието.\n\nПри най-много три върха разпределението е ясно. Премахваме връх със степен най-много 2. Условието се запазва и по индукция останалите могат да се разпределят в три стаи. В поне една няма съсед на премахнатия връх и го настаняваме там.",
+      "images": []
+    },
+    {
+      "id": "BMO-2013-SELECTION-01",
+      "title": "Вписани центрове при петите на височините",
+      "type": "geometry",
+      "topic": "Вписани центрове при петите на височините",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(A_1\\), \\(B_1\\) и \\(C_1\\) са петите на височините през върховете A, B и C на остроъгълен △ABC. Да се докаже, че точките A, B и центровете на вписаните окръжности в △A\\(B_1\\)\\(C_1\\) и △B\\(C_1\\)\\(A_1\\) лежат на една окръжност.",
+      "responseType": "written",
+      "answer": "Четирите точки лежат на една окръжност.",
+      "solution": "Нека Iₐ, Iᵦ и I са центровете в AB₁C₁, BA₁C₁ и ABC. От подобието на първия с ABC имаме AIₐ/AI = cos α, така че IIₐ/IA = 2sin²(α/2). Аналогично IIᵦ/IB = 2sin²(β/2). В ABI по синусовата теорема IA sin(α/2) = IB sin(β/2). Значи IA·IIₐ = IB·IIᵦ, което доказва твърдението.",
+      "images": []
+    },
+    {
+      "id": "BMO-2013-SELECTION-02",
+      "title": "Три множества с непресичащи се суми",
+      "type": "arithmetic",
+      "topic": "Три множества с непресичащи се суми",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички ненаредени тройки (A, B, C) от непразни множества от цели числа такива, че A ∪B ∪C = ℤ, а A + B, B + C и C+A са две по две непресичащи се множества (X+Y = {x+y|x ∈ X, y ∈ Y }).",
+      "responseType": "written",
+      "answer": "Трите класа остатъци по модул 3.",
+      "solution": "За a ∈ A, b ∈ B и c ∈ C непременно a + b − c ∈ C, иначе a + b би попаднало в още една сума. Аналогично b + c − a ∈ A и c + a − b ∈ B. Избираме след размяна два съседни елемента b ∈ B и b + 1 ∈ C. Тогава за всяко a ∈ A имаме a − 1 ∈ C и a + 1 ∈ B. Повтаряме със съседни елементи от C и A, после от A и B. Получаваме периодично редуване A,B,C. Класовете изпълняват условието.",
+      "images": []
+    },
+    {
+      "id": "BMO-2013-SELECTION-03",
+      "title": "Степени на върхове в граф",
+      "type": "logic",
+      "topic": "Степени на върхове в граф",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В граф с 2013 върха измежду всеки 50 върха има два, които не са свързани с ребро. Да се докаже, че съществуват поне 41 върха, всеки от които е от степен най-много 1972.",
+      "responseType": "written",
+      "answer": "Поне 41 върха имат степен до 1972.",
+      "solution": "Иначе поне 1973 върха имат степен поне 1973. Всеки от тях пропуска най-много 39 други. Избираме ги последователно, всеки свързан с всички предишни. След k избора остават поне 2013 − 40k общи съседи. Дори за k = 49 това са 53 > 40, т.е. можем да изберем и петдесети. Получаваме забранена пълна група от 50.",
+      "images": []
+    },
+    {
+      "id": "BMO-2013-SELECTION-04",
+      "title": "Куб на разлика",
+      "type": "arithmetic",
+      "topic": "Куб на разлика",
+      "problemTypes": [
+        "A5",
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Съществуват ли естествени числа m и n, за които (m² + n)(n² + m) = 2(m −n)³?",
+      "responseType": "written",
+      "answer": "Не.",
+      "solution": "Трябва m > n. От четворното произведение като разлика на квадрати получаваме (m² + n + n² + m)² = (m − n)²[8(m − n) + (m + n − 1)²]. Скобата е квадрат, чийто корен е m + n − 1 + 2s за естествено s. Оттук s(m + n − 1 + s) = 2(m − n), следователно s < 2. За s = 1 имаме m = 3n, но тогава лявата страна надминава 27n³, а дясната е 16n³.",
+      "images": []
+    },
+    {
+      "id": "BMO-2013-SELECTION-05",
+      "title": "Две множества от тройки по прост модул",
+      "type": "arithmetic",
+      "topic": "Две множества от тройки по прост модул",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека p > 3, p ≡ 3 (mod 4), е фиксирано просто число. Означаваме с S₁(p) множеството от наредените тройки (a, b, c) ∈ℤ³, за които числото a²b² + b²c² + c²a² + 1 се дели на p, и с S₂(p) множеството от наредените тройки (a, b, c) ∈ℤ³, за които числото a²b²c²(a² + b² + c² + a²b²c²) се дели на p. Да се докаже, че S₁(p) не е подмножество на S₂(p).",
+      "responseType": "written",
+      "answer": "S₁(p) е непразно и не се пресича със S₂(p).",
+      "solution": "Работим по модул p, където −1 не е квадрат. Избираме c² различно от 0 и 1. За 0 ≤ a ≤ (p − 1)/2 функцията f(a) = −(a²c² + 1)/(a² + c²) е определена и инективна, защото равенството на стойности дава (a₁² − a₂²)(c⁴ − 1) = 0. Стойностите и квадратите са по (p + 1)/2, затова някоя стойност е b² и получаваме тройка в S₁. За обща тройка никое число не може да е нула. Изваждаме първото равенство, умножено по a², от второто след съкращаване с (abc)² и получаваме (1 − a⁴)(b² + c²) = 0. Значи a² = 1, откъдето (1 + b²)(1 + c²) = 0, невъзможно.",
+      "images": []
+    },
+    {
+      "id": "BMO-2013-SELECTION-06",
+      "title": "Ортоцентър и две равнобедрени конфигурации",
+      "type": "geometry",
+      "topic": "Ортоцентър и две равнобедрени конфигурации",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В △ABC точките D, E и F съответно от страните BC, CA и AB са такива, че AF = EF и BF = DF. Да се докаже, че ортоцентърът на △ABC лежи на окръжността, описана около △CDE.",
+      "responseType": "written",
+      "answer": "Ортоцентърът лежи на описаната около CDE окръжност.",
+      "solution": "В означенията на решението буквите D и E са разменени. Нека A₁ и B₁ са петите на височините от A и B, M — средата на AB, а H — ортоцентърът. Ако E = A₁, то F = M и D = B₁, така че твърдението е непосредствено. Иначе разглеждаме E на BA₁, като другият случай е аналогичен. От симетралите през F следва B₁D/A₁E = (B₁D/MF)(MF/A₁E) = (AB₁/AM)(MB/BA₁) = AB₁/BA₁. По подобие AB₁H ∼ BA₁H последното е B₁H/HA₁. Следователно △B₁DH ∼ △A₁EH и ∠B₁DH = ∠A₁EH. Така DCEH е вписан.",
+      "images": []
+    },
+    {
+      "id": "BMO-2013-SELECTION-07",
+      "title": "Единствено покритие с полиомино",
+      "type": "geometry",
+      "topic": "Единствено покритие с полиомино",
+      "problemTypes": [
+        "C4",
+        "C3",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека P е полиомино със следните свойства: (1) поне един правоъгълник може да бъде покрит с копия на P; (2) за всеки правоъгълник, който може да бъде покрит с копия на P, това покритие е единствено с точност до симетриите, които запазват правоъгълника. Да се докаже, че P е квадрат.",
+      "responseType": "written",
+      "answer": "P е квадрат.",
+      "solution": "От покритие на a×b получаваме квадрат ab×ab. Избираме минимален покриваем квадрат. Ако никоя плочка не пресича вертикалната ос, по диагонална симетрия същото важи за хоризонталната, което дава по-малък квадрат. Пресичащата ос плочка се запазва при отражението. Получаваме вертикална и хоризонтална симетрия на P.\n\nКопието R в долния ляв ъгъл се запазва и от диагоналната симетрия. Следователно съдържа четирите ъгъла на ограждащ квадрат m×m. Ако липсва клетка по долната страна, друга плочка трябва да я покрива. Нейният най-долен ред също има две клетки на разстояние m − 1, което не се побира в празнината. Така целият контур е в R, а за друга такава плочка вътре няма място. Значи R е квадрат.",
+      "images": []
+    },
+    {
+      "id": "BMO-2013-SELECTION-08",
+      "title": "Функция на произведение и сбор",
+      "type": "algebra",
+      "topic": "Функция на произведение и сбор",
+      "problemTypes": [
+        "E3",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички функции f : ℝ →ℝ, такива, че f(−1) ≠ 0 и f(xy + 1) = f(x)f(y) + f(x + y) за произволни x, y ∈ℝ.",
+      "responseType": "written",
+      "answer": "f(x) = x − 1.",
+      "solution": "С g = f + 1 и C = g(−1) − 1 ≠ 0 имаме g(1 + xy) − g(x + y) = (g(x) − 1)(g(y) − 1). При y = −1 следва g(1 − x) − g(x − 1) = C(g(x) − 1). При x = 1,0,2 получаваме g(1) = 1, g(0) = 0, g(2) = 2. Събираме равенствата за 1 − x и 1 + x и получаваме g(x) + g(2 − x) = 2.\n\nЗа u + v = 1 сравняваме двойките (u,v) и (2 − u,2 − v). Получаваме g(uv + 3) − g(uv + 1) = g(3) − g(1). Числото uv + 1 пробягва всички x ≤ 5/4. При x = 0 разликата е 2 и чрез симетрията g(x + 2) = g(x) + 2 за всички x. Значи g е нечетна. Събирането за (−x,y) и (x,−y) дава g(1 − xy) = 1 − g(x)g(y), откъдето g(1 + xy) = 1 + g(x)g(y). След заместване g е адитивна и мултипликативна. Тя е неотрицателна върху квадратите и следователно монотонна и линейна. Значи g(x) = x, а f(x) = x − 1 се проверява пряко.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2013-FINAL-01",
+      "paperId": "BMO-2013-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "България, Александър Иванов · СМБ · Агрос",
+      "citations": [
+        {
+          "label": "Условие, с. 33",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=33",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 157",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=157",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2013-FINAL-02",
+      "paperId": "BMO-2013-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Сърбия · СМБ · Агрос",
+      "citations": [
+        {
+          "label": "Условие, с. 33",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=33",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 157",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=157",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Продължение, с. 158",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=158",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2013-FINAL-03",
+      "paperId": "BMO-2013-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Великобритания · СМБ · Агрос",
+      "citations": [
+        {
+          "label": "Условие, с. 33",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=33",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 158",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=158",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2013-FINAL-04",
+      "paperId": "BMO-2013-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Сърбия · СМБ · Агрос",
+      "citations": [
+        {
+          "label": "Условие, с. 33",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=33",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 158",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=158",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Продължение, с. 159",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=159",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2013-SELECTION-01",
+      "paperId": "BMO-2013-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Емил Колев",
+      "citations": [
+        {
+          "label": "Условие, с. 31",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=31",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 150",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=150",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2013-SELECTION-02",
+      "paperId": "BMO-2013-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Български математически състезания",
+      "citations": [
+        {
+          "label": "Условие, с. 31",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=31",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 150",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=150",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2013-SELECTION-03",
+      "paperId": "BMO-2013-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Емил Колев",
+      "citations": [
+        {
+          "label": "Условие, с. 31",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=31",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 150",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=150",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2013-SELECTION-04",
+      "paperId": "BMO-2013-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Български математически състезания",
+      "citations": [
+        {
+          "label": "Условие, с. 31",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=31",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 151",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=151",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2013-SELECTION-05",
+      "paperId": "BMO-2013-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Български математически състезания",
+      "citations": [
+        {
+          "label": "Условие, с. 31",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=31",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 151",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=151",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2013-SELECTION-06",
+      "paperId": "BMO-2013-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Български математически състезания",
+      "citations": [
+        {
+          "label": "Условие, с. 31",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=31",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 152",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=152",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2013-SELECTION-07",
+      "paperId": "BMO-2013-SELECTION",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Николай Белухов",
+      "citations": [
+        {
+          "label": "Условие, с. 31",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=31",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 152",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=152",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2013-SELECTION-08",
+      "paperId": "BMO-2013-SELECTION",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Български математически състезания",
+      "citations": [
+        {
+          "label": "Условие, с. 31",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=31",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 153",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=153",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    }
+  ]
+}

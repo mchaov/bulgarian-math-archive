@@ -1,0 +1,244 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 1984,
+  "problems": [
+    {
+      "id": "BMO-1984-FINAL-01",
+      "title": "Средни на допълненията до 2",
+      "type": "algebra",
+      "topic": "Средни на допълненията до 2",
+      "problemTypes": [
+        "E2",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(\\alpha_1,\\alpha_2,\\dots,\\alpha_n,\\ n\\ge2\\), са такива положителни числа, че \\(\\alpha_1+\\alpha_2+\\dots+\\alpha_n=1\\). Да се докаже, че \\(\\frac{\\alpha_1}{1+\\alpha_2+\\alpha_3+\\dots+\\alpha_n}+\\frac{\\alpha_2}{1+\\alpha_1+\\alpha_3+\\dots+\\alpha_n}+\\dots+\\frac{\\alpha_n}{1+\\alpha_1+\\alpha_2+\\dots+\\alpha_{n-1}}\\ge\\frac{n}{2n-1}\\).",
+      "responseType": "written",
+      "answer": "Сборът е поне \\(\\frac{n}{2n-1}\\).",
+      "solution": "За всяко i имаме \\(\\frac{\\alpha_i}{2-\\alpha_i}=\\frac2{2-\\alpha_i}-1\\). След заместване е достатъчно \\(\\sum_{i=1}^n\\frac1{2-\\alpha_i}\\ge\\frac{n^2}{2n-1}\\).\n\nПолагаме \\(x_i=2-\\alpha_i>0\\). Сборът на тези числа е \\(2n-1\\), така че исканото е \\(\\frac{x_1+\\dots+x_n}{n}\\ge\\frac{n}{1/x_1+\\dots+1/x_n}\\), точно неравенството между средноаритметично и среднохармонично.",
+      "images": []
+    },
+    {
+      "id": "BMO-1984-FINAL-02",
+      "title": "Четири ортоцентъра",
+      "type": "geometry",
+      "topic": "Четири ортоцентъра",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(A_1A_2A_3A_4\\) е четириъгълник, около който може да се опише окръжност. Означаваме с \\(H_1,H_2,H_3\\) и \\(H_4\\) ортоцентровете съответно на триъгълниците \\(A_2A_3A_4,A_1A_3A_4,A_1A_2A_4\\) и \\(A_1A_2A_3\\). Да се докаже, че четириъгълниците \\(A_1A_2A_3A_4\\) и \\(H_1H_2H_3H_4\\) са еднакви.",
+      "responseType": "written",
+      "answer": "Четириъгълниците са еднакви.",
+      "solutionSteps": [
+        {
+          "step": 2,
+          "images": [
+            "BMO-1984-FINAL-02-solution-01.png"
+          ]
+        }
+      ],
+      "solution": "Нека P и Q са ортоцентровете на ABC и ABD във вписания четириъгълник ABCD. Тогава CP и DQ са перпендикулярни на AB. Ако O е центърът на окръжността, а S е средата на AB, то CP = 2OS, понеже CS и OP се пресичат в медицентъра на ABC. Аналогично DQ = 2OS. Значи PCDQ е успоредник.\n\nПрилагаме лемата към всяка двойка триъгълници с обща основа. Получаваме, че \\(A_1A_2\\) и \\(H_2H_1\\), \\(A_2A_3\\) и \\(H_3H_2\\), \\(A_3A_4\\) и \\(H_4H_3\\), \\(A_4A_1\\) и \\(H_1H_4\\) са успоредни и равни. Оттук следва еднаквостта.",
+      "images": [
+        {
+          "assetId": "BMO-1984-FINAL-02-solution-01.png",
+          "role": "solution",
+          "width": 350,
+          "height": 298,
+          "alt": "Чертеж към „Четири ортоцентъра“, с. 25, част 1 от 1."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1984-FINAL-03",
+      "title": "Съвпадащи крайни цифри на степени на пет",
+      "type": "arithmetic",
+      "topic": "Съвпадащи крайни цифри на степени на пет",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че за всяко цяло положително число m съществува цяло число n > m такова, че десетичният запис на \\(5^n\\) се получава от десетичния запис на \\(5^m\\) с добавяне на няколко цифри отляво.",
+      "responseType": "written",
+      "answer": "При k цифри на \\(5^m\\) става \\(n=m+\\phi(2^k)\\).",
+      "solution": "От \\(5^m<10^m\\) следва \\(k\\le m\\). По теоремата на Ойлер \\(5^{\\phi(2^k)}-1\\) се дели на \\(2^k\\). Умножаваме с \\(5^m\\) и получаваме кратно и на \\(5^k\\), следователно и на \\(10^k\\). Значи \\(5^{m+\\phi(2^k)}\\) има същите k крайни цифри като \\(5^m\\) и е по-голямо.",
+      "images": []
+    },
+    {
+      "id": "BMO-1984-FINAL-04",
+      "title": "Циклична система с квадрати на разлики",
+      "type": "algebra",
+      "topic": "Циклична система с квадрати на разлики",
+      "problemTypes": [
+        "E2",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички реални решения на системата \\(\\begin{cases}ax+by=(x-y)^2\\\\by+cz=(y-z)^2\\\\cz+ax=(z-x)^2\\end{cases}\\), където a, b, c са положителни числа.",
+      "responseType": "written",
+      "answer": "(0, 0, 0), (a, 0, 0), (0, b, 0) и (0, 0, c).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1984-FINAL-04-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1984-FINAL-04-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1984-FINAL-04-solution-03.png"
+          ]
+        }
+      ],
+      "solution": "Събираме уравненията и изразяваме поотделно ax, by и cz. Знаците на разликите ограничават възможните решения.\n\nС. 26 · 2/3\n\nС. 26 · 3/3",
+      "images": [
+        {
+          "assetId": "BMO-1984-FINAL-04-solution-01.png",
+          "role": "solution",
+          "width": 1138,
+          "height": 224,
+          "alt": "Доказателство към „Циклична система с квадрати на разлики“, с. 26, част 1 от 3."
+        },
+        {
+          "assetId": "BMO-1984-FINAL-04-solution-02.png",
+          "role": "solution",
+          "width": 771,
+          "height": 209,
+          "alt": "Доказателство към „Циклична система с квадрати на разлики“, с. 26, част 2 от 3."
+        },
+        {
+          "assetId": "BMO-1984-FINAL-04-solution-03.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 159,
+          "alt": "Доказателство към „Циклична система с квадрати на разлики“, с. 26, част 3 от 3."
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-1984-FINAL-01",
+      "paperId": "BMO-1984-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Гърция",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 25",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=25",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1984-FINAL-02",
+      "paperId": "BMO-1984-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Румъния",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 25",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=25",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1984-FINAL-03",
+      "paperId": "BMO-1984-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · България",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 26",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=26",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1984-FINAL-04",
+      "paperId": "BMO-1984-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Румъния",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 26",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=26",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    }
+  ]
+}

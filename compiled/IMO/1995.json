@@ -1,0 +1,236 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 1995,
+  "problems": [
+    {
+      "id": "IMO-1995-FINAL-01",
+      "title": "Три прави през точка от общата хорда",
+      "topic": "Три прави през точка от общата хорда",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C7",
+        "B5"
+      ],
+      "statement": "Нека \\(A,B,C,D\\) са четири различни точки върху права в този ред. Окръжностите с диаметри \\(AC\\) и \\(BD\\) се пресичат в \\(X,Y\\). Правата \\(XY\\) пресича \\(BC\\) в \\(Z\\). Нека \\(P\\) е точка на правата \\(XY\\), различна от \\(Z\\). Правата \\(CP\\) пресича окръжността с диаметър \\(AC\\) в \\(C,M\\), а правата \\(BP\\) пресича окръжността с диаметър \\(BD\\) в \\(B,N\\). Докажете, че правите \\(AM,DN,XY\\) минават през една точка.",
+      "answer": "Общата точка е на лъча \\(ZP\\) на разстояние \\(ZA\\cdot ZC/ZP\\) от \\(Z\\).",
+      "solution": "Вземаме \\(Z\\) за начало, \\(AD\\) за абсцисна ос, а перпендикулярната обща хорда за ординатна ос. Нека абсцисите са \\(a,b,c,d\\), а \\(P=(0,p)\\). По степен на точка \\(ac=bd\\). Понеже \\(AM\\perp CP\\), наклонът на \\(AM\\) е \\(c/p\\) и пресечната ордината е \\(-ac/p\\). Аналогично \\(DN\\perp BP\\) дава ордината \\(-bd/p\\), същото число.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-1995-FINAL-02",
+      "title": "Три реципрочни израза при произведение единица",
+      "topic": "Три реципрочни израза при произведение единица",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "A6",
+        "B5"
+      ],
+      "statement": "Нека \\(a,b,c\\) са положителни реални числа с \\(abc=1\\). Докажете, че \\(\\frac1{a^3(b+c)}+\\frac1{b^3(c+a)}+\\frac1{c^3(a+b)}\\ge\\frac32\\).",
+      "answer": "Долната граница е \\(3/2\\), достижима при \\(a=b=c=1\\).",
+      "solution": "Полагаме \\(x=1/a,y=1/b,z=1/c\\). Тогава \\(xyz=1\\) и първият член е \\(x^2/(y+z)\\), а останалите са аналогични. По Коши сумата е поне \\((x+y+z)^2/(2(x+y+z))=(x+y+z)/2\\ge3/2\\) по неравенството между средните.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-1995-FINAL-03",
+      "title": "Лицето като сума на три числа",
+      "topic": "Лицето като сума на три числа",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C2",
+        "C6",
+        "D2",
+        "B5"
+      ],
+      "statement": "Определете всички цели числа \\(n>3\\), за които съществуват \\(n\\) точки \\(A_1,\\ldots,A_n\\) в равнината, никои три на една права, и реални числа \\(r_1,\\ldots,r_n\\), такива че за \\(1\\le i<j<k\\le n\\) лицето на \\(\\triangle A_iA_jA_k\\) е \\(r_i+r_j+r_k\\).",
+      "answer": "Само \\(n=4\\).",
+      "solution": "За единичен квадрат вземаме всички \\(r_i=1/6\\). Достатъчно е да изключим пет точки. Никои две числа, например \\(r_4,r_5\\), не са равни: иначе към всяка страна на \\(A_1A_2A_3\\) последните две точки имат равни разстояния. Всяка от трите прави тогава е успоредна на \\(A_4A_5\\) или минава през средата ѝ. Две успоредни страни са невъзможни, а две през средата дават три колинеарни точки.\n\nВъв всеки изпъкнал четириъгълник сумите на числата на срещуположните върхове са равни чрез разрязване по двата диагонала. При изпъкнал петоъгълник по ред 12345 прилагаме това за 1234 и 5123 и получаваме \\(r_4=r_5\\). При изпъкнала обвивка 1234 и 5 вътре, нека 5 е в 234. Тогава 1254 е изпъкнал и заедно с 1234 дава \\(r_3=r_5\\).\n\nПри триъгълна обвивка 123 разлагането по вътрешна точка \\(i\\) дава \\(3r_i=-(r_1+r_2+r_3)\\), отново равенство на две числа. Така пет точки са невъзможни.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-1995-FINAL-04",
+      "title": "Най-голямо начало на циклична редица",
+      "topic": "Най-голямо начало на циклична редица",
+      "isWordProblem": false,
+      "type": "extrema",
+      "problemTypes": [
+        "B1",
+        "E5",
+        "E2",
+        "B5"
+      ],
+      "statement": "Намерете максималната стойност на \\(x_0\\), за която има редица \\(x_0,x_1,\\ldots,x_{1995}\\) от положителни реални числа с \\(x_0=x_{1995}\\), такава че за \\(i=1,\\ldots,1995\\) имаме \\(x_{i-1}+\\frac2{x_{i-1}}=2x_i+\\frac1{x_i}\\).",
+      "answer": "\\(2^{997}\\).",
+      "solution": "Уравнението има два възможни корена \\(x_i=x_{i-1}/2\\) или \\(x_i=1/x_{i-1}\\). За \\(t=\\log_2x\\) съответните ходове са \\(t\\mapsto t-1\\) и \\(t\\mapsto-t\\). При четен брой смени на знака остават нечетен брой единици с различни знаци и сборът им не е нула. При нечетен брой смени \\(2t_0\\) е сбор на най-много 1994 числа \\(\\pm1\\). Значи \\(t_0\\le997\\). При \\(t_0=997\\) правим 1994 изваждания и една смяна на знака.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-1995-FINAL-05",
+      "title": "Разстояние между върхове на шестоъгълник",
+      "topic": "Разстояние между върхове на шестоъгълник",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C3",
+        "C6",
+        "E2",
+        "B5"
+      ],
+      "statement": "Нека \\(ABCDEF\\) е изпъкнал шестоъгълник с \\(AB=BC=CD\\) и \\(DE=EF=FA\\), за който \\(\\angle BCD=\\angle EFA=\\pi/3\\). Нека \\(G,H\\) са точки във вътрешността на шестоъгълника, такива че \\(\\angle AGB=\\angle DHE=2\\pi/3\\). Докажете, че \\(AG+GB+GH+DH+HE\\ge CF\\).",
+      "answer": "\\(AG+GB+GH+DH+HE\\ge CF\\).",
+      "solution": "Триъгълниците \\(BCD,EFA\\) са равностранни. Така \\(BA=BD\\), \\(EA=ED\\), следователно отражението спрямо \\(BE\\) разменя \\(A,D\\). Образите \\(C',F'\\) на \\(C,F\\) образуват равностранни триъгълници съответно с \\(AB\\) и \\(DE\\). По неравенството на Птолемей \\(C'G\\cdot AB\\le C'A\\cdot GB+C'B\\cdot AG\\), т.е. \\(C'G\\le GB+AG\\). Аналогично \\(HF'\\le DH+HE\\). Остава \\(CF=C'F'\\le C'G+GH+HF'\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-1995-FINAL-06",
+      "title": "Подмножества със сума, кратна на p",
+      "topic": "Подмножества със сума, кратна на p",
+      "isWordProblem": false,
+      "type": "counting",
+      "problemTypes": [
+        "A5",
+        "D2",
+        "B5"
+      ],
+      "statement": "Нека \\(p\\) е нечетно просто число. Колко \\(p\\)-елементни подмножества \\(A\\) на \\(\\{1,2,\\ldots,2p\\}\\) има, за които сумата на елементите е кратна на \\(p\\)?",
+      "answer": "\\(\\frac1p\\left(\\binom{2p}{p}+2(p-1)\\right)\\).",
+      "solution": "Разделяме числата на първите и последните \\(p\\). Двете цели половини имат суми, кратни на \\(p\\), понеже \\(p\\) е нечетно. При останалите подмножества завъртаме циклично само първата половина. Ако са избрани \\(k\\) от нея, \\(1\\le k<p\\), всяко завъртане увеличава сумата по модул \\(p\\) с \\(k\\). Така се образуват групи по \\(p\\) подмножества с по едно подходящо. Отговорът е \\(2+(\\binom{2p}{p}-2)/p\\).",
+      "responseType": "written",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-1995-FINAL-01",
+      "paperId": "IMO-1995-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · първи ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1995/1995_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d8ec1f4cc3f033637f99b16f4d71b6cefbf8bf0f9f219375764a2ad1700804a6"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1995-FINAL-02",
+      "paperId": "IMO-1995-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · първи ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1995/1995_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d8ec1f4cc3f033637f99b16f4d71b6cefbf8bf0f9f219375764a2ad1700804a6"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1995-FINAL-03",
+      "paperId": "IMO-1995-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · първи ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1995/1995_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d8ec1f4cc3f033637f99b16f4d71b6cefbf8bf0f9f219375764a2ad1700804a6"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1995-FINAL-04",
+      "paperId": "IMO-1995-FINAL",
+      "position": "1@1.4",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · втори ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1995/1995_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d8ec1f4cc3f033637f99b16f4d71b6cefbf8bf0f9f219375764a2ad1700804a6"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1995-FINAL-05",
+      "paperId": "IMO-1995-FINAL",
+      "position": "2@1.5",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · втори ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1995/1995_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d8ec1f4cc3f033637f99b16f4d71b6cefbf8bf0f9f219375764a2ad1700804a6"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1995-FINAL-06",
+      "paperId": "IMO-1995-FINAL",
+      "position": "3@1.6",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · втори ден",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1995/1995_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d8ec1f4cc3f033637f99b16f4d71b6cefbf8bf0f9f219375764a2ad1700804a6"
+        }
+      ]
+    }
+  ]
+}

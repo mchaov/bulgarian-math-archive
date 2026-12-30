@@ -1,0 +1,1596 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 2007,
+  "problems": [
+    {
+      "id": "IMO-2007-FINAL-01",
+      "title": "Най-близка ненамаляваща редица",
+      "topic": "Най-близка ненамаляваща редица",
+      "isWordProblem": false,
+      "type": "patterns",
+      "problemTypes": [
+        "B1",
+        "E2",
+        "B5"
+      ],
+      "statement": "7 точки. Дадени са реални числа \\(a_1,a_2,\\ldots ,a_n\\). За всяко \\(i\\) \\((1\\le i\\le n)\\) дефинираме \\(d_i=\\max\\{a_j:1\\le j\\le i\\}-\\min\\{a_j:i\\le j\\le n\\}\\) и нека \\(d=\\max\\{d_i:1\\le i\\le n\\}\\). а) Да се докаже, че за произволни реални числа \\(x_1\\le x_2\\le \\ldots \\le x_n\\) е изпълнено \\(\\max\\{|x_i-a_i|:1\\le i\\le n\\}\\ge d/2\\). (∗) б) Да се докаже, че съществуват реални числа \\(x_1\\le x_2\\le \\ldots \\le x_n\\), за които в (∗) се достига равенство.",
+      "answer": "Минимумът е \\(d/2\\).",
+      "solution": "а) Избираме \\(p\\le q\\le r\\) с \\(d=d_q=a_p-a_r\\). Понеже \\(x_p\\le x_r\\), имаме \\((a_p-x_p)+(x_r-a_r)\\ge d\\). Поне едното събираемо е не по-малко от \\(d/2\\).\n\nб) Полагаме \\(x_i=\\max_{j\\le i}a_j-d/2\\). Редицата е ненамаляваща. Ако \\(x_i=a_j-d/2\\), то \\(0\\le a_j-a_i\\le d_i\\le d\\), откъдето \\(|x_i-a_i|\\le d/2\\). При \\(i=1\\) има равенство.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2007-FINAL-01-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2007-FINAL-01-solution1.png",
+          "role": "solution",
+          "alt": "Отклоненията в позициите p и r.",
+          "width": 675,
+          "height": 330
+        }
+      ]
+    },
+    {
+      "id": "IMO-2007-FINAL-02",
+      "title": "Ъглополовяща през връх на успоредник",
+      "topic": "Ъглополовяща през връх на успоредник",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Дадени са пет точки A, B, C, D и E, такива, че ABCD е успоредник и четириъгълникът BCED е вписан. Нека ℓ е права през A, която пресича отсечката DC във вътрешна точка F и правата BC в точка G. Нека освен това EF = EG = EC. Да се докаже, че ℓ е ъглополовящата на ∠ DAB.",
+      "answer": "\\(\\angle GAB=\\angle FAD\\).",
+      "solution": "Нека \\(K,L\\) са средите на \\(CF,CG\\). Тогава \\(EK,EL\\) са височини. При \\(CF<CG\\) е \\(KF<LC\\), откъдето \\(EK>EL\\) по Питагор. Понеже \\(\\angle EDC=\\angle EBC\\), правоъгълните \\(DEK,BEL\\) са подобни, значи \\(DK>BL\\). Получаваме \\(DF=DK-KF>BL-LC=BC=AD\\). Но \\(ADF\\) и \\(GCF\\) са подобни, т.е. \\(AD/DF=GC/CF>1\\), противоречие.\n\nПри \\(CF>CG\\) всички неравенства се обръщат и пак има противоречие. Значи \\(CF=CG\\) и \\(\\angle GAB=\\angle GFC=\\angle FGC=\\angle FAD\\).",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2007-FINAL-02-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2007-FINAL-02-solution1.png",
+          "role": "solution",
+          "alt": "Успоредникът и двете височини от E.",
+          "width": 720,
+          "height": 636
+        }
+      ]
+    },
+    {
+      "id": "IMO-2007-FINAL-03",
+      "title": "Приятелски клики в две стаи",
+      "topic": "Приятелски клики в две стаи",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "statement": "7 точки. Някои от участниците в математическо състезание са приятели. Считаме, че ако A е приятел на B, то и B е приятел на A. Група от участници се нарича клика, ако всеки двама от тях са приятели. (В частност, всяка група от по-малко от двама участници е клика.) Броят на участниците в една клика се нарича размер на кликата. Известно е, че максималният размер на клика в състезанието е четно число. Да се докаже, че участниците могат да бъдат разделени в две стаи така, че максималният размер на клика в едната стая е равен на максималния размер на клика в другата стая.",
+      "answer": "Такова разпределение винаги съществува.",
+      "solution": "Поставяме най-голяма клика \\(M\\) с размер \\(2m\\) в стая \\(A\\), останалите в \\(B\\). Докато максимумът в \\(A\\) е по-голям, местим по един от \\(A\\) в \\(B\\). Първият максимум намалява с 1, вторият расте най-много с 1. В края или са равни, или са \\(k=|A|\\) и \\(k+1\\). При това \\(k\\ge m\\), иначе в \\(B\\) биха били поне \\(m+1\\) от \\(M\\).\n\nАко някоя клика с размер \\(k+1\\) в \\(B\\) пропуска член на \\(M\\cap B\\), връщаме него в \\(A\\) и приключваме.\n\nИначе всяка такава клика съдържа \\(M\\cap B\\). Докато има такива клики, от някоя местим в \\(A\\) по един извън \\(M\\), възможно поради \\(|M\\cap B|\\le m<k+1\\). Максимумът в \\(B\\) спада до \\(k\\).\n\nВсеки в \\(A\\) е приятел на всички от \\(M\\cap B\\). Към всяка клика в \\(A\\) можем да добавим тези \\(2m-k\\) души, затова тя има размер най-много \\(k\\). Самите \\(k\\) от \\(A\\cap M\\) дават равенство.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2007-FINAL-03-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2007-FINAL-03-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2007-FINAL-03-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2007-FINAL-03-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2007-FINAL-03-solution1.png",
+          "role": "solution",
+          "alt": "Кликата M е разделена между двете стаи.",
+          "width": 915,
+          "height": 369
+        },
+        {
+          "assetId": "IMO-2007-FINAL-03-solution2.png",
+          "role": "solution",
+          "alt": "Участникът x е извън кликата C.",
+          "width": 915,
+          "height": 369
+        },
+        {
+          "assetId": "IMO-2007-FINAL-03-solution3.png",
+          "role": "solution",
+          "alt": "От кликата C местим участник извън M.",
+          "width": 915,
+          "height": 366
+        },
+        {
+          "assetId": "IMO-2007-FINAL-03-solution4.png",
+          "role": "solution",
+          "alt": "Кликата Q и останалите в B членове на M.",
+          "width": 915,
+          "height": 366
+        }
+      ]
+    },
+    {
+      "id": "IMO-2007-FINAL-04",
+      "title": "Равни лица по ъглополовящата при C",
+      "topic": "Равни лица по ъглополовящата при C",
+      "isWordProblem": false,
+      "type": "measurement",
+      "problemTypes": [
+        "C2",
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. В триъгълник ABC ъглополовящата на ∠ BCA пресича описаната около △ABC окръжност за втори път в точка R, симетралата на BC в точка P и симетралата на AC в точка Q. Точките K и L са среди съответно на страните BC и AC. Да се докаже, че триъгълниците RPK и RQL имат равни лица.",
+      "answer": "\\([RPK]=[RQL]\\).",
+      "solution": "При \\(AC=BC\\) имаме симетрия. Нека \\(AC<BC\\) и \\(O\\) е центърът на описаната окръжност. На чертежа \\(S=K\\), \\(T=L\\). От подобието на правоъгълните \\(CLQ,CKP\\) следва \\(QL/PK=CQ/CP\\) и \\(\\angle CPK=\\angle CQL\\).\n\nСледователно \\(OP=OQ\\) и симетралата на \\(CR\\) е симетрала и на \\(PQ\\). Така \\(RP=CQ\\), \\(RQ=CP\\). Понеже ъглите при \\(P,Q\\) имат равни синуси, \\([RQL]/[RPK]=(RQ/RP)(QL/PK)=1\\).",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2007-FINAL-04-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2007-FINAL-04-solution1.png",
+          "role": "solution",
+          "alt": "Симетралата на CR през O. На чертежа S е K, а T е L.",
+          "width": 627,
+          "height": 603
+        }
+      ]
+    },
+    {
+      "id": "IMO-2007-FINAL-05",
+      "title": "Делимост на квадрат от числото 4ab минус едно",
+      "topic": "Делимост на квадрат от числото 4ab минус едно",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "statement": "7 точки. Нека a и b са естествени числа. Да се докаже, че ако 4ab -1 дели \\((4a^2-1)^2\\), то a = b.",
+      "answer": "\\(a=b\\).",
+      "solution": "Ако има контрапример, избираме такъв с минимално \\(2a+b\\). По модул \\(4ab-1\\) е \\((4b^2-1)^2\\equiv(4b^2-(4ab)^2)^2=16b^4(4a^2-1)^2\\equiv0\\). Значи може да разменим \\(a,b\\) и от минималността \\(a<b\\).\n\nЧастното \\(r=(4a^2-1)^2/(4ab-1)\\) е \\(-1\\) по модул \\(4a\\), значи е \\(4ac-1\\) за естествено \\(c\\). Но \\(r<4a^2-1\\), така че \\(c<a\\) и \\((a,c)\\) е по-малък контрапример. Противоречие.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2007-FINAL-06",
+      "title": "Покриване на тримерна решетка с равнини",
+      "topic": "Покриване на тримерна решетка с равнини",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C7",
+        "E1",
+        "B5"
+      ],
+      "statement": "7 точки. Нека n е естествено число. Да разгледаме множеството S = {(x, y, z) : x, y, z ∈{0, 1, …, n}, x + y + z > 0} от \\((n+1)^3-1\\) точки в тримерното пространство. Да се намери най-малкият възможен брой равнини, чието обединение съдържа S, но не съдържа точката (0, 0, 0).",
+      "answer": "\\(3n\\) равнини.",
+      "solution": "Равнините \\(x=i,y=i,z=i\\) за \\(1\\le i\\le n\\) вършат работа. Произведението на левите страни на уравненията на произволно покритие, записани с нула вдясно, е полином, нулев в \\(S\\) и ненулев в началото.\n\nВ \\(k\\) променливи такъв полином има степен поне \\(kn\\). За \\(k=0\\) е ясно. Вземаме остатъка по \\(y(y-1)\\ldots (y-n)\\) за последната променлива \\(y\\). Стойностите в решетката се запазват и степента не расте. Когато другите координати са нули, този остатък има точно степен \\(n\\), понеже е ненулев в 0 и се анулира в \\(1,\\ldots ,n\\). При всяка друга фиксирана решетъчна комбинация на първите координати той има \\(n+1\\) корена и е тъждествено нула.\n\nКоефициентът на \\(y^n\\) следователно удовлетворява индукционното условие в \\(k-1\\) променливи и има степен поне \\((k-1)n\\). Така общата степен е поне \\(kn\\). При \\(k=3\\) това дава нужния брой.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2007-SELECTION-1-01",
+      "title": "Оценки на положителна редица",
+      "topic": "Оценки на положителна редица",
+      "isWordProblem": false,
+      "type": "patterns",
+      "problemTypes": [
+        "B1",
+        "E2",
+        "B5"
+      ],
+      "statement": "Дадена е редица \\(\\{a_i\\}_{i=1}^{\\infty}\\), за която \\(a_1>0\\) и \\(a_{n+1}=\\frac{a_n}{1+a_n^2}\\) при n ≥1. Да се докаже, че: а) \\(a_n\\le \\frac{1}{\\sqrt{2n}}\\) за n ≥2; б) съществува n, за което \\(a_n>\\frac{7}{10\\sqrt n}\\).",
+      "answer": "И двете оценки са в сила.",
+      "solution": "За горната граница прилагаме индукция, започвайки от n = 2.\n\nС. 1 · 2/6\n\nС. 1 · 3/6\n\nС. 1 · 4/6\n\nС. 1 · 5/6\n\nС. 1 · 6/6",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2007-SELECTION-1-01-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2007-SELECTION-1-01-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2007-SELECTION-1-01-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2007-SELECTION-1-01-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2007-SELECTION-1-01-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2007-SELECTION-1-01-solution6.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2007-SELECTION-1-01-solution1.png",
+          "role": "solution",
+          "alt": "Оценки на положителна редица · решение, с. 1, част 1 от 6.",
+          "width": 1628,
+          "height": 237
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-1-01-solution2.png",
+          "role": "solution",
+          "alt": "Оценки на положителна редица · решение, с. 1, част 2 от 6.",
+          "width": 803,
+          "height": 145
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-1-01-solution3.png",
+          "role": "solution",
+          "alt": "Оценки на положителна редица · решение, с. 1, част 3 от 6.",
+          "width": 1250,
+          "height": 91
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-1-01-solution4.png",
+          "role": "solution",
+          "alt": "Оценки на положителна редица · решение, с. 1, част 4 от 6.",
+          "width": 500,
+          "height": 113
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-1-01-solution5.png",
+          "role": "solution",
+          "alt": "Оценки на положителна редица · решение, с. 1, част 5 от 6.",
+          "width": 1141,
+          "height": 152
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-1-01-solution6.png",
+          "role": "solution",
+          "alt": "Оценки на положителна редица · решение, с. 1, част 6 от 6.",
+          "width": 1035,
+          "height": 226
+        }
+      ]
+    },
+    {
+      "id": "IMO-2007-SELECTION-1-02",
+      "title": "Равни лица в петоъгълник",
+      "topic": "Равни лица в петоъгълник",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "B5"
+      ],
+      "statement": "Нека A₁A₂A₃A₄A₅ е изпъкнал петоъгълник, за който \\(S_{A_1A_2A_3}=S_{A_2A_3A_4}=S_{A_3A_4A_5}=S_{A_4A_5A_1}=S_{A_5A_1A_2}\\). Да се докаже, че съществува точка M, за която \\(S_{A_1MA_2}=S_{A_2MA_3}=S_{A_3MA_4}=S_{A_4MA_5}=S_{A_5MA_1}\\).",
+      "answer": "Има такава точка M.",
+      "solution": "От еднаквите лица при обща основа следват успоредности между диагонали и страни.\n\nС. 1 · 2/3\n\nС. 2 · 3/3",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2007-SELECTION-1-02-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2007-SELECTION-1-02-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2007-SELECTION-1-02-solution3.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2007-SELECTION-1-02-solution1.png",
+          "role": "solution",
+          "alt": "Равни лица в петоъгълник · решение, с. 1, част 1 от 3.",
+          "width": 1631,
+          "height": 218
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-1-02-solution2.png",
+          "role": "solution",
+          "alt": "Равни лица в петоъгълник · решение, с. 1, част 2 от 3.",
+          "width": 1169,
+          "height": 71
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-1-02-solution3.png",
+          "role": "solution",
+          "alt": "Равни лица в петоъгълник · решение, с. 2, част 3 от 3.",
+          "width": 1631,
+          "height": 88
+        }
+      ]
+    },
+    {
+      "id": "IMO-2007-SELECTION-1-03",
+      "title": "Факториели и степен 2007",
+      "topic": "Факториели и степен 2007",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "statement": "Да се докаже, че не съществуват различни естествени числа x и y, за които e изпълнено \\(x^{2007}\\) + y! = \\(y^{2007}\\) + x!.",
+      "answer": "Различни решения няма.",
+      "solution": "Допускаме, че x и y са различни, и сравняваме разликата на степените с тази на факториелите.\n\nС. 2 · 2/5\n\nС. 2 · 3/5\n\nС. 2 · 4/5\n\nС. 2 · 5/5",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2007-SELECTION-1-03-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2007-SELECTION-1-03-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2007-SELECTION-1-03-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2007-SELECTION-1-03-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2007-SELECTION-1-03-solution5.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2007-SELECTION-1-03-solution1.png",
+          "role": "solution",
+          "alt": "Факториели и степен 2007 · решение, с. 2, част 1 от 5.",
+          "width": 1631,
+          "height": 225
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-1-03-solution2.png",
+          "role": "solution",
+          "alt": "Факториели и степен 2007 · решение, с. 2, част 2 от 5.",
+          "width": 1226,
+          "height": 232
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-1-03-solution3.png",
+          "role": "solution",
+          "alt": "Факториели и степен 2007 · решение, с. 2, част 3 от 5.",
+          "width": 1629,
+          "height": 211
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-1-03-solution4.png",
+          "role": "solution",
+          "alt": "Факториели и степен 2007 · решение, с. 2, част 4 от 5.",
+          "width": 1392,
+          "height": 174
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-1-03-solution5.png",
+          "role": "solution",
+          "alt": "Факториели и степен 2007 · решение, с. 2, част 5 от 5.",
+          "width": 1629,
+          "height": 230
+        }
+      ]
+    },
+    {
+      "id": "IMO-2007-SELECTION-1-04",
+      "title": "Права през средите на отсечки",
+      "topic": "Права през средите на отсечки",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Върху страната AB на триъгълник ABC е избрана точка P. Разглеждаме всички двойки точки (X, Y ), X ∈BC, Y ∈AC, за които ∠PXB = ∠PYA. Да се докаже, че средите на отсечките XY лежат на една права.",
+      "answer": "Средите са колинеарни.",
+      "solution": "Въвеждаме средите на PX, CP, CX и XY.\n\nС. 2 · 2/2",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2007-SELECTION-1-04-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2007-SELECTION-1-04-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2007-SELECTION-1-04-solution1.png",
+          "role": "solution",
+          "alt": "Права през средите на отсечки · решение, с. 2, част 1 от 2.",
+          "width": 1632,
+          "height": 226
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-1-04-solution2.png",
+          "role": "solution",
+          "alt": "Права през средите на отсечки · решение, с. 2, част 2 от 2.",
+          "width": 1632,
+          "height": 86
+        }
+      ]
+    },
+    {
+      "id": "IMO-2007-SELECTION-1-05",
+      "title": "Сума на два квадрата на сборове",
+      "topic": "Сума на два квадрата на сборове",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "statement": "Дадени са реални числа \\(a_i,b_i\\), 1 ≤i ≤n, за които са в сила равенствата \\(\\sum_{i=1}^n a_i^2=1,\\ \\sum_{i=1}^n b_i^2=1\\) и \\(\\sum_{i=1}^n a_i b_i=0\\). Да се докаже, че \\((\\sum_{i=1}^n a_i)^2+(\\sum_{i=1}^n b_i)^2\\le n\\).",
+      "answer": "Горната граница е n.",
+      "solution": "Означаваме двата сбора с A и B и разкриваме сума от неотрицателни квадрати.\n\nС. 3 · 2/2",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2007-SELECTION-1-05-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2007-SELECTION-1-05-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2007-SELECTION-1-05-solution1.png",
+          "role": "solution",
+          "alt": "Сума на два квадрата на сборове · решение, с. 3, част 1 от 2.",
+          "width": 1410,
+          "height": 211
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-1-05-solution2.png",
+          "role": "solution",
+          "alt": "Сума на два квадрата на сборове · решение, с. 3, част 2 от 2.",
+          "width": 1487,
+          "height": 198
+        }
+      ]
+    },
+    {
+      "id": "IMO-2007-SELECTION-1-06",
+      "title": "Минимум върху сечение",
+      "topic": "Минимум върху сечение",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "D2",
+        "B5"
+      ],
+      "statement": "Нека S е крайно множество и да означим с P(S) множеството от всички подмножества на S (включително празното множество и цялото множество S). Функцията f : P(S) →R е такава, че за всеки X, Y ∈P(S) е изпълнено f(X ∩Y ) = min(f(X), f(Y )). Да се определи колко най-много различни стойности може да приема функцията f.",
+      "answer": "Броят на елементите на S плюс едно.",
+      "solution": "Сравняваме стойностите по верига от вложени множества.\n\nС. 3 · 2/3\n\nС. 3 · 3/3",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2007-SELECTION-1-06-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2007-SELECTION-1-06-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2007-SELECTION-1-06-solution3.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2007-SELECTION-1-06-solution1.png",
+          "role": "solution",
+          "alt": "Минимум върху сечение · решение, с. 3, част 1 от 3.",
+          "width": 1631,
+          "height": 220
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-1-06-solution2.png",
+          "role": "solution",
+          "alt": "Минимум върху сечение · решение, с. 3, част 2 от 3.",
+          "width": 1631,
+          "height": 241
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-1-06-solution3.png",
+          "role": "solution",
+          "alt": "Минимум върху сечение · решение, с. 3, част 3 от 3.",
+          "width": 1631,
+          "height": 88
+        }
+      ]
+    },
+    {
+      "id": "IMO-2007-SELECTION-2-07",
+      "title": "Обща нормала на допиращи се окръжности",
+      "topic": "Обща нормала на допиращи се окръжности",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Окръжности k₁ и k₂ с центрове съответно O₁ и O₂ се допират външно в точка P. Окръжност k₃ се допира външно до k₁ и k₂ съответно в точки Q и R. Правите PQ и PR пресичат k₃ съответно в точки A и B. Ако AO₂ и BO₁ се пресичат в точка S да се докаже, че SP ⊥O₁O₂.",
+      "answer": "SP ⊥ O₁O₂.",
+      "solution": "Въвеждаме центъра на третата окръжност и пресечната точка на AR и BQ.\n\nС. 3 · 2/3\n\nС. 4 · 3/3",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2007-SELECTION-2-07-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2007-SELECTION-2-07-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2007-SELECTION-2-07-solution3.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2007-SELECTION-2-07-solution1.png",
+          "role": "solution",
+          "alt": "Обща нормала на допиращи се окръжности · решение, с. 3, част 1 от 3.",
+          "width": 1631,
+          "height": 216
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-07-solution2.png",
+          "role": "solution",
+          "alt": "Обща нормала на допиращи се окръжности · решение, с. 3, част 2 от 3.",
+          "width": 1420,
+          "height": 170
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-07-solution3.png",
+          "role": "solution",
+          "alt": "Обща нормала на допиращи се окръжности · решение, с. 4, част 3 от 3.",
+          "width": 1189,
+          "height": 232
+        }
+      ]
+    },
+    {
+      "id": "IMO-2007-SELECTION-2-08",
+      "title": "Степени и делител 3α² + β²",
+      "topic": "Степени и делител 3α² + β²",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E1",
+        "E5",
+        "B5"
+      ],
+      "statement": "Да се намерят всички естествени числа m, за които \\(\\frac{2^m\\alpha^m-(\\alpha+\\beta)^m-(\\alpha-\\beta)^m}{3\\alpha^2+\\beta^2}\\) е цяло число за всички цели числа α, β, за които αβ ≠ 0.",
+      "answer": "Числата от вида 6k + 1 и 6k + 5 за цели k ≥ 0.",
+      "solution": "Фиксираме α и разглеждаме числителя и знаменателя като полиноми.\n\nС. 4 · 2/5\n\nС. 4 · 3/5\n\nС. 4 · 4/5\n\nС. 4 · 5/5",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2007-SELECTION-2-08-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2007-SELECTION-2-08-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2007-SELECTION-2-08-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2007-SELECTION-2-08-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2007-SELECTION-2-08-solution5.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2007-SELECTION-2-08-solution1.png",
+          "role": "solution",
+          "alt": "Степени и делител 3α² + β² · решение, с. 4, част 1 от 5.",
+          "width": 1631,
+          "height": 216
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-08-solution2.png",
+          "role": "solution",
+          "alt": "Степени и делител 3α² + β² · решение, с. 4, част 2 от 5.",
+          "width": 1631,
+          "height": 219
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-08-solution3.png",
+          "role": "solution",
+          "alt": "Степени и делител 3α² + β² · решение, с. 4, част 3 от 5.",
+          "width": 1632,
+          "height": 229
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-08-solution4.png",
+          "role": "solution",
+          "alt": "Степени и делител 3α² + β² · решение, с. 4, част 4 от 5.",
+          "width": 1577,
+          "height": 197
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-08-solution5.png",
+          "role": "solution",
+          "alt": "Степени и делител 3α² + β² · решение, с. 4, част 5 от 5.",
+          "width": 1629,
+          "height": 170
+        }
+      ]
+    },
+    {
+      "id": "IMO-2007-SELECTION-2-09",
+      "title": "Сума с избран остатък",
+      "topic": "Сума с избран остатък",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "D2",
+        "B5"
+      ],
+      "statement": "Да се намерят всички естествени числа n ≥3 със следното свойство: за всеки две естествени числа m, r, за които m, r < n −1 от множеството {1, 2, . . . , n −1} могат да се изберат m различни числа, чийто сбор при деление с n дава остатък r.",
+      "answer": "Всички нечетни n ≥ 3.",
+      "solution": "Разглеждаме поотделно четните и нечетните модули.\n\nС. 4 · 2/4\n\nС. 5 · 3/4\n\nС. 5 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2007-SELECTION-2-09-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2007-SELECTION-2-09-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2007-SELECTION-2-09-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2007-SELECTION-2-09-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2007-SELECTION-2-09-solution1.png",
+          "role": "solution",
+          "alt": "Сума с избран остатък · решение, с. 4, част 1 от 4.",
+          "width": 1631,
+          "height": 224
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-09-solution2.png",
+          "role": "solution",
+          "alt": "Сума с избран остатък · решение, с. 4, част 2 от 4.",
+          "width": 1627,
+          "height": 116
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-09-solution3.png",
+          "role": "solution",
+          "alt": "Сума с избран остатък · решение, с. 5, част 3 от 4.",
+          "width": 1632,
+          "height": 218
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-09-solution4.png",
+          "role": "solution",
+          "alt": "Сума с избран остатък · решение, с. 5, част 4 от 4.",
+          "width": 1632,
+          "height": 168
+        }
+      ]
+    },
+    {
+      "id": "IMO-2007-SELECTION-2-10",
+      "title": "Система с три прости числа",
+      "topic": "Система с три прости числа",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E2",
+        "B5"
+      ],
+      "statement": "Да се реши в естествени числа системата \\(x^2+yu=(x+u)^n,\\quad x^2+yz=u^4\\) ако е известно, че x, y и z са прости числа.",
+      "answer": "x = 2, y = 7, z = 11, u = 3, n = 2.",
+      "solution": "Разлагаме разликата u⁴ − x² и използваме простотата на y.\n\nС. 5 · 2/2",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2007-SELECTION-2-10-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2007-SELECTION-2-10-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2007-SELECTION-2-10-solution1.png",
+          "role": "solution",
+          "alt": "Система с три прости числа · решение, с. 5, част 1 от 2.",
+          "width": 1632,
+          "height": 230
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-10-solution2.png",
+          "role": "solution",
+          "alt": "Система с три прости числа · решение, с. 5, част 2 от 2.",
+          "width": 1632,
+          "height": 177
+        }
+      ]
+    },
+    {
+      "id": "IMO-2007-SELECTION-2-11",
+      "title": "Две функции със свързани стойности в нулата",
+      "topic": "Две функции със свързани стойности в нулата",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "B5"
+      ],
+      "statement": "Да се намерят всички двойки функции f, g : ℝ → ℝ, за които са изпълнени следните условия: (1) f(xg(y + 1)) + y = xf(y) + f(x + g(y)) за всеки две x, y ∈ ℝ; (2) f(0) + g(0) = 0.",
+      "answer": "f(x) = g(x) = x.",
+      "solution": "Полагаме x = 0. Така се вижда, че f е сюрективна, а g е инективна.\n\nС. 5 · 2/6\n\nС. 5 · 3/6\n\nС. 5 · 4/6\n\nС. 6 · 5/6\n\nС. 6 · 6/6",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2007-SELECTION-2-11-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2007-SELECTION-2-11-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2007-SELECTION-2-11-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2007-SELECTION-2-11-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2007-SELECTION-2-11-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2007-SELECTION-2-11-solution6.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2007-SELECTION-2-11-solution1.png",
+          "role": "solution",
+          "alt": "Две функции със свързани стойности в нулата · решение, с. 5, част 1 от 6.",
+          "width": 1631,
+          "height": 185
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-11-solution2.png",
+          "role": "solution",
+          "alt": "Две функции със свързани стойности в нулата · решение, с. 5, част 2 от 6.",
+          "width": 1253,
+          "height": 177
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-11-solution3.png",
+          "role": "solution",
+          "alt": "Две функции със свързани стойности в нулата · решение, с. 5, част 3 от 6.",
+          "width": 1176,
+          "height": 204
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-11-solution4.png",
+          "role": "solution",
+          "alt": "Две функции със свързани стойности в нулата · решение, с. 5, част 4 от 6.",
+          "width": 1631,
+          "height": 142
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-11-solution5.png",
+          "role": "solution",
+          "alt": "Две функции със свързани стойности в нулата · решение, с. 6, част 5 от 6.",
+          "width": 1628,
+          "height": 230
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-11-solution6.png",
+          "role": "solution",
+          "alt": "Две функции със свързани стойности в нулата · решение, с. 6, част 6 от 6.",
+          "width": 1632,
+          "height": 174
+        }
+      ]
+    },
+    {
+      "id": "IMO-2007-SELECTION-2-12",
+      "title": "Едноцветен цикъл с четири ребра",
+      "topic": "Едноцветен цикъл с четири ребра",
+      "isWordProblem": false,
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "statement": "Да се докаже, че n = 11 е минималното естествено число, за което както и да оцветим в три цвята ребрата на пълния граф с n върха, съществува едноцветен цикъл с дължина 4.",
+      "answer": "n = 11.",
+      "solution": "Изследваме оцветяванията на пълния граф и даваме пример за по-малък брой върхове.\n\nС. 6 · 2/7\n\nС. 6 · 3/7\n\nС. 6 · 4/7\n\nС. 6 · 5/7\n\nС. 6 · 6/7\n\nС. 6 · 7/7",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2007-SELECTION-2-12-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2007-SELECTION-2-12-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2007-SELECTION-2-12-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2007-SELECTION-2-12-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2007-SELECTION-2-12-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2007-SELECTION-2-12-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2007-SELECTION-2-12-solution7.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2007-SELECTION-2-12-solution1.png",
+          "role": "solution",
+          "alt": "Едноцветен цикъл с четири ребра · решение, с. 6, част 1 от 7.",
+          "width": 1632,
+          "height": 211
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-12-solution2.png",
+          "role": "solution",
+          "alt": "Едноцветен цикъл с четири ребра · решение, с. 6, част 2 от 7.",
+          "width": 1531,
+          "height": 190
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-12-solution3.png",
+          "role": "solution",
+          "alt": "Едноцветен цикъл с четири ребра · решение, с. 6, част 3 от 7.",
+          "width": 1632,
+          "height": 180
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-12-solution4.png",
+          "role": "solution",
+          "alt": "Едноцветен цикъл с четири ребра · решение, с. 6, част 4 от 7.",
+          "width": 1631,
+          "height": 220
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-12-solution5.png",
+          "role": "solution",
+          "alt": "Едноцветен цикъл с четири ребра · решение, с. 6, част 5 от 7.",
+          "width": 1163,
+          "height": 157
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-12-solution6.png",
+          "role": "solution",
+          "alt": "Едноцветен цикъл с четири ребра · решение, с. 6, част 6 от 7.",
+          "width": 1631,
+          "height": 217
+        },
+        {
+          "assetId": "IMO-2007-SELECTION-2-12-solution7.png",
+          "role": "solution",
+          "alt": "Едноцветен цикъл с четири ребра · решение, с. 6, част 7 от 7.",
+          "width": 1632,
+          "height": 87
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-2007-FINAL-01",
+      "paperId": "IMO-2007-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Нова Зеландия · A1 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2007/2007_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d7066d4877b0604cd74667d7f4dc7ec52fe3fb1f8a906e55f9a655e7689ced0"
+        },
+        {
+          "label": "Решение, с. 8",
+          "url": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf#page=8",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79"
+        },
+        {
+          "label": "Решение, с. 9",
+          "url": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf#page=9",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2007-FINAL-02",
+      "paperId": "IMO-2007-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Люксембург · G4 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2007/2007_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d7066d4877b0604cd74667d7f4dc7ec52fe3fb1f8a906e55f9a655e7689ced0"
+        },
+        {
+          "label": "Решение, с. 44",
+          "url": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf#page=44",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2007-FINAL-03",
+      "paperId": "IMO-2007-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Русия · C6 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2007/2007_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d7066d4877b0604cd74667d7f4dc7ec52fe3fb1f8a906e55f9a655e7689ced0"
+        },
+        {
+          "label": "Решение, с. 35",
+          "url": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf#page=35",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79"
+        },
+        {
+          "label": "Решение, с. 36",
+          "url": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf#page=36",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2007-FINAL-04",
+      "paperId": "IMO-2007-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Чехия · G1 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2007/2007_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d7066d4877b0604cd74667d7f4dc7ec52fe3fb1f8a906e55f9a655e7689ced0"
+        },
+        {
+          "label": "Решение, с. 40",
+          "url": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf#page=40",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2007-FINAL-05",
+      "paperId": "IMO-2007-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Великобритания · N6, лема · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2007/2007_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d7066d4877b0604cd74667d7f4dc7ec52fe3fb1f8a906e55f9a655e7689ced0"
+        },
+        {
+          "label": "Решение, с. 63",
+          "url": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf#page=63",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2007-FINAL-06",
+      "paperId": "IMO-2007-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Нидерландия · A7 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2007/2007_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d7066d4877b0604cd74667d7f4dc7ec52fe3fb1f8a906e55f9a655e7689ced0"
+        },
+        {
+          "label": "Решение, с. 23",
+          "url": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf#page=23",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79"
+        },
+        {
+          "label": "Решение, с. 24",
+          "url": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf#page=24",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a874eb812eacc3d2732fb9e8f803ab45f8fd2d3a05aec7e665ae0fee6adbaf79"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2007-SELECTION-1-01",
+      "paperId": "IMO-2007-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fdbb0fe790b95a05697d9e97a511d6095636988b7899148fa4d721d6e7962388"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78bcfacd001b37760fa9e84b63da4c29a9ff5010267f622f136b1dd165dadf8c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2007-SELECTION-1-02",
+      "paperId": "IMO-2007-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fdbb0fe790b95a05697d9e97a511d6095636988b7899148fa4d721d6e7962388"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78bcfacd001b37760fa9e84b63da4c29a9ff5010267f622f136b1dd165dadf8c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2007-SELECTION-1-03",
+      "paperId": "IMO-2007-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fdbb0fe790b95a05697d9e97a511d6095636988b7899148fa4d721d6e7962388"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78bcfacd001b37760fa9e84b63da4c29a9ff5010267f622f136b1dd165dadf8c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2007-SELECTION-1-04",
+      "paperId": "IMO-2007-SELECTION-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fdbb0fe790b95a05697d9e97a511d6095636988b7899148fa4d721d6e7962388"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78bcfacd001b37760fa9e84b63da4c29a9ff5010267f622f136b1dd165dadf8c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2007-SELECTION-1-05",
+      "paperId": "IMO-2007-SELECTION-1",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fdbb0fe790b95a05697d9e97a511d6095636988b7899148fa4d721d6e7962388"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78bcfacd001b37760fa9e84b63da4c29a9ff5010267f622f136b1dd165dadf8c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2007-SELECTION-1-06",
+      "paperId": "IMO-2007-SELECTION-1",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fdbb0fe790b95a05697d9e97a511d6095636988b7899148fa4d721d6e7962388"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78bcfacd001b37760fa9e84b63da4c29a9ff5010267f622f136b1dd165dadf8c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2007-SELECTION-2-07",
+      "paperId": "IMO-2007-SELECTION-2",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fdbb0fe790b95a05697d9e97a511d6095636988b7899148fa4d721d6e7962388"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78bcfacd001b37760fa9e84b63da4c29a9ff5010267f622f136b1dd165dadf8c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2007-SELECTION-2-08",
+      "paperId": "IMO-2007-SELECTION-2",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fdbb0fe790b95a05697d9e97a511d6095636988b7899148fa4d721d6e7962388"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78bcfacd001b37760fa9e84b63da4c29a9ff5010267f622f136b1dd165dadf8c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2007-SELECTION-2-09",
+      "paperId": "IMO-2007-SELECTION-2",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fdbb0fe790b95a05697d9e97a511d6095636988b7899148fa4d721d6e7962388"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78bcfacd001b37760fa9e84b63da4c29a9ff5010267f622f136b1dd165dadf8c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2007-SELECTION-2-10",
+      "paperId": "IMO-2007-SELECTION-2",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-zadachi.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fdbb0fe790b95a05697d9e97a511d6095636988b7899148fa4d721d6e7962388"
+        },
+        {
+          "label": "Решение, с. 5",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-reshenia.pdf#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78bcfacd001b37760fa9e84b63da4c29a9ff5010267f622f136b1dd165dadf8c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2007-SELECTION-2-11",
+      "paperId": "IMO-2007-SELECTION-2",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-zadachi.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fdbb0fe790b95a05697d9e97a511d6095636988b7899148fa4d721d6e7962388"
+        },
+        {
+          "label": "Решение, с. 5",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-reshenia.pdf#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78bcfacd001b37760fa9e84b63da4c29a9ff5010267f622f136b1dd165dadf8c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2007-SELECTION-2-12",
+      "paperId": "IMO-2007-SELECTION-2",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-zadachi.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fdbb0fe790b95a05697d9e97a511d6095636988b7899148fa4d721d6e7962388"
+        },
+        {
+          "label": "Решение, с. 6",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2007-9-12-klas-reshenia.pdf#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78bcfacd001b37760fa9e84b63da4c29a9ff5010267f622f136b1dd165dadf8c"
+        }
+      ]
+    }
+  ]
+}

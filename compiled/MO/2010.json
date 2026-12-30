@@ -1,0 +1,1404 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "MO",
+  "year": 2010,
+  "problems": [
+    {
+      "id": "MO-2010-1-01",
+      "title": "Два чорапа с различен цвят",
+      "type": "counting",
+      "problemTypes": [
+        "A1",
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "topic": "Останали цели двойки",
+      "statement": "Вова имал три чифта чорапи, един червен, един син и един зелен. Домашното духче му отмъкнало два чорапа с различен цвят. Колко едноцветни чифта са му останали?",
+      "answer": "1 чифт. Отговор „един чорап“ не се зачита.",
+      "solution": "Двата взети чорапа са от различни чифтове. От тях остава по един чорап в различен цвят. Третият чифт е цял.",
+      "images": []
+    },
+    {
+      "id": "MO-2010-1-02",
+      "title": "Ряпа, тиква и пъпеш",
+      "type": "measurement",
+      "problemTypes": [
+        "A1",
+        "A3",
+        "C2"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "topic": "Разлика при общо събираемо",
+      "statement": "Агрономът Тиквов отгледал ряпа, тиква и пъпеш. Ряпата и тиквата тежат заедно 20 кг. Същата тиква заедно с пъпеша тежи 17 кг. Кое е по-тежко, ряпата или пъпешът, и с колко?",
+      "answer": "Ряпата е по-тежка с 3 кг. Само „ряпата“ или само „3 кг“ се зачита за половин отговор.",
+      "solution": "И при двете измервания участва една и съща тиква. Ако я махнем и от двете страни, разликата няма да се промени. Първата двойка е по-тежка с 20 − 17 = 3 кг, затова ряпата тежи с 3 кг повече.",
+      "images": []
+    },
+    {
+      "id": "MO-2010-1-03",
+      "title": "Древноримското равенство",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A1",
+        "A3",
+        "D3"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "topic": "Преместване на една клечка",
+      "statement": "С клечки е подредено IV − VI = II. Римските числа от 1 до 7 са I, II, III, IV, V, VI, VII. Премести само една клечка, така че да се получи вярно равенство. Запиши го.",
+      "answer": "IV = VI − II.",
+      "solution": "Преместваме едната хоризонтална клечка от знака за равенство до знака минус. Двата знака си сменят ролите. Проверяваме с обикновени цифри, че 4 = 6 − 2.",
+      "images": [
+        {
+          "assetId": "MO-2010-1-03.png",
+          "role": "question",
+          "alt": "Римски числа и знаци от клечки.",
+          "width": 544,
+          "height": 132
+        },
+        {
+          "assetId": "MO-2010-1-03-solution.png",
+          "role": "solution",
+          "alt": "След преместването знаците си разменят местата.",
+          "width": 544,
+          "height": 132
+        }
+      ]
+    },
+    {
+      "id": "MO-2010-1-04",
+      "title": "Миночистач с три мини",
+      "type": "logic",
+      "problemTypes": [
+        "B3",
+        "B4"
+      ],
+      "isWordProblem": false,
+      "responseType": "marking",
+      "topic": "Съседни клетки в квадрат",
+      "statement": "В полето са скрити три мини, по една в клетка. Числата показват колко мини има в съседните клетки, включително по диагонал. В самите клетки с число няма мина. Отбележи трите мини.",
+      "answer": "Първите две клетки на горния ред и средната на долния.",
+      "solution": "Всички мини са около тройката. Само една от тях е в средната колона от средата надолу, понеже е съседна на долната единица. Другите две са горе вляво и горе в средата. Така горната единица вече има съседна мина и центърът е празен. Последната мина е под центъра.",
+      "images": [
+        {
+          "assetId": "MO-2010-1-04.png",
+          "role": "question",
+          "alt": "Съседните клетки се броят и по диагонал.",
+          "width": 300,
+          "height": 300
+        },
+        {
+          "assetId": "MO-2010-1-04-solution.png",
+          "role": "solution",
+          "alt": "Откритите мини са обозначени със сини знаци.",
+          "width": 300,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "id": "MO-2010-1-05",
+      "title": "Неравенства по думата МАТЕМАТИКА",
+      "type": "logic",
+      "problemTypes": [
+        "A1",
+        "A3",
+        "B4"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "topic": "Различни цифри вместо букви",
+      "statement": "Замени буквите в М > А > Т < Е < М > А > Т > И < К < А с цифри. Еднаквите букви означават една и съща цифра, различните означават различни цифри. Посочи едно решение.",
+      "answer": "6 > 4 > 3 < 5 < 6 > 4 > 3 > 1 < 4. В отпечатания пример числото за К липсва. Журито е давало точки и за решения, които могат да се поправят със смяна на едно число.",
+      "images": []
+    },
+    {
+      "id": "MO-2010-1-06",
+      "title": "Денят след събота е бил завчера",
+      "type": "time",
+      "problemTypes": [
+        "B1",
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "topic": "Дни от седмицата",
+      "statement": "Знайко винаги казва истината. Днес разказва, че завчера е бил денят, който идва веднага след събота. В кой ден говори Знайко?",
+      "answer": "Във вторник.",
+      "solution": "След събота идва неделя. Ако завчера е било неделя, вчера е било понеделник, а днес е вторник.",
+      "images": []
+    },
+    {
+      "id": "MO-2010-1-07",
+      "title": "Квадратна кутия с шоколадови бонбони",
+      "type": "counting",
+      "problemTypes": [
+        "A1",
+        "B4",
+        "C1"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "topic": "Общ ъгъл на ред и колона",
+      "statement": "Бонбоните в кутия са наредени плътно като квадрат в един слой. Костя изял най-горния ред от 6 бонбона. После Рома изял останалите бонбони в най-лявата колона. Колко изял Рома?",
+      "answer": "5 бонбона.",
+      "solution": "Квадратът има еднакъв брой бонбони по всяка страна. Отляво също били 6, но горният ляв бонбон бил в реда на Костя. Рома изял 6 − 1 = 5.",
+      "images": []
+    },
+    {
+      "id": "MO-2010-1-08",
+      "title": "Синьото съкровище",
+      "type": "logic",
+      "problemTypes": [
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "topic": "Изключване на неверни отговори",
+      "statement": "Крош, Таралежчето и Бараш скрили по едно съкровище. Само едно е синьо. Крош казал „Аз скрих синьото“, а Таралежчето посочило Бараш. Бараш замълчал. И двете твърдения са неверни. Кой скрил синьото съкровище?",
+      "answer": "Таралежчето.",
+      "solution": "Крош е излъгал, значи изключваме него. Таралежчето е излъгало за Бараш и изключваме и Бараш. Остава Таралежчето.",
+      "images": []
+    },
+    {
+      "id": "MO-2010-2-01",
+      "title": "Пет чифта в три цвята",
+      "type": "counting",
+      "problemTypes": [
+        "A1",
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "topic": "Чифтове след отнемане на три чорапа",
+      "statement": "Вова има два чифта червени чорапи, два чифта сини и един чифт зелени. Домашното духче взема три чорапа в три различни цвята. Колко едноцветни чифта може да обуе Вова с останалите чорапи?",
+      "answer": "2 чифта.",
+      "solution": "Взет е по един чорап от всеки цвят. Остават 3 червени, 3 сини и 1 зелен чорап. От червените се получава един чифт, от сините още един, а зеленият остава сам.",
+      "images": []
+    },
+    {
+      "id": "MO-2010-2-02",
+      "title": "Три части с дълго рамо",
+      "type": "geometry",
+      "problemTypes": [
+        "C3",
+        "C4"
+      ],
+      "isWordProblem": false,
+      "responseType": "marking",
+      "topic": "Разрязване по квадратна мрежа",
+      "statement": "Раздели показаната фигура на три еднакви части по линиите на мрежата.",
+      "answer": "Три Г-образни части по четири квадратчета.",
+      "solution": "Отделяме първата колона и полето вдясно от горното ѝ квадратче. После вземаме трите последни полета от горния ред с това под най-дясното. Остава същата фигура с късото рамо отляво долу.",
+      "images": [
+        {
+          "assetId": "MO-2010-2-02.png",
+          "role": "question",
+          "alt": "Два реда по пет квадратчета и две полета под тях.",
+          "width": 482,
+          "height": 298
+        },
+        {
+          "assetId": "MO-2010-2-02-solution.png",
+          "role": "answer",
+          "alt": "Три части с еднаква форма.",
+          "width": 482,
+          "height": 298
+        }
+      ]
+    },
+    {
+      "id": "MO-2010-2-04",
+      "title": "Миночистач с четири мини",
+      "type": "logic",
+      "problemTypes": [
+        "B3",
+        "B4"
+      ],
+      "isWordProblem": false,
+      "responseType": "marking",
+      "topic": "Съседни клетки в правоъгълник",
+      "statement": "Отбележи четири мини в различни празни клетки. Всяко число показва колко мини има около него в клетките с обща страна или общ връх. В клетките с числа няма мини.",
+      "answer": "Двете леви клетки горе, долната лява и долната дясна.",
+      "solution": "До тройката има четири празни места. От двете долни сред тях само едно може да е мина заради долната единица. Значи и двете горни са мини. Горната единица вече има своята мина и средната клетка във втората колона остава празна. Третата мина е долу вляво. Единственото останало свободно място далеч от двете единици е долу вдясно.",
+      "images": [
+        {
+          "assetId": "MO-2010-2-04.png",
+          "role": "question",
+          "alt": "Съседните клетки се броят и по диагонал.",
+          "width": 390,
+          "height": 300
+        },
+        {
+          "assetId": "MO-2010-2-04-solution.png",
+          "role": "solution",
+          "alt": "Откритите мини са обозначени със сини знаци.",
+          "width": 390,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "id": "MO-2010-2-05",
+      "title": "Шестте букви на МАТЕМАТИКА",
+      "type": "logic",
+      "problemTypes": [
+        "A1",
+        "A3",
+        "B4"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "topic": "Подреждане на цифрите от 1 до 6",
+      "statement": "Запиши вместо различните букви в М > А > Т < Е < М > А > Т > И < К < А различни цифри от 1 до 6. Всяка буква има една стойност навсякъде. Намери едно решение.",
+      "answer": "6 > 4 > 3 < 5 < 6 > 4 > 3 > 1 < 4. В отпечатания пример числото за К липсва. Журито е давало точки и за решения, които могат да се поправят със смяна на едно число.",
+      "images": []
+    },
+    {
+      "id": "MO-2010-2-07",
+      "title": "Бонбони в правоъгълна кутия",
+      "type": "counting",
+      "problemTypes": [
+        "A1",
+        "B4",
+        "C1"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "topic": "Останал правоъгълник след премахване на ред и колона",
+      "statement": "Шоколадови бонбони запълват плътен правоъгълник в един слой. Костя изял 8 бонбона, целия горен ред. Рома изял останалите в най-лявата колона, точно 4 бонбона. Колко бонбона има още в кутията?",
+      "answer": "28 бонбона. За 10 бонбона, преброени само по контура, се дават частични точки при обяснение и 0 точки без него.",
+      "solution": "След първия ред имало още 4 реда с по 8 бонбона. Рома взел по един от всеки от тях. Останали 4 реда от по 7 бонбона, общо 7 + 7 + 7 + 7 = 28.",
+      "images": []
+    },
+    {
+      "id": "MO-2010-2-08",
+      "title": "Три барети на приятелите",
+      "type": "logic",
+      "problemTypes": [
+        "B3",
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "topic": "Цветове и неверни твърдения",
+      "statement": "Нюша, Совуня и Кар-Карич купили по една барета в различни цветове, червено, синьо и жълто. Крош казал, че Нюша взела червената. Таралежчето посочило Кар-Карич за собственик на червената и Нюша за собственик на синята. И трите твърдения са грешни. Кой каква барета има?",
+      "answer": "Крош има червена барета, Кар-Карич синя, а Нюша жълта.",
+      "images": []
+    },
+    {
+      "id": "MO-2010-MAIN-3-01",
+      "title": "Круша срещу портокал",
+      "type": "logic",
+      "problemTypes": [
+        "A3",
+        "B4"
+      ],
+      "isWordProblem": true,
+      "topic": "Събиране на две сравнения на тегла",
+      "responseType": "written",
+      "statement": "Една круша и три банана тежат повече от три портокала и една ябълка. Една ябълка и две круши тежат повече от три банана. Кое тежи повече — една круша или един портокал?",
+      "answer": "Крушата.",
+      "solution": "Сложи заедно двете по-тежки групи плодове и ги сравни с двете по-леки групи заедно. От всяка страна махни по една ябълка и по три банана. Остават три круши срещу три портокала, като крушите са по-тежки. Значи и една круша тежи повече от един портокал.",
+      "images": []
+    },
+    {
+      "id": "MO-2010-MAIN-3-02",
+      "title": "Две картини на едно платно",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": true,
+      "topic": "Печалба от две продажби",
+      "responseType": "written",
+      "statement": "Карлсон купил платно за 5 йоре. Нарисувал „Ужасно самотен петел“ и продал картината на Дребосъчето за 6 йоре. Откупил я обратно за 7 йоре, нарисувал отгоре „Портрет на моя заек“ и я продал на Дребосъчето за 8 йоре. Колко пари спечелил общо?",
+      "answer": "2 йоре.",
+      "solution": "Първия път получил с 6 − 5 = 1 йоре повече, отколкото платил. Втория път платил наново за картината и спечелил още 8 − 7 = 1 йоре. Общата печалба е 1 + 1 = 2 йоре.",
+      "images": []
+    },
+    {
+      "id": "MO-2010-MAIN-3-03",
+      "title": "Три стъпаловидни части",
+      "type": "geometry",
+      "problemTypes": [
+        "C4",
+        "C3"
+      ],
+      "isWordProblem": false,
+      "topic": "Разделяне на равни фигури с обръщане",
+      "responseType": "marking",
+      "statement": "Разрежи фигурата на три еднакви части. Начертай разрезите.",
+      "answer": "Три еднакви стълбички от по шест квадратчета.",
+      "solution": "Клетките са 1 + 2 + 5 + 5 + 4 + 1 = 18. Във всяка част трябват 6 клетки. От горния връх тръгни надолу, наляво, надолу, наляво и надолу. От долния връх направи стъпките нагоре, надясно, нагоре, надясно и нагоре. Между двете части остава още една стълбичка, която можеш да обърнеш, за да съвпадне с първата.",
+      "images": [
+        {
+          "assetId": "MO-2010-MAIN-3-03-question.png",
+          "role": "question",
+          "alt": "Стъпаловидна фигура с шест реда от една, две, пет, пет, четири и една клетки.",
+          "width": 290,
+          "height": 344
+        },
+        {
+          "assetId": "MO-2010-MAIN-3-03-solution.png",
+          "role": "answer",
+          "alt": "Две удебелени линии отделят три еднакви стълбички.",
+          "width": 290,
+          "height": 344
+        }
+      ]
+    },
+    {
+      "id": "MO-2010-MAIN-3-04",
+      "title": "Двата вида портрети",
+      "type": "logic",
+      "problemTypes": [
+        "B4",
+        "A1"
+      ],
+      "isWordProblem": true,
+      "topic": "Граници за броя листове в купчина",
+      "responseType": "written",
+      "statement": "Върху всеки трети лист от купчина едно домашно духче нарисувало малката Маша. Върху всеки пети лист от същата купчина Маша нарисувала духчето. Майката видяла 4 портрета на духчето и 6 на Маша. Колко листа има в купчината?",
+      "answer": "20 листа.",
+      "solution": "Шестият портрет на Маша е на лист 18, а седмият би бил на лист 21. Значи листовете са 18, 19 или 20. Четвъртият портрет на духчето е на лист 20, така че по-малък брой е невъзможен. На 20 листа наистина се събират точно тези портрети.",
+      "images": []
+    },
+    {
+      "id": "MO-2010-MAIN-3-05",
+      "title": "Букви в свързани неравенства",
+      "type": "logic",
+      "problemTypes": [
+        "A3",
+        "B4"
+      ],
+      "isWordProblem": false,
+      "topic": "Едновременно сравняване по редове и колони",
+      "responseType": "written",
+      "statement": "Замени буквите с числа, така че всички неравенства да са верни. Еднаквите букви означават еднакви числа, а различните — различни. Върхът на знака сочи по-малкото число. \\[\\begin{matrix}\\text{Д}&>&\\text{В}&>&\\text{А}&<&\\text{Ж}&>&\\text{Д}&>&\\text{Ы}\\\\&&&&&&∨&&∨&&∧\\\\&&&&&&\\text{Д}&>&\\text{В}&>&\\text{А}\\\\&&&&&&∨&&∧&&∨\\\\\\text{Ч}&>&\\text{Е}&<&\\text{Т}&<&\\text{Ы}&<&\\text{Р}&>&\\text{Е}\\end{matrix}\\]",
+      "answer": "Например Д = 8, В = 6, А = 5, Ж = 9, Ы = 4, Ч = 2, Е = 1, Т = 3, Р = 7.",
+      "solution": "Най-малко може да е Е, а най-голямо — Ж. Между тях подреди останалите букви така, че Т да е под Ы, Ы под А, А под В, а и Р, и Д над В. Подхожда редът Е < Ч < Т < Ы < А < В < Р < Д < Ж. Дай на буквите последователно числата от 1 до 9. Последните три колони стават 9 > 8 > 4, 8 > 6 < 7 и 4 < 5 > 1.",
+      "images": []
+    },
+    {
+      "id": "MO-2010-MAIN-3-06",
+      "title": "Изрязаните дървени части",
+      "type": "geometry",
+      "problemTypes": [
+        "C4",
+        "C3"
+      ],
+      "isWordProblem": true,
+      "topic": "Съпоставяне на издатини и прорези",
+      "responseType": "written",
+      "statement": "Майстор изрязал части от дървената плочка вляво. Кои от осемте части вдясно са изрязани от нея? Номерирай ги от 1 до 8 по редове, отляво надясно, по четири на ред. Показани са в изглед отпред. Можеш да ги завърташ и обръщаш.",
+      "answer": "2, 4, 7 и 8.",
+      "solution": "Горе двата тесни прореза с различна ширина подхождат на зъбците на 8. Отляво се познава издатината на 4 с малко разширение в края. Долу дългият тесен прорез е за езичето на 2. Вдясно остава начупеният ръб с няколко малки завоя на 7. Другите части не съвпадат по целия си ръб.",
+      "images": [
+        {
+          "assetId": "MO-2010-MAIN-3-06-question.png",
+          "role": "question",
+          "alt": "Изрязана плочка и осем различни части в два реда от по четири.",
+          "width": 1298,
+          "height": 474
+        }
+      ]
+    },
+    {
+      "id": "MO-2010-MAIN-3-07",
+      "title": "Две еднакви твърдения за тайниците",
+      "type": "logic",
+      "problemTypes": [
+        "B4"
+      ],
+      "isWordProblem": true,
+      "topic": "Една истина сред три изказвания",
+      "responseType": "written",
+      "statement": "Крош и Таралежчето заровили тайници. Крош казал „Аз зарових повече тайници от Таралежчето“. Таралежчето казало на Бараш „Крош зарови повече от мен“. Бараш ги успокоил „Двамата заровихте поравно“. Кар-Карич установил, че точно един от тримата казал истината. Кой заровил повече — Крош или Таралежчето?",
+      "answer": "Двамата заровили поравно.",
+      "solution": "Крош и Таралежчето твърдят едно и също. Ако това беше вярно, двама щяха да казват истината. Следователно и двамата грешат и вярно е казаното от Бараш.",
+      "images": []
+    },
+    {
+      "id": "MO-2010-MAIN-3-08",
+      "title": "Ширина на рамката",
+      "type": "measurement",
+      "problemTypes": [
+        "C2",
+        "A1"
+      ],
+      "isWordProblem": true,
+      "topic": "Разлика между външна и вътрешна обиколка",
+      "responseType": "written",
+      "statement": "Правоъгълна картина е поставена в правоъгълна рамка с еднаква ширина от всички страни. Външната обиколка на рамката е с 40 см по-голяма от обиколката на картината. Каква е ширината на рамката?",
+      "answer": "5 см.",
+      "solution": "Всяка външна страна е по-дълга от съответната страна на картината с две ширини на рамката, по една в двата края. За четирите страни разликата е 4 · 2 = 8 ширини. Всяка е 40 : 8 = 5 см.",
+      "images": [
+        {
+          "assetId": "MO-2010-MAIN-3-08-question.png",
+          "role": "question",
+          "alt": "Правоъгълна картина с еднакво широка рамка от всички страни.",
+          "width": 384,
+          "height": 254
+        },
+        {
+          "assetId": "MO-2010-MAIN-3-08-solution.png",
+          "role": "solution",
+          "alt": "Продълженията на страните на картината отделят в ъглите на рамката четири квадрата.",
+          "width": 384,
+          "height": 254
+        }
+      ]
+    },
+    {
+      "id": "MO-2010-MAIN-4-04",
+      "title": "Трима художници върху една купчина",
+      "type": "logic",
+      "problemTypes": [
+        "B4",
+        "A1"
+      ],
+      "isWordProblem": true,
+      "topic": "Съвпадение на три интервала за броя листове",
+      "responseType": "written",
+      "statement": "Домашното духче рисувало малката Маша на всеки трети лист от купчина. Маша рисувала духчето на всеки четвърти лист, а Барабашка — себе си на всеки пети. Мама видяла 17 портрета на духчето, 22 на Маша и 13 на Барабашка. Колко листа има в купчината?",
+      "answer": "68 листа.",
+      "solution": "За портретите на Маша трябват най-малко 22 · 3 = 66 листа, но по-малко от 23 · 3 = 69. За духчето трябват поне 17 · 4 = 68 и по-малко от 18 · 4 = 72. Единствената обща възможност е 68. Проверяваме и Барабашка — лист 65 е в купчината, но лист 70 вече го няма, затова неговите портрети са точно 13.",
+      "images": []
+    },
+    {
+      "id": "MO-2010-MAIN-4-05",
+      "title": "Девет цифри в три реда",
+      "type": "logic",
+      "problemTypes": [
+        "A3",
+        "B4"
+      ],
+      "isWordProblem": false,
+      "topic": "Едновременно сравняване по редове и колони",
+      "responseType": "written",
+      "statement": "Замени буквите с цифрите от 1 до 9, така че всички неравенства да са верни. Еднаквите букви означават еднакви цифри, а различните — различни. Върхът на знака сочи по-малкото число. \\[\\begin{matrix}\\text{Д}&>&\\text{В}&>&\\text{А}&<&\\text{Ж}&>&\\text{Д}&>&\\text{Ы}\\\\&&&&&&∨&&∨&&∧\\\\&&&&&&\\text{Д}&>&\\text{В}&>&\\text{А}\\\\&&&&&&∨&&∧&&∨\\\\\\text{Ч}&>&\\text{Е}&<&\\text{Т}&<&\\text{Ы}&<&\\text{Р}&>&\\text{Е}\\end{matrix}\\]",
+      "answer": "Например Д = 8, В = 6, А = 5, Ж = 9, Ы = 4, Ч = 2, Е = 1, Т = 3, Р = 7.",
+      "solution": "Най-малко може да е Е, а най-голямо — Ж. Между тях подреди останалите букви така, че Т да е под Ы, Ы под А, А под В, а и Р, и Д над В. Подхожда редът Е < Ч < Т < Ы < А < В < Р < Д < Ж. Дай на буквите последователно числата от 1 до 9. Последните три колони стават 9 > 8 > 4, 8 > 6 < 7 и 4 < 5 > 1.",
+      "images": []
+    },
+    {
+      "id": "MO-2010-MAIN-4-07",
+      "title": "Поне един тайник",
+      "type": "logic",
+      "problemTypes": [
+        "B4"
+      ],
+      "isWordProblem": true,
+      "topic": "Отричане на твърдение и три възможни сравнения",
+      "responseType": "written",
+      "statement": "Крош и Таралежчето заравяли тайници. Крош казал „Аз зарових повече тайници от Таралежчето“. Таралежчето му отвърнало „Ти зарови по-малко от мен“. Бараш казал „Все някой от вас е заровил поне един тайник!“. Кар-Карич установил, че точно един от тримата казал истината. Кой заровил повече — Крош или Таралежчето?",
+      "answer": "Двамата заровили поравно, поне по един тайник.",
+      "solution": "Ако Бараш греши, и двамата са заровили по нула и никой от тримата не казва истината. Значи Бараш е прав. Тогава и двете сравнения са неверни. Нито единият е заровил повече от другия, следователно броят е еднакъв и е положителен.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "MO-2010-1-01",
+      "paperId": "MO-2010-MAIN-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_1klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d7d3764108fa4584f52ccce744541c180757e57a2c7427e8d6880edf4e023340"
+        },
+        {
+          "label": "Официално решение на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_1klass_resheniya_0.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c663aa986ae2c8e1e9598f3ca45315ac2e3814eff91ad3e18e50987d021fd57c"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-1-02",
+      "paperId": "MO-2010-MAIN-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_1klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d7d3764108fa4584f52ccce744541c180757e57a2c7427e8d6880edf4e023340"
+        },
+        {
+          "label": "Официално решение на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_1klass_resheniya_0.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c663aa986ae2c8e1e9598f3ca45315ac2e3814eff91ad3e18e50987d021fd57c"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-1-03",
+      "paperId": "MO-2010-MAIN-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_1klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d7d3764108fa4584f52ccce744541c180757e57a2c7427e8d6880edf4e023340"
+        },
+        {
+          "label": "Официално решение на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_1klass_resheniya_0.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c663aa986ae2c8e1e9598f3ca45315ac2e3814eff91ad3e18e50987d021fd57c"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-1-03",
+      "paperId": "MO-2010-MAIN-2",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Творческа лаборатория „2×2“",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_2klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "db8ef38855af2ea47082aa79a6f9628cc4a46759d7cfe7bb16f91208910251e0"
+        },
+        {
+          "label": "Официално решение на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_2klass_resheniya_0.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b00c899f83bf527ccf3ce2af3c72996f945cad01dfa2e8a048273d1beb1fad6b"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-1-04",
+      "paperId": "MO-2010-MAIN-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_1klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d7d3764108fa4584f52ccce744541c180757e57a2c7427e8d6880edf4e023340"
+        },
+        {
+          "label": "Официално решение на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_1klass_resheniya_0.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c663aa986ae2c8e1e9598f3ca45315ac2e3814eff91ad3e18e50987d021fd57c"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-1-05",
+      "paperId": "MO-2010-MAIN-1",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_1klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d7d3764108fa4584f52ccce744541c180757e57a2c7427e8d6880edf4e023340"
+        },
+        {
+          "label": "Официален отговор на руски, с. 2",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_1klass_resheniya_0.pdf#page=2",
+          "roles": [
+            "key"
+          ],
+          "documentId": "c663aa986ae2c8e1e9598f3ca45315ac2e3814eff91ad3e18e50987d021fd57c"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-1-06",
+      "paperId": "MO-2010-MAIN-1",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_1klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d7d3764108fa4584f52ccce744541c180757e57a2c7427e8d6880edf4e023340"
+        },
+        {
+          "label": "Официално решение на руски, с. 2",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_1klass_resheniya_0.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c663aa986ae2c8e1e9598f3ca45315ac2e3814eff91ad3e18e50987d021fd57c"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-1-06",
+      "paperId": "MO-2010-MAIN-2",
+      "position": "6",
+      "number": "6",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Творческа лаборатория „2×2“",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_2klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "db8ef38855af2ea47082aa79a6f9628cc4a46759d7cfe7bb16f91208910251e0"
+        },
+        {
+          "label": "Официално решение на руски, с. 2",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_2klass_resheniya_0.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b00c899f83bf527ccf3ce2af3c72996f945cad01dfa2e8a048273d1beb1fad6b"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-1-07",
+      "paperId": "MO-2010-MAIN-1",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_1klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d7d3764108fa4584f52ccce744541c180757e57a2c7427e8d6880edf4e023340"
+        },
+        {
+          "label": "Официално решение на руски, с. 2",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_1klass_resheniya_0.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c663aa986ae2c8e1e9598f3ca45315ac2e3814eff91ad3e18e50987d021fd57c"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-1-08",
+      "paperId": "MO-2010-MAIN-1",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_1klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d7d3764108fa4584f52ccce744541c180757e57a2c7427e8d6880edf4e023340"
+        },
+        {
+          "label": "Официално решение на руски, с. 2",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_1klass_resheniya_0.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c663aa986ae2c8e1e9598f3ca45315ac2e3814eff91ad3e18e50987d021fd57c"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-2-01",
+      "paperId": "MO-2010-MAIN-2",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Творческа лаборатория „2×2“ · Л. Бурушева",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_2klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "db8ef38855af2ea47082aa79a6f9628cc4a46759d7cfe7bb16f91208910251e0"
+        },
+        {
+          "label": "Официално решение на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_2klass_resheniya_0.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b00c899f83bf527ccf3ce2af3c72996f945cad01dfa2e8a048273d1beb1fad6b"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-2-02",
+      "paperId": "MO-2010-MAIN-2",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "credit": "Творческа лаборатория „2×2“ · И. Решетников",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_2klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "db8ef38855af2ea47082aa79a6f9628cc4a46759d7cfe7bb16f91208910251e0"
+        },
+        {
+          "label": "Официален отговор на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_2klass_resheniya_0.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b00c899f83bf527ccf3ce2af3c72996f945cad01dfa2e8a048273d1beb1fad6b"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-2-04",
+      "paperId": "MO-2010-MAIN-2",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_2klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "db8ef38855af2ea47082aa79a6f9628cc4a46759d7cfe7bb16f91208910251e0"
+        },
+        {
+          "label": "Официално решение на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_2klass_resheniya_0.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b00c899f83bf527ccf3ce2af3c72996f945cad01dfa2e8a048273d1beb1fad6b"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-2-05",
+      "paperId": "MO-2010-MAIN-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "credit": "Творческа лаборатория „2×2“ · Фолклорна задача според ключа",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_2klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "db8ef38855af2ea47082aa79a6f9628cc4a46759d7cfe7bb16f91208910251e0"
+        },
+        {
+          "label": "Официален отговор на руски, с. 2",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_2klass_resheniya_0.pdf#page=2",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b00c899f83bf527ccf3ce2af3c72996f945cad01dfa2e8a048273d1beb1fad6b"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-2-07",
+      "paperId": "MO-2010-MAIN-2",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Творческа лаборатория „2×2“",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_2klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "db8ef38855af2ea47082aa79a6f9628cc4a46759d7cfe7bb16f91208910251e0"
+        },
+        {
+          "label": "Официално решение на руски, с. 2",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_2klass_resheniya_0.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b00c899f83bf527ccf3ce2af3c72996f945cad01dfa2e8a048273d1beb1fad6b"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-2-08",
+      "paperId": "MO-2010-MAIN-2",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "credit": "Творческа лаборатория „2×2“ · И. Гагуа",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_2klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "db8ef38855af2ea47082aa79a6f9628cc4a46759d7cfe7bb16f91208910251e0"
+        },
+        {
+          "label": "Официален отговор на руски, с. 2",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_2klass_resheniya_0.pdf#page=2",
+          "roles": [
+            "key"
+          ],
+          "documentId": "b00c899f83bf527ccf3ce2af3c72996f945cad01dfa2e8a048273d1beb1fad6b"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-MAIN-3-01",
+      "paperId": "MO-2010-MAIN-3",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Творческа лаборатория „2×2“ · Фолклорна задача според ключа",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_3klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00dfa0bc330a95bf699b99ebfb20f38245af78c458e0311f854a951e6b260092"
+        },
+        {
+          "label": "Официално решение на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/resheniya_3_klass_0.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "368a0a1fe894e46c123a40fb9128001a567da4d25668cbbeb3d7cb8ec8c110bc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-MAIN-3-01",
+      "paperId": "MO-2010-MAIN-4",
+      "position": "1",
+      "number": "1",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Творческа лаборатория „2×2“ · Фолклорна задача според ключа",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_4klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a8eca35a3c556b337c9bf3afbc78ca3a8d9b37cb23b380219642bd6f6493d792"
+        },
+        {
+          "label": "Официално решение на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/resheniya_4_klass_0.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f44916eb93c5c20a24065cac5d331621efbf1228847009edb44eff58dad7e4b6"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-MAIN-3-02",
+      "paperId": "MO-2010-MAIN-3",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Творческа лаборатория „2×2“ · И. Засыпкина",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_3klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00dfa0bc330a95bf699b99ebfb20f38245af78c458e0311f854a951e6b260092"
+        },
+        {
+          "label": "Официално решение на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/resheniya_3_klass_0.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "368a0a1fe894e46c123a40fb9128001a567da4d25668cbbeb3d7cb8ec8c110bc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-MAIN-3-02",
+      "paperId": "MO-2010-MAIN-4",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Творческа лаборатория „2×2“ · И. Засыпкина",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_4klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a8eca35a3c556b337c9bf3afbc78ca3a8d9b37cb23b380219642bd6f6493d792"
+        },
+        {
+          "label": "Официално решение на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/resheniya_4_klass_0.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f44916eb93c5c20a24065cac5d331621efbf1228847009edb44eff58dad7e4b6"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-MAIN-3-03",
+      "paperId": "MO-2010-MAIN-3",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "credit": "Творческа лаборатория „2×2“ · Т. Зорина",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_3klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00dfa0bc330a95bf699b99ebfb20f38245af78c458e0311f854a951e6b260092"
+        },
+        {
+          "label": "Официален отговор на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/resheniya_3_klass_0.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "368a0a1fe894e46c123a40fb9128001a567da4d25668cbbeb3d7cb8ec8c110bc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-MAIN-3-03",
+      "paperId": "MO-2010-MAIN-4",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "credit": "Творческа лаборатория „2×2“ · Т. Зорина",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_4klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a8eca35a3c556b337c9bf3afbc78ca3a8d9b37cb23b380219642bd6f6493d792"
+        },
+        {
+          "label": "Официален отговор на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/resheniya_4_klass_0.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f44916eb93c5c20a24065cac5d331621efbf1228847009edb44eff58dad7e4b6"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-MAIN-3-04",
+      "paperId": "MO-2010-MAIN-3",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Творческа лаборатория „2×2“ · Л. Козлова",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_3klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00dfa0bc330a95bf699b99ebfb20f38245af78c458e0311f854a951e6b260092"
+        },
+        {
+          "label": "Официално решение на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/resheniya_3_klass_0.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "368a0a1fe894e46c123a40fb9128001a567da4d25668cbbeb3d7cb8ec8c110bc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-MAIN-3-05",
+      "paperId": "MO-2010-MAIN-3",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_3klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00dfa0bc330a95bf699b99ebfb20f38245af78c458e0311f854a951e6b260092"
+        },
+        {
+          "label": "Официално решение на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/resheniya_3_klass_0.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "368a0a1fe894e46c123a40fb9128001a567da4d25668cbbeb3d7cb8ec8c110bc"
+        },
+        {
+          "label": "Продължение на решението, с. 2",
+          "url": "https://mathbaby.ru/sites/default/files/resheniya_3_klass_0.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "368a0a1fe894e46c123a40fb9128001a567da4d25668cbbeb3d7cb8ec8c110bc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-MAIN-3-06",
+      "paperId": "MO-2010-MAIN-3",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "credit": "Творческа лаборатория „2×2“",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_3klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00dfa0bc330a95bf699b99ebfb20f38245af78c458e0311f854a951e6b260092"
+        },
+        {
+          "label": "Официален отговор на руски, с. 2",
+          "url": "https://mathbaby.ru/sites/default/files/resheniya_3_klass_0.pdf#page=2",
+          "roles": [
+            "key"
+          ],
+          "documentId": "368a0a1fe894e46c123a40fb9128001a567da4d25668cbbeb3d7cb8ec8c110bc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-MAIN-3-06",
+      "paperId": "MO-2010-MAIN-4",
+      "position": "6",
+      "number": "6",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "credit": "Творческа лаборатория „2×2“",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_4klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a8eca35a3c556b337c9bf3afbc78ca3a8d9b37cb23b380219642bd6f6493d792"
+        },
+        {
+          "label": "Официален отговор на руски, с. 2",
+          "url": "https://mathbaby.ru/sites/default/files/resheniya_4_klass_0.pdf#page=2",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f44916eb93c5c20a24065cac5d331621efbf1228847009edb44eff58dad7e4b6"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-MAIN-3-07",
+      "paperId": "MO-2010-MAIN-3",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Творческа лаборатория „2×2“ · И. Гагуа",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_3klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00dfa0bc330a95bf699b99ebfb20f38245af78c458e0311f854a951e6b260092"
+        },
+        {
+          "label": "Официално решение на руски, с. 2",
+          "url": "https://mathbaby.ru/sites/default/files/resheniya_3_klass_0.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "368a0a1fe894e46c123a40fb9128001a567da4d25668cbbeb3d7cb8ec8c110bc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-MAIN-3-08",
+      "paperId": "MO-2010-MAIN-3",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Творческа лаборатория „2×2“ · Л. Козлова",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_3klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00dfa0bc330a95bf699b99ebfb20f38245af78c458e0311f854a951e6b260092"
+        },
+        {
+          "label": "Официално решение на руски, с. 2",
+          "url": "https://mathbaby.ru/sites/default/files/resheniya_3_klass_0.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "368a0a1fe894e46c123a40fb9128001a567da4d25668cbbeb3d7cb8ec8c110bc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-MAIN-3-08",
+      "paperId": "MO-2010-MAIN-4",
+      "position": "8",
+      "number": "8",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Творческа лаборатория „2×2“ · Л. Козлова",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_4klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a8eca35a3c556b337c9bf3afbc78ca3a8d9b37cb23b380219642bd6f6493d792"
+        },
+        {
+          "label": "Официално решение на руски, с. 2",
+          "url": "https://mathbaby.ru/sites/default/files/resheniya_4_klass_0.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f44916eb93c5c20a24065cac5d331621efbf1228847009edb44eff58dad7e4b6"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-MAIN-4-04",
+      "paperId": "MO-2010-MAIN-4",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Творческа лаборатория „2×2“ · Л. Козлова",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_4klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a8eca35a3c556b337c9bf3afbc78ca3a8d9b37cb23b380219642bd6f6493d792"
+        },
+        {
+          "label": "Официално решение на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/resheniya_4_klass_0.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f44916eb93c5c20a24065cac5d331621efbf1228847009edb44eff58dad7e4b6"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-MAIN-4-05",
+      "paperId": "MO-2010-MAIN-4",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_4klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a8eca35a3c556b337c9bf3afbc78ca3a8d9b37cb23b380219642bd6f6493d792"
+        },
+        {
+          "label": "Официално решение на руски, с. 2",
+          "url": "https://mathbaby.ru/sites/default/files/resheniya_4_klass_0.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f44916eb93c5c20a24065cac5d331621efbf1228847009edb44eff58dad7e4b6"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2010-MAIN-4-07",
+      "paperId": "MO-2010-MAIN-4",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Творческа лаборатория „2×2“ · И. Гагуа",
+      "citations": [
+        {
+          "label": "Условие на руски, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2010_4klass_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a8eca35a3c556b337c9bf3afbc78ca3a8d9b37cb23b380219642bd6f6493d792"
+        },
+        {
+          "label": "Официално решение на руски, с. 2",
+          "url": "https://mathbaby.ru/sites/default/files/resheniya_4_klass_0.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f44916eb93c5c20a24065cac5d331621efbf1228847009edb44eff58dad7e4b6"
+        }
+      ]
+    }
+  ]
+}

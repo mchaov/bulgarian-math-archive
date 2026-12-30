@@ -1,0 +1,547 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2007,
+  "problems": [
+    {
+      "id": "BMO-2007-FINAL-01",
+      "title": "Четириъгълник с три равни страни и различни диагонали",
+      "type": "geometry",
+      "topic": "Четириъгълник с три равни страни и различни диагонали",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABCD е изпъкнал четириъгълник с AB = BC = CD, AC ≠ BD и нека E е пресечната точка на диагоналите му. Докажете, че AE = DE тогава и само тогава, когато ∠BAD + ∠ADC = 120°.",
+      "responseType": "written",
+      "answer": "AE = DE точно при ∠BAD + ∠ADC = 120°.",
+      "solution": "Нека ∠BAC = ∠BCA = α и ∠CBD = ∠CDB = β. В △EBC получаваме ∠AEB = ∠DEC = α + β. Следователно ∠ABE = 180° − (2α + β) и ∠DCE = 180° − (α + 2β).\n\nНека AE = DE. По синусовата теорема в △ABE и △CED имаме \\(\\frac{AE}{\\sin(2\\alpha+\\beta)}=\\frac{AB}{\\sin(\\alpha+\\beta)}=\\frac{CD}{\\sin(\\alpha+\\beta)}=\\frac{DE}{\\sin(\\alpha+2\\beta)}\\). Двата крайни знаменателя са равни. Ако 2α + β = α + 2β, то α = β, ∠BAD = ∠CDA и △BAD ≅ △CDA. Това дава AC = BD, противоречие. Следователно 2α + β + α + 2β = 180°, т.е. α + β = 60°. Тогава ∠BAD + ∠ADC = α + β + ∠EAD + ∠EDA = 2(α + β) = 120°.\n\nОбратно, нека сумата е 120° и правите AB и DC се пресичат в S. Понеже ∠AEB = α + β = ∠EAD + ∠EDA, получаваме ∠AEB = 60°. Също ∠ASD = 60°, следователно SBEC е вписан четириъгълник. Така ∠BSE = ∠BCA = α = ∠SAC и EA = ES. Аналогично ED = ES, откъдето AE = DE.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2007-FINAL-01-solution-01.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2007-FINAL-01-solution-01.png",
+          "role": "solution",
+          "width": 555,
+          "height": 546,
+          "alt": "Равните страни AB, BC, CD, пресечната точка E на диагоналите и точката S на продълженията на AB и DC."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2007-FINAL-02",
+      "title": "Функция с разлика при симетрични аргументи",
+      "type": "algebra",
+      "topic": "Функция с разлика при симетрични аргументи",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички функции \\(f:\\mathbb R\\to\\mathbb R\\), за които \\(f(f(x)+y)=f(f(x)-y)+4f(x)y\\) за произволни \\(x,y\\in\\mathbb R\\).",
+      "responseType": "written",
+      "answer": "\\(f\\equiv0\\) или \\(f(x)=x^2+c\\) за произволна реална константа c.",
+      "solution": "Нулевата функция е решение. Иначе избираме \\(x_0\\) с \\(u=f(x_0)\\ne0\\). С x = \\(x_0\\) и \\(y=t/(4u)\\) получаваме \\(f(u+t/(4u))-f(u-t/(4u))=t\\).\n\nЗа произволни \\(y_1,y_2\\) поставяме \\(t=(y_1-y_2)/2\\). С \\(x_1=u+t/(4u)\\), \\(x_2=u-t/(4u)\\) следва \\(2f(x_1)-y_1=2f(x_2)-y_2\\).\n\nЗамяната на y с f(x) − y в условието дава \\(f(y)-y^2=f(2f(x)-y)-(2f(x)-y)^2\\). При двойките \\((x_1,y_1)\\) и \\((x_2,y_2)\\) десните страни са равни. Значи \\(f(y)-y^2\\) е константа c. Заместването потвърждава всички получени функции.",
+      "images": []
+    },
+    {
+      "id": "BMO-2007-FINAL-03",
+      "title": "Пермутация с рационален вложен корен",
+      "type": "arithmetic",
+      "topic": "Пермутация с рационален вложен корен",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички положителни цели числа n, за които съществува пермутация σ на множеството {1, 2, …, n}, такава че \\(\\sqrt{\\sigma(1)+\\sqrt{\\sigma(2)+\\sqrt{\\ldots+\\sqrt{\\sigma(n)}}}}\\) е рационално число. Забележка. Пермутация на множеството {1, 2, …, n} е взаимно еднозначно изображение на това множество в себе си.",
+      "responseType": "written",
+      "answer": "n = 1 или n = 3.",
+      "solution": "Означаваме с \\(r_k\\) вложения корен от σ(k) до σ(n). Ако първият е рационален, от \\(r_{k+1}=r_k^2-\\sigma(k)\\) всички са рационални. Последният е рационален квадратен корен на цяло число, значи е цял. Връщайки се назад, установяваме същото за всеки корен.\n\nЗаменяме всички числа под корените с n. Получените корени са по-малки от \\(\\sqrt n+1\\) по индукция, понеже \\(n+\\sqrt n+1<(\\sqrt n+1)^2\\). Нека \\(l^2\\le n<(l+1)^2\\) и \\(\\sigma(i)=l^2\\). Ако i < n, то \\(l<r_i<\\sqrt n+1<l+2\\), откъдето \\(r_i=l+1\\) и \\(r_{i+1}=2l+1<l+2\\). Това е невъзможно.\n\nЗначи i = n. Ако l > 1, за някое j < n имаме \\(\\sigma(j)=l^2-1\\). Понеже \\(r_n=l>1\\), а всеки предишен корен е цяло число над 1, пак \\(l<r_j<l+2\\). Тогава \\(r_j=l+1\\), т.е. \\(r_{j+1}=2l+2<l+2\\), противоречие. Остава l = 1, т.е. n = 1, 2, 3. За n = 1 имаме \\(\\sqrt1=1\\), за n = 3 имаме \\(\\sqrt{2+\\sqrt{3+\\sqrt1}}=2\\), а за n = 2 никоя от двете пермутации не дава рационално число.",
+      "images": []
+    },
+    {
+      "id": "BMO-2007-FINAL-04",
+      "title": "Общи точки на границите на три изпъкнали многоъгълника",
+      "type": "geometry",
+      "topic": "Общи точки на границите на три изпъкнали многоъгълника",
+      "problemTypes": [
+        "C6",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "За дадено положително цяло число n > 2 нека \\(C_1,C_2,C_3\\) са границите на три изпъкнали n-ъгълника в равнината, такива че \\(C_1\\cap C_2\\), \\(C_2\\cap C_3\\), \\(C_3\\cap C_1\\) са крайни множества. Намерете максималния брой точки на множеството \\(C_1\\cap C_2\\cap C_3\\).",
+      "responseType": "written",
+      "answer": "\\(\\left\\lfloor\\frac{3n}2\\right\\rfloor\\) точки.",
+      "solution": "Използваме второто доказателство за оценката и построението от първото решение. Нека общите точки са h. За две поредни такива точки A и B в обход по часовниковата стрелка разглеждаме трите части от границите между тях, без краищата. Ако две части не съдържат върхове на съответния многоъгълник, и двете съдържат отсечката AB без краищата, което противоречи на крайността на сечението.\n\nСледователно за всяка поредна двойка се използват поне два върха. Частите между поредните точки на всяка граница са непресичащи се, затова \\(2h\\le3n\\) и \\(h\\le\\lfloor3n/2\\rfloor\\).\n\nЗа достигане на границата построяваме два правилни n-ъгълника с общ център, чиито пресечни точки образуват правилен 2n-ъгълник \\(p_1,\\ldots,p_{2n}\\). За третия използваме правите през \\(p_1p_3,p_5p_7,p_9p_{11},\\ldots\\) и допирателните към описаната окръжност в \\(p_4,p_8,p_{12},\\ldots\\). При нечетно n последната хорда се затваря към първата точка. Така третата граница минава през всички нечетни върхове и през всеки четвърти връх, общо \\(n+\\lfloor n/2\\rfloor=\\lfloor3n/2\\rfloor\\).",
+      "images": []
+    },
+    {
+      "id": "BMO-2007-SELECTION-01",
+      "title": "Разстояние до най-близкия връх",
+      "type": "extrema",
+      "topic": "Разстояние до най-близкия връх",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABC е триъгълник с ∠BAC = 30° и радиус на описаната окръжност 1. За произволна точка X от вътрешността или контура му означаваме m(X) = min(AX, BX, CX). Да се намерят ъглите на триъгълника, ако най-голямата стойност на m(X) е равна на \\(\\frac{\\sqrt3}3\\).",
+      "responseType": "written",
+      "answer": "30°, 30°, 120°.",
+      "solution": "При нетъпоъгълен триъгълник центърът на описаната окръжност дава m = 1. Нека C е тъпият ъгъл и β = ∠ABC. Симетралите на AC и BC пресичат AB в D и E. Тогава AD = sin β/cos 30°, BE = sin 30°/cos β. Кръговете с диаметри AD и CD покриват триъгълника между A, C и петата на височината от C, аналогично при B. Затова максимумът е по-голямото от AD и BE, достигнато в D или E. При β ≥ 30° това е AD, иначе BE. И двете равенства с √3/3 дават β = 30°.",
+      "images": []
+    },
+    {
+      "id": "BMO-2007-SELECTION-02",
+      "title": "Неконстантна функция с параметър",
+      "type": "algebra",
+      "topic": "Неконстантна функция с параметър",
+      "problemTypes": [
+        "E3",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички a ∈ ℝ, за които съществува неконстантна функция f : (0, 1] → ℝ така, че a + f(x + y −xy) + f(x)f(y) ≤ f(x) + f(y) за произволни x, y ∈(0, 1].",
+      "responseType": "written",
+      "answer": "a < 1/4.",
+      "solution": "С g(x) = 1 − f(1 − x) получаваме g(xy) ≥ g(x)g(y) + a за 0 ≤ x,y < 1. При a ≥ 1/4 от x = y = 0 следва g(0) = 1/2 и при y = 0 имаме g(x) ≤ 1/2. От g(x) ≥ g(√x)² + 1/4 следва за инфимума m ≥ 1/4, че m ≥ m² + 1/4, т.е. m = 1/2. За 0 < a < 1/4 избираме b между корените на t² − t + a и неконстантна g със стойности между b² + a и b. Тя изпълнява условието и за всички по-малки параметри.",
+      "images": []
+    },
+    {
+      "id": "BMO-2007-SELECTION-03",
+      "title": "Вписан център и точка на Нагел",
+      "type": "geometry",
+      "topic": "Вписан център и точка на Нагел",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека I е центърът на вписаната окръжност в неравнобедрен △ABC, \\(A_1\\) = AI ∩BC и \\(B_1\\) = BI ∩AC. Правите през \\(A_1\\) и \\(B_1\\), успоредни съответно на AC и BC, пресичат правата CI в точки \\(A_2\\) и \\(B_2\\). Нека N = A\\(A_2\\) ∩B\\(B_2\\) и M е средата на AB. Ако CN∥ IM, да се намери отношението CN : IM.",
+      "responseType": "written",
+      "answer": "CN : IM = 2 : 1.",
+      "solution": "Нека A₃ = AA₂ ∩ BC, B₃ = BB₂ ∩ AC, C₃ = CN ∩ AB. От Менелай в A₂A₃C с права AI и свойството на ъглополовящата получаваме A₃C = AC·A₁C/(AC − A₁C) = ab/(b + c − a). Аналогично B₃C = ab/(a + c − b). Чева дава за отношението AC₃/BC₃ стойност b(c − b)/(a(c − a)). Понеже CN ∥ IM, C₃ е допирната точка на външновписаната окръжност, т.е. отношението е (c + a − b)/(b + c − a). Оттук (a − b)(a² + b² − c²) = 0. При a ≠ b триъгълникът е правоъгълен и A₃, B₃ са съответните допирни точки. Значи N е точката на Нагел, образ на I при хомотетия с център медицентъра и коефициент −2. Образът на M е C.",
+      "images": []
+    },
+    {
+      "id": "BMO-2007-SELECTION-04",
+      "title": "Преобразования на граф",
+      "type": "logic",
+      "topic": "Преобразования на граф",
+      "problemTypes": [
+        "D5",
+        "D2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека G е неориентиран граф и x е връх на G. Преобразованието \\(\\varphi_x\\) на G се състои в: • изтриване на всички ребра, излизащи от x; • добавяне на ребрата xy за върховете y, които не са съседни на x. Нека n е естествено число, кратно на 4. Да се докаже, че от всеки граф G с 4n върха и n ребра след прилагане на преобразования от вида \\(\\varphi_x\\) може да се получи граф, който съдържа поне 9n²/4 триъгълника.",
+      "responseType": "written",
+      "answer": "Могат да се получат поне 9n²/4 триъгълника.",
+      "solution": "Преобразуването във всеки връх от множество обръща само ребрата между него и допълнението му. Нека k ≤ 2n са неизолираните върхове с ℓ компоненти. Имаме k ≤ n + ℓ. При ℓ ≤ 3n/4 преобразуваме всички тях и получаваме поне n(4n − k) ≥ 9n²/4 триъгълника. Иначе едноребрените компоненти са поне 2ℓ − n > n/2. Изключваме n/4 такива компоненти. Преобразуваме останалите s ≤ 3n/2 върха. Броят е поне (3n/4)(4n − s) + (n/4)s ≥ 9n²/4.",
+      "images": []
+    },
+    {
+      "id": "BMO-2007-SELECTION-05",
+      "title": "Перпендикуляр към медианата",
+      "type": "geometry",
+      "topic": "Перпендикуляр към медианата",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В равнобедрения △ABC (AC = BC) точка M е вътрешна за AB, AM = 2MB, F е средата на BC и H е петата на перпендикуляра от M към медианата AF. Да се докаже, че ∠BHF = ∠ABC.",
+      "responseType": "written",
+      "answer": "∠BHF = ∠ABC.",
+      "solution": "Нека E и O са средите на AB и AM, G е медицентърът и AB = c. Тогава OH = AO = c/3, OE = c/6, OB = 2c/3, така че △OEH ∼ △OHB. От EH/HB = EM/MB = 1/2 следва, че HM е ъглополовяща, AF е външната и ∠BHF = ∠AHE. От вписания четириъгълник EMHG и MG ∥ BF следва ∠AHE = ∠EMG = ∠ABC.",
+      "images": []
+    },
+    {
+      "id": "BMO-2007-SELECTION-06",
+      "title": "Подмножества с k елемента",
+      "type": "counting",
+      "topic": "Подмножества с k елемента",
+      "problemTypes": [
+        "D2",
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n и k са естествени числа, n ≥ 2k > 3 и A = {1, 2, …, n}. Да се намерят всички стойности на n и k, за които броят на k-елементните подмножества на A е 2n −k пъти по-голям от броя на двуелементните подмножества на A.",
+      "responseType": "written",
+      "answer": "n = 27 и k = 4.",
+      "solution": "Съкращаването на отношенията дава (n − 2)…(n − k + 1)/(k!/2) = 2n − k. За k ≤ 4 пряко се получава само (27, 4). За k ≥ 5 отделяме последния множител и получаваме 9 > 3(2n − k)/(n − k + 1) ≥ \\(((n-2)/k)^{k-3}\\ge(3/2)^{k-3}\\), откъдето k ≤ 8. При k = 8 и 7 лявата страна на първото равенство е поне съответно 143(n − 4)/16 и 24(n − 3)/7, прекалено голяма. За k = 6 получаваме (n − 2)(n − 4)(n − 5) = 720, а за k = 5 получаваме n³ − 9n² − 94n + 276 = 0. Нито едно няма допустим цял корен.",
+      "images": []
+    },
+    {
+      "id": "BMO-2007-SELECTION-07",
+      "title": "Оптимална константа за двойни суми",
+      "type": "extrema",
+      "topic": "Оптимална константа за двойни суми",
+      "problemTypes": [
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n ≥ 2 е естествено число. Да се намери най-голямата константа C(n), за която неравенството \\(\\sum_{i=1}^{n} x_i\\ge C(n)\\sum_{1\\le j<i\\le n}(2x_ix_j+\\sqrt{x_ix_j})\\) е изпълнено за всички реални числа \\(x_i\\in(0,1)\\), i = 1, 2, …, n, за които са в сила неравенствата \\((1-x_i)(1-x_j)\\ge\\frac14\\), 1 ≤ j < i ≤ n.",
+      "responseType": "written",
+      "answer": "C(n) = 1/(n − 1).",
+      "solution": "Всички числа 1/2 дават горната граница. За произволна двойка x,y имаме xy/4 ≤ (1 − x)(1 − y)xy ≤ 1/16 по неравенството между средните. Следователно xy ≤ 1/4 и x + y ≤ 3/4 + xy ≤ 1. Значи 2xy + √(xy) ≤ ((x + y)² + x + y)/2 ≤ x + y. При сумиране всяко число се появява n − 1 пъти.",
+      "images": []
+    },
+    {
+      "id": "BMO-2007-SELECTION-08",
+      "title": "Остатъци на квадрат от сбор на квадрати",
+      "type": "arithmetic",
+      "topic": "Остатъци на квадрат от сбор на квадрати",
+      "problemTypes": [
+        "A5",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека p е просто число от вида 4k + 3 (k е цяло неотрицателно число). За всеки две цели числа x и y, които не се делят на p, означаваме с f(x, y) остатъка при деление на (x² + y²)² с p. Колко различни стойности може да приема f(x, y)?",
+      "responseType": "written",
+      "answer": "(p − 1)/2.",
+      "solution": "Понеже −1 не е квадрат по модул p, сумата не е нула. Всеки неквадрат a е сбор на два ненулеви квадрата. Наистина множествата на x² и на a − x² за 1 ≤ x ≤ (p − 1)/2 имат по (p − 1)/2 ненулеви елемента и не могат да са непресичащи се, защото тогава сумата би била 0 вместо a(p − 1)/2 по модул p. За всеки ненулев квадрат b² поне едно от ±b е неквадрат. Представяме него като сбор и получаваме всички ненулеви квадрати.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2007-FINAL-01",
+      "paperId": "BMO-2007-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "БОМ · Албания · превод от английски на български",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 2",
+          "url": "https://www.umtk.info/index.php?Itemid=2&format=raw&gid=9&option=com_docman&task=doc_view&tmpl=component#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e6f99f2e0d13ad8805d2ff86a7c34d50d132d6b1e471b76a65fcfe93ac2cb6b0"
+        },
+        {
+          "label": "Решение на английски, с. 3",
+          "url": "https://www.umtk.info/index.php?Itemid=2&format=raw&gid=9&option=com_docman&task=doc_view&tmpl=component#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e6f99f2e0d13ad8805d2ff86a7c34d50d132d6b1e471b76a65fcfe93ac2cb6b0"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2007-FINAL-02",
+      "paperId": "BMO-2007-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "БОМ · България · превод от английски на български",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 2",
+          "url": "https://www.umtk.info/index.php?Itemid=2&format=raw&gid=9&option=com_docman&task=doc_view&tmpl=component#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e6f99f2e0d13ad8805d2ff86a7c34d50d132d6b1e471b76a65fcfe93ac2cb6b0"
+        },
+        {
+          "label": "Решение на английски, с. 4",
+          "url": "https://www.umtk.info/index.php?Itemid=2&format=raw&gid=9&option=com_docman&task=doc_view&tmpl=component#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e6f99f2e0d13ad8805d2ff86a7c34d50d132d6b1e471b76a65fcfe93ac2cb6b0"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2007-FINAL-03",
+      "paperId": "BMO-2007-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "БОМ · Сърбия · превод от английски на български",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 2",
+          "url": "https://www.umtk.info/index.php?Itemid=2&format=raw&gid=9&option=com_docman&task=doc_view&tmpl=component#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e6f99f2e0d13ad8805d2ff86a7c34d50d132d6b1e471b76a65fcfe93ac2cb6b0"
+        },
+        {
+          "label": "Решение на английски, с. 5",
+          "url": "https://www.umtk.info/index.php?Itemid=2&format=raw&gid=9&option=com_docman&task=doc_view&tmpl=component#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e6f99f2e0d13ad8805d2ff86a7c34d50d132d6b1e471b76a65fcfe93ac2cb6b0"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2007-FINAL-04",
+      "paperId": "BMO-2007-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "БОМ · Турция · превод от английски на български",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 2",
+          "url": "https://www.umtk.info/index.php?Itemid=2&format=raw&gid=9&option=com_docman&task=doc_view&tmpl=component#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e6f99f2e0d13ad8805d2ff86a7c34d50d132d6b1e471b76a65fcfe93ac2cb6b0"
+        },
+        {
+          "label": "Решение на английски, с. 7",
+          "url": "https://www.umtk.info/index.php?Itemid=2&format=raw&gid=9&option=com_docman&task=doc_view&tmpl=component#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e6f99f2e0d13ad8805d2ff86a7c34d50d132d6b1e471b76a65fcfe93ac2cb6b0"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2007-SELECTION-01",
+      "paperId": "BMO-2007-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2007-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "918c37f4e915a73af990f70c12d24ffa125c638714e240931ff3fe1daddccf78"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2007-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "598f3458636cc3cc5a15a6b92e7e3d4aa6a164f8e339c889c1e13c0b3881372e"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2007-SELECTION-02",
+      "paperId": "BMO-2007-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2007-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "918c37f4e915a73af990f70c12d24ffa125c638714e240931ff3fe1daddccf78"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2007-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "598f3458636cc3cc5a15a6b92e7e3d4aa6a164f8e339c889c1e13c0b3881372e"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2007-SELECTION-03",
+      "paperId": "BMO-2007-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2007-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "918c37f4e915a73af990f70c12d24ffa125c638714e240931ff3fe1daddccf78"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2007-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "598f3458636cc3cc5a15a6b92e7e3d4aa6a164f8e339c889c1e13c0b3881372e"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2007-SELECTION-04",
+      "paperId": "BMO-2007-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2007-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "918c37f4e915a73af990f70c12d24ffa125c638714e240931ff3fe1daddccf78"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2007-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "598f3458636cc3cc5a15a6b92e7e3d4aa6a164f8e339c889c1e13c0b3881372e"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2007-SELECTION-05",
+      "paperId": "BMO-2007-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2007-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "918c37f4e915a73af990f70c12d24ffa125c638714e240931ff3fe1daddccf78"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2007-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "598f3458636cc3cc5a15a6b92e7e3d4aa6a164f8e339c889c1e13c0b3881372e"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2007-SELECTION-06",
+      "paperId": "BMO-2007-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2007-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "918c37f4e915a73af990f70c12d24ffa125c638714e240931ff3fe1daddccf78"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2007-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "598f3458636cc3cc5a15a6b92e7e3d4aa6a164f8e339c889c1e13c0b3881372e"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2007-SELECTION-07",
+      "paperId": "BMO-2007-SELECTION",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2007-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "918c37f4e915a73af990f70c12d24ffa125c638714e240931ff3fe1daddccf78"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2007-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "598f3458636cc3cc5a15a6b92e7e3d4aa6a164f8e339c889c1e13c0b3881372e"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2007-SELECTION-08",
+      "paperId": "BMO-2007-SELECTION",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2007-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "918c37f4e915a73af990f70c12d24ffa125c638714e240931ff3fe1daddccf78"
+        },
+        {
+          "label": "Решение, с. 5",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2007-9-12-klas-reshenia.pdf#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "598f3458636cc3cc5a15a6b92e7e3d4aa6a164f8e339c889c1e13c0b3881372e"
+        }
+      ]
+    }
+  ]
+}

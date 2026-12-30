@@ -1,0 +1,238 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 1987,
+  "problems": [
+    {
+      "id": "IMO-1987-FINAL-01",
+      "title": "Неподвижни точки на пермутациите",
+      "topic": "Неподвижни точки на пермутациите",
+      "isWordProblem": false,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "B5"
+      ],
+      "statement": "Нека \\(p_n(k)\\) е броят на пермутациите на множеството \\(\\{1,\\ldots,n\\}\\), \\(n\\ge1\\), с точно \\(k\\) неподвижни точки. Докажете, че \\(\\sum_{k=0}^n k\\cdot p_n(k)=n!\\). (Забележка: Пермутация \\(f\\) на множество \\(S\\) е взаимно еднозначно изображение на \\(S\\) върху себе си. Елемент \\(i\\) от \\(S\\) се нарича неподвижна точка на пермутацията \\(f\\), ако \\(f(i)=i\\).)",
+      "answer": "\\(n!\\).",
+      "solution": "Броим двойките от пермутация и избрана нейна неподвижна точка. При групиране по броя на неподвижните точки получаваме лявата страна. Ако изберем първо точката, имаме \\(n\\) избора и за всеки от тях \\((n-1)!\\) пермутации на останалите елементи.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-1987-FINAL-02",
+      "title": "Ъглополовяща и равни лица",
+      "topic": "Ъглополовяща и равни лица",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "B5"
+      ],
+      "statement": "В остроъгълен триъгълник \\(ABC\\) вътрешната ъглополовяща на ъгъл \\(A\\) пресича \\(BC\\) в \\(L\\) и повторно описаната около \\(ABC\\) окръжност в \\(N\\). От точка \\(L\\) са спуснати перпендикуляри към \\(AB\\) и \\(AC\\) с пети съответно \\(K\\) и \\(M\\). Докажете, че четириъгълникът \\(AKNM\\) и триъгълникът \\(ABC\\) имат равни лица.",
+      "answer": "\\(S_{AKNM}=S_{ABC}\\).",
+      "solution": "От подобието на \\(ABL\\) и \\(ANC\\) (\\(\\angle ABL=\\angle ANC\\)) имаме \\(AL\\cdot AN=AB\\cdot AC\\). Поради симетрия \\(KM\\perp AN\\) и \\(KM=2AL\\cos(A/2)\\sin(A/2)=AL\\sin A\\). Следователно \\(2S_{AKNM}=AN\\cdot KM=AB\\cdot AC\\sin A\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-1987-FINAL-03",
+      "title": "Малка линейна комбинация",
+      "topic": "Малка линейна комбинация",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "D2",
+        "B5"
+      ],
+      "statement": "Нека \\(x_1,x_2,\\ldots,x_n\\) са реални числа с \\(x_1^2+x_2^2+\\cdots+x_n^2=1\\). Докажете, че за всяко цяло число \\(k\\ge2\\) има цели числа \\(a_1,a_2,\\ldots,a_n\\), не всички нули, за които \\(|a_i|\\le k-1\\) за всяко \\(i\\) и \\(|a_1x_1+a_1x_2+\\cdots+a_nx_n|\\le\\frac{(k-1)\\sqrt n}{k^n-1}\\).",
+      "answer": "Цели коефициенти съществуват.",
+      "solution": "В отпечатания израз при \\(x_2\\) отново стои \\(a_1\\). Ако \\(a_2\\) липсва, поставяме \\(a_2=1\\) и останалите нула. За обичайната сума \\(\\sum a_ix_i\\) (включително при \\(n=1\\)) разглеждаме \\(k^n\\) суми \\(\\sum b_ix_i\\) с \\(0\\le b_i<k\\) цели. Диапазонът им е \\((k-1)\\sum|x_i|\\le(k-1)\\sqrt n\\) по Коши. В наредените суми две съседни се различават най-много с посочената граница. Изваждаме съответните различни набори от коефициенти.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-1987-FINAL-04",
+      "title": "Квадратен корен на преместване",
+      "topic": "Квадратен корен на преместване",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "E3",
+        "A5",
+        "B5"
+      ],
+      "statement": "Докажете, че не съществува функция \\(f\\) от множеството на неотрицателните цели числа в себе си, такава че \\(f(f(n))=n+1987\\) за всяко \\(n\\).",
+      "answer": "Такава функция не съществува.",
+      "solution": "Двете пресмятания на \\(f(f(f(n)))\\) дават \\(f(n+1987)=f(n)+1987\\). Значи \\(f\\) определя преобразувание на остатъците по модул 1987, чието повторение е тъждествено. Нечетният брой остатъци не могат всички да са по двойки, така че \\(f(r)=r+1987t\\) за някое \\(0\\le r<1987\\) и цяло \\(t\\ge0\\). Тогава \\(f(f(r))=r+2t\\cdot1987\\), невъзможно.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-1987-FINAL-05",
+      "title": "Ирационални разстояния и рационални лица",
+      "topic": "Ирационални разстояния и рационални лица",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C7",
+        "C2",
+        "B5"
+      ],
+      "statement": "Нека \\(n\\) е цяло число, по-голямо или равно на 3. Докажете, че има множество от \\(n\\) точки в равнината, за които разстоянието между всеки две е ирационално и всеки три определят неизроден триъгълник с рационално лице.",
+      "answer": "Подходящи са \\((i,i^2)\\) за \\(i=1,\\ldots,n\\).",
+      "solution": "Права среща параболата в най-много две точки, а удвоеното лице на триъгълник с целочислени координати е цяло по формулата с детерминанта. Разстоянието между точки с индекси \\(i<j\\) е \\((j-i)\\sqrt{1+(i+j)^2}\\). Подкоренното число е строго между два последователни квадрата и коренът му е ирационален.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-1987-FINAL-06",
+      "title": "Прости стойности на квадратен тричлен",
+      "topic": "Прости стойности на квадратен тричлен",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E1",
+        "B5"
+      ],
+      "statement": "Нека \\(n\\) е цяло число, по-голямо или равно на 2. Докажете, че ако \\(k^2+k+n\\) е просто за всички цели \\(k\\), за които \\(0\\le k\\le\\sqrt{n/3}\\), то \\(k^2+k+n\\) е просто за всички цели \\(k\\), за които \\(0\\le k\\le n-2\\).",
+      "answer": "Простотата се запазва в целия интервал.",
+      "solution": "Нека \\(k\\) е първият контрапример, \\(F(t)=t^2+t+n\\). Тогава \\(n<3k^2\\), така че \\(F(k)<(2k+1)^2\\). Има прост делител \\(p\\le2k\\). В интервала \\((k,2k]\\) има кратно на \\(p\\) (при \\(p\\le k\\) вземаме първото след \\(k\\)). Пишем го \\(k+j+1\\) с \\(0\\le j<k\\).\n\nОт \\(F(k)-F(j)=(k-j)(k+j+1)\\) следва \\(p\\mid F(j)\\). Но \\(F(j)\\) е просто, значи \\(p=F(j)>k+j+1\\) поради \\(n\\ge k+2\\). Противоречие.",
+      "responseType": "written",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-1987-FINAL-01",
+      "paperId": "IMO-1987-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "МОМ 1987 · Български превод от английски",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1987/1987_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a25997fb0e3ad7a301af6b713063d2e251026e411629f929d2f0bd48599be117"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1987-FINAL-02",
+      "paperId": "IMO-1987-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "МОМ 1987 · Български превод от английски",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1987/1987_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a25997fb0e3ad7a301af6b713063d2e251026e411629f929d2f0bd48599be117"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1987-FINAL-03",
+      "paperId": "IMO-1987-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "МОМ 1987 · Български превод от английски · В условието е запазено повторното a₁ пред x₂. Решението обхваща и двата прочита.",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1987/1987_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a25997fb0e3ad7a301af6b713063d2e251026e411629f929d2f0bd48599be117"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1987-FINAL-04",
+      "paperId": "IMO-1987-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "МОМ 1987 · Български превод от английски",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/1987/1987_eng.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a25997fb0e3ad7a301af6b713063d2e251026e411629f929d2f0bd48599be117"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1987-FINAL-05",
+      "paperId": "IMO-1987-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "МОМ 1987 · Български превод от английски",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/1987/1987_eng.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a25997fb0e3ad7a301af6b713063d2e251026e411629f929d2f0bd48599be117"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1987-FINAL-06",
+      "paperId": "IMO-1987-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "МОМ 1987 · Български превод от английски",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/1987/1987_eng.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a25997fb0e3ad7a301af6b713063d2e251026e411629f929d2f0bd48599be117"
+        }
+      ]
+    }
+  ]
+}

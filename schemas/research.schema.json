@@ -1,0 +1,732 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "research.schema.json",
+  "title": "Bulgarian Mathematical Archive • Research",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "series": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Z]+$"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "collectionIds": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "rounds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "minItems": 1
+              },
+              "window": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "pages": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "label": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "url": {
+                      "type": "string",
+                      "pattern": "^https?://"
+                    }
+                  },
+                  "required": [
+                    "label",
+                    "url"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "collectionIds",
+              "rounds",
+              "window",
+              "pages"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "$schema": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "version",
+        "series"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "series": {
+                "type": "string",
+                "pattern": "^[A-Z]+$"
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https?://"
+              },
+              "referrer": {
+                "type": "string",
+                "pattern": "^https?://"
+              },
+              "discovered": {
+                "type": "string",
+                "format": "date"
+              },
+              "inspected": {
+                "type": "string",
+                "format": "date"
+              },
+              "kind": {
+                "enum": [
+                  "index",
+                  "announcement",
+                  "paper",
+                  "key",
+                  "solution",
+                  "correction",
+                  "other"
+                ]
+              },
+              "decision": {
+                "enum": [
+                  "monitored",
+                  "document",
+                  "duplicate",
+                  "deferred",
+                  "rejected",
+                  "needs-approval"
+                ]
+              },
+              "evidence": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "next": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "year": {
+                "type": "integer",
+                "minimum": 1000,
+                "maximum": 9999
+              },
+              "round": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "queuedOn": {
+                "type": "string",
+                "format": "date"
+              }
+            },
+            "required": [
+              "series",
+              "url",
+              "referrer",
+              "discovered",
+              "inspected",
+              "kind",
+              "decision",
+              "evidence",
+              "next"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "$schema": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "version",
+        "entries"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "series": {
+                "type": "string",
+                "pattern": "^[A-Z]+$"
+              },
+              "year": {
+                "type": "integer",
+                "minimum": 1000,
+                "maximum": 9999
+              },
+              "round": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "period": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "status": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "expectedPapers": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https?://"
+              },
+              "nextCheck": {
+                "type": "string",
+                "format": "date"
+              },
+              "variant": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "series",
+              "year",
+              "round",
+              "period",
+              "status",
+              "expectedPapers",
+              "note",
+              "url",
+              "nextCheck"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "$schema": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "version",
+        "events"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "checks": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "date": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "status": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "lastSuccess": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "date"
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "reviewed": {
+                  "type": "boolean"
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              },
+              "required": [
+                "date",
+                "status",
+                "lastSuccess"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "latest": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "series": {
+                "type": "string",
+                "pattern": "^[A-Z]+$"
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https?://"
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "nextCheck": {
+                "type": "string",
+                "format": "date"
+              }
+            },
+            "required": [
+              "series",
+              "url",
+              "note",
+              "nextCheck"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "queue": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "paperId": {
+                "type": "string",
+                "pattern": "^[A-Z]+-[0-9]{4}-[A-Z0-9-]+$"
+              },
+              "series": {
+                "type": "string",
+                "pattern": "^[A-Z]+$"
+              },
+              "round": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "collectionIds": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https?://"
+              },
+              "status": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "pending": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                }
+              },
+              "positions": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "position": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "status": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "reason": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "next": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "questionUrl": {
+                      "type": "string",
+                      "pattern": "^https?://"
+                    },
+                    "keyUrl": {
+                      "type": "string",
+                      "pattern": "^https?://"
+                    },
+                    "question": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "key": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "checkedUrls": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "pattern": "^https?://"
+                      }
+                    }
+                  },
+                  "required": [
+                    "position",
+                    "status",
+                    "reason",
+                    "next"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "period": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "next": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "mirrorAnswerUrl": {
+                "type": "string",
+                "pattern": "^https?://"
+              }
+            },
+            "required": [
+              "paperId",
+              "series",
+              "round",
+              "collectionIds",
+              "url",
+              "status",
+              "pending",
+              "positions"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "closedAliases": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "paperId": {
+                "type": "string",
+                "pattern": "^[A-Z]+-[0-9]{4}-[A-Z0-9-]+$"
+              },
+              "series": {
+                "type": "string",
+                "pattern": "^[A-Z]+$"
+              },
+              "round": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "collectionIds": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https?://"
+              },
+              "status": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "pending": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                }
+              },
+              "positions": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "position": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "status": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "reason": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "next": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "questionUrl": {
+                      "type": "string",
+                      "pattern": "^https?://"
+                    },
+                    "keyUrl": {
+                      "type": "string",
+                      "pattern": "^https?://"
+                    },
+                    "question": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "key": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "checkedUrls": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "pattern": "^https?://"
+                      }
+                    }
+                  },
+                  "required": [
+                    "position",
+                    "status",
+                    "reason",
+                    "next"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "period": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "next": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "mirrorAnswerUrl": {
+                "type": "string",
+                "pattern": "^https?://"
+              }
+            },
+            "required": [
+              "paperId",
+              "series",
+              "round",
+              "collectionIds",
+              "url",
+              "status",
+              "pending",
+              "positions"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "unreviewed": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "series": {
+                "type": "string",
+                "pattern": "^[A-Z]+$"
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https?://"
+              },
+              "referrer": {
+                "type": "string",
+                "pattern": "^https?://"
+              },
+              "discovered": {
+                "type": "string",
+                "format": "date"
+              },
+              "kind": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "blocked": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "series",
+              "url",
+              "referrer",
+              "discovered",
+              "kind"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "archived": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "series": {
+                "type": "string",
+                "pattern": "^[A-Z]+$"
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https?://"
+              },
+              "date": {
+                "type": "string",
+                "format": "date"
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            },
+            "required": [
+              "series",
+              "url",
+              "date",
+              "sha256"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "$schema": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "version",
+        "checks",
+        "latest",
+        "queue",
+        "closedAliases",
+        "unreviewed",
+        "archived"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+# EK · Европейско кенгуру
+
+Preserve regional, final, adapted and French-language variants and the edition-specific grouping of grades. A repeated statement can have different choice labels. Read the corrected key for the exact paper. Keep a second sitting distinct where the organizer issued different material.
+
+## Evidence to look for
+
+Check the seven 2015 regional papers and six links from 2016. Seek the grade 9–10 statements from 2007 and the three adapted papers from 2019. Resolve the three disputed statements from 2008 and the two answers from 2018 against complete originals. Compare the 2013 regional key with the ministry copy on pages 36–38.
+
+## Where to check
+
+- [Сдружение](https://www.bulgarian-kangaroo.eu/)
+- [Архив](https://www.bulgarian-kangaroo.eu/archive.htm)
+- [Кампания](https://bulgarian-kangaroo.eu/campaign-2026.html)
+- [Регламент 2027](https://ruo.mon.bg/montana/files/sites/15/2026/11/26regl_ek_30102026.pdf)
+- [Edition evidence](https://ruo.mon.bg/montana/files/sites/15/2026/11/26regl_ek_30102026.pdf#page=3)
+
+[Paper register](../../sources/papers/EK.json) · [Document inventory](../../sources/documents.json)
+
+[Current review queue](../tracking.json) · [Source decisions](../../sources/scouting.json) · [Expected materials](../events.json)
+
+## Additional references
+
+These locators include supplementary evidence and unresolved leads. Check the edition and source status before use. Some URLs may be unavailable.
+
+### 1drv.ms
+
+- [ключа](https://1drv.ms/b/s!Ar4BSTVqmtHngkl5eBPuc_nW9Ba8)
+
+### 5ou-ivanvazov.com
+
+- [Регламентът на 5. ОУ](https://5ou-ivanvazov.com/images/SUSTEZANIA/Reglament_BK_2026.pdf#page=1)
+
+### botev-kardzhali.com
+
+- [key.pdf с. 1](https://botev-kardzhali.com/wp/wp-content/uploads/2021/05/Отговори-5-12-клас.pdf#page=1)
+- [key.pdf с. 2](https://botev-kardzhali.com/wp/wp-content/uploads/2021/05/Отговори-5-12-клас.pdf#page=2)
+- [paper-11-12.pdf с. 1–3](https://botev-kardzhali.com/wp/wp-content/uploads/2021/05/ТЕМА-11-12-klass-МАЙ-2021.pdf#page=1)
+- [paper-5-6.pdf с. 1–3](https://botev-kardzhali.com/wp/wp-content/uploads/2021/05/ТЕМА-5_6-klass-МАЙ-2021.pdf#page=1)
+- [paper-7-8.pdf с. 1–4](https://botev-kardzhali.com/wp/wp-content/uploads/2021/05/ТЕМА-7-8-klass-МАЙ-2021.pdf#page=1)
+- [ЕГ „Христо Ботев“, Кърджали](https://botev-kardzhali.com/национално-състезание-европейско-к/)
+- [условие с. 1](https://botev-kardzhali.com/wp/wp-content/uploads/2021/05/ТЕМА-9-10-klass-МАЙ-2021.pdf#page=1)
+
+### bulgarian-kangaroo.eu
+
+- [2017](https://bulgarian-kangaroo.eu/campaign-2017.htm)
+- [2018](https://bulgarian-kangaroo.eu/campaign-2018.htm)
+- [2019 г.](https://bulgarian-kangaroo.eu/campaign-2019.htm)
+- [FR-key.pdf с. 1](https://bulgarian-kangaroo.eu/2019/6/Отговори%20ФРЕНСКИ.pdf#page=1)
+- [FR-paper-11-12.pdf с. 1–4](https://bulgarian-kangaroo.eu/2018/6/11-12%20клас%20френски-2018.pdf#page=1)
+- [FR-paper-11-12.pdf с. 1–4](https://bulgarian-kangaroo.eu/2019/6/Френски%2011-12%20клас%202019.pdf#page=1)
+- [FR-paper-3-4.pdf с. 1–4](https://bulgarian-kangaroo.eu/2018/6/3-4%20клас%20френски-2018.pdf#page=1)
+- [FR-paper-3-4.pdf с. 1–4](https://bulgarian-kangaroo.eu/2019/6/Френски%203-4%20клас%202019.pdf#page=1)
+- [FR-paper-5-6.pdf с. 1–4](https://bulgarian-kangaroo.eu/2018/6/5-6%20клас%20френски-2018.pdf#page=1)
+- [FR-paper-5-6.pdf с. 1–4](https://bulgarian-kangaroo.eu/2019/6/Френски%205-6%20клас%202019.pdf#page=1)
+- [FR-paper-7-8.pdf с. 1–4](https://bulgarian-kangaroo.eu/2018/6/7-8%20клас%20френски-2018.pdf#page=1)
+- [FR-paper-7-8.pdf с. 1–4](https://bulgarian-kangaroo.eu/2019/6/Френски%207-8%20клас%202019.pdf#page=1)
+- [FR-paper-9-10.pdf с. 1–4](https://bulgarian-kangaroo.eu/2018/6/9-10%20клас%20френски-2018.pdf#page=1)
+- [FR-paper-9-10.pdf с. 1–4](https://bulgarian-kangaroo.eu/2019/6/Френски%209-10%20клас%202019.pdf#page=1)
+- [correction-5-6-24.pdf с. 1](https://bulgarian-kangaroo.eu/2018/3/Задача%2024%20от%20темата%20за%205-6%20клас.pdf#page=1)
+- [Годишен отчет на сдружението](https://bulgarian-kangaroo.eu/2020/documents/Отчетен%20доклад%20%20на%20Сдружение%20ЕК%20за%202020%20г.pdf#page=2)
+
+### fels-sofia.org
+
+- [key.pdf с. 2](https://fels-sofia.org/wp-content/uploads/2025/08/НМС-Европейско-Кенгуру-2025-отговори.pdf#page=2)
+- [key.pdf с. 2](https://fels-sofia.org/wp-content/uploads/2026/04/Европейско-кенгуру-2026-отговори.pdf#page=2)
+- [key.pdf с. 3](https://fels-sofia.org/wp-content/uploads/2025/08/НМС-Европейско-Кенгуру-2025-отговори.pdf#page=3)
+- [key.pdf с. 3](https://fels-sofia.org/wp-content/uploads/2026/04/Европейско-кенгуру-2026-отговори.pdf#page=3)
+- [paper-3.pdf с. 1–4](https://fels-sofia.org/wp-content/uploads/2026/04/Задание-ЕК-2026-3-клас.pdf#page=1)
+- [paper-4.pdf с. 1–4](https://fels-sofia.org/wp-content/uploads/2026/04/Задание-ЕК-2026-4-клас.pdf#page=1)
+- [paper-6.pdf с. 1–4](https://fels-sofia.org/wp-content/uploads/2026/04/Задание-EK-2026-6-клас.pdf#page=1)
+- [paper-7.pdf с. 1–4](https://fels-sofia.org/wp-content/uploads/2026/04/Задание-ЕК-2026-7-клас.pdf#page=1)
+- [paper-9-12.pdf с. 1–4](https://fels-sofia.org/wp-content/uploads/2026/04/Задание-ЕК-2026-9-12-клас.pdf#page=1)
+- [Първа АЕГ, София](https://fels-sofia.org/otgovori-na-nacionalno-matematichesko-sastezanie-evropejsko-kenguru-2025/)
+- [условие с. 1](https://fels-sofia.org/wp-content/uploads/2026/04/Задание-EK-2026-5-клас.pdf#page=1)
+- [условие с. 1](https://fels-sofia.org/wp-content/uploads/2026/04/Задание-ЕК-2026-8-клас.pdf#page=1)
+- [условие с. 2](https://fels-sofia.org/wp-content/uploads/2026/04/Задание-ЕК-2026-8-клас.pdf#page=2)
+- [условие с. 3](https://fels-sofia.org/wp-content/uploads/2026/04/Задание-ЕК-2026-4-клас.pdf#page=3)
+- [условие с. 4](https://fels-sofia.org/wp-content/uploads/2026/04/Задание-ЕК-2026-8-клас.pdf#page=4)
+
+### files.smb-vidin.com
+
+- [2008 г.](http://files.smb-vidin.com/200000163-ec961ed8fb/EK_2008_otg.pdf)
+
+### hristobotev.net
+
+- [192. СУ, София](https://hristobotev.net/европейско-кенгуру-2023-отговори/)
+- [key.pdf с. 1](https://hristobotev.net/wp-content/uploads/2023/03/отговори-на-задачите-от-НМС-Европейско-кенгуру.pdf#page=1)
+- [key.pdf с. 2](https://hristobotev.net/wp-content/uploads/2023/03/отговори-на-задачите-от-НМС-Европейско-кенгуру.pdf#page=2)
+
+### mon.bg
+
+- [EK-2018-REG-mon-key.pdf с. 1](https://mon.bg/nfs/2018/03/keys-kenguru-170318.pdf#page=1)
+- [МОН, с. 2](https://mon.bg/nfs/2018/03/keys-kenguru-170318.pdf#page=2)
+- [МОН, с. 4](https://mon.bg/nfs/2018/03/keys-kenguru-170318.pdf#page=4)
+
+### ruo.mon.bg
+
+- [регламентът за 2026 г., т. 26](https://ruo.mon.bg/sofia-grad/files/sites/2/2026/02/prilozhenie-5.-reglament-za-provezhdane-na-sastezanieto-1.pdf#page=5)
+
+### slaveykov.net
+
+- [key.pdf с. 2](https://slaveykov.net/wp-content/uploads/2024/03/Отговори.pdf#page=2)
+- [key.pdf с. 3](https://slaveykov.net/wp-content/uploads/2024/03/Отговори.pdf#page=3)
+- [paper-3.pdf с. 1–4](https://slaveykov.net/wp-content/uploads/2024/04/3-клас-1.pdf#page=1)
+- [paper-4.pdf с. 1–4](https://slaveykov.net/wp-content/uploads/2024/04/4-клас-1.pdf#page=1)
+- [paper-5.pdf с. 1–4](https://slaveykov.net/wp-content/uploads/2024/04/5-клас-1.pdf#page=1)
+- [paper-6.pdf с. 1–4](https://slaveykov.net/wp-content/uploads/2024/04/6-клас-1.pdf#page=1)
+- [paper-7.pdf с. 1–4](https://slaveykov.net/wp-content/uploads/2024/04/7-клас-1.pdf#page=1)
+- [paper-8.pdf с. 1–4](https://slaveykov.net/wp-content/uploads/2024/04/8-клас-1.pdf#page=1)
+- [paper-9-12.pdf с. 1–4](https://slaveykov.net/wp-content/uploads/2024/04/9-12-клас.pdf#page=1)
+- [ОУ „П. Р. Славейков“](https://slaveykov.net/математическо-състезание-европейс/)
+- [условие с. 2](https://slaveykov.net/wp-content/uploads/2024/04/8-клас-1.pdf#page=2)
+
+### smb-pleven.com
+
+- [11-12-paper.pdf](https://smb-pleven.com/files/tema_11-12_klass1_-2013.pdf#page=1)
+- [3-4-paper.pdf](https://smb-pleven.com/files/tema_3-4_klas1-2013.pdf#page=1)
+- [5-6-paper.pdf](https://smb-pleven.com/files/tema_5-6_klas1-2013.pdf#page=1)
+- [7-8-paper.pdf](https://smb-pleven.com/files/tema_7-8_klas1-2013.pdf#page=1)
+- [9-10-paper.pdf](https://smb-pleven.com/files/tema_9-10_klass1-_2013.pdf#page=1)
+- [връзките от Плевен](https://smb-pleven.com/?page_id=406)
+
+### smb-sandanski.com
+
+- [paper-3.pdf с. 1–4](https://smb-sandanski.com/wp-content/Kenguru/ЕК2025/3.pdf#page=1)
+- [paper-4.pdf с. 1–4](https://smb-sandanski.com/wp-content/Kenguru/ЕК2025/4.pdf#page=1)
+- [paper-5.pdf с. 1–4](https://smb-sandanski.com/wp-content/Kenguru/ЕК2025/5.pdf#page=1)
+- [paper-7.pdf с. 1–4](https://smb-sandanski.com/wp-content/Kenguru/ЕК2025/7.pdf#page=1)
+- [paper-8.pdf с. 1–4](https://smb-sandanski.com/wp-content/Kenguru/ЕК2025/8.pdf#page=1)
+- [paper-9-12.pdf с. 1–4](https://smb-sandanski.com/wp-content/Kenguru/ЕК2025/9-12.pdf#page=1)
+- [условие с. 1](https://smb-sandanski.com/wp-content/Kenguru/ЕК2025/6.pdf#page=1)
+- [условие с. 3](https://smb-sandanski.com/wp-content/Kenguru/ЕК2025/8.pdf#page=3)
+- [условие с. 4](https://smb-sandanski.com/wp-content/Kenguru/ЕК2025/7.pdf#page=4)
+
+### smbvidin9.webnode.page
+
+- [СМБ – Видин](https://smbvidin9.webnode.page/contests/ek-comp/)
+
+### www.aksf.org
+
+- [Правилата на международната асоциация, т. 3.5](https://www.aksf.org/documents/KSF-Internal-Regulations-English.pdf#page=2)
+
+### www.bulgarian-kangaroo.eu
+
+- [11-12-combined.pdf с. 1–4](https://www.bulgarian-kangaroo.eu/2018/6/11-12%20клас-2018%20-%20тема%20и%20отговори.pdf#page=1)
+- [11-12-paper.pdf с. 1](https://www.bulgarian-kangaroo.eu/archive/2007/нк%202007%20г.%20Задачи%20за%2011-12%20клас.pdf#page=1)
+- [11-12-paper.pdf с. 1–4](https://www.bulgarian-kangaroo.eu/2017/problems/11-12%20клас.pdf#page=1)
+- [11-12-paper.pdf с. 1–4](https://www.bulgarian-kangaroo.eu/archive/2007/2007%20г.%20Задачи%20за%2011-12%20клас.pdf#page=1)
+- [2005](https://www.bulgarian-kangaroo.eu/archive/2005/index.htm)
+- [2006](https://www.bulgarian-kangaroo.eu/archive/2006/index.htm)
+- [2009](https://www.bulgarian-kangaroo.eu/archive/2009/index.htm)
+- [2010](https://www.bulgarian-kangaroo.eu/archive/2010/index.htm)
+- [2011 г.](https://www.bulgarian-kangaroo.eu/archive/2011/index.htm)
+- [3-4-paper.pdf с. 1–4](https://www.bulgarian-kangaroo.eu/archive/2007/2007%20г.%20Задачи%20за%203-4%20клас.pdf#page=1)
+- [3-combined.pdf с. 5](https://www.bulgarian-kangaroo.eu/2018/6/3%20клас-2018-тема%20и%20отговори.pdf#page=5)
+- [3-paper.pdf с. 1–4](https://www.bulgarian-kangaroo.eu/2017/problems/3%20клас.pdf#page=1)
+- [4-combined.pdf с. 1–4](https://www.bulgarian-kangaroo.eu/2018/6/4%20клас-2018-тема%20и%20отговори.pdf#page=1)
+- [4-paper.pdf с. 1–4](https://www.bulgarian-kangaroo.eu/2017/problems/4%20клас.pdf#page=1)
+- [5-6-combined.pdf с. 1–4](https://www.bulgarian-kangaroo.eu/2018/6/5-6%20клас-2018-тема%20и%20отговори.pdf#page=1)
+- [5-6-combined.pdf с. 5](https://www.bulgarian-kangaroo.eu/2018/6/5-6%20клас-2018-тема%20и%20отговори.pdf#page=5)
+- [5-6-paper.pdf с. 1](https://www.bulgarian-kangaroo.eu/archive/2007/нк%202007%20г.%20Задачи%20за%205-6%20клас.pdf#page=1)
+- [5-6-paper.pdf с. 1–4](https://www.bulgarian-kangaroo.eu/2017/problems/5-6%20клас.pdf#page=1)
+- [5-6-paper.pdf с. 1–4](https://www.bulgarian-kangaroo.eu/archive/2007/2007%20г.%20Задачи%20за%205-6%20клас.pdf#page=1)
+- [7-8-combined.pdf с. 1–4](https://www.bulgarian-kangaroo.eu/2018/6/7-8%20клас%20-2018%20-%20тема%20и%20отговори.pdf#page=1)
+- [7-8-paper.pdf с. 1](https://www.bulgarian-kangaroo.eu/archive/2007/нк%202007%20г.%20Задачи%20за%207-8%20клас.pdf#page=1)
+- [7-8-paper.pdf с. 1–4](https://www.bulgarian-kangaroo.eu/2017/problems/7-8%20клас.pdf#page=1)
+- [7-8-paper.pdf с. 1–4](https://www.bulgarian-kangaroo.eu/archive/2007/2007%20г.%20Задачи%20за%207-8%20клас.pdf#page=1)
+- [9-10-combined.pdf с. 1–4](https://www.bulgarian-kangaroo.eu/2018/6/9-10%20клас-2018%20-%20тема%20и%20отговори.pdf#page=1)
+- [9-10-paper.pdf с. 1–4](https://www.bulgarian-kangaroo.eu/2017/problems/9-10%20клас.pdf#page=1)
+- [QUAL, с. 3](https://www.bulgarian-kangaroo.eu/2019/5/ТЕМА%20-%202%20klass-2019.pdf#page=3)
+- [SOP-key.pdf с. 1](https://www.bulgarian-kangaroo.eu/archive/2007/2007%20г.%20Отговори%20на%20задачите%20за%20ученици%20в%20неравностойно%20положение.pdf#page=1)
+- [SOP-paper.pdf с. 1–2](https://www.bulgarian-kangaroo.eu/archive/2007/2007%20г.%20Задачи%20за%20ученици%20в%20неравностойно%20положение.pdf#page=1)
+- [SOP1-6-combined.pdf с. 1–2](https://www.bulgarian-kangaroo.eu/2018/6/СОП%20до%206%20клас%20-2018%20-%20тема%20и%20отговори.pdf#page=1)
+- [SOP10-12-combined.pdf с. 1–2](https://www.bulgarian-kangaroo.eu/2018/6/СОП%2010-12%20клас%20-2018%20-%20тема%20и%20отговори.pdf#page=1)
+- [SOP7-9-combined.pdf с. 1–2](https://www.bulgarian-kangaroo.eu/2018/6/СОП%207-9%20клас%20-2018%20-%20тема%20и%20отговори.pdf#page=1)
+- [key.pdf с. 1](https://www.bulgarian-kangaroo.eu/2019/7/ОТГОВОРИ.pdf#page=1)
+- [key.pdf с. 2](https://www.bulgarian-kangaroo.eu/2017/problems/ОТГОВОРИ%20Областен%20кръг%202017.pdf#page=2)
+- [key.pdf с. 3](https://www.bulgarian-kangaroo.eu/2017/problems/ОТГОВОРИ%20Областен%20кръг%202017.pdf#page=3)
+- [key.pdf с. 5](https://www.bulgarian-kangaroo.eu/2017/problems/ОТГОВОРИ%20Областен%20кръг%202017.pdf#page=5)
+- [paper-1.pdf с. 1](https://www.bulgarian-kangaroo.eu/2019/7/ТЕМА%201%20клас%20НК-ЕК-2019.pdf#page=1)
+- [paper-11-12.pdf с. 1](https://www.bulgarian-kangaroo.eu/2019/7/ТЕМА%2011-12%20клас%20НК-ЕК-2019.pdf#page=1)
+- [paper-2.pdf с. 1](https://www.bulgarian-kangaroo.eu/2019/7/ТЕМА%202%20клас%20НК-ЕК-2019.pdf#page=1)
+- [paper-3.pdf с. 1](https://www.bulgarian-kangaroo.eu/2019/7/ТЕМА%203%20клас%20НК-ЕК-2019.pdf#page=1)
+- [paper-9-10.pdf с. 1](https://www.bulgarian-kangaroo.eu/2019/7/ТЕМА%209-10%20клас%20НК-ЕК-2019.pdf#page=1)
+- [solutions-7.pdf с. 1](https://www.bulgarian-kangaroo.eu/2019/7/СЕДМА%20ЗАДАЧА.pdf#page=1)
+- [solutions-7.pdf с. 2](https://www.bulgarian-kangaroo.eu/2019/7/СЕДМА%20ЗАДАЧА.pdf#page=2)
+- [solutions-7.pdf с. 3](https://www.bulgarian-kangaroo.eu/2019/7/СЕДМА%20ЗАДАЧА.pdf#page=3)
+- [solutions-7.pdf с. 4–5](https://www.bulgarian-kangaroo.eu/2019/7/СЕДМА%20ЗАДАЧА.pdf#page=4)
+- [solutions-7.pdf с. 6](https://www.bulgarian-kangaroo.eu/2019/7/СЕДМА%20ЗАДАЧА.pdf#page=6)
+- [solutions-7.pdf с. 7](https://www.bulgarian-kangaroo.eu/2019/7/СЕДМА%20ЗАДАЧА.pdf#page=7)
+- [solutions-7.pdf с. 8](https://www.bulgarian-kangaroo.eu/2019/7/СЕДМА%20ЗАДАЧА.pdf#page=8)
+- [solutions-7.pdf с. 9](https://www.bulgarian-kangaroo.eu/2019/7/СЕДМА%20ЗАДАЧА.pdf#page=9)
+- [Издание 2016](https://www.bulgarian-kangaroo.eu/campaign-2016.htm)
+- [Копие QUAL · key.pdf](https://www.bulgarian-kangaroo.eu/2019/5/ОТГОВОРИ%20-%20%201-12%20клас.pdf#page=1)
+- [Копие QUAL · paper-1.pdf](https://www.bulgarian-kangaroo.eu/2019/5/ТЕМА%20-1%20klass-2019.pdf#page=1)
+- [Копие QUAL · paper-11-12.pdf](https://www.bulgarian-kangaroo.eu/2019/5/ТЕМА%20-%2011-12%20klass.pdf#page=1)
+- [Копие QUAL · paper-2.pdf](https://www.bulgarian-kangaroo.eu/2019/5/ТЕМА%20-%202%20klass-2019.pdf#page=1)
+- [Копие QUAL · paper-3.pdf](https://www.bulgarian-kangaroo.eu/2019/5/ТЕМА%20-%203%20klass-2019.pdf#page=1)
+- [Копие QUAL · paper-4.pdf](https://www.bulgarian-kangaroo.eu/2019/5/ТЕМА%20-%204%20klass-2019.pdf#page=1)
+- [Копие QUAL · paper-5-6.pdf](https://www.bulgarian-kangaroo.eu/2019/5/ТЕМА%20-%205-6%20кlass-2019.pdf#page=1)
+- [Копие QUAL · paper-7-8.pdf](https://www.bulgarian-kangaroo.eu/2019/5/ТЕМА%20-%207-8%20klass-2019.pdf#page=1)
+- [Копие QUAL · paper-9-10.pdf](https://www.bulgarian-kangaroo.eu/2019/5/ТЕМА%20-%209-10%20klass-2019.pdf#page=1)
+- [Общ ключ](https://www.bulgarian-kangaroo.eu/pdf/ОТГОВОРИ%202-12%20клас.pdf)
+- [ключ](https://www.bulgarian-kangaroo.eu/archive/2016/ОТГОВОРИ%204%20юни%202016.pdf)
+- [регламентът](https://www.bulgarian-kangaroo.eu/pdf/reglament_kenguru_2016.pdf#page=1)
+- [съдържанието на сборника](https://www.bulgarian-kangaroo.eu/2019/books/book1/Съдържание.pdf#page=1)
+- [темата за 9.–10. клас](https://www.bulgarian-kangaroo.eu/archive/2007/2007%20г.%20Задачи%20за%209-10%20клас.pdf)
+- [условие с. 1](https://www.bulgarian-kangaroo.eu/2018/6/3%20клас-2018-тема%20и%20отговори.pdf#page=1)
+- [условие с. 1](https://www.bulgarian-kangaroo.eu/2019/7/ТЕМА%204%20клас%20НК-ЕК-2019.pdf#page=1)
+- [условие с. 1](https://www.bulgarian-kangaroo.eu/2019/7/ТЕМА%205-6%20клас%20НК-ЕК-2019.pdf#page=1)
+- [условие с. 1](https://www.bulgarian-kangaroo.eu/2019/7/ТЕМА%207-8%20клас%20НК-ЕК-2019.pdf#page=1)
+- [условие с. 2](https://www.bulgarian-kangaroo.eu/2018/6/3%20клас-2018-тема%20и%20отговори.pdf#page=2)
+- [условие с. 4](https://www.bulgarian-kangaroo.eu/2017/problems/5-6%20клас.pdf#page=4)
+- [условие с. 4](https://www.bulgarian-kangaroo.eu/2018/6/5-6%20клас-2018-тема%20и%20отговори.pdf#page=4)
+- [условие с. 4](https://www.bulgarian-kangaroo.eu/archive/2007/2007%20г.%20Задачи%20за%205-6%20клас.pdf#page=4)
+- [условие с. 4](https://www.bulgarian-kangaroo.eu/archive/2007/2007%20г.%20Задачи%20за%207-8%20клас.pdf#page=4)
+
+### www.mon.bg
+
+- [combined.pdf с. 1–4](https://www.mon.bg/nfs/2018/01/2013_kenguru_oblasten_zadachi.pdf#page=1)
+- [combined.pdf с. 5–8](https://www.mon.bg/nfs/2018/01/2013_kenguru_oblasten_zadachi.pdf#page=5)
+- [key.pdf с. 5](https://www.mon.bg/nfs/2019/04/otgovori-kenguru-2019.pdf#page=5)
+- [с. 4 на общия ключ](https://www.mon.bg/nfs/2019/04/otgovori-kenguru-2019.pdf#page=4)
+- [условие с. 3](https://www.mon.bg/nfs/2018/01/2013_kenguru_oblasten_zadachi.pdf#page=3)

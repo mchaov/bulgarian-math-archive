@@ -1,0 +1,227 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 1970,
+  "problems": [
+    {
+      "id": "IMO-1970-FINAL-01",
+      "title": "Вписани и външновписани окръжности",
+      "type": "geometry",
+      "topic": "Вписани и външновписани окръжности",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека M е точка на страната AB на триъгълника ABC. Нека \\(r_1,r_2,r\\) са радиусите на вписаните окръжности на триъгълниците AMC, BMC и ABC. Нека \\(q_1,q_2,q\\) са радиусите на външновписаните окръжности на същите триъгълници, които лежат в ъгъла ACB. Докажете, че \\(\\frac{r_1}{q_1}\\cdot\\frac{r_2}{q_2}=\\frac rq\\).",
+      "responseType": "written",
+      "answer": "Произведението е \\(r/q\\).",
+      "solution": "При полупериметър s, лице S и страна \\(c=AB\\) имаме \\(r=S/s,\\ q=S/(s-c)\\). От допирателните отсечки \\(\\tan(A/2)=r/(s-a),\\ \\tan(B/2)=r/(s-b)\\). По Хероновата формула произведението им е \\((s-c)/s=r/q\\). Прилагаме това за AMC и BMC. Двата половин ъгъла при M са допълващи се до прав ъгъл, затова тангенсите им се съкращават и остават тези при A и B.",
+      "images": []
+    },
+    {
+      "id": "IMO-1970-FINAL-02",
+      "title": "Сравняване на записи в две бройни системи",
+      "type": "arithmetic",
+      "topic": "Сравняване на записи в две бройни системи",
+      "problemTypes": [
+        "A2",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b и n са цели числа, по-големи от 1, като a и b са основите на две бройни системи. \\(A_{n-1},A_n\\) са числа в системата с основа a, а \\(B_{n-1},B_n\\) са числа в системата с основа b. Те са свързани така: \\(A_n=x_nx_{n-1}\\cdots x_0\\), \\(A_{n-1}=x_{n-1}x_{n-2}\\cdots x_0\\), \\(B_n=x_nx_{n-1}\\cdots x_0\\), \\(B_{n-1}=x_{n-1}x_{n-2}\\cdots x_0\\), \\(x_n\\ne0\\), \\(x_{n-1}\\ne0\\). Докажете, че \\(\\frac{A_{n-1}}{A_n}<\\frac{B_{n-1}}{B_n}\\) тогава и само тогава, когато \\(a>b\\).",
+      "responseType": "written",
+      "answer": "Необходимото и достатъчно условие е \\(a>b\\).",
+      "solution": "За основа t делим двата записа на \\(t^n\\). Отношението става \\(u/(x_n+u)\\), където \\(u=x_{n-1}/t+\\cdots+x_0/t^n\\). Цифрите са неотрицателни, а първата в u е положителна, така че u строго намалява при растящо t. Дробта строго расте по u, защото \\(x_n>0\\), следователно намалява по t.",
+      "images": []
+    },
+    {
+      "id": "IMO-1970-FINAL-03",
+      "title": "Горна граница на частични сборове",
+      "type": "patterns",
+      "topic": "Горна граница на частични сборове",
+      "problemTypes": [
+        "B1",
+        "E2",
+        "E5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Реалните числа \\(a_0,a_1,\\ldots,a_n,\\ldots\\) удовлетворяват \\(1=a_0\\le a_1\\le a_2\\le\\cdots\\le a_n\\le\\cdots\\). Числата \\(b_1,b_2,\\ldots,b_n,\\ldots\\) са определени с \\(b_n=\\sum_{k=1}^n(1-\\frac{a_{k-1}}{a_k})\\frac1{\\sqrt{a_k}}\\). а) Докажете, че \\(0\\le b_n<2\\) за всички n. б) За дадено c с \\(0\\le c<2\\) докажете, че съществуват числа \\(a_0,a_1,\\ldots\\) с горните свойства, за които \\(b_n>c\\) при достатъчно голямо n.",
+      "responseType": "written",
+      "answer": "Границата 2 е точна. Подхождат \\(a_k=q^{2k}\\) с q над 1 и достатъчно близко до 1.",
+      "solution": "За \\(t=\\sqrt{a_{k-1}/a_k}\\le1\\) имаме \\(0\\le1-t^2\\le2(1/t-1)\\). След деление на \\(\\sqrt{a_k}\\) и събиране получаваме \\(0\\le b_n\\le2(1-1/\\sqrt{a_n})<2\\). При посочената прогресия \\(b_n=(1-q^{-2})(1-q^{-n})/(q-1)\\) клони към \\((q+1)/q^2\\). Последното клони към 2 при q, клонящо към 1 отдясно, значи избираме q с граница над c.",
+      "images": []
+    },
+    {
+      "id": "IMO-1970-FINAL-04",
+      "title": "Шест последователни числа с равни произведения",
+      "type": "arithmetic",
+      "topic": "Шест последователни числа с равни произведения",
+      "problemTypes": [
+        "A5",
+        "B2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете множеството от всички положителни цели числа n със свойството, че множеството \\(\\{n,n+1,n+2,n+3,n+4,n+5\\}\\) може да се раздели на две множества така, че произведението на числата в едното да е равно на произведението на числата в другото.",
+      "responseType": "written",
+      "answer": "Празното множество.",
+      "solution": "Ако прост делител на някое число е по-голям от 5, той не дели друго число от шестте, а би трябвало да дели и другото произведение. Следователно всички прости делители са 2, 3 или 5. Сред шестте точно две числа са взаимно прости с 6, значи са степени на 5, включително евентуално 1. Две различни положителни степени се различават поне с 20. Остава двойката 1 и 5, значи \\(n=1\\), но 5 дели само едното произведение.",
+      "images": []
+    },
+    {
+      "id": "IMO-1970-FINAL-05",
+      "title": "Ортогонални ръбове и периметър на основата",
+      "type": "geometry",
+      "topic": "Ортогонални ръбове и периметър на основата",
+      "problemTypes": [
+        "C8",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В тетраедъра ABCD ъгълът BDC е прав. Нека петата H на перпендикуляра от D към равнината ABC е пресечната точка на височините на триъгълника ABC. Докажете, че \\((AB+BC+CA)^2\\le6(AD^2+BD^2+CD^2)\\). За кои тетраедри се достига равенство?",
+      "responseType": "written",
+      "answer": "При три равни взаимно перпендикулярни ръба от D.",
+      "solution": "От \\(AH\\perp BC,\\ DH\\perp BC\\) следва \\(AD\\perp BC\\). Аналогично \\(BD\\perp AC\\), а \\(BD\\perp DC\\) по условие, следователно \\(BD\\perp AD\\). Също \\(CD\\perp AB\\) и \\(CD\\perp BD\\), значи \\(CD\\perp AD\\). Събираме трите Питагорови равенства и получаваме \\(AB^2+BC^2+CA^2=2(AD^2+BD^2+CD^2)\\). Прилагаме неравенството на Коши за сбора на трите страни. Равенство има точно за равностранна основа, т.е. за равни ръбове от D.",
+      "images": []
+    },
+    {
+      "id": "IMO-1970-FINAL-06",
+      "title": "Дял на остроъгълните триъгълници",
+      "type": "counting",
+      "topic": "Дял на остроъгълните триъгълници",
+      "problemTypes": [
+        "D2",
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В равнината има 100 точки, никои три от които не са колинеарни. Разгледайте всички възможни триъгълници с върхове тези точки. Докажете, че не повече от 70% от тези триъгълници са остроъгълни.",
+      "responseType": "written",
+      "answer": "Най-много 70%.",
+      "solution": "Във всяка четворка има поне един неостроъгълен триъгълник. При изпъкнал четириъгълник някой ъгъл е поне \\(90^\\circ\\), а при вътрешна точка един от трите ъгъла около нея е поне \\(120^\\circ\\). В една петица има пет четворки и всеки триъгълник се среща два пъти, затова поне три от десетте триъгълника не са остроъгълни. Сумираме по петиците. Всеки триъгълник се брои еднакво често, по \\(\\binom{97}2\\) пъти, затова границата от седем десети остава.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-1970-FINAL-01",
+      "paperId": "IMO-1970-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1970/1970_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "011eb34726f1e94971d453cfd0c48249408ed823672b1e18f16e29146ccf4f5d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1970-FINAL-02",
+      "paperId": "IMO-1970-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1970/1970_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "011eb34726f1e94971d453cfd0c48249408ed823672b1e18f16e29146ccf4f5d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1970-FINAL-03",
+      "paperId": "IMO-1970-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1970/1970_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "011eb34726f1e94971d453cfd0c48249408ed823672b1e18f16e29146ccf4f5d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1970-FINAL-04",
+      "paperId": "IMO-1970-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/1970/1970_eng.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "011eb34726f1e94971d453cfd0c48249408ed823672b1e18f16e29146ccf4f5d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1970-FINAL-05",
+      "paperId": "IMO-1970-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/1970/1970_eng.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "011eb34726f1e94971d453cfd0c48249408ed823672b1e18f16e29146ccf4f5d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-1970-FINAL-06",
+      "paperId": "IMO-1970-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на английски, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/1970/1970_eng.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "011eb34726f1e94971d453cfd0c48249408ed823672b1e18f16e29146ccf4f5d"
+        }
+      ]
+    }
+  ]
+}

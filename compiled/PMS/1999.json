@@ -1,0 +1,701 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "PMS",
+  "year": 1999,
+  "problems": [
+    {
+      "id": "PMS-1999-MAIN-8-01",
+      "title": "Две цели решения на неравенство с параметър",
+      "topic": "Две цели решения на неравенство с параметър",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Дадено е неравенството |x − 1| < ax, където a е реален параметър.\nа) Решете неравенството.\nб) Намерете всички стойности на a, за които неравенството има точно две цели решения.",
+      "answer": "а) За a < −1 е \\(x<\\frac1{a+1}\\), за −1 ≤ a ≤ 0 няма решения, за 0 < a < 1 е \\(\\frac1{a+1}<x<\\frac1{1-a}\\), за a ≥ 1 е x ≥ 1. б) \\(\\frac12<a\\le\\frac23\\).",
+      "solution": "а) I. Нека x ≥ 1. Тогава неравенството е еквивалентно на x − 1 < ax ⇔ (1 − a)x < 1.\n\n1. \\(1-a>0,\\ a<1\\Rightarrow x<\\frac1{1-a},\\ \\frac1{1-a}>1\\iff a>0.\\)\nСледователно \\(0<a<1,\\ 1\\le x<\\frac1{1-a}\\).\n2. 1 − a = 0 ⇒ a = 1 ⇒ 0 · x < 1. Следователно a = 1, x ≥ 1.\n3. 1 − a < 0 ⇒ 1 < a ⇒ x ≥ 1. Следователно 1 < a, x ≥ 1.\n\nII. Нека x < 1. Тогава неравенството е еквивалентно на 1 − x < ax ⇔ 1 < (a + 1)x.\n\n1. \\(a+1>0\\iff a>-1,\\ \\frac1{a+1}<x<1,\\ \\frac1{a+1}<1\\iff a>0.\\)\nСледователно при \\(a>0,\\ \\frac1{a+1}<x<1\\), а когато −1 < a ≤ 0 няма решение.\n2. a + 1 = 0 ⇔ a = −1 ⇒ 1 < 0 · x, следователно няма решение.\n3. \\(a+1<0\\iff a<-1\\Rightarrow x<\\frac1{a+1}<0\\). Следователно \\(a<-1,\\ x<\\frac1{a+1}\\).\n\nТака при a < −1 имаме \\(x<\\frac1{a+1}\\); за −1 ≤ a ≤ 0 няма решение; при 0 < a < 1 имаме \\(\\frac1{a+1}<x<\\frac1{1-a}\\); при 1 ≤ a имаме 1 ≤ x.\n\nб) От а) следва, че неравенството може да има две цели решения само ако 0 < a < 1. Тъй като в този случай \\(0<\\frac1{a+1}<1<\\frac1{1-a}\\), получаваме, че има точно две цели решения тогава и само тогава, когато \\(2<\\frac1{1-a}\\le3\\). Следователно отговорът е \\(\\frac12<a\\le\\frac23\\).",
+      "images": []
+    },
+    {
+      "id": "PMS-1999-MAIN-8-02",
+      "title": "Ъгъл и медиана към BC",
+      "topic": "Ъгъл и медиана към BC",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека M е средата на страната BC на △ABC и ∠CAB = 45°, ∠ABC = 30°.\n\nа) Намерете ∠AMC.\nб) Докажете, че \\(AM=\\frac{AB\\cdot BC}{2AC}\\).",
+      "answer": "а) 45°. б) \\(AM=\\frac{AB\\cdot BC}{2AC}\\).",
+      "solution": "а) Построяваме CH ⊥ AB. Тогава ∠ACH = 45° = ∠CAH и ∠HCB = 60°. За △ACH е вярно, че AH = HC. Освен това от △CHB следва, че \\(CH=\\frac12CB=HM\\). Следователно AH = HM, така че \\(\\angle MAH=\\angle AMH=\\frac{180^\\circ-\\angle AHM}2\\). Забележете, че ∠CHM = 60° и ∠AHM = 90° + 60° = 150°. Следователно ∠AMH = 15°. Получаваме, че ∠AMC = ∠HMC − ∠AMH = 60° − 15° = 45°.\n\nб) Нека S е лицето на △ABC. Знаем, че \\(S=\\frac{AB\\cdot CH}2=\\frac{AB\\cdot CB}4\\). Тъй като AM е медиана, следва, че \\(S_{AMC}=\\frac S2\\). Ако CP ⊥ AM, то \\(\\frac S2=\\frac{AM\\cdot CP}2\\). Но ∠CAM = ∠CAB − ∠MAB = 45° − 15° = 30° и така \\(CP=\\frac{AC}2\\). Следователно \\(\\frac S2=\\frac{AM\\cdot AC}4\\). Сега \\(\\frac{AB\\cdot CB}4=\\frac{AM\\cdot AC}2\\) и получаваме \\(AM=\\frac{AB\\cdot BC}{2AC}\\).",
+      "images": []
+    },
+    {
+      "id": "PMS-1999-MAIN-8-03",
+      "title": "Едноцветен правоъгълник в мрежа от 76 точки",
+      "topic": "Едноцветен правоъгълник в мрежа от 76 точки",
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "B5",
+        "C7"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Разглеждаме всички точки в равнината, чиито координати (x, y) в правоъгълна координатна система са цели числа и 1 ≤ x ≤ 19, 1 ≤ y ≤ 4. Всяка точка е оцветена в зелено, червено или синьо.\n\nДокажете, че съществува правоъгълник със страни, успоредни на координатните оси, чиито върхове са с един и същи цвят.",
+      "answer": "Съществува такъв правоъгълник.",
+      "solution": "Тъй като броят на оцветените точки е 4 · 19 = 76 и има три различни цвята, следва, че поне 26 точки са от един и същи цвят (например син). С \\(p_1,p_2,\\ldots,p_{19}\\) означаваме правите, успоредни на ординатната ос и минаващи съответно през точките (1, 0), (2, 0), …, (19, 0). Нека \\(n_1,n_2,\\ldots,n_{19}\\) е броят на сините точки върху правите \\(p_1,p_2,\\ldots,p_{19}\\). Ясно е, че \\(0\\le n_i\\le4\\) за i = 1, 2, …, 19. Без ограничение на общността приемаме, че \\(n_1\\ge n_2\\ge\\cdots\\ge n_{19}\\). Тъй като \\(n_1+n_2+\\cdots+n_{19}=26\\), получаваме \\(n_1\\ge2\\).\n\n1. Нека \\(n_1=4\\). Тогава останалите 22 сини точки лежат върху 18 прави и следователно \\(n_2\\ge2\\). Затова върху всяка от правите \\(p_1\\) и \\(p_2\\) има по две сини точки с еднакви ординати. Тези точки образуват търсения правоъгълник.\n\n2. Нека \\(n_1=3\\). Тогава останалите 23 сини точки лежат върху 18 прави и следователно \\(n_2\\ge2\\).\n\nа) Ако \\(n_2=3\\), то има син правоъгълник с върхове върху \\(p_1\\) и \\(p_2\\).\nб) Нека \\(n_2=2\\). Тогава \\(n_3=n_4=n_5=n_6=2\\). Броят на начините да изберем две сини точки върху \\(p_1\\) е 3, а съответният брой за всяка от \\(p_2,p_3,\\ldots,p_6\\) е 1. Общият брой сини двойки е 3 + 5 · 1 = 8, което е по-голямо от 6, броя на начините да изберем две хоризонтални прави от 4 прави. Следователно съществува син правоъгълник.\n\n3. Нека \\(n_1=2\\). Тогава \\(n_2=n_3=\\cdots=n_7=2\\). Тъй като 7 > 6, прилагаме същите разсъждения като в 2б).",
+      "images": []
+    },
+    {
+      "id": "PMS-1999-MAIN-8-04",
+      "title": "Рационални стойности на a, при които дробта е цяло число",
+      "topic": "Рационални стойности на a, при които дробта е цяло число",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Намерете всички рационални числа a, за които |4a − 2| ≤ 1 и \\(A=\\frac{4a-1}{27a^4}\\) е цяло число.",
+      "answer": "\\(a=\\frac14\\) и \\(a=\\frac13\\).",
+      "solution": "От |4a − 2| ≤ 1 следва, че \\(\\frac14\\le a\\le\\frac34\\). Освен това е ясно, че когато \\(a\\ge\\frac14\\), то A ≥ 0 и A = 0 само ако \\(a=\\frac14\\). Нека k е положително цяло число, такова че A = k. Тогава \\(27a^4-4al+l=0\\), където \\(l=\\frac1k\\). Умножаваме горното равенство по 3 и го записваме по следния начин:\n\n\\(81a^4-18a^2+1+18a^2-12al+3l-1=0\\iff\\)\n\\((9a^2-1)^2+2(3a-1)^2-12a(l-1)+3(l-1)=0,\\)\n\nтака че \\((9a^2-1)^2+2(3a-1)^2+3(l-1)(1-4a)=0\\). Следователно \\(3(l-1)(1-4a)\\le0\\), което е възможно (да си припомним, че \\(a>\\frac14\\)) само ако l ≥ 1 или k ≤ 1. Но тъй като k е положително цяло число, следва, че k = 1 и \\(a=\\frac13\\). Следователно търсените стойности са \\(a=\\frac14\\) и \\(a=\\frac13\\).",
+      "images": []
+    },
+    {
+      "id": "PMS-1999-MAIN-8-05",
+      "title": "Ъгъл и медиана към AB",
+      "topic": "Ъгъл и медиана към AB",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Даден е △ABC. Нека M е средата на AB, ∠CAB = 15° и ∠ABC = 30°.\n\nа) Намерете ∠ACM.\nб) Докажете, че \\(CM=\\frac{AB\\cdot BC}{2AC}\\).",
+      "answer": "а) 30°. б) \\(CM=\\frac{AB\\cdot BC}{2AC}\\).",
+      "solution": "а) Нека AH ⊥ BC. Тогава ∠HAB = 60° и \\(AH=\\frac{AB}2=HM\\). От ∠HAC = ∠HAB − ∠CAB = 45° следва, че AH = HC. Така HM = HC и \\(\\angle HCM=\\frac{180^\\circ-\\angle MHC}2\\). Но ∠MHC = ∠AHB − ∠AHM = 90° − 60° = 30°. Следователно ∠HCM = 75°, така че ∠ACM = ∠HCM − ∠HCA = 75° − 45° = 30°.\n\nб) Нека S е лицето на △ABC. Знаем, че \\(S=\\frac{BC\\cdot AH}2=\\frac{BC\\cdot AB}4\\). Тъй като CM е медиана, получаваме \\(S_{ACM}=\\frac S2\\). Ако MP ⊥ AC, то \\(\\frac S2=\\frac{AC\\cdot PM}2\\). От △PMC следва, че \\(PM=\\frac12MC\\) (∠PCM = 30°). Следователно \\(\\frac S2=\\frac{AC\\cdot MC}4\\), така че \\(\\frac{AC\\cdot MC}2=\\frac{BC\\cdot AB}4\\), от което следва \\(MC=\\frac{AB\\cdot BC}{2AC}\\).",
+      "images": []
+    },
+    {
+      "id": "PMS-1999-MAIN-8-06",
+      "title": "Обръщане на три съседни числа по окръжност",
+      "topic": "Обръщане на три съседни числа по окръжност",
+      "type": "logic",
+      "problemTypes": [
+        "B5",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Дадени са n точки върху окръжност, означени последователно с \\(A_1,A_2,\\ldots,A_n\\) (n ≥ 3). Първоначално в \\(A_1\\) е записано 1, а във всички останали точки — 0. Разрешена е следната операция: избираме точка \\(A_i\\), в която е записано 1, и заменяме числата a, b и c, записани в точките \\(A_{i-1},A_i\\) и \\(A_{i+1}\\), съответно с 1 − a, 1 − b и 1 − c. (Тук \\(A_0\\) означава \\(A_n\\), а \\(A_{n+1}\\) означава \\(A_1\\).)\n\nа) Ако n = 1999, възможно ли е във всички точки да има 0 след краен брой извършвания на описаната операция?\nб) Намерете всички стойности на n, за които не е възможно във всички точки да има 0 след краен брой операции.",
+      "answer": "а) Да. б) Всички числа, които се делят на 3.",
+      "solution": "а) След като извършим преобразуването от условието на задачата последователно за точките \\(A_1,A_2,A_3,\\ldots,A_{n-2}\\), получаваме следното разпределение на нулите и единиците:\n\n\\[(1)\\quad\\begin{matrix}A_1&A_2&A_3&\\cdots&A_{n-3}&A_{n-2}&A_{n-1}&A_n\\\\1&1&1&\\cdots&1&0&1&1\\end{matrix}\\]\n\nАко n = 1999, разпределяме получените 1998 единици в 666 групи от по три единици и след това извършваме операцията върху всяка от групите. Получаваме нула във всяка точка.\n\nб) Ако n = 3k + 1, можем да повторим стъпките от а) и получаваме само нули в точките.\n\nАко n = 3k + 2, то като започнем от (1) и извършим операцията с \\(A_{n-1}\\), получаваме:\n\n\\[\\begin{matrix}A_1&A_2&A_3&\\cdots&A_{n-2}&A_{n-1}&A_n\\\\1&1&1&\\cdots&1&0&0\\end{matrix}\\]\n\nИма 3k единици, които могат да се разпределят в k групи от по 3 единици и отново да се получат само нули.\n\nСега ще докажем, че ако n = 3k, не е възможно след краен брой операции да има само нули. Да допуснем противното, т.е. че след краен брой операции имаме само нули. С \\(a_i\\) означаваме броя на операциите, извършени с точката \\(A_i\\). Тъй като всяка операция променя броя на единиците с нечетно число (1 или 3), следва, че сумата \\(S=a_1+a_2+\\cdots+a_n\\) на всички операции е нечетно число. От друга страна, \\(S=(a_1+a_2+a_3)+(a_4+a_5+a_6)+\\cdots+(a_{3k-2}+a_{3k-1}+a_{3k})\\). Забележете, че \\(a_1+a_2+a_3\\) е равно на броя на промените (от 0 на 1 или обратно) на числото, записано в \\(A_2\\). Тъй като в началото в \\(A_2\\) е записано 0 и в края отново има 0, следва, че \\(a_1+a_2+a_3\\) е четно число. Същото се отнася за \\(a_4+a_5+a_6\\) и т.н. Следователно S е сума на четни числа, което противоречи на факта, че S е нечетно. Отговор на б): всички числа, които се делят на 3.",
+      "images": []
+    },
+    {
+      "id": "PMS-1999-MAIN-9-01",
+      "title": "Три стойности на параметър и корени на уравнение",
+      "topic": "дискриминанта и симетрия",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Известно е, че ако реалният параметър a е равен на което и да е от числата p < q < r, то поне едно от останалите две е корен на уравнението x² − (2 − a)x + a² − 2a − 7 = 0. Докажете, че\nа) p > −8/3;\nб) p < −1.",
+      "answer": "а) p > −8/3. б) p < −1.",
+      "solution": "Решение: а) От условията на задачата следва, че D = (2 − a)² − 4(a² − 2a − 7) ≥ 0, откъдето −8/3 ≤ a ≤ 4 и следователно p ≥ −8/3. При a = −8/3 уравнението има единствен корен x = 7/3, а при a = 7/3 корените са x = −8/3 и x = 7/3. Така при p = −8/3 не съществуват три различни числа p, q и r, удовлетворяващи условието. Следователно p > −8/3.\n\nб) Да предположим, че когато a = p, то x = q е корен. Случаят x = r се разглежда по същия начин. Понеже a и x участват симетрично в равенството x² − (2 − a)x + a² − 2a − 7 = 0, получаваме, че при a = q, x = p е корен. Когато a = r, поне едно от числата p и q е корен. Нека това е p. Сега при a = p уравнението има за корен x = r (поради симетрията). Получаваме, че при a = p корените са q и r. Сега заключаваме, че във всички случаи p + q + r = 2.\n\nЯсно е, че корените на x² − (2 − p)x + p² − 2p − 7 = 0 са по-големи от p и следователно p² − (2 − p)p + p² − 2p − 7 > 0, откъдето p < −1 или p > 7/3. Но 3p < p + q + r = 2 и p < 2/3. Следователно p < −1.",
+      "images": []
+    },
+    {
+      "id": "PMS-1999-MAIN-9-02",
+      "title": "Шест точки върху една окръжност",
+      "topic": "вписани ъгли, подобие и симетрали",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "През вътрешна точка K на неравностранния △A₁A₂A₃ са прекарани правите Q₂P₃ ∥ A₂A₃, Q₃P₁ ∥ A₃A₁ и Q₁P₂ ∥ A₁A₂. (Q₁, Q₂, Q₃ лежат съответно върху A₃A₁, A₁A₂ и A₂A₃). Точките P₁, P₂, P₃, Q₁, Q₂, Q₃ лежат на окръжност k. Докажете, че:\nа) △P₁P₂P₃ ≅ △Q₁Q₂Q₃ ∼ △A₁A₂A₃;\nб) точка K, центърът на k и центърът на описаната около △A₁A₂A₃ окръжност лежат на една права.",
+      "answer": "а) △P₁P₂P₃ ≅ △Q₁Q₂Q₃ ∼ △A₁A₂A₃. б) Трите точки лежат на една права.",
+      "solution": "Решение: а) От условията на задачата следва, че дъгите \\(\\widehat{P_1Q_1}\\), \\(\\widehat{P_2Q_2}\\) и \\(\\widehat{P_3Q_3}\\) са равни. Следователно\n\n\\(\\angle P_3P_1P_2=\\frac{\\widehat{P_3Q_3P_2}}2=\\frac{\\widehat{P_3Q_3}}2+\\frac{\\widehat{Q_3P_2}}2=\\frac{\\widehat{P_1Q_1}}2+\\frac{\\widehat{Q_3P_2}}2\\).\n\nПонеже четириъгълникът A₁P₁KQ₁ е успоредник, получаваме \\(\\angle A_3A_1A_2=\\angle Q_1KP_1=\\frac{\\widehat{Q_1P_1}}2+\\frac{\\widehat{Q_3P_2}}2\\), откъдето ∠P₃P₁P₂ = ∠A₃A₁A₂. Аналогично може да се покаже, че ∠Q₃Q₁Q₂ = ∠A₃A₁A₂, както и същите равенства за останалите двойки ъгли. Така △P₁P₂P₃ ∼ △Q₁Q₂Q₃ ∼ △A₁A₂A₃ и понеже първите два триъгълника имат една и съща описана окръжност, те са еднакви.\n\nб) Понеже A₁P₁KQ₁ е успоредник, получаваме \\(\\angle A_1P_1Q_1=\\angle KQ_1P_1=\\frac{\\widehat{P_2Q_2}}2+\\frac{\\widehat{P_1Q_2}}2=\\angle P_1P_2P_3=\\angle A_1A_2A_3\\). Аналогично ∠A₁Q₁P₁ = ∠A₁A₂A₃.\n\nНека O е центърът на описаната около △A₁A₂A₃ окръжност. Лесно се вижда, че OA₁ ⊥ P₁Q₁, OA₂ ⊥ P₂Q₂ и OA₃ ⊥ P₃Q₃. Означаваме средата на OK със S. Ако R₁, R₂ и R₃ са средите на P₁Q₁, P₂Q₂ и P₃Q₃, то SR₁ ∥ OA₁; SR₂ ∥ OA₂; SR₃ ∥ OA₃ (SR₁ е средна отсечка в △OKA₁ ⇒ SR₁ ∥ OA₁). Следователно S лежи върху симетралите на P₁Q₁, P₂Q₂ и P₃Q₃, така че S е центърът на окръжността през точките P₁, P₂, P₃, Q₁, Q₂, Q₃.",
+      "images": []
+    },
+    {
+      "id": "PMS-1999-MAIN-9-03",
+      "title": "Полиноми с корени сред коефициентите",
+      "topic": "сравняване на коефициенти и разлагане",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Намерете всички полиноми \\(f(x)=x^n+a_{n-1}x^{n-1}+\\ldots +a_1x+a_0\\), a₀ ≠ 0, с цели коефициенти, за които \\(f(a_i)=0\\), i = 0, …, n − 1.",
+      "answer": "f(x) = x² + x − 2 и f(x) = x³ + x² − x − 1.",
+      "solution": "Решение: Ясно е, че n > 1. Понеже \\(f(x)=(x-a_0)(x-a_1)\\ldots (x-a_{n-1})\\), от \\(f(0)=a_0=(-1)^n a_0\\ldots a_{n-1}\\) следва, че \\(|a_i|=1\\) за i = 1, 2, …, n − 1.\n\nПърви случай: |a₀| = 1. Сега \\(f(x)=(x-1)^p(x+1)^q\\), p + q = n > 1. Знаем, че \\((x-1)^p(x+1)^q=(x^p-px^{p-1}+\\ldots )(x^q+qx^{q-1}+\\ldots )\\) и като сравним коефициентите пред \\(x^{n-1}\\) и \\(x^{n-2}\\), получаваме\n\n\\(\\begin{cases}q-p=a_{n-1}=\\pm 1\\\\\\frac{q(q-1)}2+\\frac{p(p-1)}2-pq=a_{n-2}=\\pm 1\\end{cases}\\).\n\nСега лесно намираме, че p + q = 3 и следователно p = 1, q = 2 или p = 2, q = 1. В първия случай получаваме f(x) = x³ + x² − x − 1, което е решение, а във втория f(x) = x³ − x² − x + 1, което не е.\n\nВтори случай: |a₀| ≥ 2. Сега \\(0=f(a_0)=|a_0^n+a_{n-1}a_0^{n-1}+\\ldots +a_1a_0+a_0|\\)\n\n\\(\\ge |a_0|^n-|a_0|^{n-1}-\\ldots -|a_0|^2-|a_0|-|a_0|=\\frac{|a_0|(|a_0|-2)(|a_0|^{n-1}-1)}{|a_0|-1}\\ge 0\\).\n\nСледователно |a₀| = 2. Освен това \\(a_{n-1}a_0^{n-1},\\ldots ,a_1a_0,a_0\\) имат един и същ знак – противоположен на този на \\(a_0^n\\).\n\nЗаключаваме, че a₀ = −2, n е четно число и \\(a_i=(-1)^{i+1}\\) за i = 1, 2, …, n − 1. Ако n > 2, то a₂ = −1 и \\(0=f(-1)=(-1)^n+(-1)^n(-1)^{n-1}+\\ldots +(-1)^2(-1)-2=-n-2\\ne 0\\), което е невъзможно. Следователно n = 2 и f(x) = x² + x − 2, което е решение.\n\nОтговор: f(x) = x² + x − 2 и f(x) = x³ + x² − x − 1.",
+      "images": []
+    },
+    {
+      "id": "PMS-1999-MAIN-10-01",
+      "title": "Сравнение на показателна и рационална функция",
+      "topic": "неравенства по случаи",
+      "type": "algebra",
+      "problemTypes": [
+        "E4",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Докажете, че неравенството \\(x(2\\cdot 3^x-\\frac{4x^2+x+2}{x^2+x+1})\\ge 0\\) е в сила за всяко реално число x.",
+      "answer": "\\(x(2\\cdot 3^x-\\frac{4x^2+x+2}{x^2+x+1})\\ge 0\\) за всяко реално x.",
+      "solution": "Решение: 1) Нека x ≤ 0. Тогава \\(2\\cdot 3^x\\le 2\\). Ще покажем, че \\(\\frac{4x^2+x+2}{x^2+x+1}\\ge 2\\). Последното неравенство е еквивалентно на 4x² + x + 2 ≥ 2x² + 2x + 2 ⇔ x(2x − 1) ≥ 0 ⇔ x ∈ (−∞; 0] ∪ [1/2; +∞) и следователно е в сила за x ≤ 0.\n\n2) Нека x > 0. Ще докажем, че \\(\\frac{4x^2+x+2}{x^2+x+1}<2\\cdot 3^x\\). Да допуснем противното, т.е.\n\n\\(\\frac{4x^2+x+2}{x^2+x+1}\\ge 2\\cdot 3^x\\Rightarrow \\frac{4x^2+x+2}{x^2+x+1}>2\\cdot 3^0=2\\)\n\n⇔ x(2x − 1) > 0 ⇔ x ∈ (−∞; 0) ∪ (1/2; +∞). Понеже x > 0, получаваме, че x ∈ (1/2; +∞). Следователно\n\n\\(\\frac{4x^2+x+2}{x^2+x+1}\\ge 2\\cdot 3^x>2\\cdot 3^{1/2}>3\\) ⇔ 4x² + x + 2 > 3x² + 3x + 2 ⇔ x² − 2x − 1 > 0 ⇔ x ∈ (−∞; 1 − √2) ∪ (1 + √2; +∞) ⇒ x ∈ (1 + √2; +∞), защото x ≥ 1/2. Така\n\n\\(\\frac{4x^2+x+2}{x^2+x+1}\\ge 2\\cdot 3^x>2\\cdot 3^{1+\\sqrt 2}>2\\cdot 3^2=18\\).\n\nПонеже очевидно \\(\\frac{4x^2+x+2}{x^2+x+1}<\\frac{4x^2+4x+4}{x^2+x+1}=4\\) за всяко x > 0, получаваме противоречие.",
+      "images": []
+    },
+    {
+      "id": "PMS-1999-MAIN-10-02",
+      "title": "Четири секущи през вътрешна точка на квадрат",
+      "topic": "подобни триъгълници и произведения",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека M е вътрешна точка на квадрата ABCD. Означете вторите пресечни точки на правите AM, BM, CM, DM с описаната около ABCD окръжност съответно с A₁, B₁, C₁, D₁. Докажете, че A₁B₁·C₁D₁ = A₁D₁·B₁C₁.",
+      "answer": "A₁B₁·C₁D₁ = A₁D₁·B₁C₁.",
+      "solution": "Решение: Понеже △ABM ∼ △A₁B₁M; △BCM ∼ △B₁C₁M; △CDM ∼ △C₁D₁M; △DAM ∼ △D₁A₁M, получаваме\n\n\\(\\frac{AB}{A_1B_1}=\\frac{BM}{A_1M}\\); \\(\\frac{BC}{B_1C_1}=\\frac{BM}{C_1M}\\); \\(\\frac{CD}{C_1D_1}=\\frac{DM}{C_1M}\\); \\(\\frac{DA}{D_1A_1}=\\frac{DM}{A_1M}\\).\n\nСега лесно се вижда, че\n\n\\(\\frac{AB}{A_1B_1}\\cdot \\frac{CD}{C_1D_1}=\\frac{BM\\cdot DM}{A_1M\\cdot C_1M}=\\frac{BC}{B_1C_1}\\cdot \\frac{DA}{D_1A_1}\\).\n\nКато използваме, че AB = BC = CD = DA, от горното следва, че A₁B₁·C₁D₁ = A₁D₁·B₁C₁, което трябваше да се докаже.",
+      "images": []
+    },
+    {
+      "id": "PMS-1999-MAIN-10-03",
+      "title": "Обща съседна точка за всяка двойка",
+      "topic": "минимален брой отсечки",
+      "type": "extrema",
+      "problemTypes": [
+        "D3",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Разгледайте n точки в равнината, никои три от които не лежат на една права. Какъв е най-малкият брой отсечки с краища в дадените точки, такива че за всеки две точки A и B съществува точка C, свързана и с A, и с B?",
+      "answer": "\\(\\lceil\\frac{3n-3}2\\rceil\\).",
+      "solution": "Решение: Означаваме точките с \\(A_1,A_2,\\ldots ,A_n\\). Начертаваме отсечки, свързващи A₁ с всички останали точки. Освен това начертаваме отсечките \\(A_2A_3,A_4A_5,\\ldots ,A_{n-1}A_n\\), когато n е нечетно, и \\(A_2A_3,A_4A_5,\\ldots ,A_{n-2}A_{n-1},A_2A_n\\), когато n е четно. Лесно се вижда, че условието на задачата е изпълнено и има \\(\\lceil\\frac{3n-3}2\\rceil\\) отсечки (\\(\\lceil M\\rceil\\) означава най-малкото естествено число, което е по-голямо или равно на M).\n\nДа предположим, че е възможно да се начертаят по-малко от \\(\\lceil\\frac{3n-3}2\\rceil\\) отсечки и условието на задачата да е изпълнено. Очевидно всяка точка е свързана чрез отсечка с друга. Ако всяка точка е свързана поне с три други, ще имаме, че броят на отсечките е поне 3n/2, което е по-голямо от \\(\\lceil\\frac{3n-3}2\\rceil\\). Следователно съществува точка (нека това е A₁), свързана с най-много две други. Ако A₁ е свързана точно с една точка (нека това е A₂), точка, свързана и с A₁, и с A₂, не съществува. Следователно A₁ е свързана точно с две точки (нека те са A₂ и A₃). Лесно се вижда, че A₂ и A₃ са свързани с отсечка.\n\nРазглеждаме двойките A₁ и \\(A_i\\) за всяко i > 3. Ясно е, че точката, свързана и с A₁, и с \\(A_i\\), може да бъде или A₂, или A₃. И в двата случая \\(A_i\\) е свързана с A₂ или A₃. Понеже от всяка точка \\(A_i\\), i > 3 излизат поне две отсечки, броят на отсечките от \\(A_i\\), i > 3 е поне 2(n − 3). Освен това, понеже поне n − 3 от тези отсечки свързват някоя от точките \\(A_i\\), i > 3 с A₂ или A₃ (и следователно се броят по веднъж), общият брой начертани отсечки е поне \\(3+n-3+\\lceil\\frac{n-3}2\\rceil=\\lceil\\frac{3n-3}2\\rceil\\).\n\nТова противоречи на броя на начертаните отсечки. Следователно отговорът е \\(\\lceil\\frac{3n-3}2\\rceil\\).",
+      "images": []
+    },
+    {
+      "id": "PMS-1999-MAIN-11-01",
+      "title": "Минимум и максимум на произведение от стойности на функция",
+      "type": "algebra",
+      "topic": "Минимум и максимум на произведение от стойности на функция",
+      "problemTypes": [
+        "E3",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Дадена е функция f(x), дефинирана за всяко реално x, като f(tg x) = sin 2x за x ∈ (−π/2, π/2). Намерете минимума и максимума на функцията f(sin³ x) · f(cos³ x).",
+      "answer": "Минимум −32/81, максимум 32/81.",
+      "solution": "Решение. Нека t = tg x. Тогава \\(\\sin2x=\\frac{2t}{1+t^2}\\) и от условията на задачата следва, че \\(f(t)=\\frac{2t}{1+t^2}\\) за всяко t. Следователно\n\n\\(f(\\sin^3 x)\\cdot f(\\cos^3 x)=\\frac{4\\sin^3 x\\cdot\\cos^3 x}{(1+\\sin^6 x)(1+\\cos^6 x)}=\\frac{4(\\sin x\\cdot\\cos x)^3}{2-3(\\sin x\\cdot\\cos x)^2+(\\sin x\\cdot\\cos x)^6}\\).\n\nНека u = sin x · cos x = ½ sin 2x. Тогава u ∈ [−1/2, 1/2] и трябва да намерим минимума и максимума на функцията \\(g(u)=\\frac{4u^3}{2-3u^3+u^6}\\) в интервала [−1/2, 1/2]. Получаваме\n\n\\(g'(u)=\\frac{12u^2(1-u^2)(u^4+u^2+1)}{(2-3u^2+u^6)^2}>0\\)\n\nпри u ∈ [−1/2, 1/2] и следователно g(u) е растяща функция в интервала [−1/2, 1/2]. Оттук следва, че \\(\\max_{u\\in[-1/2,1/2]}g(u)=g(1/2)=32/81\\) и \\(\\min_{u\\in[-1/2,1/2]}g(u)=g(-1/2)=-32/81\\).",
+      "images": []
+    },
+    {
+      "id": "PMS-1999-MAIN-11-02",
+      "title": "Допирателна окръжност и външновписан център",
+      "type": "geometry",
+      "topic": "Допирателна окръжност и външновписан център",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Окръжност се допира до описаната около △ABC окръжност и до лъчите \\(\\overrightarrow{AB}\\) и \\(\\overrightarrow{AC}\\) съответно в точките M и N. Докажете, че центърът на външновписаната окръжност към страната BC на △ABC лежи на отсечката MN.",
+      "answer": "Центърът на външновписаната окръжност към страната BC лежи на отсечката MN.",
+      "solution": "Решение. Нека O е центърът на описаната около △ABC окръжност, а L е центърът на окръжността, която се допира до описаната около △ABC окръжност. Първо ще намерим радиуса ρ на тази окръжност. За △OAL получаваме \\(AL=\\frac\\rho{\\sin\\frac A2}\\), AO = R, OL = R + ρ, ∠OAL = |B − C|/2. От косинусовата теорема получаваме\n\n\\((R+\\rho)^2=R^2+\\frac{\\rho^2}{\\sin^2\\frac A2}-\\frac{2R\\rho\\cos\\frac{B-C}2}{\\sin\\frac A2}\\).\n\nСлед опростяване горното равенство става\n\n\\(\\rho\\cos^2\\frac A2=2R\\sin\\frac A2(\\sin\\frac A2+\\cos\\frac{B-C}2)=2R\\sin\\frac A2\\cos\\frac B2\\cos\\frac C2\\).\n\nТъй като \\(\\sin\\frac A2=\\sqrt{\\frac{(p-b)(p-c)}{bc}}\\), \\(\\cos\\frac B2=\\sqrt{\\frac{p(p-b)}{ac}}\\), \\(\\cos\\frac C2=\\sqrt{\\frac{p(p-c)}{ab}}\\) и abc = 4RS, от предишното равенство следва, че \\(\\rho=\\frac{r_a}{\\cos^2\\frac A2}\\), където \\(r_a\\) е радиусът на външновписаната окръжност към страната BC на △ABC.\n\nНека I = AL ∩ MN и нека T е проекцията на I върху правата AB. Понеже AL ⊥ MN, следва, че\n\n\\(IT=\\frac{AI\\cdot IM}{AM}=\\frac{AI\\cdot AM\\cdot LM}{AM\\cdot AL}=\\frac{AI\\cdot LM}{AL}=LM\\cos^2\\frac A2=r_a\\).\n\nПонеже I лежи на ъглополовящата на ∠A, заключаваме, че I е центърът на външновписаната окръжност към страната BC на △ABC.",
+      "images": []
+    },
+    {
+      "id": "PMS-1999-MAIN-11-03",
+      "title": "Преместване на централно симетрично множество",
+      "type": "logic",
+      "topic": "Преместване на централно симетрично множество",
+      "problemTypes": [
+        "C7",
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В равнината е дадена ортогонална координатна система с начало O. В точките с цели координати са записани различни реални числа. Нека A е непразно крайно множество от целочислени точки, което е централно симетрично спрямо O, и O ∉ A. Докажете, че съществува целочислена точка X такава, че ако \\(A_X\\) е образът на A при транслацията, определена от \\(\\overrightarrow{OX}\\), то поне половината от числата, записани в точките на \\(A_X\\), са по-големи от числото, записано в X.",
+      "answer": "Съществува целочислена точка X с исканото свойство.",
+      "solution": "Решение. Да означим броя на точките в A, който очевидно е четен, с 2s. Свързваме всички целочислени точки X с точките от \\(A_X\\) със стрелки, така че стрелката да сочи към по-малкото число. Да допуснем, че не съществува точка X с исканото свойство. Тогава от всяка точка X излизат поне s + 1 стрелки. За всяко естествено число n означаваме квадрата с върхове (n, n), (−n, n), (−n, −n) и (n, −n) с \\(K_n\\).\n\nПонеже A е крайно множество, съществува естествено число d такова, че \\(A\\subset K_d\\). За всяко n означаваме броя на стрелките в квадрата \\(K_n\\) със \\(S_n\\). Понеже от всяка целочислена точка на \\(K_n\\) излизат поне s + 1 стрелки (и тези стрелки са в квадрата \\(K_{n+d}\\)), следва, че \\((2n+1)^2(s+1)\\le S_{n+d}\\). От друга страна, тъй като \\(A_X\\) е централно симетрично множество, към всяка целочислена точка от \\(K_{n+d}\\) сочат най-много s − 1 стрелки. Следователно \\(S_{n+d}\\le(2n+2d+1)^2(s-1)\\).\n\nТака (2n + 1)²(s + 1) ≤ (2n + 2d + 1)²(s − 1), откъдето \\(s+1\\le(1+\\frac{2d}{2n+1})^2(s-1)\\) за всяко n. При n → ∞ получаваме s + 1 ≤ s − 1, противоречие. Следователно точка X с исканото свойство съществува.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "PMS-1999-MAIN-8-01",
+      "paperId": "PMS-1999-MAIN-8",
+      "position": "8’1",
+      "number": "8’1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Чавдар Лозанов, Кирил Банков, Теодоси Витанов · Превод от английски · СМБ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3803748dabca2e18b7ac1fda7afebebfd79f4736f77065ee9897031092d0fa4a"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "de8a05ad8025da7d7fb6e0dc6bf479c21ab9991e9de8dfb420efb7f11ae3bbe5"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-1999-MAIN-8-02",
+      "paperId": "PMS-1999-MAIN-8",
+      "position": "8’2",
+      "number": "8’2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Чавдар Лозанов · Превод от английски · СМБ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3803748dabca2e18b7ac1fda7afebebfd79f4736f77065ee9897031092d0fa4a"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-8-klas-zadachi.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "de8a05ad8025da7d7fb6e0dc6bf479c21ab9991e9de8dfb420efb7f11ae3bbe5"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-1999-MAIN-8-03",
+      "paperId": "PMS-1999-MAIN-8",
+      "position": "8’3",
+      "number": "8’3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Кирил Банков · Превод от английски · СМБ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3803748dabca2e18b7ac1fda7afebebfd79f4736f77065ee9897031092d0fa4a"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-8-klas-zadachi.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "de8a05ad8025da7d7fb6e0dc6bf479c21ab9991e9de8dfb420efb7f11ae3bbe5"
+        },
+        {
+          "label": "Продължение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-8-klas-zadachi.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "de8a05ad8025da7d7fb6e0dc6bf479c21ab9991e9de8dfb420efb7f11ae3bbe5"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-1999-MAIN-8-04",
+      "paperId": "PMS-1999-MAIN-8",
+      "position": "8.1",
+      "number": "8.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Иван Тонов · Превод от английски · СМБ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-8-klas-reshenia.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3803748dabca2e18b7ac1fda7afebebfd79f4736f77065ee9897031092d0fa4a"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-8-klas-zadachi.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "de8a05ad8025da7d7fb6e0dc6bf479c21ab9991e9de8dfb420efb7f11ae3bbe5"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-1999-MAIN-8-05",
+      "paperId": "PMS-1999-MAIN-8",
+      "position": "8.2",
+      "number": "8.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Чавдар Лозанов · Превод от английски · СМБ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-8-klas-reshenia.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3803748dabca2e18b7ac1fda7afebebfd79f4736f77065ee9897031092d0fa4a"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-8-klas-zadachi.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "de8a05ad8025da7d7fb6e0dc6bf479c21ab9991e9de8dfb420efb7f11ae3bbe5"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-1999-MAIN-8-06",
+      "paperId": "PMS-1999-MAIN-8",
+      "position": "8.3",
+      "number": "8.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Кирил Банков · Превод от английски · СМБ · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-8-klas-reshenia.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3803748dabca2e18b7ac1fda7afebebfd79f4736f77065ee9897031092d0fa4a"
+        },
+        {
+          "label": "Решение, с. 5",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-8-klas-zadachi.pdf#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "de8a05ad8025da7d7fb6e0dc6bf479c21ab9991e9de8dfb420efb7f11ae3bbe5"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-1999-MAIN-9-01",
+      "paperId": "PMS-1999-MAIN-9",
+      "position": "9.1",
+      "number": "9.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring mathematics tournament · Казанлък · копие от „Заная“ · Сава Гроздев",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "62ffc19dc4f004e8e0bc3ce332a1b263a2235af33ebb2d433a2e074ad70d2fa2"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c2459f1d66f839a6dbe5b7448a106f90a1d8271cf25ae54a363415a313ae8fde"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-1999-MAIN-9-02",
+      "paperId": "PMS-1999-MAIN-9",
+      "position": "9.2",
+      "number": "9.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring mathematics tournament · Казанлък · копие от „Заная“ · Румен Козарев",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "62ffc19dc4f004e8e0bc3ce332a1b263a2235af33ebb2d433a2e074ad70d2fa2"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c2459f1d66f839a6dbe5b7448a106f90a1d8271cf25ae54a363415a313ae8fde"
+        },
+        {
+          "label": "Решения, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-9-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c2459f1d66f839a6dbe5b7448a106f90a1d8271cf25ae54a363415a313ae8fde"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-1999-MAIN-9-03",
+      "paperId": "PMS-1999-MAIN-9",
+      "position": "9.3",
+      "number": "9.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring mathematics tournament · Казанлък · копие от „Заная“ · Сава Гроздев",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "62ffc19dc4f004e8e0bc3ce332a1b263a2235af33ebb2d433a2e074ad70d2fa2"
+        },
+        {
+          "label": "Решения, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-9-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c2459f1d66f839a6dbe5b7448a106f90a1d8271cf25ae54a363415a313ae8fde"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-1999-MAIN-10-01",
+      "paperId": "PMS-1999-MAIN-10",
+      "position": "10.1",
+      "number": "10.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring mathematics tournament · Казанлък · копие от „Заная“ · Румен Козарев",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8f8190855a17adb39dda536feb4ef83f242b74e7e26b7942e9ff244cee62944c"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e280261760605746edc04d9d5b840afdaa1284e34e91a88d3973262ca367d6aa"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-1999-MAIN-10-02",
+      "paperId": "PMS-1999-MAIN-10",
+      "position": "10.2",
+      "number": "10.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring mathematics tournament · Казанлък · копие от „Заная“ · Емил Колев",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8f8190855a17adb39dda536feb4ef83f242b74e7e26b7942e9ff244cee62944c"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e280261760605746edc04d9d5b840afdaa1284e34e91a88d3973262ca367d6aa"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-1999-MAIN-10-03",
+      "paperId": "PMS-1999-MAIN-10",
+      "position": "10.3",
+      "number": "10.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Превод от английски · Spring mathematics tournament · Казанлък · копие от „Заная“ · Емил Колев",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8f8190855a17adb39dda536feb4ef83f242b74e7e26b7942e9ff244cee62944c"
+        },
+        {
+          "label": "Решения, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-10-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e280261760605746edc04d9d5b840afdaa1284e34e91a88d3973262ca367d6aa"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-1999-MAIN-11-01",
+      "paperId": "PMS-1999-MAIN-11",
+      "position": "11.1",
+      "number": "11.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Олег Мушкаров, Николай Николов · МОН, СМБ · Пролетен математически турнир, Казанлък · Превод от английски · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "125c06f127cb47c2fb461b3b606d610abb5d900a59bdc4c9962dedddf5e437b9"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "48fbbec6a58618bdb10c8a0092573691631c2da1293ae4ec33d0b96a85ffe689"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-1999-MAIN-11-02",
+      "paperId": "PMS-1999-MAIN-11",
+      "position": "11.2",
+      "number": "11.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Олег Мушкаров, Николай Николов · МОН, СМБ · Пролетен математически турнир, Казанлък · Превод от английски · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "125c06f127cb47c2fb461b3b606d610abb5d900a59bdc4c9962dedddf5e437b9"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "48fbbec6a58618bdb10c8a0092573691631c2da1293ae4ec33d0b96a85ffe689"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-11-klas-zadachi.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "48fbbec6a58618bdb10c8a0092573691631c2da1293ae4ec33d0b96a85ffe689"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-1999-MAIN-11-03",
+      "paperId": "PMS-1999-MAIN-11",
+      "position": "11.3",
+      "number": "11.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Августин Маринов · МОН, СМБ · Пролетен математически турнир, Казанлък · Превод от английски · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "125c06f127cb47c2fb461b3b606d610abb5d900a59bdc4c9962dedddf5e437b9"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-1999-11-klas-zadachi.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "48fbbec6a58618bdb10c8a0092573691631c2da1293ae4ec33d0b96a85ffe689"
+        }
+      ]
+    }
+  ]
+}

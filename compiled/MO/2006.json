@@ -1,0 +1,1038 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "MO",
+  "year": 2006,
+  "problems": [
+    {
+      "id": "MO-2006-MAIN-1-01",
+      "title": "Триъгълници с връх вдясно",
+      "topic": "Триъгълници с връх вдясно",
+      "type": "counting",
+      "problemTypes": [
+        "C1"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Колко триъгълника виждаш на чертежа?",
+      "answer": "6 триъгълника.",
+      "solution": "Горе има два триъгълника, един с цялата горна страна и един с част от нея. Долу има още два такива. По средата, с връх вдясно, има един голям и един малък. Общо 2 + 2 + 2 = 6.",
+      "images": [
+        {
+          "assetId": "MO-2006-MAIN-1-01-question1.png",
+          "alt": "Триъгълници с връх вдясно – изображение 1",
+          "role": "question",
+          "width": 476,
+          "height": 272
+        }
+      ]
+    },
+    {
+      "id": "MO-2006-MAIN-1-02",
+      "title": "Десет къси пръчици",
+      "topic": "Десет къси пръчици",
+      "type": "measurement",
+      "problemTypes": [
+        "C2",
+        "A1"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Костя иска да разреже пръчка от 1 метър на 10 пръчици по 10 см. Колко разреза трябва да направи?",
+      "answer": "9 разреза.",
+      "solution": "Започва с една пръчка. Всеки разрез добавя още едно парче. Когато отреже деветото, последното парче вече е десетата пръчица.",
+      "images": []
+    },
+    {
+      "id": "MO-2006-MAIN-1-03",
+      "title": "Сестрата на братята",
+      "topic": "Сестрата на братята",
+      "type": "logic",
+      "problemTypes": [
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "В едно семейство всеки от тримата братя има една сестра. Колко са момчетата, момичетата и всички деца?",
+      "answer": "3 момчета, 1 момиче, общо 4 деца.",
+      "solution": "Сестрата е обща за тримата братя, затова я броим веднъж. Децата са 3 + 1 = 4.",
+      "images": []
+    },
+    {
+      "id": "MO-2006-MAIN-1-04",
+      "title": "Първото трицифрено с различни цифри",
+      "topic": "Първото трицифрено с различни цифри",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Намери най-малкото трицифрено число, в което трите цифри са различни.",
+      "answer": "102.",
+      "solution": "Най-малката възможна първа цифра е 1, а втората може да е 0. Най-малката останала цифра е 2. Получаваме 102.",
+      "images": []
+    },
+    {
+      "id": "MO-2006-MAIN-1-05",
+      "title": "Една преместена клечка",
+      "topic": "Една преместена клечка",
+      "type": "logic",
+      "problemTypes": [
+        "D3",
+        "A3"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В записа IV + II = XI премести една клечка така, че да получиш вярно равенство.",
+      "answer": "Например IV + II = VI.",
+      "solution": "Премести едната наклонена клечка на X вдясно така, че двете наклонени клечки да се срещнат с долните си краища като V. Тогава получаваш 4 + 2 = 6. Може и обратно, да замениш V вляво с X и да получиш 9 + 2 = 11.",
+      "images": [
+        {
+          "assetId": "MO-2006-MAIN-1-05-question1.png",
+          "alt": "Една преместена клечка – изображение 1",
+          "role": "question",
+          "width": 536,
+          "height": 108
+        }
+      ]
+    },
+    {
+      "id": "MO-2006-MAIN-1-06",
+      "title": "Белег на двуметров бамбук",
+      "topic": "Белег на двуметров бамбук",
+      "type": "measurement",
+      "problemTypes": [
+        "C2",
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "В ботаническата градина биолози засадили двуметров бамбук. Вася направил белег на 1 метър над земята. Бамбукът пораства с 1 метър на денонощие. Колко високо ще е белегът след 10 денонощия?",
+      "answer": "На 1 м при растеж само над белега.",
+      "solution": "Ако се удължава само частта над белега, новите метри са над него и той остава на 1 м. От общото нарастване не научаваме дали се удължава и частта под белега.",
+      "images": []
+    },
+    {
+      "id": "MO-2006-MAIN-1-07",
+      "title": "Най-хитрото животно",
+      "topic": "Най-хитрото животно",
+      "type": "logic",
+      "problemTypes": [
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Вълкът, Лисицата и Мечката спорят кой е най-хитър. Лисицата казва „По-хитра съм от Мечката“. Мечката казва „Лисицата не е най-хитра“. Вълкът казва „Лисицата е по-хитра от мен“. Най-хитрото животно излъгало. Кое е то?",
+      "answer": "Вълкът.",
+      "solution": "Ако Лисицата бе най-хитра, щеше да е казала истината за Мечката. Ако Мечката бе най-хитра, и тя щеше да е казала истината. Остава Вълкът. Ако той е най-хитър, Лисицата не е по-хитра от него и думите му са лъжа.",
+      "images": []
+    },
+    {
+      "id": "MO-2006-MAIN-1-08",
+      "title": "Сини и червени букви на пет кубчета",
+      "topic": "Сини и червени букви на пет кубчета",
+      "type": "counting",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Ваня има 5 кубчета с букви в синьо или червено. На 4 има сини букви, на 3 има червени. На колко са написани букви и в двата цвята?",
+      "answer": "На 2 кубчета.",
+      "solution": "Само едно кубче е без сини букви. От трите с червени букви на другите две има и сини.",
+      "images": []
+    },
+    {
+      "id": "MO-2006-MAIN-2-02",
+      "title": "Триъгълници при долната страна",
+      "topic": "Триъгълници при долната страна",
+      "type": "counting",
+      "problemTypes": [
+        "C1"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Колко триъгълника виждаш на чертежа?",
+      "answer": "11 триъгълника.",
+      "solution": "Броим първо триъгълниците със страна по рамката, без да повтаряме вече преброените. Отгоре има 1, вдясно още 2, отдолу още 3, вляво още 2. От вътрешните отсечки се получават 2 малки триъгълника при дясната страна и 1 голям от двата заедно. Общо 1 + 2 + 3 + 2 + 3 = 11.",
+      "images": [
+        {
+          "assetId": "MO-2006-MAIN-2-02-question1.png",
+          "alt": "Триъгълници при долната страна – изображение 1",
+          "role": "question",
+          "width": 484,
+          "height": 312
+        }
+      ]
+    },
+    {
+      "id": "MO-2006-MAIN-2-05",
+      "title": "Три пръчки по петдесет сантиметра",
+      "topic": "Три пръчки по петдесет сантиметра",
+      "type": "measurement",
+      "problemTypes": [
+        "C2",
+        "A1"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Костя има 3 пръчки по 50 см. Иска да ги нареже на 15 пръчици по 10 см. Колко разреза трябва да направи?",
+      "answer": "12 разреза.",
+      "solution": "За пет парчета от една пръчка трябват 4 разреза, защото последният дава две готови парчета. За трите пръчки поотделно прави 4 + 4 + 4 = 12 разреза.",
+      "images": []
+    },
+    {
+      "id": "MO-2006-MAIN-2-07",
+      "title": "Нечетната фигура на Люба",
+      "topic": "Нечетната фигура на Люба",
+      "type": "geometry",
+      "problemTypes": [
+        "C4",
+        "A5"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Люба опитва да раздели фигурата на две еднакви части, като реже само по страните на клетките. Не успява. Обясни защо.",
+      "answer": "Разделянето е невъзможно.",
+      "solution": "Отгоре надолу в редовете има 2, 5, 5 и 3 клетки. Събираме ги и получаваме 15. Равните части трябва да съдържат поравно цели клетки, а 15 не се дели на две.",
+      "images": [
+        {
+          "assetId": "MO-2006-MAIN-2-07-question1.png",
+          "alt": "Нечетната фигура на Люба – изображение 1",
+          "role": "question",
+          "width": 424,
+          "height": 232
+        }
+      ]
+    },
+    {
+      "id": "MO-2006-MAIN-2-09",
+      "title": "Шест котарака на покрива",
+      "topic": "Шест котарака на покрива",
+      "type": "logic",
+      "problemTypes": [
+        "B3",
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Шест котарака са седнали в редица на покрива. Между Пушок и Мурзик са Кузя и още един котарак. Между Рижко и Кузя са Барсик и още един. Между Барсик и Васка са Пушок и още един. Как са седнали, ако Васка не е в края?",
+      "answer": "Мурзик, Васка, Кузя, Пушок, Барсик, Рижко или в обратен ред.",
+      "solution": "Когато между двама има точно двама, местата им се различават с 3. Васка не е краен, значи е втори или пети. Гледаме от края, откъдето е втори. Тогава Барсик е пети. Щом Барсик е между Рижко и Кузя, единият от тях е шести, а другият трети. Кузя не може да е краен. Следователно Кузя е трети, Рижко шести и Пушок е четвърти, за да е между Васка и Барсик. Първи остава Мурзик.",
+      "images": []
+    },
+    {
+      "id": "MO-2006-MAIN-3-01",
+      "title": "Десет пръчки по петдесет сантиметра",
+      "topic": "Десет пръчки по петдесет сантиметра",
+      "type": "measurement",
+      "problemTypes": [
+        "C2",
+        "A1"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Костя иска да разреже 10 пръчки с дължина по 50 см на 50 пръчици по 10 см. Колко разреза трябва да направи? Запиши отговора и обясни как го получи.",
+      "answer": "40 разреза.",
+      "solution": "Всяка пръчка дава 5 пръчици с 4 разреза, защото последното парче остава готово. За десетте поотделно прави 10 × 4 = 40 разреза.",
+      "images": []
+    },
+    {
+      "id": "MO-2006-MAIN-3-03",
+      "title": "Триъгълници и пет диагонала",
+      "topic": "Триъгълници и пет диагонала",
+      "type": "counting",
+      "problemTypes": [
+        "C1"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Колко триъгълника виждаш на чертежа? Запиши отговора и обясни как го получи.",
+      "answer": "22 триъгълника.",
+      "solution": "Започваме от горната страна и вървим по часовника. За всяка страна броим триъгълниците с основа върху нея, като пропускаме вече преброените. Получаваме по ред 3, 2, 2, 4, 4 и 1. За останалите избираме три от петте вътрешни отсечки. Има 10 тройки. Отпадат 3 тройки с двете несрещащи се отсечки и 1 тройка с общ долен ляв край. Така се добавят 6. Общо 16 + 6 = 22.",
+      "images": [
+        {
+          "assetId": "MO-2006-MAIN-3-03-question1.png",
+          "alt": "Триъгълници и пет диагонала – изображение 1",
+          "role": "question",
+          "width": 512,
+          "height": 440
+        }
+      ]
+    },
+    {
+      "id": "MO-2006-MAIN-3-04",
+      "title": "Белег на триметров бамбук",
+      "topic": "Белег на двуметров бамбук",
+      "type": "measurement",
+      "problemTypes": [
+        "C2",
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "В ботаническата градина биолози засадили триметров бамбук. Вася направил белег на 1 метър над земята. Бамбукът пораства с 1 метър на денонощие. Колко високо ще е белегът след 17 денонощия? Запиши отговора и обясни как го получи.",
+      "answer": "На 1 м при растеж само над белега.",
+      "solution": "Ако се удължава само частта над белега, новите метри са над него и той остава на 1 м. От общото нарастване не научаваме дали се удължава и частта под белега.",
+      "images": []
+    },
+    {
+      "id": "MO-2006-MAIN-3-07",
+      "title": "Шалът и молецът",
+      "topic": "Шалът и молецът",
+      "type": "measurement",
+      "problemTypes": [
+        "C2",
+        "A1"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Баба плете шал. През деня изплита 20 см, но всяка нощ молец изяжда 10 см от другия край. На кой ден баба ще успее да изплете шал с дължина един метър? Запиши отговора и обясни как го получи.",
+      "answer": "На деветия ден.",
+      "solution": "За ден и нощ се добавят общо 20 − 10 = 10 см. След осем нощи са останали 80 см. На деветия ден баба добавя 20 см и достига 100 см, преди молецът пак да започне да яде.",
+      "images": []
+    },
+    {
+      "id": "MO-2006-MAIN-4-02",
+      "title": "Триъгълници и седем диагонала",
+      "topic": "Триъгълници и седем диагонала",
+      "type": "counting",
+      "problemTypes": [
+        "C1"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Колко триъгълника виждаш на чертежа? Запиши отговора и обясни как го получи.",
+      "answer": "50 триъгълника.",
+      "solution": "Тръгваме от горната страна по часовника. Броим триъгълниците с основа по съответната страна, без да повтаряме вече преброените. Получаваме 7, 6, 4, 6, 6 и 3. Останалите са от по три вътрешни отсечки. Измежду седемте отсечки има 35 тройки. Има 3 двойки, които не се срещат, всяка отпада с 5 възможни трети отсечки. Трите двойки нямат общи отсечки, така че няма повторение. Още две тройки имат общ край вместо три различни върха. Общо 32 + 35 − 15 − 2 = 50.",
+      "images": [
+        {
+          "assetId": "MO-2006-MAIN-4-02-question1.png",
+          "alt": "Триъгълници и седем диагонала – изображение 1",
+          "role": "question",
+          "width": 520,
+          "height": 436
+        }
+      ]
+    },
+    {
+      "id": "MO-2006-MAIN-4-07",
+      "title": "Седем пропуснати снежни топки",
+      "topic": "Седем пропуснати снежни топки",
+      "type": "logic",
+      "problemTypes": [
+        "B5",
+        "A1"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Тофсла и Вифсла играли със снежни топки. Тофсла пръв хвърлил една топка. След това всеки хвърлял в отговор по две топки само когато го улучат, иначе не хвърлял. Играта завършила със 7 пропуска общо. Колко топки попаднали в целта? Запиши отговора и обясни как го получи.",
+      "answer": "6 топки.",
+      "solution": "В началото има една топка за хвърляне. При попадение една се хвърля, но се дължат две нови, значи броят на оставащите нараства с 1. При пропуск намалява с 1. Накрая не остават топки за хвърляне. За да бъдат изчерпани със 7 пропуска, към първата трябва да са се добавили още 6 чрез попадения.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "MO-2018-MAIN-4-01",
+      "paperId": "MO-2006-MAIN-2",
+      "position": "1",
+      "number": "1",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Един сладкиш струва колкото 2 пирожки, а 3 пирожки струват колкото 2 шоколада. Кое е по-скъпо, 2 сладкиша или 3 шоколада?",
+        "answer": "По-скъпи са 3 шоколада.",
+        "solution": "Сравняваме двойни количества. Четири сладкиша струват колкото 8 пирожки, а шест шоколада колкото 9 пирожки. И при наполовина по-малки покупки шоколадите са по-скъпи.",
+        "images": []
+      }
+    },
+    {
+      "problemId": "MO-2018-MAIN-4-01",
+      "paperId": "MO-2006-MAIN-3",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 3",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Един сладкиш струва колкото 2 пирожки, а 3 пирожки струват колкото 2 шоколада. Кое е по-скъпо, 2 сладкиша или 3 шоколада? Запиши отговора и обясни как го получи.",
+        "answer": "По-скъпи са 3 шоколада.",
+        "solution": "Сравняваме двойни количества. Четири сладкиша струват колкото 8 пирожки, а шест шоколада колкото 9 пирожки. И при наполовина по-малки покупки шоколадите са по-скъпи.",
+        "images": []
+      }
+    },
+    {
+      "problemId": "MO-2003-MAIN-2-3-02",
+      "paperId": "MO-2006-MAIN-2",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2005-MAIN-2-04",
+      "paperId": "MO-2006-MAIN-2",
+      "position": "4",
+      "number": "4",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-1-01",
+      "paperId": "MO-2006-MAIN-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-1-02",
+      "paperId": "MO-2006-MAIN-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-1-03",
+      "paperId": "MO-2006-MAIN-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-1-04",
+      "paperId": "MO-2006-MAIN-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-1-05",
+      "paperId": "MO-2006-MAIN-1",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-1-06",
+      "paperId": "MO-2006-MAIN-1",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-1-06",
+      "paperId": "MO-2006-MAIN-2",
+      "position": "6",
+      "number": "6",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-1-07",
+      "paperId": "MO-2006-MAIN-1",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-1-07",
+      "paperId": "MO-2006-MAIN-2",
+      "position": "8",
+      "number": "8",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-1-07",
+      "paperId": "MO-2006-MAIN-3",
+      "position": "5",
+      "number": "5",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 3",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Вълкът, Лисицата и Мечката спорят кой е най-хитър. Лисицата казва „По-хитра съм от Мечката“. Мечката казва „Лисицата не е най-хитра“. Вълкът казва „Лисицата е по-хитра от мен“. Най-хитрото животно излъгало. Кое е то? Запиши отговора и обясни как го получи.",
+        "answer": "Вълкът.",
+        "solution": "Ако Лисицата бе най-хитра, щеше да е казала истината за Мечката. Ако Мечката бе най-хитра, и тя щеше да е казала истината. Остава Вълкът. Ако той е най-хитър, Лисицата не е по-хитра от него и думите му са лъжа.",
+        "images": []
+      }
+    },
+    {
+      "problemId": "MO-2006-MAIN-1-07",
+      "paperId": "MO-2006-MAIN-4",
+      "position": "4",
+      "number": "4",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 4",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Вълкът, Лисицата и Мечката спорят кой е най-хитър. Лисицата казва „По-хитра съм от Мечката“. Мечката казва „Лисицата не е най-хитра“. Вълкът казва „Лисицата е по-хитра от мен“. Най-хитрото животно излъгало. Кое е то? Запиши отговора и обясни как го получи.",
+        "answer": "Вълкът.",
+        "solution": "Ако Лисицата бе най-хитра, щеше да е казала истината за Мечката. Ако Мечката бе най-хитра, и тя щеше да е казала истината. Остава Вълкът. Ако той е най-хитър, Лисицата не е по-хитра от него и думите му са лъжа.",
+        "images": []
+      }
+    },
+    {
+      "problemId": "MO-2006-MAIN-1-08",
+      "paperId": "MO-2006-MAIN-1",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-2-02",
+      "paperId": "MO-2006-MAIN-2",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-2-05",
+      "paperId": "MO-2006-MAIN-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-2-07",
+      "paperId": "MO-2006-MAIN-2",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-2-07",
+      "paperId": "MO-2006-MAIN-3",
+      "position": "8",
+      "number": "8",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 3",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Люба иска да разреже фигурата на две еднакви части само по страните на клетките. Ще успее ли? Запиши отговора и обясни как го получи.",
+        "answer": "Разделянето е невъзможно.",
+        "solution": "Отгоре надолу в редовете има 2, 5, 5 и 3 клетки. Събираме ги и получаваме 15. Равните части трябва да съдържат поравно цели клетки, а 15 не се дели на две.",
+        "images": [
+          {
+            "assetId": "MO-2006-MAIN-3-08-question1.png",
+            "alt": "Нечетната фигура на Люба – изображение 1",
+            "role": "question",
+            "width": 424,
+            "height": 232
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "MO-2006-MAIN-2-07",
+      "paperId": "MO-2006-MAIN-4",
+      "position": "8",
+      "number": "8",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 4",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Люба иска да разреже фигурата на две еднакви части само по страните на клетките. Ще успее ли? Запиши отговора и обясни как го получи.",
+        "answer": "Разделянето е невъзможно.",
+        "solution": "Отгоре надолу в редовете има 2, 5, 5 и 3 клетки. Събираме ги и получаваме 15. Равните части трябва да съдържат поравно цели клетки, а 15 не се дели на две.",
+        "images": [
+          {
+            "assetId": "MO-2006-MAIN-4-08-question1.png",
+            "alt": "Нечетната фигура на Люба – изображение 1",
+            "role": "question",
+            "width": 424,
+            "height": 252
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "MO-2006-MAIN-2-09",
+      "paperId": "MO-2006-MAIN-2",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-2-09",
+      "paperId": "MO-2006-MAIN-3",
+      "position": "6",
+      "number": "6",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 3",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Шест котарака са седнали в редица на покрива. Между Пушок и Мурзик са Кузя и още един котарак. Между Рижко и Кузя са Барсик и още един. Между Барсик и Васка са Пушок и още един. Как са седнали, ако Васка не е в края? Запиши отговора и обясни как го получи.",
+        "answer": "Мурзик, Васка, Кузя, Пушок, Барсик, Рижко или в обратен ред.",
+        "solution": "Когато между двама има точно двама, местата им се различават с 3. Васка не е краен, значи е втори или пети. Гледаме от края, откъдето е втори. Тогава Барсик е пети. Щом Барсик е между Рижко и Кузя, единият от тях е шести, а другият трети. Кузя не може да е краен. Следователно Кузя е трети, Рижко шести и Пушок е четвърти, за да е между Васка и Барсик. Първи остава Мурзик.",
+        "images": []
+      }
+    },
+    {
+      "problemId": "MO-2006-MAIN-2-09",
+      "paperId": "MO-2006-MAIN-4",
+      "position": "5",
+      "number": "5",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 4",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Шест котарака са седнали в редица на покрива. Между Пушок и Мурзик са Кузя и още един котарак. Между Рижко и Кузя са Барсик и още един. Между Барсик и Васка са Пушок и още един. Как са седнали, ако Васка не е в края? Запиши отговора и обясни как го получи.",
+        "answer": "Мурзик, Васка, Кузя, Пушок, Барсик, Рижко или в обратен ред.",
+        "solution": "Когато между двама има точно двама, местата им се различават с 3. Васка не е краен, значи е втори или пети. Гледаме от края, откъдето е втори. Тогава Барсик е пети. Щом Барсик е между Рижко и Кузя, единият от тях е шести, а другият трети. Кузя не може да е краен. Следователно Кузя е трети, Рижко шести и Пушок е четвърти, за да е между Васка и Барсик. Първи остава Мурзик.",
+        "images": []
+      }
+    },
+    {
+      "problemId": "MO-2006-MAIN-3-01",
+      "paperId": "MO-2006-MAIN-3",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 3",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-3-01",
+      "paperId": "MO-2006-MAIN-4",
+      "position": "1",
+      "number": "1",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 4",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-3-03",
+      "paperId": "MO-2006-MAIN-3",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 3",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-3-04",
+      "paperId": "MO-2006-MAIN-3",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 3",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-3-04",
+      "paperId": "MO-2006-MAIN-4",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 4",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-3-07",
+      "paperId": "MO-2006-MAIN-3",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 3",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-3-07",
+      "paperId": "MO-2006-MAIN-4",
+      "position": "6",
+      "number": "6",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 4",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-4-02",
+      "paperId": "MO-2006-MAIN-4",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 4",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2006-MAIN-4-07",
+      "paperId": "MO-2006-MAIN-4",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2006.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 4",
+          "documentId": "526b4d8988f8c4216714606ecb80a233ea78e6caa083dd2c09238622b84b57dc"
+        }
+      ]
+    }
+  ]
+}

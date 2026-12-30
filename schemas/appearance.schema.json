@@ -1,0 +1,154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "appearance.schema.json",
+  "title": "Bulgarian Mathematical Archive • Appearance",
+  "type": "object",
+  "properties": {
+    "problemId": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "paperId": {
+      "$ref": "common.schema.json#/$defs/paperId"
+    },
+    "number": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "position": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "primary": {
+      "type": "boolean"
+    },
+    "answerBasis": {
+      "enum": [
+        "official-key",
+        "official-solution",
+        "best-effort"
+      ]
+    },
+    "solutionBasis": {
+      "enum": [
+        "official-solution",
+        "best-effort",
+        "unavailable"
+      ]
+    },
+    "citations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "url": {
+            "$ref": "common.schema.json#/$defs/url"
+          },
+          "roles": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "question",
+                "key",
+                "solution",
+                "correction"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "documentId": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "documentIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "minItems": 2,
+            "uniqueItems": true
+          },
+          "match": {
+            "enum": [
+              "web-only",
+              "unresolved"
+            ]
+          },
+          "member": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "label",
+          "url",
+          "roles"
+        ],
+        "additionalProperties": false,
+        "oneOf": [
+          {
+            "required": [
+              "documentId"
+            ]
+          },
+          {
+            "required": [
+              "documentIds"
+            ]
+          },
+          {
+            "required": [
+              "match"
+            ]
+          }
+        ]
+      },
+      "minItems": 1
+    },
+    "credit": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "round": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "edition": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "variant": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "presentation": {
+      "$ref": "problem.schema.json#/$defs/presentation"
+    }
+  },
+  "required": [
+    "problemId",
+    "paperId",
+    "number",
+    "position",
+    "primary",
+    "answerBasis",
+    "solutionBasis",
+    "citations"
+  ],
+  "additionalProperties": false
+}

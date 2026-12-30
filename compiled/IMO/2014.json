@@ -1,0 +1,989 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 2014,
+  "problems": [
+    {
+      "id": "IMO-2014-FINAL-01",
+      "title": "Единствено място на нормализирана частична сума",
+      "topic": "Единствено място на нормализирана частична сума",
+      "isWordProblem": false,
+      "type": "patterns",
+      "problemTypes": [
+        "B1",
+        "E2",
+        "B5"
+      ],
+      "statement": "7 точки. Нека \\(a_0<a_1<a_2<\\ldots \\) е безкрайна редица от естествени числа. Да се докаже, че съществува единствено естествено число \\(n\\ge 1\\), за което \\(a_n<\\frac{a_0+a_1+\\ldots +a_n}n\\le a_{n+1}\\).",
+      "answer": "Точно едно \\(n\\).",
+      "solution": "Полагаме \\(b_n=(n-1)a_n-\\sum_{i=1}^{n-1}a_i\\) за \\(n\\ge 1\\). Тогава \\(b_1=0\\) и \\(b_{n+1}-b_n=n(a_{n+1}-a_n)\\ge n\\). Следователно има единствено \\(n\\), за което \\(b_n<a_0\\le b_{n+1}\\). Като прехвърлим членовете и разделим на \\(n\\), получаваме точно двете искани неравенства.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2014-FINAL-02",
+      "title": "Празен квадрат в мирна конфигурация от топове",
+      "topic": "Празен квадрат в мирна конфигурация от топове",
+      "isWordProblem": false,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "B3",
+        "B5"
+      ],
+      "statement": "7 точки. Шахматна дъска n × n, където n ≥2 e естествено число, е разделена на \\(n^2\\) единични квадратчета. Конфигурация от n шахматни топа се нарича мирна, ако всеки ред и всеки стълб на дъската съдържа точно по един топ. Да се намери най-голямото естествено число k, за което за всяка мирна конфигурация от топове съществува k × k квадрат, такъв, че на никое от неговите \\(k^2\\) единични квадратчета няма топ.",
+      "answer": "\\(k=\\lfloor\\sqrt{n-1}\\rfloor\\).",
+      "solution": "Ако \\(n>l^2\\), вземаме \\(l\\) съседни стълба, включващи стълба с топ на най-горния ред. В тях има \\(l\\) топа. Зачертаваме горните \\(n-l^2\\) реда. В останалите \\(l\\) квадрата със страна \\(l\\) има най-много \\(l-1\\) топа, значи един е празен.\n\nПри \\(n=l^2\\) номерираме редовете и стълбовете от 0. Слагаме топове на \\((il+j,jl+i)\\) за \\(0\\le i,j<l\\). Това е мирна конфигурация. В \\(l\\) поредни реда от \\(pl+q\\) топовете са в стълбове \\(jl+p\\) за \\(q\\le j<l\\) и \\(jl+p+1\\) за \\(0\\le j<q\\).\n\nПодредени възходящо, започват не по-късно от \\(l-1\\) и завършват поне при \\((l-1)l\\), със стъпки най-много \\(l\\). Следователно всеки квадрат със страна \\(l\\) съдържа топ. За \\(n<l^2\\) изтриваме крайните \\(l^2-n\\) реда и стълба и сдвояваме останалите празни редове и стълбове с нови топове. Празен квадрат не се появява.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2014-FINAL-03",
+      "title": "Допиране на диагонал до окръжността през T, S и H",
+      "topic": "Допиране на диагонал до окръжността през T, S и H",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Даден е изпъкнал четириъгълник ABCD, за който ∠ABC = ∠CDA = 90°. Точка H е петата на перпендикуляра от A към BD. Точките S и T съответно от страните AB и AD са такива, че H е вътрешна за триъгълника SCT и ∠CHS −∠CSB = 90°, ∠THC −∠DTC = 90°. Да се докаже, че правата BD се допира до описаната около триъгълника TSH окръжност.",
+      "answer": "\\(BD\\) е допирателна в \\(H\\).",
+      "solution": "Перпендикулярът към \\(SC\\) през \\(C\\) пресича \\(AB\\) в \\(Q\\). Имаме \\(\\angle SQC=90^\\circ-\\angle BSC=180^\\circ-\\angle SHC\\), така че \\(S,H,C,Q\\) лежат на окръжност с диаметър \\(SQ\\). Центърът \\(K\\) е върху \\(AB\\). Аналогично центърът \\(L\\) на окръжността около \\(CHT\\) е върху \\(AD\\).\n\nПонеже \\(KH=KC\\) и \\(LH=LC\\), правата \\(KL\\) е симетрала на \\(HC\\) с пресечна точка \\(M\\). Средата \\(O\\) на \\(AC\\) е описаният център за \\(ABCD\\). Имаме \\(OM\\parallel AH\\), т.е. \\(OM\\) е симетрала на \\(BD\\) и \\(BM=DM\\).\n\nТочките \\(B,C,M,K\\) лежат на окръжност с диаметър \\(KC\\), а \\(L,C,M,D\\) на окръжност с диаметър \\(LC\\). По синусова теорема \\(AK/AL=\\sin\\angle ALK/\\sin\\angle AKL=(DM/CL)(CK/BM)=KH/LH\\). Следователно \\(AK/KH=AL/LH\\). По теоремата за ъглополовящата симетралите на \\(HS,HT\\), които са ъглополовящи при \\(K,L\\), пресичат \\(AH\\) в една точка. Тя е описаният център за \\(SHT\\), откъдето следва допирането.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2014-FINAL-04",
+      "title": "Удвоени отсечки от A до страната BC",
+      "topic": "Удвоени отсечки от A до страната BC",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Върху страната BC на остроъгълен триъгълник ABC са избрани точки P и Q така, че ∠PAB = ∠BCA и ∠CAQ = ∠ABC. Точките M и N съответно върху правите AP и AQ са такива, че P е среда на AM и Q е среда на AN. Да се докаже, че правите BM и CN се пресичат върху описаната около триъгълника ABC окръжност.",
+      "answer": "\\(K=BM\\cap CN\\) е на описаната окръжност.",
+      "solution": "Нека \\(P\\) е между \\(B\\) и \\(Q\\). От \\(ABP\\sim CAQ\\) е \\(\\angle BPM=\\angle NCQ\\) и \\(BP/PM=BP/AP=AQ/CQ=NQ/CQ\\). Следователно \\(BPM\\sim NQC\\), така че \\(\\angle CNQ=\\angle PBM\\). Значи \\(BKNQ\\) е вписан.\n\nОттук \\(180^\\circ=\\angle BKN+\\angle BQN=\\angle BKC+\\angle BAC\\) и \\(K\\) е на описаната окръжност на \\(ABC\\). Ако \\(Q\\) е между \\(B\\) и \\(P\\), аналогично \\(\\angle BKN=\\angle BQN=\\angle BAC\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2014-FINAL-05",
+      "title": "Колекция монети на Банката на Кейптаун",
+      "topic": "Колекция монети на Банката на Кейптаун",
+      "isWordProblem": true,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "E2",
+        "B5"
+      ],
+      "statement": "7 точки. За всяко естествено число n Банката на Кейптаун издава монети с номинал \\(1/n\\). Да се докаже, че всяка колекция от такива монети (не непременно с различни номинали) с обща стойност най-много \\(99+\\frac12\\) може да се разбие на 100 или по-малко групи, всяка от които на обща стойност най-много 1.",
+      "answer": "Достатъчни са най-много 100 групи.",
+      "solution": "Както в решението за обща стойност до \\(n+1/2\\), полагаме \\(n=99\\). Всяка група от \\(k\\) монети по \\(1/k\\) отделяме за единица и намаляваме \\(n\\) с 1. Две монети по \\(1/(2k)\\) обединяваме в една по \\(1/k\\). Повтаряме до изчерпване на тези възможности.\n\nЗа \\(k=1,\\ldots ,n+1\\) слагаме в група \\(k\\) всички монети по \\(1/(2k-1)\\) и \\(1/(2k)\\). Стойността е най-много \\((2k-2)/(2k-1)+1/(2k)<1\\). Останалите монети са по \\(1/m\\) с \\(m\\ge 2n+3\\).\n\nСлагаме всяка в произволна група със свободно място. Ако никоя не я побира, разпределената стойност надхвърля \\((n+1)(1-1/m)>n+1/2\\), невъзможно. Връщаме отделените единични групи и разменяме обединените монети обратно.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2014-FINAL-06",
+      "title": "Сини прави без изцяло синя крайна област",
+      "topic": "Сини прави без изцяло синя крайна област",
+      "isWordProblem": false,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Множество от прави в равнината е в общо положение, ако никои две от правите не са успоредни и никои три от тях не се пресичат в една точка. Множество от прави в общо положение разделя равнината на области, някои от които имат крайно лице; тези области се наричат крайни. Да се докаже, че за всяко достатъчно голямо n във всяко множество от n прави в общо положение е възможно да се оцветят поне \\(\\sqrt n\\) от правите в синьо така, че нито една от крайните области да няма изцяло синя граница. Забележка: Доказване на граница c\\(\\sqrt n\\), където c е реална константа, вместо \\(\\sqrt n\\), ще се точкува в зависимост от стойността на константата c.",
+      "answer": "Могат да се оцветят поне \\(\\sqrt n\\) прави.",
+      "solution": "Избираме максимално по включване множество от \\(k\\) сини прави без изцяло синя крайна област. Другите са червени. За всяка червена права има крайна област с единствена червена страна на тази права. Обхождаме я по часовника, като започваме с червената страна \\(r'r\\), и съпоставяме на правата следващия връх \\(b\\), пресечна точка на две сини прави. Двойката \\(r,b\\) определя най-много една такава област.\n\nАко на три червени прави съответства една и съща \\(b\\), техните върхове \\(r_1,r_2,r_3\\) са най-близките пресечни точки по три различни лъча от \\(b\\). Нека \\(r_2,r_3\\) са върху едната синя права, а \\(r_1\\) на другата. В областта за първата права след \\(r_1,b\\) идва например \\(r_2\\).\n\nПонеже \\(r_2\\) е пресечната точка с втората червена права, следващата страна е червена. Но единствената червена страна е на първата права, което би дало три прави през \\(r_2\\). Значи на всеки син връх съответстват най-много две червени прави. Следователно \\(n-k\\le 2\\binom{k}{2}\\) и \\(n\\le k^2\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2014-SELECTION-01",
+      "title": "Тон тикви и петдесет чувала",
+      "topic": "Тон тикви и петдесет чувала",
+      "isWordProblem": true,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "E2",
+        "B5"
+      ],
+      "statement": "Да се намери най-малкото положително реално число α, за което е вярно следното твърдение: ако общото тегло на краен брой тикви е един тон и всяка от тиквите тежи не повече от α тона, то тогава тиквите могат да бъдат разпределени в 50 чувала (някои от чувалите могат да останат и празни) по такъв начин, че всеки чувал да съдържа не повече от α тона тикви.",
+      "answer": "α = 2/51.",
+      "solution": "Доказваме, че границата е необходима, и показваме как се разпределя товарът.\n\nС. 201 · 2/5\n\nС. 201 · 3/5\n\nС. 201 · 4/5\n\nС. 202 · 5/5",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2014-SELECTION-01-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2014-SELECTION-01-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2014-SELECTION-01-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2014-SELECTION-01-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2014-SELECTION-01-solution5.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2014-SELECTION-01-solution1.png",
+          "role": "solution",
+          "alt": "Тон тикви и петдесет чувала · решение, с. 201, част 1 от 5.",
+          "width": 1154,
+          "height": 214
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-01-solution2.png",
+          "role": "solution",
+          "alt": "Тон тикви и петдесет чувала · решение, с. 201, част 2 от 5.",
+          "width": 1154,
+          "height": 245
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-01-solution3.png",
+          "role": "solution",
+          "alt": "Тон тикви и петдесет чувала · решение, с. 201, част 3 от 5.",
+          "width": 1156,
+          "height": 214
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-01-solution4.png",
+          "role": "solution",
+          "alt": "Тон тикви и петдесет чувала · решение, с. 201, част 4 от 5.",
+          "width": 863,
+          "height": 167
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-01-solution5.png",
+          "role": "solution",
+          "alt": "Тон тикви и петдесет чувала · решение, с. 202, част 5 от 5.",
+          "width": 1155,
+          "height": 175
+        }
+      ]
+    },
+    {
+      "id": "IMO-2014-SELECTION-02",
+      "title": "Вписана и външновписана окръжност",
+      "topic": "Вписана и външновписана окръжност",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Даден е △ABC и нека вписаната в него окръжност k се допира до страните BC и CA в точките P и Q съответно. Нека означим с J центъра на външновписаната окръжност за △ABC към страната AB, а с T – втората пресечна точка на окръжностите описани около △JBP и △JAQ. Да се докаже, че описаната окръжност около △ABT се допира до k.",
+      "answer": "Двете окръжности се допират в T.",
+      "solution": "Означаваме с R допирната точка на k със страната AB и проследяваме ъглите в чертежа.\n\nС. 202 · 2/2",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2014-SELECTION-02-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2014-SELECTION-02-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2014-SELECTION-02-solution1.png",
+          "role": "solution",
+          "alt": "Вписана и външновписана окръжност · решение, с. 202, част 1 от 2.",
+          "width": 1155,
+          "height": 167
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-02-solution2.png",
+          "role": "solution",
+          "alt": "Вписана и външновписана окръжност · решение, с. 202, част 2 от 2.",
+          "width": 1125,
+          "height": 679
+        }
+      ]
+    },
+    {
+      "id": "IMO-2014-SELECTION-03",
+      "title": "Възможни степени на полином",
+      "topic": "Възможни степени на полином",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E2",
+        "B5"
+      ],
+      "statement": "Да се намерят всички естествени числа n, за които съществуват полином f от степен n с цели коефициенти и положителен старши коефициент и полином g с цели коефициенти, такива, че \\(xf^2(x)+f(x)=(x^3-x)g^2(x)\\).",
+      "answer": "n = 4k + 3 за цели k ≥ 0.",
+      "solution": "Допълваме израза до точен квадрат и сравняваме степените.\n\nС. 202 · 2/7\n\nС. 202 · 3/7\n\nС. 203 · 4/7\n\nС. 203 · 5/7\n\nС. 203 · 6/7\n\nС. 203 · 7/7",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2014-SELECTION-03-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2014-SELECTION-03-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2014-SELECTION-03-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2014-SELECTION-03-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2014-SELECTION-03-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2014-SELECTION-03-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2014-SELECTION-03-solution7.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2014-SELECTION-03-solution1.png",
+          "role": "solution",
+          "alt": "Възможни степени на полином · решение, с. 202, част 1 от 7.",
+          "width": 1154,
+          "height": 247
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-03-solution2.png",
+          "role": "solution",
+          "alt": "Възможни степени на полином · решение, с. 202, част 2 от 7.",
+          "width": 1155,
+          "height": 203
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-03-solution3.png",
+          "role": "solution",
+          "alt": "Възможни степени на полином · решение, с. 202, част 3 от 7.",
+          "width": 1154,
+          "height": 85
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-03-solution4.png",
+          "role": "solution",
+          "alt": "Възможни степени на полином · решение, с. 203, част 4 от 7.",
+          "width": 1154,
+          "height": 210
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-03-solution5.png",
+          "role": "solution",
+          "alt": "Възможни степени на полином · решение, с. 203, част 5 от 7.",
+          "width": 1155,
+          "height": 207
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-03-solution6.png",
+          "role": "solution",
+          "alt": "Възможни степени на полином · решение, с. 203, част 6 от 7.",
+          "width": 1154,
+          "height": 247
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-03-solution7.png",
+          "role": "solution",
+          "alt": "Възможни степени на полином · решение, с. 203, част 7 от 7.",
+          "width": 1169,
+          "height": 244
+        }
+      ]
+    },
+    {
+      "id": "IMO-2014-SELECTION-04",
+      "title": "Четвърти степени в цикличен сбор",
+      "topic": "Четвърти степени в цикличен сбор",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "A6",
+        "B5"
+      ],
+      "statement": "Да се докаже, че за произволни положителни реални числа a, b, c и d е изпълнено неравенството \\(\\frac{a^4}{a^3+a^2b+ab^2+b^3}+\\frac{b^4}{b^3+b^2c+bc^2+c^3}+\\frac{c^4}{c^3+c^2d+cd^2+d^3}+\\frac{d^4}{d^3+d^2a+da^2+a^3}\\ge\\frac{a+b+c+d}{4}\\).",
+      "answer": "Сборът е поне (a + b + c + d)/4.",
+      "solution": "Събираме оценките на четирите циклични събираеми.\n\nС. 203 · 2/6\n\nС. 203 · 3/6\n\nС. 203 · 4/6\n\nС. 204 · 5/6\n\nС. 204 · 6/6",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2014-SELECTION-04-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2014-SELECTION-04-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2014-SELECTION-04-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2014-SELECTION-04-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2014-SELECTION-04-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2014-SELECTION-04-solution6.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2014-SELECTION-04-solution1.png",
+          "role": "solution",
+          "alt": "Четвърти степени в цикличен сбор · решение, с. 203, част 1 от 6.",
+          "width": 977,
+          "height": 168
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-04-solution2.png",
+          "role": "solution",
+          "alt": "Четвърти степени в цикличен сбор · решение, с. 203, част 2 от 6.",
+          "width": 840,
+          "height": 164
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-04-solution3.png",
+          "role": "solution",
+          "alt": "Четвърти степени в цикличен сбор · решение, с. 203, част 3 от 6.",
+          "width": 869,
+          "height": 172
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-04-solution4.png",
+          "role": "solution",
+          "alt": "Четвърти степени в цикличен сбор · решение, с. 203, част 4 от 6.",
+          "width": 1049,
+          "height": 86
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-04-solution5.png",
+          "role": "solution",
+          "alt": "Четвърти степени в цикличен сбор · решение, с. 204, част 5 от 6.",
+          "width": 1062,
+          "height": 215
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-04-solution6.png",
+          "role": "solution",
+          "alt": "Четвърти степени в цикличен сбор · решение, с. 204, част 6 от 6.",
+          "width": 800,
+          "height": 104
+        }
+      ]
+    },
+    {
+      "id": "IMO-2014-SELECTION-05",
+      "title": "Задружни групи в град",
+      "topic": "Задружни групи в град",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "D2",
+        "B5"
+      ],
+      "statement": "В един град живеят 2k на брой човека, всеки двама от които са или приятели, или врагове, като при това всеки има не повече от t врагове. Казваме, че една група от хора е задружна, ако всеки двама от тях са приятели. Известно е, че в града няма задружна група, която да съдържа повече от k човека, както и че всички жители на града могат да бъдат разделени на две задружни групи от по k човека всяка. Да се докаже, че броят на възможните задружни групи от k човека не надвишава \\(2^{k-1}+2^{k-t}\\).",
+      "answer": "Най-много \\(2^{k-1}+2^{k-t}\\).",
+      "solution": "Разделяме хората на две задружни групи и проследяваме възможните избори от тях.\n\nС. 204 · 2/3\n\nС. 204 · 3/3",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2014-SELECTION-05-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2014-SELECTION-05-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2014-SELECTION-05-solution3.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2014-SELECTION-05-solution1.png",
+          "role": "solution",
+          "alt": "Задружни групи в град · решение, с. 204, част 1 от 3.",
+          "width": 1155,
+          "height": 245
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-05-solution2.png",
+          "role": "solution",
+          "alt": "Задружни групи в град · решение, с. 204, част 2 от 3.",
+          "width": 1155,
+          "height": 246
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-05-solution3.png",
+          "role": "solution",
+          "alt": "Задружни групи в град · решение, с. 204, част 3 от 3.",
+          "width": 1155,
+          "height": 204
+        }
+      ]
+    },
+    {
+      "id": "IMO-2014-SELECTION-06",
+      "title": "Десетте цифри на реципрочна стойност",
+      "topic": "Десетте цифри на реципрочна стойност",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A2",
+        "A5",
+        "B5"
+      ],
+      "statement": "Нека p и 4p + 1 са прости числа, такива, че p > \\(10^9\\). Да се докаже, че в представянето на числото \\(\\frac{1}{4p+1}\\) като десетична дроб се срещат всички цифри от 0 до 9.",
+      "answer": "Срещат се и десетте цифри.",
+      "solution": "Полагаме q = 4p + 1 и изследваме остатъците при деление.\n\nС. 204 · 2/6\n\nС. 205 · 3/6\n\nС. 205 · 4/6\n\nС. 205 · 5/6\n\nС. 205 · 6/6",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2014-SELECTION-06-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2014-SELECTION-06-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2014-SELECTION-06-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2014-SELECTION-06-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2014-SELECTION-06-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2014-SELECTION-06-solution6.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2014-SELECTION-06-solution1.png",
+          "role": "solution",
+          "alt": "Десетте цифри на реципрочна стойност · решение, с. 204, част 1 от 6.",
+          "width": 1155,
+          "height": 247
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-06-solution2.png",
+          "role": "solution",
+          "alt": "Десетте цифри на реципрочна стойност · решение, с. 204, част 2 от 6.",
+          "width": 1155,
+          "height": 238
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-06-solution3.png",
+          "role": "solution",
+          "alt": "Десетте цифри на реципрочна стойност · решение, с. 205, част 3 от 6.",
+          "width": 1156,
+          "height": 245
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-06-solution4.png",
+          "role": "solution",
+          "alt": "Десетте цифри на реципрочна стойност · решение, с. 205, част 4 от 6.",
+          "width": 1157,
+          "height": 214
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-06-solution5.png",
+          "role": "solution",
+          "alt": "Десетте цифри на реципрочна стойност · решение, с. 205, част 5 от 6.",
+          "width": 1155,
+          "height": 250
+        },
+        {
+          "assetId": "IMO-2014-SELECTION-06-solution6.png",
+          "role": "solution",
+          "alt": "Десетте цифри на реципрочна стойност · решение, с. 205, част 6 от 6.",
+          "width": 1155,
+          "height": 126
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-2014-FINAL-01",
+      "paperId": "IMO-2014-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Австрия · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2014/2014_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0092796d5614435e70a09859d11e3a3035bd44ce33af4c5b7775596d937b290c"
+        },
+        {
+          "label": "Решение, с. 207",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=207",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 208",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=208",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2014-FINAL-02",
+      "paperId": "IMO-2014-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Хърватия · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2014/2014_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0092796d5614435e70a09859d11e3a3035bd44ce33af4c5b7775596d937b290c"
+        },
+        {
+          "label": "Решение, с. 208",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=208",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 209",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=209",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2014-FINAL-03",
+      "paperId": "IMO-2014-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Иран · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2014/2014_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0092796d5614435e70a09859d11e3a3035bd44ce33af4c5b7775596d937b290c"
+        },
+        {
+          "label": "Решение, с. 209",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=209",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 210",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=210",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2014-FINAL-04",
+      "paperId": "IMO-2014-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Грузия · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2014/2014_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0092796d5614435e70a09859d11e3a3035bd44ce33af4c5b7775596d937b290c"
+        },
+        {
+          "label": "Решение, с. 210",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=210",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2014-FINAL-05",
+      "paperId": "IMO-2014-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Люксембург · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2014/2014_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0092796d5614435e70a09859d11e3a3035bd44ce33af4c5b7775596d937b290c"
+        },
+        {
+          "label": "Решение, с. 210",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=210",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 211",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=211",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2014-FINAL-06",
+      "paperId": "IMO-2014-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Австрия · със съществена редакция от журито · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2014/2014_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0092796d5614435e70a09859d11e3a3035bd44ce33af4c5b7775596d937b290c"
+        },
+        {
+          "label": "Решение, с. 211",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=211",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 212",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=212",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2014-SELECTION-01",
+      "paperId": "IMO-2014-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Николай Белухов · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 49",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=49",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 201",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=201",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2014-SELECTION-02",
+      "paperId": "IMO-2014-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Стоян Боев · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 49",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=49",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 202",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=202",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2014-SELECTION-03",
+      "paperId": "IMO-2014-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Александър Иванов · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 49",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=49",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 202",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=202",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2014-SELECTION-04",
+      "paperId": "IMO-2014-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Пламен Пенчев · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 49",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=49",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 203",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=203",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2014-SELECTION-05",
+      "paperId": "IMO-2014-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Емил Колев · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 49",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=49",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 204",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=204",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2014-SELECTION-06",
+      "paperId": "IMO-2014-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Николай Белухов · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 49",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=49",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 204",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=204",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    }
+  ]
+}

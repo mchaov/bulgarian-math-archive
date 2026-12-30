@@ -1,0 +1,378 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 1986,
+  "problems": [
+    {
+      "id": "BMO-1986-FINAL-01",
+      "title": "Права през центъра на вписаната окръжност",
+      "type": "geometry",
+      "topic": "Права през центъра на вписаната окръжност",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Права, минаваща през центъра I на вписаната в △ABC окръжност, пресича описаната окръжност в точките F и G и вписаната окръжност в точките D и E, като D е между I и F. Да се докаже, че \\(DF\\cdot EG\\ge r^2\\), където r е радиусът на вписаната в △ABC окръжност. Кога се достига равенство?",
+      "responseType": "written",
+      "answer": "Равенство се достига точно когато FG е диаметър на описаната окръжност.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1986-FINAL-01-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1986-FINAL-01-solution-02.png"
+          ]
+        }
+      ],
+      "solution": "Нека R е радиусът на описаната окръжност и L е средата на дъгата AB без C. От ∠LIA = ∠LAI следва LI = LA. По синусовата теорема \\(LI=2R\\sin(\\gamma/2)\\). От \\(CI=r/\\sin(\\gamma/2)\\) следва \\(CI\\cdot LI=2Rr\\).\n\nПо свойството на пресичащи се хорди \\(FI\\cdot GI=2Rr\\). Следователно \\(FD\\cdot EG=(FI-r)(GI-r)=2Rr-r\\cdot FG+r^2\\). Достатъчно е \\(FG\\le2R\\), което е вярно за всяка хорда, с равенство точно за диаметър.",
+      "images": [
+        {
+          "assetId": "BMO-1986-FINAL-01-solution-01.png",
+          "role": "solution",
+          "width": 307,
+          "height": 333,
+          "alt": "Чертеж към „Права през центъра на вписаната окръжност“, с. 29, част 1 от 2."
+        },
+        {
+          "assetId": "BMO-1986-FINAL-01-solution-02.png",
+          "role": "solution",
+          "width": 363,
+          "height": 298,
+          "alt": "Чертеж към „Права през центъра на вписаната окръжност“, с. 29, част 2 от 2."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1986-FINAL-02",
+      "title": "Шест точки по ръбовете на тетраедър",
+      "type": "geometry",
+      "topic": "Шест точки по ръбовете на тетраедър",
+      "problemTypes": [
+        "C8",
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABCD е тетраедър и E, F, G, H, K, L са шест точки съответно върху ръбовете AB, BC, CA, DA, DB, DC. Да се докаже, че ако AE.BE = BF.CF = CG.AG = DH.AH = DK.BK = DL.CL, то точките E, F, G, H, K, L лежат на една сфера.",
+      "responseType": "written",
+      "answer": "Шестте точки лежат на сфера с център центъра на описаната около тетраедъра сфера.",
+      "solution": "Нека p е общата стойност на произведенията, O и R са центърът и радиусът на описаната сфера. Сечението с равнината OAB е окръжност. От степента на E в нея получаваме \\(R^2-OE^2=AE\\cdot BE=p\\). Повтаряме за останалите ръбове и получаваме \\(OE=OF=OG=OH=OK=OL=\\sqrt{R^2-p}\\).",
+      "images": []
+    },
+    {
+      "id": "BMO-1986-FINAL-03",
+      "title": "Целочисленост на рекурентна редица",
+      "type": "patterns",
+      "topic": "Целочисленост на рекурентна редица",
+      "problemTypes": [
+        "B1",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Редицата \\(a_1,a_2,\\dots,a_n,\\dots\\) е определена чрез равенствата \\(a_1=a,\\ a_2=b\\) и \\(a_{n+1}=\\frac{a_n^2+c}{a_{n-1}}\\) при \\(n\\ge2\\), където a, b, c са реални числа, \\(ab\\ne0,\\ c>0\\). Да се докаже, че всички членове на редицата са цели числа тогава и само тогава, когато a, b и \\(\\frac{a^2+b^2+c}{ab}\\) са цели числа.",
+      "responseType": "written",
+      "answer": "Необходимо и достатъчно е \\(a,b,\\frac{a^2+b^2+c}{ab}\\) да са цели числа.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1986-FINAL-03-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1986-FINAL-03-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1986-FINAL-03-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-1986-FINAL-03-solution-04.png"
+          ]
+        }
+      ],
+      "solution": "Свеждаме зависимостта до линейна рекурсия с постоянен коефициент. Ако всички членове са цели, знаменателят на този коефициент трябва да е 1.\n\nС. 30 · 2/4\n\nС. 30 · 3/4\n\nС. 30 · 4/4",
+      "images": [
+        {
+          "assetId": "BMO-1986-FINAL-03-solution-01.png",
+          "role": "solution",
+          "width": 1139,
+          "height": 242,
+          "alt": "Доказателство към „Целочисленост на рекурентна редица“, с. 30, част 1 от 4."
+        },
+        {
+          "assetId": "BMO-1986-FINAL-03-solution-02.png",
+          "role": "solution",
+          "width": 1137,
+          "height": 222,
+          "alt": "Доказателство към „Целочисленост на рекурентна редица“, с. 30, част 2 от 4."
+        },
+        {
+          "assetId": "BMO-1986-FINAL-03-solution-03.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 216,
+          "alt": "Доказателство към „Целочисленост на рекурентна редица“, с. 30, част 3 от 4."
+        },
+        {
+          "assetId": "BMO-1986-FINAL-03-solution-04.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 157,
+          "alt": "Доказателство към „Целочисленост на рекурентна редица“, с. 30, част 4 от 4."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1986-FINAL-04",
+      "title": "Три триъгълника с равни периметри и лица",
+      "type": "geometry",
+      "topic": "Три триъгълника с равни периметри и лица",
+      "problemTypes": [
+        "C6",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Триъгълникът ABC има свойството, че в равнината му съществува точка P такава, че триъгълниците PAB, PBC и PCA имат равни периметри и равни лица. Да се докаже, че: а) ако P е вътрешна точка за △ABC, то той е равностранен; б) ако P не е вътрешна точка за △ABC, то той е правоъгълен.",
+      "responseType": "written",
+      "answer": "а) Равностранен. б) Правоъгълен.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1986-FINAL-04-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1986-FINAL-04-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1986-FINAL-04-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-1986-FINAL-04-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-1986-FINAL-04-solution-05.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "BMO-1986-FINAL-04-solution-06.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "BMO-1986-FINAL-04-solution-07.png"
+          ]
+        },
+        {
+          "step": 8,
+          "images": [
+            "BMO-1986-FINAL-04-solution-08.png"
+          ]
+        }
+      ],
+      "solution": "Разглеждаме поотделно положението на P вътре и извън триъгълника. Вътрешната точка е медицентър, а при външна точка се получава правоъгълник.\n\nС. 30 · 2/8\n\nС. 30 · 3/8\n\nС. 31 · 4/8\n\nС. 31 · 5/8\n\nС. 31 · 6/8\n\nС. 31 · 7/8\n\nС. 31 · 8/8",
+      "images": [
+        {
+          "assetId": "BMO-1986-FINAL-04-solution-01.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 215,
+          "alt": "Доказателство към „Три триъгълника с равни периметри и лица“, с. 30, част 1 от 8."
+        },
+        {
+          "assetId": "BMO-1986-FINAL-04-solution-02.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 234,
+          "alt": "Доказателство към „Три триъгълника с равни периметри и лица“, с. 30, част 2 от 8."
+        },
+        {
+          "assetId": "BMO-1986-FINAL-04-solution-03.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 238,
+          "alt": "Доказателство към „Три триъгълника с равни периметри и лица“, с. 30, част 3 от 8."
+        },
+        {
+          "assetId": "BMO-1986-FINAL-04-solution-04.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 196,
+          "alt": "Доказателство към „Три триъгълника с равни периметри и лица“, с. 31, част 4 от 8."
+        },
+        {
+          "assetId": "BMO-1986-FINAL-04-solution-05.png",
+          "role": "solution",
+          "width": 423,
+          "height": 318,
+          "alt": "Доказателство към „Три триъгълника с равни периметри и лица“, с. 31, част 5 от 8."
+        },
+        {
+          "assetId": "BMO-1986-FINAL-04-solution-06.png",
+          "role": "solution",
+          "width": 403,
+          "height": 376,
+          "alt": "Доказателство към „Три триъгълника с равни периметри и лица“, с. 31, част 6 от 8."
+        },
+        {
+          "assetId": "BMO-1986-FINAL-04-solution-07.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 216,
+          "alt": "Доказателство към „Три триъгълника с равни периметри и лица“, с. 31, част 7 от 8."
+        },
+        {
+          "assetId": "BMO-1986-FINAL-04-solution-08.png",
+          "role": "solution",
+          "width": 1137,
+          "height": 81,
+          "alt": "Доказателство към „Три триъгълника с равни периметри и лица“, с. 31, част 8 от 8."
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-1986-FINAL-01",
+      "paperId": "BMO-1986-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Гърция",
+      "citations": [
+        {
+          "label": "Условие, с. 3",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 29",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=29",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1986-FINAL-02",
+      "paperId": "BMO-1986-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · България",
+      "citations": [
+        {
+          "label": "Условие, с. 3",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 29",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=29",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1986-FINAL-03",
+      "paperId": "BMO-1986-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · България",
+      "citations": [
+        {
+          "label": "Условие, с. 3",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 30",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=30",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1986-FINAL-04",
+      "paperId": "BMO-1986-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Румъния",
+      "citations": [
+        {
+          "label": "Условие, с. 3",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 30",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=30",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    }
+  ]
+}

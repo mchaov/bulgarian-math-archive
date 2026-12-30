@@ -1,0 +1,392 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 1992,
+  "problems": [
+    {
+      "id": "BMO-1992-FINAL-01",
+      "title": "Степенен израз, делящ се на 1992",
+      "type": "arithmetic",
+      "topic": "Степенен израз, делящ се на 1992",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека m и n са цели положителни числа и \\(A(m,n)=m^{3^{4n}+6}-m^{3^{4n}+4}-m^5+m^3\\). Да се намерят всички n, за които A(m, n) се дели на 1992 за всяко m.",
+      "responseType": "written",
+      "answer": "Всички положителни нечетни числа n.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1992-FINAL-01-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1992-FINAL-01-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1992-FINAL-01-solution-03.png"
+          ]
+        }
+      ],
+      "solution": "Разлагаме 1992 на 24 · 83. Делимостта на 24 е изпълнена винаги. За 83 разглеждаме показателя на 2 по модул 83.\n\nС. 42 · 2/3\n\nС. 42 · 3/3",
+      "images": [
+        {
+          "assetId": "BMO-1992-FINAL-01-solution-01.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 231,
+          "alt": "Доказателство към „Степенен израз, делящ се на 1992“, с. 42, част 1 от 3."
+        },
+        {
+          "assetId": "BMO-1992-FINAL-01-solution-02.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 250,
+          "alt": "Доказателство към „Степенен израз, делящ се на 1992“, с. 42, част 2 от 3."
+        },
+        {
+          "assetId": "BMO-1992-FINAL-01-solution-03.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 128,
+          "alt": "Доказателство към „Степенен израз, делящ се на 1992“, с. 42, част 3 от 3."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1992-FINAL-02",
+      "title": "Факториел и степен на квадратен тричлен",
+      "type": "algebra",
+      "topic": "Факториел и степен на квадратен тричлен",
+      "problemTypes": [
+        "E2",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че за всяко естествено число n е изпълнено неравенството \\((2n^2+3n+1)^n\\ge6^n(n!)^2\\).",
+      "responseType": "written",
+      "answer": "\\((2n^2+3n+1)^n\\ge6^n(n!)^2\\).",
+      "solution": "От неравенството между средно аритметично и средно геометрично за числата \\(1^2,2^2,\\ldots,n^2\\) получаваме \\(\\frac{1^2+2^2+\\cdots+n^2}n\\ge\\sqrt[n]{(n!)^2}\\). Като използваме \\(1^2+2^2+\\cdots+n^2=\\frac{n(n+1)(2n+1)}6\\), получаваме \\(\\frac{2n^2+3n+1}6\\ge\\sqrt[n]{(n!)^2}\\), което е еквивалентно на исканото неравенство.",
+      "images": []
+    },
+    {
+      "id": "BMO-1992-FINAL-03",
+      "title": "Отношение на лица при вписан четириъгълник",
+      "type": "geometry",
+      "topic": "Отношение на лица при вписан четириъгълник",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е △ABC и точки D, E и F съответно върху страните BC, CA и AB, различни от върховете на триъгълника. Да се докаже, че ако около четириъгълника AFDE може да се опише окръжност, то \\(\\frac{4S_{DEF}}{S_{ABC}}\\le\\frac{EF^2}{AD^2}\\).",
+      "responseType": "written",
+      "answer": "\\(\\frac{4S_{DEF}}{S_{ABC}}\\le\\frac{EF^2}{AD^2}\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1992-FINAL-03-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1992-FINAL-03-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1992-FINAL-03-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-1992-FINAL-03-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-1992-FINAL-03-solution-05.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "BMO-1992-FINAL-03-solution-06.png"
+          ]
+        }
+      ],
+      "solution": "Разделяме триъгълника ABC с отсечката AD и използваме вписания четириъгълник, за да сравним отношенията на лицата.\n\nС. 43 · 2/6\n\nС. 43 · 3/6\n\nС. 43 · 4/6\n\nС. 43 · 5/6\n\nС. 43 · 6/6",
+      "images": [
+        {
+          "assetId": "BMO-1992-FINAL-03-solution-01.png",
+          "role": "solution",
+          "width": 705,
+          "height": 156,
+          "alt": "Доказателство към „Отношение на лица при вписан четириъгълник“, с. 43, част 1 от 6."
+        },
+        {
+          "assetId": "BMO-1992-FINAL-03-solution-02.png",
+          "role": "solution",
+          "width": 938,
+          "height": 201,
+          "alt": "Доказателство към „Отношение на лица при вписан четириъгълник“, с. 43, част 2 от 6."
+        },
+        {
+          "assetId": "BMO-1992-FINAL-03-solution-03.png",
+          "role": "solution",
+          "width": 1139,
+          "height": 82,
+          "alt": "Доказателство към „Отношение на лица при вписан четириъгълник“, с. 43, част 3 от 6."
+        },
+        {
+          "assetId": "BMO-1992-FINAL-03-solution-04.png",
+          "role": "solution",
+          "width": 698,
+          "height": 175,
+          "alt": "Доказателство към „Отношение на лица при вписан четириъгълник“, с. 43, част 4 от 6."
+        },
+        {
+          "assetId": "BMO-1992-FINAL-03-solution-05.png",
+          "role": "solution",
+          "width": 698,
+          "height": 262,
+          "alt": "Доказателство към „Отношение на лица при вписан четириъгълник“, с. 43, част 5 от 6."
+        },
+        {
+          "assetId": "BMO-1992-FINAL-03-solution-06.png",
+          "role": "solution",
+          "width": 399,
+          "height": 415,
+          "alt": "Доказателство към „Отношение на лица при вписан четириъгълник“, с. 43, част 6 от 6."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1992-FINAL-04",
+      "title": "Гарантирани три взаимно прости по двойки числа",
+      "type": "counting",
+      "topic": "Гарантирани три взаимно прости по двойки числа",
+      "problemTypes": [
+        "D2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "За всяко естествено число n ≥ 3 да се намери най-малкото естествено число f(n) със следното свойство: за всеки избор на множество A ⊆ {1, 2, …, n} с f(n) елемента съществуват x, y, z ∈ A, които са две по две взаимно прости.",
+      "responseType": "written",
+      "answer": "\\(f(n)=[n/2]+[n/3]-[n/6]+1\\), където скобите означават цяла част.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1992-FINAL-04-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1992-FINAL-04-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1992-FINAL-04-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-1992-FINAL-04-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-1992-FINAL-04-solution-05.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "BMO-1992-FINAL-04-solution-06.png"
+          ]
+        }
+      ],
+      "solution": "За долна граница използваме всички кратни на 2 или 3. За обратната посока доказваме лема за пет числа, избрани измежду шест последователни, и прилагаме индукция.\n\nС. 43 · 2/6\n\nС. 43 · 3/6\n\nС. 44 · 4/6\n\nС. 44 · 5/6\n\nС. 44 · 6/6",
+      "images": [
+        {
+          "assetId": "BMO-1992-FINAL-04-solution-01.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 246,
+          "alt": "Доказателство към „Гарантирани три взаимно прости по двойки числа“, с. 43, част 1 от 6."
+        },
+        {
+          "assetId": "BMO-1992-FINAL-04-solution-02.png",
+          "role": "solution",
+          "width": 1145,
+          "height": 242,
+          "alt": "Доказателство към „Гарантирани три взаимно прости по двойки числа“, с. 43, част 2 от 6."
+        },
+        {
+          "assetId": "BMO-1992-FINAL-04-solution-03.png",
+          "role": "solution",
+          "width": 1138,
+          "height": 107,
+          "alt": "Доказателство към „Гарантирани три взаимно прости по двойки числа“, с. 43, част 3 от 6."
+        },
+        {
+          "assetId": "BMO-1992-FINAL-04-solution-04.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 228,
+          "alt": "Доказателство към „Гарантирани три взаимно прости по двойки числа“, с. 44, част 4 от 6."
+        },
+        {
+          "assetId": "BMO-1992-FINAL-04-solution-05.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 244,
+          "alt": "Доказателство към „Гарантирани три взаимно прости по двойки числа“, с. 44, част 5 от 6."
+        },
+        {
+          "assetId": "BMO-1992-FINAL-04-solution-06.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 80,
+          "alt": "Доказателство към „Гарантирани три взаимно прости по двойки числа“, с. 44, част 6 от 6."
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-1992-FINAL-01",
+      "paperId": "BMO-1992-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · България",
+      "citations": [
+        {
+          "label": "Условие, с. 9",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=9",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 42",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=42",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1992-FINAL-02",
+      "paperId": "BMO-1992-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Кипър",
+      "citations": [
+        {
+          "label": "Условие, с. 9",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=9",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 42",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=42",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1992-FINAL-03",
+      "paperId": "BMO-1992-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Гърция",
+      "citations": [
+        {
+          "label": "Условие, с. 9",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=9",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 43",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=43",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1992-FINAL-04",
+      "paperId": "BMO-1992-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Румъния",
+      "citations": [
+        {
+          "label": "Условие, с. 9",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=9",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 43",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=43",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    }
+  ]
+}

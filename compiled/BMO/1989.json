@@ -1,0 +1,486 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 1989,
+  "problems": [
+    {
+      "id": "BMO-1989-FINAL-01",
+      "title": "Сбор от квадратите на първите четири делителя",
+      "type": "arithmetic",
+      "topic": "Сбор от квадратите на първите четири делителя",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(d_1,d_2,\\ldots,d_k\\) са всички делители на естественото число n, като \\(1=d_1<d_2<\\cdots<d_k=n\\). Да се намерят всички числа n, за които k ≥ 4 и \\(d_1^2+d_2^2+d_3^2+d_4^2=n\\).",
+      "responseType": "written",
+      "answer": "n = 130.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1989-FINAL-01-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1989-FINAL-01-solution-02.png"
+          ]
+        }
+      ],
+      "solution": "Изследваме четността на числото и възможностите за следващите делители след 1 и 2. Получаваме, че третият делител е 5.\n\nС. 36 · 2/2",
+      "images": [
+        {
+          "assetId": "BMO-1989-FINAL-01-solution-01.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 242,
+          "alt": "Доказателство към „Сбор от квадратите на първите четири делителя“, с. 36, част 1 от 2."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-01-solution-02.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 246,
+          "alt": "Доказателство към „Сбор от квадратите на първите четири делителя“, с. 36, част 2 от 2."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1989-FINAL-02",
+      "title": "Просто число и неразложим полином",
+      "type": "algebra",
+      "topic": "Просто число и неразложим полином",
+      "problemTypes": [
+        "E1",
+        "A2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(\\overline{a_na_{n-1}\\ldots a_1a_0}=10^na_n+10^{n-1}a_{n-1}+\\cdots+10a_1+a_0\\) е десетичният запис на просто число, като n > 1 и \\(a_n>1\\). Да се докаже, че полиномът \\(P(x)=a_nx^n+\\cdots+a_1x+a_0\\) е неразложим (т.е. не може да се представи като произведение на два полинома с положителни степени и цели коефициенти).",
+      "responseType": "written",
+      "answer": "Полиномът P(x) е неразложим над целите числа.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1989-FINAL-02-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1989-FINAL-02-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1989-FINAL-02-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-1989-FINAL-02-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-1989-FINAL-02-solution-05.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "BMO-1989-FINAL-02-solution-06.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "BMO-1989-FINAL-02-solution-07.png"
+          ]
+        }
+      ],
+      "solution": "Оценяваме модулите на корените. При разлагане и двата множителя биха имали абсолютна стойност над 1 при x = 10, в противоречие с простотата на P(10).\n\nС. 36 · 2/7\n\nС. 37 · 3/7\n\nС. 37 · 4/7\n\nС. 37 · 5/7\n\nС. 37 · 6/7\n\nС. 37 · 7/7",
+      "images": [
+        {
+          "assetId": "BMO-1989-FINAL-02-solution-01.png",
+          "role": "solution",
+          "width": 1139,
+          "height": 82,
+          "alt": "Доказателство към „Просто число и неразложим полином“, с. 36, част 1 от 7."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-02-solution-02.png",
+          "role": "solution",
+          "width": 1035,
+          "height": 183,
+          "alt": "Доказателство към „Просто число и неразложим полином“, с. 36, част 2 от 7."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-02-solution-03.png",
+          "role": "solution",
+          "width": 863,
+          "height": 199,
+          "alt": "Доказателство към „Просто число и неразложим полином“, с. 37, част 3 от 7."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-02-solution-04.png",
+          "role": "solution",
+          "width": 676,
+          "height": 197,
+          "alt": "Доказателство към „Просто число и неразложим полином“, с. 37, част 4 от 7."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-02-solution-05.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 217,
+          "alt": "Доказателство към „Просто число и неразложим полином“, с. 37, част 5 от 7."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-02-solution-06.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 168,
+          "alt": "Доказателство към „Просто число и неразложим полином“, с. 37, част 6 от 7."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-02-solution-07.png",
+          "role": "solution",
+          "width": 1138,
+          "height": 199,
+          "alt": "Доказателство към „Просто число и неразложим полином“, с. 37, част 7 от 7."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1989-FINAL-03",
+      "title": "Лица на четириъгълници с общ връх в медицентъра",
+      "type": "geometry",
+      "topic": "Лица на четириъгълници с общ връх в медицентъра",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABC е триъгълник с медицентър G и ℓ е права, пресичаща страните AB и AC съответно в точки \\(B_1\\) и \\(C_1\\) така, че A и G лежат в една и съща полуравнина относно ℓ. Да се докаже, че \\(S_{BB_1GC_1}+S_{CC_1GB_1}\\ge\\frac49S_{ABC}\\). Кога се достига равенство?",
+      "responseType": "written",
+      "answer": "Равенство се достига точно когато ℓ минава през G и е успоредна на BC.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1989-FINAL-03-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1989-FINAL-03-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1989-FINAL-03-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-1989-FINAL-03-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-1989-FINAL-03-solution-05.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "BMO-1989-FINAL-03-solution-06.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "BMO-1989-FINAL-03-solution-07.png"
+          ]
+        }
+      ],
+      "solution": "Означаваме лицата на триъгълниците и изразяваме сумата на двете търсени лица чрез тях. Следим кога всяка оценка става равенство.\n\nС. 37 · 2/7\n\nС. 37 · 3/7\n\nС. 37 · 4/7\n\nС. 37 · 5/7\n\nС. 38 · 6/7\n\nС. 38 · 7/7",
+      "images": [
+        {
+          "assetId": "BMO-1989-FINAL-03-solution-01.png",
+          "role": "solution",
+          "width": 695,
+          "height": 41,
+          "alt": "Доказателство към „Лица на четириъгълници с общ връх в медицентъра“, с. 37, част 1 от 7."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-03-solution-02.png",
+          "role": "solution",
+          "width": 698,
+          "height": 237,
+          "alt": "Доказателство към „Лица на четириъгълници с общ връх в медицентъра“, с. 37, част 2 от 7."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-03-solution-03.png",
+          "role": "solution",
+          "width": 698,
+          "height": 94,
+          "alt": "Доказателство към „Лица на четириъгълници с общ връх в медицентъра“, с. 37, част 3 от 7."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-03-solution-04.png",
+          "role": "solution",
+          "width": 399,
+          "height": 321,
+          "alt": "Доказателство към „Лица на четириъгълници с общ връх в медицентъра“, с. 37, част 4 от 7."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-03-solution-05.png",
+          "role": "solution",
+          "width": 1083,
+          "height": 101,
+          "alt": "Доказателство към „Лица на четириъгълници с общ връх в медицентъра“, с. 37, част 5 от 7."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-03-solution-06.png",
+          "role": "solution",
+          "width": 1139,
+          "height": 150,
+          "alt": "Доказателство към „Лица на четириъгълници с общ връх в медицентъра“, с. 38, част 6 от 7."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-03-solution-07.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 188,
+          "alt": "Доказателство към „Лица на четириъгълници с общ връх в медицентъра“, с. 38, част 7 от 7."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1989-FINAL-04",
+      "title": "Семейство от тройки с най-много един общ елемент",
+      "type": "counting",
+      "topic": "Семейство от тройки с най-много един общ елемент",
+      "problemTypes": [
+        "D2",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Разглеждаме множествата F, чиито елементи са подмножества на множеството {1, 2, …, n} и които имат следните две свойства: а) ако A ∈ F, то |A| = 3; б) ако A, B ∈ F и A ≠ B, то |A ∩ B| ≤ 1. Нека f(n) е максималната стойност на |F| за всички такива множества F. Да се докаже, че \\(\\frac{n^2-4n}6\\le f(n)\\le\\frac{n^2-n}6\\) при n ≥ 3. (|S| означава броя на елементите на крайното множество S.)",
+      "responseType": "written",
+      "answer": "\\(\\frac{n^2-4n}6\\le f(n)\\le\\frac{n^2-n}6\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1989-FINAL-04-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1989-FINAL-04-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1989-FINAL-04-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-1989-FINAL-04-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-1989-FINAL-04-solution-05.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "BMO-1989-FINAL-04-solution-06.png"
+          ]
+        }
+      ],
+      "solution": "Всяка двойка се среща най-много веднъж. За долната оценка построяваме фамилия с помощта на остатъци и броим тройките.\n\nС. 38 · 2/6\n\nС. 38 · 3/6\n\nС. 38 · 4/6\n\nС. 38 · 5/6\n\nС. 38 · 6/6",
+      "images": [
+        {
+          "assetId": "BMO-1989-FINAL-04-solution-01.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 196,
+          "alt": "Доказателство към „Семейство от тройки с най-много един общ елемент“, с. 38, част 1 от 6."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-04-solution-02.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 164,
+          "alt": "Доказателство към „Семейство от тройки с най-много един общ елемент“, с. 38, част 2 от 6."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-04-solution-03.png",
+          "role": "solution",
+          "width": 1139,
+          "height": 234,
+          "alt": "Доказателство към „Семейство от тройки с най-много един общ елемент“, с. 38, част 3 от 6."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-04-solution-04.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 245,
+          "alt": "Доказателство към „Семейство от тройки с най-много един общ елемент“, с. 38, част 4 от 6."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-04-solution-05.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 208,
+          "alt": "Доказателство към „Семейство от тройки с най-много един общ елемент“, с. 38, част 5 от 6."
+        },
+        {
+          "assetId": "BMO-1989-FINAL-04-solution-06.png",
+          "role": "solution",
+          "width": 825,
+          "height": 126,
+          "alt": "Доказателство към „Семейство от тройки с най-много един общ елемент“, с. 38, част 6 от 6."
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-1989-FINAL-01",
+      "paperId": "BMO-1989-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · България",
+      "citations": [
+        {
+          "label": "Условие, с. 6",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=6",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 36",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=36",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1989-FINAL-02",
+      "paperId": "BMO-1989-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Югославия",
+      "citations": [
+        {
+          "label": "Условие, с. 6",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=6",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 36",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=36",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1989-FINAL-03",
+      "paperId": "BMO-1989-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Гърция",
+      "citations": [
+        {
+          "label": "Условие, с. 6",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=6",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 37",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=37",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1989-FINAL-04",
+      "paperId": "BMO-1989-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Румъния",
+      "citations": [
+        {
+          "label": "Условие, с. 6",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=6",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 38",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=38",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    }
+  ]
+}

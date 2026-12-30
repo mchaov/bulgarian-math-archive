@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "edition.schema.json",
+  "title": "Bulgarian Mathematical Archive • Edition",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "language": {
+      "enum": [
+        "bg"
+      ]
+    },
+    "competitionId": {
+      "type": "string",
+      "pattern": "^[A-Z]+$"
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 1000,
+      "maximum": 9999
+    },
+    "problems": {
+      "type": "array",
+      "items": {
+        "$ref": "problem.schema.json"
+      }
+    },
+    "appearances": {
+      "type": "array",
+      "items": {
+        "$ref": "appearance.schema.json"
+      },
+      "minItems": 1
+    },
+    "$schema": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    }
+  },
+  "required": [
+    "version",
+    "language",
+    "competitionId",
+    "year",
+    "problems",
+    "appearances"
+  ],
+  "additionalProperties": false
+}

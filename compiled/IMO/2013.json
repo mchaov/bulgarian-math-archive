@@ -1,0 +1,851 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 2013,
+  "problems": [
+    {
+      "id": "IMO-2013-FINAL-01",
+      "title": "Разлагане в произведение от единични дроби плюс едно",
+      "topic": "Разлагане в произведение от единични дроби плюс едно",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "statement": "7 точки. Да се докаже, че за всяка двойка от естествени числа \\(k\\) и \\(n\\) съществуват \\(k\\) естествени числа \\(m_1,m_2,\\ldots ,m_k\\) (не непременно различни) такива, че \\(1+\\frac{2^k-1}n=(1+\\frac1{m_1})(1+\\frac1{m_2})\\ldots (1+\\frac1{m_k})\\).",
+      "answer": "Такива числа съществуват за всяко \\(k,n\\).",
+      "solution": "Индукция по \\(k\\). За \\(k=1\\) вземаме \\(m_1=n\\). При \\(n=2t\\) имаме \\(1+\\frac{2^k-1}{2t}=(1+\\frac{2^{k-1}-1}t)(1+\\frac1{2t+2^k-2})\\). При \\(n=2t-1\\) е \\(1+\\frac{2^k-1}{2t-1}=(1+\\frac{2^{k-1}-1}t)(1+\\frac1n)\\). В двата случая първият множител се разлага по индукция на \\(k-1\\) множителя.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2013-FINAL-02",
+      "title": "Разделяне на колумбийска конфигурация",
+      "topic": "Разделяне на колумбийска конфигурация",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "D2",
+        "B5"
+      ],
+      "statement": "7 точки. Конфигурация от 4027 точки в равнината се нарича колумбийска, ако тя се състои от 2013 червени точки и 2014 сини точки, като никои три точки от конфигурацията не лежат на една права. Чрез прекарване на прави равнината се разделя на части. Съвкупност от прави се нарича добра за колумбийска конфигурация, ако са изпълнени следните две условия: • никоя права не минава през точка от конфигурацията; • никоя част не съдържа точки от двата цвята. Да се намери най-малката възможна стойност на k така, че за всяка колумбийска конфигурация от 4027 точки съществува добра съвкупност от k прави.",
+      "answer": "2013 прави.",
+      "solution": "Редуваме 2013 сини и 2013 червени точки по окръжност и добавяме още една синя в общо положение. Всяка от 4026-те дъги между съседни разноцветни точки трябва да бъде пресечена, а права пресича най-много две.\n\nАко изпъкналата обвивка има червен връх, отделяме го с една права. Ако всички върхове са сини, отделяме с една права два съседни върха. И в двата случая остават 2012 точки от избрания цвят. Разбиваме ги на двойки. За всяка прекарваме две успоредни прави близо до правата на двойката, така че ивицата да съдържа само нея. Общо стигат \\(1+2\\cdot 1006=2013\\) прави.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2013-FINAL-03",
+      "title": "Описан център на триъгълника от външни допирни точки",
+      "topic": "Описан център на триъгълника от външни допирни точки",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Външновписаната окръжност за △ABC срещу върха A се допира до страната BC в точка \\(A_1\\). Точката \\(B_1\\) върху страната CA и точката \\(C_1\\) върху страната AB се дефинират аналогично, като се използват външновписаните окръжности съответно срещу върховете B и C. Нека центърът на описаната окръжност около △\\(A_1\\)\\(B_1\\)\\(C_1\\) лежи на описаната окръжност около △ABC. Да се докаже, че △ABC е правоъгълен. Външновписаната окръжност за △ABC срещу върха A е окръжността, която се допира до страната BC, до лъча AB след B и до лъча AC след C. Външновписаните окръжности за △ABC срещу върховете B и C се дефинират аналогично.",
+      "answer": "\\(ABC\\) е правоъгълен.",
+      "solution": "Нека \\(O_1\\) е центърът за \\(A_1B_1C_1\\). Той е извън този триъгълник. След преименуване \\(\\angle B_1A_1C_1\\) е тъп. Нека \\(O'\\) е средата на дъгата \\(BAC\\), а \\(p\\) е полупериметърът. Имаме \\(BC_1=CB_1=p-a\\), \\(O'B=O'C\\) и \\(\\angle O'BC_1=\\angle ABC-(90^\\circ-\\angle BAC/2)=\\angle O'CB_1\\). Значи \\(O'C_1=O'B_1\\) и по положението спрямо \\(B_1C_1\\) получаваме \\(O'=O_1\\).\n\nНека \\(P\\) е допирната точка на външновписаната срещу \\(A\\) окръжност с правата \\(AC\\), а \\(Q\\) на вписаната с \\(AB\\). От \\(AQ=BC_1=p-a\\) следва, че \\(O_1\\) лежи на симетралата на \\(QC_1\\), т.е. \\(Q\\) лежи на окръжността през \\(A_1,B_1,C_1\\).\n\nПонеже \\(\\angle O_1B_1C=\\angle O_1C_1C\\), точките \\(C,O_1,C_1,B_1\\) са на окръжност. Следва \\(\\angle B_1O_1C_1=\\angle ACB\\) и \\(\\angle B_1A_1C_1=180^\\circ-\\angle ACB/2\\). От \\(\\angle CPA_1=\\angle ACB/2\\) и \\(B_1\\) на \\(AC\\) получаваме, че и \\(P\\) е върху окръжността около \\(A_1B_1C_1\\). По степен на \\(A\\) е \\(AQ\\cdot AC_1=AB_1\\cdot AP\\), т.е. \\((p-a)(p-b)=(p-c)p\\). Това е \\(a^2+b^2=c^2\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2013-FINAL-04",
+      "title": "Диаметрално противоположни точки и ортоцентър",
+      "topic": "Диаметрално противоположни точки и ортоцентър",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Нека ABC е остроъгълен триъгълник с ортоцентър H и нека W е точка върху страната BC (различна от B и C). Точките M и N са петите на височините съответно от B и C. Нека ω₁ е описаната окръжност около △BWN, а X ∈ ω₁ е диаметрално противоположната точка на W относно ω₁. Аналогично, нека ω₂ е описаната окръжност около △CWM, а Y ∈ ω₂ е диаметрално противоположната точка на W относно ω₂. Да се докаже, че точките X, Y и H лежат на една права.",
+      "answer": "\\(X,Y,H\\) са колинеарни.",
+      "solution": "Нека \\(Z\\) е втората пресечна точка на \\(AW\\) с окръжността около \\(AMN\\). На нея е и \\(H\\), понеже \\(\\angle AMH=\\angle ANH=90^\\circ\\). Следва \\(HZ\\perp AZ\\). Освен това \\(\\angle MZW=90^\\circ+\\angle MAH=180^\\circ-\\angle C\\), значи \\(Z\\) е на ω₂ и аналогично на ω₁.\n\nПравата \\(AZ\\) е радикалната ос през \\(W,Z\\). Поради диаметрите \\(XZ\\) и \\(YZ\\) са перпендикулярни на \\(AZ\\), както и \\(HZ\\). Следователно четирите точки \\(X,Y,H,Z\\) са на една права. Граничните случаи се получават по непрекъснатост.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2013-FINAL-05",
+      "title": "Рационална неподвижна точка над единица",
+      "topic": "Рационална неподвижна точка над единица",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "B5"
+      ],
+      "statement": "7 точки. Нека \\(\\mathbb Q_{>0}\\) е множеството на положителните рационални числа. Нека f : \\(\\mathbb Q_{>0}\\to \\mathbb R\\) е функция, изпълняваща следните три условия: (i) f(x)f(y) ≥f(xy) за всеки x, y \\(\\in \\mathbb Q_{>0}\\); (ii) f(x + y) ≥f(x) + f(y) за всеки x, y \\(\\in \\mathbb Q_{>0}\\); (iii) съществува рационално число a > 1 такова, че f(a) = a. Да се докаже, че f(x) = x за всяко x \\(\\in \\mathbb Q_{>0}\\).",
+      "answer": "\\(f(x)=x\\).",
+      "solution": "С \\(x=1,y=a\\) в (i) получаваме \\(f(1)\\ge 1\\). По (ii) \\(f(nx)\\ge nf(x)\\) и \\(f(n)\\ge n\\). От \\(f(n/m)f(m)\\ge f(n)\\) следва положителност, а от (ii) строго растене. За \\(x\\ge 1\\) имаме \\(f(x)\\ge \\lfloor x\\rfloor>x-1\\). Значи \\(f(x)^n\\ge f(x^n)>x^n-1\\), откъдето за \\(x>1\\) с корен и граница \\(f(x)\\ge x\\).\n\nТогава \\(a^n=f(a)^n\\ge f(a^n)\\ge a^n\\). При \\(x\\ge 1\\) избираме \\(a^n-x\\ge 1\\) и \\(a^n=f(a^n)\\ge f(x)+f(a^n-x)\\ge a^n\\). Значи \\(f(x)=x\\). За всяко положително рационално \\(x\\) вече \\(nf(x)=f(n)f(x)\\ge f(nx)\\ge nf(x)\\), откъдето \\(f(m/n)=m/n\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2013-FINAL-06",
+      "title": "Красиви номерирания на правилен многоъгълник",
+      "topic": "Красиви номерирания на правилен многоъгълник",
+      "isWordProblem": false,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "A5",
+        "B5"
+      ],
+      "statement": "7 точки. Нека n ≥3 е цяло число и n + 1 точки върху окръжност образуват правилен (n + 1)-ъгълник. Разглеждаме всички номерирания на тези точки с числата 0, 1, …, n така, че всеки номер се използва точно един път; две такива номерирания се считат за еднакви, ако едното се получава от другото след ротация на окръжността. Едно номериране се нарича красиво, ако за всеки четири номера a < b < c < d, за които a + d = b + c, хордата, съединяваща точките с номера a и d, не пресича хордата, съединяваща точките с номера b и c. Нека M е броят на красивите номерирания, а N е броят на наредените двойки (x, y) от естествени числа такива, че x + y ≤n и НОД (x, y) = 1. Да се докаже, че M = N + 1.",
+      "answer": "\\(M=\\sum_{m=1}^n\\phi(m)=N+1\\).",
+      "solution": "При фиксиран съсед \\(m\\) след 0 по часовника ще има \\(\\phi(m)\\) наредби. Разделяме \\(0,\\ldots ,n\\) в нарастващи блокове по остатък по модул \\(m\\). За \\(1\\le r\\le m\\), взаимно просто с \\(m\\), подреждаме блоковете по остатъци \\(0,r,\\ldots ,(m-1)r\\) по модул \\(m\\).\n\nАко в този цикличен ред има \\(a,b,c,d\\) с \\(a+c=b+d\\), започваме от най-ранното от четирите числа в наредбата. Номерата на блоковете им удовлетворяват \\(0\\le i\\le j\\le k\\le l<m\\), \\(i+k\\equiv j+l\\pmod m\\). Понеже \\(i+k\\le j+l\\le k+m-1\\), следва \\(i=j,k=l\\). Тогава \\(a<b,c<d\\), противоречие. Така всички построени наредби са красиви.\n\nОбратно, нека в красива наредба съседите на 0 са \\(m\\) по часовника и \\(x\\) обратно. Имаме \\(m+x>n\\), иначе хордите \\(mx\\) и \\(0(m+x)\\) се пресичат. Ако \\(m,x\\) имат общ прост делител, приемаме \\(m<x\\) и започваме с \\(z=1\\). Заменяме \\(z\\) с \\(z'=z+m\\) при \\(z\\le n-m\\), иначе с \\(z'=z+m-x\\). Стойностите остават в \\(1,\\ldots ,n\\) и не са \\(m,x\\), защото не се делят на общия прост делител.\n\nВинаги \\(z\\) е преди \\(z'\\) при обход от 0, иначе в първия случай се пресичат хордите \\(zm,0z'\\), а във втория \\(zm,z'x\\). Безкрайно строго напредване е невъзможно. Следователно \\(\\gcd(m,x)=1\\). Избираме \\(r\\equiv-x\\pmod m\\). В построения ред последното число е \\(x\\), понеже \\(n-m<x\\le n\\).\n\nЗа два съседни члена \\(a,b\\) на този ред след 0 доказваме, че в дадения ред \\(a\\) е преди \\(b\\). В един блок \\(b=a+m\\) и обратният ред пресича \\(0b,am\\). При смяна на блок \\(n-m<a\\le n\\), \\(0<b<m\\), а \\(b-a+x\\) е кратно на \\(m\\) между \\(-m\\) и \\(2m\\) строго. Ако е 0, обратният ред пресича \\(0a,bx\\). Ако е \\(m\\), пресича \\(am,bx\\). Следователно редовете съвпадат. За \\(m\\ge 2\\) има точно \\(\\phi(m)\\) двойки със сбор \\(m\\) и взаимно прости членове, а \\(\\phi(1)=1\\). Това дава равенството.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2013-SELECTION-01",
+      "title": "Ъгли при пресичане на допирна хорда",
+      "topic": "Ъгли при пресичане на допирна хорда",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "statement": "Вписаната в △ABC окръжност се допира до страните BC и AC съответно в точки A₁ и B₁. Правата B₁A₁ пресича AB в точка X, като A е между X и B. Да се намерят ъглите на △ABC, ако ∠CXB = 90° и BC² = AB² + BC.AC.",
+      "answer": "36°, 36° и 108°.",
+      "solution": "Прекарваме през A успоредна права на хордата през допирните точки.\n\nС. 154 · 2/2",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2013-SELECTION-01-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2013-SELECTION-01-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2013-SELECTION-01-solution1.png",
+          "role": "solution",
+          "alt": "Ъгли при пресичане на допирна хорда · решение, с. 154, част 1 от 2.",
+          "width": 1154,
+          "height": 187
+        },
+        {
+          "assetId": "IMO-2013-SELECTION-01-solution2.png",
+          "role": "solution",
+          "alt": "Ъгли при пресичане на допирна хорда · решение, с. 154, част 2 от 2.",
+          "width": 1155,
+          "height": 83
+        }
+      ]
+    },
+    {
+      "id": "IMO-2013-SELECTION-02",
+      "title": "Сума и произведение на два делителя",
+      "topic": "Сума и произведение на два делителя",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "statement": "Да се намерят всички естествени числа n > 1 със следното свойство: за всеки два делителя a и b на n, 1 < a < b < n, и някакво просто число p, поне едно от числата ab и \\(\\frac{a+b}{p}\\), дели n.",
+      "answer": "p, p², p³ и pq за прости p и q, числата 16, 32 и 24, както и 4p при нечетни прости p с просто p + 2.",
+      "solution": "Първо разглеждаме степените на едно просто число, после числата с поне два различни прости делителя.\n\nС. 154 · 2/6\n\nС. 155 · 3/6\n\nС. 155 · 4/6\n\nС. 155 · 5/6\n\nС. 155 · 6/6",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2013-SELECTION-02-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2013-SELECTION-02-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2013-SELECTION-02-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2013-SELECTION-02-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2013-SELECTION-02-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2013-SELECTION-02-solution6.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2013-SELECTION-02-solution1.png",
+          "role": "solution",
+          "alt": "Сума и произведение на два делителя · решение, с. 154, част 1 от 6.",
+          "width": 1154,
+          "height": 221
+        },
+        {
+          "assetId": "IMO-2013-SELECTION-02-solution2.png",
+          "role": "solution",
+          "alt": "Сума и произведение на два делителя · решение, с. 154, част 2 от 6.",
+          "width": 1155,
+          "height": 255
+        },
+        {
+          "assetId": "IMO-2013-SELECTION-02-solution3.png",
+          "role": "solution",
+          "alt": "Сума и произведение на два делителя · решение, с. 155, част 3 от 6.",
+          "width": 1154,
+          "height": 222
+        },
+        {
+          "assetId": "IMO-2013-SELECTION-02-solution4.png",
+          "role": "solution",
+          "alt": "Сума и произведение на два делителя · решение, с. 155, част 4 от 6.",
+          "width": 1154,
+          "height": 236
+        },
+        {
+          "assetId": "IMO-2013-SELECTION-02-solution5.png",
+          "role": "solution",
+          "alt": "Сума и произведение на два делителя · решение, с. 155, част 5 от 6.",
+          "width": 1156,
+          "height": 218
+        },
+        {
+          "assetId": "IMO-2013-SELECTION-02-solution6.png",
+          "role": "solution",
+          "alt": "Сума и произведение на два делителя · решение, с. 155, част 6 от 6.",
+          "width": 1154,
+          "height": 208
+        }
+      ]
+    },
+    {
+      "id": "IMO-2013-SELECTION-03",
+      "title": "Произведения на четни и нечетни места",
+      "topic": "Произведения на четни и нечетни места",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "B1",
+        "B5"
+      ],
+      "statement": "Нека n ≥2 е естествено число и \\(a_1<a_2<\\cdots<a_{2n}\\) са реални числа. Да означим \\(S=\\sum_{i=1}^{2n}a_i,\\ A_1=\\sum_{i<j}a_{2i}a_{2j},\\ A_2=\\sum_{i<j}a_{2i-1}a_{2j-1}\\). Да се докаже неравенството (n −1)S² > 4n(A₁ + A₂).",
+      "answer": "Неравенството е строго.",
+      "solution": "Разделяме членовете според четността на индексите и прилагаме помощното неравенство от решението.\n\nС. 155 · 2/2",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2013-SELECTION-03-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2013-SELECTION-03-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2013-SELECTION-03-solution1.png",
+          "role": "solution",
+          "alt": "Произведения на четни и нечетни места · решение, с. 155, част 1 от 2.",
+          "width": 1156,
+          "height": 237
+        },
+        {
+          "assetId": "IMO-2013-SELECTION-03-solution2.png",
+          "role": "solution",
+          "alt": "Произведения на четни и нечетни места · решение, с. 155, част 2 от 2.",
+          "width": 1155,
+          "height": 124
+        }
+      ]
+    },
+    {
+      "id": "IMO-2013-SELECTION-04",
+      "title": "Три куба и степен на 2013",
+      "topic": "Три куба и степен на 2013",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "statement": "Да се намери най-малкото естествено число n, за което съществуват естествени числа a, b и c, никое от които не е точен квадрат, и \\(a^3+b^3+c^3-3abc=2013^n\\) ?",
+      "answer": "n = 2.",
+      "solution": "Изключваме n = 1 и построяваме тройка за n = 2 чрез тъждество за произведение.\n\nС. 155 · 2/3\n\nС. 156 · 3/3",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2013-SELECTION-04-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2013-SELECTION-04-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2013-SELECTION-04-solution3.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2013-SELECTION-04-solution1.png",
+          "role": "solution",
+          "alt": "Три куба и степен на 2013 · решение, с. 155, част 1 от 3.",
+          "width": 1154,
+          "height": 223
+        },
+        {
+          "assetId": "IMO-2013-SELECTION-04-solution2.png",
+          "role": "solution",
+          "alt": "Три куба и степен на 2013 · решение, с. 155, част 2 от 3.",
+          "width": 1155,
+          "height": 83
+        },
+        {
+          "assetId": "IMO-2013-SELECTION-04-solution3.png",
+          "role": "solution",
+          "alt": "Три куба и степен на 2013 · решение, с. 156, част 3 от 3.",
+          "width": 1171,
+          "height": 219
+        }
+      ]
+    },
+    {
+      "id": "IMO-2013-SELECTION-05",
+      "title": "Три ортоцентъра и шест прави",
+      "topic": "Три ортоцентъра и шест прави",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Даден е △ABC и точки M, N и P съответно върху страните BC, CA и AB. Триъгълниците CNM, APN и BMP са остроъгълни и нека \\(H_C\\), \\(H_A\\) и \\(H_B\\) са съответно техните ортоцентрове. Да се докаже, че ако правите A\\(H_A\\), B\\(H_B\\) и C\\(H_C\\) се пресичат в една точка, то правите M\\(H_A\\), N\\(H_B\\) и P\\(H_C\\) също се пресичат в една точка.",
+      "answer": "Вторите три прави също са конкурентни.",
+      "solution": "Разглеждаме петите на перпендикулярите, за да установим кои отсечки се разполовяват взаимно.\n\nС. 156 · 2/2",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2013-SELECTION-05-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2013-SELECTION-05-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2013-SELECTION-05-solution1.png",
+          "role": "solution",
+          "alt": "Три ортоцентъра и шест прави · решение, с. 156, част 1 от 2.",
+          "width": 1154,
+          "height": 245
+        },
+        {
+          "assetId": "IMO-2013-SELECTION-05-solution2.png",
+          "role": "solution",
+          "alt": "Три ортоцентъра и шест прави · решение, с. 156, част 2 от 2.",
+          "width": 1154,
+          "height": 163
+        }
+      ]
+    },
+    {
+      "id": "IMO-2013-SELECTION-06",
+      "title": "Клетки под няколко квадрата",
+      "topic": "Клетки под няколко квадрата",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "C4",
+        "D2",
+        "B5"
+      ],
+      "statement": "Дадени са естествени числа m, n и r, n ≥2, 1 ≤r ≤n −1, и квадратна дъска с размери (mn + r) × (mn + r). Дъската е покрита с квадрати n × n със страни, успоредни на страните на дъската, като всяко единично квадратче е покрито поне веднъж. Да се намери минималният възможен брой единични квадратчета, които са покрити повече от един път.",
+      "answer": "(mn + mr + 2r)(n − r).",
+      "solution": "Наричаме лоши клетките, покрити повече от веднъж. Оценяваме броя им и строим покритие.\n\nС. 156 · 2/4\n\nС. 156 · 3/4\n\nС. 156 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2013-SELECTION-06-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2013-SELECTION-06-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2013-SELECTION-06-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2013-SELECTION-06-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2013-SELECTION-06-solution1.png",
+          "role": "solution",
+          "alt": "Клетки под няколко квадрата · решение, с. 156, част 1 от 4.",
+          "width": 1155,
+          "height": 243
+        },
+        {
+          "assetId": "IMO-2013-SELECTION-06-solution2.png",
+          "role": "solution",
+          "alt": "Клетки под няколко квадрата · решение, с. 156, част 2 от 4.",
+          "width": 1154,
+          "height": 162
+        },
+        {
+          "assetId": "IMO-2013-SELECTION-06-solution3.png",
+          "role": "solution",
+          "alt": "Клетки под няколко квадрата · решение, с. 156, част 3 от 4.",
+          "width": 1156,
+          "height": 197
+        },
+        {
+          "assetId": "IMO-2013-SELECTION-06-solution4.png",
+          "role": "solution",
+          "alt": "Клетки под няколко квадрата · решение, с. 156, част 4 от 4.",
+          "width": 1154,
+          "height": 221
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-2013-FINAL-01",
+      "paperId": "IMO-2013-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Япония · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2013/2013_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "edf557442f5961a44933355f0d72c0dff9d0495569e95302e07f95cb654294b3"
+        },
+        {
+          "label": "Решение, с. 159",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=159",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2013-FINAL-02",
+      "paperId": "IMO-2013-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Австралия · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2013/2013_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "edf557442f5961a44933355f0d72c0dff9d0495569e95302e07f95cb654294b3"
+        },
+        {
+          "label": "Решение, с. 159",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=159",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 160",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=160",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2013-FINAL-03",
+      "paperId": "IMO-2013-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Русия · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2013/2013_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "edf557442f5961a44933355f0d72c0dff9d0495569e95302e07f95cb654294b3"
+        },
+        {
+          "label": "Решение, с. 160",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=160",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2013-FINAL-04",
+      "paperId": "IMO-2013-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Тайланд · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2013/2013_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "edf557442f5961a44933355f0d72c0dff9d0495569e95302e07f95cb654294b3"
+        },
+        {
+          "label": "Решение, с. 160",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=160",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 161",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=161",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2013-FINAL-05",
+      "paperId": "IMO-2013-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "България · Николай Николов · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2013/2013_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "edf557442f5961a44933355f0d72c0dff9d0495569e95302e07f95cb654294b3"
+        },
+        {
+          "label": "Решение, с. 161",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=161",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2013-FINAL-06",
+      "paperId": "IMO-2013-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Русия · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2013/2013_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "edf557442f5961a44933355f0d72c0dff9d0495569e95302e07f95cb654294b3"
+        },
+        {
+          "label": "Решение, с. 161",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=161",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 162",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=162",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 163",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=163",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2013-SELECTION-01",
+      "paperId": "IMO-2013-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Емил Колев · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 32",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=32",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 154",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=154",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2013-SELECTION-02",
+      "paperId": "IMO-2013-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Петър Бойваленков · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 32",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=32",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 154",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=154",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2013-SELECTION-03",
+      "paperId": "IMO-2013-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Пламен Пенчев · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 32",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=32",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 155",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=155",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2013-SELECTION-04",
+      "paperId": "IMO-2013-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Николай Николов · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 32",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=32",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 155",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=155",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2013-SELECTION-05",
+      "paperId": "IMO-2013-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Александър Иванов · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 32",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=32",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 156",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=156",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2013-SELECTION-06",
+      "paperId": "IMO-2013-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Александър Иванов · СМБ · „Български математически състезания“",
+      "citations": [
+        {
+          "label": "Условие, с. 32",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=32",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 156",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=156",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    }
+  ]
+}

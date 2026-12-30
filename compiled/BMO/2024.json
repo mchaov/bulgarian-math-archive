@@ -1,0 +1,228 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2024,
+  "problems": [
+    {
+      "id": "BMO-2024-FINAL-01",
+      "title": "Отражения на страни и обща допирателна",
+      "topic": "Отражения на страни и обща допирателна",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C3",
+        "B5"
+      ],
+      "statement": "10 точки. Нека \\(ABC\\) е остроъгълен триъгълник с \\(AC>AB\\) и \\(D\\) е петата на ъглополовящата от \\(A\\) върху \\(BC\\). Отраженията на правите \\(AB\\) и \\(AC\\) спрямо правата \\(BC\\) пресичат \\(AC\\) и \\(AB\\) съответно в точките \\(E\\) и \\(F\\). Права през \\(D\\) пресича \\(AC\\) и \\(AB\\) съответно в \\(G\\) и \\(H\\) така, че \\(G\\) лежи строго между \\(A\\) и \\(C\\), а \\(H\\) лежи строго между \\(B\\) и \\(F\\). Докажете, че описаните окръжности на \\(\\triangle EDG\\) и \\(\\triangle FDH\\) се допират.",
+      "answer": "Окръжностите се допират в \\(D\\).",
+      "solution": "Нека \\(X,Y\\) са точки от двете страни на \\(D\\) върху допирателната в \\(D\\) към окръжността на \\(EDG\\), както на чертежа. От острите ъгли и \\(AC>AB\\) следва, че точките са в ред \\(E,A,G,C\\) и \\(A,B,H,F\\).\n\nПо теоремата за ъгъл между допирателна и хорда е достатъчно \\(\\angle HFD=\\angle YDH\\). Но \\(\\angle YDH=\\angle XDG=\\angle DEG\\), така че остава \\(\\angle DEA=\\angle DFB\\).\n\nОт отражението следва, че \\(AD\\) и \\(BD\\) са външни ъглополовящи на \\(EAB\\). Значи \\(D\\) е център на външновписаната окръжност срещу \\(E\\) и \\(DE\\) дели вътрешния ъгъл \\(BEA\\) наполовина. Правите \\(BE,CE\\) се отразяват спрямо \\(BC\\) съответно в \\(BF,CF\\). Следователно \\(E\\) и \\(F\\) са симетрични, а \\(D\\) остава неподвижна. Получаваме \\(\\angle DEA=\\angle DEB=\\angle DFB\\).",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2024-FINAL-01-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2024-FINAL-01-solution1.png",
+          "role": "solution",
+          "alt": "Общата допирателна XY при D и симетричните спрямо BC точки E и F.",
+          "width": 1059,
+          "height": 612
+        }
+      ]
+    },
+    {
+      "id": "BMO-2024-FINAL-02",
+      "title": "Допълване до аритметична прогресия",
+      "topic": "Допълване до аритметична прогресия",
+      "isWordProblem": false,
+      "type": "patterns",
+      "problemTypes": [
+        "B1",
+        "D2",
+        "B5"
+      ],
+      "statement": "10 точки. Нека \\(n\\ge k\\ge3\\) са цели числа. Докажете, че за всяка редица от цели числа \\(1\\le a_1<a_2<\\cdots<a_k\\le n\\) могат да се изберат неотрицателни цели числа \\(b_1,b_2,\\ldots,b_k\\), удовлетворяващи следните условия: (i) \\(0\\le b_i\\le n\\) за всяко \\(1\\le i\\le k\\), (ii) всички положителни \\(b_i\\) са различни, (iii) сумите \\(a_i+b_i\\), \\(1\\le i\\le k\\), образуват пермутация на първите \\(k\\) члена на неконстантна аритметична прогресия.",
+      "answer": "Може да се получат последователните числа от \\(a_k-k+1\\) до \\(a_k\\).",
+      "solution": "Нека \\(S=\\{a_k-k+1,\\ldots,a_k\\}\\). Числата извън \\(S\\) са първите \\(t\\) члена на редицата за някое \\(t\\ge0\\). Значи в \\(S\\) липсват точно \\(t\\) числа от гледна точка на дадената редица. Нареждаме тези числа като \\(c_1>c_2>\\cdots>c_t\\).\n\nСлагаме \\(b_j=c_j-a_j\\) за \\(j\\le t\\) и \\(b_j=0\\) иначе. Първите \\(t\\) разлики са положителни и по-малки от \\(n\\). Те са строго намаляващи, понеже \\(c_j\\) намалява, а \\(a_j\\) нараства. Сумите дават точно елементите на \\(S\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2024-FINAL-03",
+      "title": "Делимост на две степени на тройката с добавка",
+      "topic": "Делимост на две степени на тройката с добавка",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "statement": "10 точки. Нека \\(a\\) и \\(b\\) са различни положителни цели числа, такива че \\(3^a+2\\) се дели на \\(3^b+2\\). Докажете, че \\(a>b^2\\).",
+      "answer": "\\(a>b^2\\).",
+      "solution": "Ясно е, че \\(a>b\\). Нека \\(a=bq+r\\), \\(0\\le r<b\\). Тогава \\(3^b+2\\) дели \\(A=(-2)^q3^r+2\\), понеже \\(3^b\\equiv-2\\pmod{3^b+2}\\). При \\(A=0\\) имаме \\(q=1,r=0\\), т.е. \\(a=b\\), невъзможно.\n\nАко \\(q\\) е четно, \\(2^q3^r+2=(3^b+2)k\\). По модул \\(3^r\\) следва \\(3^r\\mid k-1\\). При \\(k=1\\) би било \\(2^q3^r=3^b\\), невъзможно. Значи \\(k\\ge3^r+1\\) и \\(2^q3^r+2\\ge(3^b+2)(3^r+1)>3^b3^r+2\\). Оттук \\(2^q>3^b\\) и \\(3^{b^2}<2^{bq}<3^{bq}\\le3^a\\).\n\nАко \\(q\\) е нечетно, \\(2^q3^r-2=(3^b+2)k\\) с \\(k>0\\). Сега \\(3^r\\mid k+1\\), следователно \\(k\\ge3^r-1\\). При \\(r>0\\) излиза \\(2^q3^r>(3^b+2)(3^r-1)>3^b3^r/2\\), т.е. \\(2^{q+1}>3^b\\). При \\(r=0\\) това следва направо от \\(2^q-2\\ge3^b+2\\).\n\nЗа \\(q>1\\) имаме \\(2^{q+1}<3^q\\), значи \\(3^{b^2}<2^{(q+1)b}<3^{bq}\\le3^a\\). При \\(q=1\\) би било \\(2\\cdot3^r-2\\ge3^b+2\\ge3^{r+1}+2\\), невъзможно.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2024-FINAL-04",
+      "title": "Функция и полином с неотрицателни коефициенти",
+      "topic": "Функция и полином с неотрицателни коефициенти",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E1",
+        "E2",
+        "B5"
+      ],
+      "statement": "10 точки. Нека \\(\\mathbb R^+=(0,\\infty)\\) е множеството на всички положителни реални числа. Намерете всички функции \\(f:\\mathbb R^+\\to\\mathbb R^+\\) и полиноми \\(P(x)\\) с неотрицателни реални коефициенти, за които \\(P(0)=0\\) и е изпълнено равенството \\(f(f(x)+P(y))=f(x-y)+2y\\) за всички реални числа \\(x>y>0\\).",
+      "answer": "\\(f(x)=x\\) и \\(P(x)=x\\).",
+      "solution": "Означаваме равенството с \\(Q(x,y)\\). Ако \\(f(x)<x\\), избираме \\(0<y<x\\) с \\(y+P(y)=x-f(x)\\) по непрекъснатост и монотонност. Тогава \\(Q(x,y)\\) дава \\(2y=0\\). Значи \\(f(x)\\ge x\\).\n\nАко степента на \\(P\\) е поне 2, за достатъчно голямо \\(y\\) имаме \\(P(y)\\ge2y\\). За всяко \\(x>y\\) следва \\(f(x-y)+2y\\ge f(x)+2y\\). Така \\(f(y)\\ge f(2y)\\ge\\cdots\\ge f(ny)\\ge ny\\) за всяко \\(n\\), противоречие. Значи \\(P(y)=cy\\), \\(c\\ge0\\).\n\nПри \\(c>0\\) и \\(z>1\\) \\(Q(x+z,z-1)\\) дава \\(f(f(x+z)+cz-c)=f(x+1)+2(z-1)\\), а \\(Q(x+z,z)\\) дава \\(f(f(x+z)+cz)=f(x)+2z\\). Заместваме в \\(Q(f(x+z)+cz,c)\\) и получаваме \\(f(f(x)+2z+c^2)=f(x+1)+2(z-1)+2c\\). При фиксирано \\(x=1\\) функцията е линейна за достатъчно големи аргументи.\n\nПри \\(c=0\\) за \\(x>\\max(y,z)\\) от \\(Q(x,x-y)\\) и \\(Q(x,x-z)\\) следва \\(f(y)-2y=f(z)-2z\\). Значи и в този случай \\(f(x)=ax+b\\) за големи \\(x\\). От \\(f(x)\\ge x\\) имаме \\(a>0\\). При голямо \\(x\\) от \\(Q(x+y,y)\\) следва \\(ax+b+2y=a(ax+ay+b+cy)+b\\). Сравняваме коефициентите и получаваме \\(a^2=a\\), \\(a=1\\), \\(2b=b\\), \\(b=0\\), \\(2=1+c\\), \\(c=1\\).\n\nЗа произволно \\(x>0\\) вземаме достатъчно голямо \\(y\\). От \\(Q(x+y,y)\\) излиза \\(f(x)+2y=f(f(x+y)+y)=x+2y\\), така че \\(f(x)=x\\). Двете функции удовлетворяват равенството.",
+      "responseType": "written",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2024-FINAL-01",
+      "paperId": "BMO-2024-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2024-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b0e35e2a940db1cffd7f67484b659dacb2956e7fa211273be84b37c29a64629b"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://bmo2024.org/wp-content/uploads/2024/05/BOM_englishSolutions.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "91d0adc152d685b0e3f298e06ce897bc3bceda3cf77a257254289c9074f7e1ec"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://bmo2024.org/wp-content/uploads/2024/05/BOM_englishSolutions.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "91d0adc152d685b0e3f298e06ce897bc3bceda3cf77a257254289c9074f7e1ec"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2024-FINAL-02",
+      "paperId": "BMO-2024-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2024-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b0e35e2a940db1cffd7f67484b659dacb2956e7fa211273be84b37c29a64629b"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://bmo2024.org/wp-content/uploads/2024/05/BOM_englishSolutions.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "91d0adc152d685b0e3f298e06ce897bc3bceda3cf77a257254289c9074f7e1ec"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2024-FINAL-03",
+      "paperId": "BMO-2024-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2024-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b0e35e2a940db1cffd7f67484b659dacb2956e7fa211273be84b37c29a64629b"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://bmo2024.org/wp-content/uploads/2024/05/BOM_englishSolutions.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "91d0adc152d685b0e3f298e06ce897bc3bceda3cf77a257254289c9074f7e1ec"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://bmo2024.org/wp-content/uploads/2024/05/BOM_englishSolutions.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "91d0adc152d685b0e3f298e06ce897bc3bceda3cf77a257254289c9074f7e1ec"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2024-FINAL-04",
+      "paperId": "BMO-2024-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2024-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b0e35e2a940db1cffd7f67484b659dacb2956e7fa211273be84b37c29a64629b"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://bmo2024.org/wp-content/uploads/2024/05/BOM_englishSolutions.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "91d0adc152d685b0e3f298e06ce897bc3bceda3cf77a257254289c9074f7e1ec"
+        },
+        {
+          "label": "Решение, с. 5",
+          "url": "https://bmo2024.org/wp-content/uploads/2024/05/BOM_englishSolutions.pdf#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "91d0adc152d685b0e3f298e06ce897bc3bceda3cf77a257254289c9074f7e1ec"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+# VMS · Великденско математическо състезание
+
+Preserve the 2004, 2006 and 2008 HTML documents with their supporting files. Identify archive members by their original names. Verify the 2015 grade 12 paper against the organizer's records because two 2016 archives contain a copy bearing a 2015 date.
+
+## Evidence to look for
+
+Check missing drawings and official answers for 2005, grades 1–10 in 2007, grade 7 in 2008, grade 1 in 2009 and the three reserve questions for grade 9 in 2010. The [Pleven source page](https://smb-pleven.com/?page_id=236) lists eleven grade links for 2016. Use the site's grade 1 through 11 labels to locate them without storing embedded access keys.
+
+## Where to check
+
+- [СМБ Плевен](https://smb-pleven.com/?page_id=236)
+- [СМБ Русе](https://smb-ruse.com/?page_id=12)
+- [СМБ Изток](https://smbiztok.com/386028593659)
+- [Календар на СМБ](https://www.math.bas.bg/smb/calendaren_plan/Kalendaren_plan-2026-2027.pdf)
+
+[Paper register](../../sources/papers/VMS.json) · [Document inventory](../../sources/documents.json)
+
+[Current review queue](../tracking.json) · [Source decisions](../../sources/scouting.json) · [Expected materials](../events.json)
+
+## Additional references
+
+These locators include supplementary evidence and unresolved leads. Check the edition and source status before use. Some URLs may be unavailable.
+
+### 1drv.ms
+
+Pleven lists these links by grade. Public access to the documents remains unconfirmed.
+
+- [2011 · 1 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngk3lOmR_iNm7VmKz)
+- [2011 · 10 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnglRLXpmGjvqYJqIQ)
+- [2011 · 11 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnglUYY5u_ez7c7PS_)
+- [2011 · 12 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnglaBZmvMmylOfzvZ)
+- [2011 · 2 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngkuEXa2dRKV-gm5N)
+- [2011 · 3 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngkw0gZD8VQV0kYQ5)
+- [2011 · 4 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngk7yNGxKGas4kUyU)
+- [2011 · 5 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngk_kW7MVDVcVfznv)
+- [2011 · 6 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnglDnifpm3kxn4SN1)
+- [2011 · 7 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnglHsjQOeAJwiCGzQ)
+- [2011 · 8 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnglKUk01MnHgLBbfZ)
+- [2011 · 9 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnglP6WhdxoF0HhWZ7)
+- [2012 · 1 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnglidjfaGkfhGx_15)
+- [2012 · 10 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngmGY0o2z_lKe0S-K)
+- [2012 · 11 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngmIg4aqeWIYCWmJq)
+- [2012 · 12 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngmMTON0Qv1TPUXv3)
+- [2012 · 2 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnglqt_FiJdTuyHJNg)
+- [2012 · 3 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnglnf3y4hBKs29cAm)
+- [2012 · 4 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngltEg2w5JWhm0aU-)
+- [2012 · 5 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnglzAkSwUCmyluS0N)
+- [2012 · 6 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngl2qWj0ymYcS3BtQ)
+- [2012 · 7 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngl62rbJCL0XSMx3k)
+- [2012 · 8 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngl_crroPY-pKksUD)
+- [2012 · 9 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngmA5PjmPV3YNcf5L)
+- [2013 · 1 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngmdQs0iIBny_r8Oz)
+- [2013 · 10 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngm8U6URoGmnub6GD)
+- [2013 · 11 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngm5uVZPl70THeYgZ)
+- [2013 · 12 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngnD7xQojIZXJvciq)
+- [2013 · 2 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngmWVu__0OVQGAr_C)
+- [2013 · 3 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngmbjBhkZwHnQtWgr)
+- [2013 · 4 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngmhglBWUfkQKiulV)
+- [2013 · 5 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngmo2O0QRn1vQCBxI)
+- [2013 · 6 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngmlKvO41tJbUb1N5)
+- [2013 · 7 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngmuaPY-kV6DayuOf)
+- [2013 · 8 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngmxSqm7MIGrh-umx)
+- [2013 · 9 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngm3u4hIBFQUMdb28)
+- [2014 · 1 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngnQ29L1E1AA8nZKD)
+- [2014 · 10 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngnxDclste0w0G12R)
+- [2014 · 11 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngnvvIVcMIyN_azH7)
+- [2014 · 12 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngn0XDKfb5EOhIffu)
+- [2014 · 2 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngnIxgoAahWDe8INW)
+- [2014 · 3 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngnPIZ4470C1Xy9wZ)
+- [2014 · 4 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngnUjL752diATW_uH)
+- [2014 · 5 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngnbMxH0jWWQFdiPw)
+- [2014 · 6 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngncNOjp6UFLKaf8J)
+- [2014 · 7 кл.](https://1drv.ms/u/s!Ar4BSTVqmtHngnm7VOdsLWZ9Z-Xt)
+- [2014 · 8 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngnhNzdlLjWbgZ-v8)
+- [2014 · 9 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngnrVuBe9O7bU3uTq)
+- [2015 · 1 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngwBLyDM7Ozhf1-FE)
+- [2015 · 10 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngwpZEv7X63CU1bpC)
+- [2015 · 11 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngwnvfzGpO0RttTt3)
+- [2015 · 12 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngwgwiH0srSvQveA1)
+- [2015 · 2 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngn92MzyIQPQDgUXk)
+- [2015 · 3 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngwEGGF43ELePTatB)
+- [2015 · 4 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngwLjVR3Fyf-CuAgd)
+- [2015 · 5 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngwNDzTa-4fZpXe0J)
+- [2015 · 6 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngwSHbNHginKQjKLJ)
+- [2015 · 7 кл.](https://1drv.ms/u/s!Ar4BSTVqmtHngwbJakS7WpuW6p6e)
+- [2015 · 8 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngwVRwiWYtQr0C5un)
+- [2015 · 9 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHngwdlKTleT96Wo-6o)
+- [2017 · 10 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhGLTytxtG-qC7s0g)
+- [2017 · 11 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhGBcU1a1vcVMjnze)
+- [2017 · 12 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhGHO5SHKq-31lqKD)
+- [2017 · 3 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhFjtE5PK7uCz8orb)
+- [2017 · 5 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhFlq2NVG1rij-Ioy)
+- [2017 · 6 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhFvCMvmLToWOwr1M)
+- [2017 · 7 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhF7wklY_Pr5mknh3)
+- [2017 · 8 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhFxV7XczmrJtxZvR)
+- [2017 · 9 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhF209eAoeFiR5E72)
+- [2019 · 1 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhXgeyg8l3udjp4rU)
+- [2019 · 10 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhgL-x7b1-SUiAyZq)
+- [2019 · 11-12 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhgNp1AeSEwQ1gsBV)
+- [2019 · 2 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhXqKPjEPN38vbdNm)
+- [2019 · 3 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhXkvQWZULUqhRjlC)
+- [2019 · 4 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhXxWOy7sIIznjA0q)
+- [2019 · 5 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhXvhf3Fy3R42tEJe)
+- [2019 · 6 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhX0AYGCV0EluwiZw)
+- [2019 · 7 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhX674CTbGIZdih8K)
+- [2019 · 7 кл. отговори](https://1drv.ms/b/s!Ar4BSTVqmtHnhX_WTmo3SG2Rs7-M)
+- [2019 · 8 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhgAMJKyp8vJ-nxha)
+- [2019 · 9 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnhgEShEw6375VuHsm)
+- [2023 · 1 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnlUzhMfaKyI2ZajS_?e=tftC5V)
+- [2023 · 2 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnlUkFCM1OPR9hfQmf?e=Nehyqf)
+- [2023 · 3 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnin56IBDftbxWcTpZ?e=aA3YKu)
+- [2023 · 4 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnlUv2s2z9Y30TqNY2?e=oFvjuZ)
+- [2023 · 5 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHniwIgSf3abm5m8p9C?e=ePgFMK)
+- [2023 · 6 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHnlUrcBH1fLBu0vVex?e=XQvNJo)
+- [2023 · 7 кл.](https://1drv.ms/b/s!Ar4BSTVqmtHniwXzYwSVzCfKni77?e=g4Vdvn)
+- [2023 · 7 кл. отговори](https://1drv.ms/b/s!Ar4BSTVqmtHniwQcrdtpCaSSB_38?e=MIemW5)
+
+### danybon.com
+
+- [изданието през 2022 г.](https://danybon.com/obrazovanie/vms-2022/)
+- [копието от 2021 г.](https://danybon.com/obrazovanie/vms-2021/)
+
+### iztok-smb.com
+
+- [Temi_VMS_all.pdf](http://iztok-smb.com/Temi_VMS_all.pdf)
+- [VMS_temi_2022.pdf](https://iztok-smb.com/VMS_temi_2022.pdf)
+- [Старият сайт на Изток](https://iztok-smb.com/)
+
+### iztok-smb.hit.bg
+
+- [стария си сайт](http://iztok-smb.hit.bg/vel.html)
+
+### math-bg.com
+
+- [1. клас](https://math-bg.com/wp-content/uploads/2010/01/VMS2006-1klas.pdf)
+- [2. клас](https://math-bg.com/wp-content/uploads/2010/01/VMS2006-2klas.pdf)
+- [2. клас № 3](https://math-bg.com/wp-content/uploads/2010/01/VMS2006-2klas.pdf#page=1)
+- [2007 г.](https://math-bg.com/wp-content/uploads/2010/01/VMS2007-6klas.pdf)
+- [3. клас](https://math-bg.com/wp-content/uploads/2010/01/VMS2006-3klas.pdf)
+- [4. клас](https://math-bg.com/wp-content/uploads/2010/01/VMS2006-4klas.pdf)
+- [5. клас](https://math-bg.com/wp-content/uploads/2010/01/VMS2006-5klas.pdf)
+- [5. клас № 1, 6, 11](https://math-bg.com/wp-content/uploads/2010/01/VMS2006-5klas.pdf#page=1)
+- [6. клас](https://math-bg.com/wp-content/uploads/2010/01/VMS2006-6klas.pdf)
+- [6. клас № 10](https://math-bg.com/wp-content/uploads/2010/01/VMS2006-6klas.pdf#page=1)
+- [7. клас](https://math-bg.com/wp-content/uploads/2010/01/VMS2006-7klas.pdf)
+- [copy-10.pdf](https://math-bg.com/wp-content/uploads/2010/01/VMS2007-10klas.pdf#page=1)
+- [вторичното копие](https://math-bg.com/wp-content/uploads/2010/01/VMS2006-11-12klas.pdf#page=6)
+- [повторената таблица](https://math-bg.com/wp-content/uploads/2010/01/VMS2007-11_12klasSAT.pdf#page=5)
+
+### smb-pleven.com
+
+- [Архив за 2011–2014 г.](https://smb-pleven.com/velikdensko_math.html)
+- [Плевен, 4. клас 2013](https://smb-pleven.com/files/vms4las_2013.pdf)
+- [Плевен, 7. клас 2014](https://smb-pleven.com/files/7klas.rar)
+
+### smb-ruse.com
+
+- [key-1-6.pdf с. 1](https://smb-ruse.com/wp-content/uploads/2023/04/Отговори-ВМС_22.04.2023.pdf#page=1)
+- [Русе, 2005](https://smb-ruse.com/Zadachi.htm)
+- [документа с отговори](https://smb-ruse.com/Otgovori_22_04_07.doc)
+
+### suivanvazov.com
+
+- [copy-12-pleven.pdf](https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=1)
+- [Ръководството за оценяване](https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9)
+
+### web.archive.org
+
+- [2005](https://web.archive.org/web/20050522232817id_/http://smb-ruse.com:80/Zadachi.htm)
+- [2007](https://web.archive.org/web/20070517015132id_/http://smb-ruse.com:80/Otgovori_22_04_07.doc)
+- [2008 г.](https://web.archive.org/web/20081214222257id_/http://iztok-smb.hit.bg:80/VMS2008.pdf)
+- [Страницата за 2007 г.](https://web.archive.org/web/20071210221017id_/http://iztok-smb.hit.bg:80/systezania.html)
+- [Страницата на организатора за 2008 г.](https://web.archive.org/web/20081214222257id_/http://iztok-smb.hit.bg:80/systezania.html)
+- [Съобщението от 2007 г.](https://web.archive.org/web/20070517015132id_/http://smb-ruse.com:80/)
+- [архива на СМБ – Русе от 2005 г.](https://web.archive.org/web/20050522232817id_/http://smb-ruse.com:80/)
+
+### www.suivanvazov.com
+
+- [2019 г.](https://www.suivanvazov.com/velikdensko-matematichesko-sastezanie-20-04-2019-g-ot-10-00-chasa/)
+- [Изданието от 2017 г.](https://www.suivanvazov.com/velikdensko-matematichesko-sastezanie-22-04-2017-g/)
+- [публикацията на училището в Плевен за 23.04.2016 г.](https://www.suivanvazov.com/velikdensko-matematichesko-sastezanie-23-04-2016-g/)
+- [училищния протокол](https://www.suivanvazov.com/wp-content/uploads/2011/04/Klasirane_XII_klas.pdf#page=1)

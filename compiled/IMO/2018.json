@@ -1,0 +1,1822 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 2018,
+  "problems": [
+    {
+      "id": "IMO-2018-FINAL-01",
+      "title": "Успоредност на хорда и основа на равнобедрен триъгълник",
+      "topic": "Успоредност на хорда и основа на равнобедрен триъгълник",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Нека Γ е описаната около остроъгълен триъгълник ABC окръжност. Точките D и E лежат съответно върху отсечките AB и AC така, че AD = AE. Симетралите на BD и CE пресичат малките дъги AB и AC от Γ съответно в точки F и G. Да се докаже, че правите DE и FG са успоредни или съвпадат.",
+      "answer": "\\(DE\\) и \\(FG\\) са успоредни или съвпадат.",
+      "solution": "Нека \\(P\\) е средата на малката дъга \\(BC\\). Тогава \\(AP\\perp DE\\). Нека \\(K,L\\) са вторите пресечни точки на \\(FD,GE\\) с Γ. От \\(FB=FD\\) следва \\(\\angle AKF=\\angle ABF=\\angle FDB=\\angle ADK\\), т.е. \\(AK=AD\\). Аналогично \\(AL=AE\\), значи \\(AK=AL\\).\n\nРавните ъгли при \\(B,D\\) дават за малките дъги \\(AF=BF+AK=BF+AL\\), т.е. \\(BF=LF\\). Аналогично \\(CG=GK\\). По мярка на дъги \\(\\angle (AP,FG)=(AF+PG)/2=(KL+LB+BC+CK)/4=90^\\circ\\). Следователно и двете прави са перпендикулярни на \\(AP\\).",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2018-FINAL-01-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2018-FINAL-01-solution1.png",
+          "role": "solution",
+          "alt": "Помощните точки P, K и L на окръжността.",
+          "width": 540,
+          "height": 495
+        }
+      ]
+    },
+    {
+      "id": "IMO-2018-FINAL-02",
+      "title": "Периодична редица с произведение на два съседни члена",
+      "topic": "Периодична редица с произведение на два съседни члена",
+      "isWordProblem": false,
+      "type": "patterns",
+      "problemTypes": [
+        "B1",
+        "E2",
+        "B5"
+      ],
+      "statement": "7 точки. Да се намерят всички цели числа n ≥3, за които съществуват реални числа \\(a_1,a_2,\\ldots ,a_{n+2}\\), такива, че \\(a_{n+1}=a_1,a_{n+2}=a_2\\) и \\(a_i a_{i+1}+1=a_{i+2}\\) за i = 1, 2, …, n.",
+      "answer": "Всички кратни на 3.",
+      "solution": "Повтарянето на \\(-1,-1,2\\) работи. Обратно, продължаваме периодично. Два поредни положителни члена дават след тях само членове над 1 и после строго растене, невъзможно. Нула пък би дала две поредни единици.\n\nПри редуване на знаците от \\(a_i<0<a_{i+1}\\) следва \\(a_i a_{i+1}+1=a_{i+2}<0<a_{i+3}=a_{i+1}a_{i+2}+1\\), т.е. \\(a_i<a_{i+2}\\). Отрицателните членове растат строго, пак невъзможно.\n\nЗначи някои \\(a_i,a_{i+1}\\) са отрицателни, \\(a_{i+2}>1\\) и \\(a_{i+3}<0\\). Тогава \\(a_{i+4}<1<a_{i+2}\\) и \\(a_{i+5}-a_{i+4}=a_{i+3}(a_{i+4}-a_{i+2})>0\\). Понеже два положителни поред са невъзможни, \\(a_{i+4}<0\\). Знаците повтарят тройката минус, минус, плюс, откъдето \\(3\\mid n\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2018-FINAL-03",
+      "title": "Триъгълник анти-Паскал от 2018 реда",
+      "topic": "Триъгълник анти-Паскал от 2018 реда",
+      "isWordProblem": false,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "B3",
+        "B5"
+      ],
+      "statement": "7 точки. Равностранен триъгълен масив от числа се нарича триъгълник анти-Паскал, ако притежава следното свойство: всяко число, което не е в последния ред, е равно на абсолютната стойност на разликата на двете числа непосредствено под него. Пример за триъгълник анти-Паскал с четири реда с целите числа от 1 до 10 е показан на фигурата. Съществува ли триъгълник анти-Паскал с 2018 реда, който съдържа всяко цяло число от 1 до 1 + 2 + … + 2018?",
+      "answer": "Не.",
+      "solution": "Нека \\(n=2018\\) и \\(a_1\\) е върхът. Под него има числа \\(a_2,b_2=a_1+a_2\\). Под \\(b_2\\) има \\(a_3,b_3=a_1+a_2+a_3\\) и т.н. Тогава \\(b_n=a_1+\\ldots +a_n\\le n(n+1)/2\\). Понеже \\(a_i\\) са различни естествени числа, те са точно \\(1,\\ldots ,n\\).\n\nОт двете страни на последната двойка остават два долни подтриъгълника. Поне единият е с \\(l\\ge (n-2)/2\\) реда. В него няма никое \\(a_i\\), понеже избраните двойки по пътя надолу са извън него. Същата процедура в него дава число поне \\((n+1)+\\ldots +(n+l)=l(2n+l+1)/2\\ge 5n(n-2)/8\\). За \\(n=2018\\) това надхвърля \\(n(n+1)/2\\), противоречие.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 2,
+          "images": [
+            "IMO-2018-FINAL-03-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2018-FINAL-03-question1.png",
+          "role": "question",
+          "alt": "Пример с редове 4, после 2 и 6, после 5, 7 и 1, накрая 8, 3, 10 и 9.",
+          "width": 279,
+          "height": 249
+        },
+        {
+          "assetId": "IMO-2018-FINAL-03-solution2.png",
+          "role": "solution",
+          "alt": "Спускането от върха и останалите два долни подтриъгълника.",
+          "width": 1056,
+          "height": 372
+        }
+      ]
+    },
+    {
+      "id": "IMO-2018-FINAL-04",
+      "title": "Червени и сини камъни върху 400 възела",
+      "topic": "Червени и сини камъни върху 400 възела",
+      "isWordProblem": true,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "B3",
+        "B5"
+      ],
+      "statement": "7 точки. Точка (x, y) в равнината, където x и y са естествени числа, ненадминаващи 20, се нарича възел. Първоначално всичките 400 възела са незаети. Мария и Иван последователно правят ходове, поставяйки камъни във възлите, като Мария започва първа. Когато Мария е на ход, тя поставя нов червен камък в незает възел така, че разстоянието между кои да е два възела, заети от червени камъни, да не е равно на \\(\\sqrt5\\). Когато Иван е на ход, той поставя нов син камък в незает възел. (Възел, зает от син камък, може да е на всякакво разстояние от зает възел.) Играта свършва, когато някой от играчите не може да направи ход. Да се намери максималното число K, за което Мария може да постави поне K червени камъка, както и да играе Иван.",
+      "answer": "\\(K=100\\).",
+      "solution": "Оцветяваме шахматно. Мария може да избира само черни възли, защото преместване на разстояние \\(\\sqrt5\\) сменя цвета. Има 200 черни и преди стотния ѝ ход са заети най-много 198.\n\nЗа обратната оценка делим решетката на квадрати \\(4×4\\). Както на чертежа всеки се дели на четири цикъла от по четири възела с разстояние \\(\\sqrt5\\) между съседите. След първия червен камък в цикъл Иван заема срещуположния възел. Другите два вече са забранени за Мария. Значи във всеки от стоте цикъла има най-много един червен камък.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 2,
+          "images": [
+            "IMO-2018-FINAL-04-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2018-FINAL-04-solution1.png",
+          "role": "solution",
+          "alt": "Разделяне на дъската на четворки и избор на противоположен възел.",
+          "width": 1356,
+          "height": 333
+        }
+      ]
+    },
+    {
+      "id": "IMO-2018-FINAL-05",
+      "title": "Кога редицата от знаменатели става постоянна",
+      "topic": "Кога редицата от знаменатели става постоянна",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "B1",
+        "B5"
+      ],
+      "statement": "7 точки. Нека \\(a_1,a_2\\), … е безкрайна редица от естествени числа. Известно, че съществува цяло число N > 1, такова, че за всяко n ≥N числото \\(\\frac{a_1}{a_2}+\\frac{a_2}{a_3}+\\ldots +\\frac{a_{n-1}}{a_n}+\\frac{a_n}{a_1}\\) е цяло. Да се докаже, че съществува естествено число M, такова, че \\(a_m=a_{m+1}\\) за всяко m ≥M.",
+      "answer": "От някой индекс нататък редицата е постоянна.",
+      "solution": "Нека \\(b/c+(c-b)/a=q\\) е цяло. Тогава \\(ab=c(aq+b-c)\\) и \\(c^2-bc=a(cq-b)\\). Значи при \\(\\gcd(a,c)=1\\) имаме \\(c\\mid b\\), а при \\(\\gcd(a,b,c)=1\\) имаме \\(\\gcd(a,b)=1\\), защото общ делител на \\(a,b\\) дели и \\(c^2\\).\n\nРазликата на два поредни сбора е \\(a_n/a_{n+1}+(a_{n+1}-a_n)/a_1\\), цяло за \\(n\\ge N\\). Делим тройката \\(a_1,a_n,a_{n+1}\\) на общия ѝ най-голям делител. Вторият извод дава, че този делител е \\(d_n=\\gcd(a_1,a_n)\\). Значи \\(d_n\\mid d_{n+1}\\) и понеже е ограничен, се установява на \\(d\\).\n\nТогава \\(\\gcd(a_1/d,a_{n+1}/d)=1\\), затова първият извод дава \\(a_{n+1}/d\\mid a_n/d\\). Редицата е ненарастваща от естествени числа и става постоянна.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2018-FINAL-06",
+      "title": "Сбор на два ъгъла при вътрешна точка",
+      "topic": "Сбор на два ъгъла при вътрешна точка",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Даден е изпъкнал четириъгълник ABCD, за който AB · CD = BC · DA. Точка X е вътрешна за ABCD и е такава, че ∠XAB = ∠XCD и ∠XBC = ∠XDA. Да се докаже, че ∠BXA + ∠DXC = 180◦.",
+      "answer": "\\(\\angle BXA+\\angle DXC=180^\\circ\\).",
+      "solution": "Отразяваме \\(B\\) спрямо ъглополовящата на \\(AXC\\) в \\(B'\\). Стига да докажем, че \\(XB'\\) и \\(XD\\) са противоположни. Иначе на лъча \\(XB'\\) вземаме \\(E\\) с \\(XE\\cdot XB=XA\\cdot XC\\). Тогава \\(AXE\\sim BXC\\), \\(CXE\\sim BXA\\). От \\(\\angle XCE+\\angle XCD=\\angle XBA+\\angle XAB<180^\\circ\\) и аналогично при \\(A\\) следва, че \\(X\\) е вътре в ъглите \\(ECD,EAD\\), но само в единия от триъгълниците \\(ECD,EAD\\).\n\nОт подобията \\(XA\\cdot BC=XB\\cdot AE\\) и \\(XB\\cdot CE=XC\\cdot AB\\). С условието получаваме \\((XA\\cdot DE)/(AD\\cdot AE)=(XC\\cdot DE)/(CD\\cdot CE)\\).\n\nЛема. При \\(X\\) вътре в \\(QPR\\) като ъгъл и \\(\\angle QPX=\\angle PRX\\) числото \\((PX\\cdot QR)/(PQ\\cdot PR)\\) е под 1 точно когато \\(X\\) е вътре в триъгълника. Наистина \\(X\\) лежи на дъгата от \\(P\\) до \\(R\\) на окръжността, допираща \\(PQ\\) в \\(P\\). Второто ѝ пресичане с \\(QR\\) е \\(Y\\), при допиране \\(Y=R\\). По подобие \\(PY=PQ\\cdot PR/QR\\).\n\nНа дъгата \\(PX<PY\\) точно в ивицата между \\(PQ\\) и успоредната през \\(Y\\) поради симетрията на хордите. Ако \\(Y\\) е на отсечката \\(QR\\), в ивицата и в триъгълника е частта до \\(Y\\). Ако е след \\(R\\), цялата вътрешна дъга е в двете. Прилагаме лемата за \\((P,Q,R)=(A,E,D)\\) и \\((C,D,E)\\), понеже \\(\\angle EAX=\\angle XBC=\\angle ADX\\) и \\(\\angle DCX=\\angle XAB=\\angle CEX\\). Точно едно от равните отношения е под 1, противоречие.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2018-FINAL-06-solution1.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2018-FINAL-06-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2018-FINAL-06-solution1.png",
+          "role": "solution",
+          "alt": "Отражението B′ и точка E на лъча XB′.",
+          "width": 522,
+          "height": 468
+        },
+        {
+          "assetId": "IMO-2018-FINAL-06-solution2.png",
+          "role": "solution",
+          "alt": "Двата случая за втората пресечна точка Y.",
+          "width": 993,
+          "height": 393
+        }
+      ]
+    },
+    {
+      "id": "IMO-2018-SELECTION-01",
+      "title": "Полином и сбор на реципрочни числа",
+      "topic": "Полином и сбор на реципрочни числа",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E2",
+        "B5"
+      ],
+      "statement": "Нека \\(a_1,a_2,\\ldots,a_n\\), k и M са естествени числа, за които \\(\\frac1{a_1}+\\frac1{a_2}+\\cdots+\\frac1{a_n}=k\\) и \\(a_1a_2\\ldots a_n\\) = M. Да се докаже, че ако M > 1, то полиномът f(x) = \\(M(x+1)^k-(x+a_1)(x+a_2)\\ldots(x+a_n)\\) няма положителни корени.",
+      "answer": "Няма положителни корени.",
+      "solution": "За всеки множител сравняваме \\(a_i(1+x)^{1/a_i}\\) с \\(a_i+x\\).\n\nС. 1 · 2/3\n\nС. 1 · 3/3",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2018-SELECTION-01-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2018-SELECTION-01-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2018-SELECTION-01-solution3.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2018-SELECTION-01-solution1.png",
+          "role": "solution",
+          "alt": "Полином и сбор на реципрочни числа · решение, с. 1, част 1 от 3.",
+          "width": 1633,
+          "height": 179
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-01-solution2.png",
+          "role": "solution",
+          "alt": "Полином и сбор на реципрочни числа · решение, с. 1, част 2 от 3.",
+          "width": 1273,
+          "height": 210
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-01-solution3.png",
+          "role": "solution",
+          "alt": "Полином и сбор на реципрочни числа · решение, с. 1, част 3 от 3.",
+          "width": 1628,
+          "height": 213
+        }
+      ]
+    },
+    {
+      "id": "IMO-2018-SELECTION-02",
+      "title": "Център върху медиана",
+      "topic": "Център върху медиана",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Нека H и O са съответно ортоцентърът и центърът на описаната около разностранен остроъгълен триъгълник ABC окръжност. Правата OA пресича височините BH и CH съответно в точки P и Q. Да се докаже, че центърът на описаната около △PQH окръжност лежи върху медиана на △ABC.",
+      "answer": "Центърът лежи на медианата от A.",
+      "solution": "Свързваме точките върху височините с диаметър на помощна окръжност.\n\nС. 1 · 2/3\n\nС. 1 · 3/3",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2018-SELECTION-02-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2018-SELECTION-02-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2018-SELECTION-02-solution3.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2018-SELECTION-02-solution1.png",
+          "role": "solution",
+          "alt": "Център върху медиана · решение, с. 1, част 1 от 3.",
+          "width": 1361,
+          "height": 224
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-02-solution2.png",
+          "role": "solution",
+          "alt": "Център върху медиана · решение, с. 1, част 2 от 3.",
+          "width": 1631,
+          "height": 225
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-02-solution3.png",
+          "role": "solution",
+          "alt": "Център върху медиана · решение, с. 1, част 3 от 3.",
+          "width": 1629,
+          "height": 238
+        }
+      ]
+    },
+    {
+      "id": "IMO-2018-SELECTION-03",
+      "title": "Дроб със суми и разлики на прости числа",
+      "topic": "Дроб със суми и разлики на прости числа",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "statement": "Да се намерят всички двойки (p, q) от прости числа, за които числото \\(\\frac{(p+q)^{p+q}(p-q)^{p-q}-1}{(p+q)^{p-q}(p-q)^{p+q}-1}\\) е цяло.",
+      "answer": "(p, q) = (3, 2).",
+      "solution": "Означаваме числителя с M и разглеждаме простите му делители.\n\nС. 2 · 2/7\n\nС. 2 · 3/7\n\nС. 2 · 4/7\n\nС. 2 · 5/7\n\nС. 2 · 6/7\n\nС. 2 · 7/7",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2018-SELECTION-03-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2018-SELECTION-03-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2018-SELECTION-03-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2018-SELECTION-03-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2018-SELECTION-03-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2018-SELECTION-03-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2018-SELECTION-03-solution7.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2018-SELECTION-03-solution1.png",
+          "role": "solution",
+          "alt": "Дроб със суми и разлики на прости числа · решение, с. 2, част 1 от 7.",
+          "width": 1630,
+          "height": 221
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-03-solution2.png",
+          "role": "solution",
+          "alt": "Дроб със суми и разлики на прости числа · решение, с. 2, част 2 от 7.",
+          "width": 1631,
+          "height": 234
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-03-solution3.png",
+          "role": "solution",
+          "alt": "Дроб със суми и разлики на прости числа · решение, с. 2, част 3 от 7.",
+          "width": 1631,
+          "height": 204
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-03-solution4.png",
+          "role": "solution",
+          "alt": "Дроб със суми и разлики на прости числа · решение, с. 2, част 4 от 7.",
+          "width": 1631,
+          "height": 190
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-03-solution5.png",
+          "role": "solution",
+          "alt": "Дроб със суми и разлики на прости числа · решение, с. 2, част 5 от 7.",
+          "width": 1630,
+          "height": 173
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-03-solution6.png",
+          "role": "solution",
+          "alt": "Дроб със суми и разлики на прости числа · решение, с. 2, част 6 от 7.",
+          "width": 1192,
+          "height": 163
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-03-solution7.png",
+          "role": "solution",
+          "alt": "Дроб със суми и разлики на прости числа · решение, с. 2, част 7 от 7.",
+          "width": 1632,
+          "height": 91
+        }
+      ]
+    },
+    {
+      "id": "IMO-2018-SELECTION-04",
+      "title": "Сър Алекс и деветте клетки",
+      "topic": "Сър Алекс и деветте клетки",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "B2",
+        "B5",
+        "D2",
+        "E5"
+      ],
+      "statement": "Сър Алекс играе следната игра върху ред с 9 клетки. В началото всички клетки са празни. На всеки ход, сър Алекс има право да извърши една от следните операции: (1) да избере число от вида \\(2^j\\), където j е цяло неотрицателно число, и да го постави в празна клетка; (2) да избере две (не непременно съседни) клетки с едно и също число \\(2^i\\) в тях, да замени числото в едната клетка с \\(2^{i+1}\\) и да изтрие числото в другата клетка (т.е. тя остава празна). В края на играта една клетка съдържа числото \\(2^n\\), където n е естествено число, а останалите са празни. Да се намери максималният брой ходове, които сър Алекс може да е направил.",
+      "answer": "\\(2\\sum_{j=0}^{8}\\binom nj-1\\).",
+      "solution": "Решаваме по-общата задача за k клетки и различаваме вмъкване и сливане.\n\nС. 3 · 2/10\n\nС. 3 · 3/10\n\nС. 3 · 4/10\n\nС. 3 · 5/10\n\nС. 3 · 6/10\n\nС. 3 · 7/10\n\nС. 3 · 8/10\n\nС. 3 · 9/10\n\nС. 3 · 10/10",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2018-SELECTION-04-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2018-SELECTION-04-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2018-SELECTION-04-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2018-SELECTION-04-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2018-SELECTION-04-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2018-SELECTION-04-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2018-SELECTION-04-solution7.png"
+          ]
+        },
+        {
+          "step": 8,
+          "images": [
+            "IMO-2018-SELECTION-04-solution8.png"
+          ]
+        },
+        {
+          "step": 9,
+          "images": [
+            "IMO-2018-SELECTION-04-solution9.png"
+          ]
+        },
+        {
+          "step": 10,
+          "images": [
+            "IMO-2018-SELECTION-04-solution10.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2018-SELECTION-04-solution1.png",
+          "role": "solution",
+          "alt": "Сър Алекс и деветте клетки · решение, с. 2, част 1 от 10.",
+          "width": 1628,
+          "height": 118
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-04-solution2.png",
+          "role": "solution",
+          "alt": "Сър Алекс и деветте клетки · решение, с. 3, част 2 от 10.",
+          "width": 1633,
+          "height": 226
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-04-solution3.png",
+          "role": "solution",
+          "alt": "Сър Алекс и деветте клетки · решение, с. 3, част 3 от 10.",
+          "width": 1632,
+          "height": 223
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-04-solution4.png",
+          "role": "solution",
+          "alt": "Сър Алекс и деветте клетки · решение, с. 3, част 4 от 10.",
+          "width": 1632,
+          "height": 225
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-04-solution5.png",
+          "role": "solution",
+          "alt": "Сър Алекс и деветте клетки · решение, с. 3, част 5 от 10.",
+          "width": 1632,
+          "height": 222
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-04-solution6.png",
+          "role": "solution",
+          "alt": "Сър Алекс и деветте клетки · решение, с. 3, част 6 от 10.",
+          "width": 1632,
+          "height": 235
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-04-solution7.png",
+          "role": "solution",
+          "alt": "Сър Алекс и деветте клетки · решение, с. 3, част 7 от 10.",
+          "width": 1630,
+          "height": 235
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-04-solution8.png",
+          "role": "solution",
+          "alt": "Сър Алекс и деветте клетки · решение, с. 3, част 8 от 10.",
+          "width": 1048,
+          "height": 177
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-04-solution9.png",
+          "role": "solution",
+          "alt": "Сър Алекс и деветте клетки · решение, с. 3, част 9 от 10.",
+          "width": 822,
+          "height": 173
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-04-solution10.png",
+          "role": "solution",
+          "alt": "Сър Алекс и деветте клетки · решение, с. 3, част 10 от 10.",
+          "width": 896,
+          "height": 118
+        }
+      ]
+    },
+    {
+      "id": "IMO-2018-SELECTION-05",
+      "title": "Циклични сборове по модул n",
+      "topic": "Циклични сборове по модул n",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "B1",
+        "B5"
+      ],
+      "statement": "Да се намерят всички естествени числа n ≥2 със следното свойство: за всеки набор \\(a_1,a_2,\\ldots,a_n\\) от цели числа, чиято сума не се дели на n, съществува индекс i, 1 ≤i ≤n, за който никое от числата \\(a_i,a_i+a_{i+1},\\ldots,a_i+a_{i+1}+\\cdots+a_{i+n-1}\\) не се дели на n. (Индексите се пресмятат по модул n, т.е. \\(a_j=a_{j-n}\\) при j > n.)",
+      "answer": "Всички прости числа.",
+      "solution": "Проверяваме отделно съставните и простите модули.\n\nС. 4 · 2/5\n\nС. 4 · 3/5\n\nС. 4 · 4/5\n\nС. 4 · 5/5",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2018-SELECTION-05-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2018-SELECTION-05-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2018-SELECTION-05-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2018-SELECTION-05-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2018-SELECTION-05-solution5.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2018-SELECTION-05-solution1.png",
+          "role": "solution",
+          "alt": "Циклични сборове по модул n · решение, с. 4, част 1 от 5.",
+          "width": 1632,
+          "height": 226
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-05-solution2.png",
+          "role": "solution",
+          "alt": "Циклични сборове по модул n · решение, с. 4, част 2 от 5.",
+          "width": 1633,
+          "height": 224
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-05-solution3.png",
+          "role": "solution",
+          "alt": "Циклични сборове по модул n · решение, с. 4, част 3 от 5.",
+          "width": 1631,
+          "height": 197
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-05-solution4.png",
+          "role": "solution",
+          "alt": "Циклични сборове по модул n · решение, с. 4, част 4 от 5.",
+          "width": 1134,
+          "height": 117
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-05-solution5.png",
+          "role": "solution",
+          "alt": "Циклични сборове по модул n · решение, с. 4, част 5 от 5.",
+          "width": 1631,
+          "height": 88
+        }
+      ]
+    },
+    {
+      "id": "IMO-2018-SELECTION-06",
+      "title": "Сравнение на стойности на функция",
+      "topic": "Сравнение на стойности на функция",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "B5"
+      ],
+      "statement": "Нека f : ℝ → ℝ е функция, която има следното свойство: (∗) за всички x, y ∈ ℝ, такива, че (f(x) + y)(f(y) + x) > 0, е изпълнено f(x) + y = f(y) + x. Да се докаже, че f(x) + y ≤f(y) + x винаги, когато x > y.",
+      "answer": "Неравенството е изпълнено.",
+      "solution": "Въвеждаме g(x) = x − f(x) и преформулираме условието за едноименни знаци.\n\nС. 4 · 2/10\n\nС. 4 · 3/10\n\nС. 4 · 4/10\n\nС. 5 · 5/10\n\nС. 5 · 6/10\n\nС. 5 · 7/10\n\nС. 5 · 8/10\n\nС. 5 · 9/10\n\nС. 5 · 10/10",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2018-SELECTION-06-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2018-SELECTION-06-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2018-SELECTION-06-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2018-SELECTION-06-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2018-SELECTION-06-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2018-SELECTION-06-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2018-SELECTION-06-solution7.png"
+          ]
+        },
+        {
+          "step": 8,
+          "images": [
+            "IMO-2018-SELECTION-06-solution8.png"
+          ]
+        },
+        {
+          "step": 9,
+          "images": [
+            "IMO-2018-SELECTION-06-solution9.png"
+          ]
+        },
+        {
+          "step": 10,
+          "images": [
+            "IMO-2018-SELECTION-06-solution10.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2018-SELECTION-06-solution1.png",
+          "role": "solution",
+          "alt": "Сравнение на стойности на функция · решение, с. 4, част 1 от 10.",
+          "width": 1526,
+          "height": 201
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-06-solution2.png",
+          "role": "solution",
+          "alt": "Сравнение на стойности на функция · решение, с. 4, част 2 от 10.",
+          "width": 1631,
+          "height": 228
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-06-solution3.png",
+          "role": "solution",
+          "alt": "Сравнение на стойности на функция · решение, с. 4, част 3 от 10.",
+          "width": 1631,
+          "height": 184
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-06-solution4.png",
+          "role": "solution",
+          "alt": "Сравнение на стойности на функция · решение, с. 4, част 4 от 10.",
+          "width": 1433,
+          "height": 133
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-06-solution5.png",
+          "role": "solution",
+          "alt": "Сравнение на стойности на функция · решение, с. 5, част 5 от 10.",
+          "width": 1631,
+          "height": 228
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-06-solution6.png",
+          "role": "solution",
+          "alt": "Сравнение на стойности на функция · решение, с. 5, част 6 от 10.",
+          "width": 1631,
+          "height": 236
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-06-solution7.png",
+          "role": "solution",
+          "alt": "Сравнение на стойности на функция · решение, с. 5, част 7 от 10.",
+          "width": 1632,
+          "height": 237
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-06-solution8.png",
+          "role": "solution",
+          "alt": "Сравнение на стойности на функция · решение, с. 5, част 8 от 10.",
+          "width": 1631,
+          "height": 235
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-06-solution9.png",
+          "role": "solution",
+          "alt": "Сравнение на стойности на функция · решение, с. 5, част 9 от 10.",
+          "width": 1631,
+          "height": 227
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-06-solution10.png",
+          "role": "solution",
+          "alt": "Сравнение на стойности на функция · решение, с. 5, част 10 от 10.",
+          "width": 1631,
+          "height": 174
+        }
+      ]
+    },
+    {
+      "id": "IMO-2018-SELECTION-07",
+      "title": "Огърлица с три вида камъни",
+      "topic": "Огърлица с три вида камъни",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "B5",
+        "D3"
+      ],
+      "statement": "Отворена огърлица може да съдържа рубини, изумруди и сапфири. Разрешени са следните операции: (1) замяна на два последователни рубина с изумруд и сапфир, като изумрудът е вляво; (2) замяна на три последователни изумруда със сапфир и рубин, като сапфирът е вляво; (3) премахване на два последователни сапфира; (4) премахване на рубин, изумруд и сапфир (в този ред последователно отляво-надясно). Разрешени са и обратните на тези четири операции (например добавяне на два последователни сапфира на произволно място е обратната на (3)). Възможно ли е от огърлица от единствен сапфир и никакви други камъни с краен брой разрешени операции да получим огърлица от единствен изумруд и никакви други камъни?",
+      "answer": "Не.",
+      "solution": "За всеки камък определяме стойност и проверяваме как се изменя при разрешените операции.\n\nС. 5 · 2/4\n\nС. 6 · 3/4\n\nС. 6 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2018-SELECTION-07-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2018-SELECTION-07-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2018-SELECTION-07-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2018-SELECTION-07-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2018-SELECTION-07-solution1.png",
+          "role": "solution",
+          "alt": "Огърлица с три вида камъни · решение, с. 5, част 1 от 4.",
+          "width": 1631,
+          "height": 175
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-07-solution2.png",
+          "role": "solution",
+          "alt": "Огърлица с три вида камъни · решение, с. 5, част 2 от 4.",
+          "width": 1579,
+          "height": 82
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-07-solution3.png",
+          "role": "solution",
+          "alt": "Огърлица с три вида камъни · решение, с. 6, част 3 от 4.",
+          "width": 1633,
+          "height": 225
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-07-solution4.png",
+          "role": "solution",
+          "alt": "Огърлица с три вида камъни · решение, с. 6, част 4 от 4.",
+          "width": 1632,
+          "height": 86
+        }
+      ]
+    },
+    {
+      "id": "IMO-2018-SELECTION-08",
+      "title": "Къси рационални числа",
+      "topic": "Къси рационални числа",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "A2",
+        "B5"
+      ],
+      "statement": "Едно рационално число се нарича късо, ако се записва с краен брой десетични цифри. За дадено естествено число m, естественото число t се нарича m-добро, ако съществува число c ∈ {1, 2, . . . , 2018}, такова, че \\(\\frac{10^t-1}{cm}\\) е късо, но никое от числата \\(\\frac{10^k-1}{cm}\\) , 1 ≤k < t, k ∈ ℕ, не е късо. Нека S(m) е множеството от всички m-добри числа за дадено m. Да се намери максималната възможна мощност на S(m), когато m ∈ ℕ.",
+      "answer": "807.",
+      "solution": "Отделяме степените на 2 и 5 от знаменателя и разглеждаме показателя на 10 по останалия модул.\n\nС. 6 · 2/7\n\nС. 6 · 3/7\n\nС. 6 · 4/7\n\nС. 6 · 5/7\n\nС. 6 · 6/7\n\nС. 6 · 7/7",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2018-SELECTION-08-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2018-SELECTION-08-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2018-SELECTION-08-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2018-SELECTION-08-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2018-SELECTION-08-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2018-SELECTION-08-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2018-SELECTION-08-solution7.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2018-SELECTION-08-solution1.png",
+          "role": "solution",
+          "alt": "Къси рационални числа · решение, с. 6, част 1 от 7.",
+          "width": 1631,
+          "height": 203
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-08-solution2.png",
+          "role": "solution",
+          "alt": "Къси рационални числа · решение, с. 6, част 2 от 7.",
+          "width": 1252,
+          "height": 227
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-08-solution3.png",
+          "role": "solution",
+          "alt": "Къси рационални числа · решение, с. 6, част 3 от 7.",
+          "width": 1417,
+          "height": 202
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-08-solution4.png",
+          "role": "solution",
+          "alt": "Къси рационални числа · решение, с. 6, част 4 от 7.",
+          "width": 1632,
+          "height": 181
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-08-solution5.png",
+          "role": "solution",
+          "alt": "Къси рационални числа · решение, с. 6, част 5 от 7.",
+          "width": 1071,
+          "height": 211
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-08-solution6.png",
+          "role": "solution",
+          "alt": "Къси рационални числа · решение, с. 6, част 6 от 7.",
+          "width": 1252,
+          "height": 65
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-08-solution7.png",
+          "role": "solution",
+          "alt": "Къси рационални числа · решение, с. 6, част 7 от 7.",
+          "width": 1371,
+          "height": 46
+        }
+      ]
+    },
+    {
+      "id": "IMO-2018-SELECTION-09",
+      "title": "Успоредник и две окръжности",
+      "topic": "Успоредник и две окръжности",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Равнобедрен триъгълник ABC, AB = AC, е вписан в окръжност ω с център O. Височината през C пресича ω за втори път в точка L. Правата ℓ минава през O и е успоредна на AB. Окръжност ω₁ минава през точките A и O и пресича правите AB, AC, ℓ и окръжността ω за втори път съответно в точки D, E, N и G. Точката H е такава, че ADHE е успоредник. Да се докаже, че H лежи на описаната около триъгълника GLN окръжност.",
+      "answer": "H лежи на описаната около GLN окръжност.",
+      "solution": "Започваме от равенството на ъглите DOE, DAE и BOA.\n\nС. 7 · 2/4\n\nС. 7 · 3/4\n\nС. 7 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2018-SELECTION-09-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2018-SELECTION-09-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2018-SELECTION-09-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2018-SELECTION-09-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2018-SELECTION-09-solution1.png",
+          "role": "solution",
+          "alt": "Успоредник и две окръжности · решение, с. 7, част 1 от 4.",
+          "width": 1630,
+          "height": 234
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-09-solution2.png",
+          "role": "solution",
+          "alt": "Успоредник и две окръжности · решение, с. 7, част 2 от 4.",
+          "width": 1209,
+          "height": 232
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-09-solution3.png",
+          "role": "solution",
+          "alt": "Успоредник и две окръжности · решение, с. 7, част 3 от 4.",
+          "width": 1630,
+          "height": 241
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-09-solution4.png",
+          "role": "solution",
+          "alt": "Успоредник и две окръжности · решение, с. 7, част 4 от 4.",
+          "width": 1631,
+          "height": 172
+        }
+      ]
+    },
+    {
+      "id": "IMO-2018-SELECTION-10",
+      "title": "Перпендикуляр през връх на петоъгълник",
+      "topic": "Перпендикуляр през връх на петоъгълник",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Даден е изпъкнал петоъгълник ABCDE, в който AB = BC = CD, ∠EAB = ∠BCD и ∠EDC = ∠CBA. Да се докаже, че правата през E, перпендикулярна на BC, минава през пресечната точка на диагоналите AC и BD.",
+      "answer": "Перпендикулярът минава през пресечната точка на AC и BD.",
+      "solution": "Разглеждаме симетралите на двата диагонала.\n\nС. 7 · 2/5\n\nС. 7 · 3/5\n\nС. 7 · 4/5\n\nС. 8 · 5/5",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2018-SELECTION-10-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2018-SELECTION-10-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2018-SELECTION-10-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2018-SELECTION-10-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2018-SELECTION-10-solution5.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2018-SELECTION-10-solution1.png",
+          "role": "solution",
+          "alt": "Перпендикуляр през връх на петоъгълник · решение, с. 7, част 1 от 5.",
+          "width": 1630,
+          "height": 224
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-10-solution2.png",
+          "role": "solution",
+          "alt": "Перпендикуляр през връх на петоъгълник · решение, с. 7, част 2 от 5.",
+          "width": 1632,
+          "height": 191
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-10-solution3.png",
+          "role": "solution",
+          "alt": "Перпендикуляр през връх на петоъгълник · решение, с. 7, част 3 от 5.",
+          "width": 1631,
+          "height": 183
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-10-solution4.png",
+          "role": "solution",
+          "alt": "Перпендикуляр през връх на петоъгълник · решение, с. 7, част 4 от 5.",
+          "width": 1067,
+          "height": 99
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-10-solution5.png",
+          "role": "solution",
+          "alt": "Перпендикуляр през връх на петоъгълник · решение, с. 8, част 5 от 5.",
+          "width": 482,
+          "height": 43
+        }
+      ]
+    },
+    {
+      "id": "IMO-2018-SELECTION-11",
+      "title": "Редица от противоположни максимуми",
+      "topic": "Редица от противоположни максимуми",
+      "isWordProblem": false,
+      "type": "patterns",
+      "problemTypes": [
+        "B1",
+        "E2",
+        "B5"
+      ],
+      "statement": "Редицата \\(a_1,a_2,\\ldots\\) от реални числа удовлетворява условието \\(a_n=-\\max_{i+j=n}(a_i+a_j)\\) за всички n > 2017. Да се докаже, че редицата е ограничена.",
+      "answer": "Редицата е ограничена.",
+      "solution": "За удобство поставяме D = 2017 и въвеждаме помощни редици.\n\nС. 8 · 2/3\n\nС. 8 · 3/3",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2018-SELECTION-11-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2018-SELECTION-11-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2018-SELECTION-11-solution3.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2018-SELECTION-11-solution1.png",
+          "role": "solution",
+          "alt": "Редица от противоположни максимуми · решение, с. 8, част 1 от 3.",
+          "width": 1631,
+          "height": 240
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-11-solution2.png",
+          "role": "solution",
+          "alt": "Редица от противоположни максимуми · решение, с. 8, част 2 от 3.",
+          "width": 1579,
+          "height": 231
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-11-solution3.png",
+          "role": "solution",
+          "alt": "Редица от противоположни максимуми · решение, с. 8, част 3 от 3.",
+          "width": 1631,
+          "height": 165
+        }
+      ]
+    },
+    {
+      "id": "IMO-2018-SELECTION-12",
+      "title": "Цветове в слоевете на куб",
+      "topic": "Цветове в слоевете на куб",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "C8",
+        "D2",
+        "B5"
+      ],
+      "statement": "Нека n > 1 е естествено число. Куб с размери n×n×n е съставен от n³ единични кубчета, всяко от които е оцветено в някакъв цвят. За всеки n × n × 1 паралелепипед от куба (във всяка от трите възможни ориентации) разглеждаме множеството от цветове, в които са оцветени кубчетата (n² на брой) на този паралелепипед. По този начин получаваме 3n множества от цветове, разбити на три групи според ориентацията на паралелепипедите. Оказало се, че за всяко множество от цветове във всяка група, същото множество се появява и в двете други групи. Да се намери максималният брой използвани цветове.",
+      "answer": "\\(n(n+1)(2n+1)/6\\).",
+      "solution": "Оценяваме броя на цветовете и описваме конкретно оцветяване, при което се достига границата.\n\nС. 8 · 2/7\n\nС. 8 · 3/7\n\nС. 8 · 4/7\n\nС. 9 · 5/7\n\nС. 9 · 6/7\n\nС. 9 · 7/7",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2018-SELECTION-12-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2018-SELECTION-12-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2018-SELECTION-12-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2018-SELECTION-12-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2018-SELECTION-12-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2018-SELECTION-12-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2018-SELECTION-12-solution7.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2018-SELECTION-12-solution1.png",
+          "role": "solution",
+          "alt": "Цветове в слоевете на куб · решение, с. 8, част 1 от 7.",
+          "width": 1632,
+          "height": 225
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-12-solution2.png",
+          "role": "solution",
+          "alt": "Цветове в слоевете на куб · решение, с. 8, част 2 от 7.",
+          "width": 1628,
+          "height": 215
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-12-solution3.png",
+          "role": "solution",
+          "alt": "Цветове в слоевете на куб · решение, с. 8, част 3 от 7.",
+          "width": 1503,
+          "height": 144
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-12-solution4.png",
+          "role": "solution",
+          "alt": "Цветове в слоевете на куб · решение, с. 8, част 4 от 7.",
+          "width": 1576,
+          "height": 215
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-12-solution5.png",
+          "role": "solution",
+          "alt": "Цветове в слоевете на куб · решение, с. 9, част 5 от 7.",
+          "width": 1322,
+          "height": 211
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-12-solution6.png",
+          "role": "solution",
+          "alt": "Цветове в слоевете на куб · решение, с. 9, част 6 от 7.",
+          "width": 1587,
+          "height": 222
+        },
+        {
+          "assetId": "IMO-2018-SELECTION-12-solution7.png",
+          "role": "solution",
+          "alt": "Цветове в слоевете на куб · решение, с. 9, част 7 от 7.",
+          "width": 386,
+          "height": 87
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-2018-FINAL-01",
+      "paperId": "IMO-2018-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Гърция · G1 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2018/2018_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f4d50ade1aea6b9489bd59c91bced29713f69d6f917b60aa2bafbf06f5bee1cd"
+        },
+        {
+          "label": "Решение, с. 38",
+          "url": "https://www.imo-official.org/assets/documents/problems/2018/IMO2018SL.pdf#page=38",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "92b6a2fde1ba8cc85ec5d6bc5c0adbd4d2b576653a4c9c257df85a2c31599332"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2018-FINAL-02",
+      "paperId": "IMO-2018-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Словакия · A2 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2018/2018_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f4d50ade1aea6b9489bd59c91bced29713f69d6f917b60aa2bafbf06f5bee1cd"
+        },
+        {
+          "label": "Решение, с. 12",
+          "url": "https://www.imo-official.org/assets/documents/problems/2018/IMO2018SL.pdf#page=12",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "92b6a2fde1ba8cc85ec5d6bc5c0adbd4d2b576653a4c9c257df85a2c31599332"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2018-FINAL-03",
+      "paperId": "IMO-2018-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Иран · C4 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2018/2018_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f4d50ade1aea6b9489bd59c91bced29713f69d6f917b60aa2bafbf06f5bee1cd"
+        },
+        {
+          "label": "Решение, с. 29",
+          "url": "https://www.imo-official.org/assets/documents/problems/2018/IMO2018SL.pdf#page=29",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "92b6a2fde1ba8cc85ec5d6bc5c0adbd4d2b576653a4c9c257df85a2c31599332"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2018-FINAL-04",
+      "paperId": "IMO-2018-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Армения · C2 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2018/2018_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f4d50ade1aea6b9489bd59c91bced29713f69d6f917b60aa2bafbf06f5bee1cd"
+        },
+        {
+          "label": "Решение, с. 27",
+          "url": "https://www.imo-official.org/assets/documents/problems/2018/IMO2018SL.pdf#page=27",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "92b6a2fde1ba8cc85ec5d6bc5c0adbd4d2b576653a4c9c257df85a2c31599332"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2018-FINAL-05",
+      "paperId": "IMO-2018-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Монголия · N4 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2018/2018_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f4d50ade1aea6b9489bd59c91bced29713f69d6f917b60aa2bafbf06f5bee1cd"
+        },
+        {
+          "label": "Решение, с. 64",
+          "url": "https://www.imo-official.org/assets/documents/problems/2018/IMO2018SL.pdf#page=64",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "92b6a2fde1ba8cc85ec5d6bc5c0adbd4d2b576653a4c9c257df85a2c31599332"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2018-FINAL-06",
+      "paperId": "IMO-2018-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Полша · G6 · МОМ · решение в превод от английски",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2018/2018_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f4d50ade1aea6b9489bd59c91bced29713f69d6f917b60aa2bafbf06f5bee1cd"
+        },
+        {
+          "label": "Решение, с. 50",
+          "url": "https://www.imo-official.org/assets/documents/problems/2018/IMO2018SL.pdf#page=50",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "92b6a2fde1ba8cc85ec5d6bc5c0adbd4d2b576653a4c9c257df85a2c31599332"
+        },
+        {
+          "label": "Решение, с. 51",
+          "url": "https://www.imo-official.org/assets/documents/problems/2018/IMO2018SL.pdf#page=51",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "92b6a2fde1ba8cc85ec5d6bc5c0adbd4d2b576653a4c9c257df85a2c31599332"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2018-SELECTION-01",
+      "paperId": "IMO-2018-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "becb7a8264a903bdea22c93042794e8b5a0125b4e777bdcdb6b224b2c1d7c8ff"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e2c49a99acfd8f7b8d55ed7caccb95977f431b9d97f2c3c3e74786285977b67d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2018-SELECTION-02",
+      "paperId": "IMO-2018-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "becb7a8264a903bdea22c93042794e8b5a0125b4e777bdcdb6b224b2c1d7c8ff"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e2c49a99acfd8f7b8d55ed7caccb95977f431b9d97f2c3c3e74786285977b67d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2018-SELECTION-03",
+      "paperId": "IMO-2018-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "becb7a8264a903bdea22c93042794e8b5a0125b4e777bdcdb6b224b2c1d7c8ff"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e2c49a99acfd8f7b8d55ed7caccb95977f431b9d97f2c3c3e74786285977b67d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2018-SELECTION-04",
+      "paperId": "IMO-2018-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "becb7a8264a903bdea22c93042794e8b5a0125b4e777bdcdb6b224b2c1d7c8ff"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e2c49a99acfd8f7b8d55ed7caccb95977f431b9d97f2c3c3e74786285977b67d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2018-SELECTION-05",
+      "paperId": "IMO-2018-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "becb7a8264a903bdea22c93042794e8b5a0125b4e777bdcdb6b224b2c1d7c8ff"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e2c49a99acfd8f7b8d55ed7caccb95977f431b9d97f2c3c3e74786285977b67d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2018-SELECTION-06",
+      "paperId": "IMO-2018-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "becb7a8264a903bdea22c93042794e8b5a0125b4e777bdcdb6b224b2c1d7c8ff"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e2c49a99acfd8f7b8d55ed7caccb95977f431b9d97f2c3c3e74786285977b67d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2018-SELECTION-07",
+      "paperId": "IMO-2018-SELECTION",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "becb7a8264a903bdea22c93042794e8b5a0125b4e777bdcdb6b224b2c1d7c8ff"
+        },
+        {
+          "label": "Решение, с. 5",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-reshenia.pdf#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e2c49a99acfd8f7b8d55ed7caccb95977f431b9d97f2c3c3e74786285977b67d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2018-SELECTION-08",
+      "paperId": "IMO-2018-SELECTION",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "becb7a8264a903bdea22c93042794e8b5a0125b4e777bdcdb6b224b2c1d7c8ff"
+        },
+        {
+          "label": "Решение, с. 6",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-reshenia.pdf#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e2c49a99acfd8f7b8d55ed7caccb95977f431b9d97f2c3c3e74786285977b67d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2018-SELECTION-09",
+      "paperId": "IMO-2018-SELECTION",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "becb7a8264a903bdea22c93042794e8b5a0125b4e777bdcdb6b224b2c1d7c8ff"
+        },
+        {
+          "label": "Решение, с. 7",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-reshenia.pdf#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e2c49a99acfd8f7b8d55ed7caccb95977f431b9d97f2c3c3e74786285977b67d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2018-SELECTION-10",
+      "paperId": "IMO-2018-SELECTION",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-zadachi.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "becb7a8264a903bdea22c93042794e8b5a0125b4e777bdcdb6b224b2c1d7c8ff"
+        },
+        {
+          "label": "Решение, с. 7",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-reshenia.pdf#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e2c49a99acfd8f7b8d55ed7caccb95977f431b9d97f2c3c3e74786285977b67d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2018-SELECTION-11",
+      "paperId": "IMO-2018-SELECTION",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-zadachi.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "becb7a8264a903bdea22c93042794e8b5a0125b4e777bdcdb6b224b2c1d7c8ff"
+        },
+        {
+          "label": "Решение, с. 8",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-reshenia.pdf#page=8",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e2c49a99acfd8f7b8d55ed7caccb95977f431b9d97f2c3c3e74786285977b67d"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2018-SELECTION-12",
+      "paperId": "IMO-2018-SELECTION",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-zadachi.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "becb7a8264a903bdea22c93042794e8b5a0125b4e777bdcdb6b224b2c1d7c8ff"
+        },
+        {
+          "label": "Решение, с. 8",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-mom/kontrolni-mom-2018-9-12-klas-reshenia.pdf#page=8",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e2c49a99acfd8f7b8d55ed7caccb95977f431b9d97f2c3c3e74786285977b67d"
+        }
+      ]
+    }
+  ]
+}

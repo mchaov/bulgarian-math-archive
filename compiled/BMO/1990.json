@@ -1,0 +1,338 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 1990,
+  "problems": [
+    {
+      "id": "BMO-1990-FINAL-01",
+      "title": "Рекурентна редица и делимост на 11",
+      "type": "patterns",
+      "topic": "Рекурентна редица и делимост на 11",
+      "problemTypes": [
+        "B1",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(a_1=1\\), \\(a_2=3\\) и \\(a_{n+2}=(n+3)a_{n+1}-(n+2)a_n\\) за всяко n = 1, 2, 3 … . Да се намерят всички числа n, за които \\(a_n\\) се дели на 11.",
+      "responseType": "written",
+      "answer": "n = 4, n = 8 или n ≥ 10.",
+      "solution": "От рекурентната връзка следва, че ако два последователни члена на редицата се делят на 11, то всички следващи членове също се делят на 11. С директна проверка се установява, че \\(a_{10}\\) и \\(a_{11}\\) се делят на 11, а измежду \\(a_1,a_2,\\ldots,a_9\\) на 11 се делят само \\(a_4\\) и \\(a_8\\). Следователно \\(a_n\\) се дели на 11 точно когато n = 4, n = 8 или n ≥ 10.\n\nЗабележка. Друго решение се получава като използваме равенството \\(a_{n+2}-a_{n+1}=(n+2)(a_{n+1}-a_n)\\). Тогава по индукция лесно доказваме, че \\(a_n=1!+2!+\\cdots+n!\\).",
+      "images": []
+    },
+    {
+      "id": "BMO-1990-FINAL-02",
+      "title": "Сбор на коефициенти от квадрат на полином",
+      "type": "algebra",
+      "topic": "Сбор на коефициенти от квадрат на полином",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Разглеждаме полинома, дефиниран чрез равенството \\(a_0+a_1x+a_2x^2+\\cdots+a_{2n}x^{2n}=(1.x+2x^2+\\cdots+nx^n)^2\\). Да се докаже, че \\(a_{n+1}+a_{n+2}+\\cdots+a_{2n}=\\frac{n(n+1)(5n^2+5n+2)}{24}\\).",
+      "responseType": "written",
+      "answer": "\\(\\frac{n(n+1)(5n^2+5n+2)}{24}\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1990-FINAL-02-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1990-FINAL-02-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1990-FINAL-02-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-1990-FINAL-02-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-1990-FINAL-02-solution-05.png"
+          ]
+        }
+      ],
+      "solution": "От стойността на полинома при x = 1 изваждаме сумата на коефициентите на степените до n включително.\n\nС. 39 · 2/5\n\nС. 39 · 3/5\n\nС. 39 · 4/5\n\nС. 39 · 5/5",
+      "images": [
+        {
+          "assetId": "BMO-1990-FINAL-02-solution-01.png",
+          "role": "solution",
+          "width": 1137,
+          "height": 204,
+          "alt": "Доказателство към „Сбор на коефициенти от квадрат на полином“, с. 39, част 1 от 5."
+        },
+        {
+          "assetId": "BMO-1990-FINAL-02-solution-02.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 182,
+          "alt": "Доказателство към „Сбор на коефициенти от квадрат на полином“, с. 39, част 2 от 5."
+        },
+        {
+          "assetId": "BMO-1990-FINAL-02-solution-03.png",
+          "role": "solution",
+          "width": 1125,
+          "height": 175,
+          "alt": "Доказателство към „Сбор на коефициенти от квадрат на полином“, с. 39, част 3 от 5."
+        },
+        {
+          "assetId": "BMO-1990-FINAL-02-solution-04.png",
+          "role": "solution",
+          "width": 887,
+          "height": 162,
+          "alt": "Доказателство към „Сбор на коефициенти от квадрат на полином“, с. 39, част 4 от 5."
+        },
+        {
+          "assetId": "BMO-1990-FINAL-02-solution-05.png",
+          "role": "solution",
+          "width": 1040,
+          "height": 204,
+          "alt": "Доказателство към „Сбор на коефициенти от квадрат на полином“, с. 39, част 5 от 5."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1990-FINAL-03",
+      "title": "Ойлерови прави и педален триъгълник",
+      "type": "geometry",
+      "topic": "Ойлерови прави и педален триъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(A_1B_1C_1\\) е педалният триъгълник на остроъгълен и неравностранен △ABC и нека \\(A_2\\), \\(B_2\\), \\(C_2\\) са допирните точки на вписаната в △\\(A_1B_1C_1\\) окръжност със страните му. Да се докаже, че Ойлеровите прави на △ABC и △\\(A_2B_2C_2\\) съвпадат. Забележка. Педалният триъгълник на даден триъгълник има за върхове петите на височините му. Ойлеровата права на даден триъгълник е правата, определена от ортоцентъра и центъра на описаната окръжност.",
+      "responseType": "written",
+      "answer": "Двете Ойлерови прави съвпадат.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1990-FINAL-03-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1990-FINAL-03-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1990-FINAL-03-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-1990-FINAL-03-solution-04.png"
+          ]
+        }
+      ],
+      "solution": "Използваме, че височините на △ABC са ъглополовящи на педалния триъгълник. Проследяваме центровете и успоредните страни на свързаните триъгълници.\n\nС. 40 · 2/4\n\nС. 40 · 3/4\n\nС. 40 · 4/4",
+      "images": [
+        {
+          "assetId": "BMO-1990-FINAL-03-solution-01.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 196,
+          "alt": "Доказателство към „Ойлерови прави и педален триъгълник“, с. 40, част 1 от 4."
+        },
+        {
+          "assetId": "BMO-1990-FINAL-03-solution-02.png",
+          "role": "solution",
+          "width": 699,
+          "height": 237,
+          "alt": "Доказателство към „Ойлерови прави и педален триъгълник“, с. 40, част 2 от 4."
+        },
+        {
+          "assetId": "BMO-1990-FINAL-03-solution-03.png",
+          "role": "solution",
+          "width": 699,
+          "height": 123,
+          "alt": "Доказателство към „Ойлерови прави и педален триъгълник“, с. 40, част 3 от 4."
+        },
+        {
+          "assetId": "BMO-1990-FINAL-03-solution-04.png",
+          "role": "solution",
+          "width": 398,
+          "height": 366,
+          "alt": "Доказателство към „Ойлерови прави и педален триъгълник“, с. 40, част 4 от 4."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1990-FINAL-04",
+      "title": "Различни стойности при проста разлика на аргументите",
+      "type": "algebra",
+      "topic": "Различни стойности при проста разлика на аргументите",
+      "problemTypes": [
+        "E3",
+        "A5",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери минималният брой елементи на крайно множество A, за което съществува функция f : N → A, (N = {1, 2, 3, … }) със следното свойство: f(i) ≠ f(j) винаги, когато |i −j| е просто число.",
+      "responseType": "written",
+      "answer": "Минималният брой е 4.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1990-FINAL-04-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1990-FINAL-04-solution-02.png"
+          ]
+        }
+      ],
+      "solution": "Доказваме невъзможността да има само три стойности. За четири стойности използваме остатъците при деление на 4.\n\nС. 40 · 2/2",
+      "images": [
+        {
+          "assetId": "BMO-1990-FINAL-04-solution-01.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 206,
+          "alt": "Доказателство към „Различни стойности при проста разлика на аргументите“, с. 40, част 1 от 2."
+        },
+        {
+          "assetId": "BMO-1990-FINAL-04-solution-02.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 74,
+          "alt": "Доказателство към „Различни стойности при проста разлика на аргументите“, с. 40, част 2 от 2."
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-1990-FINAL-01",
+      "paperId": "BMO-1990-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Гърция",
+      "citations": [
+        {
+          "label": "Условие, с. 7",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=7",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 39",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=39",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1990-FINAL-02",
+      "paperId": "BMO-1990-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · България",
+      "citations": [
+        {
+          "label": "Условие, с. 7",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=7",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 39",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=39",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1990-FINAL-03",
+      "paperId": "BMO-1990-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Югославия",
+      "citations": [
+        {
+          "label": "Условие, с. 7",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=7",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 40",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=40",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1990-FINAL-04",
+      "paperId": "BMO-1990-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Румъния",
+      "citations": [
+        {
+          "label": "Условие, с. 7",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=7",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 40",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=40",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    }
+  ]
+}

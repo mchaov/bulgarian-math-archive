@@ -1,0 +1,804 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 2004,
+  "problems": [
+    {
+      "id": "IMO-2004-FINAL-01",
+      "title": "Втора обща точка на две описани окръжности",
+      "topic": "Втора обща точка на две описани окръжности",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Даден е остроъгълен триъгълник \\(ABC\\), за който \\(AB\\ne AC\\). Окръжността с диаметър \\(BC\\) пресича страните \\(AB\\) и \\(AC\\) съответно в точки \\(M\\) и \\(N\\). Нека \\(O\\) е средата на страната \\(BC\\). Ъглополовящите на \\(\\angle BAC\\) и \\(\\angle MON\\) се пресичат в точка \\(R\\). Докажете, че окръжностите, описани около триъгълниците \\(BMR\\) и \\(CNR\\), се пресичат върху страната \\(BC\\).",
+      "answer": "Общата точка е \\(L=AR\\cap BC\\).",
+      "solution": "Понеже \\(O\\) е център на окръжността с диаметър \\(BC\\), ъглополовящата на \\(\\angle MON\\) е симетрала на \\(MN\\). Тя и ъглополовящата на \\(\\angle MAN\\) минават през средата \\(R\\) на дъгата \\(MN\\) от описаната около \\(AMN\\) окръжност, несъдържаща \\(A\\).\n\nЧетириъгълникът \\(MBCN\\) е вписан, затова \\(\\angle MNA=\\angle ABC\\) и \\(\\angle NMA=\\angle ACB\\). Ако \\(L=AR\\cap BC\\), имаме \\(\\angle ARN=\\angle NMA=\\angle ACB\\). Следователно \\(CNRL\\) е вписан. Аналогично \\(BMRL\\) е вписан и двете окръжности минават през \\(L\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2004-FINAL-02",
+      "title": "Полиноми при нулева сума на произведения",
+      "topic": "Полиноми при нулева сума на произведения",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E2",
+        "B5"
+      ],
+      "statement": "Намерете всички полиноми \\(P(x)\\) с реални коефициенти, които удовлетворяват равенството \\(P(a-b)+P(b-c)+P(c-a)=2P(a+b+c)\\) за произволни реални числа \\(a,b,c\\), за които \\(ab+bc+ca=0\\).",
+      "answer": "\\(P(x)=\\alpha x^4+\\beta x^2\\) за произволни реални \\(\\alpha,\\beta\\).",
+      "solution": "Тройката \\((6x,3x,-2x)\\) удовлетворява условието. От \\(P(3x)+P(5x)+P(-8x)=2P(7x)\\) следва за всеки коефициент \\(a_i\\), че \\(a_i(3^i+5^i+(-8)^i-2\\cdot7^i)=0\\). Скобата е отрицателна при нечетно \\(i\\), положителна при четно \\(i\\ge6\\) поради \\((8/7)^6>2\\), единица при 0 и нула при 2 и 4.\n\nЗа \\(P(x)=x^2\\) лявата страна е \\(2(a^2+b^2+c^2)-2(ab+bc+ca)=2(a+b+c)^2\\). За четвъртата степен полагаме \\(U=a^2b^2+b^2c^2+c^2a^2\\), \\(V=a^3b+a^3c+b^3a+b^3c+c^3a+c^3b\\). Разкриването дава \\(2(a^4+b^4+c^4)+6U-4V\\) вляво и \\(2(a^4+b^4+c^4)+4U\\) вдясно.\n\nОт \\((ab+bc+ca)^2=0\\) следва \\(U=-2abc(a+b+c)\\). От \\((a^2+b^2+c^2)(ab+bc+ca)=0\\) следва \\(V=-abc(a+b+c)\\). Значи \\(U=2V\\), както се иска. По линейност всяка посочена комбинация работи.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2004-FINAL-03",
+      "title": "Покриване на правоъгълник с куки",
+      "topic": "Покриване на правоъгълник с куки",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C4",
+        "B2",
+        "A5",
+        "B5"
+      ],
+      "statement": "Да наречем кука фигурата, съставена от шест единични квадратчета, както е показано на диагарамата и всички фигури, получени от нея чрез ротации и отразявания. Намерете всички правоъгълници \\(m\\times n\\), които могат да бъдат покрити с куки така, че: • правоъгълникът е покрит без празнини и припокривания; • никоя част от кука не излиза от правоъгълника.",
+      "answer": "Едното измерение се дели на 4, а другото на 3, или едното се дели на 12, а другото е различно от 1, 2 и 5.",
+      "solution": "Вътрешното квадратче, заградено от една кука, може да се запълни само от друга кука. При преглед на завъртанията и отраженията се получават двойките от чертежа. Наричаме горните три фигури тип \\(A\\), а долните три тип \\(B\\). Всяка има 12 квадратчета, затова \\(12\\mid mn\\).\n\nПри \\(4\\mid m\\) и \\(3\\mid n\\) ползваме правоъгълници \\(4\\times3\\). Ако \\(12\\mid m\\), ширини 1 и 2 са невъзможни. За ширина 5 по края трябва да има части с дължини 2 и 3. Фигурата с край 2 при ъгъла заема четири места на следващия ред и се застъпва с тази с край 3. Всяка друга допустима ширина е \\(3a+4b\\) с неотрицателни цели \\(a,b\\), тъй като 3, 4, 6, 7 и 8 се представят и можем да добавяме 3. Получените ивици се покриват по първия случай.\n\nОстава \\(m=2m_0,n=2n_0\\) с нечетни \\(m_0,n_0\\). Номерираме клетките от долния ляв ъгъл, започвайки от 1. В колоните \\(4t+1\\) оцветяваме нечетните редове, а в колоните \\(4t+3\\) четните. Оцветени са \\(m_0n_0\\) клетки, нечетен брой. По чертежа всяка фигура \\(A\\) покрива 3 оцветени клетки, а всяка \\(B\\) покрива 2 или 4. Следователно фигурите \\(A\\) са нечетен брой.\n\nПри размяна на редове и колони аналогично фигурите \\(B\\) са нечетен брой. Общо са четен брой, откъдето \\(24\\mid mn\\), противоречие. Размяната на \\(m,n\\) не променя условията.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2004-FINAL-03-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2004-FINAL-03-question1.png",
+          "role": "question",
+          "alt": "Кука от шест квадратчета с три в горния ред, две в средния и едно в долния.",
+          "width": 400,
+          "height": 392
+        },
+        {
+          "assetId": "IMO-2004-FINAL-03-solution1.png",
+          "role": "solution",
+          "alt": "Двата реда с по три фигури от съчетани куки, съответно от тип A и тип B.",
+          "width": 956,
+          "height": 600
+        }
+      ]
+    },
+    {
+      "id": "IMO-2004-FINAL-04",
+      "title": "Всяка тройка е триъгълник",
+      "topic": "Всяка тройка е триъгълник",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "C6",
+        "B5"
+      ],
+      "statement": "Нека \\(n\\ge3\\) е естествено число \\(t_1,t_2,\\ldots,t_n\\) са положителни реални числа, за които \\(n^2+1>(t_1+t_2+\\cdots+t_n)\\left(\\frac1{t_1}+\\frac1{t_2}+\\cdots+\\frac1{t_n}\\right)\\). Докажете, че \\(t_i,t_j,t_k\\) са дължини на страни на триъгълник за всички \\(i,j,k\\), за които \\(1\\le i<j<k\\le n\\).",
+      "answer": "За всяка тройка важат строгите неравенства на триъгълника.",
+      "solution": "По симетрия стига \\(t_1<t_2+t_3\\). Произведението е \\(n+\\sum_{i<j}(t_i/t_j+t_j/t_i)\\). Всяка двойка дава поне 2. За двойките \\((1,2),(1,3)\\) използваме \\(1/t_2+1/t_3\\ge2/\\sqrt{t_2t_3}\\) и \\(t_2+t_3\\ge2\\sqrt{t_2t_3}\\).\n\nС \\(a=t_1/\\sqrt{t_2t_3}\\) получаваме \\(n^2+1>2a+2/a+n^2-4\\). От \\(2a+2/a<5\\) следва \\(1/2<a<2\\). Така \\(t_1<2\\sqrt{t_2t_3}\\le t_2+t_3\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2004-FINAL-05",
+      "title": "Вписаност чрез равни разстояния",
+      "topic": "Вписаност чрез равни разстояния",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "В изпъкналия четириъгълник \\(ABCD\\) диагоналът \\(BD\\) не разполовява \\(\\angle ABC\\) и \\(\\angle ADC\\). Точка \\(P\\) от вътрешността на \\(ABCD\\) е такава, че \\(\\angle PBC=\\angle DBA\\) и \\(\\angle PDC=\\angle BDA\\) Докажете, че четириъгълникът \\(ABCD\\) е вписан в окръжност тогава и само тогава, когато \\(AP=CP\\).",
+      "answer": "\\(ABCD\\) е вписан точно при \\(AP=CP\\).",
+      "solution": "Нека \\(P\\) е вътрешна за \\(ABD\\). Правите \\(BP\\) и \\(DP\\) пресичат повторно описаната около \\(ABD\\) окръжност съответно в \\(Q,R\\). По равенството на съответните ъгли \\(RPQ\\sim BPD\\) и \\(RAQ\\sim BCD\\). Следователно \\(RPQA\\) и \\(BPDC\\) са подобни.\n\nРавенството \\(AP=CP\\) означава коефициентът на подобие да е 1, равносилно на \\(RQ=BD\\). За тези хорди това е равносилно на \\(RB\\parallel QD\\), т.е. \\(\\angle BRD=\\angle QDR\\). Но \\(\\angle BRD=\\angle BAD\\), а \\(\\angle QDR=\\angle QDA+\\angle RDA=\\angle PBA+\\angle PDA=\\angle DBC+\\angle BDC=180^\\circ-\\angle BCD\\). Получихме точно критерия за вписаност. Ако \\(P\\) е вътрешна за \\(BCD\\), разменяме \\(A,C\\) и прилагаме същото доказателство.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2004-FINAL-06",
+      "title": "Алтернативно кратно",
+      "topic": "Алтернативно кратно",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A2",
+        "A5",
+        "B5"
+      ],
+      "statement": "Едно естествено число се нарича алтернативно, ако всеки две последователни цифри в неговото десетично представяне са с различна четност. Намерете всички естествени числа \\(n\\), за които съществува алтернативно число, което се дели на \\(n\\).",
+      "answer": "Точно числата, които не се делят на 20.",
+      "solution": "Ако \\(20\\mid n\\), всяко кратно завършва с четна цифра и 0, невъзможно. Обратно, пишем \\(n=2^\\alpha5^\\beta k\\) с \\(\\gcd(k,10)=1\\). Трябва ни алтернативно кратно \\(M\\) с четен брой цифри за частта \\(2^\\alpha5^\\beta\\).\n\nЗа степени на 2 започваме със 72, което се дели точно на \\(2^3\\) като степен на двойката. Ако имаме число с \\(2j\\) цифри и точен показател \\(2j+1\\), добавяме отляво 4. Прибавеното \\(4\\cdot10^{2j}\\) има показател \\(2j+2\\), затова новото число е \\(2^{2j+1}A\\) с нечетно \\(A\\). Избираме следваща цифра \\(d\\) от 1, 3, 5, 7 така, че \\(5d\\equiv4-A\\pmod8\\). Тогава \\(A+5^{2j+1}d\\) е сравнимо с 4 по модул 8 и получаваме точен показател \\(2j+3\\). Това осигурява произволна степен на 2.\n\nАко \\(\\beta>0\\), то \\(\\alpha\\le1\\). За \\(2\\cdot5^\\beta\\) започваме от единици 0. Към блок \\(B\\) от \\(j\\) цифри, делящ се на \\(5^j\\), добавяме отляво цифра \\(d\\) с нужната четност, така че \\(B/5^j+2^jd\\equiv0\\pmod5\\). Петте цифри от дадена четност покриват всички остатъци. Стигаме до четен брой цифри поне \\(\\beta\\), с нечетна водеща цифра и четна последна.\n\nПишем \\(M\\) последователно 1, 2, до \\(k+1\\) пъти. Две числа имат еднакъв остатък по модул \\(k\\). Разликата е повторение на \\(M\\), умножено по степен на 10. Тъй като \\(k\\) е взаимно просто с 10, самото повторение се дели на \\(k\\). То запазва редуването и е кратно на \\(n\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2004-SELECTION-1-01",
+      "title": "Делител на стойностите на полином",
+      "topic": "Делител на стойностите на полином",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E1",
+        "B5"
+      ],
+      "statement": "Нека n е естествено число. Да се намерят всички естествени числа m, за който съществува полином f(x) = \\(a_0+a_1x+\\cdots+a_nx^n,\\ a_n\\ne0\\) с цели коефициенти такъв, че НОД(\\(a_0,a_1,\\ldots a_n,m\\)) = 1 и f(k) се дели на m за всяко цяло число k.",
+      "answer": "Всички делители на n!.",
+      "solution": "Полиномът \\(x(x-1)\\cdots(x-n+1)\\) има водещ коефициент 1 и всяка негова цяла стойност е кратна на n!, както следва от биномиалния коефициент (и при отрицателни аргументи).\n\nОбратно, интерполираме f в точките 0, 1, …, n. Във формулата на Лагранж знаменателят при f(i) е \\((-1)^{n-i}i!(n-i)!\\), който дели n!. Следователно всеки коефициент на n!f е кратен на m. По условието за НОД оттук следва, че m дели n!.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2004-SELECTION-1-02",
+      "title": "Прости числа със свободни от квадрати остатъци",
+      "topic": "Прости числа със свободни от квадрати остатъци",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "statement": "Да се намерят всички прости числа p ≥3 такива, че за всяко просто число q < p числото \\(p-\\lfloor p/q\\rfloor q\\) е свободно от квадрати (едно естествено число е свободно от квадрати, ако не се дели на квадрат на просто число).",
+      "answer": "3, 5, 7 и 13.",
+      "solution": "Проверката до 13 дава точно посочените числа. Нека p > 13. Ако прост делител q на p−4 е по-голям от 4, остатъкът ще е 4. Следователно \\(p-4=3^k\\). Също така p−8 има само прости делители до 8. То не се дели на 2 или 3 и е сравнимо с 2 по модул 3, затова непременно се дели на 5.\n\nОт \\(3^k\\equiv4\\pmod5\\) следва \\(k=2s\\) за нечетно s. Сега \\(p-8=(3^s-2)(3^s+2)\\). Вторият множител е 2 по модул 3 и има само прости делители 5 и 7. Понеже 7 е 1 по модул 3, този множител е кратен на 5. Двата множителя са взаимно прости, а първият е по-голям от 1. Затова 7 дели \\(3^s-2\\). Но степените на 3 по модул 7 дават 2 само при показател, сравним с 2 по модул 6, което противоречи на нечетността на s.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2004-SELECTION-1-03",
+      "title": "Вписана окръжност в единичен квадрат",
+      "topic": "Вписана окръжност в единичен квадрат",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "B5"
+      ],
+      "statement": "Нека r е радиусът на вписаната окръжност на триъгълник, чийто върхове лежат във вътрешността или върху границата на единичен квадрат. Да се намери най-голямата стойност на r.",
+      "answer": "\\((\\sqrt5-1)/4\\).",
+      "solution": "Сравняваме лицата и периметрите с тези на триъгълник, чиято основа съвпада със страна на квадрата.\n\nС. 119 · 2/7\n\nС. 119 · 3/7\n\nС. 119 · 4/7\n\nС. 119 · 5/7\n\nС. 119 · 6/7\n\nС. 119 · 7/7",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2004-SELECTION-1-03-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2004-SELECTION-1-03-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2004-SELECTION-1-03-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2004-SELECTION-1-03-solution4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "IMO-2004-SELECTION-1-03-solution5.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "IMO-2004-SELECTION-1-03-solution6.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "IMO-2004-SELECTION-1-03-solution7.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2004-SELECTION-1-03-solution1.png",
+          "role": "solution",
+          "alt": "Вписана окръжност в единичен квадрат · решение, с. 119, част 1 от 7.",
+          "width": 1168,
+          "height": 245
+        },
+        {
+          "assetId": "IMO-2004-SELECTION-1-03-solution2.png",
+          "role": "solution",
+          "alt": "Вписана окръжност в единичен квадрат · решение, с. 119, част 2 от 7.",
+          "width": 1138,
+          "height": 207
+        },
+        {
+          "assetId": "IMO-2004-SELECTION-1-03-solution3.png",
+          "role": "solution",
+          "alt": "Вписана окръжност в единичен квадрат · решение, с. 119, част 3 от 7.",
+          "width": 1136,
+          "height": 128
+        },
+        {
+          "assetId": "IMO-2004-SELECTION-1-03-solution4.png",
+          "role": "solution",
+          "alt": "Вписана окръжност в единичен квадрат · решение, с. 119, част 4 от 7.",
+          "width": 819,
+          "height": 204
+        },
+        {
+          "assetId": "IMO-2004-SELECTION-1-03-solution5.png",
+          "role": "solution",
+          "alt": "Вписана окръжност в единичен квадрат · решение, с. 119, част 5 от 7.",
+          "width": 909,
+          "height": 140
+        },
+        {
+          "assetId": "IMO-2004-SELECTION-1-03-solution6.png",
+          "role": "solution",
+          "alt": "Вписана окръжност в единичен квадрат · решение, с. 119, част 6 от 7.",
+          "width": 1137,
+          "height": 202
+        },
+        {
+          "assetId": "IMO-2004-SELECTION-1-03-solution7.png",
+          "role": "solution",
+          "alt": "Вписана окръжност в единичен квадрат · решение, с. 119, част 7 от 7.",
+          "width": 339,
+          "height": 93
+        }
+      ]
+    },
+    {
+      "id": "IMO-2004-SELECTION-1-04",
+      "title": "Произведение при сума 2004",
+      "topic": "Произведение при сума 2004",
+      "isWordProblem": false,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "B5",
+        "E1"
+      ],
+      "statement": "Колко най-много може да бъде произведението на различни естествени числа със сума 2004?",
+      "answer": "63! / 11.",
+      "solution": "При фиксиран брой k подреждаме числата във възходящ ред и изваждаме от тях съответно 1, 2, …, k. Остава неотрицателна ненамаляваща редица. Ако крайностите ѝ се различават поне с 2, увеличаваме последния минимум с 1 и намаляваме първия максимум с 1. Редът се запазва, а първоначалното произведение расте, защото доближаваме два различни множителя.\n\nПроверяваме \\(1\\le k\\le62\\), тъй като \\(1+\\cdots+63>2004\\). За всяко k делим \\(2004-k(k+1)/2\\) на k с частно q и остатък r. Оптималният списък е от q+1 до q+k+1 без q+k−r+1. За сравнение на 62-те произведения умножаваме последователно числата в този интервал, като пропускаме посоченото. Най-голямото е при k=61, q=1, r=52, т.е. от 2 до 63 без 11.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2004-SELECTION-1-05",
+      "title": "Четири ортоцентъра",
+      "topic": "Четири ортоцентъра",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C7",
+        "B5"
+      ],
+      "statement": "Нека H е ортоцентъра на триъгълник ABC. Върху описаните окръжности на △BCH, △CAH и △ABH са избрани съответно точки A₁, B₁ и C₁, различни от A, B и C такива, че A₁H = B₁H = C₁H. Нека H₁, H₂ и H₃ са ортоцентровете съответно на △A₁BC, △B₁CA и △C₁AB. Докажете, че △A₁B₁C₁ и △H₁H₂H₃ имат един и същ ортоцентър.",
+      "answer": "Ортоцентърът е общ.",
+      "solution": "Избираме за начало центъра на описаната окръжност и означаваме радиус-векторите с a,b,c. Тогава \\(h=a+b+c\\). Нека \\(u,v,w\\) са векторите от H до \\(A_1,B_1,C_1\\). Те са равни по дължина, затова ортоцентърът на новия триъгълник е \\(h+u+v+w\\).\n\nЦентърът на окръжността BCH е b+c, на разстояние R от B,C,H. Значи \\(|u+a|=R\\). Аналогично \\(|v+b|=|w+c|=R\\). По формулата за ортоцентъра като сума на векторите на върховете минус два пъти вектора на центъра, \\(H_1\\) има вектор \\(h+u+b+c-2(b+c)=u+a\\). Аналогично другите два са v+b и w+c. Сборът на трите дава същия ортоцентър.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2004-SELECTION-1-06",
+      "title": "Изтриване на стълб",
+      "topic": "Изтриване на стълб",
+      "isWordProblem": false,
+      "type": "logic",
+      "problemTypes": [
+        "B2",
+        "D5",
+        "B5"
+      ],
+      "statement": "Във всяка от клетките на таблица n×n е записано по едно число така, че всички редове са различни. Докажете, че съществува стълб, след изтриването на който, в новополучената таблица всички редове са също различни.",
+      "answer": "Такъв стълб съществува.",
+      "solution": "Ако всеки стълб е незаменим, за всеки стълб има два реда, различаващи се само в него. Избираме по една такава двойка и я свързваме с ребро, означено с номера на стълба.\n\nГраф с n върха и n ребра съдържа цикъл. По него всеки означен стълб се променя само веднъж, така че не можем да се върнем към изходния ред. Противоречие.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2004-SELECTION-2-01",
+      "title": "Обща точка на четири окръжности",
+      "topic": "Обща точка на четири окръжности",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "A6",
+        "B5"
+      ],
+      "statement": "В четириъгълник ABCD точките P ∈AC и Q ∈BD са такива, че \\(\\frac{AP}{AC}+\\frac{BQ}{BD}\\) = 1. Правата PQ пресича отсечките AD и BC в точки M и N. Докажете, че описаните окръжности около триъгълниците AMP, BNQ, DMQ и CNP се пресичат в една точка.",
+      "answer": "Четирите окръжности имат обща точка.",
+      "solution": "Нека X е втората обща точка на окръжностите AMP и DMQ. Ако се допираха в M, хомотетия с център M щеше да изпрати A в D и P в Q, откъдето AC и BD биха били успоредни. Работим с насочени ъгли по модул 180°. От вписаността \\(\\angle XPA=\\angle XMA=\\angle XMD=\\angle XQD\\) и \\(\\angle XAP=\\angle XMP=\\angle XMQ=\\angle XDQ\\). Следователно XAP и XDQ са подобни.\n\nТака \\(XP/XQ=AP/DQ=PC/BQ\\), като второто равенство идва от дадената сума. Пряката подобност с център X, която праща A в D и P в Q, праща и C в B поради полученото отношение и противоположните лъчи PC и PA, съответно QB и QD. Оттук \\(\\angle PXC=\\angle QXB=\\angle(PQ,CB)\\) в смисъл на една и съща спирална подобност, пращаща P в C и Q в B. Значи X лежи и на CNP и BNQ.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2004-SELECTION-2-02",
+      "title": "Най-малко сини ребра",
+      "topic": "Най-малко сини ребра",
+      "isWordProblem": false,
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "statement": "Ребрата на пълния граф с 2n върха, n ≥4, са оцветени в синьо и червено така, че няма син триъгълник и няма пълен подграф с червени ребра и n върха. Колко най-малко могат да бъдат сините ребра?",
+      "answer": "10 за n = 4 и n + 5 за n ≥ 5.",
+      "solution": "В синия граф няма триъгълник и независимото число е под n. За n=4 всяка степен е поне 2, иначе след изтриване на върха и съседите му остават поне 6 върха. Сред тях има независима тройка по R(3,3)=6 и с изтрития връх тя дава четворка. Ако ребрата са най-много 9, има връх v от степен 2. След премахването му с двата му съседа остават пет върха без триъгълник и без независима тройка, значи цикъл с пет ребра (всяка степен е 2). Съседите на v не са свързани, значи сборът на степените им е най-много 4. Следователно всеки връх от степен 2 има само такива съседи. Те образуват цикли, а за друга компонента от минимална степен 3 не стигат върхове. Само цикли с общо осем върха без триъгълник имат независима четворка. Пример с 10 ребра е осмоъгълник с диагонали 1–5 и 2–6.\n\nЗа n ≥ 5 при минимална степен 2 има поне 2n ≥ n+5 ребра. При степен 1 махаме върха и съседа му. При изолиран връх махаме него и друг неизолиран връх. Остават 2(n−1) върха без независими n−1 върха, понеже бихме добавили първия. Индукцията дава оценката (при n=5 получаваме дори 11). Два отделни петоъгълника и n−5 отделни ребра я достигат.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2004-SELECTION-2-04",
+      "title": "Хомогенна асоциативна операция",
+      "topic": "Хомогенна асоциативна операция",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E5",
+        "B5"
+      ],
+      "statement": "Да се намерят всички положителни реални числа k, за които съществува функция f : [0, 1]×[0, 1] →[0, 1], изпълняваща следните условия: а) f(f(x, y), z) = f(x, f(y, z)) за всички x, y, z ∈[0, 1]; б) f(x, y) = f(y, x) за всички x, y ∈[0, 1]; в) f(x, 1) = x за всички x ∈[0, 1]; г) f(zx, zy) = \\(z^k f(x,y)\\) за всички x, y, z ∈[0, 1].",
+      "answer": "k = 1 или k = 2.",
+      "solution": "За \\(0\\le x\\le y\\), \\(y>0\\), имаме \\(f(x,y)=y^kf(x/y,1)=xy^{k-1}\\), а \\(f(0,0)=0\\). Нека \\(0<t<1\\). Сравняваме \\(f(f(x,t),t)\\) и \\(f(x,f(t,t))\\) при толкова малко положително x, че \\(x\\le t^k\\) и \\(xt^{k-1}\\le t\\). Получаваме \\(xt^{2(k-1)}=xt^{k(k-1)}\\). Значи (k−1)(k−2)=0. И двата случая са възможни чрез минимума и произведението.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2004-SELECTION-2-05",
+      "title": "Три корена при постоянна сума",
+      "topic": "Три корена при постоянна сума",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "statement": "Да се докаже, че ако a, b, c ≥ 1/3 и a + b + c = 9, то \\(\\sqrt{ab+bc+ca}\\) ≤√a + √ b + √c.",
+      "answer": "Неравенството е вярно, с равенство при a = b = c = 3.",
+      "solution": "След повдигане на квадрат изваждаме двете страни от 27. Трябва \\(\\sum(a-b)^2\\ge2\\sum(\\sqrt a-\\sqrt b)^2\\), като събираме по трите неупорядъчени двойки.\n\nНека a ≥ b ≥ c. Понеже \\(a\\ge3,\\ c\\ge1/3\\), за двойките с a множителят \\((\\sqrt a+\\sqrt b)^2\\) или \\((\\sqrt a+\\sqrt c)^2\\) е поне 16/3. За двойката b,c той е поне 4/3. Недостигът 2/3 се покрива от двойката a,c, защото \\(\\sqrt a-\\sqrt c\\ge\\sqrt b-\\sqrt c\\). Равенството изисква a = c.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2004-SELECTION-2-06",
+      "title": "Бели и черни пулове",
+      "topic": "Бели и черни пулове",
+      "isWordProblem": false,
+      "type": "logic",
+      "problemTypes": [
+        "B2",
+        "B5",
+        "D2"
+      ],
+      "statement": "Дадена е таблица с m реда и n стълба. На един ход се избират няколко празни клетки, никои две от които не лежат в един ред или стълб, поставя се по един бял пул във всяка от избраните клетки и след това във всяка клетка, в чийто ред и стълб има бял пул, се поставя по един черен пул. Играта свършва когато не са възможни повече ходове. Колко най-много бели пулове могат да се поставят?",
+      "answer": "m + n − 1.",
+      "solution": "Щом в ред и стълб вече има бял пул, пресечната им клетка е заета. Затова всеки следващ бял пул заема поне един нов ред или нов стълб. В един и същ ход те са различни за различните бели пулове. Първият пул заема и нов ред, и нов стълб, така че белите са най-много m+n−1.\n\nСлагаме по един бял пул на ход по целия първи ред и после по останалите клетки на първия стълб. Всеки път редът или стълбът е нов и избраната клетка е свободна. След последния ход няма свободна клетка.",
+      "responseType": "written",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-2004-FINAL-01",
+      "paperId": "IMO-2004-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "МОМ 2004 · Румъния · СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 29",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=29",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 122",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=122",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2004-FINAL-02",
+      "paperId": "IMO-2004-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "МОМ 2004 · Корея · СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 29",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=29",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 122",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=122",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2004-FINAL-03",
+      "paperId": "IMO-2004-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "МОМ 2004 · Естония · СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 29",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=29",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 123",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=123",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2004-FINAL-04",
+      "paperId": "IMO-2004-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "МОМ 2004 · Корея · СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 29",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=29",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 124",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=124",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2004-FINAL-05",
+      "paperId": "IMO-2004-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "МОМ 2004 · Полша · СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 30",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=30",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 125",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=125",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2004-FINAL-06",
+      "paperId": "IMO-2004-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "МОМ 2004 · Иран · СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 30",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=30",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 125",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=125",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2004-SELECTION-1-01",
+      "paperId": "IMO-2004-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 26",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=26",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2004-SELECTION-1-02",
+      "paperId": "IMO-2004-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 26",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=26",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2004-SELECTION-1-03",
+      "paperId": "IMO-2004-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 26",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=26",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 119",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=119",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2004-SELECTION-1-04",
+      "paperId": "IMO-2004-SELECTION-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 26",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=26",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2004-SELECTION-1-05",
+      "paperId": "IMO-2004-SELECTION-1",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 26",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=26",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2004-SELECTION-1-06",
+      "paperId": "IMO-2004-SELECTION-1",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 26",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=26",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2004-SELECTION-2-01",
+      "paperId": "IMO-2004-SELECTION-2",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 27",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=27",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2004-SELECTION-2-02",
+      "paperId": "IMO-2004-SELECTION-2",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 27",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=27",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2004-SELECTION-2-04",
+      "paperId": "IMO-2004-SELECTION-2",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 27",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=27",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2004-SELECTION-2-05",
+      "paperId": "IMO-2004-SELECTION-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 27",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=27",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2004-SELECTION-2-06",
+      "paperId": "IMO-2004-SELECTION-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, с. 27",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=27",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    }
+  ]
+}

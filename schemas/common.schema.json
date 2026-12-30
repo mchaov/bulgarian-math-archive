@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "common.schema.json",
+  "title": "Bulgarian Mathematical Archive • Common",
+  "$defs": {
+    "url": {
+      "type": "string",
+      "pattern": "^https?://"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "code": {
+      "type": "string",
+      "pattern": "^[A-Z]+$"
+    },
+    "paperId": {
+      "type": "string",
+      "pattern": "^[A-Z]+-[0-9]{4}-[A-Z0-9-]+$"
+    },
+    "assetId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]+[.]png$"
+    },
+    "collectionIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "period": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "year": {
+              "type": "integer",
+              "minimum": 1000,
+              "maximum": 9999
+            },
+            "season": {
+              "enum": [
+                "Пролет",
+                "Лято",
+                "Есен",
+                "Зима"
+              ]
+            }
+          },
+          "required": [
+            "year",
+            "season"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "year": {
+              "type": "integer",
+              "minimum": 1000,
+              "maximum": 9999
+            },
+            "start": {
+              "type": "string",
+              "format": "date"
+            },
+            "end": {
+              "type": "string",
+              "format": "date"
+            }
+          },
+          "required": [
+            "year",
+            "start",
+            "end"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

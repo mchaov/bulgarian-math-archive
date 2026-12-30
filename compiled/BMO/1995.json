@@ -1,0 +1,407 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 1995,
+  "problems": [
+    {
+      "id": "BMO-1995-FINAL-01",
+      "title": "Последователно прилагане на операция до 1995",
+      "type": "patterns",
+      "topic": "Последователно прилагане на операция до 1995",
+      "problemTypes": [
+        "B1",
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери стойността на израза (… (((2 ∗ 3) ∗ 4) ∗ 5) ∗ … ) ∗ 1995, където \\(x*y=\\frac{x+y}{1+xy}\\) за произволни положителни числа x и y.",
+      "responseType": "written",
+      "answer": "\\(\\frac{1991009}{1991011}\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1995-FINAL-01-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1995-FINAL-01-solution-02.png"
+          ]
+        }
+      ],
+      "solution": "Функцията \\(f(x)=\\frac{1-x}{1+x}\\) превръща операцията в обикновено умножение. Съкращаваме произведението и намираме търсената стойност.\n\nС. 49 · 2/2",
+      "images": [
+        {
+          "assetId": "BMO-1995-FINAL-01-solution-01.png",
+          "role": "solution",
+          "width": 1138,
+          "height": 218,
+          "alt": "Доказателство към „Последователно прилагане на операция до 1995“, с. 49, част 1 от 2."
+        },
+        {
+          "assetId": "BMO-1995-FINAL-01-solution-02.png",
+          "role": "solution",
+          "width": 847,
+          "height": 206,
+          "alt": "Доказателство към „Последователно прилагане на операция до 1995“, с. 49, част 2 от 2."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1995-FINAL-02",
+      "title": "Две пресичащи се окръжности и отношение на радиусите",
+      "type": "geometry",
+      "topic": "Две пресичащи се окръжности и отношение на радиусите",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са две окръжности \\(c_1\\)(\\(O_1\\), \\(r_1\\)) и \\(c_2\\)(\\(O_2\\), \\(r_2\\)), които се пресичат в точки A и B, като \\(r_2\\) > \\(r_1\\) и ∠\\(O_1AO_2\\) = 90°. Правата \\(O_1O_2\\) пресича \\(c_1\\) в точки C и D, а \\(c_2\\) - в точки E и F (E е между C и D, a D е между E и F). Правата BE пресича окръжността \\(c_1\\) в точка K и правата AC в точка M, а правата BD пресича окръжността \\(c_2\\) в точка L и правата AF в точка N. Да се докаже, че \\(\\frac{r_1}{r_2}=\\frac{KE}{KM}\\cdot\\frac{LN}{LD}\\).",
+      "responseType": "written",
+      "answer": "В решението е дадено \\(\\frac{r_2}{r_1}=\\frac{KE}{KM}\\cdot\\frac{LN}{LD}\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1995-FINAL-02-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1995-FINAL-02-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1995-FINAL-02-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-1995-FINAL-02-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-1995-FINAL-02-solution-05.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "BMO-1995-FINAL-02-solution-06.png"
+          ]
+        },
+        {
+          "step": 7,
+          "images": [
+            "BMO-1995-FINAL-02-solution-07.png"
+          ]
+        }
+      ],
+      "solution": "В условието е отпечатано обратното отношение на радиусите. В решението изразяваме двете отношения на отсечки чрез синуси и косинуси и използваме общата хорда AB.\n\nС. 49 · 2/7\n\nС. 50 · 3/7\n\nС. 50 · 4/7\n\nС. 50 · 5/7\n\nС. 50 · 6/7\n\nС. 50 · 7/7",
+      "images": [
+        {
+          "assetId": "BMO-1995-FINAL-02-solution-01.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 205,
+          "alt": "Доказателство към „Две пресичащи се окръжности и отношение на радиусите“, с. 49, част 1 от 7."
+        },
+        {
+          "assetId": "BMO-1995-FINAL-02-solution-02.png",
+          "role": "solution",
+          "width": 878,
+          "height": 138,
+          "alt": "Доказателство към „Две пресичащи се окръжности и отношение на радиусите“, с. 49, част 2 от 7."
+        },
+        {
+          "assetId": "BMO-1995-FINAL-02-solution-03.png",
+          "role": "solution",
+          "width": 789,
+          "height": 164,
+          "alt": "Доказателство към „Две пресичащи се окръжности и отношение на радиусите“, с. 50, част 3 от 7."
+        },
+        {
+          "assetId": "BMO-1995-FINAL-02-solution-04.png",
+          "role": "solution",
+          "width": 787,
+          "height": 223,
+          "alt": "Доказателство към „Две пресичащи се окръжности и отношение на радиусите“, с. 50, част 4 от 7."
+        },
+        {
+          "assetId": "BMO-1995-FINAL-02-solution-05.png",
+          "role": "solution",
+          "width": 764,
+          "height": 516,
+          "alt": "Доказателство към „Две пресичащи се окръжности и отношение на радиусите“, с. 50, част 5 от 7."
+        },
+        {
+          "assetId": "BMO-1995-FINAL-02-solution-06.png",
+          "role": "solution",
+          "width": 921,
+          "height": 224,
+          "alt": "Доказателство към „Две пресичащи се окръжности и отношение на радиусите“, с. 50, част 6 от 7."
+        },
+        {
+          "assetId": "BMO-1995-FINAL-02-solution-07.png",
+          "role": "solution",
+          "width": 376,
+          "height": 84,
+          "alt": "Доказателство към „Две пресичащи се окръжности и отношение на радиусите“, с. 50, част 7 от 7."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1995-FINAL-03",
+      "title": "Два естествени корена, които не са квадрати",
+      "type": "arithmetic",
+      "topic": "Два естествени корена, които не са квадрати",
+      "problemTypes": [
+        "A5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a и b са естествени числа такива, че a > b и a + b е четно число. Да се докаже, че корените на уравнението \\(x^2-(a^2-a+1)(x-b^2-1)-(b^2+1)^2=0\\) са естествени числа, никое от които не е точен квадрат.",
+      "responseType": "written",
+      "answer": "\\(x_1=b^2+1\\) и \\(x_2=a^2-b^2-a\\), нито един не е точен квадрат.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1995-FINAL-03-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1995-FINAL-03-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1995-FINAL-03-solution-03.png"
+          ]
+        }
+      ],
+      "solution": "Пресмятаме корените. Ако вторият е квадрат, разлагаме четирикратната му стойност плюс 1 и получаваме невъзможен прост делител от вида 4k − 1.\n\nС. 50 · 2/3\n\nС. 51 · 3/3",
+      "images": [
+        {
+          "assetId": "BMO-1995-FINAL-03-solution-01.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 122,
+          "alt": "Доказателство към „Два естествени корена, които не са квадрати“, с. 50, част 1 от 3."
+        },
+        {
+          "assetId": "BMO-1995-FINAL-03-solution-02.png",
+          "role": "solution",
+          "width": 1113,
+          "height": 156,
+          "alt": "Доказателство към „Два естествени корена, които не са квадрати“, с. 50, част 2 от 3."
+        },
+        {
+          "assetId": "BMO-1995-FINAL-03-solution-03.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 122,
+          "alt": "Доказателство към „Два естествени корена, които не са квадрати“, с. 51, част 3 от 3."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1995-FINAL-04",
+      "title": "Двойки върхове на квадрати в решетка",
+      "type": "counting",
+      "topic": "Двойки върхове на квадрати в решетка",
+      "problemTypes": [
+        "D2",
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n е естествено число и S е множеството от всички точки (x, y), където x и y са естествени числа и x ≤ n, y ≤ n. Нека T е множеството от всички квадрати с върхове от S. С \\(a_k\\) (k ≥ 0) означаваме броя на двойките точки от S, които са върхове на точно k квадрата от T. Да се докаже, че \\(a_0=a_2+2a_3\\).",
+      "responseType": "written",
+      "answer": "\\(a_0=a_2+2a_3\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1995-FINAL-04-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1995-FINAL-04-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1995-FINAL-04-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-1995-FINAL-04-solution-04.png"
+          ]
+        }
+      ],
+      "solution": "Броим двойките точки, а след това и участията им в квадрати. Сравняваме двата сбора.\n\nС. 51 · 2/4\n\nС. 51 · 3/4\n\nС. 51 · 4/4",
+      "images": [
+        {
+          "assetId": "BMO-1995-FINAL-04-solution-01.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 239,
+          "alt": "Доказателство към „Двойки върхове на квадрати в решетка“, с. 51, част 1 от 4."
+        },
+        {
+          "assetId": "BMO-1995-FINAL-04-solution-02.png",
+          "role": "solution",
+          "width": 803,
+          "height": 146,
+          "alt": "Доказателство към „Двойки върхове на квадрати в решетка“, с. 51, част 2 от 4."
+        },
+        {
+          "assetId": "BMO-1995-FINAL-04-solution-03.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 172,
+          "alt": "Доказателство към „Двойки върхове на квадрати в решетка“, с. 51, част 3 от 4."
+        },
+        {
+          "assetId": "BMO-1995-FINAL-04-solution-04.png",
+          "role": "solution",
+          "width": 993,
+          "height": 254,
+          "alt": "Доказателство към „Двойки върхове на квадрати в решетка“, с. 51, част 4 от 4."
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-1995-FINAL-01",
+      "paperId": "BMO-1995-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Македония",
+      "citations": [
+        {
+          "label": "Условие, с. 12",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=12",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 49",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=49",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1995-FINAL-02",
+      "paperId": "BMO-1995-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Гърция",
+      "citations": [
+        {
+          "label": "Условие, с. 12",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=12",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 49",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=49",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1995-FINAL-03",
+      "paperId": "BMO-1995-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Албания",
+      "citations": [
+        {
+          "label": "Условие, с. 12",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=12",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 50",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=50",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1995-FINAL-04",
+      "paperId": "BMO-1995-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Югославия",
+      "citations": [
+        {
+          "label": "Условие, с. 12",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=12",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 51",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=51",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    }
+  ]
+}

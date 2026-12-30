@@ -1,0 +1,1018 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "PMS",
+  "year": 2008,
+  "problems": [
+    {
+      "id": "PMS-2008-MAIN-8-01",
+      "title": "Лице на трапец и среда на височина",
+      "topic": "Лице на трапец и среда на височина",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В трапец ABCD (AB ∥ CD, AB > CD) са построени височините DE (E ∈ AB) и CF (F ∈ AB), както и отсечката AH ⊥ BC (H ∈ BC). Пресечните точки на AH с DE, DF и CF са означени съответно с K, L и M. Да се намери лицето на трапеца ABCD, ако M е средата на височината CF, AK = 5, KL = 3, LM = MH = 2 и AD = 10.",
+      "answer": "80.",
+      "solution": "Диагоналите на четириъгълника LFHC се разполовяват взаимно и следователно той е успоредник. Тогава и четириъгълникът FBCD е успоредник. От друга страна K е средата на AM (AK = 5 = 3 + 2 = KL + LM)\n\nи KE ∥ MF, откъдето следва, че KE е средна отсечка в △AFM. Заключаваме, че AE = EF = DC = FB. Равенството AE = FB е еквивалентно с факта, че трапецът ABCD е равнобедрен и тогава BC = AD = 10. Ако FN (N ∈ BC) е височината в △BCF, то FN = LH (FNHL е правоъгълник) и следователно FN = LM + MH = 2 + 2 = 4. Тогава \\(S_{ADE}=S_{BCF}=\\frac{10\\cdot4}2=20\\). Освен това \\(S_{EFCD}=EF\\cdot FC=FB\\cdot FC=2S_{BCF}=2\\cdot20=40\\) и окончателно:\n\n\\(S_{ABCD}=S_{ADE}+S_{EFCD}+S_{BCF}=20+40+20=80\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "PMS-2008-MAIN-8-01-solution.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "PMS-2008-MAIN-8-01-solution.png",
+          "alt": "Трапец ABCD с височини DE и CF и точките K, L, M по отсечката AH.",
+          "width": 930,
+          "height": 576,
+          "role": "solution"
+        }
+      ]
+    },
+    {
+      "id": "PMS-2008-MAIN-8-02",
+      "title": "Неравенства при единичен сбор от три квадрата",
+      "topic": "Неравенства при единичен сбор от три квадрата",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "E1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Реалните числа x, y и z са такива, че x² + y² + z² = 1. Да се докаже, че:\n\nа) (x + y + z)² ≤ 3;\n\nб) |x³ + y³ + z³ − 3xyz| ≤ 1.",
+      "answer": "а) (x + y + z)² ≤ 3. б) |x³ + y³ + z³ − 3xyz| ≤ 1.",
+      "solution": "а) След почленно събиране на неравенствата 2xy ≤ x² + y², 2yz ≤ y² + z² и 2zx ≤ z² + x² получаваме 2(xy + yz + zx) ≤ 2(x² + y² + z²) = 2, откъдето xy + yz + zx ≤ 1. Тогава:\n\n(x + y + z)² = x² + y² + z² + 2(xy + yz + zx) = 1 + 2(xy + yz + zx) ≤ 1 + 2 = 3.\n\nРавенство се достига при x = y = z, т.е. при \\(x^2=y^2=z^2=\\frac13\\).\n\nб) Ще използваме известното тъждество:\n\nx³ + y³ + z³ − 3xyz = (x + y + z)(x² + y² + z² − xy − yz − zx),\n\nкоето можем да запишем във вида\n\n\\(x^3+y^3+z^3-3xyz=(x+y+z)[x^2+y^2+z^2-\\frac12(x+y+z)^2+\\frac12(x^2+y^2+z^2)]\\).\n\nДа означим x + y + z = t и в последното равенство да заместим x² + y² + z² с 1. Получаваме \\(x^3+y^3+z^3-3xyz=\\frac32t-\\frac12t^3\\). По този начин неравенството в задачата се свежда до доказване на неравенствата \\(-1\\le\\frac32t-\\frac12t^3\\le1\\), когато t изпълнява условието t² ≤ 3 (вж. а)).\n\nДясното от тези неравенства е еквивалентно на \\(-\\frac12(t+2)(t-1)^2\\le0\\), а лявото – съответно на \\(-\\frac12(t-2)(t+1)^2\\ge0\\). Понеже t² ≤ 3, чрез допускане на противното лесно следва, че −2 < t < 2. Така неравенствата са еквивалентни съответно с (t − 1)² ≥ 0 и (t + 1)² ≥ 0, които са очевидни. Равенствата се достигат при t = 1 и t = −1, откъдето следва, че равенството в б) се достига при x + y + z = 1 или x + y + z = −1.",
+      "images": []
+    },
+    {
+      "id": "PMS-2008-MAIN-8-03",
+      "title": "Максимален остатък при деление със сбора от цифрите",
+      "topic": "Максимален остатък при деление със сбора от цифрите",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A2",
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "За всяко естествено число n > 1 с \\(R_n\\) означаваме най-големия възможен остатък от делението на n-цифрено естествено число със сумата от цифрите му.\n\nа) Да се намери R₃.\n\nб) Да се докаже, че \\(R_n\\le9n-2\\) и че съществуват безброй много естествени числа n, за които \\(R_n=9n-2\\).",
+      "answer": "а) R₃ = 24. б) \\(R_n\\le9n-2\\), с равенство при \\(9n-1=2^{6k+3}\\).",
+      "solution": "а) При деление на две естествени числа възможно най-големият остатък е с 1 по-малък от делителя. Затова е естествено разсъжденията да се правят по отношение на възможно най-голям делител. Сумата от цифрите на едно 3-цифрено число е най-много 27, която се получава единствено при числото 999. Но 999 се дели на 27 без остатък (27 · 33 = 999) и следователно остатък 26 (възможно най-големият при делител 27) не може да се реализира. Ще проверим дали е реализуем остатък 25. Сега делителят трябва да е 26 и възможните 3-цифрени числа със сума от цифрите, равна на 26, са три: 998, 989 и 899. Остатъците при деление на тези числа с 26 са съответно 10, 1 и 15, като нито един от тях не е равен на 25. Следващата проверка е за остатък 24 и делител 25. Този остатък се реализира при числото 799, защото сумата от цифрите на 799 е 25 и 799 = 31 · 25 + 24. Следователно R₃ = 24.\n\nЗначи е достатъчно да покажем, че съществуват безброй много естествени числа n, за които 9n − 1 дели \\(10^{n-1}\\). Ще използваме, че за всяко естествено число k, числото \\(2^{6k+3}+1=8^{2k+1}+1\\) се дели на 9. Следователно можем да изберем n така, че \\(9n-1=2^{6k+3}\\), където k е произволно естествено число. По индукция лесно следва, че при m ≥ 7, \\(9m-1<2^{m-1}\\). Следователно, ако \\(9n-1=2^{6k+3}\\), то \\(9n-1<2^{n-1}\\), което означава, че \\(9n-1=2^{6k+3}\\) дели \\(2^{n-1}\\), а значи и \\(10^{n-1}\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "PMS-2008-MAIN-8-03-solution.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "PMS-2008-MAIN-8-03-solution.png",
+          "alt": "Числа с n деветки и с осмица пред n − 1 деветки в доказателството.",
+          "width": 1531,
+          "height": 748,
+          "role": "solution"
+        }
+      ]
+    },
+    {
+      "id": "PMS-2008-MAIN-8-04",
+      "title": "Най-малък брой жълти триъгълничета",
+      "topic": "Най-малък брой жълти триъгълничета",
+      "type": "extrema",
+      "problemTypes": [
+        "C7",
+        "C3",
+        "B5",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Квадрат е разделен на четири еднакви квадратчета, а всяко от тях е разделено на 4 еднакви триъгълничета посредством диагоналите си. Във всяка от 13-те точки, които са върхове на получените 16 триъгълничета, е записано цяло число така, че 13-те числа са различни. Оцветяваме в жълто всяко триъгълниче, за което трите числа от върховете му са наредени в нарастващ ред, считано от най-малкото по посока на часовниковата стрелка. Намерете възможно най-малкия брой на жълтите триъгълничета.",
+      "answer": "5.",
+      "solution": "Разглеждаме всяка страна на триъгълниче като вектор, сочещ от по-малкото към по-голямото число. Да завъртим всеки от получените вектори около средата му под прав ъгъл по часовниковата стрелка. За всяко триъгълниче броят на векторите, които сочат навътре към него, е равен на 1 или 2, като за жълтите той е 2. Общият брой вектори, сочещи навътре към някое триъгълниче, е поне 21 (20 за вътрешните отсечки и поне един за външните). Ако има n жълти триъгълничета, то общият брой на векторите, сочещи навътре към някое триъгълниче, е 2n + 16 − n и от условието 2n + 16 − n ≥ 21 намираме n ≥ 5. Случаят n = 5 се реализира например при следната конфигурация:\n\nЩе отбележим, че случаят n = 5 се реализира за всяка конфигурация, при която осемте числа по външната рамка са в намаляващ ред, считано от най-голямото по посока на часовниковата стрелка.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "PMS-2008-MAIN-8-04-solution.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "PMS-2008-MAIN-8-04-solution.png",
+          "alt": "Разположение на числата от 0 до 12 в тринадесетте върха с пет жълти триъгълничета.",
+          "width": 464,
+          "height": 298,
+          "role": "solution"
+        }
+      ]
+    },
+    {
+      "id": "PMS-2008-MAIN-9-01",
+      "title": "Сбор от два корена с кубични изрази",
+      "topic": "замяна и разлагане",
+      "type": "algebra",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се реши уравнението \\(\\sqrt {3x^3-2x+15}+\\sqrt {3x^3-2x+8}=7\\).",
+      "answer": "x = 1.",
+      "solution": "Полагаме u = 3x³ − 2x + 8 и получаваме уравнението \\(\\sqrt {u+7}+\\sqrt u=7\\). Тъй като лявата страна е строго растяща, лесно се вижда, че това уравнение има единствено решение u = 9.\n\nТака свеждаме задачата до решаване на уравнението\n\n3x³ − 2x − 1 = 0 ⇔ (x − 1)(3x² + 3x + 1) = 0\n\nи тъй като квадратният тричлен в скобите няма реални корени, получаваме, че x = 1 е единственото решение на даденото уравнение.",
+      "images": []
+    },
+    {
+      "id": "PMS-2008-MAIN-9-02",
+      "title": "Рационално решение на система с радикали",
+      "topic": "хомогенно уравнение и параметър",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят всички цели стойности на параметъра a, за които системата \\(\\begin{cases}\\sqrt {2x}(1+\\frac a{x+y})=2\\\\ \\sqrt {3y}(1-\\frac a{x+y})=2\\end{cases}\\) има рационално решение (x, y).",
+      "answer": "a = 0.",
+      "solution": "Да отбележим, че системата има смисъл при x ≥ 0, y ≥ 0 и x + y > 0 и няма решения, за които x = 0 или y = 0. Оттук нататък ще считаме x и y за положителни. Последователно получаваме\n\n\\(\\begin{cases}1+\\frac a{x+y}=\\frac2{\\sqrt {2x}}\\\\1-\\frac a{x+y}=\\frac2{\\sqrt {3y}}\\end{cases}\\iff \\begin{cases}1=\\frac1{\\sqrt {2x}}+\\frac1{\\sqrt {3y}}\\\\\\frac a{x+y}=\\frac1{\\sqrt {2x}}-\\frac1{\\sqrt {3y}}\\end{cases}\\).\n\nУмножаваме последните уравнения и получаваме \\(\\frac a{x+y}=\\frac1{2x}-\\frac1{3y}\\), откъдето достигаме до хомогенното уравнение 2x² + (6a − 1)xy − 3y² = 0.\n\nПолагаме t = x/y. Тогава рационалното положително число t е корен на квадратното уравнение 2t² + (6a − 1)t − 3 = 0, което е с цели коефициенти. Лесно се вижда, че имаме четири възможности: t = 3/2, 1/2, 3, 1.\n\nПри t = 3/2, т.е. 2x = 3y, получаваме a = 0, \\(1=\\frac1{\\sqrt {2x}}+\\frac1{\\sqrt {3y}}=\\frac1{\\sqrt {2x}}\\), откъдето x = 2, y = 4/3. При t = 1/2, т.е. 2x = y, получаваме a = 1, \\(1=\\frac1{\\sqrt y}+\\frac1{\\sqrt {3y}}\\), което няма рационално решение. При t = 1 и t = 3 за a получаваме съответно стойностите a = 1/3 и a = −2/3, които не са цели. Следователно a = 0 е единственото решение.",
+      "images": []
+    },
+    {
+      "id": "PMS-2008-MAIN-9-03",
+      "title": "Права през медицентъра и две допирни точки",
+      "topic": "права на Симсън и еднакви триъгълници",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В неравнобедрен △ABC е вписана окръжност k с център I, допираща се до страните AB, BC и CA съответно в точките P, Q и R. Ако G е медицентърът на △ABC и GI ⊥ AB, то да се докаже, че:\nа) точките R, G и Q лежат на една права;\nб) CR = AB.",
+      "answer": "а) Точките R, G и Q лежат на една права. б) CR = AB.",
+      "solution": "а) Построяваме през G права, успоредна на AB, и нека тя пресича страните BC и CA в точките K и N съответно. Лесно се вижда, че GI е симетралата на NK и тъй като CI е ъглополовяща, от добре известен факт следва, че I лежи на описаната около △NKC окръжност. Тогава точките R, G и Q лежат на правата на Симсън за △NKC и точка I.\n\nб) Нека CI пресича описаната около △ABC окръжност в точка L, M е среда на AB, а S е среда на CI. От условието имаме, че GI ⊥ AB, т.е.\n\nGI ∥ ML ⇒ CI : IL = CG : GM = 2 : 1.\n\nРазглеждаме равнобедрените триъгълници △CRS и △ABL. От една страна имаме CS = ½CI = IL = BL, а от друга ∠RCS = \\(\\frac12\\widehat{AL}\\) = ∠ABL. Тогава △CRS ≅ △ABL и следователно CR = AB.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "PMS-2008-MAIN-9-03-solution-1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "PMS-2008-MAIN-9-03-solution-1.png",
+          "role": "solution",
+          "width": 587,
+          "height": 793,
+          "alt": "Вписана окръжност с център I, медицентър G и двете допирни точки R и Q."
+        }
+      ]
+    },
+    {
+      "id": "PMS-2008-MAIN-9-04",
+      "title": "Произведение на степени на 3 и 37",
+      "topic": "делимост и малка теорема на Ферма",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се докаже, че не съществуват естествени числа x и y, за които числото (x⁴y² + 1)(y² − 1) се записва във вида \\(3^m37^n\\), където m и n са естествени числа.",
+      "answer": "Не съществуват такива естествени числа x и y.",
+      "solution": "Да допуснем, че \\((x^4y^2+1)(y^2-1)=3^m37^n\\) за някои естествени x, y, m и n. Тъй като 3 не дели x⁴y² + 1 = (x²y)² + 1, имаме 37|x⁴y² + 1. Да допуснем, че 37|y² − 1. Тогава y² ≡ 1 (mod 37), откъдето 0 ≡ x⁴y² + 1 ≡ x⁴ + 1 (mod 37). Следователно x⁴ ≡ −1 (mod 37), което след повдигане на девета степен дава \\(x^{36}\\) ≡ −1 (mod 37) – противоречие с малката теорема на Ферма.\n\nПолучихме, че са в сила равенствата \\(y^2-1=3^m\\) и \\(x^4y^2+1=37^n\\). От първото следва, че y − 1 и y + 1 са степени на 3, което означава, че y = 2. Следователно \\(4x^4+1=37^n\\).\n\nДа разгледаме последното равенство по модул 5. Ако x не се дели на 5, то лявата страна се дели на 5 – противоречие. Следователно \\(2^n\\) ≡ \\(37^n\\) = 4x⁴ + 1 ≡ 1 (mod 5). Тъй като показателят на 2 по модул 5 е 4, заключаваме, че n се дели на 4. Но при n = 4k, където k е естествено число, получаваме \\((37^{2k}+2x^2)(37^{2k}-2x^2)=1\\), което е невъзможно.",
+      "images": []
+    },
+    {
+      "id": "PMS-2008-MAIN-10-01",
+      "title": "Равни радиуси на вписана и външновписана окръжност",
+      "topic": "лица и радиуси в равностранен триъгълник",
+      "type": "geometry",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Върху страната AB на равностранен △ABC е взета точка M, такава че радиусът на вписаната в △AMC окръжност е равен на радиуса на външновписаната за △MBC окръжност, която се допира до страната MB. Да се намери отношението AM : MB.",
+      "answer": "AM : MB = 5 : 3.",
+      "solution": "Без ограничение приемаме, че дължината на страната на △ABC е 1. Полагаме AM = x и от формулите за радиус на вписана окръжност S/p и за външновписана окръжност \\(\\frac S{p-c}\\), получаваме, че\n\n\\(\\frac{xh}{1+x+\\sqrt {1-x+x^2}}=\\frac{(1-x)h}{x+\\sqrt {1-x+x^2}}\\).\n\nОттук след съкращаване на h достигаме до \\((2x-1)\\sqrt {1-x+x^2}=1-2x^2\\). След повдигане на квадрат и опростяване стигаме до уравнението 8x³ − 13x² + 5x = 0. Корените на последното са 0, 1 и 5/8. Само последният има геометричен смисъл и следователно търсеното отношение е 5 : 3.",
+      "images": []
+    },
+    {
+      "id": "PMS-2008-MAIN-10-02",
+      "title": "Най-малка стойност на произведение от два сбора",
+      "topic": "минимум при равенство",
+      "type": "extrema",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намери най-малката стойност на израза (x + y)(y + 1), където x и y са положителни числа, които удовлетворяват равенството xy(x + y + 1) = 4.",
+      "answer": "4 при \\(x=2\\) и \\(y=\\frac{-3+\\sqrt {17}}2\\).",
+      "solution": "Имаме (x + y)(y + 1) = x + y(x + y + 1) = x + 4/x ≥ 4 като равенство се достига при x = 2. За y получаваме 2y(2 + y + 1) = 4, откъдето \\(y=\\frac{-3\\pm \\sqrt {17}}2\\).\n\nОт тези корени само \\(y=\\frac{-3+\\sqrt {17}}2\\) е положителен. Следователно най-малката стойност на израза е 4 и се достига при x = 2 и \\(y=\\frac{-3+\\sqrt {17}}2\\).",
+      "images": []
+    },
+    {
+      "id": "PMS-2008-MAIN-10-03",
+      "title": "Различни остатъци в квадратна таблица",
+      "topic": "избор на числа и четност",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "D3"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В квадратна таблица с размери n × n са разположени естествени числа по показания начин.\nДа се намерят всички естествени числа n, за които от таблицата могат да се изберат n числа, никои две от които не са от една и съща колона или от един и същи ред, така че никои две от тях не дават един и същи остатък при деление на n.",
+      "answer": "Всички нечетни числа.",
+      "solution": "Нека n е някое от търсените числа. Лесно се вижда, че при пресичането на k-та колонка с l-тия стълб е записано числото k + l − 1. Нека \\(a_1,a_2,\\ldots ,a_n\\) са числа с исканото свойство. Тогава\n\n\\(a_1+a_2+\\ldots +a_n=(1+2+\\ldots +n)+(1+2+\\ldots +n)-n=n^2-2n\\),\n\nкоето очевидно се дели на n. От друга страна, ако числата \\(a_1,a_2,\\ldots ,a_n\\) дават два по два различни остатъка при деление на n, то сборът им ще е сравним с \\(\\frac{n(n-1)}2\\) по модул n. Последното обаче не се дели на n, когато n е четно число.\n\nНека n е нечетно. Разглеждаме числата от диагонала 1, 3, 5, …, 2n − 1. Ако никои две от тях дават равни остатъци при деление на n, разликата им ще се дели на n, т.е. (2k − 1) − (2l − 1) = 2(k − l) ще се дели на n. Тъй като n е нечетно това е невъзможно. Следователно търсените числа n са всички нечетни числа.",
+      "images": [
+        {
+          "assetId": "PMS-2008-MAIN-10-03-question-1.png",
+          "role": "question",
+          "width": 643,
+          "height": 288,
+          "alt": "Квадратна таблица с първи ред от 1 до n и последен ред от n до 2n − 1."
+        }
+      ]
+    },
+    {
+      "id": "PMS-2008-MAIN-11-01",
+      "title": "Две като най-малко целочислено решение",
+      "type": "algebra",
+      "topic": "Две като най-малко целочислено решение",
+      "problemTypes": [
+        "E2",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят стойностите на реалния параметър a, за които 2 е най-малкото целочислено решение на неравенството \\(\\frac{x+\\log_2(2^x-3a)}{1+\\log_2 a}>2\\).",
+      "answer": "1/2 < a < 1.",
+      "solution": "Неравенството има смисъл при \\(2^x>3a>0\\) и a ≠ 1/2. За тези x и a то е еквивалентно на неравенството\n\n\\(\\frac{x+\\log_2(2^x-3a)-2-2\\log_2 a}{1+\\log_2 a}>0\\),\n\nкоето записваме във вида\n\n(∗) \\(\\frac{\\log_2\\frac{2^x-3a}{a^2}+x-2}{1+\\log_2 a}>0\\).\n\nНека 1 + log₂ a > 0, т.е. a > 1/2. Тогава\n\n\\(\\log_2\\frac{2^x-3a}{a^2}>2-x\\) ⇔ \\(\\frac{2^x-3a}{a^2}>2^{2-x}\\) ⇔ \\(2^x(2^x-3a)>4a^2\\).\n\nПолагаме \\(y=2^x\\). Решенията на квадратното неравенство y² − 3ay − 4a² > 0 са y < −a и y > 4a.\n\nСледователно при a > 1/2 решенията на даденото неравенство са тези x, за които \\(2^x>4a\\), т.е. x > 2 + log₂ a. Тъй като 2 + log₂ a > 1, условието на задачата е изпълнено точно когато a > 1/2 и 2 + log₂ a < 2, откъдето 1/2 < a < 1.\n\nПри 0 < a < 1/2 решенията на (∗) са log₂ 3a < x < 2 + log₂ a и тъй като 2 + log₂ a < 1, следва, че x = 2 не е решение.\n\nИ така, търсените стойности са 1/2 < a < 1.",
+      "images": []
+    },
+    {
+      "id": "PMS-2008-MAIN-11-02",
+      "title": "Вътрешна и външна ъглополовяща",
+      "type": "geometry",
+      "topic": "Вътрешна и външна ъглополовяща",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Вътрешната и външната ъглополовяща на ∠BAC пресичат описаната около △ABC окръжност в точки D и E и нека F = AB ∩ DE. Ако ∠ACB = 2 ∠ABC и BF = 2AF, да се намери ∠BAC.",
+      "answer": "α = 90°.",
+      "solution": "Ще използваме стандартните означения за елементите на △ABC. Понеже β < γ, то E лежи на дъгата \\(\\widehat{AB}\\), която не съдържа C. Тогава\n\n∠AEF = α/2 + β, ∠BEF = α/2, ∠EAF = 90° − α/2, ∠EBF = γ + α/2 − 90°\n\nи от синусовата теорема за △AEF и △BEF следва, че\n\n\\(\\frac{AF}{EF}=\\frac{\\sin(\\alpha/2+\\beta)}{\\cos(\\alpha/2)}\\), \\(\\frac{BF}{EF}=\\frac{\\sin(\\alpha/2)}{\\cos(\\alpha/2+\\beta)}\\).\n\nОттук \\(2=\\frac{BF}{AF}=\\frac{\\sin(\\alpha/2)\\cos(\\alpha/2)}{\\sin(\\alpha/2+\\beta)\\cos(\\alpha/2+\\beta)}=\\frac{\\sin\\alpha}{\\sin(\\alpha+2\\beta)}=\\frac{\\sin3\\beta}{\\sin\\beta}\\) (понеже α + 3β = 180°). Следователно\n\n2 sin β = 3 sin β − 4 sin³ β ⇔ sin β(2 sin β − 1)(2 sin β + 1) = 0,\n\nоткъдето sin β = 1/2. Значи β = 30° и α = 90°.",
+      "images": []
+    },
+    {
+      "id": "PMS-2008-MAIN-11-03",
+      "title": "Куб и квадрат срещу степен на две",
+      "type": "algebra",
+      "topic": "Куб и квадрат срещу степен на две",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се реши в цели числа уравнението \\(x^3+x^2=2^y+16\\).",
+      "answer": "x = 4, y = 6.",
+      "solution": "Ясно е, че y ≥ 0. Понеже \\(2^y+16\\) ≡ 3, 4, 6 (mod 7) съответно при y ≡ 0, 1, 2 (mod 3), а x³ + x² ≡ 0, 1, 2, 3, 5 (mod 7), то y = 3z. От x²(x + 1) > 16 следва, че x ≥ 3. Понеже (x + 1)³ > x³ + x² − 16 > x³ при x ≥ 5 и \\((2^z)^3=x^3+x^2-16\\), то x = 3 или x = 4. Проверка показва, че единственото решение е x = 4, y = 6.",
+      "images": []
+    },
+    {
+      "id": "PMS-2008-MAIN-11-04",
+      "title": "Ограничени редици от цели числа",
+      "type": "patterns",
+      "topic": "Ограничени редици от цели числа",
+      "problemTypes": [
+        "B1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Дадено е естествено число m. Да се намерят всички ограничени редици a₁, a₂, … от цели числа числа, за които \\(a_n+a_{n+1}+a_{n+m}=0\\) при n ≥ 1.",
+      "answer": "Ако m ≢ 2 (mod 3), то \\(a_n=0\\) за всяко n, а ако m ≡ 2 (mod 3), то \\(a_{3k-2}=p\\), \\(a_{3k-1}=q\\) и \\(a_{3k}=-p-q\\).",
+      "solution": "При m = 1 имаме \\(a_{n+1}=-\\frac{a_n}2\\) за всяко n ≥ 1. Оттук получаваме \\(a_k=(-\\frac12)^k a_1\\), което за целочислена редица е възможно само когато всички членове са равни на 0.\n\nЩе докажем, че ако m ≥ 2 е дадено естествено число и \\(\\{a_n\\}_{n=1}^{\\infty}\\) е ограничена редица от цели числа, не всички от които са нули и за която \\(a_n+a_{n+1}+a_{n+m}=0\\) за всяко n ≥ 1, то \\(a_n+a_{n+1}+a_{n+2}=0\\) за всяко n ≥ 1.\n\nАко всички членове на редицата от известно място са равни на нула, като изберем най-голямото n, за което \\(a_n\\ne0\\), ще получим \\(a_n=-a_{n+1}-a_{n+m}=0\\), противоречие. Следователно съществува естествено число M, за което съществуват безбройно много членове на редицата, чиято абсолютна стойност е равна на M и всички членове на редицата от известно място имат абсолютна стойност не по-голяма от M.\n\nОт горното следва, че можем да изберем член на редицата \\(a_{n+m}\\), за който \\(|a_{n+m}|=M\\) и \\(|a_s|\\le M\\) за s ≥ n − m. Да положим \\(a_n=p\\) и \\(a_{n+1}=q\\). Можем да считаме, че \\(a_{n+m}=-p-q<0\\), защото в противен случай можем да умножим всички членове на редицата с −1.\n\nТогава \\(a_{n+m-1}=-a_{n-1}-p\\) и \\(a_{n+m+1}=-q-a_{n+2}\\). Следователно \\(a_{n+2m}=-a_{n+m+1}-a_{n+m}=p+2q+a_{n+2}\\) и аналогично \\(a_{n+2m-1}=2p+q+a_{n-1}\\), откъдето\n\n\\(a_{n+3m-1}=-a_{n-1}-3p-3q-a_{n+2}\\).\n\nТъй като \\(-p-q=a_{n+m}\\le a_{n-1}\\), то \\(-a_{n-1}-p-q\\le0\\) и аналогично \\(-p-q-a_{n+2}\\le0\\). Следователно\n\n\\(a_{n+3m-1}=-a_{n-1}-3p-3q-a_{n+2}=\\)\n\n\\(=(-a_{n-1}-p-q)-p-q-(-p-q-a_{n+2})\\le\\)\n\n\\(\\le-p-q=a_{n+m}\\le a_{n+3m-1}\\).\n\nПолучаваме, че всички неравенства трябва да бъдат равенства, т.е. \\(a_{n+m}=a_{n-1}=a_{n+2}=-p-q\\), \\(a_{n+m-1}=a_{n+1}=q\\) и \\(a_{n+m+1}=a_n=p\\).\n\nСледователно, ако \\(|a_t|=M\\), то \\(a_{t-1}+a_t+a_{t+1}=0\\) и ако \\(a_t=p\\) и \\(a_{t+1}=q\\), то \\(a_{t+2}=-p-q\\). Повтаряйки горните разсъждения за \\(a_{n+2}=-p-q\\) получаваме \\(a_{n+3}=p\\), откъдето \\(a_{n+m+2}=-a_{n+2}-a_{n+3}=q\\). Продължавайки по този начин получаваме, че започвайки от \\(a_{n+m}\\) редицата е периодична с период 3, като сборът на всеки три последователни члена е равен на 0.\n\nОт рекурентната връзка сега следва, че горното свойство е изпълнено и за цялата редица. Следователно \\(a_3=-a_1-a_2=a_{m+1}\\), като лесно се проверява, че \\(a_{m+1}=a_1\\) или \\(a_{m+1}=a_2\\) води до противоречие. Получихме, че a₃ и \\(a_{m+1}\\) са последните числа в периода, т.е. m + 1 − 3 = m − 2 се дели на 3. Окончателно получихме, че ако m ≢ 2 (mod 3), то \\(a_n=0\\) за всяко n, а ако m ≡ 2 (mod 3), то \\(a_{3k-2}=p\\), \\(a_{3k-1}=q\\) и \\(a_{3k}=-p-q\\).",
+      "images": []
+    },
+    {
+      "id": "PMS-2008-MAIN-12-01",
+      "title": "Логаритмично уравнение без неотрицателни корени",
+      "type": "algebra",
+      "topic": "Логаритмично уравнение без неотрицателни корени",
+      "problemTypes": [
+        "E5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят стойностите на реалния параметър a, за които уравнението \\(\\log_2(4^x+a2^x)+\\log_{4^x+a2^x}2=2\\) няма неотрицателни корени.",
+      "answer": "a > 1.",
+      "solution": "Като използваме, че \\(\\log_{4^x+a2^x}2=\\frac1{\\log_2(4^x+a2^x)}\\), след полагане \\(y=\\log_2(4^x+a2^x)\\) получаваме y = 1, т.е. \\(4^x+a2^x=2\\). При x ≥ 0 имаме \\(2^x\\ge1\\). Следователно търсим всички стойности на a, за които всички корени на уравнението f(z) = z² + az − 2 = 0 са по-малки от 1. Понеже f(0) = −2 < 0, то трябва f(1) > 0, т.е. a > 1.",
+      "images": []
+    },
+    {
+      "id": "PMS-2008-MAIN-12-02",
+      "title": "Успоредни страни на вписан четириъгълник",
+      "type": "geometry",
+      "topic": "Успоредни страни на вписан четириъгълник",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Даден е четириъгълник ABCD, който е вписан в окръжност. Нека M е средата на AB, а правите DM и CM пресичат AC и BD съответно в точки P и Q. Да се докаже, че ако точките A, B, P и Q лежат на една окръжност, то правата AB е успоредна на CD.",
+      "answer": "AB ∥ CD.",
+      "solution": "Тъй като четириъгълниците ABCD и ABQP са вписани, то получаваме ∠ACD = ∠ABD = ∠QPC. Следователно PQ ∥ CD, т.е. CDPQ е трапец. Тогава M, средата N на CD и пресечната точка O на диагоналите AC и BD лежат на една права. От △ABO ∼ △DCO следва △MBO ∼ △NCO, т.е. ∠COD = ∠MOB = ∠NOC. Следователно ON е медиана и ъглополовяща в △COD, т.е. ∠ODC = ∠OCD. Тогава дъгите \\(\\widehat{AD}\\) и \\(\\widehat{BC}\\) са равни, откъдето AB ∥ CD.",
+      "images": []
+    },
+    {
+      "id": "PMS-2008-MAIN-12-03",
+      "title": "Най-малко лице между две допирателни и абсцисната ос",
+      "type": "algebra",
+      "topic": "Най-малко лице между две допирателни и абсцисната ос",
+      "problemTypes": [
+        "E3",
+        "C2",
+        "C7"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Точките A и B лежат върху графиката на функцията f(x) = 1 − x² и имат съответно положителна и отрицателна абсциса. Да се намери най-малката стойност на лицето на триъгълника, образуван от допирателните към графиката на f(x) в точките A и B и абсцисната ос.",
+      "answer": "8√3/9.",
+      "solution": "Нека координатите на A и B са A(a, 1 − a²) и B(−b, 1 − b²), като a > 0 и b > 0. Понеже f′(x) = −2x, то уравненията на допирателните \\(g_A\\) и \\(g_B\\) са съответно \\(g_A:y=-2ax+a^2+1\\) и \\(g_B:y=2bx+b^2+1\\). Координатите на точките \\(M=Ox\\cap g_B\\), \\(N=Ox\\cap g_A\\) и \\(P=g_A\\cap g_B\\) са\n\n\\(M(-\\frac{b^2+1}{2b},0)\\), \\(N(\\frac{a^2+1}{2a},0)\\), \\(P(\\frac{a-b}2,ab+1)\\).\n\nОттук намираме \\(MN=\\frac{a^2+1}{2a}+\\frac{b^2+1}{2b}=\\frac{(a+b)(ab+1)}{2ab}\\) и следователно\n\n\\(S_{MNP}=\\frac{(a+b)(ab+1)^2}{4ab}\\ge\\frac{2\\sqrt{ab}(ab+1)^2}{4ab}=\\frac{(ab+1)^2}{2\\sqrt{ab}}=\\frac{(x^2+1)^2}{2x}\\),\n\nкъдето \\(x=\\sqrt{ab}\\). Функцията \\(f(x)=\\frac{(x^2+1)^2}{2x}\\), x ≥ 0 има производна \\(\\frac{(x^2+1)(3x^2-1)}{2x^2}\\) и достига най-малка стойност 8√3/9 при x = 1/√3. Следователно най-малката стойност на \\(S_{MNP}\\) се достига при a = b = 1/√3 и е равна на 8√3/9.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "PMS-2008-MAIN-8-01",
+      "paperId": "PMS-2008-MAIN-8",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "11dade8a2257db0cff099c049f69bef6234f65b4a32920d4cbea644b397bff23"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b2c8b7d1d61fb981193019d785ecc0539f5af8b50883db5ade5be947b34c32f7"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-8-02",
+      "paperId": "PMS-2008-MAIN-8",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "11dade8a2257db0cff099c049f69bef6234f65b4a32920d4cbea644b397bff23"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-8-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b2c8b7d1d61fb981193019d785ecc0539f5af8b50883db5ade5be947b34c32f7"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-8-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b2c8b7d1d61fb981193019d785ecc0539f5af8b50883db5ade5be947b34c32f7"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-8-03",
+      "paperId": "PMS-2008-MAIN-8",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "11dade8a2257db0cff099c049f69bef6234f65b4a32920d4cbea644b397bff23"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-8-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b2c8b7d1d61fb981193019d785ecc0539f5af8b50883db5ade5be947b34c32f7"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-8-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b2c8b7d1d61fb981193019d785ecc0539f5af8b50883db5ade5be947b34c32f7"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-8-04",
+      "paperId": "PMS-2008-MAIN-8",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-8-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "11dade8a2257db0cff099c049f69bef6234f65b4a32920d4cbea644b397bff23"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-8-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b2c8b7d1d61fb981193019d785ecc0539f5af8b50883db5ade5be947b34c32f7"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-8-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b2c8b7d1d61fb981193019d785ecc0539f5af8b50883db5ade5be947b34c32f7"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-9-01",
+      "paperId": "PMS-2008-MAIN-9",
+      "position": "9.1",
+      "number": "9.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "57d9013ab30ac8d8e603fc970a19d4cde4ae3f85ae188df45d1b4ffaed2fa950"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7c7955800199f83fa5e83d610f093c8f6dba5afe7d5876926fb2e8bb4dfcf32c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-9-02",
+      "paperId": "PMS-2008-MAIN-9",
+      "position": "9.2",
+      "number": "9.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "57d9013ab30ac8d8e603fc970a19d4cde4ae3f85ae188df45d1b4ffaed2fa950"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7c7955800199f83fa5e83d610f093c8f6dba5afe7d5876926fb2e8bb4dfcf32c"
+        },
+        {
+          "label": "Решения, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-9-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7c7955800199f83fa5e83d610f093c8f6dba5afe7d5876926fb2e8bb4dfcf32c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-9-03",
+      "paperId": "PMS-2008-MAIN-9",
+      "position": "9.3",
+      "number": "9.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "57d9013ab30ac8d8e603fc970a19d4cde4ae3f85ae188df45d1b4ffaed2fa950"
+        },
+        {
+          "label": "Решения, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-9-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7c7955800199f83fa5e83d610f093c8f6dba5afe7d5876926fb2e8bb4dfcf32c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-9-04",
+      "paperId": "PMS-2008-MAIN-9",
+      "position": "9.4",
+      "number": "9.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "57d9013ab30ac8d8e603fc970a19d4cde4ae3f85ae188df45d1b4ffaed2fa950"
+        },
+        {
+          "label": "Решения, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-9-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7c7955800199f83fa5e83d610f093c8f6dba5afe7d5876926fb2e8bb4dfcf32c"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-9-04",
+      "paperId": "PMS-2008-MAIN-10",
+      "position": "10.4",
+      "number": "10.4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Пролетен математически турнир · Ямбол · копие от „Заная“ · Виж Задача 9.4.",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a1fb0677458202eca64c533990edc27baad5ef33200b33b8e0f9bc728ef43676"
+        },
+        {
+          "label": "Решения, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-10-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6e7f56be92ca688bab90421f4c975b2ca88cac7965dc5005d91cc2f40c631e06"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-10-01",
+      "paperId": "PMS-2008-MAIN-10",
+      "position": "10.1",
+      "number": "10.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Пролетен математически турнир · Ямбол · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a1fb0677458202eca64c533990edc27baad5ef33200b33b8e0f9bc728ef43676"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6e7f56be92ca688bab90421f4c975b2ca88cac7965dc5005d91cc2f40c631e06"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-10-02",
+      "paperId": "PMS-2008-MAIN-10",
+      "position": "10.2",
+      "number": "10.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Пролетен математически турнир · Ямбол · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a1fb0677458202eca64c533990edc27baad5ef33200b33b8e0f9bc728ef43676"
+        },
+        {
+          "label": "Решения, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6e7f56be92ca688bab90421f4c975b2ca88cac7965dc5005d91cc2f40c631e06"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-10-03",
+      "paperId": "PMS-2008-MAIN-10",
+      "position": "10.3",
+      "number": "10.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Пролетен математически турнир · Ямбол · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условия, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a1fb0677458202eca64c533990edc27baad5ef33200b33b8e0f9bc728ef43676"
+        },
+        {
+          "label": "Решения, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-10-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6e7f56be92ca688bab90421f4c975b2ca88cac7965dc5005d91cc2f40c631e06"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-11-01",
+      "paperId": "PMS-2008-MAIN-11",
+      "position": "11.1",
+      "number": "11.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25ab9f5c125ddeda25682b8a07a53ad274ffedfe89a4e049f03902981ab18eb7"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c1d5fc2e9876a5205a71274fe64301c85ed17b6ac9f0f61c3b5a0b9753443e88"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-11-02",
+      "paperId": "PMS-2008-MAIN-11",
+      "position": "11.2",
+      "number": "11.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25ab9f5c125ddeda25682b8a07a53ad274ffedfe89a4e049f03902981ab18eb7"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c1d5fc2e9876a5205a71274fe64301c85ed17b6ac9f0f61c3b5a0b9753443e88"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c1d5fc2e9876a5205a71274fe64301c85ed17b6ac9f0f61c3b5a0b9753443e88"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-11-03",
+      "paperId": "PMS-2008-MAIN-11",
+      "position": "11.3",
+      "number": "11.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25ab9f5c125ddeda25682b8a07a53ad274ffedfe89a4e049f03902981ab18eb7"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c1d5fc2e9876a5205a71274fe64301c85ed17b6ac9f0f61c3b5a0b9753443e88"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-11-04",
+      "paperId": "PMS-2008-MAIN-11",
+      "position": "11.4",
+      "number": "11.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25ab9f5c125ddeda25682b8a07a53ad274ffedfe89a4e049f03902981ab18eb7"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c1d5fc2e9876a5205a71274fe64301c85ed17b6ac9f0f61c3b5a0b9753443e88"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-11-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c1d5fc2e9876a5205a71274fe64301c85ed17b6ac9f0f61c3b5a0b9753443e88"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-11-04",
+      "paperId": "PMS-2008-MAIN-12",
+      "position": "12.4",
+      "number": "12.4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОН, СМБ · Пролетен математически турнир, Ямбол · копие от „Заная“ · Виж Задача 11.4.",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bcb847c5c3df5b6c182e7ac2b192a59f18653e4163cddecaa60d1f1e0b44d2ce"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "396ef1f8d1714e0d13559057946d21b2f0e7aff6088bd3c8b5f4238d40ac3e64"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "396ef1f8d1714e0d13559057946d21b2f0e7aff6088bd3c8b5f4238d40ac3e64"
+        },
+        {
+          "label": "Задача 11.4, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25ab9f5c125ddeda25682b8a07a53ad274ffedfe89a4e049f03902981ab18eb7"
+        },
+        {
+          "label": "Решение на задача 11.4, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c1d5fc2e9876a5205a71274fe64301c85ed17b6ac9f0f61c3b5a0b9753443e88"
+        },
+        {
+          "label": "Решение на задача 11.4, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-11-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c1d5fc2e9876a5205a71274fe64301c85ed17b6ac9f0f61c3b5a0b9753443e88"
+        }
+      ],
+      "presentation": {
+        "statement": "Дадено е естествено число m. Да се намерят всички ограничени редици a₁, a₂, … от цели числа числа, за които \\(a_n+a_{n+1}+a_{n+m}=0\\) при n ≥ 1.",
+        "responseType": "written",
+        "answer": "ако m ≢ 2 (mod 3), то \\(a_n=0\\) за всяко n, а ако m ≡ 2 (mod 3), то \\(a_{3k-2}=p\\), \\(a_{3k-1}=q\\) и \\(a_{3k}=-p-q\\).",
+        "solution": "При m = 1 имаме \\(a_{n+1}=-\\frac{a_n}2\\) за всяко n ≥ 1. Оттук получаваме \\(a_k=(-\\frac12)^k a_1\\), което за целочислена редица е възможно само когато всички членове са равни на 0.\n\nЩе докажем, че ако m ≥ 2 е дадено естествено число и \\(\\{a_n\\}_{n=1}^{\\infty}\\) е ограничена редица от цели числа, не всички от които са нули и за която \\(a_n+a_{n+1}+a_{n+m}=0\\) за всяко n ≥ 1, то \\(a_n+a_{n+1}+a_{n+2}=0\\) за всяко n ≥ 1.\n\nАко всички членове на редицата от известно място са равни на нула, като изберем най-голямото n, за което \\(a_n\\ne0\\), ще получим \\(a_n=-a_{n+1}-a_{n+m}=0\\), противоречие. Следователно съществува естествено число M, за което съществуват безбройно много членове на редицата, чиято абсолютна стойност е равна на M и всички членове на редицата от известно място имат абсолютна стойност не по-голяма от M.\n\nОт горното следва, че можем да изберем член на редицата \\(a_{n+m}\\), за който \\(|a_{n+m}|=M\\) и \\(|a_s|\\le M\\) за s ≥ n − m. Да положим \\(a_n=p\\) и \\(a_{n+1}=q\\). Можем да считаме, че \\(a_{n+m}=-p-q<0\\), защото в противен случай можем да умножим всички членове на редицата с −1.\n\nТогава \\(a_{n+m-1}=-a_{n-1}-p\\) и \\(a_{n+m+1}=-q-a_{n+2}\\). Следователно \\(a_{n+2m}=-a_{n+m+1}-a_{n+m}=p+2q+a_{n+2}\\) и аналогично \\(a_{n+2m-1}=2p+q+a_{n-1}\\), откъдето\n\n\\(a_{n+3m-1}=-a_{n-1}-3p-3q-a_{n+2}\\).\n\nТъй като \\(-p-q=a_{n+m}\\le a_{n-1}\\), то \\(-a_{n-1}-p-q\\le0\\) и аналогично \\(-p-q-a_{n+2}\\le0\\). Следователно\n\n\\(a_{n+3m-1}=-a_{n-1}-3p-3q-a_{n+2}=\\)\n\n\\(=(-a_{n-1}-p-q)-p-q-(-p-q-a_{n+2})\\le\\)\n\n\\(\\le-p-q=a_{n+m}\\le a_{n+3m-1}\\).\n\nПолучаваме, че всички неравенства трябва да бъдат равенства, т.е. \\(a_{n+m}=a_{n-1}=a_{n+2}=-p-q\\), \\(a_{n+m-1}=a_{n+1}=q\\) и \\(a_{n+m+1}=a_n=p\\).\n\nСледователно, ако \\(|a_t|=M\\), то \\(a_{t-1}+a_t+a_{t+1}=0\\) и ако \\(a_t=p\\) и \\(a_{t+1}=q\\), то \\(a_{t+2}=-p-q\\). Повтаряйки горните разсъждения за \\(a_{n+2}=-p-q\\) получаваме \\(a_{n+3}=p\\), откъдето \\(a_{n+m+2}=-a_{n+2}-a_{n+3}=q\\). Продължавайки по този начин получаваме, че започвайки от \\(a_{n+m}\\) редицата е периодична с период 3, като сборът на всеки три последователни члена е равен на 0.\n\nОт рекурентната връзка сега следва, че горното свойство е изпълнено и за цялата редица. Следователно \\(a_3=-a_1-a_2=a_{m+1}\\), като лесно се проверява, че \\(a_{m+1}=a_1\\) или \\(a_{m+1}=a_2\\) води до противоречие. Получихме, че a₃ и \\(a_{m+1}\\) са последните числа в периода, т.е. m + 1 − 3 = m − 2 се дели на 3. Окончателно получихме, че ако m ≢ 2 (mod 3), то \\(a_n=0\\) за всяко n, а ако m ≡ 2 (mod 3), то \\(a_{3k-2}=p\\), \\(a_{3k-1}=q\\) и \\(a_{3k}=-p-q\\).",
+        "images": []
+      }
+    },
+    {
+      "problemId": "PMS-2008-MAIN-12-01",
+      "paperId": "PMS-2008-MAIN-12",
+      "position": "12.1",
+      "number": "12.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОН, СМБ · Пролетен математически турнир, Ямбол · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bcb847c5c3df5b6c182e7ac2b192a59f18653e4163cddecaa60d1f1e0b44d2ce"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "396ef1f8d1714e0d13559057946d21b2f0e7aff6088bd3c8b5f4238d40ac3e64"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-12-02",
+      "paperId": "PMS-2008-MAIN-12",
+      "position": "12.2",
+      "number": "12.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОН, СМБ · Пролетен математически турнир, Ямбол · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bcb847c5c3df5b6c182e7ac2b192a59f18653e4163cddecaa60d1f1e0b44d2ce"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "396ef1f8d1714e0d13559057946d21b2f0e7aff6088bd3c8b5f4238d40ac3e64"
+        }
+      ]
+    },
+    {
+      "problemId": "PMS-2008-MAIN-12-03",
+      "paperId": "PMS-2008-MAIN-12",
+      "position": "12.3",
+      "number": "12.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОН, СМБ · Пролетен математически турнир, Ямбол · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bcb847c5c3df5b6c182e7ac2b192a59f18653e4163cddecaa60d1f1e0b44d2ce"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "396ef1f8d1714e0d13559057946d21b2f0e7aff6088bd3c8b5f4238d40ac3e64"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2008-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "396ef1f8d1714e0d13559057946d21b2f0e7aff6088bd3c8b5f4238d40ac3e64"
+        }
+      ]
+    }
+  ]
+}

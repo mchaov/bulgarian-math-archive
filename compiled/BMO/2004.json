@@ -1,0 +1,733 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2004,
+  "problems": [
+    {
+      "id": "BMO-2004-FINAL-01",
+      "title": "Член с индекс 2004 на редица от реални числа",
+      "type": "patterns",
+      "topic": "Член с индекс 2004 на редица от реални числа",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Редицата \\(a_0,a_1,a_2,\\ldots\\) от реални числа изпълнява условието \\(a_{m+n}+a_{m-n}-m+n-1=\\frac12(a_{2m}+a_{2n})\\) за произволни m ≥ n ≥ 0. Ако \\(a_1=3\\), да се намери \\(a_{2004}\\).",
+      "responseType": "written",
+      "answer": "\\(a_{2004}=2004^2+2005\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2004-FINAL-01-solution-01.png"
+          ]
+        }
+      ],
+      "solution": "Чрез заместване на m и n с нула намираме началния член и връзка между член с даден индекс и член с двоен индекс. От нея получаваме общия член.",
+      "images": [
+        {
+          "assetId": "BMO-2004-FINAL-01-solution-01.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 218,
+          "alt": "Доказателство към „Член с индекс 2004 на редица от реални числа“, с. 65, част 1 от 1."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2004-FINAL-02",
+      "title": "Уравнение със степени на две прости числа",
+      "type": "arithmetic",
+      "topic": "Уравнение със степени на две прости числа",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши в прости числа уравнението \\(x^y-y^x=xy^2-19\\).",
+      "responseType": "written",
+      "answer": "(2, 3) и (2, 7).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2004-FINAL-02-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2004-FINAL-02-solution-02.png"
+          ]
+        }
+      ],
+      "solution": "Използваме малката теорема на Ферма и делимостта на изразите в уравнението, за да ограничим възможните прости числа.\n\nС. 65 · 2/2",
+      "images": [
+        {
+          "assetId": "BMO-2004-FINAL-02-solution-01.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 198,
+          "alt": "Доказателство към „Уравнение със степени на две прости числа“, с. 65, част 1 от 2."
+        },
+        {
+          "assetId": "BMO-2004-FINAL-02-solution-02.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 82,
+          "alt": "Доказателство към „Уравнение със степени на две прости числа“, с. 65, част 2 от 2."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2004-FINAL-03",
+      "title": "Центрове на вписана и описана окръжност на два триъгълника",
+      "type": "geometry",
+      "topic": "Центрове на вписана и описана окръжност на два триъгълника",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека O е вътрешна точка за остроъгълен △ABC. Окръжностите с центрове в средите на страните на триъгълника и минаващи през O се пресичат за втори път в точки K, L и M, различни от O. Да се докаже, че O е центърът на вписаната в △KLM окръжност тогава и само тогава, когато O e центърът на описаната около △ABC окръжност.",
+      "responseType": "written",
+      "answer": "O е вписан център на △KLM точно когато е описан център на △ABC.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2004-FINAL-03-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2004-FINAL-03-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-2004-FINAL-03-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-2004-FINAL-03-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-2004-FINAL-03-solution-05.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "BMO-2004-FINAL-03-solution-06.png"
+          ]
+        }
+      ],
+      "solution": "Разглеждаме триъгълника от средите на страните и вторите пресечни точки на окръжностите. Доказваме двете посоки на еквивалентността.\n\nС. 65 · 2/6\n\nС. 65 · 3/6\n\nС. 65 · 4/6\n\nС. 65 · 5/6\n\nС. 65 · 6/6",
+      "images": [
+        {
+          "assetId": "BMO-2004-FINAL-03-solution-01.png",
+          "role": "solution",
+          "width": 698,
+          "height": 41,
+          "alt": "Доказателство към „Центрове на вписана и описана окръжност на два триъгълника“, с. 65, част 1 от 6."
+        },
+        {
+          "assetId": "BMO-2004-FINAL-03-solution-02.png",
+          "role": "solution",
+          "width": 699,
+          "height": 237,
+          "alt": "Доказателство към „Центрове на вписана и описана окръжност на два триъгълника“, с. 65, част 2 от 6."
+        },
+        {
+          "assetId": "BMO-2004-FINAL-03-solution-03.png",
+          "role": "solution",
+          "width": 699,
+          "height": 243,
+          "alt": "Доказателство към „Центрове на вписана и описана окръжност на два триъгълника“, с. 65, част 3 от 6."
+        },
+        {
+          "assetId": "BMO-2004-FINAL-03-solution-04.png",
+          "role": "solution",
+          "width": 699,
+          "height": 44,
+          "alt": "Доказателство към „Центрове на вписана и описана окръжност на два триъгълника“, с. 65, част 4 от 6."
+        },
+        {
+          "assetId": "BMO-2004-FINAL-03-solution-05.png",
+          "role": "solution",
+          "width": 435,
+          "height": 508,
+          "alt": "Доказателство към „Центрове на вписана и описана окръжност на два триъгълника“, с. 65, част 5 от 6."
+        },
+        {
+          "assetId": "BMO-2004-FINAL-03-solution-06.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 120,
+          "alt": "Доказателство към „Центрове на вписана и описана окръжност на два триъгълника“, с. 65, част 6 от 6."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2004-FINAL-04",
+      "title": "Цели числа в областите между прави",
+      "type": "counting",
+      "topic": "Цели числа в областите между прави",
+      "problemTypes": [
+        "D2",
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Равнината е разделена на части чрез краен брой прави, никои три от които не минават през една точка. Две части се наричат съседни, ако сечението на границите им е отсечка, лъч или права (точките не са отсечки). Във всяка от частите трябва да се напише цяло число така, че: (i) произведението на числата във всеки две съседни части е по-малко от сбора им; (ii) сборът на числата във всяка от двете полуравнини, определени от коя да е от дадените прави, е нула. Да се докаже, че това е възможно тогава и само тогава, когато поне две от дадените прави не са успоредни.",
+      "responseType": "written",
+      "answer": "Възможно е точно когато поне две прави не са успоредни.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2004-FINAL-04-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2004-FINAL-04-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-2004-FINAL-04-solution-03.png"
+          ]
+        }
+      ],
+      "solution": "Ако всички прави са успоредни, второто условие дава само нули. Иначе редуваме знаците на съседните части и използваме броя на ъглите им.\n\nС. 65 · 2/3\n\nС. 66 · 3/3",
+      "images": [
+        {
+          "assetId": "BMO-2004-FINAL-04-solution-01.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 207,
+          "alt": "Доказателство към „Цели числа в областите между прави“, с. 65, част 1 от 3."
+        },
+        {
+          "assetId": "BMO-2004-FINAL-04-solution-02.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 81,
+          "alt": "Доказателство към „Цели числа в областите между прави“, с. 65, част 2 от 3."
+        },
+        {
+          "assetId": "BMO-2004-FINAL-04-solution-03.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 251,
+          "alt": "Доказателство към „Цели числа в областите между прави“, с. 66, част 3 от 3."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2004-SELECTION-01",
+      "title": "Произведение и сбор на квадрати",
+      "type": "arithmetic",
+      "topic": "Произведение и сбор на квадрати",
+      "problemTypes": [
+        "A5",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Съществува ли множество A ⊃{1, 2, …, 2004} от естествени числа, произведението на които е равно на сумата от квадратите им?",
+      "responseType": "written",
+      "answer": "Да, такова множество съществува.",
+      "solution": "Слагаме \\(a_0=1\\), \\(a_i=2004!a_0\\cdots a_{i-1}-1\\) и \\(A_i=\\{2,\\ldots,2004,a_0,\\ldots,a_i\\}\\). Нека D е произведението минус сумата на квадратите. При добавянето на \\(a_i\\) изменението на D е \\((a_i-1)(a_i+1)-a_i^2=-1\\). След точно \\(D(A_0)\\) добавяния разликата става нула.",
+      "images": []
+    },
+    {
+      "id": "BMO-2004-SELECTION-02",
+      "title": "Частични средни геометрични",
+      "type": "algebra",
+      "topic": "Частични средни геометрични",
+      "problemTypes": [
+        "E1",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че ако \\(a_1,a_2,\\ldots,a_n,b_1,b_2,\\ldots,b_n\\) са неотрицателни числа и \\(c_k=\\prod_{i=1}^k b_i^{1/k}\\), \\(1\\le k\\le n\\), то \\(nc_n+\\sum_{k=1}^n k(a_k-1)c_k\\le\\sum_{k=1}^n a_k^k b_k\\).",
+      "responseType": "written",
+      "answer": "Неравенството е изпълнено.",
+      "solution": "За k от 2 до n прилагаме неравенството между средноаритметично и средногеометрично за \\(a_k^kb_k\\) и k − 1 копия на \\(c_{k-1}\\). Получаваме \\(ka_kc_k\\le a_k^kb_k+(k-1)c_{k-1}\\). Сумираме, добавяме \\(a_1c_1=a_1b_1\\) и прехвърляме сумата с предходните членове вляво.",
+      "images": []
+    },
+    {
+      "id": "BMO-2004-SELECTION-03",
+      "title": "Кога итерацията става константа",
+      "type": "logic",
+      "topic": "Кога итерацията става константа",
+      "problemTypes": [
+        "D5",
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека A = {1, 2, …, n}, n ≥ 4. За всяка функция f : A → A и всяко a ∈ A дефинираме f₁(a) = f(a), fᵢ₊₁(a) = f(fᵢ(a)), i ≥ 1. Да се намери броят на функциите f : A → A, за които \\(f_{n-2}\\) е константа, но \\(f_{n-3}\\) не е константа.",
+      "responseType": "written",
+      "answer": "\\(\\frac{n!(2n-5)}2\\).",
+      "solution": "Чертаем ребра от x към f(x). Всички пътища стигат до една примка и максималното разстояние до нея е n − 2. Затова имаме верига \\(a_2,\\ldots,a_n\\) с примка в края и ребро от \\(a_1\\) към \\(a_j\\), \\(3\\le j\\le n\\). Веригата и оставащият връх се избират по n! начина. При j = 3 разменяме първите два върха без промяна на графа. Изваждаме дублирането и получаваме \\(n!(n-2)-\\binom n2(n-2)!\\).",
+      "images": []
+    },
+    {
+      "id": "BMO-2004-SELECTION-04",
+      "title": "Проекции на многоъгълник",
+      "type": "geometry",
+      "topic": "Проекции на многоъгълник",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(A_1 A_2\\ldots A_n\\) е изпъкнал многоъгълник и \\(p_i\\) е дължината на ортогоналната му проекция върху правата \\(A_i A_{i+1}\\), \\(1\\le i\\le n\\) (\\(A_{n+1}\\equiv A_1\\)). Да се докаже, че ако \\(\\sum_{i=1}^n |A_iA_{i+1}|/p_i=4\\), то многоъгълникът е правоъгълник.",
+      "responseType": "written",
+      "answer": "Многоъгълникът е правоъгълник.",
+      "solution": "За всяка страна удвоената проекция е сумата на абсолютните проекции на страните. Подреждаме векторите на страните и противоположните им по посока и ги нанасяме последователно. Полученият изпъкнал B е централно симетричен с център O. Сумата за B е същата, понеже всяка проекция се удвоява и всяка страна участва два пъти.\n\nЗа страна с дължина b, проекция на B по нея q и разстояние до срещуположната страна h имаме \\(S_B\\le qh\\), а триъгълникът с връх O има лице \\(S=bh/4\\). Значи \\(b/q\\le4S/S_B\\). След сумиране получаваме 4, като равенство изисква B да запълва описания правоъгълник. Следователно и първоначалният многоъгълник има само двете перпендикулярни направления.",
+      "images": []
+    },
+    {
+      "id": "BMO-2004-SELECTION-05",
+      "title": "Коефициенти на антисиметричен полином",
+      "type": "extrema",
+      "topic": "Коефициенти на антисиметричен полином",
+      "problemTypes": [
+        "E1",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са непропорционалните полиноми p(x) и q(x), всеки от които има по m ≥ 2 ненулеви коефициента. Да се намери минималният възможен брой ненулеви коефициенти на полинома f(u, v) = p(u)q(v) − p(v)q(u).",
+      "responseType": "written",
+      "answer": "2m − 2.",
+      "solution": "Вземаме \\(p=1+x+\\cdots+x^{m-1}\\) и сменяме константата с 2 за q. Тогава остават точно 2m − 2 члена. При различни множества от степени всяка степен само в единия полином дава поне 2m члена.\n\nПри еднакви степени избираме две с непропорционални двойки коефициенти. Те дават два ненулеви члена, защото съответната детерминанта е ненулева. Всяка от останалите m − 2 двойки е непропорционална на поне една от избраните и дава още два различни члена. Така се достига долната граница.",
+      "images": []
+    },
+    {
+      "id": "BMO-2004-SELECTION-06",
+      "title": "Диаметър и разполовяване чрез инверсия",
+      "type": "geometry",
+      "topic": "Диаметър и разполовяване чрез инверсия",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Върху окръжност k е избрана точка M. С център M е построена окръжност k₁, която пресича k в точките C и D. Хордата AB от k допира окръжността k₁ в точка H. Да се докаже, че правата CD разполовява отсечката MH тогава и само тогава, когато AB е диаметър на k.",
+      "responseType": "written",
+      "answer": "CD разполовява MH точно когато AB е диаметър.",
+      "solution": "Използваме второто решение. Нека P е втората пресечна точка на MH с k. Инверсията с център M и радиус MH фиксира C и D и праща k в правата CD. Средата T на MH се изобразява в точката на лъча MH на разстояние 2MH. Значи T е на CD точно когато P е тази точка, т.е. H е среда на MP. Понеже AB е перпендикулярна на MH, това е равносилно на AB да е диаметър.",
+      "images": []
+    },
+    {
+      "id": "BMO-2004-SELECTION-07",
+      "title": "Циклични сечения на множества",
+      "type": "logic",
+      "topic": "Циклични сечения на множества",
+      "problemTypes": [
+        "B5",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(A_1,A_2,\\ldots,A_n\\) са такива крайни множества, че \\(|A_i\\cap A_{i+1}|>\\frac{n-2}{n-1}|A_{i+1}|\\) за всяко i = 1, 2, …, n (\\(A_{n+1}\\equiv A_1\\)). Да се докаже, че сечението на тези множества е непразно.",
+      "responseType": "written",
+      "answer": "Всички множества имат общ елемент.",
+      "solution": "Започваме от множество с максимална мощност M, номерирано като \\(A_1\\). Пресичаме го последователно с \\(A_n,A_{n-1},\\ldots,A_2\\). На всяка стъпка от текущото сечение се губят най-много елементите на \\(A_{i+1}\\setminus A_i\\), които са строго по-малко от \\(M/(n-1)\\). След n − 1 стъпки сме загубили по-малко от M елемента.",
+      "images": []
+    },
+    {
+      "id": "BMO-2004-SELECTION-08",
+      "title": "Египетски дроби и брой делители",
+      "type": "arithmetic",
+      "topic": "Египетски дроби и брой делители",
+      "problemTypes": [
+        "A5",
+        "D2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b и n са естествени числа, K(n) е броят на представянията на 1 като сума на реципрочните на n естествени числа, L(a, b) е най-малкото естествено число m, за което уравнението \\(\\sum_{i=1}^m\\frac1{x_i}=\\frac ab\\) има решение в естествени числа и L(b) = max{L(a, b), 1 ≤ a ≤ b}. Да се докаже, че броят на различните естествени делители на b не надминава 2L(b) + K(L(b) + 2).",
+      "responseType": "written",
+      "answer": "\\(d(b)\\le2L(b)+K(L(b)+2)\\).",
+      "solution": "K не намалява, понеже можем да заменим последната дроб 1/x с \\(1/(x+1)+1/(x(x+1))\\). Фиксираме най-кратко представяне на \\(1-1/b\\) с \\(t\\le L(b)\\) дроби. Допълваме с \\(1/y_1+1/(kb)=1/b\\) за k ≥ 2. Тогава \\(y_1=b+b/(k-1)\\) и k − 1 пробягва делителите на b.\n\nОт тези d(b) възможности най-много 2t дават съвпадение на нов знаменател със стар, защото всеки стар определя най-много една стойност на k във всяка от двете позиции. Остава \\(K(L(b)+2)\\ge K(t+2)\\ge d(b)-2L(b)\\).",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2004-FINAL-01",
+      "paperId": "BMO-2004-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Кипър",
+      "citations": [
+        {
+          "label": "Условие, с. 21",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=21",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 65",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=65",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "СМБ, дата на финала, с. 28",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=28",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2004-FINAL-02",
+      "paperId": "BMO-2004-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Албания",
+      "citations": [
+        {
+          "label": "Условие, с. 21",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=21",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 65",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=65",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "СМБ, дата на финала, с. 28",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=28",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2004-FINAL-03",
+      "paperId": "BMO-2004-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Румъния",
+      "citations": [
+        {
+          "label": "Условие, с. 21",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=21",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 65",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=65",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "СМБ, дата на финала, с. 28",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=28",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2004-FINAL-04",
+      "paperId": "BMO-2004-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Сърбия и Черна гора",
+      "citations": [
+        {
+          "label": "Условие, с. 21",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=21",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 65",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=65",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "СМБ, дата на финала, с. 28",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=28",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2004-SELECTION-01",
+      "paperId": "BMO-2004-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 24",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=24",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 114",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=114",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2004-SELECTION-02",
+      "paperId": "BMO-2004-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 24",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=24",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 114",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=114",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2004-SELECTION-03",
+      "paperId": "BMO-2004-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 24",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=24",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 114",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=114",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2004-SELECTION-04",
+      "paperId": "BMO-2004-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 24",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=24",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 114",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=114",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2004-SELECTION-05",
+      "paperId": "BMO-2004-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 24",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=24",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 115",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=115",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2004-SELECTION-06",
+      "paperId": "BMO-2004-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 24",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=24",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 116",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=116",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2004-SELECTION-07",
+      "paperId": "BMO-2004-SELECTION",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 24",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=24",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 117",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=117",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2004-SELECTION-08",
+      "paperId": "BMO-2004-SELECTION",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 25",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=25",
+          "roles": [
+            "question"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        },
+        {
+          "label": "Решение, с. 117",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2003-2005.pdf#page=117",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
+        }
+      ]
+    }
+  ]
+}

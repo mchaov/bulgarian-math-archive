@@ -1,0 +1,368 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2002,
+  "problems": [
+    {
+      "id": "BMO-2002-FINAL-01",
+      "title": "Четен цикъл от свързани точки",
+      "type": "logic",
+      "topic": "Четен цикъл от свързани точки",
+      "problemTypes": [
+        "D5",
+        "D2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В равнината са дадени точки \\(A_1,A_2,\\ldots,A_n\\), n ≥ 4, никои три от които не са колинеарни. Някои двойки от различни точки измежду \\(A_1,A_2,\\ldots,A_n\\) са свързани с отсечки така, че всяка точка е свързана с поне три други. Докажете, че съществува k > 1 и различни точки \\(X_1,X_2,\\ldots,X_{2k}\\) от {\\(A_1,A_2,\\ldots,A_n\\)} такива, че за всяко 1 ≤ i ≤ 2k −1 точката \\(X_i\\) е свързана с \\(X_{i+1}\\) и \\(X_{2k}\\) е свързана с \\(X_1\\).",
+      "responseType": "written",
+      "answer": "Винаги съществува такъв цикъл от четен брой различни точки.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2002-FINAL-01-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2002-FINAL-01-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-2002-FINAL-01-solution-03.png"
+          ]
+        }
+      ],
+      "solution": "Движим се по отсечките до получаването на цикли. Сборът на дължините на три подходящо избрани цикъла е четен, така че поне един от тях е четен.\n\nС. 61 · 2/3\n\nС. 61 · 3/3",
+      "images": [
+        {
+          "assetId": "BMO-2002-FINAL-01-solution-01.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 236,
+          "alt": "Доказателство към „Четен цикъл от свързани точки“, с. 61, част 1 от 3."
+        },
+        {
+          "assetId": "BMO-2002-FINAL-01-solution-02.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 195,
+          "alt": "Доказателство към „Четен цикъл от свързани точки“, с. 61, част 2 от 3."
+        },
+        {
+          "assetId": "BMO-2002-FINAL-01-solution-03.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 79,
+          "alt": "Доказателство към „Четен цикъл от свързани точки“, с. 61, част 3 от 3."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2002-FINAL-02",
+      "title": "Точен квадрат от два съседни члена на редица",
+      "type": "patterns",
+      "topic": "Точен квадрат от два съседни члена на редица",
+      "problemTypes": [
+        "B1",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Редицата \\(a_1,a_2,\\ldots,a_n,\\ldots\\) е дефинирана црез равенствата \\(a_1=20,\\quad a_2=30,\\quad a_{n+2}=3a_{n+1}-a_n,\\quad n\\ge1\\). Да се намерят всички естествени числа n, за които числото \\(1+5a_na_{n+1}\\) е точен квадрат.",
+      "responseType": "written",
+      "answer": "Единствено n = 3.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2002-FINAL-02-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2002-FINAL-02-solution-02.png"
+          ]
+        }
+      ],
+      "solution": "По индукция получаваме една и съща разлика между търсеното число и квадрата на сбора на двата члена. Разлагаме 501 на множители и проверяваме възможностите.\n\nС. 61 · 2/2",
+      "images": [
+        {
+          "assetId": "BMO-2002-FINAL-02-solution-01.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 233,
+          "alt": "Доказателство към „Точен квадрат от два съседни члена на редица“, с. 61, част 1 от 2."
+        },
+        {
+          "assetId": "BMO-2002-FINAL-02-solution-02.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 160,
+          "alt": "Доказателство към „Точен квадрат от два съседни члена на редица“, с. 61, част 2 от 2."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2002-FINAL-03",
+      "title": "Правоъгълник от четири ортоцентъра",
+      "type": "geometry",
+      "topic": "Правоъгълник от четири ортоцентъра",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Две окръжности с различни радиуси се пресичат в точки A и B. Общите им допирателни MN и ST са такива, че точките M и S са от едната окръжност, а точките N и T са от другата. Докажете, че ортоцентровете на триъгълниците AMN, AST, BMN и BST са върхове на правоъгълник.",
+      "responseType": "written",
+      "answer": "Четирите ортоцентъра са върхове на правоъгълник.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2002-FINAL-03-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2002-FINAL-03-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-2002-FINAL-03-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-2002-FINAL-03-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-2002-FINAL-03-solution-05.png"
+          ]
+        },
+        {
+          "step": 6,
+          "images": [
+            "BMO-2002-FINAL-03-solution-06.png"
+          ]
+        }
+      ],
+      "solution": "Използваме свойство на ортоцентъра и центъра на описаната окръжност. Получаваме успоредник с равни диагонали.\n\nС. 61 · 2/6\n\nС. 61 · 3/6\n\nС. 62 · 4/6\n\nС. 62 · 5/6\n\nС. 62 · 6/6",
+      "images": [
+        {
+          "assetId": "BMO-2002-FINAL-03-solution-01.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 244,
+          "alt": "Доказателство към „Правоъгълник от четири ортоцентъра“, с. 61, част 1 от 6."
+        },
+        {
+          "assetId": "BMO-2002-FINAL-03-solution-02.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 122,
+          "alt": "Доказателство към „Правоъгълник от четири ортоцентъра“, с. 61, част 2 от 6."
+        },
+        {
+          "assetId": "BMO-2002-FINAL-03-solution-03.png",
+          "role": "solution",
+          "width": 990,
+          "height": 127,
+          "alt": "Доказателство към „Правоъгълник от четири ортоцентъра“, с. 61, част 3 от 6."
+        },
+        {
+          "assetId": "BMO-2002-FINAL-03-solution-04.png",
+          "role": "solution",
+          "width": 666,
+          "height": 510,
+          "alt": "Доказателство към „Правоъгълник от четири ортоцентъра“, с. 62, част 4 от 6."
+        },
+        {
+          "assetId": "BMO-2002-FINAL-03-solution-05.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 196,
+          "alt": "Доказателство към „Правоъгълник от четири ортоцентъра“, с. 62, част 5 от 6."
+        },
+        {
+          "assetId": "BMO-2002-FINAL-03-solution-06.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 80,
+          "alt": "Доказателство към „Правоъгълник от четири ортоцентъра“, с. 62, част 6 от 6."
+        }
+      ]
+    },
+    {
+      "id": "BMO-2002-FINAL-04",
+      "title": "Функция между две последователни граници",
+      "type": "algebra",
+      "topic": "Функция между две последователни граници",
+      "problemTypes": [
+        "E3",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички функции f : N → N такива, че 2n + 2001 ≤ f(f(n)) + f(n) ≤ 2n + 2002 за всяко n ∈ N (N е множеството на естествените числа).",
+      "responseType": "written",
+      "answer": "Единствено f(n) = n + 667.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2002-FINAL-04-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-2002-FINAL-04-solution-02.png"
+          ]
+        }
+      ],
+      "solution": "Доказваме, че f(n) > n. Намираме долна граница за минималната стойност на g(n) = f(n) − n и използваме горната граница от условието.\n\nС. 62 · 2/2",
+      "images": [
+        {
+          "assetId": "BMO-2002-FINAL-04-solution-01.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 236,
+          "alt": "Доказателство към „Функция между две последователни граници“, с. 62, част 1 от 2."
+        },
+        {
+          "assetId": "BMO-2002-FINAL-04-solution-02.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 234,
+          "alt": "Доказателство към „Функция между две последователни граници“, с. 62, част 2 от 2."
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2002-FINAL-01",
+      "paperId": "BMO-2002-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Югославия",
+      "citations": [
+        {
+          "label": "Условие, с. 19",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=19",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 61",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=61",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2002-FINAL-02",
+      "paperId": "BMO-2002-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · България",
+      "citations": [
+        {
+          "label": "Условие, с. 19",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=19",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 61",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=61",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2002-FINAL-03",
+      "paperId": "BMO-2002-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Румъния",
+      "citations": [
+        {
+          "label": "Условие, с. 19",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=19",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 61",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=61",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2002-FINAL-04",
+      "paperId": "BMO-2002-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Румъния",
+      "citations": [
+        {
+          "label": "Условие, с. 19",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=19",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 62",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=62",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 1996,
+  "problems": [
+    {
+      "id": "BMO-1996-FINAL-01",
+      "title": "Разстояние между медицентъра и центъра на описаната окръжност",
+      "type": "geometry",
+      "topic": "Разстояние между медицентъра и центъра на описаната окръжност",
+      "problemTypes": [
+        "C6",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека G и O са съответно центърът на тежестта и центърът на описаната окръжност на △ABC, а R и r - съответно радиусите на описаната и вписаната окръжност. Да се докаже, че \\(OG\\le\\sqrt{R(R-2r)}\\).",
+      "responseType": "written",
+      "answer": "\\(OG\\le\\sqrt{R(R-2r)}\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1996-FINAL-01-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1996-FINAL-01-solution-02.png"
+          ]
+        }
+      ],
+      "solution": "С тъждеството на Лайбниц изразяваме квадрата на OG чрез радиуса и страните. Прилагаме неравенството за средните към страните и към квадратите им.\n\nС. 51 · 2/2",
+      "images": [
+        {
+          "assetId": "BMO-1996-FINAL-01-solution-01.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 180,
+          "alt": "Доказателство към „Разстояние между медицентъра и центъра на описаната окръжност“, с. 51, част 1 от 2."
+        },
+        {
+          "assetId": "BMO-1996-FINAL-01-solution-02.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 157,
+          "alt": "Доказателство към „Разстояние между медицентъра и центъра на описаната окръжност“, с. 51, част 2 от 2."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1996-FINAL-02",
+      "title": "Разлики между просто число и точни квадрати",
+      "type": "arithmetic",
+      "topic": "Разлики между просто число и точни квадрати",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека p > 5 е просто число и \\(X=\\{p-n^2:n\\in N,\\ n^2<p\\}\\). Да се докаже, че множеството X съдържа два различни елемента x и y, за които x ≠ 1 и x дели y.",
+      "responseType": "written",
+      "answer": "Съществуват различни x и y от X, за които x ≠ 1 и x дели y.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1996-FINAL-02-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1996-FINAL-02-solution-02.png"
+          ]
+        }
+      ],
+      "solution": "Избираме m да е цялата част на корен квадратен от p и \\(x=p-m^2\\). Построяваме кратно на x и разглеждаме отделно случая x = 1.\n\nС. 52 · 2/2",
+      "images": [
+        {
+          "assetId": "BMO-1996-FINAL-02-solution-01.png",
+          "role": "solution",
+          "width": 1139,
+          "height": 86,
+          "alt": "Доказателство към „Разлики между просто число и точни квадрати“, с. 51, част 1 от 2."
+        },
+        {
+          "assetId": "BMO-1996-FINAL-02-solution-02.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 238,
+          "alt": "Доказателство към „Разлики между просто число и точни квадрати“, с. 52, част 2 от 2."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1996-FINAL-03",
+      "title": "Пет отсечки от върхове до среди в петоъгълник",
+      "type": "geometry",
+      "topic": "Пет отсечки от върхове до среди в петоъгълник",
+      "problemTypes": [
+        "C6",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABCDE е изпъкнал петоъгълник. С M, N, P, Q и R са означени средите съответно на страните AB, BC, CD, DE и EA. Ако AP, BQ, CR и DM се пресичат в една точка, да се докаже, че тази точка лежи и на отсечката EN.",
+      "responseType": "written",
+      "answer": "Петте отсечки минават през една точка.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1996-FINAL-03-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1996-FINAL-03-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1996-FINAL-03-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-1996-FINAL-03-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-1996-FINAL-03-solution-05.png"
+          ]
+        }
+      ],
+      "solution": "Медианите разделят съответните триъгълници на части с равни лица. Сравняваме тези лица и доказваме, че EO минава през средата на BC.\n\nС. 52 · 2/5\n\nС. 52 · 3/5\n\nС. 52 · 4/5\n\nС. 52 · 5/5",
+      "images": [
+        {
+          "assetId": "BMO-1996-FINAL-03-solution-01.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 41,
+          "alt": "Доказателство към „Пет отсечки от върхове до среди в петоъгълник“, с. 52, част 1 от 5."
+        },
+        {
+          "assetId": "BMO-1996-FINAL-03-solution-02.png",
+          "role": "solution",
+          "width": 1141,
+          "height": 148,
+          "alt": "Доказателство към „Пет отсечки от върхове до среди в петоъгълник“, с. 52, част 2 от 5."
+        },
+        {
+          "assetId": "BMO-1996-FINAL-03-solution-03.png",
+          "role": "solution",
+          "width": 392,
+          "height": 305,
+          "alt": "Доказателство към „Пет отсечки от върхове до среди в петоъгълник“, с. 52, част 3 от 5."
+        },
+        {
+          "assetId": "BMO-1996-FINAL-03-solution-04.png",
+          "role": "solution",
+          "width": 457,
+          "height": 324,
+          "alt": "Доказателство към „Пет отсечки от върхове до среди в петоъгълник“, с. 52, част 4 от 5."
+        },
+        {
+          "assetId": "BMO-1996-FINAL-03-solution-05.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 119,
+          "alt": "Доказателство към „Пет отсечки от върхове до среди в петоъгълник“, с. 52, част 5 от 5."
+        }
+      ]
+    },
+    {
+      "id": "BMO-1996-FINAL-04",
+      "title": "Множество от суми до степен на двойката минус едно",
+      "type": "arithmetic",
+      "topic": "Множество от суми до степен на двойката минус едно",
+      "problemTypes": [
+        "A5",
+        "B1",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че съществува подмножество A на множеството {1, 2, 3, …, \\(2^{1996}-1\\)} със следните свойства: а) 1 ∈ A и \\(2^{1996}-1\\) ∈ A; б) всеки елемент на A \\ {1} е сума на два (не непременно различни) елемента на A; в) броят на елементите на A е най-много 2012.",
+      "responseType": "written",
+      "answer": "Съществува такова множество с най-много 2012 елемента.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-1996-FINAL-04-solution-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "BMO-1996-FINAL-04-solution-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "BMO-1996-FINAL-04-solution-03.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "BMO-1996-FINAL-04-solution-04.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "BMO-1996-FINAL-04-solution-05.png"
+          ]
+        }
+      ],
+      "solution": "Означаваме с f(n) най-малкия възможен брой елементи. Получаваме последователни оценки за тази функция и ги събираме.\n\nС. 52 · 2/5\n\nС. 52 · 3/5\n\nС. 52 · 4/5\n\nС. 53 · 5/5",
+      "images": [
+        {
+          "assetId": "BMO-1996-FINAL-04-solution-01.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 207,
+          "alt": "Доказателство към „Множество от суми до степен на двойката минус едно“, с. 52, част 1 от 5."
+        },
+        {
+          "assetId": "BMO-1996-FINAL-04-solution-02.png",
+          "role": "solution",
+          "width": 1140,
+          "height": 163,
+          "alt": "Доказателство към „Множество от суми до степен на двойката минус едно“, с. 52, част 2 от 5."
+        },
+        {
+          "assetId": "BMO-1996-FINAL-04-solution-03.png",
+          "role": "solution",
+          "width": 956,
+          "height": 123,
+          "alt": "Доказателство към „Множество от суми до степен на двойката минус едно“, с. 52, част 3 от 5."
+        },
+        {
+          "assetId": "BMO-1996-FINAL-04-solution-04.png",
+          "role": "solution",
+          "width": 912,
+          "height": 110,
+          "alt": "Доказателство към „Множество от суми до степен на двойката минус едно“, с. 52, част 4 от 5."
+        },
+        {
+          "assetId": "BMO-1996-FINAL-04-solution-05.png",
+          "role": "solution",
+          "width": 1242,
+          "height": 244,
+          "alt": "Доказателство към „Множество от суми до степен на двойката минус едно“, с. 53, част 5 от 5."
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-1996-FINAL-01",
+      "paperId": "BMO-1996-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Гърция",
+      "citations": [
+        {
+          "label": "Условие, с. 13",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=13",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 51",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=51",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1996-FINAL-02",
+      "paperId": "BMO-1996-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Албания",
+      "citations": [
+        {
+          "label": "Условие, с. 13",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=13",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 51",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=51",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1996-FINAL-03",
+      "paperId": "BMO-1996-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Югославия",
+      "citations": [
+        {
+          "label": "Условие, с. 13",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=13",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 52",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=52",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-1996-FINAL-04",
+      "paperId": "BMO-1996-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · „Балкански олимпиади по математика“ · Румъния",
+      "citations": [
+        {
+          "label": "Условие, с. 13",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=13",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        },
+        {
+          "label": "Решение, с. 52",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMO_1984-2006.pdf#page=52",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a9c574e9f219e2008f53138a14747e986b18ffc4f37ae175702e344ebd409a97"
+        }
+      ]
+    }
+  ]
+}

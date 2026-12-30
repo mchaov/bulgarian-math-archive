@@ -1,0 +1,810 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMO",
+  "year": 2012,
+  "problems": [
+    {
+      "id": "IMO-2012-FINAL-01",
+      "title": "Външновписана окръжност и среда на отсечка",
+      "topic": "Външновписана окръжност и среда на отсечка",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. За даден △ABC външновписаната окръжност срещу върха A има център J. Тази окръжност се допира до страната BC в M и до правите AB и AC съответно в K и L. Правите LM и BJ се пресичат в F, а правите KM и CJ се пресичат в G. Нека S е пресечната точка на правите AF и BC, а T е пресечната точка на правите AG и BC. Да се докаже, че M е средата на ST. (Външновписаната окръжност за △ABC срещу върха A е окръжността, която се допира до отсечката BC, до лъча AB след B и до лъча AC след C.)",
+      "answer": "\\(SM=TM\\).",
+      "solution": "Понеже \\(\\angle ALJ=90^\\circ\\), точка \\(L\\) е на окръжността с диаметър \\(AJ\\). Но \\(\\angle LFJ=\\angle MBJ-\\angle CML=90^\\circ-(\\angle ABC+\\angle BCA)/2=\\angle LAJ\\). Значи и \\(F\\) е на тази окръжност. Следователно \\(BF\\) е височина и ъглополовяща в \\(ABS\\), откъдето \\(SB=AB\\). Тогава \\(SM=SB+BM=AB+BK=AK\\). Аналогично \\(TM=AL\\), а \\(AK=AL\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2012-FINAL-02",
+      "title": "Произведение с последователни показатели",
+      "topic": "Произведение с последователни показатели",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "statement": "7 точки. Нека \\(n\\ge 3\\) е цяло число, а \\(a_2,a_3,\\ldots ,a_n\\) са такива положителни реални числа, че \\(a_2a_3\\ldots a_n=1\\). Да се докаже, че \\((1+a_2)^2(1+a_3)^3\\ldots (1+a_n)^n>n^n\\).",
+      "answer": "Произведението е строго по-голямо от \\(n^n\\).",
+      "solution": "За \\(k-1\\) копия на \\(1/(k-1)\\) и числото \\(a_k\\) неравенството между средните дава \\((1+a_k)^k\\ge k^ka_k/(k-1)^{k-1}\\). Умножаваме за \\(2\\le k\\le n\\) и получаваме \\(n^na_2\\ldots a_n=n^n\\) вдясно. За равенство трябва \\((k-1)a_k=1\\) за всяко \\(k\\), т.е. \\((n-1)!=1\\), невъзможно.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2012-FINAL-03",
+      "title": "Отгатване с ограничение за поредните лъжи",
+      "topic": "Отгатване с ограничение за поредните лъжи",
+      "isWordProblem": true,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "B3",
+        "B5"
+      ],
+      "statement": "7 точки. Отгатване е игра между двама играчи A и B. Правилата на играта зависят от две естествени числа k и n, които и двамата знаят. Отначало A избира цели числа x и N, за които \\(1\\le x\\le N\\), като пази в тайна x и казва N на B. Играчът B се опитва да получи информация за x, задавайки на A въпроси по следния начин: за всеки въпрос B избира множество S от естествени числа и пита A дали \\(x\\in S\\) (възможно е множеството да е същото както в някой предишен въпрос). Играчът B може да задава колкото иска въпроси. Играчът A отговаря на въпросите на B с да или не, но може да лъже колкото пъти иска. Единственото условие е от k + 1 последователни отговора поне един да е верен. След като B зададе колкото иска въпроси, той трябва да определи множество X от най-много n естествени числа. Ако \\(x\\in X\\), то B печели, а иначе губи. Да се докаже, че: 1. Ако \\(n\\ge 2^k\\), то B може да си гарантира победа. 2. За всяко достатъчно голямо k съществува \\(n\\ge 1.99^k\\) така, че B не може да си гарантира победа.",
+      "answer": "1. При \\(n\\ge 2^k\\) B печели. 2. За достатъчно голямо \\(k\\) има \\(n\\ge 1.99^k\\), при което B няма гаранция.",
+      "solution": "1. Докато има над \\(2^k\\) кандидати, избираме един и питаме дали той е търсеното число. След \\(k+1\\) поредни „не“ го отхвърляме. При „да“ номерираме други \\(2^k\\) кандидати с всички двоични низове с дължина \\(k\\) и питаме за всеки бит дали е нула. Един кандидат противоречи на всички тези отговори и на последното „да“, затова го отхвърляме.\n\n2. Вземаме \\(1.99<\\lambda<2\\), \\(N=\\lfloor(2-\\lambda)\\lambda^{k+1}\\rfloor\\), \\(n=N-1\\). За голямо \\(k\\) е \\(n\\ge 1.99^k\\). За всеки кандидат \\(i\\) броим поредните последни несъвместими с него отговори \\(m_i\\). A избира отговора, минимизиращ \\(F=\\sum_{i=1}^N\\lambda^{m_i}\\). Първоначално \\(F=N<\\lambda^{k+1}\\).\n\nПри двата възможни отговора всеки показател веднъж става нула и веднъж расте с 1. Новият минимум е най-много \\((\\lambda F+N)/2<\\lambda^{k+1}\\). Така никое \\(m_i\\) не достига \\(k+1\\) и всички \\(N\\) избора остават възможни независимо от избраното предварително число.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2012-FINAL-04",
+      "title": "Функционално уравнение за тройки с нулев сбор",
+      "topic": "Функционално уравнение за тройки с нулев сбор",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "B5"
+      ],
+      "statement": "7 точки. Да се намерят всички функции f : \\(\\mathbb Z\\to \\mathbb Z\\) такива, че за произволни цели числа a, b, c, за които a + b + c = 0, е в сила равенството \\(f(a)^2+f(b)^2+f(c)^2\\) = 2f(a)f(b) + 2f(b)f(c) + 2f(c)f(a). (Z е множеството на целите числа.)",
+      "answer": "За цяло \\(k\\) решенията са \\(f(a)=ka^2\\), \\(f(a)=k(a\\bmod2)\\) и функцията с период 4 и стойности \\(0,k,4k,k\\) от остатък 0 до 3.",
+      "solution": "При тройките \\((0,0,0)\\) и \\((a,-a,0)\\) получаваме \\(f(0)=0\\) и четност. Ако \\(f(b)=0\\), тогава \\(f(a+b)=f(a)\\). Нека \\(k=f(1)\\). При \\(k=0\\) функцията е нулева. При \\(a=b\\) получаваме \\(f(2a)=0\\) или \\(4f(a)\\). Ако \\(f(2)=0\\) или \\(f(2)=4k\\) и \\(f(4)=0\\), следват съответните периодични решения.\n\nОстава \\(f(4)=16k\\). Двойките \\((1,2),(1,3)\\) дават \\(f(3)\\in \\{k,9k\\}\\cap\\{9k,25k\\}\\), т.е. \\(9k\\). По индукция за \\(n\\ge 3\\) при \\((1,n)\\) и \\((2,n-1)\\) получаваме за \\(f(n+1)\\) съответно възможности \\(k(n+1)^2,k(n-1)^2\\) и \\(k(n+1)^2,k(n-3)^2\\). Общата е първата. Заместването и проверката по остатъци дават всички изброени решения.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2012-FINAL-05",
+      "title": "Допирателни от пресечната точка на AL и BK",
+      "topic": "Допирателни от пресечната точка на AL и BK",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "7 точки. Нека ABC е триъгълник, за който ∠BCA = 90°, а D е петата на височината от C. Нека X е точка от вътрешността на отсечката CD. Точката K от отсечката AX е такава, че BK = BC, а точката L от отсечката BX е такава, че AL = AC. Нека M е пресечната точка на AL и BK. Да се докаже, че MK = ML.",
+      "answer": "\\(MK=ML\\).",
+      "solution": "Нека \\(C_1\\) е отражението на \\(C\\) спрямо \\(AB\\). Окръжностите с центрове \\(A,B\\) и радиуси \\(AL,BK\\) се пресичат в \\(C,C_1\\) и се допират съответно до \\(BC,AC\\) в \\(C\\). Нека \\(K_1,L_1\\) са вторите пресечни точки на \\(AK\\) с втората и на \\(BL\\) с първата.\n\nПо степен на точка \\(XK\\cdot XK_1=XC\\cdot XC_1=XL\\cdot XL_1\\). Значи \\(K,L,K_1,L_1\\) са на окръжност. От \\(AL^2=AC^2=AK\\cdot AK_1\\) следва, че \\(AL\\) е допирателна към нея. Аналогично \\(BK\\) също. Значи \\(MK=ML\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2012-FINAL-06",
+      "title": "Едновременни разлагания с основи две и три",
+      "topic": "Едновременни разлагания с основи две и три",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "statement": "7 точки. Да се намерят всички естествени числа \\(n\\), за които съществуват неотрицателни цели числа \\(a_1,a_2,\\ldots ,a_n\\) така, че \\(\\frac1{2^{a_1}}+\\frac1{2^{a_2}}+\\ldots +\\frac1{2^{a_n}}=\\frac1{3^{a_1}}+\\frac2{3^{a_2}}+\\ldots +\\frac n{3^{a_n}}=1\\).",
+      "answer": "\\(n=4k+1\\) или \\(n=4k+2\\) за цяло \\(k\\ge 0\\).",
+      "solution": "Умножаваме втория сбор по общ знаменател, степен на 3. Полученото цяло число вдясно е нечетно, а вляво има четността на \\(n(n+1)/2\\). Следват посочените остатъци.\n\nЗа \\(n=1,2\\) вземаме съответно \\((0)\\) и \\((1,1)\\). За \\(n=5,6\\) конструкцията от решението дава \\((2,2,2,3,3)\\) и \\((2,2,3,3,3,3)\\), които изпълняват равенствата. При преход \\(n\\to n+4\\) с \\(k\\ge 1\\) увеличаваме \\(a_2=k+1\\) и последните два показателя \\(k+2\\) с единица, а четирите нови показателя са \\(k+3\\).\n\nЗа основа 2 промяната, умножена по \\(2^{k+3}\\), е \\(-2-2+4=0\\). За основа 3 промяната, умножена по \\(3^{k+3}\\), е \\(-12-2(2n-1)+(4n+10)=0\\). Така индукцията е завършена.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "IMO-2012-SELECTION-01",
+      "title": "Успоредна на ъглополовящата през центъра",
+      "topic": "Успоредна на ъглополовящата през центъра",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "statement": "Даден е △ABC с център на описаната окръжност O и ъглополовяща AD, D ∈BC. Правата ℓ минава през O и е успоредна на AD. Да се докаже, че ℓ минава през ортоцентъра на △ABC тогава и само тогава, когато △ABC е равнобедрен с основа BC или ∠BAC = 120°.",
+      "answer": "Точно при AB = AC или ∠BAC = 120°.",
+      "solution": "Свързваме положението на ортоцентъра с ъглите на триъгълника.\n\nС. 105 · 2/2",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2012-SELECTION-01-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2012-SELECTION-01-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2012-SELECTION-01-solution1.png",
+          "role": "solution",
+          "alt": "Успоредна на ъглополовящата през центъра · решение, с. 105, част 1 от 2.",
+          "width": 1154,
+          "height": 228
+        },
+        {
+          "assetId": "IMO-2012-SELECTION-01-solution2.png",
+          "role": "solution",
+          "alt": "Успоредна на ъглополовящата през центъра · решение, с. 105, част 2 от 2.",
+          "width": 1154,
+          "height": 204
+        }
+      ]
+    },
+    {
+      "id": "IMO-2012-SELECTION-02",
+      "title": "Три премахнати делителя",
+      "topic": "Три премахнати делителя",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "D2",
+        "B5"
+      ],
+      "statement": "Нека n > 1 е естествено число, M е произведението на всички естествени делители на n и X е най-голямото естествено число, за което X² дели M. Да се докаже, че броят на начините, по които от делителите на n могат да се премахнат три така, че произведението на останалите делители да е равно на X², е число от вида \\((3^s-1)/2\\), където s е цяло неотрицателно число.",
+      "answer": "Броят е от вида \\((3^s-1)/2\\).",
+      "solution": "Частното M/X² е свободно от квадрати. Разпределяме простите му делители между трите числа.\n\nС. 105 · 2/2",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2012-SELECTION-02-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2012-SELECTION-02-solution2.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2012-SELECTION-02-solution1.png",
+          "role": "solution",
+          "alt": "Три премахнати делителя · решение, с. 105, част 1 от 2.",
+          "width": 1156,
+          "height": 214
+        },
+        {
+          "assetId": "IMO-2012-SELECTION-02-solution2.png",
+          "role": "solution",
+          "alt": "Три премахнати делителя · решение, с. 105, част 2 от 2.",
+          "width": 1154,
+          "height": 169
+        }
+      ]
+    },
+    {
+      "id": "IMO-2012-SELECTION-03",
+      "title": "Покриване с области над полином",
+      "topic": "Покриване с области над полином",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E3",
+        "C6",
+        "B5"
+      ],
+      "statement": "За полином f(x) с реални коефициенти от степен 2012 и положителен старши коефициент разглеждаме фигурата, съставена от всички точки с координати (x, y), за които y ≥f(x). Възможно ли е равнината на бъде покрита с краен брой такива фигури?",
+      "answer": "Не.",
+      "solution": "Обхващаме всяка фигура с ъгъл с предварително зададена големина.\n\nС. 106 · 2/4\n\nС. 106 · 3/4\n\nС. 106 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2012-SELECTION-03-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2012-SELECTION-03-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2012-SELECTION-03-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2012-SELECTION-03-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2012-SELECTION-03-solution1.png",
+          "role": "solution",
+          "alt": "Покриване с области над полином · решение, с. 105, част 1 от 4.",
+          "width": 1155,
+          "height": 83
+        },
+        {
+          "assetId": "IMO-2012-SELECTION-03-solution2.png",
+          "role": "solution",
+          "alt": "Покриване с области над полином · решение, с. 106, част 2 от 4.",
+          "width": 1155,
+          "height": 235
+        },
+        {
+          "assetId": "IMO-2012-SELECTION-03-solution3.png",
+          "role": "solution",
+          "alt": "Покриване с области над полином · решение, с. 106, част 3 от 4.",
+          "width": 1155,
+          "height": 203
+        },
+        {
+          "assetId": "IMO-2012-SELECTION-03-solution4.png",
+          "role": "solution",
+          "alt": "Покриване с области над полином · решение, с. 106, част 4 от 4.",
+          "width": 1154,
+          "height": 78
+        }
+      ]
+    },
+    {
+      "id": "IMO-2012-SELECTION-04",
+      "title": "Прост делител над 22",
+      "topic": "Прост делител над 22",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E1",
+        "B5"
+      ],
+      "statement": "Даден е полином f(x) = (x + d₁)(x + d₂) · · · (x + d₉), където d₁, d₂, . . . , d₉ са различни цели числа. Да се докаже, че съществува естествено число N такова, че за всяко естествено число x ≥N числото f(x) има прост делител, по-голям от 22.",
+      "answer": "Такова N съществува.",
+      "solution": "Използваме осемте прости числа, които не надхвърлят 22, и деветте различни множителя.",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2012-SELECTION-04-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2012-SELECTION-04-solution1.png",
+          "role": "solution",
+          "alt": "Прост делител над 22 · решение, с. 106, част 1 от 1.",
+          "width": 1156,
+          "height": 246
+        }
+      ]
+    },
+    {
+      "id": "IMO-2012-SELECTION-05",
+      "title": "Проекции на ортоцентър на допирния триъгълник",
+      "topic": "Проекции на ортоцентър на допирния триъгълник",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "В △ABC е вписана окръжност, която се допира до страните AB, BC и AC съответно в точките C₁, A₁ и B₁. Ортогоналните проекции на ортоцентъра на △A₁B₁C₁ върху правите AA₁ и BC са съответно P и Q. Да се докаже, че правата PQ разполовява отсечката B₁C₁.",
+      "answer": "PQ разполовява B₁C₁.",
+      "solution": "Построяваме височините на триъгълника от допирните точки.\n\nС. 106 · 2/4\n\nС. 106 · 3/4\n\nС. 106 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2012-SELECTION-05-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2012-SELECTION-05-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2012-SELECTION-05-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2012-SELECTION-05-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2012-SELECTION-05-solution1.png",
+          "role": "solution",
+          "alt": "Проекции на ортоцентър на допирния триъгълник · решение, с. 106, част 1 от 4.",
+          "width": 1162,
+          "height": 234
+        },
+        {
+          "assetId": "IMO-2012-SELECTION-05-solution2.png",
+          "role": "solution",
+          "alt": "Проекции на ортоцентър на допирния триъгълник · решение, с. 106, част 2 от 4.",
+          "width": 1174,
+          "height": 215
+        },
+        {
+          "assetId": "IMO-2012-SELECTION-05-solution3.png",
+          "role": "solution",
+          "alt": "Проекции на ортоцентър на допирния триъгълник · решение, с. 106, част 3 от 4.",
+          "width": 1159,
+          "height": 205
+        },
+        {
+          "assetId": "IMO-2012-SELECTION-05-solution4.png",
+          "role": "solution",
+          "alt": "Проекции на ортоцентър на допирния триъгълник · решение, с. 106, част 4 от 4.",
+          "width": 1154,
+          "height": 84
+        }
+      ]
+    },
+    {
+      "id": "IMO-2012-SELECTION-06",
+      "title": "Много числа без аритметична прогресия",
+      "topic": "Много числа без аритметична прогресия",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "B1",
+        "B5"
+      ],
+      "statement": "Да се докаже, че съществуват естествено число n и \\(n^9\\) естествени числа, по-малки от \\(n^{10}\\), никои три от които не образуват аритметична прогресия.",
+      "answer": "Има такъв избор.",
+      "solution": "Построяваме числа чрез ограничения върху цифрите им.\n\nС. 107 · 2/4\n\nС. 107 · 3/4\n\nС. 107 · 4/4",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2012-SELECTION-06-solution1.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2012-SELECTION-06-solution2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2012-SELECTION-06-solution3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "IMO-2012-SELECTION-06-solution4.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "IMO-2012-SELECTION-06-solution1.png",
+          "role": "solution",
+          "alt": "Много числа без аритметична прогресия · решение, с. 107, част 1 от 4.",
+          "width": 1155,
+          "height": 214
+        },
+        {
+          "assetId": "IMO-2012-SELECTION-06-solution2.png",
+          "role": "solution",
+          "alt": "Много числа без аритметична прогресия · решение, с. 107, част 2 от 4.",
+          "width": 1154,
+          "height": 246
+        },
+        {
+          "assetId": "IMO-2012-SELECTION-06-solution3.png",
+          "role": "solution",
+          "alt": "Много числа без аритметична прогресия · решение, с. 107, част 3 от 4.",
+          "width": 1156,
+          "height": 212
+        },
+        {
+          "assetId": "IMO-2012-SELECTION-06-solution4.png",
+          "role": "solution",
+          "alt": "Много числа без аритметична прогресия · решение, с. 107, част 4 от 4.",
+          "width": 1152,
+          "height": 75
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMO-2012-FINAL-01",
+      "paperId": "IMO-2012-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Гърция · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2012/2012_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "22153fe523cb45206fff0572a0743d525da73d8b532e1956d2fd93751526148a"
+        },
+        {
+          "label": "Решение, с. 108",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=108",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 109",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=109",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2012-FINAL-02",
+      "paperId": "IMO-2012-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Австралия · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2012/2012_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "22153fe523cb45206fff0572a0743d525da73d8b532e1956d2fd93751526148a"
+        },
+        {
+          "label": "Решение, с. 109",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=109",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2012-FINAL-03",
+      "paperId": "IMO-2012-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · първи ден",
+      "credit": "Канада · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://www.imo-official.org/assets/documents/problems/2012/2012_bul.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "22153fe523cb45206fff0572a0743d525da73d8b532e1956d2fd93751526148a"
+        },
+        {
+          "label": "Решение, с. 109",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=109",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 110",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=110",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2012-FINAL-04",
+      "paperId": "IMO-2012-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Южна Африка · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2012/2012_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "22153fe523cb45206fff0572a0743d525da73d8b532e1956d2fd93751526148a"
+        },
+        {
+          "label": "Решение, с. 110",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=110",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 111",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=111",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2012-FINAL-05",
+      "paperId": "IMO-2012-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Чехия · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2012/2012_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "22153fe523cb45206fff0572a0743d525da73d8b532e1956d2fd93751526148a"
+        },
+        {
+          "label": "Решение, с. 111",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=111",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2012-FINAL-06",
+      "paperId": "IMO-2012-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "round": "Международен финал на МОМ · втори ден",
+      "credit": "Сърбия · МОМ · решение от сборника на СМБ и ИМИ–БАН",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://www.imo-official.org/assets/documents/problems/2012/2012_bul.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "22153fe523cb45206fff0572a0743d525da73d8b532e1956d2fd93751526148a"
+        },
+        {
+          "label": "Решение, с. 112",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=112",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2012-SELECTION-01",
+      "paperId": "IMO-2012-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 105",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=105",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2012-SELECTION-02",
+      "paperId": "IMO-2012-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 105",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=105",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2012-SELECTION-03",
+      "paperId": "IMO-2012-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 105",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=105",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2012-SELECTION-04",
+      "paperId": "IMO-2012-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 106",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=106",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2012-SELECTION-05",
+      "paperId": "IMO-2012-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 106",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=106",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "IMO-2012-SELECTION-06",
+      "paperId": "IMO-2012-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 16",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=16",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 107",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=107",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    }
+  ]
+}

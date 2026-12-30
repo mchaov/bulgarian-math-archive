@@ -1,0 +1,817 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "MO",
+  "year": 2005,
+  "problems": [
+    {
+      "id": "MO-2005-MAIN-1-04",
+      "title": "Седем върху срещуположни стени",
+      "topic": "Седем върху срещуположни стени",
+      "type": "geometry",
+      "problemTypes": [
+        "C4",
+        "C5",
+        "A1"
+      ],
+      "isWordProblem": false,
+      "responseType": "marking",
+      "statement": "На разгъвката на куб са нанесени 1 и 2. Попълни 3, 4, 5 и 6 така, че сборът на числата на всеки две срещуположни стени да е 7.",
+      "answer": "Пример отляво надясно 3, 1, 4, 6, над 6 е 2, а под 4 е 5. Местата на 3 и 4 могат да се разменят.",
+      "solution": "При сгъване четирите квадратчета от реда обикалят куба. Срещу второто застава четвъртото, затова там пишем 7 − 1 = 6. Първото и третото са едно срещу друго и получават 3 и 4. Остават горната и долната стена с 2 и 7 − 2 = 5.",
+      "images": [
+        {
+          "assetId": "MO-2005-MAIN-1-04-question1.png",
+          "alt": "Седем върху срещуположни стени – изображение 1",
+          "role": "question",
+          "width": 656,
+          "height": 500
+        },
+        {
+          "assetId": "MO-2005-MAIN-1-04-answer.png",
+          "alt": "Пример отляво надясно 3, 1, 4, 6, над 6 е 2, а под 4 е 5. Местата на 3 и 4 могат да се разменят. Броят точки показва числото.",
+          "role": "answer",
+          "width": 584,
+          "height": 456
+        }
+      ]
+    },
+    {
+      "id": "MO-2005-MAIN-2-04",
+      "title": "Десет цифри и два знака",
+      "topic": "Десет цифри и два знака",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A3",
+        "A2"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "В записа 15628733029 постави един знак „+“ и един знак „=“, за да се получи вярно равенство. Покажи поне един начин.",
+      "answer": "156 + 2873 = 3029.",
+      "solution": "Опитваме да получим последните четири цифри като сбор. Ако второто събираемо е 2873, разликата 3029 − 2873 = 156 е точно началото на записа.",
+      "images": []
+    },
+    {
+      "id": "MO-2005-MAIN-3-03",
+      "title": "Бонбоните, харесани от Петя",
+      "topic": "Бонбоните, харесани от Петя",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A1",
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "На Петя дали един бонбон. Той изяждал по един от наличните си бонбони. Щом някой му харесал, получавал още два, а ако не му харесал, просто продължавал със следващия. Двадесет и петият не му харесал и бонбоните свършили. Колко от изядените му харесали?",
+      "answer": "12 бонбона.",
+      "solution": "Освен първия е получил още 25 − 1 = 24 бонбона. Давали му ги по два за всеки харесан бонбон, затова му харесали 24 : 2 = 12.",
+      "images": []
+    },
+    {
+      "id": "MO-2005-MAIN-3-06",
+      "title": "Снежните топки в трети клас",
+      "topic": "Снежните топки в трети клас",
+      "type": "logic",
+      "problemTypes": [
+        "B4",
+        "D2"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Учениците от 3. ж играли на снежни топки. Улучените със снежна топка момчета се оказали точно толкова, колкото неулучените момичета. Кои са повече в класа, улучените деца или момичетата?",
+      "answer": "Поравно са.",
+      "solution": "Броим първо улучените момичета. Ако към тях добавим улучените момчета, получаваме броя на всички улучени. Ако добавим неулучените момичета, получаваме броя на всички момичета. Добавяме равни числа към едно и също число.",
+      "images": []
+    },
+    {
+      "id": "MO-2005-MAIN-3-07",
+      "title": "Палачинките намаляват от седемнадесет",
+      "topic": "Палачинките намаляват от седемнадесет",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A6",
+        "A1"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Баба пекла палачинки, когато внукът ѝ се върнал от училище и веднага започнал да яде. Докато той изяжда 3 палачинки, тя изпича 2. В началото в чинията имало 17 палачинки. Колко изял внукът, ако си тръгнал, когато останали само 7?",
+      "answer": "30 палачинки.",
+      "solution": "След всеки 3 изядени палачинки в чинията оставала само с една по-малко. Броят им намалял с 17 − 7 = 10. Значи внукът е изял 10 × 3 = 30 палачинки.",
+      "images": []
+    },
+    {
+      "id": "MO-2005-MAIN-4-01",
+      "title": "Асансьорът до деветия етаж",
+      "topic": "Асансьорът до деветия етаж",
+      "type": "time",
+      "problemTypes": [
+        "C2",
+        "A6"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Асансьорът изминава разстоянието от първия до третия етаж за 7 секунди. За колко време ще се изкачи от първия до деветия етаж?",
+      "answer": "За 28 секунди.",
+      "solution": "От първия до третия етаж има две междуетажни разстояния, а от първия до деветия са осем. При същата скорост за четири пъти по-дълъг път трябват 4 × 7 = 28 секунди.",
+      "images": []
+    },
+    {
+      "id": "MO-2005-MAIN-4-08",
+      "title": "Колко лампи има на тавана?",
+      "topic": "Колко лампи има на тавана?",
+      "type": "logic",
+      "problemTypes": [
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Попитали шестима ученици от един кръжок колко лампи има на тавана в стаята им. Отговорили поред „повече от една“, „повече от две“, „повече от три“, „повече от четири“, „по-малко от четири“ и „по-малко от три“. Колко лампи има, ако точно половината са казали истината?",
+      "answer": "2, 3 или 4 лампи.",
+      "solution": "При 2 лампи верни са първият, петият и шестият отговор. При 3 са верни първият, вторият и петият, а при 4 първите три. При 0 или 1 са верни само последните два, а над 4 са верни първите четири. Затова има три възможности.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "MO-2018-MAIN-4-01",
+      "paperId": "MO-2005-MAIN-2",
+      "position": "1",
+      "number": "1",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вдясно",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Един сладкиш струва колкото 2 пирожки, а 3 пирожки струват колкото 2 шоколада. Кое е по-скъпо, 2 сладкиша или 3 шоколада?",
+        "answer": "По-скъпи са 3 шоколада.",
+        "solution": "Сравняваме двойни количества. Четири сладкиша струват колкото 8 пирожки, а шест шоколада колкото 9 пирожки. И при наполовина по-малки покупки шоколадите са по-скъпи.",
+        "images": []
+      }
+    },
+    {
+      "problemId": "MO-2003-MAIN-1-2-01",
+      "paperId": "MO-2005-MAIN-1",
+      "position": "1",
+      "number": "1",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вляво",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Колко триъгълника виждаш на чертежа?",
+        "answer": "10 триъгълника.",
+        "solution": "Разглеждаме всяка страна на правоъгълника и търсим върховете, от които с две прави линии се стига до различни точки по нея. Когато един триъгълник има две страни по рамката, броим го само при първата. Започваме отгоре и продължаваме по часовника. Получаваме 3 отгоре, още 2 отдясно, 3 отдолу и 1 отляво. Остава малкият триъгълник между пресечната точка и отсечката, която стига от горния десен ъгъл до долната страна. Общо 3 + 2 + 3 + 1 + 1 = 10.",
+        "images": [
+          {
+            "assetId": "MO-2005-MAIN-1-01-question1.png",
+            "alt": "Триъгълници в правоъгълник – изображение 1",
+            "role": "question",
+            "width": 492,
+            "height": 316
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "MO-2003-MAIN-1-2-02",
+      "paperId": "MO-2005-MAIN-1",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вляво",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-1-2-03",
+      "paperId": "MO-2005-MAIN-1",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вляво",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-1-2-05",
+      "paperId": "MO-2005-MAIN-1",
+      "position": "5",
+      "number": "5",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вляво",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-1-2-06",
+      "paperId": "MO-2005-MAIN-1",
+      "position": "6",
+      "number": "6",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вляво",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-2-3-02",
+      "paperId": "MO-2005-MAIN-2",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вдясно",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-2-3-03",
+      "paperId": "MO-2005-MAIN-2",
+      "position": "5",
+      "number": "5",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вдясно",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-2-3-03",
+      "paperId": "MO-2005-MAIN-3",
+      "position": "4",
+      "number": "4",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вляво",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-2-3-03",
+      "paperId": "MO-2005-MAIN-4",
+      "position": "4",
+      "number": "4",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вдясно",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-2-3-06",
+      "paperId": "MO-2005-MAIN-2",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вдясно",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Колко триъгълника виждаш на чертежа?",
+        "answer": "25 триъгълника.",
+        "solution": "Разглеждаме всяка страна на правоъгълника и търсим върховете, от които с две прави линии се стига до различни точки по нея. Когато един триъгълник има две страни по рамката, броим го само при първата. Започвайки отгоре по часовника, получаваме 9, 2, 6 и 2. За останалите разглеждаме петте вътрешни отсечки. Всяка тройка от тях, които две по две се срещат в три различни точки, образува триъгълник. Двете отсечки от долния ляв ъгъл към горната точка и от горния десен ъгъл към долната точка, които нямат обща точка, не могат да участват заедно. От 10 тройки отпадат 3 с тази двойка и 1 с общ връх на долната страна. Така общо са 9 + 2 + 6 + 2 + 6 = 25.",
+        "images": [
+          {
+            "assetId": "MO-2005-MAIN-2-02-question1.png",
+            "alt": "Триъгълници в правоъгълник – изображение 1",
+            "role": "question",
+            "width": 496,
+            "height": 320
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "MO-2003-MAIN-2-3-06",
+      "paperId": "MO-2005-MAIN-3",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вляво",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Колко триъгълника виждаш на чертежа?",
+        "answer": "25 триъгълника.",
+        "solution": "Разглеждаме всяка страна на правоъгълника и търсим върховете, от които с две прави линии се стига до различни точки по нея. Когато един триъгълник има две страни по рамката, броим го само при първата. Започвайки отгоре по часовника, получаваме 9, 2, 6 и 2. За останалите разглеждаме петте вътрешни отсечки. Всяка тройка от тях, които две по две се срещат в три различни точки, образува триъгълник. Двете отсечки от долния ляв ъгъл към горната точка и от горния десен ъгъл към долната точка, които нямат обща точка, не могат да участват заедно. От 10 тройки отпадат 3 с тази двойка и 1 с общ връх на долната страна. Така общо са 9 + 2 + 6 + 2 + 6 = 25.",
+        "images": [
+          {
+            "assetId": "MO-2005-MAIN-3-02-question1.png",
+            "alt": "Триъгълници в правоъгълник – изображение 1",
+            "role": "question",
+            "width": 496,
+            "height": 320
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "MO-2003-MAIN-2-3-07",
+      "paperId": "MO-2005-MAIN-2",
+      "position": "7",
+      "number": "7",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вдясно",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2003-MAIN-3-4-05",
+      "paperId": "MO-2005-MAIN-4",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вдясно",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Колко триъгълника виждаш на чертежа?",
+        "answer": "38 триъгълника.",
+        "solution": "Разглеждаме всяка страна на правоъгълника и търсим върховете, от които с две прави линии се стига до различни точки по нея. Когато един триъгълник има две страни по рамката, броим го само при първата. Започвайки отгоре по часовника, получаваме 12, 4, 10 и 2. За останалите избираме тройки измежду шестте вътрешни отсечки. От 20 тройки отпадат 4 с двете наклонени наляво отсечки, които не се срещат, и 4 с двете дълги спускащи се надясно отсечки, които също не се срещат. Още 2 тройки се събират в един връх на рамката. Общо има 12 + 4 + 10 + 2 + 10 = 38.",
+        "images": [
+          {
+            "assetId": "MO-2005-MAIN-4-02-question1.png",
+            "alt": "Триъгълници в правоъгълник – изображение 1",
+            "role": "question",
+            "width": 488,
+            "height": 312
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "MO-2003-MAIN-3-4-06",
+      "paperId": "MO-2005-MAIN-4",
+      "position": "7",
+      "number": "7",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вдясно",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Котката Мурка изяжда една консерва „Уискас“ за 6 минути, а котаракът Васка яде два пъти по-бързо. За колко минути ще изядат една такава консерва заедно?",
+        "answer": "За 2 минути.",
+        "solution": "Разделяме консервата на 6 равни порции. За минута Мурка изяжда 1, а Васка 2 порции. Двамата изяждат 3 порции за минута, значи 6 порции за 2 минути.",
+        "images": []
+      }
+    },
+    {
+      "problemId": "MO-2005-MAIN-1-04",
+      "paperId": "MO-2005-MAIN-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вляво",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2005-MAIN-1-04",
+      "paperId": "MO-2005-MAIN-2",
+      "position": "6",
+      "number": "6",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вдясно",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ],
+      "presentation": {
+        "responseType": "marking",
+        "statement": "На разгъвката на куб са нанесени 1 и 2. Попълни 3, 4, 5 и 6 така, че сборът на числата на всеки две срещуположни стени да е 7.",
+        "answer": "Пример отляво надясно 3, 1, 4, 6, над 6 е 2, а под 4 е 5. Местата на 3 и 4 могат да се разменят.",
+        "solution": "При сгъване четирите квадратчета от реда обикалят куба. Срещу второто застава четвъртото, затова там пишем 7 − 1 = 6. Първото и третото са едно срещу друго и получават 3 и 4. Остават горната и долната стена с 2 и 7 − 2 = 5.",
+        "images": [
+          {
+            "assetId": "MO-2005-MAIN-2-06-question1.png",
+            "alt": "Седем върху срещуположни стени – изображение 1",
+            "role": "question",
+            "width": 660,
+            "height": 500
+          },
+          {
+            "assetId": "MO-2005-MAIN-2-06-answer.png",
+            "alt": "Пример отляво надясно 3, 1, 4, 6, над 6 е 2, а под 4 е 5. Местата на 3 и 4 могат да се разменят. Броят точки показва числото.",
+            "role": "answer",
+            "width": 584,
+            "height": 456
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "MO-2005-MAIN-1-04",
+      "paperId": "MO-2005-MAIN-3",
+      "position": "5",
+      "number": "5",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вляво",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ],
+      "presentation": {
+        "responseType": "marking",
+        "statement": "На разгъвката на куб са нанесени 1 и 2. Попълни 3, 4, 5 и 6 така, че сборът на числата на всеки две срещуположни стени да е 7.",
+        "answer": "Пример отляво надясно 3, 1, 4, 6, над 6 е 2, а под 4 е 5. Местата на 3 и 4 могат да се разменят.",
+        "solution": "При сгъване четирите квадратчета от реда обикалят куба. Срещу второто застава четвъртото, затова там пишем 7 − 1 = 6. Първото и третото са едно срещу друго и получават 3 и 4. Остават горната и долната стена с 2 и 7 − 2 = 5.",
+        "images": [
+          {
+            "assetId": "MO-2005-MAIN-3-05-question1.png",
+            "alt": "Седем върху срещуположни стени – изображение 1",
+            "role": "question",
+            "width": 652,
+            "height": 500
+          },
+          {
+            "assetId": "MO-2005-MAIN-3-05-answer.png",
+            "alt": "Пример отляво надясно 3, 1, 4, 6, над 6 е 2, а под 4 е 5. Местата на 3 и 4 могат да се разменят. Броят точки показва числото.",
+            "role": "answer",
+            "width": 584,
+            "height": 456
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "MO-2005-MAIN-1-04",
+      "paperId": "MO-2005-MAIN-4",
+      "position": "5",
+      "number": "5",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вдясно",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ],
+      "presentation": {
+        "responseType": "marking",
+        "statement": "На разгъвката на куб са нанесени 1 и 2. Попълни 3, 4, 5 и 6 така, че сборът на числата на всеки две срещуположни стени да е 7.",
+        "answer": "Пример отляво надясно 3, 1, 4, 6, над 6 е 2, а под 4 е 5. Местата на 3 и 4 могат да се разменят.",
+        "solution": "При сгъване четирите квадратчета от реда обикалят куба. Срещу второто застава четвъртото, затова там пишем 7 − 1 = 6. Първото и третото са едно срещу друго и получават 3 и 4. Остават горната и долната стена с 2 и 7 − 2 = 5.",
+        "images": [
+          {
+            "assetId": "MO-2005-MAIN-4-05-question1.png",
+            "alt": "Седем върху срещуположни стени – изображение 1",
+            "role": "question",
+            "width": 656,
+            "height": 500
+          },
+          {
+            "assetId": "MO-2005-MAIN-4-05-answer.png",
+            "alt": "Пример отляво надясно 3, 1, 4, 6, над 6 е 2, а под 4 е 5. Местата на 3 и 4 могат да се разменят. Броят точки показва числото.",
+            "role": "answer",
+            "width": 584,
+            "height": 456
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "MO-2005-MAIN-2-04",
+      "paperId": "MO-2005-MAIN-2",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 1 вдясно",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2005-MAIN-2-04",
+      "paperId": "MO-2005-MAIN-3",
+      "position": "1",
+      "number": "1",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вляво",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2005-MAIN-3-03",
+      "paperId": "MO-2005-MAIN-3",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вляво",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2005-MAIN-3-03",
+      "paperId": "MO-2005-MAIN-4",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вдясно",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2005-MAIN-3-06",
+      "paperId": "MO-2005-MAIN-3",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вляво",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2005-MAIN-3-06",
+      "paperId": "MO-2005-MAIN-4",
+      "position": "6",
+      "number": "6",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вдясно",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Учениците от 4. м играли на снежни топки. Улучените със снежна топка момчета се оказали точно толкова, колкото неулучените момичета. Кои са повече в класа, улучените деца или момичетата?",
+        "answer": "Поравно са.",
+        "solution": "Броим първо улучените момичета. Ако към тях добавим улучените момчета, получаваме броя на всички улучени. Ако добавим неулучените момичета, получаваме броя на всички момичета. Добавяме равни числа към едно и също число.",
+        "images": []
+      }
+    },
+    {
+      "problemId": "MO-2005-MAIN-3-07",
+      "paperId": "MO-2005-MAIN-3",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вляво",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2005-MAIN-4-01",
+      "paperId": "MO-2005-MAIN-4",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вдясно",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    },
+    {
+      "problemId": "MO-2005-MAIN-4-08",
+      "paperId": "MO-2005-MAIN-4",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2005_0.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Условие на руски, с. 2 вдясно",
+          "documentId": "0a9a6176e1fac04997187310aa98c7e2b8be327e6e2cbf96275bc9125facc8dd"
+        }
+      ]
+    }
+  ]
+}

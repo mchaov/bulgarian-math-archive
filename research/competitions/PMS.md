@@ -1,0 +1,38 @@
+# PMS · Пролетни математически състезания
+
+Review grade 4, junior and senior papers separately. Preserve the English originals underlying the 1999–2001 translations. In 1999 the grade 8 and grade 11 paper and solution filenames were interchanged. Use the actual contents. Keep the March 2002 Atanas Radev tournament in this series.
+
+## Evidence to look for
+
+Check the dates and originals for 76 pending papers, including one without confirmed numbering. Retain distinct printed subgroups such as 8’1–8’3 and 8.1–8.3, the 9a and 9b groups in 2000 and 10a and 10b in 2001.
+
+## Where to check
+
+- [СМБ и ИМИ – БАН · сборници със задачи и решения](https://www.math.bas.bg/smb/izmat/izvanredna/index.html)
+- [РУО – Варна · график и възрастови групи](https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/)
+- [МГ „Д-р Петър Берон“ · материали за IV клас](https://mgberon.com/държавен-план-прием-в-v-клас/)
+- [Заная · копия на теми и решения за ПМС по години и класове](https://zanayamath.com/zadachi-ot-sastezania/proletni-matematicheski-sastezania/)
+- [Edition evidence](https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2002-8-klas-zadachi.pdf)
+
+[Paper register](../../sources/papers/PMS.json) · [Document inventory](../../sources/documents.json)
+
+[Current review queue](../tracking.json) · [Source decisions](../../sources/scouting.json) · [Expected materials](../events.json)
+
+## Additional references
+
+These locators include supplementary evidence and unresolved leads. Check the edition and source status before use. Some URLs may be unavailable.
+
+### infos.infosbg.com
+
+- [2011 г.](https://infos.infosbg.com/files/Documents/2010-2011/2010-09-27-kalendaren%20plan2011.pdf#page=1)
+- [2016](https://infos.infosbg.com/files/Documents/2015-2016/2016-01-21-KalendarenPlan_2015_2016.pdf#page=1)
+
+### old.infosbg.com
+
+- [2010 г.](https://old.infosbg.com/files/2009-10-31-kalendaren%20plan2010.pdf#page=1)
+
+### www.math.bas.bg
+
+- [2019 г.](https://www.math.bas.bg/smb/calendaren_plan/kalendar_SMB_2018_2019.pdf#page=1)
+- [календара на СМБ](https://www.math.bas.bg/smb/calendaren_plan/Kalendaren_plan-2022-2023.pdf#page=1)
+- [обявените дати през март](https://www.math.bas.bg/smb/calendaren_plan/Kalendaren_plan-2020-2021.pdf#page=1)

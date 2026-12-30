@@ -1,0 +1,583 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "ZMT",
+  "year": 2001,
+  "problems": [
+    {
+      "id": "ZMT-2001-MAIN-9-01",
+      "title": "Прави в равнината и дробна част",
+      "topic": "Прави в равнината и дробна част",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "C7"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "а) Да се изобразят всички точки от равнината с координати (x; y), такива че\n(|3x − y| − 3)(|3x + y| − 3) = 0;\nб) Да се намерят всички x и y, за които\n\\[\\left|\\begin{aligned}(|3x-y|-3)(|3x+y|-3)&=0\\\\y-\\{4x\\}&=0\\\\-1\\le x&\\le1\\end{aligned}\\right.\\]\n(За реално число x означаваме с {x} единственото число от интервала [0, 1), за което x − {x} е цяло число.)",
+      "answer": "а) 3x − y = ±3 или 3x + y = ±3. б) (5/7; 6/7), (6/7; 3/7), (1; 0), (−1; 0).",
+      "solution": "а) Лесно се вижда, че това са точките върху четирите прави l₁: 3x − y = 3, l₂: 3x − y = −3, l₃: 3x + y = 3 и l₄: 3x + y = −3.\n\nб) Има два вида решения:\n1. Решения на \\(\\left|\\begin{aligned}y&=-3x+3\\\\y&=\\{4x\\}\\\\-1&\\le x\\le1\\end{aligned}\\right.\\)\n2. Решения на \\(\\left|\\begin{aligned}y&=3x+3\\\\y&=\\{4x\\}\\\\-1&\\le x\\le1\\end{aligned}\\right.\\)\n\nДа означим цялата част на 4x с [4x], т.е. 4x = [4x] + {4x}. В първия случай имаме −3x + 3 = {4x} = 4x − [4x], т.е. 7x = 3 + [4x]. Тъй като дясната страна е цяло число, всички възможни стойности на x са 0, ±1/7, ±2/7, …, ±1. Пряка проверка показва, че решения са само x = 5/7, y = 6/7; x = 6/7, y = 3/7; x = 1, y = 0.\n\nВъв втория случай 3x + 3 = {4x} = 4x − [4x], т.е. x = 3 + [4x]. Следва, че x е цяло число, т.е. x = −1, 0 или 1. Пряка проверка показва, че решение е само x = −1, y = 0.\n\nИ така, решенията са четири:\nx = 5/7, y = 6/7; x = 6/7, y = 3/7; x = 1, y = 0; x = −1, y = 0.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2001-MAIN-9-02",
+      "title": "Медицентрове и пресичане на прави в триъгълник",
+      "topic": "Медицентрове и пресичане на прави в триъгълник",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C7",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Точките A₁, B₁ и C₁ са избрани върху страните BC, CA и AB на триъгълник ABC. Точка G е медицентърът на △ABC, а \\(G_a,G_b\\) и \\(G_c\\) са медицентровете съответно на △AB₁C₁, △BA₁C₁ и △CA₁B₁. Медицентровете на △A₁B₁C₁ и \\(\\triangle G_aG_bG_c\\) са означени съответно с G₁ и G₂. Да се докаже, че:\nа) точките G, G₁ и G₂ лежат на една права;\nб) правите \\(AG_a,BG_b\\) и \\(CG_c\\) се пресичат в една точка тогава и само тогава, когато AA₁, BB₁ и CC₁ се пресичат в една точка.",
+      "answer": "а) \\(\\vec{GG_1}=\\frac32\\vec{GG_2}\\). б) Двете условия са равносилни.",
+      "solution": "а) Нека O е произволна точка и\n\\[\\vec{OA_1}=\\alpha\\vec{OB}+(1-\\alpha)\\vec{OC};\\quad\\vec{OB_1}=\\beta\\vec{OA}+(1-\\beta)\\vec{OC};\\]\n\\[\\vec{OC_1}=\\gamma\\vec{OA}+(1-\\gamma)\\vec{OB},\\]\nкъдето α, β, γ ∈ (0, 1). Съществуването на α, β и γ следва от това, че A₁, B₁ и C₁ лежат на страните BC, CA и AB на △ABC. Тогава имаме\n\\[\\vec{OG}=\\frac13(\\vec{OA}+\\vec{OB}+\\vec{OC})=\\frac19(3\\vec{OA}+3\\vec{OB}+3\\vec{OC});\\]\n\\[\\vec{OG_1}=\\frac13(\\vec{OA_1}+\\vec{OB_1}+\\vec{OC_1})=\\]\n\\[=\\frac13[(\\beta+\\gamma)\\vec{OA}+(\\alpha-\\gamma+1)\\vec{OB}+(2-\\alpha-\\beta)\\vec{OC}].\\]\n\nПо аналогия\n\\[\\vec{OG_a}=\\frac13[(1+\\beta+\\gamma)\\vec{OA}+(1-\\gamma)\\vec{OB}+(1-\\beta)\\vec{OC}];\\]\n\\[\\vec{OG_b}=\\frac13[\\gamma\\vec{OA}+(2+\\alpha-\\gamma)\\vec{OB}+(1-\\alpha)\\vec{OC}];\\]\n\\[\\vec{OG_c}=\\frac13[\\beta\\vec{OA}+\\alpha\\vec{OB}+(3-\\alpha-\\beta)\\vec{OC}].\\]\nТака\n\\[\\vec{OG_2}=\\frac13(\\vec{OA_1}+\\vec{OB_1}+\\vec{OC_1})=\\]\n\\[=\\frac19[(1+2\\beta+2\\gamma)\\vec{OA}+(3+2\\alpha-2\\gamma)\\vec{OB}+(5-2\\alpha-2\\beta)\\vec{OC}].\\]\n\nТъй като \\(\\vec{GG_1}=\\vec{OG_1}-\\vec{OG}\\), имаме\n\\[\\vec{GG_1}=\\frac13[(\\beta+\\gamma-1)\\vec{OA}+(\\alpha-\\gamma)\\vec{OB}+(1-\\alpha-\\beta)\\vec{OC}].\\]\nСъс същите разсъждения получаваме\n\\[\\vec{GG_2}=\\vec{OG_2}-\\vec{OG}=\\]\n\\[=\\frac19[(2\\beta+2\\gamma-2)\\vec{OA}+(2\\alpha-2\\gamma)\\vec{OB}+(2-2\\alpha-2\\beta)\\vec{OC}].\\]\nОт последните две равенства следва, че \\(\\vec{GG_1}=\\frac32\\vec{GG_2}\\) и с това сме готови.\n\nб) Тъй като правите AA₁, BB₁ и CC₁ се пресичат в една точка, теоремата на Чева дава\n\\[\\frac{AC_1}{C_1B}\\cdot\\frac{BA_1}{A_1C}\\cdot\\frac{CB_1}{B_1A}=1.\\]\nДа означим пресечните точки на \\(AG_a,BG_b\\) и \\(CG_c\\) със страните BC, CA и AB съответно с A₂, B₂ и C₂. Необходимо и достатъчно условие правите \\(AG_a,BG_b\\) и \\(CG_c\\) да се пресичат в една точка е\n\\[\\frac{CA_2}{A_2B}\\cdot\\frac{BC_2}{C_2A}\\cdot\\frac{AB_2}{B_2C}=1.\\]\n\nДа означим средата на B₁C₁ с A₃. Нека h₁ и h₂ са височините на △AA₂C и AA₃B₁ от A₂ и A₃. Имаме\n\\[\\frac{S_{AA_2C}}{S_{AA_3B_1}}=\\frac{h_1\\cdot AC}{h_2\\cdot AB_1}=\\frac{AA_2\\cdot AC}{AA_3\\cdot AB_1}.\\]\nПо аналогия\n\\[\\frac{S_{AA_2B}}{S_{AA_3C_1}}=\\frac{AA_2\\cdot AB}{AA_3\\cdot AC_1}.\\]\nКато разделим горните равенства и използваме, че \\(S_{AA_3C_1}=S_{AA_3B_1}\\) и \\(\\frac{S_{AA_2C}}{S_{AA_2B}}=\\frac{CA_2}{BA_2}\\), получаваме\n\\[\\frac{CA_2}{A_2B}=\\frac{AC}{AB}\\cdot\\frac{AC_1}{AB_1}.\\]\nПо аналогия\n\\[\\frac{BC_2}{C_2A}=\\frac{CB}{CA}\\cdot\\frac{CB_1}{CA_1},\\quad\\frac{AB_2}{B_2C}=\\frac{BA}{BC}\\cdot\\frac{BA_1}{BC_1}.\\]\n\nУмножаването на горните равенства дава\n\\[\\frac{CA_2}{A_2B}\\frac{BC_2}{C_2A}\\frac{AB_2}{B_2C}=\\frac{AC}{AB}\\frac{AC_1}{AB_1}\\cdot\\frac{BC}{AC}\\frac{CB_1}{CA_1}\\cdot\\frac{BA}{BC}\\frac{BA_1}{BC_1}=\\frac{AC_1}{C_1B}\\frac{BA_1}{A_1C}\\frac{CB_1}{B_1A}.\\]\nСледователно правите \\(AG_a,BG_b\\) и \\(CG_c\\) се пресичат в една точка тогава и само тогава, когато правите AA₁, BB₁ и CC₁ се пресичат в една точка.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2001-MAIN-9-03",
+      "title": "Четност на броя двоични редици без 0101",
+      "topic": "Четност на броя двоични редици без 0101",
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "A5",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека \\(A_n\\) е броят на редиците от нули и единици с дължина n, в които никои четири последователни елемента не образуват 0101. Да се намери четността на \\(A_{2001}\\).",
+      "answer": "\\(A_{2001}\\) е четно.",
+      "solution": "Да означим с \\(a_{ijk}^n\\) броя на редиците с дължина n, последните три члена на които са ijk, където i, j, k ∈ {0, 1}, и никои четири последователни елемента не образуват 0101.\n\nОчевидно \\(a_{ijk}^{n+1}=a_{0ij}^n+a_{1ij}^n\\) при ijk ≠ 101 и \\(a_{101}^{n+1}=a_{110}^n\\). Като съберем горните равенства за всички стойности на ijk, получаваме \\(A_{n+1}=2A_n-a^n_{010}\\).\n\nСледователно\n\\[A_{n+1}\\equiv a^n_{010}\\equiv a^{n-1}_{001}+a^{n-1}_{101}\\equiv a^{n-2}_{000}+a^{n-2}_{100}+a^{n-2}_{110}\\equiv\\]\n\\[\\equiv a^{n-3}_{000}+a^{n-3}_{100}\\equiv a^{n-4}_{000}+a^{n-4}_{100}+a^{n-4}_{010}+a^{n-4}_{110}\\equiv\\]\n\\[\\equiv a^{n-5}_{000}+a^{n-5}_{001}+a^{n-5}_{010}+a^{n-5}_{100}+a^{n-5}_{111}+a^{n-5}_{110}+a^{n-5}_{101}+a^{n-5}_{011}+\\equiv A_{n-5}\\pmod 2.\\]\n\nТака \\(A_{k+6m}\\equiv A_k\\pmod 2\\) за всички k и m. Следователно \\(A_{2001}\\equiv A_3=8\\equiv 0\\pmod 2\\).",
+      "images": []
+    },
+    {
+      "id": "ZMT-2001-MAIN-10-01",
+      "title": "Цели параметри при точно три реални решения",
+      "topic": "Цели параметри при точно три реални решения",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят всички двойки (a; b) цели числа, за които системата\n\\[\\left|\\begin{aligned}x^2+2ax-3a-1&=0\\\\y^2-2by+x&=0\\end{aligned}\\right.\\]\nима точно три реални решения.",
+      "answer": "(0, 1), (0, −1), (−3, 2) и (−3, −2).",
+      "solution": "Нека (a; b) удовлетворява условието на задачата. Тъй като има точно три реални решения, първото уравнение има два различни корена x₁ < x₂, откъдето D₁ = 4(a² + 3a + 1) > 0. Дискриминантата на второто уравнение относно y е D₂ = 4(b² − x) и следователно има точно три реални решения тогава и само тогава, когато x₁ < x₂ = b².\n\nТези условия са изпълнени тогава и само тогава, когато a и b са цели числа, такива че a² + 3a + 1 > 0 и \\(b^2=-a+\\sqrt{a^2+3a+1}\\). От последното равенство следва, че a² + 3a + 1 = c², където c е положително цяло число. Следователно дискриминантата на a² + 3a + 1 − c² = 0 е точен квадрат, т.е. 9 − 4(1 − c²) = d², където d е неотрицателно цяло число. Последното равенство може да се запише във вида (d − 2c)(d + 2c) = 5, откъдето d − 2c = 1, d + 2c = 5, т.е. d = 3, c = 1.\n\nСледователно a² + 3a + 1 = 1 с корени a = 0 и a = −3. Съответно b = ±1 или b = ±2. Пряка проверка показва, че всички двойки (a, b) = (0, 1), (0, −1), (−3, 2) и (−3, −2) удовлетворяват условието на задачата.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2001-MAIN-10-02",
+      "title": "Допирателни и медиана през връх на триъгълник",
+      "topic": "Допирателни и медиана през връх на триъгълник",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Допирната точка на окръжност k през върха C на △ABC и правата AB е върхът B. Окръжността k пресича за втори път страната AC и медианата на △ABC през C съответно в точките D и E. Да се докаже, че ако пресечната точка на допирателните към k през C и E лежи на правата BD, то ∠ABC = 90°.",
+      "answer": "∠ABC = 90°.",
+      "solution": "Нека F е пресечната точка на допирателните \\(t_C\\) и \\(t_E\\) към k в C и E, G = BD ∩ CE и ACBH е успоредник. Имаме\n\\[\\angle ABC=90^\\circ\\iff t_C\\parallel AB\\iff \\frac{FD}{FB}=\\frac{CD}{CA}.\\]\nОт друга страна \\(\\frac{CD}{CA}=\\frac{CD}{BH}=\\frac{GD}{GB}\\), т.е. достатъчно е да покажем, че \\(\\frac{FD}{FB}=\\frac{GD}{GB}\\) (∗).\n\nТъй като △FBE ∼ △FED и △FBC ∼ △FCD, получаваме \\(\\frac{FB}{FE}=\\frac{BE}{ED}\\) и \\(\\frac{FB}{FC}=\\frac{BC}{CD}\\). Освен това FC² = FE² = FB · FD и така \\(\\frac{FD}{FB}=\\frac{CD\\cdot ED}{CB\\cdot EB}\\). Сега равенството от (∗) следва от \\(\\frac{CD\\cdot ED}{CB\\cdot EB}=\\frac{S_{CED}}{S_{CEB}}=\\frac{GD}{GB}\\), с което доказателството завършва.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2001-MAIN-10-03",
+      "title": "Иван и Петър записват двоично число",
+      "topic": "Иван и Петър записват двоично число",
+      "type": "logic",
+      "problemTypes": [
+        "B5",
+        "A5",
+        "A2"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Иван и Петър последователно записват 0 или 1, докато всеки от тях запише 2001 цифри. Петър печели, ако числото, чието двоично представяне е получено, не може да се изрази като сума на два точни квадрата. Да се докаже, че Петър има печеливша стратегия.",
+      "answer": "Петър има печеливша стратегия.",
+      "solution": "Първо ще докажем, че ако двоичното представяне на положително цяло число завършва с две единици и четен брой нули, то това цяло число не може да се представи като сума на два квадрата. Наистина, такова число има вида \\(4^k(4s+3)\\) и ако предположим, че \\(x^2+y^2=4^k(4s+3)\\), като използваме факта, че x² + y² е равно на 0 по модул 4 тогава и само тогава, когато x и y са четни, получаваме, че съществуват цели числа p, q, за които p² + q² = 4s + 3, което е противоречие.\n\nПечелившата стратегия на Петър може да бъде:\n\nАко една от цифрите на Иван е 1, то Петър просто повтаря всички цифри, записани от Иван. Крайното число е от вида \\(4^k(4s+3)\\) и не може да се запише като x² + y². Ако всички цифри на Иван са нули, то първите три цифри на Петър са 1, 1, 1, след което той пише само нули. Крайното число е \\((0101010\\ldots0)_2=21\\cdot4^{1998}\\) и не може да се представи като p² + q², тъй като 21 не може да се запише в този вид.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2001-MAIN-10-04",
+      "title": "Логаритмично уравнение с единствено решение",
+      "topic": "Логаритмично уравнение с единствено решение",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се намерят всички стойности на реалния параметър a, за които уравнението \\[\\log_x(x^2+x+a)^2=4\\] има единствено решение.",
+      "answer": "a = −1 или a = −3.",
+      "solution": "Уравнението е еквивалентно на (x² + x + a)² = x⁴, x > 0, x ≠ 1. Освен това (x² + x + a)² = x⁴ ⇔ (x + a)(2x² + x + a) = 0 с корени \\(x_1=-a\\) и \\(x_{2/3}=\\frac{-1\\pm\\sqrt{1-8a}}4\\), ако 1 − 8a ≥ 0. Тъй като \\(\\frac{-1-\\sqrt{1-8a}}4<0\\), получаваме, че само \\(x_1=-a\\), \\(x_2=\\frac{-1+\\sqrt{1-8a}}4\\) могат да бъдат корени на уравнението от задачата.\n\nАко a ≥ 0, то x₁ ≤ 0 и x₂ ≤ 0, откъдето следва, че уравнението няма корени. Ако a < 0, то x₁ > 0 и x₂ > 0. Да отбележим, че x₁ = x₂ води до a = 0, което е противоречие. Следователно, ако уравнението има единствено решение, е необходимо a < 0 и единият от двата корена да е равен на 1. Така x₁ = 1 ⇒ a = −1 и x₂ = 1 ⇒ a = −3.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2001-MAIN-10-05",
+      "title": "Минимална хипотенуза на вписан правоъгълен триъгълник",
+      "topic": "Минимална хипотенуза на вписан правоъгълен триъгълник",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Върху всяка страна на правоъгълен равнобедрен триъгълник с дължини на катетите 1 е избрана точка така, че триъгълникът, образуван от тези три точки, е правоъгълен. Коя е най-малката стойност на хипотенузата на този триъгълник?",
+      "answer": "\\(\\frac{\\sqrt5-1}2\\).",
+      "solution": "Да разгледаме правоъгълен равнобедрен триъгълник ABC с прав ъгъл при C. Нека A₁ ∈ BC, B₁ ∈ CA и C₁ ∈ AB са такива, че △A₁B₁C₁ е правоъгълен.\n\n1. Да предположим, че ∠B₁A₁C₁ = 90°. Да допуснем, че окръжността k с диаметър B₁C₁ пресича BC в точка X ≠ A₁. Лесно се вижда, че X е вътрешна точка за отсечката BC. Да построим допирателна l към k, която е успоредна на BC и допирната точка Y принадлежи на по-малката от дъгите A₁X. Да означим пресечните точки на l с AB и AC съответно с C₂ и B₂. Да разгледаме хомотетия с център A, такава че образът на B₂ (C₂) е C (B). Ясно е, че образът на △B₁C₁Y е вписан в △ABC и неговата хипотенуза е по-малка от B₁C₁. Следователно без ограничение на общността можем да предположим, че BC е допирателна към k.\n\nТака, ако ∠C₁B₁A₁ = α, то ∠C₁A₁B = α. От синусовата теорема за △BC₁A₁ получаваме\n\\[BA_1=\\frac{B_1C_1\\sin\\alpha\\sin(\\alpha+45^\\circ)}{\\sin45^\\circ}=B_1C_1\\sin\\alpha(\\sin\\alpha+\\cos\\alpha).\\]\nОттук\n\\[(1)\\quad1=BA_1+A_1C=B_1C_1\\cos\\alpha\\sin\\alpha+B_1C_1\\sin\\alpha(\\sin\\alpha+\\cos\\alpha).\\]\nСледователно\n\\[1=B_1C_1(\\sin^2\\alpha+\\sin2\\alpha)\\iff B_1C_1(1+2\\sin2\\alpha-\\cos2\\alpha)=2.\\]\n\nОт друга страна\n\\[2\\sin2\\alpha-\\cos2\\alpha=\\sqrt5\\left(\\frac2{\\sqrt5}\\sin2\\alpha-\\frac1{\\sqrt5}\\cos2\\alpha\\right)=\\sqrt5\\sin(2\\alpha-\\delta)\\le\\sqrt5,\\]\nкъдето δ е такъв, че \\(\\sin\\delta=\\frac1{\\sqrt5}\\) и \\(\\cos\\delta=\\frac2{\\sqrt5}\\). Да отбележим, че равенството се достига, когато 2α − δ = 90° и тъй като δ < 90°, имаме α < 90°.\n\nОсвен това \\(B_1C_1(1+\\sqrt5)\\ge B_1C_1(1+2\\sin2\\alpha-\\cos2\\alpha)=2\\) и така \\(B_1C_1\\ge\\frac{\\sqrt5-1}2\\). Лесно се вижда, че ако \\(B_1C_1=\\frac{\\sqrt5-1}2\\) и 2α − δ = 90°, то (1) е изпълнено и следователно съществува триъгълник с \\(B_1C_1=\\frac{\\sqrt5-1}2\\).\n\n2. Да предположим, че ∠A₁C₁B₁ = 90°. Да означим проекциите на A₁ и B₁ върху AB съответно с A₂ и B₂. Очевидно AB₂ = B₁B₂ и BA₂ = A₁A₂. Нека P е средата на A₁B₁, а Q – средата на A₂B₂. Така A₁B₁ = 2PC₁ ≥ 2PQ = A₁A₂ + B₁B₂ и A₁B₁ ≥ A₂B₂ = AB − AB₂ − BA₂ = AB − B₁B₂ − A₁A₂. Събирането на горните равенства дава \\(2A_1B_1\\ge AB=\\sqrt2\\) и така \\(A_1B_1\\ge\\frac{\\sqrt2}2\\).\n\nТъй като \\(\\frac{\\sqrt2}2>\\frac{\\sqrt5-1}2\\), получаваме, че най-малката възможна стойност е \\(\\frac{\\sqrt5-1}2\\).",
+      "images": []
+    },
+    {
+      "id": "ZMT-2001-MAIN-10-06",
+      "title": "Определяне на избран елемент с предварителни въпроси",
+      "topic": "Определяне на избран елемент с предварителни въпроси",
+      "type": "logic",
+      "problemTypes": [
+        "B5",
+        "D2",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "От множеството \\(A=\\{1,2,\\ldots,2^n\\}\\), n ≥ 3, е избран елемент x. Разрешени са въпроси от вида: принадлежи ли x на \\(B\\subset A\\), където сумата на елементите на B е равна на \\(2^{n-2}(2^n+1)\\)? Да се докаже, че x може да се намери с точно n предварително зададени въпроса.",
+      "answer": "Елементът x може да се намери с точно n предварително зададени въпроса.",
+      "solution": "Лема. Съществуват n множества, всяко с \\(2^{n-1}\\) елемента, като сумата на елементите на всяко множество е \\(2^{n-2}(2^n+1)\\), със следното свойство: елементите на множеството \\(\\{1,2,\\ldots,2^n\\}\\) получават като отговори различни наредени n-торки от „да“ и „не“.\n\nДоказателство: Индукция по n ≥ 3. За n = 3 сумата на елементите на B е 18 и използваме множествата B₁ = {1, 2, 7, 8}, B₂ = {1, 3, 6, 8} и B₃ = {1, 4, 6, 7}. Таблицата показва, че елементите на A получават като отговори различни тройки.\n\n+ означава „да“, − означава „не“. Броят на елементите във всяко множество е \\(2^2=2^{3-1}\\).\n\nДа предположим, че твърдението е вярно за някое m. Следователно съществуват множества \\(B_1,B_2,\\ldots,B_m\\), всяко с \\(2^{m-1}\\) елемента, сумата на елементите на всяко множество е \\(2^{m-2}(2^m+1)\\) и всеки елемент на \\(\\{1,2,\\ldots,2^m\\}\\) получава различна наредена m-торка.\n\nДа разгледаме множеството \\(\\{1,2,\\ldots,2^{m+1}\\}\\). За всяко i, 1 ≤ i ≤ m, ако \\(B_i=\\{a_{1i},a_{2i},\\ldots,a_{2^{m-1}i}\\}\\), нека\n\\[D_i=\\{a_{1i},a_{2i},\\ldots,a_{2^{m-1}i},a_{1i}+2^m,a_{2i}+2^m,\\ldots,a_{2^{m-1}i}+2^m\\}.\\]\nЯсно е, че всяко множество \\(D_i\\), 1 ≤ i ≤ m, има точно \\(2^m\\) елемента и сумата на елементите на \\(D_i\\) е равна на:\n\\[2(a_{1i}+a_{2i}+\\ldots+a_{2^{m-1}i})+2^{m-1}\\cdot2^m=\\]\n\\[=2\\cdot2^{m-2}(2^m+1)+2^{2m-1}=2^{2m-1}+2^{m-1}+2^{2m-1}=2^{m-1}(2^{m+1}+1).\\]\n\nЛесно се вижда, че само елементите t и \\(t+2^m\\) при \\(1\\le t\\le2^m\\) получават еднакви наредени m-торки. Нека P и Q са непресичащи се множества, такива че \\(|P|=|Q|=2^{m-1}\\) и \\(P\\cup Q=\\{1,2,\\ldots,2^m\\}\\). Да разгледаме множество \\(\\overline Q\\), получено от Q чрез прибавяне на \\(2^m\\) към всеки от елементите му. Множеството \\(D_{m+1}=P\\cup\\overline Q\\) има \\(2^m\\) елемента и сумата на елементите му е равна на\n\\[\\sum_{s\\in P}s+\\sum_{s\\in Q}s+2^{m-1}\\cdot2^m=2^{m-1}(2^m+1)+2^{2m-1}=2^{m-1}(2^{m+1}+1).\\]\nЯсно е, че точно един елемент от всяка двойка \\((t,t+2^m)\\) при \\(1\\le t\\le2^m\\) принадлежи на \\(D_{m+1}\\). Така намерихме търсените множества \\(D_1,D_2,\\ldots,D_{m+1}\\).\n\nСега е очевидно, че множествата, дадени от лемата, решават задачата.",
+      "solutionSteps": [
+        {
+          "step": 2,
+          "images": [
+            "ZMT-2001-MAIN-10-06-solution.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "ZMT-2001-MAIN-10-06-solution.png",
+          "alt": "Таблица с отговорите за всеки от осемте елемента при въпросите за принадлежност към B₁, B₂ и B₃.",
+          "width": 997,
+          "height": 244,
+          "role": "solution"
+        }
+      ]
+    },
+    {
+      "id": "ZMT-2001-MAIN-11-01",
+      "title": "Сходимост и цяла част за рекурентно зададена редица",
+      "topic": "Сходимост и цяла част за рекурентно зададена редица",
+      "type": "algebra",
+      "problemTypes": [
+        "B1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Редицата a₁, a₂, …, aₙ, … е определена чрез\n\na₁ = k, a₂ = 5k − 2 и aₙ₊₂ = 3aₙ₊₁ − 2aₙ, n ≥ 1,\n\nкъдето k е реално число.\n\nа) Да се намерят всички стойности на k, за които редицата \\(\\{a_n\\}_{n=1}^{\\infty}\\) е сходяща.\n\nб) Да се докаже, че ако k = 1, то\n\n\\(a_{n+2}=\\left[\\frac{7a_{n+1}^2-8a_na_{n+1}}{1+a_n+a_{n+1}}\\right]\\), n ≥ 1,\n\nкъдето [x] означава цялата част на x.",
+      "answer": "а) k = 1/2. б) aₙ = 2ⁿ − 1 и равенството е изпълнено.",
+      "solution": "а) Записваме даденото рекурентно съотношение във вида aₙ₊₂ − aₙ₊₁ = 2(aₙ₊₁ − aₙ) и разглеждаме редицата cₙ = aₙ₊₁ − aₙ. Очевидно е, че ако редицата \\(\\{a_n\\}_{n=1}^{\\infty}\\) е сходяща, то редицата \\(\\{c_n\\}_{n=1}^{\\infty}\\) също е сходяща. От друга страна от c₁ = a₂ − a₁ = 4k − 2 и cₙ₊₁ = 2cₙ следва, че редицата \\(\\{c_n\\}_{n=1}^{\\infty}\\) е аритметична прогресия и cₙ = (4k − 2) · 2ⁿ⁻¹ за всяко цяло положително число n. Така, ако 4k − 2 ≠ 0, то редицата \\(\\{c_n\\}_{n=1}^{\\infty}\\) е неограничена и следователно не е сходяща. Следователно 4k − 2 = 0, т.е. k = 1/2. За тази стойност на k всички членове на редицата \\(\\{a_n\\}_{n=1}^{\\infty}\\) са равни на 1/2 и следователно редицата е сходяща.\n\nб) Лесно по индукция следва, че aₙ = 2ⁿ − 1. От друга страна равенството от условието на задачата е изпълнено за n = 1, 2. Да предположим, че е вярно за n = m и n = m + 1. Тогава\n\n\\(\\left[\\frac{7a_{m+1}^2-8a_ma_{m+1}}{1+a_m+a_{m+1}}\\right]=\\left[\\frac{7(2^{m+1}-1)^2-8(2^m-1)(2^{m+1}-1)}{1+2^m-1+2^{m+1}-1}\\right]=\\)\n\n\\(\\left[\\frac{3\\cdot2^{2m+2}-2^{m+2}}{3\\cdot2^m-1}+\\frac{-1}{3\\cdot2^m-1}\\right]=2^{m+2}-1=a_{m+1}\\),\n\nс което доказателството завършва.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2001-MAIN-11-02",
+      "title": "Най-малка хипотенуза на вписан правоъгълен триъгълник",
+      "topic": "Най-малка хипотенуза на вписан правоъгълен триъгълник",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Върху всяка страна на триъгълник с ъгли 30°, 60° и 90° и хипотенуза 1 е избрана точка така, че триъгълникът, образуван от тези три точки, е правоъгълен. Коя е най-малката стойност на хипотенузата на този триъгълник?",
+      "answer": "\\(\\frac{\\sqrt{39}-\\sqrt3}{12}\\).",
+      "solution": "Да разгледаме триъгълник ABC с ъгли α, β и γ. Нека A₁ ∈ BC, B₁ ∈ CA и C₁ ∈ AB са такива, че △A₁B₁C₁ е правоъгълен с ∠A₁C₁B₁ = 90°. Да предположим, че окръжността k с диаметър A₁B₁ пресича AB в точка X ≠ C₁. Лесно се вижда, че ако α ≤ 90° и β ≤ 90°, то X е вътрешна точка за отсечката AB. Прекарваме допирателна l към k, която е успоредна на AB и допирната точка Y принадлежи на по-малката от дъгите C₁X. Да означим пресечните точки на l и правите AC и BC съответно с B₂ и A₂.\n\nДа разгледаме хомотетията с център C, при която образът на B₂ (A₂) е точката A (B). Очевидно е, че образът на △B₁A₁Y е вписан в △ABC и хипотенузата му е по-малка от B₁A₁. Следователно без ограничение на общността можем да предположим, че AB е допирателна към k. В този случай, ако ∠B₁A₁C₁ = δ, то ∠B₁C₁A = δ.\n\nСинусовата теорема за △AC₁B₁ и △BC₁A₁ дава\n\n\\(AC_1=\\frac{B_1A_1\\sin\\delta\\sin(\\alpha+\\delta)}{\\sin\\alpha}\\); \\(BC_1=\\frac{B_1A_1\\cos\\delta\\sin(90^\\circ-\\delta+\\beta)}{\\sin\\beta}\\).\n\nТъй като AB = AC₁ + C₁B, получаваме\n\n(1) \\(AB=\\frac{B_1A_1\\sin\\delta\\sin(\\alpha+\\delta)}{\\sin\\alpha}+\\frac{B_1A_1\\cos\\delta\\sin(90^\\circ-\\delta+\\beta)}{\\sin\\beta}\\).\n\nТова равенство е еквивалентно на\n\n2AB = A₁B₁(cotg α + cotg β + 2 sin 2δ − (cotg α − cotg β) cos 2δ).\n\nОт друга страна\n\n\\(2\\sin2\\delta-(\\cot\\alpha-\\cot\\beta)\\cos2\\delta=\\)\n\n\\(\\sqrt{4+(\\cot\\alpha-\\cot\\beta)^2}\\sin(2\\delta-\\phi)\\le\\sqrt{4+(\\cot\\alpha-\\cot\\beta)^2}\\),\n\nкъдето\n\n\\(\\cos\\phi=\\frac2{\\sqrt{4+(\\cot\\alpha-\\cot\\beta)^2}}\\), \\(\\sin\\phi=\\frac{\\cot\\alpha-\\cot\\beta}{\\sqrt{4+(\\cot\\alpha-\\cot\\beta)^2}}\\).\n\nЛесно се вижда, че такъв ъгъл δ винаги съществува.\n\nНакрая най-малката стойност е\n\n\\(B_1A_1=\\frac{2AB}{\\cot\\alpha+\\cot\\beta+\\sqrt{4+(\\cot\\alpha-\\cot\\beta)^2}}\\).\n\nЯсно е, че ако \\(B_1A_1=\\frac{2AB}{\\cot\\alpha+\\cot\\beta+\\sqrt{4+(\\cot\\alpha-\\cot\\beta)^2}}\\) и 2δ − φ = 90°, то (1) е изпълнено и следователно съществува триъгълник с \\(B_1A_1=\\frac{2AB}{\\cot\\alpha+\\cot\\beta+\\sqrt{4+(\\cot\\alpha-\\cot\\beta)^2}}\\).\n\nОстава да изчислим горния израз за трите възможни начина на вписване на правоъгълен триъгълник в триъгълник с ъгли 30°, 60° и 90° и хипотенуза 1. Получаваме \\(\\frac{\\sqrt{39}-\\sqrt3}{12}\\), \\(\\frac{\\sqrt{21}-3}{4}\\), \\(\\frac{\\sqrt3}4\\). Най-малката стойност е \\(\\frac{\\sqrt{39}-\\sqrt3}{12}\\), което е отговорът на задачата.",
+      "images": []
+    },
+    {
+      "id": "ZMT-2001-MAIN-11-03",
+      "title": "Пътища с дължина n по квадратна мрежа",
+      "topic": "Пътища с дължина n по квадратна мрежа",
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "C7",
+        "D1"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Равнината е разделена на единични квадрати с прави, успоредни на координатните оси на ортогонална координатна система. Да се намери броят на пътищата с дължина n от точката с координати (0; 0) до точката с координати (a; b) при движение по страните на единичните квадрати.",
+      "answer": "Ако |a| + |b| > n или a + b ≢ n (mod 2), броят на пътищата е 0, в противен случай броят на пътищата е \\(\\binom{n}{\\frac{n+a+b}2}\\binom{n}{\\frac{n-a+b}2}\\).",
+      "solution": "Да разделим пътя на единични пътища, т.е. пътища между две съседни точки с целочислени координати. Да означим броя на стъпките нагоре с x₁, надолу с y₁, надясно с x₂ и наляво с y₂. Условието на задачата дава x₁ + x₂ + y₁ + y₂ = n, x₁ − y₁ = b, x₂ − y₂ = a.\n\nТака y₁ = x₁ − b; x₂ = (n + a + b)/2 − x₁; y₂ = (n − a + b)/2 − x₁. Тъй като |a| + |b| = |x₂ − y₂| + |x₁ − y₁| ≤ x₁ + x₂ + y₁ + y₂ = n, получаваме, че е необходимо да имаме a + b ≤ n и a + b ≡ n (mod 2).\n\nНека първо фиксираме стъпките нагоре и надясно. Това може да стане по \\(\\binom{n}{\\frac{n+a+b}2}\\) начина. След това в тези вече фиксирани (n + a + b)/2 позиции фиксираме стъпките нагоре и накрая в останалите (n − a − b)/2 позиции фиксираме стъпките наляво. Получаваме\n\n\\(\\binom{n}{\\frac{n+a+b}2}\\sum_{i=b}^{\\frac{n+a-b}2}\\binom{\\frac{n+a+b}2}{i}\\binom{\\frac{n-a-b}2}{\\frac{n-a+b}2-i}\\).\n\nСумата \\(\\sum_{i=b}^{\\frac{n+a-b}2}\\binom{\\frac{n+a+b}2}{i}\\binom{\\frac{n-a-b}2}{\\frac{n-a+b}2-i}\\) е равна на коефициента пред \\(x^{\\frac{n-a+b}2}\\) в разложението на \\((1+x)^{\\frac{n+a+b}2}(1+x)^{\\frac{n-a-b}2}=(1+x)^n\\).\n\nСледователно сумата е равна на \\(\\binom{n}{\\frac{n-a+b}2}\\). Броят на пътищата е:\n\n\\(\\binom{n}{\\frac{n+a+b}2}\\binom{n}{\\frac{n-a+b}2}\\).\n\nОтговор: Ако |a| + |b| > n или a + b ≢ n (mod 2), броят на пътищата е 0, в противен случай броят на пътищата е \\(\\binom{n}{\\frac{n+a+b}2}\\binom{n}{\\frac{n-a+b}2}\\).",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "ZMT-2001-MAIN-9-01",
+      "paperId": "ZMT-2001-MAIN-9",
+      "position": "9.1",
+      "number": "9.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "82e7c368e760f279023cd1d37da28b5c52ced479893cb29287dfb95ef6e57155"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-9-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "79d4abbb8bc48581ef38d8ea1d05f2ac322976b702cdc028a7565fd8a4fe41b7"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2001-MAIN-9-02",
+      "paperId": "ZMT-2001-MAIN-9",
+      "position": "9.2",
+      "number": "9.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "82e7c368e760f279023cd1d37da28b5c52ced479893cb29287dfb95ef6e57155"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-9-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "79d4abbb8bc48581ef38d8ea1d05f2ac322976b702cdc028a7565fd8a4fe41b7"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-9-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "79d4abbb8bc48581ef38d8ea1d05f2ac322976b702cdc028a7565fd8a4fe41b7"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2001-MAIN-9-03",
+      "paperId": "ZMT-2001-MAIN-9",
+      "position": "9.3",
+      "number": "9.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-9-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "82e7c368e760f279023cd1d37da28b5c52ced479893cb29287dfb95ef6e57155"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-9-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "79d4abbb8bc48581ef38d8ea1d05f2ac322976b702cdc028a7565fd8a4fe41b7"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2001-MAIN-10-01",
+      "paperId": "ZMT-2001-MAIN-10",
+      "position": "10a.1",
+      "number": "10a.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ebf1aeb424968edbc6d04a576444175ef3e368d91d61f836f702809d768247b5"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "36a3216d0c156441994928f68eb24acab615a60a371b7989ac769fd68d330f42"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2001-MAIN-10-02",
+      "paperId": "ZMT-2001-MAIN-10",
+      "position": "10a.2",
+      "number": "10a.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ebf1aeb424968edbc6d04a576444175ef3e368d91d61f836f702809d768247b5"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-10-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "36a3216d0c156441994928f68eb24acab615a60a371b7989ac769fd68d330f42"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2001-MAIN-10-03",
+      "paperId": "ZMT-2001-MAIN-10",
+      "position": "10a.3",
+      "number": "10a.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-10-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ebf1aeb424968edbc6d04a576444175ef3e368d91d61f836f702809d768247b5"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-10-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "36a3216d0c156441994928f68eb24acab615a60a371b7989ac769fd68d330f42"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2001-MAIN-10-04",
+      "paperId": "ZMT-2001-MAIN-10",
+      "position": "10b.1",
+      "number": "10b.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-10-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ebf1aeb424968edbc6d04a576444175ef3e368d91d61f836f702809d768247b5"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-10-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "36a3216d0c156441994928f68eb24acab615a60a371b7989ac769fd68d330f42"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2001-MAIN-10-05",
+      "paperId": "ZMT-2001-MAIN-10",
+      "position": "10b.2",
+      "number": "10b.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-10-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ebf1aeb424968edbc6d04a576444175ef3e368d91d61f836f702809d768247b5"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-10-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "36a3216d0c156441994928f68eb24acab615a60a371b7989ac769fd68d330f42"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-10-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "36a3216d0c156441994928f68eb24acab615a60a371b7989ac769fd68d330f42"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2001-MAIN-10-06",
+      "paperId": "ZMT-2001-MAIN-10",
+      "position": "10b.3",
+      "number": "10b.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-10-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ebf1aeb424968edbc6d04a576444175ef3e368d91d61f836f702809d768247b5"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-10-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "36a3216d0c156441994928f68eb24acab615a60a371b7989ac769fd68d330f42"
+        },
+        {
+          "label": "Решение, с. 5",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-10-klas-reshenia.pdf#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "36a3216d0c156441994928f68eb24acab615a60a371b7989ac769fd68d330f42"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2001-MAIN-11-01",
+      "paperId": "ZMT-2001-MAIN-11",
+      "position": "11.1",
+      "number": "11.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1f57677a8b0d97fbe3addff286d4a7e77ddc7b7ca31ff844c5184c03445e99ef"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-11-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0b695683f273df7414c2681eb72886ca2756549f7a36fb5c93a3ad2162b18bd6"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2001-MAIN-11-02",
+      "paperId": "ZMT-2001-MAIN-11",
+      "position": "11.2",
+      "number": "11.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1f57677a8b0d97fbe3addff286d4a7e77ddc7b7ca31ff844c5184c03445e99ef"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-11-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0b695683f273df7414c2681eb72886ca2756549f7a36fb5c93a3ad2162b18bd6"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-11-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0b695683f273df7414c2681eb72886ca2756549f7a36fb5c93a3ad2162b18bd6"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2001-MAIN-11-03",
+      "paperId": "ZMT-2001-MAIN-11",
+      "position": "11.3",
+      "number": "11.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-11-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1f57677a8b0d97fbe3addff286d4a7e77ddc7b7ca31ff844c5184c03445e99ef"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/zimni-matematicheski-sastezania/zimni-matematicheski-sastezania-2001-11-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0b695683f273df7414c2681eb72886ca2756549f7a36fb5c93a3ad2162b18bd6"
+        }
+      ]
+    }
+  ]
+}

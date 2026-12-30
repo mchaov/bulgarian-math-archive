@@ -1,0 +1,26 @@
+{
+  "name": "bulgarian-math-archive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node tools/discovery/check.mjs",
+    "archive": "node tools/archive/index.mjs",
+    "review": "node tools/review/index.mjs",
+    "publish": "node tools/publication/index.mjs",
+    "report": "node tools/reporting/index.mjs",
+    "validate": "node tools/validation/index.mjs",
+    "export": "node tools/export/index.mjs",
+    "test": "node --test",
+    "verify": "npm test && npm run validate && npm run report -- --check"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "jsdom": "^26.0.0",
+    "katex": "^0.19.2"
+  }
+}

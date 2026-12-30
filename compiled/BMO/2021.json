@@ -1,0 +1,480 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2021,
+  "problems": [
+    {
+      "id": "BMO-2021-FINAL-01",
+      "title": "Права през неподвижна точка",
+      "topic": "Права през неподвижна точка",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "10 точки. Нека \\(ABC\\) е триъгълник с \\(AB<AC\\). Нека \\(\\omega\\) е окръжност, минаваща през \\(B,C\\), като \\(A\\) е вътрешна за \\(\\omega\\). Точките \\(X,Y\\) лежат на \\(\\omega\\) и \\(\\angle BXA=\\angle AYC\\). Нека още \\(X\\) и \\(C\\) са от различни страни на правата \\(AB\\), а \\(Y\\) и \\(B\\) са от различни страни на правата \\(AC\\). Докажете, че когато \\(X,Y\\) се движат по \\(\\omega\\), правата \\(XY\\) минава през неподвижна точка.",
+      "answer": "Неподвижната точка \\(Z\\) е върху успоредната на \\(BC\\) през \\(A\\) и удовлетворява \\(ZA^2=ZP\\cdot ZQ\\), където \\(P,Q\\) са пресечните точки на тази успоредна с \\(\\omega\\).",
+      "solution": "Продължаваме \\(XA,YA\\) до повторните пресечни точки \\(X',Y'\\) с \\(\\omega\\). Имаме \\(\\angle Y'YC=\\angle AYC=\\angle BXA=\\angle BXX'\\). Следователно \\(BCX'Y'\\) е равнобедрен трапец и \\(X'Y'\\parallel BC\\).\n\nПрез \\(A\\) прекарваме успоредна на \\(BC\\), която пресича \\(\\omega\\) в \\(P,Q\\), като \\(P\\) е от другата страна на \\(AB\\) спрямо \\(C\\). От успоредността следва \\(\\angle XAP=\\angle XX'Y'=\\angle XYY'=\\angle XYA\\). Значи \\(PQ\\) е допирателна към описаната около \\(AXY\\) окръжност.\n\nЗа \\(Z=XY\\cap PQ\\) степента на точка дава \\(ZA^2=ZX\\cdot ZY=ZP\\cdot ZQ\\). При фиксирани \\(P,A,Q\\) това определя \\(Z\\) еднозначно, тъй като \\(A\\) не е средата на \\(PQ\\) поради \\(AB<AC\\).",
+      "responseType": "written",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "BMO-2021-FINAL-01-solution1.png"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "assetId": "BMO-2021-FINAL-01-solution1.png",
+          "role": "solution",
+          "alt": "Успоредните хорди X′Y′, PQ и BC и пресечната точка Z на правите XY и PQ.",
+          "width": 1098,
+          "height": 891
+        }
+      ]
+    },
+    {
+      "id": "BMO-2021-FINAL-02",
+      "title": "Неподвижни точки на положителна функция",
+      "topic": "Неподвижни точки на положителна функция",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "B5"
+      ],
+      "statement": "10 точки. Намерете всички функции \\(f:(0,+\\infty)\\to(0,+\\infty)\\), за които \\(f(x+f(x)+f(y))=2f(x)+y\\) за всички \\(x,y\\in(0,+\\infty)\\).",
+      "answer": "\\(f(x)=x\\).",
+      "solution": "Означаваме равенството с \\(P(x,y)\\). От \\(f(a)=f(b)\\) и \\(P(1,a),P(1,b)\\) следва \\(2f(1)+a=2f(1)+b\\). Значи \\(f\\) е инективна. Нека \\(A=\\{x>0:f(x)=x\\}\\).\n\nПо \\(P(x,x)\\) имаме \\(x+2f(x)\\in A\\). Чрез \\(P(x,x+2f(x))\\) получаваме \\(f(2x+3f(x))=x+4f(x)\\). Затова \\(P(x,2x+3f(x))\\) дава \\(2x+5f(x)\\in A\\).\n\nАко \\(u,2u+v\\in A\\), от \\(P(u,v)\\) имаме \\(f(2u+f(v))=2u+v=f(2u+v)\\). Инективността дава \\(v\\in A\\). Прилагаме това за \\(u=x+2f(x)\\) и \\(v=f(x)\\). Значи \\(f(f(x))=f(x)\\), откъдето \\(f(x)=x\\). Проверката е непосредствена.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2021-FINAL-03",
+      "title": "Съставно число от сбор и разлика",
+      "topic": "Съставно число от сбор и разлика",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B5"
+      ],
+      "statement": "10 точки. Нека \\(a,b,c\\) са положителни цели числа, удовлетворяващи уравнението \\((a,b)+[a,b]=2021^c\\). Ако \\(|a-b|\\) е просто число, докажете, че числото \\((a+b)^2+4\\) е съставно. Тук \\((a,b)\\) означава най-големия общ делител на \\(a\\) и \\(b\\), а \\([a,b]\\) — най-малкото общо кратно на \\(a\\) и \\(b\\).",
+      "answer": "\\((a+b)^2+4\\) е съставно.",
+      "solution": "Полагаме \\(p=|a-b|\\) и допускаме, че \\(q=(a+b)^2+4\\) е просто. Числото \\(d=(a,b)\\) дели \\(p\\) и \\(2021^c=(43\\cdot47)^c\\), затова е 1, 43 или 47.\n\nПри \\(d=1\\) имаме \\(1+ab=2021^c\\) и \\(q=p^2+4\\cdot2021^c\\). При четно \\(c\\) простото \\(q\\equiv1\\pmod4\\) е представено по два начина като сбор на два квадрата. Единствеността до разместване налага \\(p=2\\), но тогава \\(4\\mid q\\).\n\nПри нечетно \\(c\\) имаме \\(ab\\equiv1\\pmod3\\), откъдето \\(a\\equiv b\\pmod3\\) и \\(p=3\\). Нека \\(b=a+3\\). Тогава \\((2a+3)^2=4\\cdot2021^c+5\\). Това е невъзможно, понеже символът на Лежандър за 5 по модул 47 е равен на този за 2 по модул 5, т.е. \\(-1\\).\n\nПри \\(d=43\\) получаваме \\(p=43\\), така че \\(a=43k,b=43(k+1)\\) до разместване. Следва \\((2k+1)^2=4\\cdot43^{c-1}47^c-3\\). Но \\(-3\\) не е квадрат по модул 47 по квадратичната реципрочност, понеже 47 има остатък 2 по модул 3.\n\nПри \\(d=47\\) аналогично \\((2k+1)^2=4\\cdot43^c47^{c-1}-3\\). За \\(c>1\\) противоречието е същото. При \\(c=1\\) получаваме \\((2k+1)^2=169\\), \\(k=6\\), значи \\(a+b=47\\cdot13\\equiv1\\pmod5\\). Тогава \\(5\\mid q\\) и \\(q>5\\), отново противоречие.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2021-FINAL-04",
+      "title": "Ангел и купчините в склада",
+      "topic": "Ангел и купчините в склада",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "B5",
+        "D2"
+      ],
+      "statement": "10 точки. Ангел има склад, в който първоначално има 100 купчини с по 100 отпадъка всяка. Всяка сутрин Ангел извършва точно един от следните ходове: а) разчиства всички отпадъци от една купчина; б) разчиства по един отпадък от всяка купчина. Всяка вечер обаче в склада се промъква демон и извършва точно един от следните ходове: а) добавя по един отпадък към всяка непразна купчина; б) създава нова купчина с един отпадък. Коя е първата сутрин, до която Ангел може да гарантира, че ще е разчистил всички отпадъци от склада?",
+      "answer": "Сутринта на 199-ия ден.",
+      "solution": "Нека \\(n\\) купчини имат поне два отпадъка, \\(m\\) — точно един, а от първите \\(k\\) имат точно два. Оценяваме позицията \\((n,m)\\) с \\(V=n+\\min(m,2)/2\\). Първоначално \\(V=100\\).\n\nПри \\(n=0\\) Ангел разчиства всичко. При \\(n>0\\) и \\(m=0\\) или 1 той премахва цяла голяма купчина. За \\(m=0\\) вечерта може да остане \\((n-1,0)\\) или \\((n-1,1)\\), а за \\(m=1\\) — \\((n,0)\\) или \\((n-1,2)\\). Във всеки случай стойността намалява поне с \\(1/2\\).\n\nПри \\(m\\ge2\\) Ангел маха по един отпадък отвсякъде. Остава \\((n-k,k)\\), а след демона — \\((n,0)\\) или \\((n-k,k+1)\\). Оценката е най-много \\(n+1/2\\), т.е. пак намалява поне с \\(1/2\\). След 198 дни \\(V\\le1\\) и на следващата сутрин всичко се разчиства.\n\nОбратно, демонът поддържа \\(m\\le1\\). Ако \\(m=0\\) и Ангел махне цяла купчина, демонът създава нова с един отпадък. В останалите случаи добавя по един към всяка непразна купчина. При начално \\(m=0\\) и премахване по един възстановява \\((n,0)\\), а при \\(m=1\\) и двата хода на Ангел водят след отговора до \\((n,0)\\).\n\nТака \\(V\\) намалява най-много с \\(1/2\\) дневно. За приключване на следващата сутрин е необходимо \\(V\\le1\\). Преди края на 198-ия ден демонът осигурява \\(V>1\\), затова по-ранно приключване не е гарантирано.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2021-SELECTION-01",
+      "title": "Пермутации с делими начални суми",
+      "topic": "Пермутации с делими начални суми",
+      "isWordProblem": false,
+      "type": "counting",
+      "problemTypes": [
+        "D2",
+        "A5",
+        "B5"
+      ],
+      "statement": "Да се намери броят на пермутациите \\((a_1,a_2,\\ldots,a_n)\\) на числата \\((1,2,\\ldots,n)\\), за които за всяко \\(1\\le k\\le n\\) числото \\(k\\) дели \\(a_1+a_2+\\cdots+a_k\\).",
+      "answer": "Една при \\(n=1\\), две при \\(n=3\\) и нула при всички останали \\(n\\).",
+      "solution": "При четно \\(n\\) числото \\(n(n+1)/2\\) не се дели на \\(n\\). При \\(n=1\\) има една пермутация, а при \\(n=3\\) са \\((1,3,2)\\) и \\((3,1,2)\\).\n\nНека \\(n>3\\) е нечетно. Понеже \\(n-1\\) дели сумата без \\(a_n\\), то \\(n-1\\) дели \\(n(n+1)-2a_n\\equiv2-2a_n\\pmod{n-1}\\). Значи \\(a_n\\) е \\(1,(n+1)/2\\) или \\(n\\). При \\(a_n=n\\) останалите образуват допустима пермутация с четна дължина, а при \\(a_n=1\\) получаваме такава след изваждане на 1 от всеки останал член. И двете са невъзможни.\n\nАко \\(a_n=(n+1)/2\\), то \\(n-2\\) дели \\(n^2-1-2a_{n-1}\\equiv3-2a_{n-1}\\pmod{n-2}\\). Числото \\(2a_{n-1}-3\\) е нечетно и между \\(-1\\) и \\(2n-3\\), следователно е \\(n-2\\). Получаваме \\(a_{n-1}=a_n\\), противоречие.\n\nОценяване. 1 т. за четно \\(n\\), 1 т. за \\(a_n=n\\), 2 т. за \\(a_n=1\\), 2 т. за отхвърляне на \\(a_n=(n+1)/2\\), 1 т. за случаите \\(n=1,3\\).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2021-SELECTION-02",
+      "title": "Редицата и точните степени",
+      "topic": "Редицата и точните степени",
+      "isWordProblem": false,
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5",
+        "B1",
+        "B5"
+      ],
+      "statement": "Съществува ли редица от две по две различни естествени числа \\(\\{a_n\\}_{n=1}^{\\infty}\\), такава че \\((a_i,a_j)=1\\) за всички \\(i\\ne j\\) и за всяка тройка индекси \\(i,j,k\\) никое от числата \\(a_i+a_j\\) и \\(a_i+a_j+a_k\\) не е точна степен на естествено число (с показател по-голям от 1)?",
+      "answer": "Да, \\(a_n=(6^{p_{n+3}}-1)/5\\), където \\(p_i\\) е \\(i\\)-тото просто число.",
+      "solution": "Числата са различни. От \\(a_n=1+6+\\cdots+6^{p_{n+3}-1}\\equiv p_{n+3}\\pmod5\\) следва \\((a_n,5)=1\\). Ако простото \\(p\\) дели \\(a_n\\), то \\(6^{p_{n+3}}\\equiv1\\pmod p\\). Показателят на 6 по модул \\(p\\) е 1 или \\(p_{n+3}\\). Първото би дало \\(p=5\\), затова е второто. Един и същи прост делител не може да съответства на два различни индекса.\n\nПо модул 4 всеки член е 3, а по модул 9 е 7. Значи сборът на два члена се дели на 2, но не на 4, а сборът на три се дели на 3, но не на 9. Никой от тези сборове не е точна степен.\n\nОценяване. 2 т. за редицата, 2 т. за показателя на 6, по 1 т. за делимостта на всеки от двата сбора и 1 т. за довършване.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2021-SELECTION-03",
+      "title": "Минимални седлови двойки",
+      "topic": "Минимални седлови двойки",
+      "isWordProblem": false,
+      "type": "logic",
+      "problemTypes": [
+        "B3",
+        "E3",
+        "B5"
+      ],
+      "statement": "Дадена е правоъгълна таблица \\(m\\times n\\) в клетките на която са записани реални числа \\(a(i,j)\\). Двойката \\((R,C)\\) ще наричаме седлова, ако \\(R\\subseteq\\{1,2,\\ldots,m\\}\\) е подмножество от редовете на таблицата, \\(C\\subseteq\\{1,2,\\ldots,n\\}\\) е подмножество от стълбовете на таблицата и следните две условия са едновременно изпълнени: (i) За всеки ред \\(i'\\in\\{1,2,\\ldots,m\\}\\) съществува ред \\(i\\in R\\), такъв че \\(a(i,j)\\ge a(i',j),\\ \\forall j\\in C\\). (ii) За всеки стълб \\(j'\\in\\{1,2,\\ldots,n\\}\\) съществува стълб \\(j\\in C\\), такъв че \\(a(i,j)\\le a(i,j'),\\ \\forall i\\in R\\). Една седлова двойка \\((R,C)\\) ще наричаме минимална, ако за всяка друга седлова двойка \\((R',C')\\), изпълняваща \\(R'\\subseteq R\\) и \\(C'\\subseteq C\\), имаме че \\(R'=R\\) и \\(C'=C\\). Да се докаже, че за всеки две минимални седлови двойки \\((R_1,C_1)\\) и \\((R_2,C_2)\\) е в сила равенството \\(|R_1|=|R_2|\\).",
+      "answer": "\\(|R_1|=|R_2|\\).",
+      "solution": "Нека \\(|R_1|>|R_2|\\). По (i) избираме \\(\\rho_1:R_2\\to R_1\\), заместваща всеки ред с не по-малък върху \\(C_1\\), и \\(\\rho_2:R_1\\to R_2\\) аналогично върху \\(C_2\\). По (ii) избираме \\(\\sigma_1:C_2\\to C_1\\), заместваща всеки стълб с не по-голям върху \\(R_1\\), и \\(\\sigma_2:C_1\\to C_2\\) аналогично върху \\(R_2\\).\n\nЗа \\(\\rho=\\rho_1\\circ\\rho_2,\\sigma=\\sigma_1\\circ\\sigma_2\\) имаме \\(|\\rho(R_1)|\\le|R_2|\\). За \\(i\\in R_1,j\\in C_1\\) получаваме \\(a(\\rho(i),j)\\ge a(\\rho_2(i),j)\\ge a(\\rho_2(i),\\sigma_2(j))\\ge a(i,\\sigma_2(j))\\ge a(i,\\sigma(j))\\). С повторение \\(a(\\rho^k(i),j)\\ge a(i,\\sigma^k(j))\\).\n\nВеригите от образи \\(\\rho^k(R_1)\\) и \\(\\sigma^k(C_1)\\) намаляват и се стабилизират при някакво \\(l\\) до \\(R',C'\\). Върху тях \\(\\rho^l,\\sigma^l\\) са биекции. За подходящо общо кратно \\(k\\) на \\(l\\) степените \\(\\rho^k,\\sigma^k\\) действат тъждествено върху съответните множества.\n\nЗа произволен ред \\(i'\\) избираме \\(i\\in R_1\\) по (i). Тогава за \\(j\\in C'\\) имаме \\(a(\\rho^k(i),j)\\ge a(i,\\sigma^k(j))=a(i,j)\\ge a(i',j)\\) и \\(\\rho^k(i)\\in R'\\). Аналогично за произволен стълб \\(j'\\) избираме \\(j\\in C_1\\) по (ii). За \\(i\\in R'\\) е изпълнено \\(a(i,\\sigma^k(j))\\le a(\\rho^k(i),j)=a(i,j)\\le a(i,j')\\). Получихме седлова поддвойка с \\(|R'|\\le|R_2|<|R_1|\\), противоречие.\n\nОценяване. 2 т. за веригата от неравенства, 2 т. за биекциите, 1 т. за тъждествените степени и по 1 т. за проверките на (i) и (ii).",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2021-SELECTION-04",
+      "title": "Колони от картончета със съседни числа",
+      "topic": "Колони от картончета със съседни числа",
+      "isWordProblem": true,
+      "type": "logic",
+      "problemTypes": [
+        "D5",
+        "D2",
+        "A2",
+        "B5"
+      ],
+      "statement": "Нека \\(M\\) е множеството от всички 2021-цифрени числа без 0 в десетичния запис. Две числа от \\(M\\) ще наричаме съседни, ако едното се получава от другото чрез увеличаване на една от цифрите му с 1. Всеки две съседни числа са записани на отделно картонче – едното от едната страна, другото от другата. Картончетата се подреждат в колони едно върху друго, като едно картонче може да се постави върху друго, само ако числата върху долепените им части са еднакви. Колко най-малко колони са необходими, за да можем да подредим всички картончета?",
+      "answer": "\\(\\frac{9^{2021}-5^{2021}}4\\).",
+      "solution": "Числата са върхове на граф, а картончетата са ребра. Графът е свързан, понеже всяка цифра може да се промени стъпка по стъпка. Степента е нечетна точно когато има нечетен брой цифри, равни на 1 или 9. Броят на такива върхове е сумата на \\(\\binom{2021}i2^i7^{2021-i}\\) по нечетните \\(i\\). Изваждаме разлаганията на \\((7+2)^{2021}\\) и \\((7-2)^{2021}\\) и делим на две, за да получим \\((9^{2021}-5^{2021})/2\\).\n\nВсеки нечетен връх трябва да бъде край на колона, т.е. трябват поне половината от този брой колони. Започваме от нечетен връх и избираме най-дълга разходка без повторение на ребра. Тя завършва в друг нечетен връх. Изтриваме ребрата ѝ. Само двата края сменят четност. Повтаряме, докато няма нечетни върхове.\n\nАко останат ребра, във всяка нетривиална компонента те образуват Ойлеров цикъл. Поради началната свързаност такъв цикъл среща вече избрана разходка и е можел да се вмъкне в нея, противно на максималността ѝ. Значи сме разпределили всички ребра в искания брой разходки, всяка от които дава колона.\n\nОценяване. 1 т. за графа, 3 т. за броя върхове с нечетна степен, 2 т. за лемата за разбиване на разходки, 1 т. за довършване.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2021-SELECTION-05",
+      "title": "Неразложим полином с делими стойности",
+      "topic": "Неразложим полином с делими стойности",
+      "isWordProblem": false,
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "A5",
+        "B5"
+      ],
+      "statement": "Да се докаже, че за всяко естествено число \\(n\\) съществува неразложим полином с цели коефициенти \\(P\\), такъв че \\(n\\) дели \\(P(k)\\) за всяко цяло число \\(k\\).",
+      "answer": "Подходящ е \\(P(x)=x(x-1)\\cdots(x-n+1)+pn\\) за просто \\(p>(2n)!\\).",
+      "solution": "Ако \\(P=A B\\) за два неконстантни полинома с цели коефициенти и старши коефициенти 1, от \\(A(0)B(0)=pn\\) можем да приемем \\(p\\mid A(0)\\). Тогава \\(|B(0)|\\le n\\), затова по Виет \\(B\\) има комплексен корен \\(z_0\\) с \\(|z_0|\\le n\\).\n\nНо \\(P(z_0)=0\\) дава \\(pn=|z_0(z_0-1)\\cdots(z_0-n+1)|\\le n(n+1)\\cdots(2n-1)<(2n)!\\), противоречие. Остава да отбележим, че сред \\(n\\) поредни цели числа има кратно на \\(n\\), затова \\(P(k)\\equiv0\\pmod n\\).\n\nОценяване. 2 т. за полином от вида \\(x(x-1)\\cdots(x-n+1)+nQ(x)\\), 2 т. за комплексния корен с модул до \\(n\\), 3 т. за довършване.",
+      "responseType": "written",
+      "images": []
+    },
+    {
+      "id": "BMO-2021-SELECTION-06",
+      "title": "Допиране на описани окръжности",
+      "topic": "Допиране на описани окръжности",
+      "isWordProblem": false,
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "statement": "Даден е остроъгълен триъгълник \\(\\triangle ABC\\), за който \\(AB<AC\\). Центърът на вписаната му окръжност \\(k\\) е означен с \\(I\\), а центърът на външновписаната му окръжност към страната \\(BC\\) – с \\(I_A\\). Точка \\(D\\) е допирната точка на \\(k\\) със страната \\(BC\\) и нека правата \\(AD\\) пресича правите \\(BI_A\\) и \\(CI_A\\) съответно в точки \\(E\\) и \\(F\\). Да се докаже, че описаната около \\(\\triangle AID\\) окръжност се допира до описаната около \\(\\triangle I_AEF\\) окръжност.",
+      "answer": "Допирната точка е петата на перпендикуляра от \\(I\\) към \\(I_AL\\), където \\(L\\) е диаметрално противоположна на \\(I\\) в описаната около \\(AID\\) окръжност.",
+      "solution": "Работим с ориентирани ъгли между прави. Точките \\(B,C,I,I_A\\) лежат на окръжност Γ с диаметър \\(II_A\\). Нека \\(\\omega\\) и \\(\\Omega\\) са описаните окръжности съответно на \\(I_AEF\\) и \\(AID\\). За диаметралната точка \\(L\\) на \\(I\\) върху \\(\\Omega\\) имаме \\(\\angle IAL=\\angle IDL=90^\\circ\\), т.е. \\(L\\) лежи на външната ъглополовяща при \\(A\\). Нека \\(M\\ne I\\) е втората пресечна точка на \\(LI\\) с Γ. Проекцията \\(T\\) на \\(I\\) върху \\(I_AL\\) лежи и на \\(\\Omega\\), и на Γ.\n\nИмаме \\(\\angle(LT,LM)=\\angle(AT,AI)\\) и \\(\\angle(MT,ML)=\\angle(MT,MI)=\\angle(I_AT,I_AI)\\). Следователно \\(\\triangle TML\\sim\\triangle TI_AA\\) с еднаква ориентация. Въртящата хомотетия с център \\(T\\) изпраща \\(M,L\\) в \\(I_A,A\\). Понеже \\(\\angle(ML,LD)=\\angle(AI,AD)\\), тя изпраща \\(BC\\) в \\(AD\\).\n\nОт \\(\\angle(MB,ML)=\\angle(MB,MI)=\\angle(I_AB,I_AI)=\\angle(I_AE,I_AA)\\) образът на \\(B\\) е \\(E\\). Аналогично образът на \\(C\\) е \\(F\\). Значи образът на Γ е \\(\\omega\\) и \\(T\\in\\omega\\).\n\nПонеже \\(L,B\\) се изпращат в \\(A,E\\), то \\(\\triangle ATL\\sim\\triangle ETB\\). Получаваме \\(\\angle(AT,AL)=\\angle(ET,EB)=\\angle(EI_A,ET)\\). Допирателните към \\(\\Omega\\) и \\(\\omega\\) в \\(T\\) сключват еднакъв ъгъл с \\(I_AL\\) и съвпадат.\n\nОценяване. 2 т. за определяне на \\(T\\), 2 т. за принадлежността на \\(T\\) на другата окръжност, 3 т. за общата допирателна.",
+      "responseType": "written",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2021-FINAL-01",
+      "paperId": "BMO-2021-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2021-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5e6d18da9f151412f5c26269529a2c1ffe437eae6e5f46916a45ec791a8afc35"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2021-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7856563a8be521e3825e37db291333957584583151dfe3f66fb9983359040f21"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2021-FINAL-02",
+      "paperId": "BMO-2021-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2021-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5e6d18da9f151412f5c26269529a2c1ffe437eae6e5f46916a45ec791a8afc35"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2021-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7856563a8be521e3825e37db291333957584583151dfe3f66fb9983359040f21"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2021-FINAL-03",
+      "paperId": "BMO-2021-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2021-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5e6d18da9f151412f5c26269529a2c1ffe437eae6e5f46916a45ec791a8afc35"
+        },
+        {
+          "label": "Решение, с. 5",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2021-9-12-klas-reshenia.pdf#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7856563a8be521e3825e37db291333957584583151dfe3f66fb9983359040f21"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2021-FINAL-04",
+      "paperId": "BMO-2021-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2021-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5e6d18da9f151412f5c26269529a2c1ffe437eae6e5f46916a45ec791a8afc35"
+        },
+        {
+          "label": "Решение, с. 6",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2021-9-12-klas-reshenia.pdf#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7856563a8be521e3825e37db291333957584583151dfe3f66fb9983359040f21"
+        },
+        {
+          "label": "Решение, с. 7",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2021-9-12-klas-reshenia.pdf#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7856563a8be521e3825e37db291333957584583151dfe3f66fb9983359040f21"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2021-SELECTION-01",
+      "paperId": "BMO-2021-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · 27 май 2021 г. · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2021-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d4e3b52d91b5e6ae8d7bb723daa126d302f92f3c8413b9c2ac1711db1ba33bd"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2021-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8519516d96ebcda0a230abb6abdb4124827546f17f7b6765ec9858e842c472f1"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2021-SELECTION-02",
+      "paperId": "BMO-2021-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · 27 май 2021 г. · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2021-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d4e3b52d91b5e6ae8d7bb723daa126d302f92f3c8413b9c2ac1711db1ba33bd"
+        },
+        {
+          "label": "Решение, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2021-9-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8519516d96ebcda0a230abb6abdb4124827546f17f7b6765ec9858e842c472f1"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2021-SELECTION-03",
+      "paperId": "BMO-2021-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · 27 май 2021 г. · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2021-9-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d4e3b52d91b5e6ae8d7bb723daa126d302f92f3c8413b9c2ac1711db1ba33bd"
+        },
+        {
+          "label": "Решение, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2021-9-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8519516d96ebcda0a230abb6abdb4124827546f17f7b6765ec9858e842c472f1"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2021-SELECTION-04",
+      "paperId": "BMO-2021-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · 28 май 2021 г. · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2021-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d4e3b52d91b5e6ae8d7bb723daa126d302f92f3c8413b9c2ac1711db1ba33bd"
+        },
+        {
+          "label": "Решение, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2021-9-12-klas-reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8519516d96ebcda0a230abb6abdb4124827546f17f7b6765ec9858e842c472f1"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2021-SELECTION-05",
+      "paperId": "BMO-2021-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · 28 май 2021 г. · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2021-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d4e3b52d91b5e6ae8d7bb723daa126d302f92f3c8413b9c2ac1711db1ba33bd"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2021-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8519516d96ebcda0a230abb6abdb4124827546f17f7b6765ec9858e842c472f1"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2021-SELECTION-06",
+      "paperId": "BMO-2021-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "МОМ/БОМ · 28 май 2021 г. · копие от „Заная“",
+      "citations": [
+        {
+          "label": "Условие, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2021-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7d4e3b52d91b5e6ae8d7bb723daa126d302f92f3c8413b9c2ac1711db1ba33bd"
+        },
+        {
+          "label": "Решение, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/kontrolni-bom/kontrolni-bom-2021-9-12-klas-reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8519516d96ebcda0a230abb6abdb4124827546f17f7b6765ec9858e842c472f1"
+        }
+      ]
+    }
+  ]
+}

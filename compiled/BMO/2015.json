@@ -1,0 +1,579 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "BMO",
+  "year": 2015,
+  "problems": [
+    {
+      "id": "BMO-2015-FINAL-01",
+      "title": "Полагане за неравенството на Шур",
+      "type": "algebra",
+      "topic": "Полагане за неравенството на Шур",
+      "problemTypes": [
+        "E2",
+        "E1",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека a, b и c са положителни реални числа. Да се докаже, че \\(a^3b^6+b^3c^6+c^3a^6+3a^3b^3c^3\\ge abc(a^3b^3+b^3c^3+c^3a^3)+a^2b^2c^2(a^3+b^3+c^3)\\).",
+      "answer": "Неравенството е вярно за всички положителни a, b и c.",
+      "solution": "При x = ab², y = bc² и z = ca² даденото неравенство се свежда до неравенството на Шур \\(x^3+y^3+z^3+3xyz\\ge xy^2+yz^2+zx^2+x^2y+y^2z+z^2x\\).",
+      "images": []
+    },
+    {
+      "id": "BMO-2015-FINAL-02",
+      "title": "Три успоредни на страните през вписания център",
+      "type": "geometry",
+      "topic": "Три успоредни на страните през вписания център",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Нека ABC е разностранен триъгълник с център I на вписаната окръжност и описана окръжност (ω). Правите AI, BI, CI пресичат (ω) повторно съответно в точки D, E, F. Правите през I, успоредни на BC, AC, AB пресичат съответно правите EF, DF, DE в точки K, L, M. Да се докаже, че точките K, L, M лежат на една права.",
+      "answer": "K, L и M лежат на една права.",
+      "solution": "FA = FB = FI и EA = EC = EI, следователно FE е симетрала на AI и KA = KI. Имаме ∠KAF = ∠KIF = ∠FCB = ∠FEB = ∠FEA, затова KA е допирателна към ω. Аналогично LB и MC са допирателни.\n\nОт подобието на KAF и KAE следва KA/KE = KF/KA = AF/AE, откъдето KF/KE = (AF/AE)². Аналогично ME/MD = (CE/CD)² и LD/LF = (BD/BF)². Произведението на трите отношения е 1 поради равенствата на хордите. Прилагаме обратната теорема на Менелай за DEF.",
+      "images": []
+    },
+    {
+      "id": "BMO-2015-FINAL-03",
+      "title": "Гласовете на 3366 кинокритици",
+      "type": "counting",
+      "topic": "Гласовете на 3366 кинокритици",
+      "problemTypes": [
+        "D2",
+        "B5",
+        "E2"
+      ],
+      "isWordProblem": true,
+      "responseType": "written",
+      "statement": "Всеки от 3366 кинокритици гласува с 1 вот за най-добър актьор и с 1 вот за най-добра актриса. За всяко цяло число n ∈{1, 2, . . . , 100} има актьор или актриса с точно n получени вота. Да се докаже, че има двама кинокритици, гласували за един и същ актьор и една и съща актриса.",
+      "answer": "Поне двама са гласували за една и съща двойка.",
+      "solution": "Да допуснем, че всички двойки са различни. За всяко n от 34 до 100 избираме по един човек с точно n гласа. Ако сред тях има a актьори и b актриси, то a + b = 67 и ab ≤ 33 · 34 = 1122.\n\nНека x критици са гласували за точно един избран, а y за двама. Тогава x + 2y = 34 + ⋯ + 100 = 4489. Различните двойки дават y ≤ ab, така че x + y ≥ 4489 − 1122 = 3367, повече от всички критици.",
+      "images": []
+    },
+    {
+      "id": "BMO-2015-FINAL-04",
+      "title": "Дробна част на кратно на квадратен корен",
+      "type": "arithmetic",
+      "topic": "Дробна част на кратно на квадратен корен",
+      "problemTypes": [
+        "A5",
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "responseType": "written",
+      "statement": "Да се докаже, че измежду всеки 20 последователни естествени числа има число d, такова че за всяко естествено число n е в сила неравенството \\(n\\sqrt d\\{n\\sqrt d\\}>\\frac52\\), където {x} означава дробната част на реалното число x.",
+      "answer": "Избираме d с остатък 15 при деление на 20.",
+      "solution": "Сред числата има \\(d=20k+15=5(4k+3)\\). То не е квадрат. За \\(m=\\lfloor n\\sqrt d\\rfloor\\) имаме \\(n\\sqrt d(n\\sqrt d-m)=\\frac{n\\sqrt d(dn^2-m^2)}{n\\sqrt d+m}>\\frac{dn^2-m^2}2\\).\n\nРазликата е положително цяло число. Стойностите 2 и 3 са невъзможни по модул 5, тъй като 2 и 3 не са квадратни остатъци. Сред простите делители на 4k + 3 има p с остатък 3 по модул 4. При разлика 1 или 4 по модул p ще получим квадрат, равен на −1 или −4, което е невъзможно. Значи разликата е поне 5.",
+      "images": []
+    },
+    {
+      "id": "BMO-2015-SELECTION-01",
+      "title": "Минимум на циклична сума",
+      "type": "extrema",
+      "topic": "Минимум на циклична сума",
+      "problemTypes": [
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "За кои реални x, y, z от интервала [1; 7] изразът \\(\\frac{x^2}{x^2+y^2}+\\frac{y^2}{y^2+z^2}+\\frac{z^2}{z^2+x^2}\\) достига минимална стойност?",
+      "responseType": "written",
+      "answer": "Тройките (7, 1, √7), (1, √7, 7) и (√7, 7, 1).",
+      "solution": "Циклично избираме x за най-голямо. Замяната на z² с xy намалява израза с (x − y)(xy − z²)²/((y² + z²)(z² + x²)(x + y)) ≥ 0. Новият израз е g(t) = t²/(t² + 1) + 2/(t + 1) за t = x/y между 1 и 7. Производната е −2(1 − t)²(t² + t + 1)/((t² + 1)²(t + 1)²), отрицателна във вътрешността. Минимумът 1,23 се достига при t = 7, значи x = 7, y = 1 и z² = xy.",
+      "images": []
+    },
+    {
+      "id": "BMO-2015-SELECTION-02",
+      "title": "Среда на отсечка през дъгова среда",
+      "type": "geometry",
+      "topic": "Среда на отсечка през дъгова среда",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Центърът на описаната окръжност на △ABC е O, D е средата на дъгата BC, несъдържаща A, а AH е височина на △ABC (H е на правата BC). На лъча AH е избрана точка X и M е среда на DX. Точка N от правата DX е такава, че ON ∥ AD. Да се докаже, че ∠BAM = ∠CAN.",
+      "responseType": "written",
+      "answer": "∠BAM = ∠CAN.",
+      "solution": "Допълваме успоредника AONY, така че Y е на AD, а AN разполовява OY. Ъглополовящата AD разполовява и ∠OAX. Поради успоредните страни OND ∼ ADX, т.е. ON/OD = AD/AX. С OD = OA и ON = AY следва AY/AO = AD/AX. Заедно с ∠OAY = ∠DAX получаваме △AOY ∼ △AXD. Съответните медиани лежат на AN и AM, откъдето по симетрия около AD следва равенството.",
+      "images": []
+    },
+    {
+      "id": "BMO-2015-SELECTION-03",
+      "title": "Остроъгълни триъгълници върху окръжност",
+      "type": "extrema",
+      "topic": "Остроъгълни триъгълници върху окръжност",
+      "problemTypes": [
+        "D2",
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Върху окръжност са отбелязани n точки. Какъв е най-големият възможен брой остроъгълни триъгълници с върхове в тези точки?",
+      "responseType": "written",
+      "answer": "При нечетно n — \\(\\binom n3-n\\binom{(n-1)/2}2\\). При четно n — \\(\\binom n3-\\frac n2(\\binom{n/2}2+\\binom{(n-2)/2}2)\\).",
+      "solution": "С малко преместване избягваме диаметрално противоположни точки, без да намаляваме броя остроъгълни триъгълници. Диаметърът през даден връх разделя останалите на групи от a и b точки. Тъпоъгълните триъгълници, в които този връх не е при тъпия ъгъл, са \\(\\binom a2+\\binom b2\\), минимум при най-близки a,b със сбор n − 1. Сумираме по върховете, делим на две и изваждаме от всички триъгълници. За нечетно n вземаме правилен многоъгълник. За четно завъртаме половината поредни върхове на правилен многоъгълник на еднакъв достатъчно малък ъгъл.",
+      "images": []
+    },
+    {
+      "id": "BMO-2015-SELECTION-04",
+      "title": "Разбиване на ненулевите остатъци",
+      "type": "arithmetic",
+      "topic": "Разбиване на ненулевите остатъци",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадено е просто число p > 3. Винаги ли можем да разбием числата 1, 2, …, p −1 на две непразни множества, така че сборът на числата в едното да има същия остатък при деление на p като произведението на числата в другото?",
+      "responseType": "written",
+      "answer": "Да.",
+      "solution": "Отделяме a,b за произведението. Сборът на останалите е сравним с −a − b по модул p, затова условието е (a + 1)(b + 1) ≡ 1. Понеже p > 3, има различни взаимно обратни ненулеви остатъци m,n. Никой не е 1, затова a = m − 1 и b = n − 1 дават търсеното разбиване.",
+      "images": []
+    },
+    {
+      "id": "BMO-2015-SELECTION-05",
+      "title": "Реципрочни полиноми с реални корени",
+      "type": "algebra",
+      "topic": "Реципрочни полиноми с реални корени",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички полиноми f от вида \\(f(x)=x^{2n}+a_1x^{2n-1}+\\cdots+a_{n-1}x^{n+1}+a_nx^n+a_{n-1}x^{n-1}+\\cdots+a_1x+1\\) за които \\(|a_n|\\le2\\) и които имат 2n реални корена.",
+      "responseType": "written",
+      "answer": "(x − 1)², (x + 1)² и (x² − 1)².",
+      "solution": "Групираме корените по взаимно обратни двойки. Тогава f = gh, където \\(g=x^n+b_1x^{n-1}+\\cdots+b_n\\) и \\(h=x^ng(1/x)/b_n\\). За средния коефициент \\(|a_n|=|b_n+(1+b_1^2+\\cdots+b_{n-1}^2)/b_n|\\le2\\). Значи всички междинни коефициенти са нула и \\(b_n=\\pm1\\). От \\((x^n-1)^2\\) се получават n = 1, 2, а от \\((x^n+1)^2\\) само n = 1, защото всички корени трябва да са реални.",
+      "images": []
+    },
+    {
+      "id": "BMO-2015-SELECTION-06",
+      "title": "Единица след степен на две",
+      "type": "arithmetic",
+      "topic": "Единица след степен на две",
+      "problemTypes": [
+        "A5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички естествени числа n, за които уравнението \\(2^n+1=x^2+y^2\\) има решение в цели числа x и y.",
+      "responseType": "written",
+      "answer": "n = 3 и всички четни естествени числа.",
+      "solution": "За n = 2k вземаме \\(x=2^k\\), y = 1. При n = 3 имаме 9 = 3² + 0², а n = 1 не става. Прост делител от вида 4k + 3 на сума от два квадрата дели и двете основи. След последователно деление на квадрата му следва, че показателят му е четен.\n\nПри нечетно n ≥ 5 числото се дели на 3, значи и на 9, което изисква n = 3k за нечетно k. Тогава \\(2^n+1=(2^k+1)(4^k-2^k+1)\\). Двата множителя се делят на 3, но не и двата на 9. Всеки е 1 по модул 4. Множителят с точно една тройка има друг прост делител от вида 4s + 3 на нечетна степен. Той не дели другия множител, защото общите им делители делят 3. Противоречие.",
+      "images": []
+    },
+    {
+      "id": "BMO-2015-SELECTION-07",
+      "title": "Безплатни посоки на авиолинии",
+      "type": "extrema",
+      "topic": "Безплатни посоки на авиолинии",
+      "problemTypes": [
+        "D5"
+      ],
+      "isWordProblem": true,
+      "statement": "а) В едно царство има 10 града, някои от които са свързани с директни авиолинии. Царят заповядал всяка от тези линии да стане безплатна поне в едната посока. Авиокомпанията иска да изпълни заповедта така, че при всяко ”кръгово“ пътешествие пътникът да е принуден да заплати поне x% от пътуванията. Коя е най-голямата възможна стойност на x, която компанията може да си гарантира независимо от разположението на линиите? б) Може ли да компанията да подобри отговора от а), ако има право да затвори една линия?",
+      "responseType": "written",
+      "answer": "а) 10%. б) Да, поне 11 1/9%.",
+      "solution": "Номерираме градовете от 1 до 10 и правим безплатна посоката към по-малък номер. След най-много девет намалявания следва платен полет. При пълен граф избираме най-дълга верига безплатни полети с различни градове. Ако B е извън нея, от първия град до B трябва да е безплатно, иначе започваме с B. Индуктивно всеки следващ град също стига безплатно до B, иначе вмъкваме B преди него. Тогава добавяме B накрая, противоречие. Значи има девет безплатни полета и затваряне на обиколката с най-много един платен.\n\nАко една линия липсва, даваме на двата ѝ края номер 1, а на останалите градове номера от 2 до 9. Същото правило гарантира поне един платен от девет.",
+      "images": []
+    },
+    {
+      "id": "BMO-2015-SELECTION-08",
+      "title": "Ортоцентър на триъгълник от центрове",
+      "type": "geometry",
+      "topic": "Ортоцентър на триъгълник от центрове",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е △ABC. Точка A′ e център на окръжността през средата на BC и през петите на перпендикулярите от B и C съответно към правите на ъглополовящите на ∠ACB и ∠ABC. Точки B′ и C′ са дефинирани аналогично. Докажете, че ортоцентърът на △A′B′C′ е център на вписаната окръжност за △ABC.",
+      "responseType": "written",
+      "answer": "Ортоцентърът е центърът I на вписаната окръжност на ABC.",
+      "solution": "Нека A₁,B₁,C₁ са допирните точки, \\(M_A,M_B,M_C\\) — средите на страните, а \\(X_Y\\) — проекцията на X върху YI. Първо \\(A_B\\) лежи едновременно на BI, A₁B₁ и \\(M_BM_C\\). Наистина от правия ъгъл при \\(A_B\\) имаме \\(M_CA_B=c/2\\), откъдето \\(M_CA_B\\parallel BC\\). Освен това \\(M_BA_B=M_BB_1=|a-c|/2\\) и съответните ъгли при B₁ дават колинеарността с A₁. Прилагаме това и циклично.\n\nТочките B,A₁,C₁,I и \\(B_C\\) са на окръжността с диаметър BI. Оттук \\(\\angle IB_CC_1=\\beta/2\\) и \\(\\angle IA_1B_C=\\alpha/2\\). Аналогично \\(\\angle C_BA_1I=\\alpha/2\\) и \\(\\angle IC_BA_1=\\gamma/2\\). Следователно \\(\\angle C_BA_1B_C=\\alpha=\\angle C_BM_AB_C\\), т.е. A₁ е на окръжността с център A′. Циклично получаваме същото за B₁ и C₁.\n\nТака триъгълниците \\(A_1B_CC_B\\), \\(A_CB_1C_A\\) и \\(A_BB_AC_1\\) са еднотипно ориентирани, подобни на ABC и с общ вписан център I. Въртящата хомотетия около I от първия към втория изпраща \\(C_B\\) в \\(C_A\\) и A′ в B′. Значи \\(C_BIC_A\\) е подобен на A′IB′. От вписания \\(CC_AIC_B\\) следва ∠IA′B′ = β/2. Аналогично ∠A′B′I = α/2 и ∠IB′C′ = γ/2. Сумата е 90°, т.е. IA′ ⊥ B′C′. Аналогично IB′ ⊥ A′C′.",
+      "images": []
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "BMO-2015-FINAL-01",
+      "paperId": "BMO-2015-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Черна гора · СМБ · Атина",
+      "citations": [
+        {
+          "label": "Условие, с. 65",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=65",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 253",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=253",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Българска тема, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2015-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "cdba72e722dc3b7e429c751ff0a4506b89a6c9e4b51ded7d1bfc0e77860ae269"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2015-FINAL-02",
+      "paperId": "BMO-2015-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Кипър · СМБ · Атина",
+      "citations": [
+        {
+          "label": "Условие, с. 65",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=65",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 253",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=253",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Продължение, с. 254",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=254",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Българска тема, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2015-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "cdba72e722dc3b7e429c751ff0a4506b89a6c9e4b51ded7d1bfc0e77860ae269"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2015-FINAL-03",
+      "paperId": "BMO-2015-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Кипър · СМБ · Атина",
+      "citations": [
+        {
+          "label": "Условие, с. 65",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=65",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 254",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=254",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Българска тема, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2015-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "cdba72e722dc3b7e429c751ff0a4506b89a6c9e4b51ded7d1bfc0e77860ae269"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2015-FINAL-04",
+      "paperId": "BMO-2015-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Сърбия · СМБ · Атина",
+      "citations": [
+        {
+          "label": "Условие, с. 65",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=65",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 254",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=254",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Българска тема, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/balkanska-olimpiada/balkanska-olimpiada-2015-9-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "cdba72e722dc3b7e429c751ff0a4506b89a6c9e4b51ded7d1bfc0e77860ae269"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2015-SELECTION-01",
+      "paperId": "BMO-2015-SELECTION",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Ивайло Кортезов",
+      "citations": [
+        {
+          "label": "Условие, с. 62",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=62",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 244",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=244",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2015-SELECTION-02",
+      "paperId": "BMO-2015-SELECTION",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Български математически състезания",
+      "citations": [
+        {
+          "label": "Условие, с. 62",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=62",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 244",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=244",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2015-SELECTION-03",
+      "paperId": "BMO-2015-SELECTION",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Пламен Пенчев",
+      "citations": [
+        {
+          "label": "Условие, с. 62",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=62",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 244",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=244",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2015-SELECTION-04",
+      "paperId": "BMO-2015-SELECTION",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Български математически състезания",
+      "citations": [
+        {
+          "label": "Условие, с. 62",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=62",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 245",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=245",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2015-SELECTION-05",
+      "paperId": "BMO-2015-SELECTION",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Пламен Пенчев",
+      "citations": [
+        {
+          "label": "Условие, с. 62",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=62",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 245",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=245",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2015-SELECTION-06",
+      "paperId": "BMO-2015-SELECTION",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Нгуен Чи Зунг",
+      "citations": [
+        {
+          "label": "Условие, с. 62",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=62",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 245",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=245",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2015-SELECTION-07",
+      "paperId": "BMO-2015-SELECTION",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "Ивайло Кортезов",
+      "citations": [
+        {
+          "label": "Условие, с. 62",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=62",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 246",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=246",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    },
+    {
+      "problemId": "BMO-2015-SELECTION-08",
+      "paperId": "BMO-2015-SELECTION",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "credit": "СМБ · Български математически състезания",
+      "citations": [
+        {
+          "label": "Условие, с. 62",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=62",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        },
+        {
+          "label": "Решение, с. 247",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=247",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
+        }
+      ]
+    }
+  ]
+}
