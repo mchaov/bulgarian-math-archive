@@ -8,6 +8,8 @@ Find the original statements for 970 keyed positions across 62 papers. These inc
 
 ## Grading decisions
 
+- [March 2015, grade 1](../../raw/MBG/2015/spring/paper-1.pdf) uses the [spring answer sheet](../../raw/MBG/2015/spring/key-1-12.pdf), column 1. The first ten rows include both letters and values. The [Bulgarian collection](../../raw/MBG/2014-2017/collection/collection-1.pdf#page=21) and [Russian collection](../../raw/MBG/2014-2017/collection/collection-1-ru.pdf#page=21) repeat 19 of the 20 spring 2014 entries in the spring 2015 column. Page 6 of the Bulgarian collection preserves the six smileys for question 7.
+
 - [2019 final, grade 6, no. 16](../../raw/MBG/2019/final/paper-6.pdf#page=2) accepts either segments 3 and 4 or all four segments, following the [key on the Bulgarian site](../../raw/MBG/2019/final/key-5-12.pdf#page=1). The [English and Russian copy](../../raw/MBG/2019/final/key-5-12-en.pdf#page=1) lists 1, 3 and 4. Keep that copy for comparison only.
 - [2025 semifinal, grade 1, no. 16](../../raw/MBG/2025/semi/paper-1.pdf#page=3) gives Boris 342 in the text and 324 in the table. Preserve both. The [grade 1 key](../../raw/MBG/2025/semi/key-1-4.pdf#page=1) gives 2.
 
