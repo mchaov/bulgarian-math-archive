@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 1,513 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 1,533 unresolved positions and 377 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 448 papers and 2,205 known positions. Of these, 29 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 448 papers and 2,203 known positions. Of these, 49 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -224,7 +224,7 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [KMS-2019-MAIN-9](competitions/KMS.md) | located | Unconfirmed |
 | [KMS-2022-MAIN-6](competitions/KMS.md) | inaccessible | Unconfirmed |
 | [KMS-2022-MAIN-7](competitions/KMS.md) | inaccessible | Unconfirmed |
-| [KMS-2023-MAIN-7](competitions/KMS.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22 |
+| [KMS-2023-MAIN-7](competitions/KMS.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
 | [KMS-2025-MAIN-9](competitions/KMS.md) | incomplete | Unconfirmed |
 | [KMS-2026-MAIN-3](competitions/KMS.md) | incomplete | Unconfirmed |
 | [KMS-2026-MAIN-8](competitions/KMS.md) | inaccessible | Unconfirmed |

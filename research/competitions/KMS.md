@@ -4,7 +4,7 @@ Compare regional copies by content. Several issues have independent English-lang
 
 ## Evidence to look for
 
-Recover the end of 2016 grade 6 question 10 and a legible 2015 grade 10 question 8. Verify the 2015 grade 4 date and the 2023 grade 7 key. Check older primary keys, particularly 2009–2016, and the 2006–2008 English papers. Revisit the 2019 links and seek evidence of editions for 2020 and 2021 before assigning positions.
+Recover the end of 2016 grade 6 question 10 and a legible 2015 grade 10 question 8. Verify the 2015 grade 4 date. Recover the [2023 grade 7 key](https://smb-pleven.com/?page_id=207) to grade choices 1–20 and check the independent solutions for 21–22. The [Plovdiv copy](../../raw/KMS/2023/7.klas-2023-698f662085.pdf) contains only the questions. Check older primary keys, particularly 2009–2016, and the 2006–2008 English papers. Revisit the 2019 links and seek evidence of editions for 2020 and 2021 before assigning positions.
 
 ## Where to check
 
