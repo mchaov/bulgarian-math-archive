@@ -328,7 +328,7 @@
       "responseType": "written",
       "statement": "Даден е 720 г воден разтвор на сол. Колко грама вода трябва да се долеят, за да се получи разтвор, в който процентното съдържание на сол е с \\(\\frac15\\) пъти по-малко от това в първоначалния?",
       "answer": "180 г вода.",
-      "solution": "Ако солта в разтвора е a г, то частта на солта в разтвора е \\(\\frac{a}{720}\\). (1 т.)\n\nСлед доливане на x г вода частта на солта става \\(\\frac a{720+x}\\) (1 т.) и е \\(\\frac8{10}\\cdot\\frac a{720}=\\frac a{900}\\). (2 т.) Като сравним двете дроби, получаваме\n\nоткъдето 720 + x = 900 и x = 180. Следователно трябва да се долеят 180 г вода. (1 т.)",
+      "solution": "Ако солта в разтвора е a г, то частта на солта в разтвора е \\(\\frac{a}{720}\\). (1 т.)\n\nСлед доливане на x г вода частта на солта става \\(\\frac a{720+x}\\) (1 т.) и е \\(\\frac8{10}\\cdot\\frac a{720}=\\frac a{900}\\). (2 т.) Като сравним двете дроби, получаваме \\(\\frac a{720+x}=\\frac a{900}\\) (1 т.), откъдето 720 + x = 900 и x = 180. Следователно трябва да се долеят 180 г вода. (1 т.)",
       "solutionSteps": [
         {
           "step": 2,
@@ -340,7 +340,7 @@
       "images": [
         {
           "assetId": "PMS-2013-MAIN-7-01-solution.png",
-          "alt": "Сравнение на дробите за количеството сол, както е в източника.",
+          "alt": "Сравнението на двете дроби в копието на „Заная“. Липсващият числител a се вижда в решението на МОН.",
           "width": 333,
           "height": 77,
           "role": "solution"
@@ -491,7 +491,7 @@
       "responseType": "written",
       "statement": "Да се намерят всички реални числа x и y, за които x < y и |6x − 6y + 24| = x² + y² − 6, ако е известно, че в интервала [x; y] се съдържат поне 5 цели числа.",
       "answer": "x = −3 и y = 3.",
-      "solution": "От условието, че интервалът [x; y] съдържат поне 5 цели числа, следва неравенството y − x ≥ 4. (1 т.) Оттук 6x − 6y ≤ −24, т.е. 6x − 6y + 24 ≤ 0 (1 т.) и следователно равенството |6x − 6y + 24| = x + y² − 6 е еквивалентно с −6x + 6y − 24 = x² + y − 6. (1 т.) Получаваме x² + 6x + y − 6y + 18 = 0 и като допълним до точни квадрати, намираме\n(x² + 6x + 9) + (y − 6y + 9) = 0, т.е. (x + 3) + (y − 3)² = 0. (2 т.)\nПоследното е възможно само в случай, че x = −3 и y = 3, които са единствените решения на задачата. (1 т.)",
+      "solution": "От условието, че интервалът [x; y] съдържа поне 5 цели числа, следва неравенството y − x ≥ 4. (1 т.) Оттук 6x − 6y ≤ −24, т.е. 6x − 6y + 24 ≤ 0 (1 т.) и следователно равенството |6x − 6y + 24| = x² + y² − 6 е еквивалентно с −6x + 6y − 24 = x² + y² − 6. (1 т.) Получаваме x² + 6x + y² − 6y + 18 = 0 и като допълним до точни квадрати, намираме\n(x² + 6x + 9) + (y² − 6y + 9) = 0, т.е. (x + 3)² + (y − 3)² = 0. (2 т.)\nПоследното е възможно само в случай, че x = −3 и y = 3, които са единствените решения на задачата. (1 т.)",
       "images": []
     },
     {
@@ -508,7 +508,7 @@
       "responseType": "written",
       "statement": "Дадени са успоредниците ABCD и A₁B₁C₁D₁. Да се докаже, че четириъгълникът с върхове средите на отсечките AA₁, BB₁, CC₁ и DD₁ е успоредник или четирите среди лежат на една права.",
       "answer": "MNPQ е успоредник или точките M, N, P и Q лежат на една права.",
-      "solution": "Нека M, N, P и Q са средите съответно на отсечките AA₁, BB₁, CC₁ и DD₁. Ако O е произволна точка (1 т.), то\n\n\\(\\overrightarrow{MN}=\\overrightarrow{ON}-\\overrightarrow{OM}\\) (2 т.)\n\nАналогично \\(\\overrightarrow{QP}=\\overrightarrow{OP}-\\overrightarrow{OQ}\\) (2 т.)\n\nСледователно \\(\\overrightarrow{MN}=\\overrightarrow{QP}\\), откъдето MNPQ е успоредник или точките M, N, P и Q лежат на една права. (1 т.)",
+      "solution": "Нека M, N, P и Q са средите съответно на отсечките AA₁, BB₁, CC₁ и DD₁. Ако O е произволна точка (1 т.), то\n\n\\(\\overrightarrow{MN}=\\overrightarrow{ON}-\\overrightarrow{OM}=\\frac12(\\overrightarrow{OB}+\\overrightarrow{OB_1})-\\frac12(\\overrightarrow{OA}+\\overrightarrow{OA_1})=\\frac12(\\overrightarrow{AB}+\\overrightarrow{A_1B_1})\\) (2 т.)\n\nАналогично \\(\\overrightarrow{QP}=\\overrightarrow{OP}-\\overrightarrow{OQ}=\\frac12(\\overrightarrow{OC}+\\overrightarrow{OC_1})-\\frac12(\\overrightarrow{OD}+\\overrightarrow{OD_1})=\\frac12(\\overrightarrow{DC}+\\overrightarrow{D_1C_1})=\\frac12(\\overrightarrow{AB}+\\overrightarrow{A_1B_1})\\) (2 т.)\n\nСледователно \\(\\overrightarrow{MN}=\\overrightarrow{QP}\\), откъдето MNPQ е успоредник или точките M, N, P и Q лежат на една права. (1 т.)",
       "images": [
         {
           "assetId": "PMS-2013-MAIN-8-02-solution.png",
@@ -1338,6 +1338,14 @@
       "solutionBasis": "official-solution",
       "citations": [
         {
+          "label": "МОН · Решение, с. 12",
+          "roles": [
+            "solution"
+          ],
+          "url": "https://www.mon.bg/nfs/2018/01/2013_math_turnir_varna_temi_4_8kl.pdf#page=12",
+          "documentId": "35a7f493f8abac704a89c430b724fb441738b2d91aa93896acfd877527331851"
+        },
+        {
           "label": "Условие, с. 1",
           "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2013-7-klas-zadachi.pdf#page=1",
           "roles": [
@@ -1454,6 +1462,14 @@
       "solutionBasis": "official-solution",
       "citations": [
         {
+          "label": "МОН · Решение, с. 14",
+          "roles": [
+            "solution"
+          ],
+          "url": "https://www.mon.bg/nfs/2018/01/2013_math_turnir_varna_temi_4_8kl.pdf#page=14",
+          "documentId": "35a7f493f8abac704a89c430b724fb441738b2d91aa93896acfd877527331851"
+        },
+        {
           "label": "Условие, с. 1",
           "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2013-8-klas-zadachi.pdf#page=1",
           "roles": [
@@ -1480,6 +1496,14 @@
       "answerBasis": "official-solution",
       "solutionBasis": "official-solution",
       "citations": [
+        {
+          "label": "МОН · Решение, с. 15",
+          "roles": [
+            "solution"
+          ],
+          "url": "https://www.mon.bg/nfs/2018/01/2013_math_turnir_varna_temi_4_8kl.pdf#page=15",
+          "documentId": "35a7f493f8abac704a89c430b724fb441738b2d91aa93896acfd877527331851"
+        },
         {
           "label": "Условие, с. 1",
           "url": "https://zanayamath.com/wp-content/uploads/sastezania/proletni-matematicheski-sastezania/proletni-matematicheski-sastezania-2013-8-klas-zadachi.pdf#page=1",
