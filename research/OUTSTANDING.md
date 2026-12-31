@@ -6,13 +6,12 @@ Generated from the current catalogs and research records. Run npm run report aft
 
 The [paper registers](../sources/papers/) identify 1,560 unresolved positions and 82 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 454 papers and 2,378 known positions. Of these, 235 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 455 papers and 2,379 known positions. Of these, 236 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 4 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+11 checks need a retry or manual review. 3 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
-- IS · manual · <https://www.math.bas.bg/salabashev/>
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
 - NOM · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
@@ -24,7 +23,6 @@ The [review queue](tracking.json) contains 454 papers and 2,378 known positions.
 - BMO · manual · <https://bmo2012.tubitak.gov.tr/problems.html>
 - BMO · failed · <https://imomath.com/index.cgi?page=collectionB>
 - IMO · failed · <https://imomath.com/index.cgi?page=collectionI>
-- IS · initial check · <https://nsybeva.wixsite.com/salabashev2015>
 - PMS · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NSCHP · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NSTM · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
@@ -201,6 +199,7 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [IMO-1994-SELECTION](competitions/IMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
 | [IMO-2004-SELECTION-2](competitions/IMO.md) | reviewed | 3 |
 | [IMO-2016-SELECTION](competitions/IMO.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [IS-2005-MAIN-4](competitions/IS.md) | reviewed | 13 |
 | [KMS-2006-MAIN-1](competitions/KMS.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | [KMS-2006-MAIN-11-12-EN](competitions/KMS.md) | reviewed | 30 |
 | [KMS-2007-MAIN-1](competitions/KMS.md) | reviewed | 1, 7, 9 |

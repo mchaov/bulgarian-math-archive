@@ -18,7 +18,7 @@ Select the competition for the research brief or the paper count for its registe
 | [FG · Финансова грамотност](competitions/FG.md) | active | [27](../sources/papers/FG.json) | 2024–2026 | 189 | 0 | 0 | 0 | 34 | 2027-02-08 |
 | [HP · Хитър Петър](competitions/HP.md) | active | [134](../sources/papers/HP.json) | 2004–2026 | 1,967 | 55 | 60 | 0 | 0 | 2027-01-28 |
 | [IMO · Международна олимпиада по математика](competitions/IMO.md) | active | [93](../sources/papers/IMO.json) | 1959–1979, 1981–2026 | 567 | 13 | 1 | 0 | 3 | 2027-07-27 |
-| [IS · Иван Салабашев](competitions/IS.md) | active | [171](../sources/papers/IS.json) | 2002–2005, 2011–2026 | 2,425 | 57 | 0 | 17 | 0 | 2027-01-28 |
+| [IS · Иван Салабашев](competitions/IS.md) | active | [171](../sources/papers/IS.json) | 2002–2005, 2011–2026 | 2,425 | 57 | 0 | 17 | 1 | 2027-01-28 |
 | [KMS · Коледно](competitions/KMS.md) | active | [221](../sources/papers/KMS.json) | 2005–2019, 2022–2026 | 2,725 | 261 | 2 | 5 | 10 | 2027-01-05 |
 | [KP · Академик Кирил Попов](competitions/KP.md) | active | [242](../sources/papers/KP.json) | 2005–2007, 2009–2019, 2023–2026 | 1,674 | 66 | 2 | 1 | 3 | 2027-01-10 |
 | [MBG · Математика без граници](competitions/MBG.md) | active | [627](../sources/papers/MBG.json) | 2013–2025 | 8,530 | 811 | 869 | 20 | 18 | 2027-01-28 |

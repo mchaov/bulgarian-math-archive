@@ -2,6 +2,10 @@
 
 Use the printed paper and matching edition key together. The early archive has material for 2002–2005. Establish the eligible group from the original, including shared grades 8–9 and 10–12. The 2021 primary papers carry the planned date of 4 December. The postponed event took place on 5 December.
 
+## Grade 8–9, question 13, 2021
+
+The [paper on pages 3–4](../../raw/IS/2021/main/paper-8-9.pdf#page=3) gives 2. The [organizer’s separate solution on pages 4–5](../../raw/IS/2021/main/solution-8-9.pdf#page=4) gives 15 from a probability of 3/5. Both files state the same conditions. The archive retains the answer printed in the paper. Look for an explicit correction or the final grading instructions before changing it.
+
 ## Evidence to look for
 
 Look for the missing figures and choices affecting 17 positions, an official answer for question 2 in 2015 and official solutions for three items in 2018. Check the early gaps in 1992–2001 and 2006–2010. Verify each document against the edition before treating it as a new source.

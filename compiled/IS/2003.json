@@ -5787,7 +5787,7 @@
       "responseType": "choice",
       "statement": "Колко е сборът от последните две цифри на \\(6^{2003}\\)?",
       "answer": "7",
-      "solution": "Степента \\(6^5=7776\\) завършва на 76. Понеже 76 · 76 = 5776, всяка положителна степен на число, завършващо на 76, има същите крайни цифри. Така \\(6^{2000}=(6^5)^{400}\\) завършва на 76. Умножаваме по \\(6^3=216\\). От 76 · 216 = 16416 следва, че търсеният сбор е 1 + 6 = 7.",
+      "solution": "Стойността на функцията на Ойлер за 25 е 20. Тъй като 6 и 25 са взаимно прости, \\(6^{20}\\equiv1\\pmod{25}\\). От \\(2003=20\\cdot100+3\\) следва \\(6^{2003}\\equiv6^3\\equiv16\\pmod{25}\\). Освен това \\(6^{2003}\\equiv0\\equiv16\\pmod4\\). Числата 25 и 4 са взаимно прости, затова последните две цифри са 1 и 6. Сборът им е 7.",
       "choices": [
         {
           "label": "А",
@@ -11310,7 +11310,7 @@
       "number": "9",
       "primary": true,
       "answerBasis": "official-key",
-      "solutionBasis": "official-solution",
+      "solutionBasis": "best-effort",
       "citations": [
         {
           "label": "Условие, с. 1",
@@ -11321,11 +11321,10 @@
           "documentId": "e9b302637ad395e5d21104b845fda35113a0902f72ee93a9583f48b92c0f471d"
         },
         {
-          "label": "Отговор и решение, с. 3",
+          "label": "Отговор в решението, с. 3",
           "url": "https://www.math.bas.bg/salabashev/pdf/03sal7_win.pdf#page=3",
           "roles": [
-            "key",
-            "solution"
+            "key"
           ],
           "documentId": "e9b302637ad395e5d21104b845fda35113a0902f72ee93a9583f48b92c0f471d"
         }
@@ -12740,7 +12739,7 @@
       "number": "5",
       "primary": true,
       "answerBasis": "official-key",
-      "solutionBasis": "official-solution",
+      "solutionBasis": "best-effort",
       "citations": [
         {
           "label": "Условие, с. 1",
@@ -12751,11 +12750,10 @@
           "documentId": "652d79e71e64070310dd9a93522a41ef36c8268caeef698bb061019a4c1ac0f1"
         },
         {
-          "label": "Отговор и решение, с. 2",
+          "label": "Отговор в решението, с. 2",
           "url": "https://www.math.bas.bg/salabashev/pdf/03s10-12_win.pdf#page=2",
           "roles": [
-            "key",
-            "solution"
+            "key"
           ],
           "documentId": "652d79e71e64070310dd9a93522a41ef36c8268caeef698bb061019a4c1ac0f1"
         }
