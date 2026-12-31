@@ -6202,6 +6202,847 @@
       "correctChoice": "г",
       "answer": "45°.",
       "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-01",
+      "title": "Квадрат на разлика с корени",
+      "type": "algebra",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "topic": "Привеждане на подобни радикали",
+      "responseType": "choice",
+      "statement": "Числената стойност на израза \\(\\left(2\\sqrt{2}-3\\sqrt{2}\\right)^2\\) е равна на:",
+      "answer": "2.",
+      "solution": "Разликата в скобите е \\((2-3)\\sqrt{2}=-\\sqrt{2}\\). След повдигане на квадрат получаваме \\((-\\sqrt{2})^2=2\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "100"
+        },
+        {
+          "label": "Б",
+          "text": "25"
+        },
+        {
+          "label": "В",
+          "text": "2"
+        },
+        {
+          "label": "Г",
+          "text": "1"
+        }
+      ],
+      "correctChoice": "В",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-02",
+      "title": "Допустима двойка за алгебрична дроб",
+      "type": "algebra",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "topic": "Разлагане на знаменател и допустими стойности",
+      "responseType": "choice",
+      "statement": "Коя от следните двойки \\((x;y)\\) принадлежи на дефиниционната област на дробта \\(\\frac{x-y}{xy+x^2y}\\)?",
+      "answer": "\\((-2;-2)\\).",
+      "solution": "Знаменателят е \\(xy(1+x)\\). Той е различен от нула, когато \\(x\\ne0\\), \\(y\\ne0\\) и \\(x\\ne-1\\). Единствено двойката \\((-2;-2)\\) изпълнява трите условия.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\((0;5)\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\((-3;0)\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\((-2;-2)\\)"
+        },
+        {
+          "label": "Г",
+          "text": "\\((-1;5)\\)"
+        }
+      ],
+      "correctChoice": "В",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-03",
+      "title": "Десетичният логаритъм на 18",
+      "type": "algebra",
+      "problemTypes": [
+        "E5"
+      ],
+      "isWordProblem": false,
+      "topic": "Логаритъм на произведение и степен",
+      "responseType": "choice",
+      "statement": "Ако \\(\\mathrm{lg}\\, 4=k\\) и \\(\\mathrm{lg}\\, 3=p\\), то \\(\\mathrm{lg}\\, 18\\) е равно на:",
+      "answer": "\\(\\frac{k}{2}+2p\\).",
+      "solution": "От \\(\\mathrm{lg}\\, 4=2\\mathrm{lg}\\, 2=k\\) получаваме \\(\\mathrm{lg}\\, 2=\\frac{k}{2}\\). Понеже \\(18=2\\cdot3^2\\), имаме \\(\\mathrm{lg}\\, 18=\\mathrm{lg}\\, 2+2\\mathrm{lg}\\, 3=\\frac{k}{2}+2p\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(k+3p\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(k+\\frac{p}{2}\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\(\\frac{k}{2}+p\\)"
+        },
+        {
+          "label": "Г",
+          "text": "\\(\\frac{k}{2}+2p\\)"
+        }
+      ],
+      "correctChoice": "Г",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-04",
+      "title": "Неравенство с квадрат в знаменателя",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "topic": "Знак на рационален израз",
+      "responseType": "choice",
+      "statement": "Решенията на неравенството \\(\\frac{x^2-2x-3}{3x^2}\\le0\\) са:",
+      "answer": "\\(x\\in[-1;0)\\cup(0;3]\\).",
+      "solution": "При \\(x\\ne0\\) знаменателят е положителен. Числителят \\((x+1)(x-3)\\) е неположителен за \\(-1\\le x\\le3\\). Изключваме нулата и получаваме \\([-1;0)\\cup(0;3]\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(x\\in[-1;0)\\cup(0;3]\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(x\\in[-3;1]\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\(x\\in[-3;0)\\cup(0;1]\\)"
+        },
+        {
+          "label": "Г",
+          "text": "\\(x\\in[-1;3]\\)"
+        }
+      ],
+      "correctChoice": "А",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-05",
+      "title": "Система с разлика на квадрати",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "topic": "Разлагане на разлика на квадрати в система",
+      "responseType": "choice",
+      "statement": "Коя от наредените двойки \\((x;y)\\) е решение на системата \\(\\begin{cases}-x+y=1\\\\-x^2+y^2=5\\end{cases}\\)?",
+      "answer": "\\((2;3)\\).",
+      "solution": "От \\(y-x=1\\) и \\((y-x)(y+x)=5\\) следва \\(y+x=5\\). Събираме двете линейни уравнения и получаваме \\(2y=6\\). Значи \\(y=3\\) и \\(x=2\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\((1;2)\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\((2;3)\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\((-2;-3)\\)"
+        },
+        {
+          "label": "Г",
+          "text": "\\((1;-2)\\)"
+        }
+      ],
+      "correctChoice": "Б",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-06",
+      "title": "Сбор от отношения на корени",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "topic": "Двоен корен на квадратно уравнение",
+      "responseType": "choice",
+      "statement": "Ако \\(x_1\\) и \\(x_2\\) са корените на уравнението \\(x^2-\\sqrt{2}x+\\frac{1}{2}=0\\), то стойността на \\(\\frac{x_1}{x_2}+\\frac{x_2}{x_1}\\) е:",
+      "answer": "2.",
+      "solution": "Уравнението е \\(\\left(x-\\frac{\\sqrt{2}}{2}\\right)^2=0\\). Двата корена са равни и ненулеви, затова всяка дроб е равна на 1. Сборът е 2.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(-2\\sqrt{2}\\)"
+        },
+        {
+          "label": "Б",
+          "text": "2"
+        },
+        {
+          "label": "В",
+          "text": "\\(\\frac{\\sqrt{2}}{2}\\)"
+        },
+        {
+          "label": "Г",
+          "text": "\\(-\\frac{\\sqrt{2}}{2}\\)"
+        }
+      ],
+      "correctChoice": "Б",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-07",
+      "title": "Реални корени на произведение",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "topic": "Нули на множители при неотрицателна променлива",
+      "responseType": "choice",
+      "statement": "Броят на реалните корени на уравнението \\(\\left(x^4-16\\right)^2\\sqrt{x}=0\\) е:",
+      "answer": "2.",
+      "solution": "Трябва \\(x\\ge0\\). При \\(x=0\\) се анулира вторият множител. Първият е нула при \\(x^4=16\\), откъдето в допустимата област остава \\(x=2\\). Има два различни корена.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "1"
+        },
+        {
+          "label": "Б",
+          "text": "2"
+        },
+        {
+          "label": "В",
+          "text": "3"
+        },
+        {
+          "label": "Г",
+          "text": "4"
+        }
+      ],
+      "correctChoice": "Б",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-08",
+      "title": "Косинус на сбор от два ъгъла",
+      "type": "algebra",
+      "problemTypes": [
+        "E4"
+      ],
+      "isWordProblem": false,
+      "topic": "Тригонометрична формула за косинус на сбор",
+      "responseType": "choice",
+      "statement": "Стойността на израза \\(4-\\cos\\left(\\frac{\\pi}{4}+\\alpha\\right)\\cos\\left(\\frac{\\pi}{4}-\\alpha\\right)+\\sin\\left(\\frac{\\pi}{4}+\\alpha\\right)\\sin\\left(\\frac{\\pi}{4}-\\alpha\\right)\\) е:",
+      "answer": "4.",
+      "solution": "Нека \\(u=\\frac{\\pi}{4}+\\alpha\\) и \\(v=\\frac{\\pi}{4}-\\alpha\\). Изразът е \\(4-(\\cos u\\cos v-\\sin u\\sin v)=4-\\cos(u+v)=4-\\cos\\frac{\\pi}{2}=4\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "4"
+        },
+        {
+          "label": "Б",
+          "text": "\\(4-\\cos 2\\alpha\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\(3+\\cos 2\\alpha\\)"
+        },
+        {
+          "label": "Г",
+          "text": "3"
+        }
+      ],
+      "correctChoice": "А",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-09",
+      "title": "Катет в два свързани правоъгълни триъгълника",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "topic": "Тангенс на 30° и равнобедрен правоъгълен триъгълник",
+      "responseType": "choice",
+      "statement": "Катетът \\(AC\\) на правоъгълния \\(\\triangle ABC\\) е хипотенуза на равнобедрения правоъгълен триъгълник \\(\\triangle ACD\\). Стойността на \\(a\\) в сантиметри е:",
+      "answer": "\\(\\frac{\\sqrt{2}}{2}\\) см.",
+      "solution": "От чертежа \\(AC=AB\\tan30^\\circ=\\sqrt{3}\\cdot\\frac{1}{\\sqrt{3}}=1\\) см. В правоъгълния триъгълник \\(ACD\\) двата катета са равни на \\(a\\). По Питагоровата теорема \\(2a^2=AC^2=1\\), откъдето \\(a=\\frac{\\sqrt{2}}{2}\\) см.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(\\frac{\\sqrt{2}}{2}\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(\\frac{\\sqrt{3}}{2}\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\(\\sqrt{2}\\)"
+        },
+        {
+          "label": "Г",
+          "text": "\\(\\frac{\\sqrt{6}}{4}\\)"
+        }
+      ],
+      "correctChoice": "А",
+      "images": [
+        {
+          "assetId": "VMS-2016-MAIN-12-09-question.png",
+          "role": "question",
+          "alt": "Правоъгълни триъгълници ABC и ACD с обща страна AC и прави ъгли при A в ABC и при D в ACD. AB = √3 cm, ∠ABC = 30° и CD = a.",
+          "width": 883,
+          "height": 446
+        }
+      ]
+    },
+    {
+      "id": "VMS-2016-MAIN-12-10",
+      "title": "Средната по големина страна на триъгълник",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "topic": "Синусова теорема и подреждане на страните",
+      "responseType": "choice",
+      "statement": "Два от ъглите на един триъгълник са 81° и 39°, а радиусът на описаната около него окръжност е \\(10\\sqrt{3}\\) cm. Дължината на средната по големина страна на този триъгълник в сантиметри е:",
+      "answer": "30 см.",
+      "solution": "Третият ъгъл е 180° − 81° − 39° = 60°. Той е между другите два по големина, затова срещу него лежи търсената страна. По синусовата теорема дължината ѝ е \\(2R\\sin60^\\circ=2\\cdot10\\sqrt{3}\\cdot\\frac{\\sqrt{3}}{2}=30\\) см.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "60"
+        },
+        {
+          "label": "Б",
+          "text": "40"
+        },
+        {
+          "label": "В",
+          "text": "30"
+        },
+        {
+          "label": "Г",
+          "text": "20"
+        }
+      ],
+      "correctChoice": "В",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-11",
+      "title": "Разстояние от обща точка до ординатната ос",
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2",
+        "C7"
+      ],
+      "isWordProblem": false,
+      "topic": "Пресечна точка на парабола и права",
+      "responseType": "choice",
+      "statement": "В правоъгълна координатна система с мерна единица 1 cm са построени графиките на функциите \\(f(x)=x^2+x-5\\) и \\(g(x)=7\\). Точка A е обща точка за двете графики и лежи във втори квадрант. Колко сантиметра е разстоянието от точка A до ординатната ос?:",
+      "answer": "3 cm.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "7"
+        },
+        {
+          "label": "Б",
+          "text": "5"
+        },
+        {
+          "label": "В",
+          "text": "4"
+        },
+        {
+          "label": "Г",
+          "text": "3"
+        }
+      ],
+      "correctChoice": "Г",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-12",
+      "title": "Местата в киносалона",
+      "type": "patterns",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": true,
+      "topic": "Сума на аритметична прогресия",
+      "responseType": "choice",
+      "statement": "Първият ред на киносалон с 18 реда има 29 места, а всеки следващ – с 2 повече. Колко са местата в киносалона?",
+      "answer": "828 места.",
+      "solution": "На последния ред има \\(29+17\\cdot2=63\\) места. Първият и последният ред имат общо 92 места, колкото и вторият и предпоследният и всяка следваща такава двойка. Деветте двойки имат \\(9\\cdot92=828\\) места.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "684"
+        },
+        {
+          "label": "Б",
+          "text": "828"
+        },
+        {
+          "label": "В",
+          "text": "1334"
+        },
+        {
+          "label": "Г",
+          "text": "524"
+        }
+      ],
+      "correctChoice": "Б",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-13",
+      "title": "Десетият член на геометрична прогресия",
+      "type": "patterns",
+      "problemTypes": [
+        "B1",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "topic": "Общ член на геометрична прогресия",
+      "responseType": "choice",
+      "statement": "Редицата \\(5;\\ 3;\\ \\frac{9}{5};\\ \\frac{27}{25};\\ \\ldots\\) е геометрична прогресия. Десетият член на тази редица е:",
+      "answer": "\\(\\frac{3^9}{5^8}\\).",
+      "solution": "Частното на прогресията е \\(q=\\frac{3}{5}\\). От първия до десетия член умножаваме девет пъти по него и получаваме \\(a_{10}=5\\left(\\frac{3}{5}\\right)^9=\\frac{3^9}{5^8}\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(\\frac{3^9}{5^8}\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(\\frac{3^8}{5^8}\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\(\\frac{3^9}{5^9}\\)"
+        },
+        {
+          "label": "Г",
+          "text": "\\(\\frac{3^{10}}{5^9}\\)"
+        }
+      ],
+      "correctChoice": "А",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-14",
+      "title": "Гласна буква в БЪЛГАРИЯ",
+      "type": "probability-statistics",
+      "problemTypes": [
+        "D4"
+      ],
+      "isWordProblem": false,
+      "topic": "Вероятност при равновъзможни изходи",
+      "responseType": "choice",
+      "statement": "Вероятността по случаен начин в думата БЪЛГАРИЯ да се подчертае гласна буква е:",
+      "answer": "0,5.",
+      "solution": "От осемте букви четири са гласни – Ъ, А, И и Я. Вероятността е \\(\\frac{4}{8}=0{,}5\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "0,25"
+        },
+        {
+          "label": "Б",
+          "text": "0,4"
+        },
+        {
+          "label": "В",
+          "text": "0,5"
+        },
+        {
+          "label": "Г",
+          "text": "1"
+        }
+      ],
+      "correctChoice": "В",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-15",
+      "title": "Средноаритметично на мода и медиана",
+      "type": "probability-statistics",
+      "problemTypes": [
+        "D4"
+      ],
+      "isWordProblem": false,
+      "topic": "Мода, медиана и средноаритметично",
+      "responseType": "choice",
+      "statement": "Дадено е следното множество от данни 7, 5, 4, 6, 4, 2, 8, 5, 4. Средноаритметичното на модата и медианата е:",
+      "answer": "4,5.",
+      "solution": "Подреждаме данните във възходящ ред – 2, 4, 4, 4, 5, 5, 6, 7, 8. Най-често се среща 4, а средното по ред число е 5. Търсеното средноаритметично е \\(\\frac{4+5}{2}=4{,}5\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "4"
+        },
+        {
+          "label": "Б",
+          "text": "4,5"
+        },
+        {
+          "label": "В",
+          "text": "5"
+        },
+        {
+          "label": "Г",
+          "text": "5,5"
+        }
+      ],
+      "correctChoice": "Б",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-16",
+      "title": "Радиус на окръжност, вписана в ромб",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "topic": "Височина на ромб и радиус на вписана окръжност",
+      "responseType": "choice",
+      "statement": "Страната на ромб е \\(2\\sqrt{2}\\) cm и острият му ъгъл е 45°. Радиусът на вписаната в ромба окръжност е равен на:",
+      "answer": "\\(2\\sqrt{2}\\) cm.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "1 cm"
+        },
+        {
+          "label": "Б",
+          "text": "\\(\\sqrt{2}\\) cm"
+        },
+        {
+          "label": "В",
+          "text": "2 cm"
+        },
+        {
+          "label": "Г",
+          "text": "\\(2\\sqrt{2}\\) cm"
+        }
+      ],
+      "correctChoice": "Г",
+      "images": [
+        {
+          "assetId": "VMS-2016-MAIN-12-16-question.png",
+          "role": "question",
+          "alt": "Ромб с начертани диагонали и окръжност, допираща се до четирите му страни.",
+          "width": 482,
+          "height": 294
+        }
+      ]
+    },
+    {
+      "id": "VMS-2016-MAIN-12-18",
+      "title": "Периметърът на триъгълник ADC",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "A6",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "topic": "Подобни триъгълници и периметър",
+      "responseType": "choice",
+      "statement": "На чертежа, D е точка от отсечката AB и \\(\\angle CAB=\\angle DCB\\). Колко сантиметра е периметърът на \\(\\triangle ADC\\)?",
+      "answer": "15 cm.",
+      "solution": "Триъгълниците ABC и CBD са подобни по отбелязаните равни ъгли и общия ъгъл при B. Коефициентът на подобие е \\(\\frac{BC}{BD}=\\frac{4}{2}=2\\). Затова \\(AB=2BC=8\\) cm и \\(AC=2CD=6\\) cm. Получаваме \\(AD=8-2=6\\) cm и периметър \\(6+3+6=15\\) cm.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "18"
+        },
+        {
+          "label": "Б",
+          "text": "15"
+        },
+        {
+          "label": "В",
+          "text": "13"
+        },
+        {
+          "label": "Г",
+          "text": "9"
+        }
+      ],
+      "correctChoice": "Б",
+      "images": [
+        {
+          "assetId": "VMS-2016-MAIN-12-18-question.png",
+          "role": "question",
+          "alt": "В триъгълника ABC точка D е между A и B. Отбелязани са равни ъгли CAB и DCB. CD е 3 cm, BC е 4 cm и DB е 2 cm.",
+          "width": 1074,
+          "height": 416
+        }
+      ]
+    },
+    {
+      "id": "VMS-2016-MAIN-12-19",
+      "title": "Косинус на ъгъл между основа и диагонал",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "topic": "Проекция на диагонал в равнобедрен трапец",
+      "responseType": "choice",
+      "statement": "Равнобедреният трапец \\(ABCD\\) \\((AB\\parallel CD)\\) има основи \\(AB=6\\), \\(CD=4\\) и бедро \\(BC=5\\). Стойността на \\(\\cos\\angle BAC\\) е:",
+      "answer": "\\(\\frac{5}{7}\\).",
+      "solution": "Спускаме височината CH към AB. От равнобедреността \\(BH=\\frac{6-4}{2}=1\\), следователно \\(AH=5\\). По Питагоровата теорема \\(CH^2=5^2-1^2=24\\) и \\(AC=\\sqrt{5^2+24}=7\\). Тогава \\(\\cos\\angle BAC=\\frac{AH}{AC}=\\frac{5}{7}\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(\\frac{2\\sqrt{6}}{6}\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(\\frac{5}{6}\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\(\\frac{6}{7}\\)"
+        },
+        {
+          "label": "Г",
+          "text": "\\(\\frac{5}{7}\\)"
+        }
+      ],
+      "correctChoice": "Г",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-20",
+      "title": "Три успоредни отсечки",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "A6",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "topic": "Пропорционални отсечки и теорема на Талес",
+      "responseType": "choice",
+      "statement": "За коя стойност на \\(k\\) отсечките AB, CD и EF са успоредни?",
+      "answer": "16.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "6"
+        },
+        {
+          "label": "Б",
+          "text": "8"
+        },
+        {
+          "label": "В",
+          "text": "16"
+        },
+        {
+          "label": "Г",
+          "text": "16"
+        }
+      ],
+      "correctChoice": "В",
+      "images": [
+        {
+          "assetId": "VMS-2016-MAIN-12-20-question.png",
+          "role": "question",
+          "alt": "Едната права минава през A, C и E с AC = k + 10 и CE = 9, а другата през B, D и F с BD = 2k + 4 и DF = 10. Начертани са отсечките AB, CD и EF.",
+          "width": 1102,
+          "height": 576
+        }
+      ]
+    },
+    {
+      "id": "VMS-2016-MAIN-12-21",
+      "title": "Сбор на коефициентите на квадратна функция",
+      "type": "algebra",
+      "problemTypes": [
+        "E3",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "topic": "Определяне на коефициенти по две точки от графиката",
+      "responseType": "written",
+      "statement": "Графиката на квадратната функция минава \\(f(x)=x^2+px+q\\) през точките A(0; 6) и B(3; 0). Да се намери сборът на коефициентите \\(p\\) и \\(q\\).",
+      "answer": "1. Максимален бал — 5 т.",
+      "solution": "От \\(f(0)=6\\) следва \\(q=6\\). Понеже \\(f(3)=0\\), имаме \\(9+3p+6=0\\), откъдето \\(p=-5\\). Следователно \\(p+q=1\\).",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-22",
+      "title": "Две последователни процентни зависимости",
+      "type": "fractions",
+      "problemTypes": [
+        "A6",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "topic": "Отношение на сбор към число по дадени проценти",
+      "responseType": "written",
+      "statement": "Ако \\(x\\) е с 20% по-голямо от \\(y\\) и \\(y\\) е с 20% по-малко от \\(z\\), то колко е \\(\\frac{x+y}{z}\\)?",
+      "answer": "\\(\\frac{44}{25}\\) (=\\(1\\frac{19}{25}\\)). Максимален бал — 5 т.",
+      "solution": "От условията \\(x=\\frac65y\\) и \\(y=\\frac45z\\). Тогава \\(x+y=\\frac{11}5y=\\frac{44}{25}z\\), следователно \\(\\frac{x+y}{z}=\\frac{44}{25}\\).",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-23",
+      "title": "Катети в геометрична прогресия",
+      "type": "geometry",
+      "problemTypes": [
+        "B1",
+        "C6",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "topic": "Питагорова теорема и свойство на последователни членове на геометрична прогресия",
+      "responseType": "written",
+      "statement": "Дължините на страните на правоъгълен триъгълник са последователни членове на геометрична прогресия. Ако по-малкият катет е равен на \\(\\sqrt2\\), да се намери другият катет.",
+      "answer": "\\(\\sqrt{1+\\sqrt5}\\). Максимален бал — 5 т.",
+      "solution": "Нека \\(b\\) е по-големият катет, а \\(c\\) — хипотенузата. За средния член на прогресията \\(b^2=\\sqrt2\\,c\\). По Питагоровата теорема \\(c^2=2+b^2\\), така че \\(b^4=4+2b^2\\). От \\(b^2=1\\pm\\sqrt5\\) взимаме положителната стойност и получаваме \\(b=\\sqrt{1+\\sqrt5}\\).",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-24",
+      "title": "Ъглополовяща при ъгъл 120°",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "topic": "Дължина на ъглополовяща по две страни и ъгъла между тях",
+      "responseType": "written",
+      "statement": "Даден е триъгълникът \\(ABC\\) със страни \\(AC=1\\), \\(BC=3\\) и \\(\\angle ACB=120^\\circ\\). Да се намери дължината на ъглополовящата през върха \\(C\\).",
+      "answer": "0,75 или \\(\\frac34\\). Максимален бал — 5 т.",
+      "solution": "По формулата за дължината на ъглополовящата през \\(C\\) получаваме \\(\\frac{2\\cdot AC\\cdot BC}{AC+BC}\\cos\\frac{\\angle ACB}{2}=\\frac{2\\cdot1\\cdot3}{1+3}\\cos60^\\circ=\\frac34\\).",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-25",
+      "title": "Средно аритметично на десет числа",
+      "type": "probability-statistics",
+      "problemTypes": [
+        "D4",
+        "A1"
+      ],
+      "isWordProblem": false,
+      "topic": "Средно аритметично за обединение на две групи",
+      "responseType": "written",
+      "statement": "Средно аритметичното на 4 числа е 6 и средно аритметичното на 6 други числа е 4. На колко е равно средно аритметичното на тези 10 числа?",
+      "answer": "4,8. Максимален бал — 5 т.",
+      "solution": "Първите четири числа имат сбор \\(4\\cdot6=24\\), а другите шест — \\(6\\cdot4=24\\). Средното аритметично на десетте числа е \\((24+24):10=4{,}8\\).",
+      "images": []
+    },
+    {
+      "id": "VMS-2016-MAIN-12-26",
+      "title": "Дробно уравнение с квадратен тричлен",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "topic": "Смяна на променливата в числителя и допустими стойности",
+      "responseType": "written",
+      "statement": "Да се реши уравнението \\(\\frac{(y^2+2y-4)^2-7(y^2+2y-4)+12}{y^2+2y}=0\\).",
+      "answer": "\\(\\pm\\sqrt3\\); 2; 4-1;\n\nОбщо 10 точки. За свеждане на уравнението в числителя до квадратно — 1 точка. За решаване на квадратното уравнение — 2 точки. За намиране на корените на биквадратното уравнение — 3 точки. За намиране на корените на уравнението в знаменателя — 2 точки. За изключване на −2 (или за определяне на ДО) — 2 точки.",
+      "images": [
+        {
+          "assetId": "VMS-2016-MAIN-12-26-answer.png",
+          "role": "answer",
+          "alt": "Отговорът на № 26 в ключа е изписан „±√3; 2; 4-1;“.",
+          "width": 237,
+          "height": 94
+        }
+      ]
+    },
+    {
+      "id": "VMS-2016-MAIN-12-27",
+      "title": "Учители по предмети и избор на екип",
+      "type": "probability-statistics",
+      "problemTypes": [
+        "D4",
+        "D2",
+        "A6"
+      ],
+      "isWordProblem": true,
+      "topic": "Вероятност и брой екипи по кръгова диаграма",
+      "responseType": "written",
+      "statement": "В училище работят 72 учители. Кръговата диаграма показва разпределението им по предмети.\n\nДа се пресметне вероятността случайно срещнат от тях учител да преподава природни науки и да се намери по колко различни начина може да се сформира екип от трима учители – един по български език, един по математика и един по обществени науки.",
+      "answer": "\\(\\frac1{12}\\) или 0,083…; 1342 (=16.12.7)\n\nОбщо 10 точки. За намиране на броя на учителите по пр. науки — 1 точка. За определяне на вероятността — 1 точка. За намиране на отношението 5° – 1 учител — 2 точки. За намиране на броя на учителите по БЕ — 2 точки. За намиране на броя на учителите по математика и ОН — 2 точки. За пресмятане на съединението — 2 точки.",
+      "images": [
+        {
+          "assetId": "VMS-2016-MAIN-12-27-question.png",
+          "role": "question",
+          "alt": "Кръгова диаграма за учителите по предмети. По часовниковата стрелка отгоре секторите са български език без отбелязан ъгъл, чужд език 135°, математика 60°, природни науки 30°, обществени науки 35° и други 20°.",
+          "width": 1128,
+          "height": 990
+        },
+        {
+          "assetId": "VMS-2016-MAIN-12-27-answer-2.png",
+          "role": "answer",
+          "alt": "Отговорите в ключа са 1/12 или 0,083… и 1342 (=16.12.7).",
+          "width": 336,
+          "height": 177
+        }
+      ]
+    },
+    {
+      "id": "VMS-2016-MAIN-12-28",
+      "title": "Отношение на радиусите на две окръжности",
+      "type": "geometry",
+      "problemTypes": [
+        "C2",
+        "C6",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "topic": "Височина, страни и радиуси на описана и вписана окръжност",
+      "responseType": "written",
+      "statement": "Една от височините на триъгълник го разделя на две части с лица 54 cm² и 30 cm². Страната, към която е построена височината, се дели от нея на отсечки, едната от които и с 4 cm по-дълга от другата. Да се намери отношението на радиуса на описаната окръжност към радиуса на вписаната в този триъгълник окръжност.",
+      "answer": "32 : 65\n\nОбщо 10 точки. За намиране на страната, която се дели от височината, \\(a=14\\) — 3 точки. За намиране на останалите страни 13 и 15 на триъгълника — 2 точки. За намиране на радиуса 4 на вписаната окръжност — 2 точки. За намиране на радиуса \\(\\frac{65}{8}\\) на описаната окръжност — 2 точки. За изчисляване на отношението — 1 точка.",
+      "images": []
     }
   ],
   "appearances": [
@@ -10262,6 +11103,1692 @@
           ],
           "documentId": "e9c827b5d1dccd33b290017b99447cccc6c68253e223fca086e5bc0feab7b5eb",
           "member": "VMS_2016/8klas.pdf"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-01",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 1, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 1, с. 1",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 1, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 1, с. 1",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 1, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-02",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 2, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 2, с. 1",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 2, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 2, с. 1",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 2, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-03",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 3, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 3, с. 1",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 3, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 3, с. 1",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 3, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-04",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 4, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 4, с. 1",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 4, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 4, с. 1",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 4, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-05",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 5, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 5, с. 1",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 5, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 5, с. 1",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 5, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-06",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 6, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 6, с. 1",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 6, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 6, с. 1",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 6, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-07",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 7, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 7, с. 1",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 7, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 7, с. 1",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 7, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-08",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 1–2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 8, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Отговори за избор, № 8, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Силистра, № 8, с. 1–2",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 8, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 8, с. 1–2",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 8, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-09",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 9, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 9, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 9, с. 2",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 9, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 9, с. 2",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 9, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-10",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 10, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 10, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 10, с. 2",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 10, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 10, с. 2",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 10, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-11",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 11, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 11, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 11, с. 2",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 11, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 11, с. 2",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 11, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-12",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 12, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 12, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 12, с. 2",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 12, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 12, с. 2",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 12, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-13",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "13",
+      "number": "13",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 13, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 13, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 13, с. 2",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 13, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 13, с. 2",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 13, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-14",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "14",
+      "number": "14",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 14, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 14, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 14, с. 2",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 14, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 14, с. 2",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 14, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-15",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "15",
+      "number": "15",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 15, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 15, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 15, с. 2",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 15, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 15, с. 2",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 15, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-16",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "16",
+      "number": "16",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 16, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 16, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 16, с. 2",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 16, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 16, с. 2",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 16, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "MBG-2025-SEMI-9-12-12",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "17",
+      "number": "17",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 17, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 17, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 17, с. 3",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 17, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 17, с. 3",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 17, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Лицето на ромб е два пъти по-малко от лицето на квадрат със същия периметър. На колко е равен по-големият ъгъл на ромба?",
+        "answer": "150°.",
+        "solution": "Равните периметри означават, че двете фигури имат една и съща страна \\(a\\). За острия ъгъл \\(\\alpha\\) на ромба имаме \\(a^2\\sin\\alpha=\\frac{a^2}{2}\\), откъдето \\(\\alpha=30^\\circ\\). По-големият ъгъл е \\(180^\\circ-30^\\circ=150^\\circ\\).",
+        "choices": [
+          {
+            "label": "А",
+            "text": "175°"
+          },
+          {
+            "label": "Б",
+            "text": "150°"
+          },
+          {
+            "label": "В",
+            "text": "135°"
+          },
+          {
+            "label": "Г",
+            "text": "120°"
+          }
+        ],
+        "correctChoice": "Б",
+        "images": []
+      }
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-18",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "18",
+      "number": "18",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 18, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 18, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 18, с. 3",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 18, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 18, с. 3",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 18, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-19",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "19",
+      "number": "19",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 19, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 19, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 19, с. 3",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 19, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 19, с. 3",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 19, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-20",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "20",
+      "number": "20",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 20, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 20, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 20, с. 3",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 20, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 20, с. 3",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 20, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-21",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "21",
+      "number": "21",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 21, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 21, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 21, с. 3",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 21, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 21, с. 3",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 21, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-22",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "22",
+      "number": "22",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 22, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 22, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 22, с. 3",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 22, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 22, с. 3",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 22, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-23",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "23",
+      "number": "23",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 23, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 23, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 23, с. 3",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 23, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 23, с. 3",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 23, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-24",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "24",
+      "number": "24",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 24, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 24, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 24, с. 3",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 24, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 24, с. 3",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 24, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-25",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "25",
+      "number": "25",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 25, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 25, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 25, с. 3",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 25, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 25, с. 3",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 25, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-26",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "26",
+      "number": "26",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 26, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 26, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 26, с. 4",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 26, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 26, с. 4",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 26, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-27",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "27",
+      "number": "27",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 27, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 27, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 27, с. 4",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 27, с. 9",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 27, с. 4",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 27, с. 9",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=9",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2016-MAIN-12-28",
+      "paperId": "VMS-2016-MAIN-12",
+      "position": "28",
+      "number": "28",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 28, с. 4",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-zadachi.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fca5cf2fdcffd0d7313fcdfb5e9153d379018c6ad4dbd336ada537372983d90a"
+        },
+        {
+          "label": "Официален ключ, № 28, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2016-12-klas-reshenia.pdf#page=2",
+          "roles": [
+            "key"
+          ],
+          "documentId": "3b9c695f221757b064e14644f416546946e2ce1baf16a304827c27df03ca0891"
+        },
+        {
+          "label": "Силистра, № 28, с. 4",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Силистра, № 28, с. 10",
+          "url": "https://paisii.oisy.org/wp-content/uploads/2021/08/VMS_2016.zip",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ec2f734c607ed0e352ab64b653a999ff74137e8171a42db68adbb21c1d2298bc"
+        },
+        {
+          "label": "Плевен, № 28, с. 4",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
+        },
+        {
+          "label": "Плевен, № 28, с. 10",
+          "url": "https://suivanvazov.com/wp-content/uploads/2016/04/12-klas.pdf#page=10",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ba97288c44a2b8d088b00e328a5235825312f643c1d0a01f651474e59fab7a0c"
         }
       ]
     }
