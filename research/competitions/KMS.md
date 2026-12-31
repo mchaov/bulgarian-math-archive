@@ -10,6 +10,12 @@ Use the [Заная copy](../../raw/KMS/2015/KMS-2015-10-klas-zanaya.pdf) for in
 
 For question 55 the [Bulgarian paper](../../raw/KMS/2006/KMS06_U_O_11_12_BUL-e419395786.pdf#page=4) gives 2(a + 2b). The [English paper](../../raw/KMS/2006/KMS06_U_O_11_12_ENG-597fa613af.pdf#page=3) prints an equals sign in place of the plus. Both keys give x = y. For question 30 only the English paper adds an undefined slope and its key prints “30?”. Seek an English correction before assigning a label.
 
+## Ruse copies for December 2026
+
+The [grade 8 original](../../raw/KMS/2026/8klas-c762782e30.pdf) gives the date and rules on page 1. Page 3 has nine answer labels and the marked construction for question 10. The solution uses angle CPN as α to find CPQ as α/2. Keep the final numerical expression with the requested angle.
+
+The [grade 3 link](https://smb-ruse.com/wp-content/uploads/2026/12/3klas.pdf) prints 13 December 2025. Its first question counts points on equilateral triangles and its last covers gifts. Neither matches the [confirmed 2025 paper](../../raw/KMS/2025/3klas-2-72323cac27.pdf). Seek a dated copy or clarification before assigning the edition.
+
 ## Evidence to look for
 
 Recover the end of 2016 grade 6 question 10. Verify the 2015 grade 4 date. Recover the [2023 grade 7 key](https://smb-pleven.com/?page_id=207) to grade choices 1–20 and check the independent solutions for 21–22. The [Plovdiv copy](../../raw/KMS/2023/7.klas-2023-698f662085.pdf) contains only the questions. Check the [2007 grade 1 picture paper](../../raw/KMS/2007/KMS2007_1-_kl-9318b2bd1c.pdf) against the original instructions for the books, number wheels and house (1, 7 and 9). Verify the independent solutions for the other seven tasks when a key is available. Check older primary keys, particularly 2009–2016, and the 2006–2008 English papers. Revisit the 2019 links and seek evidence of editions for 2020 and 2021 before assigning positions.

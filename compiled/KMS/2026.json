@@ -3103,6 +3103,315 @@
           "height": 281
         }
       ]
+    },
+    {
+      "id": "KMS-2026-MAIN-8-01",
+      "title": "Равенство с квадратен корен и знак на произведение",
+      "type": "algebra",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "topic": "Квадратен корен от квадрат и абсолютна стойност",
+      "responseType": "choice",
+      "statement": "Ако \\(x>0\\), а \\(y<0\\), то кое от дадените равенства НЕ Е вярно? Избери един отговор.",
+      "answer": "В) \\(x^3y=\\sqrt{x^6y^2}\\). Верен отговор — 3 т.",
+      "solution": "Понеже \\(x>0\\) и \\(y<0\\), произведението \\(x^3y\\) е отрицателно. В същото време \\(\\sqrt{x^6y^2}=\\lvert x^3y\\rvert=-x^3y>0\\). Двете страни на равенството във В) имат противоположни знаци.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(3x^4y^4=x^2\\sqrt{9x^4y^8}\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(\\sqrt{8xy^2}=2\\lvert y\\rvert\\sqrt{2x}\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\(x^3y=\\sqrt{x^6y^2}\\)"
+        },
+        {
+          "label": "Г",
+          "text": "\\(3\\sqrt{7x^4y^4}=\\sqrt{63}\\,x^2y^2\\)"
+        }
+      ],
+      "correctChoice": "В",
+      "images": []
+    },
+    {
+      "id": "KMS-2026-MAIN-8-02",
+      "title": "Противоположен вектор",
+      "type": "geometry",
+      "problemTypes": [
+        "C7",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "topic": "Събиране на вектори и умножение на вектор с число",
+      "responseType": "choice",
+      "statement": "Ако \\(\\vec{x}=2(\\vec{a}+3\\vec{b})-(4\\vec{c}+2\\vec{a})\\), кой е противоположният вектор на \\(\\frac12\\vec{x}\\)? Избери един отговор. При „друг отговор“ запиши и точния резултат.",
+      "answer": "Б) \\(-3\\vec{b}+2\\vec{c}\\). Верен отговор — 3 т.",
+      "solution": "Разкриваме скобите и получаваме \\(\\vec{x}=2\\vec{a}+6\\vec{b}-4\\vec{c}-2\\vec{a}=6\\vec{b}-4\\vec{c}\\). Противоположният вектор на \\(\\frac12\\vec{x}\\) е \\(-\\frac12\\vec{x}=-3\\vec{b}+2\\vec{c}\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(3\\vec{b}-2\\vec{c}\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(-3\\vec{b}+2\\vec{c}\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\(-3\\vec{b}-2\\vec{c}\\)"
+        },
+        {
+          "label": "Г",
+          "text": "друг отговор"
+        }
+      ],
+      "correctChoice": "Б",
+      "images": []
+    },
+    {
+      "id": "KMS-2026-MAIN-8-03",
+      "title": "Два корена на уравнение с радикал",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "topic": "Уравнение с квадратен корен и абсолютна стойност",
+      "responseType": "choice",
+      "statement": "Решете уравнението \\(\\sqrt{\\frac{(x+1)^2}{4}}=\\frac23\\). Избери един отговор. При „друг отговор“ запиши и точния резултат.",
+      "answer": "Б) \\(-2\\frac13\\); \\(\\frac13\\). Верен отговор — 3 т.",
+      "solution": "Лявата страна е \\(\\frac{\\lvert x+1\\rvert}{2}\\), затова \\(\\lvert x+1\\rvert=\\frac43\\). От \\(x+1=-\\frac43\\) получаваме \\(x=-\\frac73=-2\\frac13\\), а от \\(x+1=\\frac43\\) получаваме \\(x=\\frac13\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(-\\frac23\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(-2\\frac13\\); \\(\\frac13\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\(\\frac13\\)"
+        },
+        {
+          "label": "Г",
+          "text": "друг отговор"
+        }
+      ],
+      "correctChoice": "Б",
+      "images": []
+    },
+    {
+      "id": "KMS-2026-MAIN-8-04",
+      "title": "Отсечки от медицентъра до средите на страните",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "topic": "Деление на медианите от медицентъра и пропорционални отсечки",
+      "responseType": "choice",
+      "statement": "Медианите \\(AA_1, BB_1, CC_1\\) на \\(\\triangle ABC\\) се пресичат в т. \\(M\\). Ако \\(AM:BM:CM=3:5:2\\) и \\(AA_1+BB_1+CC_1=60\\) cm, то намерете дължините на отсечките \\(MA_1, MB_1, MC_1\\) в сантиметри. Избери един отговор. При „друг отговор“ запиши и точния резултат.",
+      "answer": "А) 6 см, 10 см, 4 см. Верен отговор — 5 т.",
+      "solution": "Медицентърът дели всяка медиана в отношение 2 : 1, считано от върха. Затова \\(MA_1, MB_1, MC_1\\) са в отношение 3 : 5 : 2 и сборът им е \\(60:3=20\\) см. Една част е \\(20:(3+5+2)=2\\) см. Получаваме съответно 6 см, 10 см и 4 см.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "6, 10, 4"
+        },
+        {
+          "label": "Б",
+          "text": "12, 20, 8"
+        },
+        {
+          "label": "В",
+          "text": "3, 5, 2"
+        },
+        {
+          "label": "Г",
+          "text": "друг отговор"
+        }
+      ],
+      "correctChoice": "А",
+      "images": []
+    },
+    {
+      "id": "KMS-2026-MAIN-8-06",
+      "title": "Лице на четириъгълник през две среди",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "topic": "Разделяне на триъгълници на равни лица чрез медиани",
+      "responseType": "choice",
+      "statement": "Нека точките \\(M\\) и \\(N\\) са средите съответно на страните \\(BC\\) и \\(AD\\) на четириъгълника \\(ABCD\\). Ако лицето на \\(ABCD\\) е 20 см², колко е лицето на \\(AMCN\\)? Избери един отговор. При „друг отговор“ запиши и точния резултат.",
+      "answer": "В) 10 см². Верен отговор — 5 т.",
+      "solution": "Медианата \\(AM\\) разделя триъгълника \\(ABC\\) на две части с равни лица, а \\(CN\\) разделя по същия начин триъгълника \\(ACD\\). Затова \\(S_{AMCN}=S_{AMC}+S_{ACN}=\\frac12(S_{ABC}+S_{ACD})=10\\) см².",
+      "choices": [
+        {
+          "label": "А",
+          "text": "15 см²"
+        },
+        {
+          "label": "Б",
+          "text": "5 см²"
+        },
+        {
+          "label": "В",
+          "text": "10 см²"
+        },
+        {
+          "label": "Г",
+          "text": "друг отговор"
+        }
+      ],
+      "correctChoice": "В",
+      "images": []
+    },
+    {
+      "id": "KMS-2026-MAIN-8-07",
+      "title": "Две групи за екскурзия",
+      "type": "counting",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": true,
+      "topic": "Избор на участници за два различни маршрута",
+      "responseType": "choice",
+      "statement": "За екскурзия по два маршрута пет момичета и три момчета трябва да се разделят на две групи по 4-ма души така, че във всяка група да има поне по едно момче. Да се намери по колко начина може да се направи това. Избери един отговор. При „друг отговор“ запиши и точния резултат.",
+      "answer": "Б) 60. Верен отговор — 7 т.",
+      "solution": "За първия маршрут избираме едно момче и три момичета по \\(\\binom31\\binom53=30\\) начина или две момчета и две момичета по \\(\\binom32\\binom52=30\\) начина. Останалите тръгват по втория маршрут. Общо начините са \\(30+30=60\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "30"
+        },
+        {
+          "label": "Б",
+          "text": "60"
+        },
+        {
+          "label": "В",
+          "text": "90"
+        },
+        {
+          "label": "Г",
+          "text": "друг отговор"
+        }
+      ],
+      "correctChoice": "Б",
+      "images": []
+    },
+    {
+      "id": "KMS-2026-MAIN-8-08",
+      "title": "Двуцифрено число и сборът на цифрите му",
+      "type": "algebra",
+      "problemTypes": [
+        "A2",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "topic": "Линейно уравнение за цифрата на десетиците",
+      "responseType": "choice",
+      "statement": "Цифрата на единиците на двуцифрено число е с 5 по-голяма от цифрата на десетиците му. Ако разделим числото със сбора от цифрите му, ще получим частно 3. Кое е търсеното число? Избери един отговор. При „друг отговор“ запиши и точния резултат.",
+      "answer": "Г) 27. Само с посочен верен резултат — 7 т.",
+      "solution": "Ако десетиците са \\(x\\), единиците са \\(x+5\\). Числото е \\(11x+5\\), а сборът на цифрите му е \\(2x+5\\). От \\(11x+5=3(2x+5)\\) получаваме \\(5x=10\\), тоест \\(x=2\\). Числото е 27.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "49"
+        },
+        {
+          "label": "Б",
+          "text": "16"
+        },
+        {
+          "label": "В",
+          "text": "38"
+        },
+        {
+          "label": "Г",
+          "text": "друг отговор"
+        }
+      ],
+      "correctChoice": "Г",
+      "images": []
+    },
+    {
+      "id": "KMS-2026-MAIN-8-09",
+      "title": "Коефициент на члена от първа степен",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "topic": "Параметър в произведение на два квадратни тричлена",
+      "responseType": "choice",
+      "statement": "Даден е изразът \\(A=(x^2-ax+a)\\cdot(x^2-2\\sqrt{2}x+1)\\), където \\(a\\) е параметър. За коя стойност на \\(a\\) коефициентът на члена от първа степен е \\(-1\\)? Избери един отговор. При „друг отговор“ запиши и точния резултат.",
+      "answer": "В) \\(\\frac{2\\sqrt{2}-1}{7}\\). Верен отговор — 7 т.",
+      "solution": "Членовете от първа степен са \\(-ax\\cdot1\\) и \\(a\\cdot(-2\\sqrt{2}x)\\). Техният общ коефициент е \\(-a(1+2\\sqrt{2})\\). Приравняваме го на \\(-1\\) и получаваме \\(a=\\frac{1}{1+2\\sqrt{2}}=\\frac{2\\sqrt{2}-1}{7}\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(-\\frac{2\\sqrt{2}+1}{7}\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(\\frac{1-2\\sqrt{2}}{7}\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\(\\frac{2\\sqrt{2}-1}{7}\\)"
+        },
+        {
+          "label": "Г",
+          "text": "друг отговор"
+        }
+      ],
+      "correctChoice": "В",
+      "images": []
+    },
+    {
+      "id": "KMS-2026-MAIN-8-10",
+      "title": "Ъгъл между две отсечки в триъгълник",
+      "type": "geometry",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "topic": "Средни отсечки и ъгли в равнобедрен триъгълник",
+      "responseType": "written",
+      "statement": "Даден е \\(\\triangle ABC\\), в който \\(AC>AB\\). Върху \\(AC\\) точка \\(M\\) е такава, че \\(CM=AB\\). Точките \\(P\\) и \\(Q\\) са среди съответно на \\(AM\\) и \\(BC\\). Да се намери \\(\\angle CPQ\\), ако \\(\\angle BAC=\\alpha\\).",
+      "answer": "\\(\\angle CPQ=\\frac{\\alpha}{2}\\). Общо 15 точки.",
+      "solution": "Правилен чертеж — 2 т. Свързваме \\(B\\) и \\(M\\) и означаваме средата на \\(BM\\) с \\(N\\) (2 т.). Като средни отсечки в \\(\\triangle ABM\\) и \\(\\triangle CMB\\) съответно \\(PN\\) и \\(NQ\\) са успоредни на \\(AB\\) и \\(CM\\) и имат дължини \\(PN=\\frac{AB}{2}\\) и \\(NQ=\\frac{CM}{2}\\) (2 т.). Понеже \\(AB=CM\\), триъгълникът \\(PNQ\\) е равнобедрен (1 т.). По успоредност \\(\\angle CPN=\\angle CAB=\\alpha\\) (2 т.). Тогава \\(\\angle PNQ=180^\\circ-\\alpha\\) (3 т.), откъдето \\(\\angle QPN=\\angle PQN=\\frac{\\alpha}{2}\\) (2 т.). Следователно \\(\\angle CPQ=\\angle CPN-\\angle QPN=\\frac{\\alpha}{2}\\) (1 т.).",
+      "images": [
+        {
+          "assetId": "KMS-2026-MAIN-8-10-solution.png",
+          "role": "solution",
+          "alt": "В триъгълник ABC точките P и M лежат на AC, а Q и F – на BC. През средата N на BM минава PF, успоредна на AB. Отсечките PQ и NQ образуват с PN равнобедрения триъгълник PNQ.",
+          "width": 438,
+          "height": 508
+        }
+      ],
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "KMS-2026-MAIN-8-10-solution.png"
+          ]
+        }
+      ]
     }
   ],
   "appearances": [
@@ -5630,6 +5939,303 @@
             "solution"
           ],
           "documentId": "7580c2d81631a54c8dc573116fe6985d445f2bbdab3740139248f0215bca617e"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2026-MAIN-8-01",
+      "paperId": "KMS-2026-MAIN-8",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        },
+        {
+          "label": "Официален ключ, № 1, с. 3",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=3",
+          "roles": [
+            "key"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2026-MAIN-8-02",
+      "paperId": "KMS-2026-MAIN-8",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        },
+        {
+          "label": "Официален ключ, № 2, с. 3",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=3",
+          "roles": [
+            "key"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2026-MAIN-8-03",
+      "paperId": "KMS-2026-MAIN-8",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        },
+        {
+          "label": "Официален ключ, № 3, с. 3",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=3",
+          "roles": [
+            "key"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2026-MAIN-8-04",
+      "paperId": "KMS-2026-MAIN-8",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        },
+        {
+          "label": "Официален ключ, № 4, с. 3",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=3",
+          "roles": [
+            "key"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2010-MAIN-8-10",
+      "paperId": "KMS-2026-MAIN-8",
+      "position": "5",
+      "number": "5",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        },
+        {
+          "label": "Официален ключ, № 5, с. 3",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=3",
+          "roles": [
+            "key"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Единият диагонал и едната основа на правоъгълен трапец са по 12 см, а единият от ъглите му е \\(120^\\circ\\). Намерете дължината на средната отсечка в трапеца. Избери един отговор. При „друг отговор“ запиши и точния резултат.",
+        "answer": "Г) 9 см. Само с посочен верен резултат — 5 т.",
+        "solution": "Нека в трапеца \\(ABCD\\) имаме \\(AB\\parallel CD\\), \\(AB>CD\\) и \\(AD\\perp AB\\). От правоъгълните триъгълници следва \\(BD>AB>CD\\) и \\(AC>CD\\), затова \\(AC=AB=12\\) см. Острият ъгъл при \\(B\\) е \\(60^\\circ\\). Равнобедреният триъгълник \\(ABC\\) е равностранен. Височината от \\(C\\) разделя \\(AB\\) наполовина, така че \\(CD=6\\) см. Средната отсечка е \\((12+6):2=9\\) см.",
+        "choices": [
+          {
+            "label": "А",
+            "text": "8 см"
+          },
+          {
+            "label": "Б",
+            "text": "10 см"
+          },
+          {
+            "label": "В",
+            "text": "12 см"
+          },
+          {
+            "label": "Г",
+            "text": "друг отговор"
+          }
+        ],
+        "correctChoice": "Г",
+        "images": []
+      }
+    },
+    {
+      "problemId": "KMS-2026-MAIN-8-06",
+      "paperId": "KMS-2026-MAIN-8",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        },
+        {
+          "label": "Официален ключ, № 6, с. 3",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=3",
+          "roles": [
+            "key"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2026-MAIN-8-07",
+      "paperId": "KMS-2026-MAIN-8",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        },
+        {
+          "label": "Официален ключ, № 7, с. 3",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=3",
+          "roles": [
+            "key"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2026-MAIN-8-08",
+      "paperId": "KMS-2026-MAIN-8",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 2",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        },
+        {
+          "label": "Официален ключ, № 8, с. 3",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=3",
+          "roles": [
+            "key"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2026-MAIN-8-09",
+      "paperId": "KMS-2026-MAIN-8",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 9, с. 2",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        },
+        {
+          "label": "Официален ключ, № 9, с. 3",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=3",
+          "roles": [
+            "key"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2026-MAIN-8-10",
+      "paperId": "KMS-2026-MAIN-8",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 10, с. 2",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
+        },
+        {
+          "label": "Официален ключ и решение, № 10, с. 3",
+          "url": "https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf#page=3",
+          "roles": [
+            "key",
+            "solution"
+          ],
+          "documentId": "c762782e307d410710f3d65cf18a84e7837af6d4a0af7b4daab091bc33ef521b"
         }
       ]
     }

@@ -6,7 +6,7 @@ Generated from the current catalogs and research records. Run npm run report aft
 
 The [paper registers](../sources/papers/) identify 1,420 unresolved positions and 96 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 464 papers and 2,210 known positions. Of these, 67 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 463 papers and 2,210 known positions. Of these, 67 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -33,7 +33,6 @@ The [review queue](tracking.json) contains 464 papers and 2,210 known positions.
 
 - IS · 2026 · MAIN · <https://smb-pleven.com/wp-content/uploads/2026/12/%D0%9E%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B82026.pdf>
 - IS · 2026 · MAIN · <https://smb-pleven.com/wp-content/uploads/2026/12/%D0%9E%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8_%D0%B8_%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B84.pdf>
-- KMS · 2026 · MAIN · <https://smb-ruse.com/wp-content/uploads/2026/12/8klas.pdf>
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
@@ -224,7 +223,6 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [KMS-2023-MAIN-7](competitions/KMS.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
 | [KMS-2025-MAIN-9](competitions/KMS.md) | incomplete | Unconfirmed |
 | [KMS-2026-MAIN-3](competitions/KMS.md) | incomplete | Unconfirmed |
-| [KMS-2026-MAIN-8](competitions/KMS.md) | inaccessible | Unconfirmed |
 | [KP-2009-TEAM-6](competitions/KP.md) | reviewed | 1 |
 | [KP-2010-IND-4](competitions/KP.md) | reviewed | 9 |
 | [KP-2016-TEAM-6](competitions/KP.md) | reviewed | 4 |
