@@ -21,7 +21,7 @@ Select the competition for the research brief or the paper count for its registe
 | [IS · Иван Салабашев](competitions/IS.md) | active | [171](../sources/papers/IS.json) | 2002–2005, 2011–2026 | 2,425 | 57 | 0 | 17 | 0 | 2027-01-28 |
 | [KMS · Коледно](competitions/KMS.md) | active | [205](../sources/papers/KMS.json) | 2005–2018, 2022–2026 | 2,561 | 231 | 2 | 5 | 26 | 2027-01-05 |
 | [KP · Академик Кирил Попов](competitions/KP.md) | active | [242](../sources/papers/KP.json) | 2005–2007, 2009–2019, 2023–2026 | 1,674 | 66 | 2 | 1 | 3 | 2027-01-10 |
-| [MBG · Математика без граници](competitions/MBG.md) | active | [632](../sources/papers/MBG.json) | 2013–2025 | 6,501 | 414 | 969 | 1 | 6 | 2027-01-28 |
+| [MBG · Математика без граници](competitions/MBG.md) | active | [632](../sources/papers/MBG.json) | 2013–2025 | 6,648 | 447 | 969 | 1 | 6 | 2027-01-28 |
 | [MO · Московска олимпиада](competitions/MO.md) | active | [86](../sources/papers/MO.json) | 2003, 2005–2020, 2022–2026 | 604 | 79 | 0 | 0 | 0 | 2027-02-14 |
 | [MP · Математически предизвикателства](competitions/MP.md) | active | [93](../sources/papers/MP.json) | 2005–2017, 2023–2026 | 1,808 | 51 | 1 | 0 | 11 | 2027-05-31 |
 | [MZV · Математика за всеки](competitions/MZV.md) | active | [17](../sources/papers/MZV.json) | 2009, 2011–2026 | 405 | 1 | 0 | 0 | 0 | 2027-05-17 |
@@ -41,19 +41,19 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 
 | ID | Collection | Distinct problems |
 | ---: | --- | ---: |
-| 1 | Първи клас | 1,988 |
-| 2 | Втори клас | 3,142 |
-| 3 | Трети клас | 3,940 |
-| 4 | Четвърти клас | 4,685 |
-| 5 | Пети клас | 4,167 |
-| 6 | Шести клас | 4,145 |
-| 7 | Седми клас | 4,829 |
-| 8 | Осми клас | 3,944 |
-| 9 | Девети клас | 3,543 |
-| 10 | Десети клас | 3,395 |
-| 11 | Единадесети клас | 3,753 |
-| 12 | Дванадесети клас | 3,719 |
+| 1 | Първи клас | 2,008 |
+| 2 | Втори клас | 3,161 |
+| 3 | Трети клас | 3,960 |
+| 4 | Четвърти клас | 4,704 |
+| 5 | Пети клас | 4,187 |
+| 6 | Шести клас | 4,159 |
+| 7 | Седми клас | 4,849 |
+| 8 | Осми клас | 3,959 |
+| 9 | Девети клас | 3,563 |
+| 10 | Десети клас | 3,415 |
+| 11 | Единадесети клас | 3,773 |
+| 12 | Дванадесети клас | 3,739 |
 | 13 | Балканска олимпиада по математика | 307 |
 | 14 | Международна олимпиада по математика | 579 |
 
-46,136 problem and collection pairs across 14 collections.
+46,363 problem and collection pairs across 14 collections.

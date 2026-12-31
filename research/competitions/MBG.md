@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 191 groups without it.
+Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 182 groups without it.
 
 ## Grading decisions
+
+- The [12 June 2021 semifinal](../../raw/MBG/2021/semi/) has separate answer and solution tables for each group. In [grade 8, rows 17–19](../../raw/MBG/2021/semi/key-8.pdf#page=2), the worked solutions supply the results. For №17 the two numbers are 25 and 76, so the requested count is 2.
 
 - The [autumn 2021](../../raw/MBG/2021/autumn/) grade 1 paper uses paired examples and picture tasks. The senior key labels the combined grades 9–12 column “9”.
 
