@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find complete statements for 885 keyed positions across 61 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 124 groups without it.
+Find complete statements for 885 keyed positions across 61 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 115 groups without it.
 
 ## Grading decisions
+
+- [Autumn 2019](../../raw/MBG/2019/autumn/) uses illustrated rows in the [grade 1 paper](../../raw/MBG/2019/autumn/paper-1.pdf#page=2). Keep both the example and the task. For grades 9–12 №4, read ±50 from the [printed table](../../raw/MBG/2019/autumn/key-9-12.pdf) because its text layer misreads the figures.
 
 - [Winter 2020](../../raw/MBG/2020/winter/) includes the [answer table for groups 1–4](../../raw/MBG/2020/winter/key-1.pdf). The index lists no grade 1 paper. Find the original before assigning positions in that group. For grade 6 №3 keep both counts and the parenthetical pair from the [upper-grade key](../../raw/MBG/2020/winter/key-6.pdf).
 
