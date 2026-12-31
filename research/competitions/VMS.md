@@ -13,9 +13,12 @@ The [18 April 2015 paper](https://zanayamath.com/wp-content/uploads/sastezania/v
 - The [grade 6 paper](../../raw/VMS/2007/main/paper-6-iztok.pdf) is dated 21 April. The [Ruse scan](../../raw/VMS/2007/main/paper-6.doc) carries 22 April. The 15 questions correspond in order. The [answer line](../../raw/VMS/2007/main/key-6-iztok.pdf) gives 10 б and 13 в. Worked passages below it end in 10 в and 13 а. Preserve the keyed labels and leave the two explanations unavailable.
 - The [grade 7 paper](../../raw/VMS/2007/main/paper-7-iztok.pdf) completes 15. The [solution on page 2](../../raw/VMS/2007/main/key-7-iztok.pdf#page=2) gives the area of triangle ACM.
 
+- [Grade 9](../../raw/VMS/2007/main/paper-9-iztok.pdf) matches all 15 Ruse positions. Use the [answer row](../../raw/VMS/2007/main/key-9-iztok.pdf) for question 6. Both papers give 90° for а. The short note below the row prints 120° beside а. At 11 the key gives 10% with annual compounding.
+- [Grade 10](../../raw/VMS/2007/main/paper-10-iztok.pdf) matches the Ruse scan, including the order of the choices. [Стефчо Наков’s table and solutions](../../raw/VMS/2007/main/key-10-nakov.pdf) agree with all 15 answers. Keep the independent grading until organizer confirmation.
+
 ## Evidence to look for
 
-Check missing drawings and official answers for 2005, grades 2, 3, 5 and 8–10 in 2007, grade 7 in 2008, grade 1 in 2009 and the three reserve questions for grade 9 in 2010. The [Pleven source page](https://smb-pleven.com/?page_id=236) lists eleven grade links for 2016. Use the site's grade 1 through 11 labels to locate them without storing embedded access keys.
+Check missing drawings and official answers for 2005, grades 2, 3, 5 and 8 in 2007, grade 7 in 2008, grade 1 in 2009 and the three reserve questions for grade 9 in 2010. The [Pleven source page](https://smb-pleven.com/?page_id=236) lists eleven grade links for 2016. Use the site's grade 1 through 11 labels to locate them without storing embedded access keys.
 
 The [2024 grade 10 key](../../raw/VMS/2024/main/paper-10.pdf#page=4) gives Б for question 4. Both the [original](../../raw/VMS/2024/main/paper-10.pdf#page=1) and the [copy at Заная](https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2024-10-klas-zadachi.pdf#page=1) label 1/4 and 1/3 as Б. Look for an organizer clarification that distinguishes the choices.
 
