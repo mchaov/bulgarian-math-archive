@@ -14,9 +14,13 @@ For grades 11–12 the [organizer file](../../raw/EK/2008/FINAL/11-12-paper.pdf)
 
 The [organizer’s notice](https://www.bulgarian-kangaroo.eu/campaign-2016.htm) below the six regional groups restricts downloading and copying. Keep these records link-only until permission or a copy with documented reuse terms is available. The [Заная index](https://zanayamath.com/zadachi-ot-sastezania/evropeysko-kenguru/) confirms the printed sequence in each four-page paper. The first two groups have 24 questions apiece and the other four have 30 each. The register gives page references for all 168 positions and the two-page organizer key. The open work is to obtain a copy that can be archived.
 
+## Regional round, 22 March 2015
+
+The [Ministry volume](../../raw/EK/2015/kenguru_2015-6d6dfbbf13.pdf) contains all 186 regular positions. Grades 1, 2, 3–4, 5–6, 7–8, 9–10 and 11–12 have keys on PDF pages 4, 9, 14, 19, 24, 29 and 34 respectively. Each group uses its own option order. The keys give letters only. Explanations in the archive are independent.
+
 ## Evidence to look for
 
-Transcribe the seven 2015 regional papers from the Ministry volume below. Seek the grade 9–10 statements from 2007 and the three adapted papers from 2019. Check the two regional records from 2008 against complete originals. Compare the 2013 regional key with the ministry copy on pages 36–38.
+Seek the grade 9–10 statements from 2007 and the three adapted papers from 2019. Check the two regional records from 2008 against complete originals. Compare the 2013 regional key with the ministry copy on pages 36–38.
 
 ## Where to check
 
