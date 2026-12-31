@@ -1742,6 +1742,554 @@
       "responseType": "written",
       "answer": "201. Общо 4 т.",
       "images": []
+    },
+    {
+      "id": "KMS-2022-MAIN-6-01",
+      "title": "Четири дроби с абсолютни стойности",
+      "type": "fractions",
+      "problemTypes": [
+        "A1",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "topic": "Събиране и изваждане на абсолютни стойности на дроби",
+      "responseType": "choice",
+      "statement": "Пресметнете \\(\\left|-\\frac34\\right|-\\left|\\frac18\\right|+\\left|-\\frac{5}{12}\\right|-\\left|\\frac{7}{24}\\right|\\). Избери един отговор. При „друг отговор“ запиши и точния резултат.",
+      "answer": "А) \\(\\frac34\\). Верен отговор — 3 т.",
+      "solution": "Заместваме всяка дроб с абсолютната ѝ стойност и привеждаме към общ знаменател 24. Получаваме \\(\\frac34-\\frac18+\\frac{5}{12}-\\frac{7}{24}=\\frac{18-3+10-7}{24}=\\frac{18}{24}=\\frac34\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(\\frac34\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(-\\frac18\\)"
+        },
+        {
+          "label": "В",
+          "text": "2"
+        },
+        {
+          "label": "Г",
+          "text": "друг отговор"
+        }
+      ],
+      "correctChoice": "А",
+      "images": []
+    },
+    {
+      "id": "KMS-2022-MAIN-6-02",
+      "title": "Частно на две отрицателни числа",
+      "type": "fractions",
+      "problemTypes": [
+        "A1",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "topic": "Сравняване и деление на отрицателни числа",
+      "responseType": "choice",
+      "statement": "Колко е частното на по-голямото от числата \\(-5\\) и \\(\\left(-5:\\frac34\\right)\\) и по-малкото от числата \\(-\\frac13\\) и \\(-0{,}3\\)? Избери един отговор.",
+      "answer": "В) 15. Верен отговор — 3 т.",
+      "solution": "Понеже \\(-5:\\frac34=-\\frac{20}{3}<-5\\), делимото е \\(-5\\). За делителя избираме \\(-\\frac13\\), защото \\(-\\frac13<-\\frac{3}{10}\\). Частното е \\((-5):\\left(-\\frac13\\right)=15\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "12"
+        },
+        {
+          "label": "Б",
+          "text": "−14"
+        },
+        {
+          "label": "В",
+          "text": "15"
+        },
+        {
+          "label": "Г",
+          "text": "−18"
+        }
+      ],
+      "correctChoice": "В",
+      "images": []
+    },
+    {
+      "id": "KMS-2022-MAIN-6-03",
+      "title": "Смесени числа в частно и произведение",
+      "type": "fractions",
+      "problemTypes": [
+        "A1",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "topic": "Действия със смесени числа с различни знаци",
+      "responseType": "choice",
+      "statement": "Пресметнете \\(-4\\frac13:2\\frac16+5\\cdot\\left(-2\\frac15\\right)\\). Избери един отговор.",
+      "answer": "А) −13. Верен отговор — 3 т.",
+      "solution": "Записваме смесените числа като неправилни дроби. Частното е \\(-\\frac{13}{3}:\\frac{13}{6}=-2\\), а произведението е \\(5\\cdot\\left(-\\frac{11}{5}\\right)=-11\\). Сборът е \\(-2-11=-13\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "−13"
+        },
+        {
+          "label": "Б",
+          "text": "\\(-4\\frac{3}{11}\\)"
+        },
+        {
+          "label": "В",
+          "text": "13"
+        },
+        {
+          "label": "Г",
+          "text": "9"
+        }
+      ],
+      "correctChoice": "А",
+      "images": []
+    },
+    {
+      "id": "KMS-2022-MAIN-6-05",
+      "title": "Обеми на два куба",
+      "type": "geometry",
+      "problemTypes": [
+        "C8",
+        "C2",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "topic": "Отношение на повърхнини, ръбове и обеми на кубове",
+      "responseType": "choice",
+      "statement": "Пълната повърхнина на куб е \\(\\frac38\\) от околната повърхнина на друг куб. Колко пъти обемът на първия куб е по-малък от обема на втория куб? Избери един отговор. При „друг отговор“ запиши и точния резултат.",
+      "answer": "Г) 8. Само с посочен верен резултат — 5 т.",
+      "solution": "Нека ръбовете на двата куба са съответно \\(a\\) и \\(b\\). Пълната повърхнина на първия е \\(6a^2\\), а околната повърхнина на втория е \\(4b^2\\). От \\(6a^2=\\frac38\\cdot4b^2\\) получаваме \\(b^2=4a^2\\), следователно \\(b=2a\\). Отношението на обемите е \\(\\frac{b^3}{a^3}=2^3=8\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "6"
+        },
+        {
+          "label": "Б",
+          "text": "4"
+        },
+        {
+          "label": "В",
+          "text": "2"
+        },
+        {
+          "label": "Г",
+          "text": "друг отговор"
+        }
+      ],
+      "correctChoice": "Г",
+      "images": []
+    },
+    {
+      "id": "KMS-2022-MAIN-6-07",
+      "title": "Разлика на дроби със знаменатели 13 и 5",
+      "type": "fractions",
+      "problemTypes": [
+        "A6",
+        "A5",
+        "A1"
+      ],
+      "isWordProblem": false,
+      "topic": "Разлагане на дроб на сбор с дадени знаменатели",
+      "responseType": "choice",
+      "statement": "Дробта \\(\\frac{44}{65}\\) да се представи като сбор на две дроби съответно със знаменатели 13 и 5. Колко е положителната разлика на тези две дроби? Избери един отговор. При „друг отговор“ запиши и точния резултат.",
+      "answer": "Г) \\(\\frac{34}{65}\\). Само с посочен верен резултат — 7 т.",
+      "solution": "При общ знаменател 65 числителите трябва да са кратни съответно на 5 и на 13, със сбор 44. От 13, 26 и 39 само 39 оставя до 44 число, кратно на 5. Затова дробите са \\(\\frac{5}{65}=\\frac{1}{13}\\) и \\(\\frac{39}{65}=\\frac35\\). Положителната разлика е \\(\\frac{39-5}{65}=\\frac{34}{65}\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(\\frac{36}{65}\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(\\frac{11}{13}\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\(\\frac25\\)"
+        },
+        {
+          "label": "Г",
+          "text": "друг отговор"
+        }
+      ],
+      "correctChoice": "Г",
+      "images": []
+    },
+    {
+      "id": "KMS-2022-MAIN-6-08",
+      "title": "Произведение на четири неизвестни",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "A6",
+        "A4"
+      ],
+      "isWordProblem": false,
+      "topic": "Последователно определяне на числа чрез реципрочните им стойности",
+      "responseType": "choice",
+      "statement": "Ако \\(\\frac1a=a+\\frac1b=b+\\frac1c=c+\\frac1d=2\\), на колко е равно произведението \\(a\\cdot b\\cdot c\\cdot d\\)? Избери един отговор. При „друг отговор“ запиши и точния резултат.",
+      "answer": "В) 0,2. Верен отговор — 7 т.",
+      "solution": "От \\(\\frac1a=2\\) получаваме \\(a=\\frac12\\). После \\(\\frac1b=2-\\frac12=\\frac32\\), откъдето \\(b=\\frac23\\). По същия начин \\(\\frac1c=2-\\frac23=\\frac43\\) и \\(\\frac1d=2-\\frac34=\\frac54\\). Произведението е \\(\\frac12\\cdot\\frac23\\cdot\\frac34\\cdot\\frac45=\\frac15=0{,}2\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "1"
+        },
+        {
+          "label": "Б",
+          "text": "4"
+        },
+        {
+          "label": "В",
+          "text": "0,2"
+        },
+        {
+          "label": "Г",
+          "text": "друг отговор"
+        }
+      ],
+      "correctChoice": "В",
+      "images": []
+    },
+    {
+      "id": "KMS-2022-MAIN-6-09",
+      "title": "Най-голяма стойност на дроб с модул",
+      "type": "extrema",
+      "problemTypes": [
+        "E1",
+        "A1"
+      ],
+      "isWordProblem": false,
+      "topic": "Максимум на рационален израз с абсолютна стойност",
+      "responseType": "choice",
+      "statement": "Коя е най-голямата стойност на израза \\(\\frac{2+|a+1{,}3|}{0{,}4+|a+1{,}3|}\\)? Избери един отговор. При „друг отговор“ запиши и точния резултат.",
+      "answer": "Г) 5. Само с посочен верен резултат — 7 т.",
+      "solution": "Записваме израза като \\(1+\\frac{1{,}6}{0{,}4+|a+1{,}3|}\\). Знаменателят е най-малко \\(0{,}4\\), защото модулът е неотрицателен. При \\(a=-1{,}3\\) модулът е нула и получаваме най-голямата стойност \\(1+\\frac{1{,}6}{0{,}4}=5\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(\\frac25\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(\\frac15\\)"
+        },
+        {
+          "label": "В",
+          "text": "2"
+        },
+        {
+          "label": "Г",
+          "text": "друг отговор"
+        }
+      ],
+      "correctChoice": "Г",
+      "images": []
+    },
+    {
+      "id": "KMS-2022-MAIN-6-10",
+      "title": "Членове на редица, кратни на четири",
+      "type": "patterns",
+      "problemTypes": [
+        "B1",
+        "A5",
+        "A1"
+      ],
+      "isWordProblem": false,
+      "topic": "Периодичност на остатъците при деление на 4",
+      "responseType": "written",
+      "statement": "В редицата \\(1, 1, 2, 3, 5, 8, 13, 21, \\ldots\\), всяко число, започвайки с третото, е сума на предишните две. Колко от първите 2020 числа в редицата се делят на 4? Запиши подробно решение.",
+      "answer": "336. Общо 15 т.",
+      "solution": "Остатъците при деление на членовете на редицата на 4 са \\(1, 1, 2, 3, 1, 0, 1, 1, 2, 3, 1, 0, \\ldots\\) (5 т.).\n\nПовтарящият се период е 6 (1 т.). Един от остатъците във всеки период е 0, следователно точно един член от всеки пълен период се дели на 4 (4 т.).\n\nПонеже \\(2020=336\\cdot6+4\\), в първите 2020 члена има 336 пълни периода и още четири члена с остатъци 1, 1, 2, 3 (4 т.).\n\nСледователно 336 от първите 2020 члена се делят на 4 (1 т.).",
+      "images": []
+    },
+    {
+      "id": "KMS-2022-MAIN-7-01",
+      "title": "Сравняване на две отрицателни числа",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A1",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "topic": "Сравняване на стойности на степени на десетична дроб",
+      "responseType": "choice",
+      "statement": "Ако \\(a=-0{,}3^3\\) и \\(b=-0{,}3^2\\), коя от зависимостите е вярна? Избери един отговор.",
+      "answer": "А) \\(a>b\\). Верен отговор — 1 т.",
+      "solution": "Първо пресмятаме степените, после поставяме знака минус. Получаваме \\(a=-0{,}027\\) и \\(b=-0{,}09\\). От \\(-0{,}027>-0{,}09\\) следва \\(a>b\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(a>b\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(a<b\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\(a=b\\)"
+        },
+        {
+          "label": "Г",
+          "text": "\\(a\\le b\\)"
+        }
+      ],
+      "correctChoice": "А",
+      "images": []
+    },
+    {
+      "id": "KMS-2022-MAIN-7-02",
+      "title": "Третата страна на триъгълник",
+      "type": "geometry",
+      "problemTypes": [
+        "C2",
+        "A1"
+      ],
+      "isWordProblem": false,
+      "topic": "Намиране на страна по периметър и две други страни",
+      "responseType": "choice",
+      "statement": "Периметърът на триъгълник е 50 cm. Едната му страна има дължина 22,9 cm, а другата е с 5,3 cm по-малка от нея. Колко е дължината на третата страна на триъгълника? Избери един отговор.",
+      "answer": "А) 9,5 cm. Верен отговор — 1 т.",
+      "solution": "Втората страна е \\(22{,}9-5{,}3=17{,}6\\) cm. От периметъра изваждаме двете известни дължини и получаваме \\(50-22{,}9-17{,}6=9{,}5\\) cm.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "9,5 cm"
+        },
+        {
+          "label": "Б",
+          "text": "17,6 cm"
+        },
+        {
+          "label": "В",
+          "text": "21,8 cm"
+        },
+        {
+          "label": "Г",
+          "text": "28,2 cm"
+        }
+      ],
+      "correctChoice": "А",
+      "images": []
+    },
+    {
+      "id": "KMS-2022-MAIN-7-03",
+      "title": "Трите изречения на Пипи",
+      "type": "logic",
+      "problemTypes": [
+        "B4"
+      ],
+      "isWordProblem": true,
+      "topic": "Определяне на ден от седмицата по две верни твърдения",
+      "responseType": "choice",
+      "statement": "Пипи Дългото чорапче казала на Томи и Аника следните три изречения: „Вчера беше събота. Днес е вторник. Утре е понеделник.“ Точно едно от казаните от Пипи изречения не е вярно. В кой ден от седмицата Пипи е казала това? Избери един отговор.",
+      "answer": "Г) в неделя. Верен отговор — 1 т.",
+      "solution": "Първото и третото изречение означават едно и също. Ако вчера е било събота или утре е понеделник, то днес е неделя. Тези две изречения не могат едновременно да са неверни, затова са верни. Невярно е второто изречение.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "във вторник"
+        },
+        {
+          "label": "Б",
+          "text": "в сряда"
+        },
+        {
+          "label": "В",
+          "text": "в петък"
+        },
+        {
+          "label": "Г",
+          "text": "в неделя"
+        }
+      ],
+      "correctChoice": "Г",
+      "images": []
+    },
+    {
+      "id": "KMS-2022-MAIN-7-07",
+      "title": "Бурканите с мед на Мечо Пух и Прасчо",
+      "type": "fractions",
+      "problemTypes": [
+        "A6",
+        "A3"
+      ],
+      "isWordProblem": true,
+      "topic": "Отношение на количества при прехвърляне на една четвърт",
+      "responseType": "choice",
+      "statement": "Мечо Пух и Прасчо си приготвили буркани с мед за зимата. Ако Мечо Пух даде \\(\\frac14\\) от бурканите си на Прасчо, то броят на бурканите на Прасчо ще се увеличи три пъти. Двамата имат общо 36 буркана. Колко буркана с мед има Мечо Пух? Избери един отговор.",
+      "answer": "Г) 32 буркана. Верен отговор — 2 т.",
+      "solution": "За да се утроят бурканите на Прасчо, той трябва да получи два пъти колкото вече има. Това е една четвърт от бурканите на Мечо Пух. Значи Мечо Пух има осем пъти колкото Прасчо. От общо девет равни части неговите са осем, или \\(36:9\\cdot8=32\\) буркана.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "20"
+        },
+        {
+          "label": "Б",
+          "text": "24"
+        },
+        {
+          "label": "В",
+          "text": "28"
+        },
+        {
+          "label": "Г",
+          "text": "32"
+        }
+      ],
+      "correctChoice": "Г",
+      "images": []
+    },
+    {
+      "id": "KMS-2022-MAIN-7-08",
+      "title": "Цели коефициенти на многочлен",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "topic": "Привеждане на многочлен в нормален вид",
+      "responseType": "choice",
+      "statement": "Колко от коефициентите в нормалния вид на многочлена \\(\\frac74(x-1)^2-\\frac52(x-2)^2+\\frac54(x-3)^2\\) са цели числа? Избери един отговор.",
+      "answer": "Б) 2. Верен отговор — 2 т.",
+      "solution": "След разкриване на скобите и привеждане под общ знаменател получаваме \\(\\frac{(7-10+5)x^2+(-14+40-30)x+7-40+45}{4}=\\frac12x^2-x+3\\). Цели са двата коефициента −1 и 3.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "3"
+        },
+        {
+          "label": "Б",
+          "text": "2"
+        },
+        {
+          "label": "В",
+          "text": "1"
+        },
+        {
+          "label": "Г",
+          "text": "0"
+        }
+      ],
+      "correctChoice": "Б",
+      "images": []
+    },
+    {
+      "id": "KMS-2022-MAIN-7-09",
+      "title": "Произведение на четири суми",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "topic": "Последователно прилагане на формулата за разлика на квадрати",
+      "responseType": "choice",
+      "statement": "На колко е равна стойността на израза \\((2^8+1)(2^4+1)(2^2+1)(2+1)\\)? Избери един отговор.",
+      "answer": "А) \\(2^{16}-1\\). Верен отговор — 2 т.",
+      "solution": "Добавяме множителя \\(2-1=1\\). Получаваме \\((2-1)(2+1)=2^2-1\\). Умножавайки последователно по \\(2^2+1\\), \\(2^4+1\\) и \\(2^8+1\\), получаваме \\(2^4-1\\), \\(2^8-1\\) и накрая \\(2^{16}-1\\).",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(2^{16}-1\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(2^{16}+1\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\(2^8+2^4+2^2+3\\)"
+        },
+        {
+          "label": "Г",
+          "text": "\\(2^{32}\\)"
+        }
+      ],
+      "correctChoice": "А",
+      "images": []
+    },
+    {
+      "id": "KMS-2022-MAIN-7-19",
+      "title": "Каналът на багера",
+      "type": "time",
+      "problemTypes": [
+        "E2",
+        "C2"
+      ],
+      "isWordProblem": true,
+      "topic": "Производителност и време за работа",
+      "responseType": "written",
+      "statement": "Багер трябвало да прокопае канал за определено време. Поради неблагоприятни условия вместо предвидените 120 m на час, багерът прокопавал с 30 m по-малко и свършил работата за 2 часа повече от определеното време. Намерете дължината на канала, който е трябвало да се прокопае. Запишете само отговора.",
+      "answer": "720 m (7 т.).",
+      "solution": "Багерът прокопавал по \\(120-30=90\\) m на час. Ако предвиденото време е \\(t\\) часа, дължината на канала е \\(120t=90(t+2)\\). Оттук \\(30t=180\\) и \\(t=6\\). Дължината е \\(120\\cdot6=720\\) m.",
+      "images": []
+    },
+    {
+      "id": "KMS-2022-MAIN-7-20",
+      "title": "Триъгълник в ъгъла на правоъгълник",
+      "type": "geometry",
+      "problemTypes": [
+        "C2",
+        "C6",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "topic": "Лице на правоъгълен триъгълник и дължини на отсечки",
+      "responseType": "written",
+      "statement": "За правоъгълника \\(MNPC\\) е известно, че \\(NP=MQ=6\\) cm, \\(BP=x+2\\), \\(NQ=x\\), \\(AM=y\\) и \\(AC=2y\\). Намерете лицето на \\(\\triangle ABC\\) в кв. см. Запишете само отговора.",
+      "answer": "8 cm² (7 т.).",
+      "solution": "От \\(MC=NP=6\\) и \\(MC=y+2y\\) намираме \\(y=2\\), така че \\(AC=4\\) cm. Още \\(CP=MN=6+x\\), откъдето \\(CB=6+x-(x+2)=4\\) cm. Страните \\(AC\\) и \\(CB\\) са перпендикулярни. Следователно \\(S_{ABC}=\\frac{4\\cdot4}{2}=8\\) cm².",
+      "images": [
+        {
+          "assetId": "KMS-2022-MAIN-7-20-question.png",
+          "role": "question",
+          "alt": "В правоъгълника MNPC върховете A, B и Q са съответно на страните MC, CP и MN. Начертани са AB, BQ и QA.",
+          "width": 660,
+          "height": 454
+        }
+      ]
+    },
+    {
+      "id": "KMS-2022-MAIN-7-22",
+      "title": "Два многочлена с общ множител",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E5",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "topic": "Разлагане на множители, числена стойност и допустими стойности",
+      "responseType": "written",
+      "statement": "Дадени са многочлените\n\\[A=(x-1)^3-(3x-1)(3x+1)-x^2(x-28)-3x-9y^2,\\]\n\\[B=16x^2-8x+9y^2+6y-24xy.\\]\n\nа) Разложете на множители многочлена \\(A\\).\n\nб) Разложете на множители многочлена \\(B\\) и намерете числената му стойност, ако \\(x=\\left|1-\\frac{22}{7}\\right|-\\frac{4^9}{2^{20}+2^{19}+2^{18}}\\) и \\(x\\) е 3 пъти по-голямо от \\(y\\).\n\nв) Определете допустимите стойности на израза \\(\\frac{1}{A-B}\\) за \\(x=4^{-1}\\). Напишете пълно решение с необходимите обосновки.",
+      "answer": "а) \\(A=(4x-3y)(4x+3y)\\). б) \\(B=(4x-3y)(4x-3y-2)\\), \\(B=24\\). в) \\(y\\ne\\frac13\\) и \\(y\\ne-\\frac13\\). Общо 15 точки.",
+      "solution": "а) След разкриване на скобите \\(A=x^3-3x^2+3x-1-9x^2+1-x^3+28x^2-3x-9y^2=16x^2-9y^2=(4x-3y)(4x+3y)\\).\n\nб) Групираме \\(B=(16x^2-24xy+9y^2)-(8x-6y)=(4x-3y)^2-2(4x-3y)=(4x-3y)(4x-3y-2)\\). Получаваме \\(x=\\frac{15}{7}-\\frac{2^{18}}{2^{18}(4+2+1)}=2\\) и \\(y=\\frac23\\). Тогава \\(B=6\\cdot4=24\\).\n\nв) \\(A-B=(4x-3y)(2+6y)\\). При \\(x=\\frac14\\) знаменателят става \\(2(1-3y)(1+3y)\\). И двата множителя трябва да са ненулеви, затова изключваме \\(y=\\frac13\\) и \\(y=-\\frac13\\).",
+      "images": []
+    },
+    {
+      "id": "KMS-2022-MAIN-7-23",
+      "title": "Равносилни уравнения с параметър",
+      "type": "algebra",
+      "problemTypes": [
+        "E2",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "topic": "Линейно уравнение и разлика на квадрати",
+      "responseType": "written",
+      "statement": "Дадено е уравнението\n\\[2\\frac23-\\frac{x-\\frac{1+x}{3}}{3}=\\frac{x}{2}-\\frac{2x-\\frac{10-7x}{-3}}{2}.\\]\n\nа) Решете уравнението.\n\nб) Определете при кои стойности на \\(k\\) даденото уравнение е еквивалентно на уравнението \\(x-k^2=1\\). Напишете пълно решение с необходимите обосновки.",
+      "answer": "а) \\(x=5\\). б) \\(k=\\pm2\\). Общо 15 точки.",
+      "solution": "а) Превръщаме смесеното число в \\(\\frac83\\), променяме знака при отрицателния знаменател и умножаваме по 6. Получаваме\n\\[16-2\\left(x-\\frac{1+x}{3}\\right)=3x-3\\left(2x+\\frac{10-7x}{3}\\right).\\]\nРазкриваме скобите и умножаваме по 3. Така \\(48-6x+2+2x=-9x-30+21x\\), т.е. \\(50-4x=12x-30\\). Следователно \\(16x=80\\) и \\(x=5\\).\n\nб) Второто уравнение също има единствено решение. За да е то 5, трябва \\(5-k^2=1\\), т.е. \\((2-k)(2+k)=0\\). Получаваме \\(k=2\\) или \\(k=-2\\).",
+      "images": []
     }
   ],
   "appearances": [
@@ -3207,6 +3755,1272 @@
             "solution"
           ],
           "documentId": "b2ee617e2b2285146c398df22d411cd8eea03a7aa3617bd82c8be84cc5fb8936"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2022-MAIN-6-01",
+      "paperId": "KMS-2022-MAIN-6",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        },
+        {
+          "label": "Официален ключ, № 1, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2022-MAIN-6-02",
+      "paperId": "KMS-2022-MAIN-6",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        },
+        {
+          "label": "Официален ключ, № 2, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2022-MAIN-6-03",
+      "paperId": "KMS-2022-MAIN-6",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        },
+        {
+          "label": "Официален ключ, № 3, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2008-MAIN-6-05",
+      "paperId": "KMS-2022-MAIN-6",
+      "position": "4",
+      "number": "4",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        },
+        {
+          "label": "Официален ключ, № 4, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Трима работници последователно извършили определена работа. Първият свършил 40% от работата, вторият – една трета от останалата работа и още 5% от цялата работа, а третият завършил работата. Колко процента от работата е извършил третият работник? Избери един отговор. При „друг отговор“ запиши и точния резултат.",
+        "answer": "В) 35%. Верен отговор — 5 т.",
+        "solution": "След първия работник остават 60% от работата. Една трета от тях е 20% от цялата работа. Вторият работник свършил общо \\(20\\%+5\\%=25\\%\\). За третия остават \\(60\\%-25\\%=35\\%\\).",
+        "choices": [
+          {
+            "label": "А",
+            "text": "40%"
+          },
+          {
+            "label": "Б",
+            "text": "37%"
+          },
+          {
+            "label": "В",
+            "text": "35%"
+          },
+          {
+            "label": "Г",
+            "text": "друг отговор"
+          }
+        ],
+        "correctChoice": "В",
+        "images": []
+      }
+    },
+    {
+      "problemId": "KMS-2022-MAIN-6-05",
+      "paperId": "KMS-2022-MAIN-6",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        },
+        {
+          "label": "Официален ключ, № 5, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2009-MAIN-6-07",
+      "paperId": "KMS-2022-MAIN-6",
+      "position": "6",
+      "number": "6",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        },
+        {
+          "label": "Официален ключ, № 6, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Влак, който се движи със скорост 54 км/ч, настига пешеходец, вървящ в същата посока успоредно на железопътната линия, и го задминава за 6 сек. Скоростта на пешеходеца е 6 км/ч. Колко е дължината на влака? Избери един отговор. При „друг отговор“ запиши и точния резултат.",
+        "answer": "Б) 80 м. Верен отговор — 5 т.",
+        "solution": "Влакът се движи спрямо пешеходеца със скорост \\(54-6=48\\) км/ч, или \\(\\frac{48\\,000}{3600}=\\frac{40}{3}\\) м/с. При задминаването спрямо пешеходеца влакът изминава собствената си дължина. Тя е \\(6\\cdot\\frac{40}{3}=80\\) м.",
+        "choices": [
+          {
+            "label": "А",
+            "text": "100 м"
+          },
+          {
+            "label": "Б",
+            "text": "80 м"
+          },
+          {
+            "label": "В",
+            "text": "75 м"
+          },
+          {
+            "label": "Г",
+            "text": "друг отговор"
+          }
+        ],
+        "correctChoice": "Б",
+        "images": []
+      }
+    },
+    {
+      "problemId": "KMS-2022-MAIN-6-07",
+      "paperId": "KMS-2022-MAIN-6",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        },
+        {
+          "label": "Официален ключ, № 7, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2022-MAIN-6-08",
+      "paperId": "KMS-2022-MAIN-6",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        },
+        {
+          "label": "Официален ключ, № 8, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2022-MAIN-6-09",
+      "paperId": "KMS-2022-MAIN-6",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 9, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        },
+        {
+          "label": "Официален ключ, № 9, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2022-MAIN-6-10",
+      "paperId": "KMS-2022-MAIN-6",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 10, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        },
+        {
+          "label": "Официален ключ и решение, № 10, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-6-klas-zadachi.pdf#page=1",
+          "roles": [
+            "key",
+            "solution"
+          ],
+          "documentId": "dd041175ae6e22d561b4a54df55a2cdb16558aa891371bea907d351e9d9e6211"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2022-MAIN-7-01",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 1, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2022-MAIN-7-02",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 2, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2022-MAIN-7-03",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 3, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2005-MAIN-7-02",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "4",
+      "number": "4",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 4, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Едната страна на правоъгълник е увеличена с 20%, а другата е намалена с 10%. С колко процента се е увеличило лицето на правоъгълника? Избери един отговор.",
+        "answer": "А) 8%. Верен отговор — 2 т.",
+        "solution": "Новите страни са съответно 1,2 и 0,9 пъти първоначалните. Лицето се умножава по \\(1{,}2\\cdot0{,}9=1{,}08\\), т.е. става 108% от първоначалното. Увеличението е 8%.",
+        "choices": [
+          {
+            "label": "А",
+            "text": "8%"
+          },
+          {
+            "label": "Б",
+            "text": "12%"
+          },
+          {
+            "label": "В",
+            "text": "10%"
+          },
+          {
+            "label": "Г",
+            "text": "15%"
+          }
+        ],
+        "correctChoice": "А",
+        "images": []
+      }
+    },
+    {
+      "problemId": "KMS-2005-MAIN-7-03",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "5",
+      "number": "5",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 5, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Точката \\(C\\) е от отсечката \\(AB\\), като \\(AC:BC=2:3\\). Ако точките \\(M\\) и \\(N\\) са среди съответно на \\(AB\\) и \\(BC\\) и \\(AB=20\\) cm, то колко е дължината на отсечката \\(MN\\)? Избери един отговор.",
+        "answer": "Б) 4 cm. Верен отговор — 2 т.",
+        "solution": "От \\(AC:BC=2:3\\) получаваме \\(BC=20\\cdot\\frac35=12\\) cm. Тогава \\(BM=10\\) cm и \\(BN=6\\) cm. Двете точки са върху един и същ лъч с начало \\(B\\), затова \\(MN=10-6=4\\) cm.",
+        "choices": [
+          {
+            "label": "А",
+            "text": "2"
+          },
+          {
+            "label": "Б",
+            "text": "4"
+          },
+          {
+            "label": "В",
+            "text": "5"
+          },
+          {
+            "label": "Г",
+            "text": "6"
+          }
+        ],
+        "correctChoice": "Б",
+        "images": []
+      }
+    },
+    {
+      "problemId": "KMS-2008-MAIN-7-18",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "6",
+      "number": "6",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 6, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Павел прочел 50 страници от една книга и пресметнал, че ако прочете 25% от останалите страници, ще е прочел половината от книгата. Колко страници има книгата? Избери един отговор.",
+        "answer": "Г) 150 страници. Верен отговор — 2 т.",
+        "solution": "Нека страниците са \\(x\\). След още една четвърт от останалите страници Павел ще е прочел \\(50+\\frac{x-50}{4}=\\frac{x}{2}\\). Умножаваме по 4 и получаваме \\(200+x-50=2x\\), откъдето \\(x=150\\).",
+        "choices": [
+          {
+            "label": "А",
+            "text": "80"
+          },
+          {
+            "label": "Б",
+            "text": "100"
+          },
+          {
+            "label": "В",
+            "text": "120"
+          },
+          {
+            "label": "Г",
+            "text": "150"
+          }
+        ],
+        "correctChoice": "Г",
+        "images": []
+      }
+    },
+    {
+      "problemId": "KMS-2022-MAIN-7-07",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 7, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2022-MAIN-7-08",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 8, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2022-MAIN-7-09",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 9, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 9, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2016-MAIN-7-06",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "10",
+      "number": "10",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 10, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 10, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Ако \\(3x+2y=3\\) и \\(2y-3x=2\\), то каква е стойността на израза \\(9x^2-4y^2+4y\\)? Избери един отговор.",
+        "answer": "Б) −1. Верен отговор — 2 т.",
+        "solution": "Събираме двете равенства и получаваме \\(4y=5\\). Понеже \\(3x-2y=-2\\), търсената стойност е \\((3x+2y)(3x-2y)+4y=3\\cdot(-2)+5=-1\\).",
+        "choices": [
+          {
+            "label": "А",
+            "text": "−6"
+          },
+          {
+            "label": "Б",
+            "text": "−1"
+          },
+          {
+            "label": "В",
+            "text": "5"
+          },
+          {
+            "label": "Г",
+            "text": "6"
+          }
+        ],
+        "correctChoice": "Б",
+        "images": []
+      }
+    },
+    {
+      "problemId": "KMS-2007-MAIN-7-37",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "11",
+      "number": "11",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 11, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 11, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Антон пресметнал, че се е движил със скорост 10 km/h. Той допуснал само две грешки. Пресметнал, че 1 km е равен на 600 m и че 1 час е равен на 100 min. Каква е истинската скорост, с която се е движил Антон? Избери един отговор.",
+        "answer": "Г) 3,6 km/h. Верен отговор — 3 т.",
+        "solution": "Според сметката на Антон той изминава \\(10\\cdot600=6000\\) m за 100 min. За 60 min при същата скорост изминава \\(6000\\cdot60:100=3600\\) m, тоест 3,6 km. Истинската му скорост е 3,6 km/h.",
+        "choices": [
+          {
+            "label": "А",
+            "text": "6 km/h"
+          },
+          {
+            "label": "Б",
+            "text": "5 km/h"
+          },
+          {
+            "label": "В",
+            "text": "4 km/h"
+          },
+          {
+            "label": "Г",
+            "text": "3,6 km/h"
+          }
+        ],
+        "correctChoice": "Г",
+        "images": []
+      }
+    },
+    {
+      "problemId": "KMS-2008-MAIN-7-40",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "12",
+      "number": "12",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 12, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 12, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Тест по математика се състои от 40 задачи, които носят по 1, 2 или 3 точки. Максималният брой точки, които могат да се получат от теста е 80. Какъв е максималният брой задачи с 3 точки, ако тестът съдържа задачи и от трите вида? Избери един отговор.",
+        "answer": "Б) 19. Верен отговор — 3 т.",
+        "solution": "Ако всяка задача носеше по 2 точки, сборът щеше да е \\(40\\cdot2=80\\). Затова всяка задача с 3 точки се уравновесява от една с 1 точка. Трябва да остане място и за задачи с 2 точки, така че двойките са най-много 19. Това се постига с 19 задачи по 1 точка, 2 по 2 точки и 19 по 3 точки.",
+        "choices": [
+          {
+            "label": "А",
+            "text": "18"
+          },
+          {
+            "label": "Б",
+            "text": "19"
+          },
+          {
+            "label": "В",
+            "text": "20"
+          },
+          {
+            "label": "Г",
+            "text": "21"
+          }
+        ],
+        "correctChoice": "Б",
+        "images": []
+      }
+    },
+    {
+      "problemId": "KMS-2009-MAIN-7-03",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "13",
+      "number": "13",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 13, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 13, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Ако за числата \\(a\\), \\(b\\) и \\(c\\) са изпълнени равенствата \\(\\frac{a}{b+c}=\\frac{7}{19}\\) и \\(\\frac{b}{c-a}=3\\), то на колко е равно отношението \\(a:b:c\\)? Избери един отговор.",
+        "answer": "В) \\(7:9:10\\). Верен отговор — 3 т.",
+        "solution": "Нека \\(a=7t\\) и \\(b+c=19t\\), където \\(t\\ne0\\). От второто равенство \\(b=3(c-7t)\\). След заместване \\(4c-21t=19t\\), откъдето \\(c=10t\\) и \\(b=9t\\). Следователно \\(a:b:c=7:9:10\\).",
+        "choices": [
+          {
+            "label": "А",
+            "text": "\\(8:7:9\\)"
+          },
+          {
+            "label": "Б",
+            "text": "\\(9:7:10\\)"
+          },
+          {
+            "label": "В",
+            "text": "\\(7:9:10\\)"
+          },
+          {
+            "label": "Г",
+            "text": "\\(7:8:9\\)"
+          }
+        ],
+        "correctChoice": "В",
+        "images": []
+      }
+    },
+    {
+      "problemId": "KMS-2008-MAIN-7-31",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "14",
+      "number": "14",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 14, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 14, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Коя е най-малката стойност на израза \\(a^2+b^2+c^2-ab-bc-ac\\)? Избери един отговор.",
+        "answer": "В) 0. Верен отговор — 3 т.",
+        "solution": "Удвоеният израз е \\((a-b)^2+(b-c)^2+(c-a)^2\\). Всеки квадрат е неотрицателен, а при \\(a=b=c\\) и трите са нула. Така най-малката стойност е 0.",
+        "choices": [
+          {
+            "label": "А",
+            "text": "−2"
+          },
+          {
+            "label": "Б",
+            "text": "−1"
+          },
+          {
+            "label": "В",
+            "text": "0"
+          },
+          {
+            "label": "Г",
+            "text": "1"
+          }
+        ],
+        "correctChoice": "В",
+        "images": []
+      }
+    },
+    {
+      "problemId": "KMS-2009-MAIN-7-06",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "15",
+      "number": "15",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 15, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 15, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "За числата \\(a\\) и \\(b\\) е известно, че \\(a^2+b^2=1\\). Намерете стойността на израза \\(a^6+3a^2b^2+b^6\\). Избери един отговор.",
+        "answer": "Г) 1. Верен отговор — 3 т.",
+        "solution": "Понеже \\(a^2+b^2=1\\), можем да запишем \\(3a^2b^2=3a^2b^2(a^2+b^2)\\). Тогава \\(a^6+3a^2b^2(a^2+b^2)+b^6=(a^2+b^2)^3=1\\).",
+        "choices": [
+          {
+            "label": "А",
+            "text": "4"
+          },
+          {
+            "label": "Б",
+            "text": "3"
+          },
+          {
+            "label": "В",
+            "text": "2"
+          },
+          {
+            "label": "Г",
+            "text": "1"
+          }
+        ],
+        "correctChoice": "Г",
+        "images": []
+      }
+    },
+    {
+      "problemId": "KMS-2006-MAIN-6-08",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "16",
+      "number": "16",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 16, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 16, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Точка \\(P\\) е среда на страната \\(AB\\) на успоредника \\(ABCD\\), а \\(K\\) е точка от отсечката \\(CP\\), за която \\(CK:KP=1:3\\). Каква част от лицето на \\(ABCD\\) е лицето на \\(\\triangle DKP\\)? Избери един отговор.",
+        "answer": "В) \\(\\frac38\\). Верен отговор — 3 т.",
+        "solution": "Основата \\(DC\\) и височината към нея са общи за \\(\\triangle DCP\\) и успоредника. Затова \\(S_{DCP}=\\frac12 S_{ABCD}\\). Триъгълниците \\(DKP\\) и \\(DCP\\) имат обща височина от \\(D\\) към \\(CP\\), а \\(KP:CP=3:4\\). Следователно \\(S_{DKP}=\\frac34\\cdot\\frac12 S_{ABCD}=\\frac38 S_{ABCD}\\).",
+        "choices": [
+          {
+            "label": "А",
+            "text": "\\(\\frac14\\)"
+          },
+          {
+            "label": "Б",
+            "text": "\\(\\frac34\\)"
+          },
+          {
+            "label": "В",
+            "text": "\\(\\frac38\\)"
+          },
+          {
+            "label": "Г",
+            "text": "\\(\\frac23\\)"
+          }
+        ],
+        "correctChoice": "В",
+        "images": []
+      }
+    },
+    {
+      "problemId": "VMS-2018-MAIN-6-14",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "17",
+      "number": "17",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 17, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 17, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "В правоъгълна координатна система \\(Oxy\\) с единична отсечка 1 cm са нанесени т. \\(A(-3;4)\\), т. \\(B\\) – симетрична на т. \\(A\\) спрямо ординатната ос \\(Oy\\) и т. \\(C\\) – симетрична на т. \\(B\\) спрямо началото на координатната система. Намерете лицето на повърхнината на тялото, получено при въртенето на \\(\\triangle ABC\\) около страната \\(AC\\). Избери един отговор.",
+        "answer": "Б) \\(96\\pi\\) cm². Верен отговор — 3 т.",
+        "solution": "Симетричните точки са \\(B(3;4)\\) и \\(C(-3;-4)\\). Катетите са \\(AB=6\\) cm и \\(AC=8\\) cm, а хипотенузата е \\(BC=\\sqrt{6^2+8^2}=10\\) cm. При въртене около \\(AC\\) се получава конус с радиус 6 cm и образуваща 10 cm. Лицето на цялата му повърхнина е \\(\\pi\\cdot6^2+\\pi\\cdot6\\cdot10=96\\pi\\) cm².",
+        "choices": [
+          {
+            "label": "А",
+            "text": "\\(60\\pi\\) cm²"
+          },
+          {
+            "label": "Б",
+            "text": "\\(96\\pi\\) cm²"
+          },
+          {
+            "label": "В",
+            "text": "\\(108\\pi\\) cm²"
+          },
+          {
+            "label": "Г",
+            "text": "\\(100\\pi\\) cm²"
+          }
+        ],
+        "correctChoice": "Б",
+        "images": []
+      }
+    },
+    {
+      "problemId": "VMS-2007-MAIN-6-13",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "18",
+      "number": "18",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 18, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 18, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Ако разрежем една правилна триъгълна пирамида по един от околните и два от основните ѝ ръбове, обиколката на развивката ѝ е 18 cm. Ако я разрежем по околните ѝ ръбове, то обиколката на развивката ѝ е 30 cm. Каква е дължината на основния ръб на пирамидата? Избери един отговор.",
+        "answer": "А) 2 cm. Верен отговор — 3 т.",
+        "solution": "Всеки разрязан ръб се появява два пъти по контура на развивката. При второто разрязване трите равни околни ръба дават общо 30 cm, затова всеки е \\(30:6=5\\) cm. Ако основният ръб е \\(a\\) сантиметра, от първата развивка \\(2(5+2a)=18\\). Получаваме \\(a=2\\).",
+        "choices": [
+          {
+            "label": "А",
+            "text": "2 cm"
+          },
+          {
+            "label": "Б",
+            "text": "2,5 cm"
+          },
+          {
+            "label": "В",
+            "text": "3 cm"
+          },
+          {
+            "label": "Г",
+            "text": "3,5 cm"
+          }
+        ],
+        "correctChoice": "А",
+        "images": []
+      }
+    },
+    {
+      "problemId": "KMS-2022-MAIN-7-19",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "19",
+      "number": "19",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 19, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 19, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2022-MAIN-7-20",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "20",
+      "number": "20",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 20, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ, № 20, с. 1",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ]
+    },
+    {
+      "problemId": "ZMT-2007-MAIN-7-01",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "21",
+      "number": "21",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 21, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ и решение, № 21, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=2",
+          "roles": [
+            "key",
+            "solution"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "В 9 ч. от пристанище А към пристанище В срещу течението на река, което има скорост 3 km/h, тръгнала лодка. Два часа и двадесет минути след тръгването двигателят на лодката спрял поради повреда и на екипажа били необходими 1 h и 20 min, за да приведе отново лодката в движение. След повредата двигателят загубил част от мощността си и собствената скорост на лодката се намалила с 25%. Лодката пристигнала в В 2 h и 48 min след възобновяване на движението. Намерете собствената скорост на лодката в спокойна вода преди повредата и разстоянието между А и В, ако разстоянието, изминато преди повредата, е със 7 km повече от разстоянието, изминато след отстраняване на повредата. Напишете пълно решение с необходимите обосновки.",
+        "answer": "24 km/h и 87 km (15 т.).",
+        "solution": "Нека първоначалната скорост в спокойна вода е \\(x\\) km/h, \\(x>3\\). Скоростите срещу течението са \\(x-3\\) и \\(\\frac34x-3\\) km/h. Времената на движение с работещ двигател са \\(\\frac73\\) h и \\(\\frac{14}{5}\\) h. От разликата на изминатите разстояния получаваме\n\\[\\frac73(x-3)-\\frac{14}{5}\\left(\\frac34x-3\\right)=7.\\]\nРешението е \\(x=24\\). Преди повредата лодката е изминала \\(\\frac73\\cdot21=49\\) km, а след ремонта \\(\\frac{14}{5}\\cdot15=42\\) km. Докато двигателят не работи, течението я връща с \\(3\\cdot\\frac43=4\\) km назад. Разстоянието между пристанищата е \\(49-4+42=87\\) km.",
+        "images": []
+      }
+    },
+    {
+      "problemId": "KMS-2022-MAIN-7-22",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "22",
+      "number": "22",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 22, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ и решение, № 22, с. 2",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=2",
+          "roles": [
+            "key",
+            "solution"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2022-MAIN-7-23",
+      "paperId": "KMS-2022-MAIN-7",
+      "position": "23",
+      "number": "23",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 23, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-zadachi.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4311c3998c20907fb5a898b766a3994f5104427df4b18879929b83ec5dfe1996"
+        },
+        {
+          "label": "Официален ключ и решение, № 23, с. 3",
+          "url": "https://zanayamath.com/wp-content/uploads/sastezania/koledno-matematichesko-sastezanie/koledno-matematichesko-sastezanie-2022-7-klas-reshenia.pdf#page=3",
+          "roles": [
+            "key",
+            "solution"
+          ],
+          "documentId": "f4a3a7db7571ee225197435facc241e6c73a94369e5457f94c6a6e4bc4910457"
         }
       ]
     }
