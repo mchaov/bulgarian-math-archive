@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find complete statements for 889 keyed positions across 64 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 65 groups without it.
+Find complete statements for 889 keyed positions across 64 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 57 groups without it.
 
 ## Grading decisions
+
+- [Final 2017](../../raw/MBG/2017/final/) has a [key for all groups](../../raw/MBG/2017/final/key-6.pdf), including grade 6. The [grade 6 collection](../../raw/MBG/2013-2017/collection/collection-6.pdf#page=40) leaves the final column blank. Seek the grade 6 paper. For [grade 7](../../raw/MBG/2017/final/paper-7.pdf) read the visible pages as the PDF text layer repeats blocks.
 
 - [Autumn 2017](../../raw/MBG/2017/autumn/) has papers for grades 2–6. The [grade 5 scan](../../raw/MBG/2017/autumn/paper-5.pdf) starts at №1 without a cover. Compare the index and column 5 of the [dated key](../../raw/MBG/2017/autumn/key-5.pdf). The table begins at grade 2. Seek evidence for grade 1 and the missing papers for grades 7, 8 and 9–12.
 
