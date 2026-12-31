@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find complete statements for 889 keyed positions across 64 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 79 groups without it.
+Find complete statements for 889 keyed positions across 64 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 70 groups without it.
 
 ## Grading decisions
+
+- [Winter 2018](../../raw/MBG/2018/winter/) has only ten written questions in [grade 1](../../raw/MBG/2018/winter/paper-1.pdf). The blank cells below №10 in the first column are intentional. The other eight papers have ten choice and ten written questions each.
 
 - [Relay 2018](../../raw/MBG/2018/team/) is dated 1 July on the printed papers. The [key](../../raw/MBG/2018/team/key-4.pdf) lists grade groups by column and accepts 2 or 4 for grade 4 №5. For grade 6 №5 the full diagram is embedded as R61 on [page 1](../../raw/MBG/2018/team/paper-6.pdf#page=1). The visible page clips the lower left corner.
 
