@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 209 groups without it.
+Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 200 groups without it.
 
 ## Grading decisions
+
+- [Winter 2022](../../raw/MBG/2022/winter/) prints “9 КЛАС” on the [senior cover](../../raw/MBG/2022/winter/paper-9-12.pdf). The [key](../../raw/MBG/2022/winter/key-9-12.pdf) covers grades 5–12 and the index groups grades 9–12 under column 9. Use the numbered rows in [grade 1](../../raw/MBG/2022/winter/paper-1.pdf#page=2) and retain each example with its corresponding question.
 
 - [Relay 2022](../../raw/MBG/2022/team/) uses separate answer sheets for each group. Each of the five questions supplies a value for the next step or the final team answer. Preserve both accepted counts for №5 in grades 2, 3 and 4.
 
