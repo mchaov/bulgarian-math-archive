@@ -6,6 +6,10 @@ Read the Russian organizer's heading and the Bulgarian text together. Earlier pa
 
 For question 5 the [official solution](../../raw/MO/2012/main/solutions-4-ru.pdf#page=1) includes the complete question with 80 millimetre marks, a clarification that the first mark is zero and the answer 88 mm. Keep these together. The [separate paper](../../raw/MO/2012/main/paper-4-ru.pdf#page=1) prints 81 marks. The solution does not give a result for that wording.
 
+## Grade 4, 9 February 2020
+
+In the [organizer’s grading sheet](../../raw/MO/2020/main/solutions-4-ru.pdf#page=1), the short answer to question 7 repeats “На 12” from question 4. The worked solution for the traffic lights gives 8:04:00 to 8:04:55. Keep the printed short answer and both readings on record. Check for a jury clarification before changing the grade.
+
 ## Evidence to look for
 
 Seek official answers for the 23 papers from 2003 and 2005–2009. Verify the competition day from the organizer's calendar and check grade eligibility independently for the online and in-person sittings.
