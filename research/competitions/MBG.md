@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 173 groups without it.
+Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 164 groups without it.
 
 ## Grading decisions
+
+- [Winter 2021](../../raw/MBG/2021/winter/) uses the Bulgarian [grades 1–4 table](../../raw/MBG/2021/winter/key-1.pdf) and the [G5–G9 table](../../raw/MBG/2021/winter/key-5.pdf). The age group 9 column applies to the [grades 9–12 paper](../../raw/MBG/2021/winter/paper-9-12.pdf).
 
 - [Spring 2021](../../raw/MBG/2021/spring/) lists both 4 and 5 for [grade 4 №11](../../raw/MBG/2021/spring/key-4.pdf). The task about 15 divisors appears in all four senior groups and accepts both 324 and 144. Grades 6 and 9–12 ask for the same six possible intersection counts as [Иван Салабашев 2003 №27](../../compiled/IS/2003.json) for grades 8–9.
 
