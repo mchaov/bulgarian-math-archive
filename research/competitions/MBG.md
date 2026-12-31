@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find complete statements for 889 keyed positions across 64 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 57 groups without it.
+Find complete statements for 889 keyed positions across 64 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 48 groups without it.
 
 ## Grading decisions
+
+- [Relay 2017](../../raw/MBG/2017/team/) — Nine five-question papers dated 2 July. The mirror lists no solutions and the Bulgarian collections do not include a matching key. All answers and explanations are independent. In grade 5 №2 the count is unbounded over the integers. №3–5 specify the positive-summands reading. Grade 7 №5 follows the diagram for the third side and retains the printed CD. In grades 9–12 №4 the sum of the roots is fractional even if counted without multiplicities, so №5 has no admissible product. Check these chains against any later organizer key.
 
 - [Final 2017](../../raw/MBG/2017/final/) has a [key for all groups](../../raw/MBG/2017/final/key-6.pdf), including grade 6. The [grade 6 collection](../../raw/MBG/2013-2017/collection/collection-6.pdf#page=40) leaves the final column blank. Seek the grade 6 paper. For [grade 7](../../raw/MBG/2017/final/paper-7.pdf) read the visible pages as the PDF text layer repeats blocks.
 
