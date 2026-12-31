@@ -38,4 +38,6 @@ These locators include supplementary evidence and unresolved leads. Check the ed
 
 [Mathematics archive](https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/) · [2012](../../raw/ZMT/2012/) · [2013](../../raw/ZMT/2013/)
 
-The [2012 Yambol](../../raw/ZMT/2012/2012_yambol_atanas_radev-0b105d138d.pdf) and [2013 Plovdiv](../../raw/ZMT/2013/2013_zmaths_reshenia_temi-acbc49a683.pdf) volumes include statements and solutions for grades 8–12.
+The [2012 Yambol](../../raw/ZMT/2012/2012_yambol_atanas_radev-0b105d138d.pdf) and [2013 Plovdiv](../../raw/ZMT/2013/2013_zmaths_reshenia_temi-acbc49a683.pdf) volumes include statements and solutions for grades 8–12. Grade 8 ran on 28–29 January 2012 and 26–27 January 2013. Grades 9–12 began one day earlier in each year.
+
+In the Ministry PDFs the grade 8 papers start on page 1 in 2012 and page 2 in 2013. Grades 9–12 occupy pages 5–8 in both volumes. Their solutions start on page 10 in 2012 and page 9 in 2013. The 2012 solutions to 10.4 and 12.4 refer to 9.4 and 11.4 respectively.
