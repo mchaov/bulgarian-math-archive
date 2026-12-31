@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 182 groups without it.
+Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 173 groups without it.
 
 ## Grading decisions
+
+- [Spring 2021](../../raw/MBG/2021/spring/) lists both 4 and 5 for [grade 4 №11](../../raw/MBG/2021/spring/key-4.pdf). The task about 15 divisors appears in all four senior groups and accepts both 324 and 144. Grades 6 and 9–12 ask for the same six possible intersection counts as [Иван Салабашев 2003 №27](../../compiled/IS/2003.json) for grades 8–9.
 
 - The [12 June 2021 semifinal](../../raw/MBG/2021/semi/) has separate answer and solution tables for each group. In [grade 8, rows 17–19](../../raw/MBG/2021/semi/key-8.pdf#page=2), the worked solutions supply the results. For №17 the two numbers are 25 and 76, so the requested count is 2.
 
