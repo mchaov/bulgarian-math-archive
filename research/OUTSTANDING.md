@@ -36,6 +36,7 @@ The [review queue](tracking.json) contains 454 papers and 2,378 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
+- MBG · 2019 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2019-final-9-12-klas-reshenia.pdf>
 
 ## Hosts awaiting approval
 
