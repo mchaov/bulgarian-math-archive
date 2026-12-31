@@ -6,7 +6,7 @@ Generated from the current catalogs and research records. Run npm run report aft
 
 The [paper registers](../sources/papers/) identify 1,420 unresolved positions and 96 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 460 papers and 2,210 known positions. Of these, 67 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 449 papers and 2,210 known positions. Of these, 67 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -207,17 +207,6 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [KMS-2015-MAIN-4](competitions/KMS.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10а, 10б |
 | [KMS-2016-MAIN-6](competitions/KMS.md) | reviewed | 10 |
 | [KMS-2018-MAIN-5](competitions/KMS.md) | inaccessible | Unconfirmed |
-| [KMS-2019-MAIN-1](competitions/KMS.md) | inaccessible | Unconfirmed |
-| [KMS-2019-MAIN-10](competitions/KMS.md) | located | Unconfirmed |
-| [KMS-2019-MAIN-11-12](competitions/KMS.md) | inaccessible | Unconfirmed |
-| [KMS-2019-MAIN-2](competitions/KMS.md) | located | Unconfirmed |
-| [KMS-2019-MAIN-3](competitions/KMS.md) | located | Unconfirmed |
-| [KMS-2019-MAIN-4](competitions/KMS.md) | located | Unconfirmed |
-| [KMS-2019-MAIN-5](competitions/KMS.md) | located | Unconfirmed |
-| [KMS-2019-MAIN-6](competitions/KMS.md) | located | Unconfirmed |
-| [KMS-2019-MAIN-7](competitions/KMS.md) | located | Unconfirmed |
-| [KMS-2019-MAIN-8](competitions/KMS.md) | located | Unconfirmed |
-| [KMS-2019-MAIN-9](competitions/KMS.md) | located | Unconfirmed |
 | [KMS-2023-MAIN-7](competitions/KMS.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
 | [KMS-2026-MAIN-3](competitions/KMS.md) | incomplete | Unconfirmed |
 | [KP-2009-TEAM-6](competitions/KP.md) | reviewed | 1 |

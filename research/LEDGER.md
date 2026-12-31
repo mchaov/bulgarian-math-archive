@@ -4,7 +4,7 @@ One answer key can help verify an entire paper. Start with an example below or [
 
 ## Where you can help
 
-**622 papers** need more evidence. The gaps affect **3,444 numbered questions or subparts**. Some papers still lack a confirmed list of questions.
+**611 papers** need more evidence. The gaps affect **3,444 numbered questions or subparts**. Some papers still lack a confirmed list of questions.
 
 | What you can help with | Papers | Questions or subparts | Competition brief and example paper ID |
 | --- | ---: | ---: | --- |
@@ -12,7 +12,7 @@ One answer key can help verify an entire paper. Start with an example below or [
 | Confirm the event date or period from an organizer’s notice | 289 | 1,001 | [Международна олимпиада по математика](competitions/IMO.md) · `IMO-1994-SELECTION` |
 | Find an official answer key for the exact paper | 3 | 33 | [Коледно](competitions/KMS.md) · `KMS-2023-MAIN-7` |
 | Supply a clearer copy or an official correction | 45 | 103 | [Великденско](competitions/VMS.md) · `VMS-2015-DZI-12` |
-| Find a complete paper to confirm its question numbers | 111 | Unknown | [Европейско кенгуру](competitions/EK.md) · `EK-2015-REG-1` |
+| Find a complete paper to confirm its question numbers | 100 | Unknown | [Европейско кенгуру](competitions/EK.md) · `EK-2015-REG-1` |
 
 A paper can appear in several rows. Each question or subpart counts once per paper, even if both the register and the review queue list it. The totals exclude closed investigations and make no estimate for unknown numbering.
 

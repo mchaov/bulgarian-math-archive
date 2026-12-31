@@ -24,9 +24,17 @@ The [Pleven archive](https://smb-pleven.com/?page_id=207) lists the [paper and g
 
 The [grade 6 key](../../raw/KMS/2022/KMS-2022-6-key-zanaya.pdf) gives the required results for the three “other” choices and a worked solution for question 10. On page 1 of the [grade 7 key](../../raw/KMS/2022/KMS-2022-7-key-zanaya.pdf) the dark cells are answers for 1–18. Read 19–20 below the grid and 21–23 on pages 2–3. Grade 7 question 4 uses the existing KMS 2005 ID. The same calculation also appears as KP-2005-IND-6-09. Both published IDs remain stable.
 
+## December 2019
+
+The [Заная archive](../../raw/KMS/2019/) supplies eleven papers. The two senior links show identical pages for grades 11–12. Preserve all four files under one paper. The [grade 7 paper](../../raw/KMS/2019/KMS-2019-7-paper-zanaya.pdf) prints 14 December. On [page 2 of its key](../../raw/KMS/2019/KMS-2019-7-key-zanaya.pdf#page=2) the dark cells are answers. Keep the separately graded parts of 19 and 20.
+
+The [grade 4 header](../../raw/KMS/2019/KMS-2019-4-paper-zanaya.pdf) prints 15 December 2018. Question 10 and its [worked solution](../../raw/KMS/2019/KMS-2019-4-key-zanaya.pdf) place the fifth birthday in the past and the sixth on 25 December 2019. The 2018 paper is a different set dated 8 December. Use 15 December 2019 here.
+
+The [first-grade key](../../raw/KMS/2019/KMS-2019-1-key-zanaya.pdf) assigns four points to question 3 with no finished drawing. The independent explanation follows the mirror axis and dotted lines. Check against a marked copy if found.
+
 ## Evidence to look for
 
-Recover the end of 2016 grade 6 question 10. Verify the 2015 grade 4 date. Recover the [2023 grade 7 key](https://smb-pleven.com/?page_id=207) to grade choices 1–20 and check the independent solutions for 21–22. The [Plovdiv copy](../../raw/KMS/2023/7.klas-2023-698f662085.pdf) contains only the questions. Check the [2007 grade 1 picture paper](../../raw/KMS/2007/KMS2007_1-_kl-9318b2bd1c.pdf) against the original instructions for the books, number wheels and house (1, 7 and 9). Verify the independent solutions for the other seven tasks when a key is available. Check older primary keys, particularly 2009–2016, and the 2006–2008 English papers. Revisit the 2019 links and seek evidence of editions for 2020 and 2021 before assigning positions.
+Recover the end of 2016 grade 6 question 10. Verify the 2015 grade 4 date. Recover the [2023 grade 7 key](https://smb-pleven.com/?page_id=207) to grade choices 1–20 and check the independent solutions for 21–22. The [Plovdiv copy](../../raw/KMS/2023/7.klas-2023-698f662085.pdf) contains only the questions. Check the [2007 grade 1 picture paper](../../raw/KMS/2007/KMS2007_1-_kl-9318b2bd1c.pdf) against the original instructions for the books, number wheels and house (1, 7 and 9). Verify the independent solutions for the other seven tasks when a key is available. Check older primary keys, particularly 2009–2016, and the 2006–2008 English papers. Seek evidence of editions for 2020 and 2021 before assigning positions.
 
 ## Where to check
 
