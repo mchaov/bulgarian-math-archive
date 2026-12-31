@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find complete statements for 889 keyed positions across 64 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 88 groups without it.
+Find complete statements for 889 keyed positions across 64 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 79 groups without it.
 
 ## Grading decisions
+
+- [Relay 2018](../../raw/MBG/2018/team/) is dated 1 July on the printed papers. The [key](../../raw/MBG/2018/team/key-4.pdf) lists grade groups by column and accepts 2 or 4 for grade 4 №5. For grade 6 №5 the full diagram is embedded as R61 on [page 1](../../raw/MBG/2018/team/paper-6.pdf#page=1). The visible page clips the lower left corner.
 
 - [Spring 2018](../../raw/MBG/2018/spring/) includes handwritten entries in the [answer table](../../raw/MBG/2018/spring/key-9-12.pdf) for grade 5 №18, grade 8 №20 and grades 9–12 №17 and №20. The last column covers the whole senior group. For senior №20 the symbol before “2−25” is unreadable in all nine copies. The answer is independently derived from the [paper](../../raw/MBG/2018/spring/paper-9-12.pdf#page=3).
 
