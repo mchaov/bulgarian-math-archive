@@ -662,7 +662,6 @@
         }
       ],
       "correctChoice": "Б",
-      "solution": "Една такава стойност е \\(a=1\\) – тогава уравнението е линейно и има точно един корен. Ако \\(a\\ne1\\), то уравнението е квадратно и има един (двоен) корен точно когато дискриминантата му е 0, т.е. \\((a-4)^2-4(a-1)(a+7)=0\\). Положителен корен на последното квадратно уравнение (относно \\(a\\)) е \\(a=2\\).",
       "images": []
     },
     {
@@ -1101,7 +1100,7 @@
         }
       ],
       "correctChoice": "В",
-      "solution": "Нека \\(M=AD\\times BC\\). От \\(CD\\parallel AB\\) и \\(CD=\\dfrac12AB\\) следва, че \\(CD\\) е средна отсечка в \\(\\triangle ABM\\), т.е. \\(C\\) и \\(D\\) са среди съответно на \\(BM\\) и \\(AM\\). В \\(\\triangle ABM\\) медианата \\(AM\\) е и височина, следователно \\(AB=AM\\) и \\(S_{ACM}=S_{ABC}=\\dfrac12 AC\\cdot BC=6\\). Медианата \\(CD\\) на \\(\\triangle ACM\\) разполовява лицето му, следователно \\(S_{ACD}=\\dfrac12S_{ACM}=3\\). Накрая \\(S_{ABCD}=S_{ABC}+S_{ACD}=6+3=9\\).",
+      "solution": "Нека продълженията на \\(AD\\) и \\(BC\\) се пресичат в \\(M\\). Понеже \\(CD\\parallel AB\\) и \\(CD=\\frac12 AB\\), точките \\(C\\) и \\(D\\) са среди на \\(BM\\) и \\(AM\\). От \\(AM=2AD=AB\\) следва, че триъгълникът \\(ABM\\) е равнобедрен и медианата \\(AC\\) е височина. Затова \\(S_{ABC}=S_{ACM}=\\frac12\\cdot4\\cdot3=6\\). Медианата \\(CD\\) разделя \\(\\triangle ACM\\) на две равнолицеви части, така че \\(S_{ACD}=3\\) и \\(S_{ABCD}=6+3=9\\).",
       "images": [
         {
           "assetId": "CH-1998-MAIN-9-11-29-solution.png",
@@ -1289,7 +1288,7 @@
           }
         ],
         "correctChoice": "А",
-        "solution": "От \\(\\triangle PND\\sim\\triangle ABD\\) имаме \\(\\dfrac{PN}{AB}=\\dfrac{PD}{AD}\\), откъдето \\(PN=\\dfrac{PD}{AD}\\cdot AB\\). Аналогично \\(PM=\\dfrac{PC}{PB}\\cdot AB\\). От \\(\\triangle PAB\\sim\\triangle PDC\\) имаме \\(\\dfrac41=\\dfrac{AB}{DC}=\\dfrac{PA}{PD}=\\dfrac{PD+AD}{PD}=1+\\dfrac{AD}{PD}\\), а тогава \\(\\dfrac{AD}{PD}=3\\), т.е. \\(\\dfrac{PD}{AD}=\\dfrac13\\). Оттук намираме \\(PN=\\dfrac13AB\\). Аналогично \\(PM=\\dfrac13AB\\). Накрая \\(MN=PN+PM=\\dfrac23AB=\\dfrac83\\).",
+        "solution": "От \\(\\triangle PND\\sim\\triangle ABD\\) имаме \\(\\dfrac{PN}{AB}=\\dfrac{PD}{AD}\\), откъдето \\(PN=\\dfrac{PD}{AD}\\cdot AB\\). От \\(\\triangle PAB\\sim\\triangle PDC\\) имаме \\(\\dfrac41=\\dfrac{AB}{DC}=\\dfrac{PA}{PD}=\\dfrac{PD+AD}{PD}=1+\\dfrac{AD}{PD}\\), а тогава \\(\\dfrac{AD}{PD}=3\\), т.е. \\(\\dfrac{PD}{AD}=\\dfrac13\\). Оттук намираме \\(PN=\\dfrac13AB\\). Аналогично \\(PM=\\dfrac13AB\\). Накрая \\(MN=PN+PM=\\dfrac23AB=\\dfrac83\\).",
         "images": [
           {
             "assetId": "CH-1998-MAIN-9-11-21-solution.png",
@@ -1913,8 +1912,8 @@
       "position": "98–16",
       "number": "98–16",
       "primary": true,
-      "answerBasis": "official-solution",
-      "solutionBasis": "official-solution",
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
       "citations": [
         {
           "label": "Условие, с. 3",
@@ -1933,10 +1932,10 @@
           "documentId": "b9962e5808c783e7ba99cc8553a77e3e56dd993baf42307c4e727e456fa00af7"
         },
         {
-          "label": "Решение и отговор 98–16, с. 3",
+          "label": "Отговор Б в решенията, с. 3",
           "url": "https://zanayamath.com/wp-content/uploads/sastezania/chernorizets-hrabar/chernorizets-hrabar-1998-9-10-klas-reshenia.pdf#page=3",
           "roles": [
-            "solution"
+            "key"
           ],
           "documentId": "3d33982207c32a834563b2a5e84adcf18550c9c7fce2a47ffc5724b431ba656b"
         }

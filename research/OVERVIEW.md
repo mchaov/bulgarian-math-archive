@@ -12,10 +12,10 @@ The archive monitors 25 competitions and has published material for 21. Closed i
 
 | Answer | Explanation | Appearances |
 | --- | --- | ---: |
-| official-key | official-solution | 4,750 |
-| official-key | best-effort | 26,092 |
+| official-key | official-solution | 4,749 |
+| official-key | best-effort | 26,098 |
 | official-key | unavailable | 385 |
-| official-solution | official-solution | 5,675 |
+| official-solution | official-solution | 5,670 |
 | best-effort | best-effort | 2,579 |
 | unavailable | unavailable | 1 |
 
