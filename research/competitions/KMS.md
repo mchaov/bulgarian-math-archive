@@ -32,6 +32,10 @@ The [grade 4 header](../../raw/KMS/2019/KMS-2019-4-paper-zanaya.pdf) prints 15 D
 
 The [first-grade key](../../raw/KMS/2019/KMS-2019-1-key-zanaya.pdf) assigns four points to question 3 with no finished drawing. The independent explanation follows the mirror axis and dotted lines. Check against a marked copy if found.
 
+## Grade 5, 8 December 2018
+
+The [Заная paper](../../raw/KMS/2018/KMS-2018-5-paper-zanaya.pdf) supplies all ten questions. Use the same shaded grid for 6 and 7. The [Заная key](../../raw/KMS/2018/KMS-2018-5-key-zanaya.pdf) and [math-bg key](../../raw/KMS/2018/KMS-2018-5-klas-OTG-7c1baee6de.pdf) agree on the nine test answers and the grading of the two square sizes in 10.
+
 ## Evidence to look for
 
 Recover the end of 2016 grade 6 question 10. Verify the 2015 grade 4 date. Recover the [2023 grade 7 key](https://smb-pleven.com/?page_id=207) to grade choices 1–20 and check the independent solutions for 21–22. The [Plovdiv copy](../../raw/KMS/2023/7.klas-2023-698f662085.pdf) contains only the questions. Check the [2007 grade 1 picture paper](../../raw/KMS/2007/KMS2007_1-_kl-9318b2bd1c.pdf) against the original instructions for the books, number wheels and house (1, 7 and 9). Verify the independent solutions for the other seven tasks when a key is available. Check older primary keys, particularly 2009–2016, and the 2006–2008 English papers. Seek evidence of editions for 2020 and 2021 before assigning positions.
