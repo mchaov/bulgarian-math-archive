@@ -18,9 +18,19 @@ The [organizer’s notice](https://www.bulgarian-kangaroo.eu/campaign-2016.htm) 
 
 The [Ministry volume](../../raw/EK/2015/kenguru_2015-6d6dfbbf13.pdf) contains all 186 regular positions. Grades 1, 2, 3–4, 5–6, 7–8, 9–10 and 11–12 have keys on PDF pages 4, 9, 14, 19, 24, 29 and 34 respectively. Each group uses its own option order. The keys give letters only. Explanations in the archive are independent.
 
+## Regional round, 23 March 2013
+
+All 246 labels in the [Pleven key](../../raw/EK/2013/supplementary/EK-2013-REG-pleven-key.doc) match the [Ministry tables on pages 36–38](../../raw/EK/2013/REG/combined.pdf#page=36), including all three adapted groups.
+
+## Regional round, 22 March 2008
+
+The [grade 7 link](../../raw/EK/2008/REG/key-zanaya-7.pdf) and [grade 11 link](../../raw/EK/2008/REG/key-zanaya-11.pdf) on Заная give the same six rows with 162 answers. Match by row and number. Neither copy covers the adapted papers.
+
+The [grade 2 darts question](../../raw/EK/2008/REG/2-paper.pdf#page=3) requires two hits and gives B (6). [Grades 3–4, question 19](../../raw/EK/2008/REG/3-4-paper.pdf#page=3) and [grades 5–6, question 16](../../raw/EK/2008/REG/5-6-paper.pdf#page=3) omit that restriction and give D (9). Counting a miss as zero adds three possible totals of 0, 2 and 3.
+
 ## Evidence to look for
 
-Seek the grade 9–10 statements from 2007 and the three adapted papers from 2019. Check the two regional records from 2008 against complete originals. Compare the 2013 regional key with the ministry copy on pages 36–38.
+Seek the grade 9–10 statements from 2007 and the three adapted papers from 2019. Seek the adapted regional keys for grades 7–9 and 10–12 from 2008.
 
 ## Where to check
 
