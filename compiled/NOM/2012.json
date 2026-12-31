@@ -82,7 +82,7 @@
       "responseType": "written",
       "statement": "Дадени са полиномите \\(f(x)=x^3+ax+b\\) и \\(g(x)=x^3+a^2x^2+b^2\\), където \\(a\\) и \\(b\\) са реални параметри. Да се намерят всички стойности на \\(a\\) и \\(b\\), за които точно едно от числата \\(-2,-1\\) и \\(1\\) е общ корен за \\(f(x)\\) и \\(g(x)\\).",
       "answer": "\\(a=0\\) или \\(a=-1\\), като съответно \\(b=1\\) или \\(b=0\\).",
-      "solution": "Тъй като \\(g(1)=1+a^2+b^2>0\\), общият корен не може да бъде \\(1\\). Да допуснем, че \\(-2\\) е общ корен на \\(f(x)\\) и \\(g(x)\\). Тогава \\(f(-2)=-8-2a+b=0\\) и \\(g(2)=-8+4a^2+b^2=0\\), откъдето последовотелно получаваме \\(b=2(a+4)\\), \\(4a^2+4(a+4)^2=8\\iff a^2+4a+7=0\\). Тъй като последното уравнение няма реални решения, и \\(-2\\) не може да бъде общ корен на \\(f(x)\\) и \\(g(x)\\).\n\nАко \\(-1\\) е общия корен, имаме \\(f(-1)=-1-a+b=0\\) и \\(g(-1)=-1+a^2+b^2=0\\), откъдето \\(b=a+1\\), \\(a^2+(a+1)^2=1\\iff2a^2+2a=0\\), т.е. \\(a=0\\) или \\(a=-1\\), като съответно \\(b=1\\) или \\(b=0\\).",
+      "solution": "Тъй като \\(g(1)=1+a^2+b^2>0\\), общият корен не може да бъде \\(1\\). Да допуснем, че \\(-2\\) е общ корен на \\(f(x)\\) и \\(g(x)\\). Тогава \\(f(-2)=-8-2a+b=0\\) и \\(g(-2)=-8+4a^2+b^2=0\\), откъдето последователно получаваме \\(b=2(a+4)\\), \\(4a^2+4(a+4)^2=8\\iff a^2+4a+7=0\\). Тъй като последното уравнение няма реални решения, и \\(-2\\) не може да бъде общ корен на \\(f(x)\\) и \\(g(x)\\).\n\nАко \\(-1\\) е общ корен, имаме \\(f(-1)=-1-a+b=0\\) и \\(g(-1)=-1+a^2+b^2=0\\), откъдето \\(b=a+1\\), \\(a^2+(a+1)^2=1\\iff2a^2+2a=0\\), т.е. \\(a=0\\) или \\(a=-1\\), като съответно \\(b=1\\) или \\(b=0\\).",
       "images": []
     },
     {
@@ -131,7 +131,7 @@
       "responseType": "written",
       "statement": "Дадена е компания от \\(n\\) души (\\(n\\) е нечетно естествено число), в която има поне двама, които не се познават, и всички имат един и същ брой познати. Колко най-малко хора трябва да си тръгнат, за да остане група, в която всеки двама се познават.",
       "answer": "Мощността на максимална клика не надхвърля \\((n-1)/2\\).",
-      "solution": "На езика на графите тази задача се формулира така: Даден е регулярен граф \\(G\\) с \\(n\\) върха (\\(n\\) е нечетно), различен от пълния граф. Каква е максималната възможна мощност на клика в \\(G\\)?\n\nДа допуснем, че в \\(G\\) съществува клика \\(C\\) с мощност \\((n+1)/2\\). Допълнителният граф \\(\\overline G\\) е също регулярен като \\(C\\) е антиклика. Ако от всеки връх на \\(\\overline G\\) излизат \\(\\overline d=n-1-d\\) ребра, то общият брой на ребрата, излизащи от \\(C\\) е \\((n+1)\\overline d/2\\). Този брой трябва да е равен на броя на ребрата, влизащи във \\(G-C\\). Това е невъзможно, тъй като сумата от степените на върховете в \\(G-C\\) е \\(\\overline d(n-1)/2\\). Следователно мощността на максимална клика не надхвърля \\((n-1)/2\\).\n\nДа конструираме пример на регулярен граф с клика с мощност \\((n-1)/2\\). Нека \\(n=4k+1\\). Да означим върховете с \\(\\{x_1,\\ldots,x_{2k},y_1,\\ldots,y_{2k},z\\}\\). Върху върховете \\(x_1,\\ldots,x_{2k}\\) от една страна и върху \\(y_1,\\ldots,y_{2k}\\) от друга, са построени \\(2k\\)-клики. Добавени са и ребрата \\(zy_1,\\ldots,zy_k,zx_1,\\ldots,zx_k\\), както и \\(x_{k+1}y_{k+1},\\ldots,x_{2k}y_{2k}\\).\n\nНека \\(n=4k+3\\). \\(G\\) се получава като обединение на \\((2k+1)\\)-клика и \\((2k+2)\\)-клика, от която е изтрит 1-фактор (множество от ребра, съдържащо всеки връх точно веднъж).",
+      "solution": "На езика на графите тази задача се формулира така: Даден е регулярен граф \\(G\\) с \\(n\\) върха (\\(n\\) е нечетно), различен от пълния граф. Каква е максималната възможна мощност на клика в \\(G\\)?\n\nДа допуснем, че в \\(G\\) съществува клика \\(C\\) с мощност \\((n+1)/2\\). Допълнителният граф \\(\\overline G\\) е също регулярен като \\(C\\) е антиклика. Ако от всеки връх на \\(\\overline G\\) излизат \\(\\overline d=n-1-d\\) ребра, то общият брой на ребрата, излизащи от \\(C\\) е \\((n+1)\\overline d/2\\). Този брой трябва да е равен на броя на ребрата, влизащи във \\(G-C\\). Това е невъзможно, тъй като сумата от степените на върховете в \\(G-C\\) е \\(\\overline d(n-1)/2\\). Следователно мощността на максимална клика не надхвърля \\((n-1)/2\\).\n\nДа конструираме пример на регулярен граф с клика с мощност \\((n-1)/2\\). Нека \\(n=4k+1\\). Да означим върховете с \\(\\{x_1,\\ldots,x_{2k},y_1,\\ldots,y_{2k},z\\}\\). Върху върховете \\(x_1,\\ldots,x_{2k}\\) от една страна и върху \\(y_1,\\ldots,y_{2k}\\) от друга, са построени \\(2k\\)-клики. Добавени са и ребрата \\(zy_1,\\ldots,zy_k,zx_1,\\ldots,zx_k\\), както и \\(x_{k+1}y_{k+1},\\ldots,x_{2k}y_{2k}\\).\n\nНека \\(n=4k+3\\). \\(G\\) се получава като обединение на \\((2k+1)\\)-клика и \\((2k+2)\\)-клика, от която е изтрит 1-фактор (множество от ребра, съдържащо всеки връх точно веднъж).\n\nСледователно могат да останат най-много \\((n-1)/2\\) души. Това означава, че трябва да си тръгнат поне \\(n-(n-1)/2=(n+1)/2\\) души. Конструкциите показват, че тази граница се достига.\n\nОценяване. За отговора се дава 1 т., за доказване на горната граница 3 т. и за конструкциите 3 т.",
       "images": []
     },
     {
@@ -178,9 +178,9 @@
       "isWordProblem": false,
       "topic": "Ъглополовяща и ортоцентър",
       "responseType": "written",
-      "statement": "В остроъгълен \\(\\triangle ABC\\) с ортоцентър \\(H\\), ъглополовящата на \\(\\angle ACB\\) пресича \\(HM\\), където \\(M\\) е среда на \\(AB\\), в точка \\(T\\).\n\nа) Да се докаже, че \\(\\frac{HT}{TM}=\\frac{2\\cos\\gamma}{1-\\cos\\gamma}\\), където \\(\\gamma=\\angle ACB\\).\n\nб) Ако \\(P\\) е петата на перпендикуляра от \\(T\\) към \\(BC\\), да се намери \\(\\angle HPC\\).\n\nв) Да се докаже, че \\(H\\) лежи на отсечката с краища петите на перпендикулярите от \\(T\\) към \\(AC\\) и \\(BC\\).",
-      "answer": "а) \\(\\frac{HT}{TM}=\\frac{2\\cos\\gamma}{1-\\cos\\gamma}\\). б) \\(\\angle HPC=\\frac{\\gamma}{2}\\). в) \\(\\angle PHR=180^\\circ\\).",
-      "solution": "а) Нека \\(K\\) е средата на дъгата \\(\\widehat{AB}\\), не съдържаща точка \\(C\\). Тогава \\(KM\\perp AB\\) и \\(\\triangle CHT\\sim\\triangle KMT\\). Следователно \\(\\frac{HT}{TM}=\\frac{CH}{KM}=\\frac{2R\\cos\\gamma}{R-R\\cos\\gamma}=\\frac{2\\cos\\gamma}{1-\\cos\\gamma}\\).\n\nв) Ако \\(Q\\) е петата на перпендикуляра от \\(M\\) към \\(BC\\), то \\(Q\\) е среда на \\(BA_1\\) (\\(AA_1\\perp BC\\)). Тогава \\(\\frac{PQ}{PA_1}=\\frac{MT}{TH}\\), откъдето \\(PA_1=\\frac{2BA_1\\cos\\gamma}{1+\\cos\\gamma}\\). Тъй като \\(HA_1=BA_1\\operatorname{cotg}\\gamma\\), от \\(\\triangle PHA_1\\) намираме \\(\\operatorname{tg}\\angle HPA_1=\\operatorname{tg}\\frac{\\gamma}{2}\\) и следователно \\(\\angle HPC=\\frac{\\gamma}{2}\\).\n\nб) Ако \\(R\\) е петата на перпендикуляра от \\(T\\) към \\(AC\\), както в а) намираме \\(\\angle HRC=\\frac{\\gamma}{2}\\). Тогава от четириъгълника \\(RHPC\\) намираме \\(\\angle PHR=180^\\circ\\).",
+      "statement": "В остроъгълен \\(\\triangle ABC\\) с ортоцентър \\(H\\) и среда \\(M\\) на страната \\(AB\\) ъглополовящата на \\(\\angle ACB\\) пресича \\(HM\\) в точка \\(T\\). Да се докаже, че:\n\nа) \\(\\frac{HT}{TM}=\\frac{2\\cos\\gamma}{1-\\cos\\gamma}\\), където \\(\\gamma=\\angle ACB\\).\n\nб) \\(H\\) лежи на отсечката с краища петите на перпендикулярите от \\(T\\) към \\(AC\\) и \\(BC\\).",
+      "answer": "а) \\(\\frac{HT}{TM}=\\frac{2\\cos\\gamma}{1-\\cos\\gamma}\\). б) \\(\\angle PHR=180^\\circ\\), т.е. \\(H\\) лежи на отсечката \\(PR\\).",
+      "solution": "а) Нека \\(K\\) е средата на дъгата \\(\\widehat{AB}\\), не съдържаща точка \\(C\\). Тогава \\(KM\\perp AB\\) и \\(\\triangle CHT\\sim\\triangle KMT\\). Следователно \\(\\frac{HT}{TM}=\\frac{CH}{KM}=\\frac{2R\\cos\\gamma}{R-R\\cos\\gamma}=\\frac{2\\cos\\gamma}{1-\\cos\\gamma}\\).\n\nб) Нека \\(A_1\\), \\(P\\) и \\(Q\\) са петите на перпендикулярите съответно от \\(A\\), \\(T\\) и \\(M\\) към \\(BC\\). Тогава \\(\\frac{PQ}{PA_1}=\\frac{TM}{TH}\\). Понеже \\(Q\\) е среда на \\(BA_1\\), от а) следва, че \\(PA_1=\\frac{BA_1\\cos\\gamma}{1+\\cos\\gamma}\\). Тъй като \\(HA_1=BA_1\\operatorname{cotg}\\gamma\\), от \\(\\triangle PHA_1\\) намираме \\(\\operatorname{cotg}\\angle HPA_1=\\operatorname{tg}\\frac{\\gamma}{2}\\) и следователно \\(\\angle HPC=90^\\circ-\\frac{\\gamma}{2}\\).\n\nАналогично, ако \\(R\\) е петата на перпендикуляра от \\(T\\) към \\(AC\\), то \\(\\angle HRC=90^\\circ-\\frac{\\gamma}{2}\\). Тогава от четириъгълника \\(RHPC\\) получаваме \\(\\angle PHR=180^\\circ\\).\n\nОценяване. За а) се дават 2 т., а за б) 5 т.",
       "images": []
     },
     {
@@ -1219,7 +1219,7 @@
       "responseType": "written",
       "statement": "Да се реши уравнението: \\(\\frac{x^2+2x+1}{x^2+2x+2}+\\frac{x^2+2x+2}{x^2+2x+3}=\\frac76\\) 7 точки",
       "answer": "x₁ = 0, x₂ = −2.",
-      "solution": "x² + x + 2 = a > 0\n\n...\n\n(2a² − 1)6 = 7(a² + a)\n\na₁,₂ = (7 ± 13)/10 4 точки\n\na₁ = 2\n\na₂ = −3/5, a₂ < 0\n\n⇒ a₂ не е решение\n\nx(x + 2) = 0\n\nx₁ = 0\n\nx₂ = −2 3 точки",
+      "solution": "a = x² + 2x + 2 = (x + 1)² + 1 > 0\n\n\\(\\frac{a-1}{a}+\\frac{a}{a+1}=\\frac76\\)\n\n(2a² − 1)6 = 7(a² + a)\n\na₁,₂ = (7 ± 13)/10 4 точки\n\na₁ = 2\n\na₂ = −3/5, a₂ < 0\n\n⇒ a₂ не е решение\n\nx(x + 2) = 0\n\nx₁ = 0\n\nx₂ = −2 3 точки",
       "images": []
     },
     {
@@ -2379,7 +2379,23 @@
       "credit": "Петър Бойваленков",
       "citations": [
         {
-          "label": "Условие, с. 12",
+          "label": "МОН · 9. клас, втори ден, № 4, с. 1",
+          "url": "https://www.mon.bg/nfs/2018/01/2012math_9april.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6669c33466fbaf4d72179f1e11f1329674b6e4b1099a6747edd52d48ff5c8a68"
+        },
+        {
+          "label": "МОН · решение на № 9.4, с. 2",
+          "url": "https://www.mon.bg/nfs/2018/01/2012math_9_12kl_reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "53b5109df652987b437df0034cafd1fbf507233de5c20ef77abea98e3e0cc185"
+        },
+        {
+          "label": "Сборник · Условие, с. 12",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=12",
           "roles": [
             "question"
@@ -2387,7 +2403,7 @@
           "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
         },
         {
-          "label": "Решение, с. 91",
+          "label": "Сборник · Решение, с. 91",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=91",
           "roles": [
             "solution"
@@ -2395,7 +2411,7 @@
           "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
         },
         {
-          "label": "Решение, с. 92",
+          "label": "Сборник · Решение, с. 92",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=92",
           "roles": [
             "solution"
@@ -2415,7 +2431,31 @@
       "credit": "Петър Бойваленков",
       "citations": [
         {
-          "label": "Условие, с. 12",
+          "label": "МОН · 10. клас, втори ден, № 4, с. 2",
+          "url": "https://www.mon.bg/nfs/2018/01/2012math_9april.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6669c33466fbaf4d72179f1e11f1329674b6e4b1099a6747edd52d48ff5c8a68"
+        },
+        {
+          "label": "МОН · решение на № 9.4, с. 2",
+          "url": "https://www.mon.bg/nfs/2018/01/2012math_9_12kl_reshenia.pdf#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "53b5109df652987b437df0034cafd1fbf507233de5c20ef77abea98e3e0cc185"
+        },
+        {
+          "label": "МОН · препратка за № 10.4, с. 4",
+          "url": "https://www.mon.bg/nfs/2018/01/2012math_9_12kl_reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "53b5109df652987b437df0034cafd1fbf507233de5c20ef77abea98e3e0cc185"
+        },
+        {
+          "label": "Сборник · Условие, с. 12",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=12",
           "roles": [
             "question"
@@ -2423,7 +2463,7 @@
           "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
         },
         {
-          "label": "Решение, с. 93",
+          "label": "Сборник · Решение, с. 93",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=93",
           "roles": [
             "solution"
@@ -2431,7 +2471,7 @@
           "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
         },
         {
-          "label": "Решение, с. 91",
+          "label": "Сборник · Решение, с. 91",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=91",
           "roles": [
             "solution"
@@ -2439,7 +2479,7 @@
           "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
         },
         {
-          "label": "Решение, с. 92",
+          "label": "Сборник · Решение, с. 92",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=92",
           "roles": [
             "solution"
@@ -2523,7 +2563,31 @@
       "credit": "Иван Ланджев",
       "citations": [
         {
-          "label": "Условие, с. 12",
+          "label": "МОН · 9. клас, втори ден, № 6, с. 1",
+          "url": "https://www.mon.bg/nfs/2018/01/2012math_9april.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6669c33466fbaf4d72179f1e11f1329674b6e4b1099a6747edd52d48ff5c8a68"
+        },
+        {
+          "label": "МОН · решение на № 9.6, с. 3",
+          "url": "https://www.mon.bg/nfs/2018/01/2012math_9_12kl_reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "53b5109df652987b437df0034cafd1fbf507233de5c20ef77abea98e3e0cc185"
+        },
+        {
+          "label": "МОН · оценяване за № 9.6, с. 4",
+          "url": "https://www.mon.bg/nfs/2018/01/2012math_9_12kl_reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "53b5109df652987b437df0034cafd1fbf507233de5c20ef77abea98e3e0cc185"
+        },
+        {
+          "label": "Сборник · Условие, с. 12",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=12",
           "roles": [
             "question"
@@ -2531,7 +2595,7 @@
           "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
         },
         {
-          "label": "Решение, с. 92",
+          "label": "Сборник · Решение, с. 92",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=92",
           "roles": [
             "solution"
@@ -2539,7 +2603,7 @@
           "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
         },
         {
-          "label": "Решение, с. 93",
+          "label": "Сборник · Решение, с. 93",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=93",
           "roles": [
             "solution"
@@ -2559,7 +2623,31 @@
       "credit": "Иван Ланджев",
       "citations": [
         {
-          "label": "Условие, с. 12",
+          "label": "МОН · 10. клас, втори ден, № 6, с. 2",
+          "url": "https://www.mon.bg/nfs/2018/01/2012math_9april.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6669c33466fbaf4d72179f1e11f1329674b6e4b1099a6747edd52d48ff5c8a68"
+        },
+        {
+          "label": "МОН · решение на № 9.6, с. 3",
+          "url": "https://www.mon.bg/nfs/2018/01/2012math_9_12kl_reshenia.pdf#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "53b5109df652987b437df0034cafd1fbf507233de5c20ef77abea98e3e0cc185"
+        },
+        {
+          "label": "МОН · препратка за № 10.6, с. 4",
+          "url": "https://www.mon.bg/nfs/2018/01/2012math_9_12kl_reshenia.pdf#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "53b5109df652987b437df0034cafd1fbf507233de5c20ef77abea98e3e0cc185"
+        },
+        {
+          "label": "Сборник · Условие, с. 12",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=12",
           "roles": [
             "question"
@@ -2567,7 +2655,7 @@
           "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
         },
         {
-          "label": "Решение, с. 93",
+          "label": "Сборник · Решение, с. 93",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=93",
           "roles": [
             "solution"
@@ -2575,7 +2663,7 @@
           "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
         },
         {
-          "label": "Решение, с. 92",
+          "label": "Сборник · Решение, с. 92",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=92",
           "roles": [
             "solution"
@@ -2695,7 +2783,23 @@
       "credit": "Александър Иванов, Емил Колев",
       "citations": [
         {
-          "label": "Условие, с. 13",
+          "label": "МОН · 11. клас, първи ден, № 2, с. 8",
+          "url": "https://www.mon.bg/nfs/2018/01/2012math_8april.pdf#page=8",
+          "roles": [
+            "question"
+          ],
+          "documentId": "20785ff6fa0432809683891490ad95d283666ba0357164e929e3e6bed25123ff"
+        },
+        {
+          "label": "МОН · решение и оценяване за № 11.2, с. 5",
+          "url": "https://www.mon.bg/nfs/2018/01/2012math_9_12kl_reshenia.pdf#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "53b5109df652987b437df0034cafd1fbf507233de5c20ef77abea98e3e0cc185"
+        },
+        {
+          "label": "Сборник · вариант с три подточки · Условие, с. 13",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=13",
           "roles": [
             "question"
@@ -2703,7 +2807,7 @@
           "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
         },
         {
-          "label": "Решение, с. 94",
+          "label": "Сборник · вариант с три подточки · Решение, с. 94",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=94",
           "roles": [
             "solution"
@@ -2723,7 +2827,31 @@
       "credit": "Александър Иванов, Емил Колев",
       "citations": [
         {
-          "label": "Условие, с. 13",
+          "label": "МОН · 12. клас, първи ден, № 2, с. 9",
+          "url": "https://www.mon.bg/nfs/2018/01/2012math_8april.pdf#page=9",
+          "roles": [
+            "question"
+          ],
+          "documentId": "20785ff6fa0432809683891490ad95d283666ba0357164e929e3e6bed25123ff"
+        },
+        {
+          "label": "МОН · решение и оценяване за № 11.2, с. 5",
+          "url": "https://www.mon.bg/nfs/2018/01/2012math_9_12kl_reshenia.pdf#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "53b5109df652987b437df0034cafd1fbf507233de5c20ef77abea98e3e0cc185"
+        },
+        {
+          "label": "МОН · препратка за № 12.2, с. 7",
+          "url": "https://www.mon.bg/nfs/2018/01/2012math_9_12kl_reshenia.pdf#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "53b5109df652987b437df0034cafd1fbf507233de5c20ef77abea98e3e0cc185"
+        },
+        {
+          "label": "Сборник · вариант с три подточки · Условие, с. 13",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=13",
           "roles": [
             "question"
@@ -2731,7 +2859,7 @@
           "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
         },
         {
-          "label": "Решение, с. 96",
+          "label": "Сборник · вариант с три подточки · Решение, с. 96",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=96",
           "roles": [
             "solution"
@@ -2739,7 +2867,7 @@
           "documentId": "78cc995377b83b114f84113da1df2b1f02ec7d214b15bffb2a2e951b3e2a1fe2"
         },
         {
-          "label": "Решение, с. 94",
+          "label": "Сборник · вариант с три подточки · Решение, с. 94",
           "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMS_2012-2015.pdf#page=94",
           "roles": [
             "solution"

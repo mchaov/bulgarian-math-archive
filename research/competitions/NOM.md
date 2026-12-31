@@ -6,6 +6,13 @@ Distinguish municipal variants by locality and date. Verify the Vratsa, Ruse and
 
 [Grade 8 question 8.3](../../raw/NOM/2003/nacionalna-olimpiada-po-matematika-2003-oblasten-krag-8-klas-zadachi-43801afa12.pdf#page=1) is complete. The [official proof](../../raw/NOM/2003/nacionalna-olimpiada-po-matematika-2003-oblasten-krag-8-klas-reshenia-7eed647352.pdf#page=2) stops after choosing adjacent angles. The compiled solution uses the initial partition and finishes the argument independently by rotating a 30° angle. Look for the next page with the original conclusion and remaining marking criteria.
 
+## Regional papers and grading
+
+- The [2009 grade 4 solution](../../raw/NOM/2009/09_4kl_math_den1_reshenia-e76657471e.pdf#page=2) uses the names in a different order in its final sentence. Keep that sentence with the two calculations.
+- The [2012 exam](../../raw/NOM/2012/2012math_8april-20785ff6fa.pdf#page=8) for grades 11 and 12 has two parts to problem 2. The [Ministry solution](../../raw/NOM/2012/2012math_9_12kl_reshenia-53b5109df6.pdf#page=5) uses ∠HPC = 90° − γ/2 in the second part and awards 2 and 5 points. The [collection](../../raw/shared/BMS_2012-2015.pdf#page=13) asks for that angle separately and gives γ/2 on page 94. Use the exam for both grades. For 9.4 and 10.4 the [grading](../../raw/NOM/2012/2012math_9_12kl_reshenia-53b5109df6.pdf#page=2) explicitly evaluates g(−2).
+- The [2013 grade 7 solution](../../raw/NOM/2013/2013o_math4_8_reshenia_1-c6dd3e1635.pdf#page=5) restores the full angle equation in 7.2. The [grade 11 paper](../../raw/NOM/2013/2013o_math11-6f6619ad3d.pdf#page=1) and [solution](../../raw/NOM/2013/2013o_math9_12_reshenia_2-62656f0656.pdf#page=7) identify the given arithmetic progression and its consequence p + r = −q.
+- In the [2014 grade 12 proof](../../raw/NOM/2014/reshenia_math_oblasten_2013_2014-10f39a7064.pdf#page=17) use the coordinates in the tangent formulas to identify each line. Keep the repeated printed label in the register.
+
 ## Evidence to look for
 
 Seek dates and readable originals for the local variants. Check the remaining unclear positions alongside the numbered and unnumbered leads. Prefer the ministry's corresponding original when it becomes available and compare each page before substituting a source.
