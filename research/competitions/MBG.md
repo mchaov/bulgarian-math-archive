@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 155 groups without it.
+Find complete statements for 885 keyed positions across 61 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 150 groups without it.
 
 ## Grading decisions
+
+- The [August 2020 final](../../raw/MBG/2020/final/) for grades 5–12 resolves the five unpublished `MBG-2020-DISPUTED-*` entries. The [senior paper, p. 2](../../raw/MBG/2020/final/paper-9-12.pdf#page=2) names the final. The [collection table](../../raw/MBG/2020/final/key-5.pdf) matches the [organizer’s final key](../../raw/MBG/2020/final/key-5-12.pdf) in all 100 cells except missing minus signs at grade 7 №11–12, grade 8 №1 and №14, and grades 9–12 №5. Retain the organizer’s signs. Its “Пролет 2020” heading is inconsistent with the URL and with the [separate spring table](https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2020-prolet-5-klas-reshenia.pdf). Follow the same grade and number under `MBG-2020-FINAL-*` for both published questions and incomplete equations.
 
 - [Autumn 2020](../../raw/MBG/2020/autumn/) includes bracket-placement tasks. Keep the expressions in the key for [grade 6 №17](../../raw/MBG/2020/autumn/key-6.pdf) and [grade 7 №4](../../raw/MBG/2020/autumn/key-7.pdf). The two statements differ in the last sign and target value.
 
