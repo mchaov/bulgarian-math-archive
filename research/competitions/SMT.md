@@ -4,7 +4,7 @@ Use the archived forms and their question images where available. Treat separate
 
 ## Evidence to look for
 
-Seek the remaining 2011 and 2012 keys. For grade 6 on 17 November 2012, the [14th tournament answer sheet](../../raw/SMT/2012/main/grade-6-key.pdf) covers 1–12. Look for the full solution to [question 13, page 2](../../raw/SMT/2012/main/grade-6.pdf#page=2). Verify question 13б for grade 4 in 2016 and question 13а for grade 7 in 2019. Compare the [grade 2 source for question 2 from 8 November 2025](https://drive.google.com/file/d/1RHw3AbK-XDz6FiQgWgTm-EQV-bYEMvi9/view) with the archived form when reviewing comparisons.
+The [2011 grading sheets](../../raw/SMT/2011/main/) have a common table for questions 1–12 starting at grade 2. The link labelled grade 1 leads to the grade 2 solution about Ali’s book. The archive has worked question 13 for grades 2–6. Check the separate solutions for grades 7 and 8 next, and seek the actual grade 1 key. The [2012 grade 3–5 keys](../../raw/SMT/2012/main/) cover all printed parts through question 13. Seek the remaining 2012 keys for grades 1, 2, 7 and 8. For grade 6 on 17 November 2012, the [14th tournament answer sheet](../../raw/SMT/2012/main/grade-6-key.pdf) covers 1–12. Look for the full solution to [question 13, page 2](../../raw/SMT/2012/main/grade-6.pdf#page=2). The 2016 grade 4 table omits 13б and the 2019 grade 7 table omits 13а. Keep their independently checked answers until a matching solution is found. The archived 2025 paper and table agree on В for the false comparison, 18 − 5 < 30 − 17. Compare the [grade 2 source for question 2 from 8 November 2025](https://drive.google.com/file/d/1RHw3AbK-XDz6FiQgWgTm-EQV-bYEMvi9/view) with the archived form when reviewing comparisons.
 
 ## Where to check
 
