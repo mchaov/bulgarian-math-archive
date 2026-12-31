@@ -42,7 +42,7 @@ Run commands from the repository root. The first `--` passes subsequent flags to
 | `npm run archive` | [archive/index.mjs](tools/archive/index.mjs) | Uses `--run`, `--series` and `--url` to download one document and record its checksum. A single-series run can supply the series automatically. |
 | `npm run review` | [review/index.mjs](tools/review/index.mjs) | Checks findings for `--run`. With `--prepare`, matches staged files to evidence, generates research updates and writes `batch.json`. |
 | `npm run publish` | [publication/index.mjs](tools/publication/index.mjs) | Previews the batch for `--run` by default. `--approval` installs it locally. `--recover` handles interrupted installs. |
-| `npm run report` | [reporting/index.mjs](tools/reporting/index.mjs) | Rebuilds [LEDGER](research/LEDGER.md), [OVERVIEW](research/OVERVIEW.md), [COVERAGE](research/COVERAGE.md) and [OUTSTANDING](research/OUTSTANDING.md). Use `--check` to compare only. |
+| `npm run report` | [reporting/index.mjs](tools/reporting/index.mjs) | Rebuilds the missing statements tracker in [Markdown](research/MISSING.md) and [searchable HTML](research/MISSING.html), plus [LEDGER](research/LEDGER.md), [OVERVIEW](research/OVERVIEW.md), [COVERAGE](research/COVERAGE.md) and [OUTSTANDING](research/OUTSTANDING.md). Use `--check` to compare only. |
 | `npm run validate` | [validation/index.mjs](tools/validation/index.mjs) | Checks schemas, relationships, evidence, research state, original bytes and PNG dimensions. Prints totals. |
 | `npm run export` | [export/index.mjs](tools/export/index.mjs) | Validates and writes `dist/archive.json`. Use `--check` to compare an existing export without replacing it. |
 | `npm test` | [tests](tests/) | Runs `node --test` for unit and integration tests. |
@@ -204,7 +204,8 @@ These ES modules live under [tools/](tools/). For example, `archive(view())` in 
 | [publication/index.mjs](tools/publication/index.mjs) and [transaction.mjs](tools/publication/transaction.mjs) | `publish` verifies the batch and approval. `install` applies changes with backups and a journal. `recover` restores files or finishes cleanup. |
 | [validation/schema.mjs](tools/validation/schema.mjs) and [verify.mjs](tools/validation/verify.mjs) | `schemas` builds the schema validator. `verifyFiles` checks inventories against disk. `verify(view())` returns validated `data` and `totals`. |
 | [validation/content.mjs](tools/validation/content.mjs) and [math.mjs](tools/validation/math.mjs) | `check` asserts conditions, `unique` indexes records, `presentation` checks choices and images, `evidence` checks citation roles, `reordered` checks alternate choices and `verifyMath` parses formulas. |
-| [reporting/reports.mjs](tools/reporting/reports.mjs) and [export/bundle.mjs](tools/export/bundle.mjs) | `reports(data)` returns Markdown lines for each report. `bundle({ data, totals })` builds the combined JSON payload and digest in memory. |
+| [reporting/reports.mjs](tools/reporting/reports.mjs) and [reporting/missing.mjs](tools/reporting/missing.mjs) | `reports(data)` returns lines for each report. The tracker uses the ledger’s merged paper positions. `MISSING` contains Markdown and `MISSING.html` uses the [offline template](tools/reporting/missing.html). |
+| [export/bundle.mjs](tools/export/bundle.mjs) | `bundle({ data, totals })` builds the combined JSON payload and digest in memory. |
 
 ## Troubleshooting
 

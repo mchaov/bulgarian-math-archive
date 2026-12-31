@@ -33,6 +33,10 @@ test('combined data has a reproducible digest and no dependencies on an edition 
   assert.ok(summary.OUTSTANDING.some(line => line.includes('tracking.json')));
   assert.ok(summary.LEDGER.some(line => line.includes('events.json')));
   assert.ok(mutable('research/LEDGER.md'));
+  assert.ok(summary.LEDGER.some(line => line.includes('(MISSING.md)')));
+  assert.ok(mutable('research/MISSING.md'));
+  assert.ok(mutable('research/MISSING.html'));
+  assert.ok(!mutable('research/other.html'));
 });
 
 test('the contribution ledger counts active papers once and preserves separate subparts', () => {

@@ -4,8 +4,8 @@ Contributions can be as small as a source link or a correction to one answer. A 
 
 ## Give us a lead
 
-1. Pick a need from the [contribution ledger](research/LEDGER.md). Check the [coverage table](research/COVERAGE.md), [detailed follow-up list](research/OUTSTANDING.md) and [competition briefs](research/competitions/) for existing evidence.
-2. Open an issue describing the competition, year, round, collection, variant and printed number or subpart. Include the problem ID if known.
+1. Find a paper in the [missing statements and figures tracker](research/MISSING.md) or choose another need from the [contribution ledger](research/LEDGER.md). Check the [coverage table](research/COVERAGE.md), [detailed follow-up list](research/OUTSTANDING.md) and [competition briefs](research/competitions/) for existing evidence.
+2. Select **Share source** in the tracker to open an issue with the paper ID in the title, or [open an issue](https://github.com/mchaov/bulgarian-math-archive/issues/new) for another lead. Give the competition, year, round, collection, variant, printed number or subpart and problem ID if known.
 3. Link the organizer's document and page. For a correction, include the old value, proposed value, matching key and any official amendment. Explain what you verified and what remains uncertain.
 
 Do not attach participant lists, private links or credentials. No tools are needed to suggest a lead.

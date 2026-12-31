@@ -7,6 +7,7 @@ const metadata = [
   /^sources\/(?:papers\/[A-Z]+|documents|websites|scouting)\.json$/,
   /^research\/(?:tracking|events)\.json$/,
   /^research\/(?:competitions\/[A-Z]+|COVERAGE|OVERVIEW|OUTSTANDING|LEDGER)\.md$/,
+  /^research\/MISSING\.(?:md|html)$/,
   /^catalog\/(?:competitions|collections|classifications|response-types)\.json$/,
   /^assets\/manifest\.json$/,
 ];

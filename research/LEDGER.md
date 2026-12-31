@@ -4,6 +4,8 @@ One answer key can help verify an entire paper. Start with an example below or [
 
 ## Where you can help
 
+Have a paper or a scan? [Find its missing questions and figures](MISSING.md) and share the source directly from the tracker.
+
 **601 papers** need more evidence. The gaps affect **3,584 numbered questions or subparts**. Some papers still lack a confirmed list of questions.
 
 | What you can help with | Papers | Questions or subparts | Competition brief and example paper ID |

@@ -8,7 +8,7 @@ const {values} = parseArgs({options:{overlay:{type:'string'},check:{type:'boolea
 const fs = view(values.overlay);
 const target = join(fs.stage ?? fs.base,'research');
 for (const [name,lines] of Object.entries(reports(archive(fs)))) {
-  const path = join(target,name + '.md');
+  const path = join(target, name.endsWith('.html') ? name : name + '.md');
   const content = lines.join('\n').trimEnd() + '\n';
   if (values.check) {
     if (readFileSync(path,'utf8') !== content) throw Error('Stale report ' + path + '. Use npm run report.');

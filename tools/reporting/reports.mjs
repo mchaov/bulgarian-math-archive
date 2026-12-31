@@ -1,6 +1,7 @@
 import { counts } from '../archive-data.mjs';
 import { reviewScouting, candidateDocuments } from '../review/scouting.mjs';
 import { NO_ANSWER } from '../validation/content.mjs';
+import { missingStatements } from './missing.mjs';
 
 const amount = n => n.toLocaleString('en-US');
 const line = cells => '| ' + cells.join(' | ') + ' |';
@@ -26,20 +27,29 @@ function gradingNeeds(unanswered) {
 }
 
 // Match the queue to the register by paper and printed position, including subparts.
-function paperNeeds({ competitions, registers, tracking }) {
+function paperIndex({ competitions, registers, tracking }) {
   const active = new Map(competitions.competitions.filter(c => c.status === 'active').map(c => [c.id, c.name]));
   const papers = new Map();
-  function record(series, id, positions) {
+  function record(series, id, paper) {
     if (!active.has(series) || Object.hasOwn(tracking.closedAliases, id)) return;
-    if (!papers.has(id)) papers.set(id, { series, positions: new Map() });
+    if (!papers.has(id)) papers.set(id, {
+      id, series, name: active.get(series), period: paper.dateLabel ?? paper.period,
+      collectionIds: paper.collectionIds, positions: new Map(),
+    });
     const rows = papers.get(id).positions;
-    for (const row of positions) rows.set(row.position, row.status);
+    for (const row of paper.positions) {
+      const previous = rows.get(row.position);
+      rows.set(row.position, previous ? { ...previous, ...row } : row);
+    }
   }
   for (const register of registers) {
-    for (const p of register.papers) record(register.competitionId, p.id, p.positions);
+    for (const p of register.papers) record(register.competitionId, p.id, p);
   }
-  for (const p of Object.values(tracking.queue)) record(p.series, p.paperId, p.positions);
+  for (const p of Object.values(tracking.queue)) record(p.series, p.paperId, p);
+  return papers;
+}
 
+function paperNeeds(papers) {
   const needs = [
     ['missing-paper', 'Find the original wording, choices or diagrams'],
     ['missing-date', 'Confirm the event date or period from an organizer’s notice'],
@@ -51,16 +61,16 @@ function paperNeeds({ competitions, registers, tracking }) {
   let total = 0;
   const rows = needs.map(([status, action]) => {
     let count = 0, paperCount = 0, largest = 0, example = '—';
-    for (const [id, { series, positions }] of papers) {
+    for (const [id, { series, name, positions }] of papers) {
       const matches = status === 'unnumbered' ? Number(!positions.size)
-        : [...positions.values()].filter(s => s === status).length;
+        : [...positions.values()].filter(row => row.status === status).length;
       if (!matches) continue;
       affected.add(id);
       paperCount++;
       count += matches;
       if (matches > largest) {
         largest = matches;
-        example = '[' + active.get(series) + '](competitions/' + series + '.md) · `' + id + '`';
+        example = '[' + name + '](competitions/' + series + '.md) · `' + id + '`';
       }
     }
     if (status !== 'unnumbered') total += count;
@@ -170,9 +180,13 @@ export function reports(data) {
       line(['[' + p.paperId + '](competitions/' + p.series + '.md)',p.status,p.pending.join(', ') || 'Unconfirmed']))];
   const events = data.events.events;
   const announced = events.filter(e => e.status === 'announced').length;
+  const index = paperIndex(data);
+  const missing = missingStatements(index, data.collections.collections);
   const ledger = ['# Contribution ledger', '',
     'One answer key can help verify an entire paper. Start with an example below or [choose a competition](COVERAGE.md) you know. You can [share a lead](#share-a-lead) without installing any tools.',
-    '', '## Where you can help', '', ...paperNeeds(data), ...gradingNeeds(unanswered),
+    '', '## Where you can help', '',
+    'Have a paper or a scan? [Find its missing questions and figures](MISSING.md) and share the source directly from the tracker.',
+    '', ...paperNeeds(index), ...gradingNeeds(unanswered),
     '', '## Where open work lives', '',
     '- **Missing or unclear questions.** Look up the paper ID in the [paper registers](../sources/papers/) or the `queue` in [tracking.json](tracking.json). The `reason` and `next` fields explain the gap and what would resolve it. Browse [pending numbers](OUTSTANDING.md#pending-paper-numbers) by competition.',
     '- **Upcoming work.** The [event calendar](events.json) tracks ' + announced + ' announcements and ' +
@@ -185,5 +199,6 @@ export function reports(data) {
     '[Open an issue](https://github.com/mchaov/bulgarian-math-archive/issues/new) with the paper ID or competition, year, round, grade and variant. Include the question number, a public link, page number and what the evidence confirms. Leave out personal data and private links.',
     '', 'For changes to the archive, follow the [contribution guide](../CONTRIBUTING.md). The ledger is generated from the records above. Run `npm run report` after review and `npm run verify` to check it.',
   ];
-  return { OVERVIEW:overview, COVERAGE:coverage, OUTSTANDING:todo, LEDGER:ledger };
+  return { OVERVIEW:overview, COVERAGE:coverage, OUTSTANDING:todo, LEDGER:ledger,
+    MISSING:missing.markdown, 'MISSING.html':missing.html };
 }
