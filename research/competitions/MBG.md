@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 164 groups without it.
+Find the original statements for 970 keyed positions across 62 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 155 groups without it.
 
 ## Grading decisions
+
+- [Autumn 2020](../../raw/MBG/2020/autumn/) includes bracket-placement tasks. Keep the expressions in the key for [grade 6 №17](../../raw/MBG/2020/autumn/key-6.pdf) and [grade 7 №4](../../raw/MBG/2020/autumn/key-7.pdf). The two statements differ in the last sign and target value.
 
 - [Winter 2021](../../raw/MBG/2021/winter/) uses the Bulgarian [grades 1–4 table](../../raw/MBG/2021/winter/key-1.pdf) and the [G5–G9 table](../../raw/MBG/2021/winter/key-5.pdf). The age group 9 column applies to the [grades 9–12 paper](../../raw/MBG/2021/winter/paper-9-12.pdf).
 
