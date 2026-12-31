@@ -13,15 +13,15 @@ The archive monitors 25 competitions and has published material for 21. Closed i
 | Answer | Explanation | Appearances |
 | --- | --- | ---: |
 | official-key | official-solution | 4,750 |
-| official-key | best-effort | 26,085 |
-| official-key | unavailable | 392 |
+| official-key | best-effort | 26,089 |
+| official-key | unavailable | 388 |
 | official-solution | official-solution | 5,675 |
 | best-effort | best-effort | 2,579 |
 | unavailable | unavailable | 1 |
 
 ## Preserved material
 
-- [Document inventory](../sources/documents.json) covers 6,677 unique originals and attachments, with 6,707 source paths.
+- [Document inventory](../sources/documents.json) covers 6,678 unique originals and attachments, with 6,708 source paths.
 - [Image inventory](../assets/manifest.json) covers 12,690 logical images and 12,532 unique PNGs. 41 images accompany research only.
 - [Source decisions](../sources/scouting.json) cover 2,688 reviewed links. 5,365 discovered leads still await decisions. A lead does not establish a new question.
 - [Watch list](../sources/websites.json) includes 129 pages. The earliest recorded follow-up date is 2027-01-05.

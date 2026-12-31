@@ -36,7 +36,6 @@ The [review queue](tracking.json) contains 454 papers and 2,378 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
-- MBG · 2019 · FINAL · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2019-final-9-12-klas-reshenia.pdf>
 
 ## Hosts awaiting approval
 
@@ -48,7 +47,7 @@ The [review queue](tracking.json) contains 454 papers and 2,378 known positions.
 
 ## External citations
 
-64 distinct URLs have web-only evidence or lack a confirmed local match. Check the paper and edition before associating an alternate copy.
+63 distinct URLs have web-only evidence or lack a confirmed local match. Check the paper and edition before associating an alternate copy.
 
 - unresolved · IMO-1985-FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - unresolved · KP-2014-IND-7, KP-2014-TEAM-8, KP-2014-IND-2, KP-2014-IND-3, KP-2014-IND-4, KP-2014-IND-5, KP-2014-IND-6, KP-2014-IND-8, KP-2014-TEAM-2, KP-2014-TEAM-3, KP-2014-TEAM-4, KP-2014-TEAM-5, KP-2014-TEAM-6, KP-2014-TEAM-7 · <https://drive.google.com/file/d/0B5D38RxA1dACZVM5Tm1qa1Q2ZlE/view>
@@ -110,7 +109,6 @@ The [review queue](tracking.json) contains 454 papers and 2,378 known positions.
 - unresolved · KP-2026-TEAM-5 · <https://drive.google.com/file/d/18bKHC1RsiG76TmusKpzqV4Kjo4v5QNuJ/view>
 - unresolved · KP-2026-TEAM-6 · <https://drive.google.com/file/d/1DYuqcL9X_BcIxiQbFHnghKurwAiCjwNZ/view>
 - unresolved · KP-2026-TEAM-7 · <https://drive.google.com/file/d/1S1Z-mbvDB0k17MsQHdb2PMvX5jNMKC8I/view>
-- web-only · MBG-2019-FINAL-9-12 · <https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2019-final-9-12-klas-reshenia.pdf>
 - web-only · MP-2023-MAIN-4 · <https://www.parvamatematicheska.com/otgovori-matem-predizvikat-2023/>
 - web-only · MP-2024-MAIN-4 · <https://www.parvamatematicheska.com/xx-математическо-състезание-отговори-н/>
 - web-only · MZV-2026-MAIN-4 · <https://smg.bg/wp-content/uploads/2026/06/18-3-matzavs-2026-web.pdf>

@@ -83,16 +83,13 @@ The written problem `MBG-2025-SPRING-5-16` and the multiple-choice `EK-2023-MAIN
 - [2019 final, grade 6, no. 16](../../raw/MBG/2019/final/paper-6.pdf#page=2) accepts either segments 3 and 4 or all four segments, following the [key on the Bulgarian site](../../raw/MBG/2019/final/key-5-12.pdf#page=1). The [English and Russian copy](../../raw/MBG/2019/final/key-5-12-en.pdf#page=1) lists 1, 3 and 4. Keep that copy for comparison only.
 - [2025 semifinal, grade 1, no. 16](../../raw/MBG/2025/semi/paper-1.pdf#page=3) gives Boris 342 in the text and 324 in the table. Preserve both. The [grade 1 key](../../raw/MBG/2025/semi/key-1-4.pdf#page=1) gives 2.
 
-## Source details to check
+## Source details
 
-The 51 selected papers from Заная cover all 1,020 numbered positions. The [register](../../sources/papers/MBG.json) records the source wording and any differences from independent checks. Keep the official grading unless the organizer issues a correction.
+The 51 selected papers from Заная cover all 1,020 numbered positions. Use the organizer’s key for each appearance. The [register](../../sources/papers/MBG.json) distinguishes source variants and any official amendments.
 
-- **2019 final, grades 9–12.** Look for a clean copy of [nos. 3, 4 and 17](../../raw/MBG/2019/final/paper-9-12.pdf). The [worked examples, pp. 1 and 4](https://zanayamath.com/wp-content/uploads/sastezania/matematika-bez-granitsi/matematika-bez-granitsi-2019-final-9-12-klas-reshenia.pdf) supply the missing fractions and radicals and specify the quadratic whose roots are x and y. The supplementary PDF is cited online. Its authorship remains unconfirmed.
-- **2019 final.** Check the interpretation of a tie in grade 2 no. 15, the count requested in grade 4 no. 10 and the minimum with 2,020 divisors in grade 8 no. 17.
-- **2021 final.** Check whether grade 6 no. 18 and grade 8 no. 20 exclude the all-zero triple.
-- **2022 semifinal.** Check the averages in grade 6 no. 16 and the parity and coordinate restrictions in grades 9–12 nos. 9 and 16.
-- **2023 final.** Check the length of the sequence in grade 1 no. 8 and the empty-set answer in grade 7 no. 17.
-- **2025 semifinal.** Find a clearer illustration for grade 1 no. 19 and the missing cover for grade 3. Check the figure name in grade 6 no. 15 and the intended sequence in grades 9–12 no. 20. The key gives 512, while the decimal digits of the tenth power-of-11 term sum to 53.
+- **2019 final, grades 9–12.** Look for a complete copy of [nos. 3, 4 and 17](../../raw/MBG/2019/final/paper-9-12.pdf). The [archived supplement](../../raw/MBG/2019/final/supplement-9-12-zanaya.pdf) gives the fractions and radicals on page 1 and the quadratic on page 4. Its authorship remains unconfirmed. Use the [Bulgarian site’s key](../../raw/MBG/2019/final/key-5-12.pdf) for grading.
+- **2019 spring, grades 9–12.** At no. 16 the [Bulgarian text](../../raw/MBG/2019/spring/paper-9-12.pdf#page=3) asks about integers, the [English paper](../../raw/MBG/2019/spring/paper-9-12-en.pdf#page=3) specifies primes and the [organizer’s key](../../raw/MBG/2019/spring/key-5-12.pdf) lists 2, 3 and 5.
+- **2025 semifinal.** Seek a clearer illustration for grade 1 no. 19 and the missing cover for grade 3. Preserve the wording and coordinates at grade 6 no. 15. Use 512 for grades 9–12 no. 20 as printed in the [key](../../raw/MBG/2025/semi/key-5-12.pdf).
 
 ## Where to check
 
