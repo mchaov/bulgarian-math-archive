@@ -10,9 +10,13 @@ For questions 5 and 6 use the [organizer’s grade 3 key](../../raw/EK/2018/REG/
 
 For grades 11–12 the [organizer file](../../raw/EK/2008/FINAL/11-12-paper.pdf) ends at 48,180 bytes. The [complete paper](../../raw/EK/2008/FINAL/11-12-paper-zanaya.pdf) shows all seven questions and both diagrams. Question 2 specifies a radius of 1. Its drawing places the arc endpoints at the midpoints of the sides of the unit square. Look for an official key or correction for this question.
 
+## Regional round, 19 March 2016
+
+The [organizer’s notice](https://www.bulgarian-kangaroo.eu/campaign-2016.htm) below the six regional groups restricts downloading and copying. Keep these records link-only until permission or a copy with documented reuse terms is available. The [Заная index](https://zanayamath.com/zadachi-ot-sastezania/evropeysko-kenguru/) confirms the printed sequence in each four-page paper. The first two groups have 24 questions apiece and the other four have 30 each. The register gives page references for all 168 positions and the two-page organizer key. The open work is to obtain a copy that can be archived.
+
 ## Evidence to look for
 
-Transcribe the seven 2015 regional papers from the Ministry volume below and check six links from 2016. Seek the grade 9–10 statements from 2007 and the three adapted papers from 2019. Check the two regional records from 2008 against complete originals. Compare the 2013 regional key with the ministry copy on pages 36–38.
+Transcribe the seven 2015 regional papers from the Ministry volume below. Seek the grade 9–10 statements from 2007 and the three adapted papers from 2019. Check the two regional records from 2008 against complete originals. Compare the 2013 regional key with the ministry copy on pages 36–38.
 
 ## Where to check
 
