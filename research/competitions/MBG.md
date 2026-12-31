@@ -4,9 +4,11 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find complete statements for 885 keyed positions across 61 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 106 groups without it.
+Find complete statements for 889 keyed positions across 64 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 97 groups without it.
 
 ## Grading decisions
+
+- [Final 2018](../../raw/MBG/2018/final/) has ten choice items and ten written items in each group. Use labels from the paper for the visually matching key cells. The [grade 1 key](../../raw/MBG/2018/final/key-1.pdf) gives B or C as a written answer to №18. For the incomplete formulas see the register for grades 6, 7 and 9–12.
 
 - [Relay 2019](../../raw/MBG/2019/team/) took place on 30 June. Each PDF of [worked answers](../../raw/MBG/2019/team/key-1.pdf) has one group on page 1 and the full relay table on page 2. Read the five visible rows of each paper. The hidden text layer also contains unrelated rows.
 
