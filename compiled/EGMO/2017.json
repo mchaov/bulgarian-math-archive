@@ -140,6 +140,100 @@
           ]
         }
       ]
+    },
+    {
+      "id": "EGMO-2017-SELECTION-1-01",
+      "title": "Единственост на остроъгълна триангулация",
+      "type": "geometry",
+      "topic": "Разрязване, покриване и сгъване – единственост на остроъгълна триангулация",
+      "problemTypes": [
+        "C4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е изпъкнал многоъгълник. Да се докаже, че съществува не повече от една триангулация, съставена само от остроъгълни триъгълници.\nТриангулация на изпъкнал многоъгълник наричаме всяко разделяне на многоъгълника на триъгълници чрез непресичащи се диагонали.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Такава триангулация, ако съществува, е единствена.",
+      "solution": "Изпъкнал n-ъгълник има най-много три остри ъгъла. При четири остри ъгъла сборът на всички ъгли би бил по-малък от 4 · 90° + (n − 4) · 180° = (n − 2) · 180°. Всяка триангулация при n ≥ 4 има поне два триъгълника с по две страни от многоъгълника. Действително графът, който свързва триъгълниците с общ диагонал, е дърво и има поне две листа. При остроъгълна триангулация всеки такъв триъгълник заема остър ъгъл на многоъгълника. Две триангулации заемат по този начин поне по два от най-много три остри ъгъла. Значи при един и същ връх имат общ триъгълник. Отстраняваме го и прилагаме индукция по броя върхове, като за триъгълник твърдението е очевидно."
+    },
+    {
+      "id": "EGMO-2017-SELECTION-1-02",
+      "title": "Отражение спрямо правата през два центъра на вписани окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – отражение спрямо правата през два центъра на вписани окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е △ABC с център на вписаната окръжност точка I. Правата AI пресича BC и описаната окръжност съответно в точките T и S. Точките K и L са центровете на вписаните окръжности в SBT и STC, а точка P е симетрична на I относно KL.\nа) Ако M е средата на BC, да се докаже, че точките M, T, K и L лежат на една окръжност.\nб) Да се намери ъгъл BPC.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) M, T, K и L лежат на окръжност с диаметър KL. б) ∠BPC = 90°.",
+      "solution": "а) Нека X и Y са допирните точки на двете вписани окръжности с BC. Тъй като S е средата на дъгата BC, имаме SB = SC. От дължините на допирателните получаваме MY = MC − CY = (BC − CT − CS + ST)/2 = (BT + ST − BS)/2 = TX. Аналогично MX = TY. Ъглополовящите TK и TL са перпендикулярни. Следователно △KTX ∼ △TLY и MX · MY = TX · TY = KX · LY. Значи △KMX ∼ △MLY и ∠KML = 90° = ∠KTL.\nб) BC е обща външна, а SI е обща вътрешна допирателна. От ∠KML = 90° следва, че отраженията на BC спрямо MK и ML са една и съща права — втората обща вътрешна допирателна. Тя е симетрична на SI спрямо KL и минава през M, P и Z = KL ∩ SI. Нека R е допирната точка на окръжността с център L със ST. От равните допирателни от M и Z имаме MZ = MY + ZR и ZP = ZI. Понеже SI = SC (свойство на средата на дъгата) и SC − SR = CY, получаваме MP = MZ + ZP = MY + SI − SR = MY + CY = MC = MB. Значи ∠BPC = 90°."
+    },
+    {
+      "id": "EGMO-2017-SELECTION-1-03",
+      "title": "Циклична сума на четири дроби",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – циклична сума на четири дроби",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "а) Да се докаже, че за всяко положително число x е вярно неравенството 1/(x² + 1) + x/2 ≥ 1.\nб) Нека a, b, c, d са положителни реални числа със сума 4. Да се докаже, че a/(b² + 1) + b/(c² + 1) + c/(d² + 1) + d/(a² + 1) ≥ 2.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Долната граница е 1. б) Долната граница е 2.",
+      "solution": "а) След прехвърляне получаваме x/2 ≥ x²/(x² + 1). За x > 0 това е равносилно на (x − 1)² ≥ 0.\nб) По а) имаме a/(b² + 1) ≥ a − ab/2. Събираме четирите циклични неравенства. Сборът е поне 4 − (ab + bc + cd + da)/2 = 4 − (a + c)(b + d)/2 ≥ 4 − 4²/8 = 2. Равенство се достига при a = b = c = d = 1."
+    },
+    {
+      "id": "EGMO-2017-SELECTION-2-04",
+      "title": "Функция върху положителните рационални числа",
+      "type": "algebra",
+      "topic": "Функции и графики – функция върху положителните рационални числа",
+      "problemTypes": [
+        "E3",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички функции f: ℚ⁺ → ℚ⁺, такива че f(x/(x + 1)) = f(x)/(x + 1) и f(1/x) = f(x)/x³.",
+      "responseType": "written",
+      "images": [],
+      "answer": "f(m/n) = c · m²/n за взаимно прости положителни цели m, n и произволна константа c ∈ ℚ⁺.",
+      "solution": "Заместваме x с 1/x в първото равенство и използваме второто. Получаваме f(x + 1) = ((x + 1)/x)²f(x). По индукция f(x + q) = ((x + q)/x)²f(x) за всяко цяло q ≥ 0, в частност f(m) = cm² за c = f(1). Нека дробта m/n е несъкратима и n > 1. Пишем m = qn + r с 0 < r < n. Тогава f(m/n) = (m/r)²f(r/n) = (m/r)²(r/n)³f(n/r). По алгоритъма на Евклид знаменателят намалява, затова по индукция f(n/r) = cn²/r. След заместване получаваме f(m/n) = cm²/n. Обратно, понеже дробите m/(m + n) и n/m също са несъкратими, прякото заместване потвърждава двете равенства."
+    },
+    {
+      "id": "EGMO-2017-SELECTION-2-05",
+      "title": "Едноцветни ъгли на правоъгълник",
+      "type": "counting",
+      "topic": "Комбинации и разположения – едноцветни ъгли на правоъгълник",
+      "problemTypes": [
+        "D2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n е естествено число. Числото k наричаме n-квадратно ако за всяко оцветяване на квадратчетата на таблица 2n × k с n цвята има 2 реда и 2 стълба, които се пресичат в 4 едноцветни квадратчета. Намерете най-малкото k, което е n-квадратно.",
+      "responseType": "written",
+      "images": [],
+      "answer": "2n² − n + 1.",
+      "solution": "Гледаме таблицата като k реда по 2n клетки. Във всеки ред има поне n двойки едноцветни клетки, защото след първата поява на всеки от най-много n цвята всяка следваща поява дава поне една двойка. Типът на двойката се определя от цвета и двата стълба. Общо има n · (2n)(2n − 1)/2 типа. При k > n(2n − 1) два реда повтарят тип, което дава търсения правоъгълник.\nЗа обратната оценка организираме турнир на 2n участници в 2n − 1 кръга. Поставяме един участник встрани, а другите във върховете на правилен (2n − 1)-ъгълник. Във всеки кръг отделеният играе с нов връх, а останалите се сдвояват симетрично спрямо оста през този връх и центъра. Всяка двойка се среща точно веднъж. В реда на кръга даваме на n-те двойки различни цветове. Повтаряме таблицата още n − 1 пъти, като циклично преместваме цветовете. В получените n(2n − 1) реда всеки тип се среща точно веднъж, така че няма едноцветен правоъгълник. За n = 1 един ред не стига, а два стигат, също по формулата."
+    },
+    {
+      "id": "EGMO-2017-SELECTION-2-06",
+      "title": "Постоянно лице при движение по описана окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – постоянно лице при движение по описана окръжност",
+      "problemTypes": [
+        "C6",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е △ABC и нека A₁, B₁ и C₁ са средите на страните BC, CA и AB съответно. Точка P се движи по описаната окръжност и нека правите PA₁, PB₁ и PC₁ пресичат описаната окръжност за втори път съответно в точките A′, B′ и C′. Ако допуснем, че точките A, B, C, A′, B′ и C′ са различни и правите AA′, BB′ и CC′ образуват триъгълник, докажете, че лицето на този триъгълник не зависи от P.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Лицето е половината от лицето на ABC.",
+      "solution": "Нека X = BB′ ∩ CC′, Y = CC′ ∩ AA′ и Z = AA′ ∩ BB′. По теоремата на Паскал за шестоъгълника BB′PC′CA точките X, B₁ и C₁ са колинеарни. Аналогично Y ∈ C₁A₁ и Z ∈ A₁B₁. Прилагаме теоремата на Пап за тройките (B, A₁, C) и (Z, A, Y). Понеже AB ∥ A₁Z и AC ∥ A₁Y, получаваме BY ∥ CZ. Циклично следва BY ∥ CZ ∥ AX. С ориентирани лица имаме [XYZ] = [XYA] + [XAZ] = [XBA] + [XAC]. Понеже X лежи на средната отсечка B₁C₁ или продължението ѝ, абсолютната стойност на последния сбор е половината от лицето на ABC."
     }
   ],
   "appearances": [
@@ -310,6 +404,168 @@
         }
       ],
       "credit": "Charles Leytem, Luxembourg · EGMO"
+    },
+    {
+      "problemId": "EGMO-2017-SELECTION-1-01",
+      "paperId": "EGMO-2017-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Контролно № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2017/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4f5b4691dd5f9970cfb4e6eec493532f1fd9d5d60646ab9fa7241f12be68ff14"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2017/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b4b699492d544f51cab02ec10171272cb0d35620a1d0397f3afb5cd32603c2a0"
+        }
+      ]
+    },
+    {
+      "problemId": "EGMO-2017-SELECTION-1-02",
+      "paperId": "EGMO-2017-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Контролно № 1, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2017/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4f5b4691dd5f9970cfb4e6eec493532f1fd9d5d60646ab9fa7241f12be68ff14"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2017/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b4b699492d544f51cab02ec10171272cb0d35620a1d0397f3afb5cd32603c2a0"
+        }
+      ]
+    },
+    {
+      "problemId": "EGMO-2017-SELECTION-1-03",
+      "paperId": "EGMO-2017-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Контролно № 1, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2017/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4f5b4691dd5f9970cfb4e6eec493532f1fd9d5d60646ab9fa7241f12be68ff14"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2017/9-12%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b4b699492d544f51cab02ec10171272cb0d35620a1d0397f3afb5cd32603c2a0"
+        }
+      ]
+    },
+    {
+      "problemId": "EGMO-2017-SELECTION-2-04",
+      "paperId": "EGMO-2017-SELECTION-2",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Контролно № 2, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2017/9-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4f5b4691dd5f9970cfb4e6eec493532f1fd9d5d60646ab9fa7241f12be68ff14"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2017/9-12%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b4b699492d544f51cab02ec10171272cb0d35620a1d0397f3afb5cd32603c2a0"
+        }
+      ]
+    },
+    {
+      "problemId": "EGMO-2017-SELECTION-2-05",
+      "paperId": "EGMO-2017-SELECTION-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Контролно № 2, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2017/9-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4f5b4691dd5f9970cfb4e6eec493532f1fd9d5d60646ab9fa7241f12be68ff14"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 3",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2017/9-12%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b4b699492d544f51cab02ec10171272cb0d35620a1d0397f3afb5cd32603c2a0"
+        }
+      ]
+    },
+    {
+      "problemId": "EGMO-2017-SELECTION-2-06",
+      "paperId": "EGMO-2017-SELECTION-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Контролно № 2, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2017/9-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4f5b4691dd5f9970cfb4e6eec493532f1fd9d5d60646ab9fa7241f12be68ff14"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 3",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2017/9-12%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b4b699492d544f51cab02ec10171272cb0d35620a1d0397f3afb5cd32603c2a0"
+        }
+      ]
     }
   ]
 }

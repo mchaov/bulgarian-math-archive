@@ -126,6 +126,133 @@
       "images": [],
       "answer": "\\((p-1)(c_1+\\cdots+c_k)\\ge k^2\\).",
       "solution": "Нека \\(N_t\\) е броят на делителите на n с остатък t по модул p. Те са разпределени между p − 1 ненулеви остатъка. По неравенството на Коши броят на наредените двойки (u, v) с еднакъв остатък е \\(\\sum N_t^2\\ge k^2/(p-1)\\). На всяка такава двойка съпоставяме \\(a=uv/g,\\ b=v^2/g\\), където g = НОД(u, v). Тогава a = НОК(u, v) дели n, b дели a² и a − b = (u − v)v/g се дели на p. Значи двойката се брои в сумата на \\(c_i\\). Съответствието е инективно, защото v = НОД(a, b) и u = av/b. Получаваме исканата оценка."
+    },
+    {
+      "id": "EGMO-2026-SELECTION-1-01",
+      "title": "Разлики между съседни членове в обединение на редици",
+      "type": "patterns",
+      "topic": "Редици и закономерности – разлики между съседни членове в обединение на редици",
+      "problemTypes": [
+        "B1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадено е естествено число n, n ∉ {1, 2026}. Дадени са две редици от числа \\[a_i=i+\\frac{ni}{2026},\\quad i=1,2,\\ldots,2025\\] и \\[b_j=j+\\frac{2026j}{n},\\quad j=1,2,\\ldots,n-1.\\] Членовете на тези редици са записани в нарастващ ред. В резултат е получена редицата \\(c_1\\le c_2\\le\\cdots\\le c_{2024+n}\\). Да се докаже, че за всяко k = 1, 2, …, 2023 + n е изпълнено \\(c_{k+1}-c_k<2\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всяка разлика между последователни членове е по-малка от 2.",
+      "solution": "Означаваме 2026 с m. Продължаваме първата редица с индексите 0 и m, а втората с 0 и n. Двете прогресии имат общи краища 0 и m + n. Разменяйки ролите им при нужда, нека n < m. Избираме i, за което \\(a_i\\le c_k<a_{i+1}\\). Тогава \\(c_{k+1}\\le a_{i+1}\\), защото между два последователни члена на обединената редица няма член на първата. Получаваме \\(c_{k+1}-c_k\\le 1+n/m<2\\)."
+    },
+    {
+      "id": "EGMO-2026-SELECTION-1-02",
+      "title": "Фиксирана точка на променлив перпендикуляр",
+      "type": "geometry",
+      "topic": "Планиметрия – фиксирана точка на променлив перпендикуляр",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е △ABC с ортоцентър H. Правата l минава през H и е успоредна на BC. Нека X е произволна точка върху l, а Y е точка върху BH, такава че YC ⟂ AX. Докажете, че когато X се мени по l, перпендикулярът от Y към XC минава през фиксирана точка.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EGMO-2026-SELECTION-1-02.png",
+          "role": "solution",
+          "width": 1027,
+          "height": 837,
+          "alt": "Точка K върху AB и помощните окръжности в доказателството за KY ⟂ CX."
+        }
+      ],
+      "answer": "Фиксираната точка K е пресечната точка на AB и перпендикуляра в C към BC.",
+      "solution": "Нека l пресича CK и CY в Q и P, а AX ги пресича в R и S съответно. Точката X е ортоцентър на △CPR, понеже XP ⟂ RC и XR ⟂ CP. Затова CX ⟂ RP. Нека E и F са петите на височините от B и C в △ABC. От вписаните четириъгълници AESY, AEHF и FHQK намираме CS·CY = CE·CA = CH·CF = CQ·CK. Така Q, K, S и Y лежат на една окръжност. Понеже P, Q, R и S също лежат на една окръжност, за ориентираните ъгли имаме ∠(QK, RP) = ∠(QS, SP) = ∠(QK, KY). Получаваме RP ∥ KY и следователно CX ⟂ KY.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EGMO-2026-SELECTION-1-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EGMO-2026-SELECTION-1-03",
+      "title": "Запълване на квадратна таблица",
+      "type": "logic",
+      "topic": "Графи и мрежи – запълване на квадратна таблица",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Дадена е квадратна таблица n × n. Двама играчи се редуват да запълват квадратчетата ѝ. Първият, който запълни произволен квадрат 2 на 2, губи играта. Определете кой има печеливша стратегия, ако а) n = 2025, б) n = 4.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EGMO-2026-SELECTION-1-03.png",
+          "role": "solution",
+          "width": 253,
+          "height": 223,
+          "alt": "Клетките с еднакъв номер образуват двойка за отговор на втория играч."
+        }
+      ],
+      "answer": "а) Първият играч. б) Вторият играч.",
+      "solution": "а) Първият играч заема централното квадратче и след това отговаря централно симетрично. Никой квадрат 2 × 2 не съдържа двойка различни централно симетрични клетки. Ако отговорът запълваше такъв квадрат, симетричният му щеше вече да е запълнен от втория играч.\nб) Разделяме клетките по двойки според таблицата на чертежа. Вторият винаги заема другата клетка със същия номер. След всеки негов ход клетките с даден номер са или и двете заети, или и двете свободни. Всеки квадрат 2 × 2 съдържа четири различни номера. За всяка клетка в него при другата клетка със същия номер има квадрат със същите четири номера. Следователно, ако вторият запълва квадрат, първият вече е запълнил такъв при последния си ход.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EGMO-2026-SELECTION-1-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EGMO-2026-SELECTION-2-04",
+      "title": "Брой отсечки в регулярно множество",
+      "type": "geometry",
+      "topic": "Графи и мрежи – брой отсечки в регулярно множество",
+      "problemTypes": [
+        "D5",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Ще наричаме едно множество от отсечки k-регулярно, ако всяка отсечка пресича точно k други. Нека f е такава функция, че за всяко k дефинираме f(k) да бъде най-малкото естествено число d, за което съществува естествено число N, такова че за всяко N′ ≥ N важи, че ако има k-регулярно множество с N′ отсечки, то има такова и с N′ + d отсечки. Да се определят стойностите на f в зависимост от k.",
+      "responseType": "written",
+      "images": [],
+      "answer": "f(k) = 1 за четно k и f(k) = 2 за нечетно k.",
+      "solution": "Вземаме k + 1 достатъчно дълги отсечки върху прави в общо положение, така че всяка двойка да се пресича. Друга конструкция са k хоризонтални и k вертикални отсечки, които образуват решетка. Разполагаме копия на тези конструкции далеч едно от друго и получаваме всеки брой от вида a(k + 1) + 2bk за неотрицателни цели a и b. По теоремата на Фробениус така се получават всички достатъчно големи кратни на НОД(k + 1, 2k) = НОД(k + 1, 2). При четно k това дава отговора 1. При нечетно k броят на отсечките трябва да е четен, защото произведението му с k е удвоеният брой пресичащи се двойки. Затова тогава минималната стъпка е 2."
+    },
+    {
+      "id": "EGMO-2026-SELECTION-2-05",
+      "title": "Телескопична сума за квадратично зададена редица",
+      "type": "patterns",
+      "topic": "Редици и закономерности – телескопична сума за квадратично зададена редица",
+      "problemTypes": [
+        "B1",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\((a_n)_{n\\ge1}\\) е редица от числа, такава че \\(a_1=3\\) и \\(a_{n+1}=a_n^2-2a_n+2\\) за всяко естествено n. Докажете, че за всяко естествено число n е изпълнено \\[1-\\frac{1}{2^{2^n-n}-1}<\\frac1{a_1}+\\frac2{a_2}+\\cdots+\\frac{2^{n-1}}{a_n}<1-\\frac{1}{2^{2^n-n}}.\\]",
+      "responseType": "written",
+      "images": [],
+      "answer": "Сумата е \\(1-\\frac{2^n}{2^{2^n}-1}\\) и е строго между двете граници.",
+      "solution": "От \\(a_{n+1}-1=(a_n-1)^2\\) получаваме по индукция \\(a_n=2^{2^{n-1}}+1\\). Понеже \\(\\frac{2}{a_{k+1}-2}=\\frac{1}{a_k-2}-\\frac1{a_k}\\), имаме \\[\\sum_{k=1}^n\\frac{2^{k-1}}{a_k}=\\frac1{a_1-2}-\\frac{2^n}{a_{n+1}-2}=1-\\frac{2^n}{2^{2^n}-1}.\\] Последната дроб има числител 1 и знаменател \\(2^{2^n-n}-2^{-n}\\) след деление на \\(2^n\\). Понеже 0 < 2⁻ⁿ < 1, следват исканите граници."
+    },
+    {
+      "id": "EGMO-2026-SELECTION-2-06",
+      "title": "Сума на два квадрата и степен на 26",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – сума на два квадрата и степен на 26",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички естествени числа n, за които уравнението \\(26^n+1=x^2+y^2\\) има решение в цели числа.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всички четни естествени числа.",
+      "solution": "За четно n вземаме \\(x=26^{n/2}\\) и y = 1. В сума от два квадрата всеки прост делител от вида 4t + 3 участва с четен показател. За n = 1 числото 27 не става. При нечетно n ≥ 3 разлагаме \\(26^n+1=27(26^{n-1}-26^{n-2}+\\cdots-26+1)\\). Вторият множител трябва да се дели на 3, а по модул 3 той е равен на n. Пишем n = 3k. Сега \\(26^n+1=(26^k+1)(26^{2k}-26^k+1)\\). Общите делители на двата множителя делят 3, а вторият съдържа точно една тройка, защото при \\(26^k=-1+3u\\) е равен на \\(3(1-3u+3u^2)\\). За k ≥ 2 той дава остатък 1 при деление на 4. След отделяне на тройката трябва да има друг прост делител от вида 4t + 3 с нечетна степен, който не дели първия множител. При k = 1 получаваме \\(17577=3^4\\cdot7\\cdot31\\), също невъзможно."
     }
   ],
   "appearances": [
@@ -288,6 +415,168 @@
             "solution"
           ],
           "documentId": "67cd85b3ebae804f0cb50e8aef06d48546e580526d2ea46b2a7d40f02925ee49"
+        }
+      ]
+    },
+    {
+      "problemId": "EGMO-2026-SELECTION-1-01",
+      "paperId": "EGMO-2026-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2026/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "de8496a59f11072c7b799a7d5ee781a9c053464b773998244b8817db6225a03e"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2026/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "44dc122f8312b878500d77f80f2808002fe390cede8f069c2e3291a2959d763f"
+        }
+      ]
+    },
+    {
+      "problemId": "EGMO-2026-SELECTION-1-02",
+      "paperId": "EGMO-2026-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2026/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "de8496a59f11072c7b799a7d5ee781a9c053464b773998244b8817db6225a03e"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2026/9-12%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "44dc122f8312b878500d77f80f2808002fe390cede8f069c2e3291a2959d763f"
+        }
+      ]
+    },
+    {
+      "problemId": "EGMO-2026-SELECTION-1-03",
+      "paperId": "EGMO-2026-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2026/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "de8496a59f11072c7b799a7d5ee781a9c053464b773998244b8817db6225a03e"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 4–6",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2026/9-12%20%D0%BA%D0%BB/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "44dc122f8312b878500d77f80f2808002fe390cede8f069c2e3291a2959d763f"
+        }
+      ]
+    },
+    {
+      "problemId": "EGMO-2026-SELECTION-2-04",
+      "paperId": "EGMO-2026-SELECTION-2",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2026/9-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "de8496a59f11072c7b799a7d5ee781a9c053464b773998244b8817db6225a03e"
+        },
+        {
+          "label": "Решение и оценяване, Втори ден, № 1, с. 7–8",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2026/9-12%20%D0%BA%D0%BB/sol#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "44dc122f8312b878500d77f80f2808002fe390cede8f069c2e3291a2959d763f"
+        }
+      ]
+    },
+    {
+      "problemId": "EGMO-2026-SELECTION-2-05",
+      "paperId": "EGMO-2026-SELECTION-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2026/9-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "de8496a59f11072c7b799a7d5ee781a9c053464b773998244b8817db6225a03e"
+        },
+        {
+          "label": "Решение и оценяване, Втори ден, № 2, с. 8–9",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2026/9-12%20%D0%BA%D0%BB/sol#page=8",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "44dc122f8312b878500d77f80f2808002fe390cede8f069c2e3291a2959d763f"
+        }
+      ]
+    },
+    {
+      "problemId": "EGMO-2026-SELECTION-2-06",
+      "paperId": "EGMO-2026-SELECTION-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2026/9-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "de8496a59f11072c7b799a7d5ee781a9c053464b773998244b8817db6225a03e"
+        },
+        {
+          "label": "Решение и оценяване, Втори ден, № 3, с. 9–10",
+          "url": "https://klasirane.com/api/competitions/KEGMO/All/2026/9-12%20%D0%BA%D0%BB/sol#page=9",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "44dc122f8312b878500d77f80f2808002fe390cede8f069c2e3291a2959d763f"
         }
       ]
     }
