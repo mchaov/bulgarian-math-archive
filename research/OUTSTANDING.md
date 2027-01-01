@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 637 papers and 5,982 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 46 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 47 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -70,6 +70,7 @@ The [review queue](tracking.json) contains 637 papers and 5,982 known positions.
 - OBLK · initial check · <https://klasirane.com/competitions/OBLK/All>
 - VAS · initial check · <https://klasirane.com/competitions/VAS/All>
 - PPMG · initial check · <https://klasirane.com/competitions/PPMG/All>
+- SOM · initial check · <https://klasirane.com/competitions/SOM/All>
 
 ## Queued documents
 
@@ -79,6 +80,84 @@ The [review queue](tracking.json) contains 637 papers and 5,982 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
+- SOM · 2026 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2026/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs>
+- SOM · 2026 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2026/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol>
+- SOM · 2026 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2026/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs>
+- SOM · 2026 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2026/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol>
+- SOM · 2026 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2026/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs>
+- SOM · 2026 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2026/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol>
+- SOM · 2026 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2026/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs>
+- SOM · 2026 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2026/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol>
+- SOM · 2025 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2025/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs>
+- SOM · 2025 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2025/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol>
+- SOM · 2025 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2025/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs>
+- SOM · 2025 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2025/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol>
+- SOM · 2025 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2025/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs>
+- SOM · 2025 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2025/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol>
+- SOM · 2025 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2025/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs>
+- SOM · 2025 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2025/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol>
+- SOM · 2024 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2024/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs>
+- SOM · 2024 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2024/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol>
+- SOM · 2024 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2024/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs>
+- SOM · 2024 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2024/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs>
+- SOM · 2024 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2024/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol>
+- SOM · 2024 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2024/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs>
+- SOM · 2024 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2024/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol>
+- SOM · 2023 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2023/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs>
+- SOM · 2023 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2023/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol>
+- SOM · 2023 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2023/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs>
+- SOM · 2023 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2023/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol>
+- SOM · 2023 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2023/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs>
+- SOM · 2023 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2023/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol>
+- SOM · 2023 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2023/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs>
+- SOM · 2023 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2023/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol>
+- SOM · 2020 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2020/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs>
+- SOM · 2020 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2020/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol>
+- SOM · 2020 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2020/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs>
+- SOM · 2020 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2020/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol>
+- SOM · 2020 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2020/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs>
+- SOM · 2020 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2020/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol>
+- SOM · 2020 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2020/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs>
+- SOM · 2020 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2020/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol>
+- SOM · 2019 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2019/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs>
+- SOM · 2019 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2019/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol>
+- SOM · 2019 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2019/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs>
+- SOM · 2019 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2019/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol>
+- SOM · 2019 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2019/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs>
+- SOM · 2019 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2019/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol>
+- SOM · 2019 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2019/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs>
+- SOM · 2019 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2019/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol>
+- SOM · 2018 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2018/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs>
+- SOM · 2018 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2018/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol>
+- SOM · 2018 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2018/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs>
+- SOM · 2018 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2018/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol>
+- SOM · 2018 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2018/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs>
+- SOM · 2018 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2018/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol>
+- SOM · 2018 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2018/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs>
+- SOM · 2018 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2018/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol>
+- SOM · 2017 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2017/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs>
+- SOM · 2017 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2017/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol>
+- SOM · 2017 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2017/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs>
+- SOM · 2017 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2017/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol>
+- SOM · 2017 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2017/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs>
+- SOM · 2017 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2017/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol>
+- SOM · 2017 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2017/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs>
+- SOM · 2017 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2017/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol>
+- SOM · 2016 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2016/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs>
+- SOM · 2016 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2016/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol>
+- SOM · 2016 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2016/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs>
+- SOM · 2016 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2016/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol>
+- SOM · 2016 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2016/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs>
+- SOM · 2016 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2016/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol>
+- SOM · 2016 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2016/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs>
+- SOM · 2015 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2015/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs>
+- SOM · 2015 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2015/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol>
+- SOM · 2015 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2015/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs>
+- SOM · 2015 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2015/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol>
+- SOM · 2015 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2015/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs>
+- SOM · 2015 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2015/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol>
+- SOM · 2015 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2015/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs>
+- SOM · 2015 · MAIN · <https://klasirane.com/api/competitions/SOM/All/2015/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol>
 
 ## Hosts awaiting approval
 
