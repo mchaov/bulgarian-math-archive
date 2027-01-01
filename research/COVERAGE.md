@@ -42,6 +42,7 @@ Select the competition for the research brief or the paper count for its registe
 | [IGO · Иранска олимпиада по геометрия (IGO)](competitions/IGO.md) | active | [35](../sources/papers/IGO.json) | 2014–2025 | 172 | 3 | 0 | 0 | 0 | — |
 | [MB · Конкурс „Минко Балкански“](competitions/MB.md) | active | [28](../sources/papers/MB.json) | 1998–2025 | 120 | 0 | 0 | 0 | 0 | — |
 | [JBMO · Младежка Балканиада по математика](competitions/JBMO.md) | active | [47](../sources/papers/JBMO.json) | 2007–2014, 2016, 2018–2026 | 172 | 0 | 0 | 0 | 5 | — |
+| [MZP · Математически звезди](competitions/MZP.md) | active | [0](../sources/papers/MZP.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 

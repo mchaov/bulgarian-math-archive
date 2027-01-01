@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 571 papers and 5,482 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 41 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 42 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -65,6 +65,7 @@ The [review queue](tracking.json) contains 571 papers and 5,482 known positions.
 - IGO · initial check · <https://klasirane.com/competitions/IGO/All>
 - IGO · initial check · <https://igo-official.com/?lang=en>
 - JBMO · initial check · <https://klasirane.com/competitions/KMBOM/All>
+- MZP · initial check · <https://klasirane.com/competitions/MZP/All>
 
 ## Queued documents
 
@@ -73,6 +74,156 @@ The [review queue](tracking.json) contains 571 papers and 5,482 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
+- MZP · 2023 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2023/2%20%D0%BA%D0%BB/probs>
+- MZP · 2023 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2023/2%20%D0%BA%D0%BB/sol>
+- MZP · 2023 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2023/3%20%D0%BA%D0%BB/probs>
+- MZP · 2023 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2023/3%20%D0%BA%D0%BB/sol>
+- MZP · 2023 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2023/4%20%D0%BA%D0%BB/probs>
+- MZP · 2023 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2023/4%20%D0%BA%D0%BB/sol>
+- MZP · 2023 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2023/5%20%D0%BA%D0%BB/probs>
+- MZP · 2023 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2023/5%20%D0%BA%D0%BB/sol>
+- MZP · 2023 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2023/6%20%D0%BA%D0%BB/probs>
+- MZP · 2023 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2023/6%20%D0%BA%D0%BB/sol>
+- MZP · 2021 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2021/3%20%D0%BA%D0%BB/probs>
+- MZP · 2021 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2021/3%20%D0%BA%D0%BB/sol>
+- MZP · 2021 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2021/4%20%D0%BA%D0%BB/probs>
+- MZP · 2021 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2021/4%20%D0%BA%D0%BB/sol>
+- MZP · 2021 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2021/5%20%D0%BA%D0%BB/probs>
+- MZP · 2021 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2021/5%20%D0%BA%D0%BB/sol>
+- MZP · 2021 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2021/6%20%D0%BA%D0%BB/probs>
+- MZP · 2021 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2021/6%20%D0%BA%D0%BB/sol>
+- MZP · 2021 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2021/7%20%D0%BA%D0%BB/probs>
+- MZP · 2021 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2021/7%20%D0%BA%D0%BB/sol>
+- MZP · 2020 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2020/3%20%D0%BA%D0%BB/probs>
+- MZP · 2020 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2020/3%20%D0%BA%D0%BB/sol>
+- MZP · 2020 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2020/4%20%D0%BA%D0%BB/probs>
+- MZP · 2020 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2020/4%20%D0%BA%D0%BB/sol>
+- MZP · 2020 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2020/5%20%D0%BA%D0%BB/probs>
+- MZP · 2020 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2020/5%20%D0%BA%D0%BB/sol>
+- MZP · 2020 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2020/6%20%D0%BA%D0%BB/probs>
+- MZP · 2020 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2020/6%20%D0%BA%D0%BB/sol>
+- MZP · 2020 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2020/7%20%D0%BA%D0%BB/probs>
+- MZP · 2020 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2020/7%20%D0%BA%D0%BB/sol>
+- MZP · 2019 · WINTER · <https://klasirane.com/api/competitions/MZP/All/2019/3%20%D0%BA%D0%BB/probs>
+- MZP · 2019 · WINTER · <https://klasirane.com/api/competitions/MZP/All/2019/3%20%D0%BA%D0%BB/sol>
+- MZP · 2019 · WINTER · <https://klasirane.com/api/competitions/MZP/All/2019/4%20%D0%BA%D0%BB/probs>
+- MZP · 2019 · WINTER · <https://klasirane.com/api/competitions/MZP/All/2019/4%20%D0%BA%D0%BB/sol>
+- MZP · 2019 · WINTER · <https://klasirane.com/api/competitions/MZP/All/2019/5%20%D0%BA%D0%BB/probs>
+- MZP · 2019 · WINTER · <https://klasirane.com/api/competitions/MZP/All/2019/5%20%D0%BA%D0%BB/sol>
+- MZP · 2019 · WINTER · <https://klasirane.com/api/competitions/MZP/All/2019/6%20%D0%BA%D0%BB/probs>
+- MZP · 2019 · WINTER · <https://klasirane.com/api/competitions/MZP/All/2019/6%20%D0%BA%D0%BB/sol>
+- MZP · 2019 · WINTER · <https://klasirane.com/api/competitions/MZP/All/2019/7%20%D0%BA%D0%BB/probs>
+- MZP · 2019 · WINTER · <https://klasirane.com/api/competitions/MZP/All/2019/7%20%D0%BA%D0%BB/sol>
+- MZP · 2018 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2018/3%20%D0%BA%D0%BB/probs>
+- MZP · 2018 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2018/3%20%D0%BA%D0%BB/sol>
+- MZP · 2018 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2018/4%20%D0%BA%D0%BB/probs>
+- MZP · 2018 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2018/4%20%D0%BA%D0%BB/sol>
+- MZP · 2018 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2018/5%20%D0%BA%D0%BB/probs>
+- MZP · 2018 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2018/5%20%D0%BA%D0%BB/sol>
+- MZP · 2018 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2018/6%20%D0%BA%D0%BB/probs>
+- MZP · 2018 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2018/6%20%D0%BA%D0%BB/sol>
+- MZP · 2018 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2018/7%20%D0%BA%D0%BB/probs>
+- MZP · 2018 · AUTUMN · <https://klasirane.com/api/competitions/MZP/All/2018/7%20%D0%BA%D0%BB/sol>
+- MZP · 2017 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2017/2%20%D0%BA%D0%BB/probs>
+- MZP · 2017 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2017/2%20%D0%BA%D0%BB/sol>
+- MZP · 2017 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2017/3%20%D0%BA%D0%BB/probs>
+- MZP · 2017 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2017/3%20%D0%BA%D0%BB/sol>
+- MZP · 2017 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2017/4%20%D0%BA%D0%BB/probs>
+- MZP · 2017 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2017/4%20%D0%BA%D0%BB/sol>
+- MZP · 2017 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2017/5%20%D0%BA%D0%BB/probs>
+- MZP · 2017 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2017/5%20%D0%BA%D0%BB/sol>
+- MZP · 2017 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2017/6%20%D0%BA%D0%BB/probs>
+- MZP · 2017 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2017/6%20%D0%BA%D0%BB/sol>
+- MZP · 2014 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2014/6%20%D0%BA%D0%BB/probs>
+- MZP · 2014 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2014/6%20%D0%BA%D0%BB/sol>
+- MZP · 2013 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2013/2%20%D0%BA%D0%BB/probs>
+- MZP · 2013 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2013/2%20%D0%BA%D0%BB/sol>
+- MZP · 2013 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2013/3%20%D0%BA%D0%BB/probs>
+- MZP · 2013 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2013/3%20%D0%BA%D0%BB/sol>
+- MZP · 2013 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2013/4%20%D0%BA%D0%BB/probs>
+- MZP · 2013 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2013/4%20%D0%BA%D0%BB/sol>
+- MZP · 2013 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2013/5%20%D0%BA%D0%BB/probs>
+- MZP · 2013 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2013/5%20%D0%BA%D0%BB/sol>
+- MZP · 2013 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2013/6%20%D0%BA%D0%BB/probs>
+- MZP · 2013 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2013/6%20%D0%BA%D0%BB/sol>
+- MZP · 2012 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2012/2%20%D0%BA%D0%BB/probs>
+- MZP · 2012 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2012/2%20%D0%BA%D0%BB/sol>
+- MZP · 2012 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2012/3%20%D0%BA%D0%BB/probs>
+- MZP · 2012 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2012/3%20%D0%BA%D0%BB/sol>
+- MZP · 2012 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2012/4%20%D0%BA%D0%BB/probs>
+- MZP · 2012 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2012/4%20%D0%BA%D0%BB/sol>
+- MZP · 2012 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2012/5%20%D0%BA%D0%BB/probs>
+- MZP · 2012 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2012/5%20%D0%BA%D0%BB/sol>
+- MZP · 2012 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2012/6%20%D0%BA%D0%BB/probs>
+- MZP · 2012 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2012/6%20%D0%BA%D0%BB/sol>
+- MZP · 2011 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2011/2%20%D0%BA%D0%BB/probs>
+- MZP · 2011 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2011/2%20%D0%BA%D0%BB/sol>
+- MZP · 2011 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2011/3%20%D0%BA%D0%BB/probs>
+- MZP · 2011 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2011/3%20%D0%BA%D0%BB/sol>
+- MZP · 2011 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2011/4%20%D0%BA%D0%BB/probs>
+- MZP · 2011 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2011/4%20%D0%BA%D0%BB/sol>
+- MZP · 2011 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2011/5%20%D0%BA%D0%BB/probs>
+- MZP · 2011 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2011/5%20%D0%BA%D0%BB/sol>
+- MZP · 2011 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2011/6%20%D0%BA%D0%BB/probs>
+- MZP · 2011 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2011/6%20%D0%BA%D0%BB/sol>
+- MZP · 2010 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2010/2%20%D0%BA%D0%BB/probs>
+- MZP · 2010 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2010/2%20%D0%BA%D0%BB/sol>
+- MZP · 2010 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2010/3%20%D0%BA%D0%BB/probs>
+- MZP · 2010 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2010/3%20%D0%BA%D0%BB/sol>
+- MZP · 2010 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2010/5%20%D0%BA%D0%BB/probs>
+- MZP · 2010 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2010/5%20%D0%BA%D0%BB/sol>
+- MZP · 2010 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2010/6%20%D0%BA%D0%BB/probs>
+- MZP · 2010 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2010/6%20%D0%BA%D0%BB/sol>
+- MZP · 2009 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2009/2%20%D0%BA%D0%BB/probs>
+- MZP · 2009 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2009/2%20%D0%BA%D0%BB/sol>
+- MZP · 2009 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2009/3%20%D0%BA%D0%BB/probs>
+- MZP · 2009 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2009/3%20%D0%BA%D0%BB/sol>
+- MZP · 2009 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2009/4%20%D0%BA%D0%BB/probs>
+- MZP · 2009 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2009/4%20%D0%BA%D0%BB/sol>
+- MZP · 2009 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2009/5%20%D0%BA%D0%BB/probs>
+- MZP · 2009 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2009/5%20%D0%BA%D0%BB/sol>
+- MZP · 2009 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2009/6%20%D0%BA%D0%BB/probs>
+- MZP · 2009 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2009/6%20%D0%BA%D0%BB/sol>
+- MZP · 2008 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2008/2%20%D0%BA%D0%BB/probs>
+- MZP · 2008 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2008/2%20%D0%BA%D0%BB/sol>
+- MZP · 2008 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2008/3%20%D0%BA%D0%BB/probs>
+- MZP · 2008 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2008/3%20%D0%BA%D0%BB/sol>
+- MZP · 2008 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2008/4%20%D0%BA%D0%BB/probs>
+- MZP · 2008 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2008/4%20%D0%BA%D0%BB/sol>
+- MZP · 2008 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2008/5%20%D0%BA%D0%BB/probs>
+- MZP · 2008 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2008/5%20%D0%BA%D0%BB/sol>
+- MZP · 2008 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2008/6%20%D0%BA%D0%BB/probs>
+- MZP · 2008 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2008/6%20%D0%BA%D0%BB/sol>
+- MZP · 2007 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2007/2%20%D0%BA%D0%BB/probs>
+- MZP · 2007 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2007/2%20%D0%BA%D0%BB/sol>
+- MZP · 2007 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2007/3%20%D0%BA%D0%BB/probs>
+- MZP · 2007 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2007/3%20%D0%BA%D0%BB/sol>
+- MZP · 2007 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2007/4%20%D0%BA%D0%BB/probs>
+- MZP · 2007 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2007/4%20%D0%BA%D0%BB/sol>
+- MZP · 2007 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2007/5%20%D0%BA%D0%BB/probs>
+- MZP · 2007 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2007/5%20%D0%BA%D0%BB/sol>
+- MZP · 2007 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2007/6%20%D0%BA%D0%BB/probs>
+- MZP · 2007 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2007/6%20%D0%BA%D0%BB/sol>
+- MZP · 2006 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2006/2%20%D0%BA%D0%BB/probs>
+- MZP · 2006 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2006/2%20%D0%BA%D0%BB/sol>
+- MZP · 2006 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2006/3%20%D0%BA%D0%BB/probs>
+- MZP · 2006 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2006/3%20%D0%BA%D0%BB/sol>
+- MZP · 2006 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2006/4%20%D0%BA%D0%BB/probs>
+- MZP · 2006 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2006/4%20%D0%BA%D0%BB/sol>
+- MZP · 2006 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2006/5%20%D0%BA%D0%BB/probs>
+- MZP · 2006 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2006/5%20%D0%BA%D0%BB/sol>
+- MZP · 2006 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2006/6%20%D0%BA%D0%BB/probs>
+- MZP · 2006 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2006/6%20%D0%BA%D0%BB/sol>
+- MZP · 2005 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2005/2%20%D0%BA%D0%BB/probs>
+- MZP · 2005 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2005/2%20%D0%BA%D0%BB/sol>
+- MZP · 2005 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2005/3%20%D0%BA%D0%BB/probs>
+- MZP · 2005 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2005/3%20%D0%BA%D0%BB/sol>
+- MZP · 2005 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2005/4%20%D0%BA%D0%BB/probs>
+- MZP · 2005 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2005/4%20%D0%BA%D0%BB/sol>
+- MZP · 2005 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2005/5%20%D0%BA%D0%BB/probs>
+- MZP · 2005 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2005/5%20%D0%BA%D0%BB/sol>
+- MZP · 2005 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2005/6%20%D0%BA%D0%BB/probs>
+- MZP · 2005 · MAIN · <https://klasirane.com/api/competitions/MZP/All/2005/6%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 
