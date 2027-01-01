@@ -4,7 +4,13 @@ Collection 13 covers senior Balkan finals and Bulgarian selection tests. The 43 
 
 ## Evidence to look for
 
-Find a date or documented period for the 68 positions on 11 Bulgarian selection papers. The international final has its own date. Look for official methods for the 2009, 2010 and 2017 finals and 2017–2018 trials. Check the host's 2023 solution link against the official document before treating either address as a new edition.
+Find a date or documented period for the 68 positions on 11 Bulgarian selection papers. The international final has its own date. Look for official methods for the 2009, 2010 and 2017 finals and 2017–2018 trials.
+
+## International finals
+
+- The 2009 journal article, 2010 solution set and 2017 UK team report give secondary methods. The answers to these 12 problems remain best effort.
+- The [2013 solutions](../../raw/BMO/2013/klasirane-final-sol-b914e88e879e.pdf#page=1) date the contest to 30 June in Agros. The wider event ran from 28 June to 3 July.
+- The [2023 solutions](../../raw/BMO/2023/klasirane-final-sol-71cf3d0f32c0.pdf) match all four pages of the [host booklet](../../raw/BMO/2023/BMO_2023_Solutions-a0e62249ab.pdf). The two host addresses refer to one original. The Klasirane question file has English on page 1 and Bulgarian on page 2.
 
 ## Bulgarian selection papers
 
