@@ -35,6 +35,7 @@ Select the competition for the research brief or the paper count for its registe
 | [VMS · Великденско](competitions/VMS.md) | active | [240](../sources/papers/VMS.json) | 2004–2019, 2021–2026 | 3,800 | 137 | 0 | 21 | 1 | 2027-04-24 |
 | [ZMT · Зимен математически турнир „Атанас Радев“](competitions/ZMT.md) | active | [325](../sources/papers/ZMT.json) | 1982, 1998, 2000–2001, 2003–2026 | 623 | 16 | 0 | 0 | 162 | 2027-01-10 |
 | [KZ · Ключът към знанието](competitions/KZ.md) | active | [60](../sources/papers/KZ.json) | 2023–2026 | 869 | 24 | 0 | 0 | 9 | — |
+| [AK · Австралийско кенгуру](competitions/AK.md) | active | [0](../sources/papers/AK.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
