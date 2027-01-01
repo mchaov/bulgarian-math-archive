@@ -39,7 +39,7 @@ Select the competition for the research brief or the paper count for its registe
 | [DDMS · Димитровденско математическо състезание](competitions/DDMS.md) | active | [188](../sources/papers/DDMS.json) | 2004–2020, 2022–2023 | 966 | 101 | 0 | 0 | 0 | — |
 | [EMC · Европейска математическа купа](competitions/EMC.md) | active | [28](../sources/papers/EMC.json) | 2012–2025 | 112 | 0 | 0 | 0 | 0 | — |
 | [EGMO · Европейска олимпиада за момичета](competitions/EGMO.md) | active | [15](../sources/papers/EGMO.json) | 2012–2026 | 92 | 0 | 0 | 0 | 0 | — |
-| [IGO · Иранска олимпиада по геометрия (IGO)](competitions/IGO.md) | active | [0](../sources/papers/IGO.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [IGO · Иранска олимпиада по геометрия (IGO)](competitions/IGO.md) | active | [35](../sources/papers/IGO.json) | 2014–2025 | 172 | 3 | 0 | 0 | 0 | — |
 
 ## Collections
 
@@ -66,8 +66,8 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 17 | Европейска математическа купа · младша възраст | 56 |
 | 18 | Европейска математическа купа · старша възраст | 56 |
 | 19 | Европейска олимпиада за момичета | 92 |
-| 20 | Иранска олимпиада по геометрия · начално ниво (Elementary) | 0 |
-| 21 | Иранска олимпиада по геометрия · средно ниво (Intermediate) | 0 |
-| 22 | Иранска олимпиада по геометрия · напреднало ниво (Advanced) | 0 |
+| 20 | Иранска олимпиада по геометрия · начално ниво (Elementary) | 55 |
+| 21 | Иранска олимпиада по геометрия · средно ниво (Intermediate) | 60 |
+| 22 | Иранска олимпиада по геометрия · напреднало ниво (Advanced) | 60 |
 
-57,616 problem and collection pairs across 22 collections.
+57,791 problem and collection pairs across 22 collections.

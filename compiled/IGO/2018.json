@@ -1,0 +1,964 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IGO",
+  "year": 2018,
+  "problems": [
+    {
+      "id": "IGO-2018-MAIN-ADVANCED-01",
+      "title": "Хорди, успоредни на общата допирателна",
+      "type": "geometry",
+      "topic": "Планиметрия – хорди, успоредни на общата допирателна",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Две окръжности \\(\\omega_1,\\omega_2\\) се пресичат в точки A и B. Нека PQ е обща допирателна на двете окръжности с \\(P\\in\\omega_1\\) и \\(Q\\in\\omega_2\\). Точката X е произволна точка от \\(\\omega_1\\). Правата AX пресича \\(\\omega_2\\) за втори път в Y. Точката \\(Y'\\ne Y\\) лежи на \\(\\omega_2\\) и \\(QY=QY'\\). Правата Y′B пресича \\(\\omega_1\\) за втори път в X′. Докажете, че PX = PX′.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IGO-2018-MAIN-ADVANCED-01.png",
+          "role": "solution",
+          "width": 1117,
+          "height": 884,
+          "alt": "Общата допирателна PQ и успоредните на нея хорди XX′ и YY′."
+        }
+      ],
+      "answer": "PX = PX′.",
+      "solution": "От QY = QY′ следва, че центърът на втората окръжност и Q лежат на симетралата на YY′, следователно YY′ ∥ PQ. От вписаните четириъгълници и колинеарните точки получаваме ∠Y′YA = ∠Y′BA = ∠X′BA = ∠X′XA по модул 180°. Оттук XX′ ∥ YY′ ∥ PQ. Следователно радиусът през P е перпендикулярен на хордата XX′ и я разполовява. Значи PX = PX′.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IGO-2018-MAIN-ADVANCED-01.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IGO-2018-MAIN-ADVANCED-02",
+      "title": "Среда на дъга и център на описана окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – среда на дъга и център на описана окръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В остроъгълния триъгълник ABC е дадено ∠A = 45°. Точките O и H са съответно центърът на описаната окръжност и ортоцентърът на ABC. Точката D е петата на височината от B. Нека X е средата на дъгата AH, съдържаща D, от описаната около триъгълника ADH окръжност. Докажете, че DX = DO.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IGO-2018-MAIN-ADVANCED-02.png",
+          "role": "solution",
+          "width": 583,
+          "height": 673,
+          "alt": "Двете описани окръжности, окръжността с диаметър BC и триъгълникът ODX."
+        }
+      ],
+      "answer": "DX = DO.",
+      "solution": "Понеже ∠ADH = 90°, AH е диаметър и ∠AXH = 90°. От XA = XH следва ∠AHX = ∠ADX = 45°. Също ∠BOC = 2∠A = 90°, така че O и D лежат на окръжността с диаметър BC. Затова ∠ODA = ∠OBC = 45°.\n\nПонеже ∠ACH = 90° − ∠A = 45°, центърът на описаната около ACH окръжност е X. Наистина той е на симетралата на AH, от същата страна на AH като C, и вижда AH под 90°. Значи XA = XC и OX ⟂ AC. Правата DA е едновременно ъглополовяща и височина в △ODX. Следователно DX = DO.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IGO-2018-MAIN-ADVANCED-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IGO-2018-MAIN-ADVANCED-03",
+      "title": "Симетрали на диагоналите на многоъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – симетрали на диагоналите на многоъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички възможни стойности на цялото число n > 3, за които съществува изпъкнал n-ъгълник, в който всеки диагонал е симетрала на поне един друг диагонал.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IGO-2018-MAIN-ADVANCED-03.png",
+          "role": "solution",
+          "width": 454,
+          "height": 516,
+          "alt": "Диагоналът през A е симетрала на BC и AB = AC."
+        },
+        {
+          "assetId": "IGO-2018-MAIN-ADVANCED-03-2.png",
+          "role": "solution",
+          "width": 694,
+          "height": 434,
+          "alt": "При четири съседни върха една от двете тройки образува равностранен триъгълник."
+        }
+      ],
+      "answer": "Само n = 4.",
+      "solution": "Всеки диагонал има единствена симетрала, а броят на правите, които трябва да са симетрали, е равен на броя на диагоналите. Следователно всеки диагонал има за симетрала друг диагонал. За три поредни върха B, A, C диагонал, пресичащ BC във вътрешна точка, трябва да минава през A. Значи AB = AC и всички страни са равни.\n\nПри n > 4 за четири поредни върха A, B, C, D симетралата на диагонала AD трябва да минава през B или C. Ако минава през B, то BA = BD и BCD е равностранен. Ако минава през C, то ABC е равностранен. Значи сред всеки два съседни върха поне един има ъгъл 60°. Трябват поне три такива върха, но само техните външни ъгли дават сбор 360°, а останалите са положителни. Това е невъзможно. При n = 4 всеки ромб има исканото свойство.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IGO-2018-MAIN-ADVANCED-03.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IGO-2018-MAIN-ADVANCED-03-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IGO-2018-MAIN-ADVANCED-04",
+      "title": "Вписаност чрез ъглополовящите на диагоналите",
+      "type": "geometry",
+      "topic": "Планиметрия – вписаност чрез ъглополовящите на диагоналите",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Четириъгълникът ABCD е описан около окръжност. Диагоналите AC и BD не са перпендикулярни. Ъглополовящите на ъглите между тези диагонали пресичат отсечките AB, BC, CD и DA съответно в точките K, L, M и N. Дадено е, че KLMN е вписан четириъгълник. Докажете, че ABCD също е вписан.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IGO-2018-MAIN-ADVANCED-04.png",
+          "role": "solution",
+          "width": 802,
+          "height": 898,
+          "alt": "Диагоналните точки P, Q и R на вписания четириъгълник KLMN."
+        }
+      ],
+      "answer": "ABCD е вписан четириъгълник.",
+      "solution": "Нека P = AC ∩ BD. По теоремата за ъглополовящата \\(AK/KB=AP/PB\\) и \\(BL/LC=BP/PC\\). От Менелай в ABC правата KL пресича правата AC външно в Q с \\(AQ/QC=AP/PC\\). Аналогично Q лежи на MN, а LM и NK се срещат в R върху BD с \\(BR/RD=BP/PD\\).\n\nАко AP = PC, то KL ∥ MN. Вписаният трапец KLMN е равнобедрен, затова PK = PL. Но тези ъглополовящи в триъгълниците APB и BPC имат дължини \\(\\frac{2AP\\cdot PB}{AP+PB}\\cos\\alpha\\) и \\(\\frac{2AP\\cdot PB}{AP+PB}\\sin\\alpha\\), където \\(2\\alpha=\\angle APB\\). Това дава α = 45°, противоречие. Аналогично BP ≠ PD. Следователно Q и R са крайни точки.\n\nНека \\(K',L',M',N'\\) са допирните точки на вписаната окръжност. По теоремата на Брианшон за описания четириъгълник \\(K'M'\\) и \\(L'N'\\) минават през P. Също \\(AL',CK',BD\\) са конкурентни. От Чева в ABC имаме \\((AK'/K'B)(BL'/L'C)=AP/PC\\), затова по Менелай \\(K'L'\\) минава през Q. Аналогично \\(M'N'\\) минава през Q, а \\(L'M'\\) и \\(N'K'\\) – през R.\n\nТака PQR е самоспрегнат полярен триъгълник и за двете окръжности, по теоремата за пълния вписан четириъгълник. Центърът им е ортоцентърът U на PQR, защото полярите са перпендикулярни на съответните радиус-вектори. Квадратът на радиуса е скаларното произведение на векторите UP и UQ, така че окръжностите съвпадат. Следователно K, L, M и N са допирните точки. Правите AB и CD са симетрични по посока спрямо KM, както и AC и BD. Значи ∠BAC = ∠BDC по модул 180° и ABCD е вписан.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IGO-2018-MAIN-ADVANCED-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IGO-2018-MAIN-ADVANCED-05",
+      "title": "Четири центъра на вписани окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – четири центъра на вписани окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "ABCD е вписан четириъгълник. Окръжност през A и B се допира до отсечката CD в E. Друга окръжност през C и D се допира до отсечката AB във F. Точката G е пресечната точка на AE и DF, а H е пресечната точка на BE и CF. Докажете, че центровете на вписаните окръжности на триъгълниците AGF, BHF, CHE и DGE лежат на една окръжност.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IGO-2018-MAIN-ADVANCED-05.png",
+          "role": "solution",
+          "width": 886,
+          "height": 993,
+          "alt": "Центровете I, J, K и L, точките E и F на допиране и пресечната точка P на външните ъглополовящи."
+        }
+      ],
+      "answer": "Четирите центъра лежат на една окръжност.",
+      "solution": "Означаваме центровете съответно с I, J, K и L. При AB ∥ CD симетрията на равнобедрения трапец дава равнобедрен трапец IJKL. Иначе нека M = AB ∩ CD. По степен на точка \\(ME^2=MA\\cdot MB=MD\\cdot MC=MF^2\\). Следователно ∠MEF = ∠MFE и от ∠MEA = ∠MBE получаваме ∠AEF = ∠BEF. Аналогично FE разполовява ∠CFD.\n\nТочките J, H, K лежат на една права като центрове на вписани окръжности при връхни ъгли и общия им връх. Имаме \\(\\angle FJK=90^\\circ+\\angle FBH/2=180^\\circ-\\angle AEC/2=180^\\circ-\\angle FEK\\), където използвахме и ъглополовящата EK. Значи EFJK е вписан и аналогично EFIL е вписан.\n\nТриъгълниците GEF и HEF са еднакви по EF и двата прилежащи ъгъла. Правите IL и JK са външни ъглополовящи при G и H в тях. Понеже GE/GF = HE/HF, те пресичат правата EF в една и съща точка P, освен ако са успоредни на EF. При пресичане \\(PJ\\cdot PK=PE\\cdot PF=PI\\cdot PL\\), откъдето IJKL е вписан. При успоредност EF, JK и IL имат обща симетрала и IJKL е равнобедрен трапец.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IGO-2018-MAIN-ADVANCED-05.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IGO-2018-MAIN-ELEMENTARY-01",
+      "title": "Изрязване с четири среза",
+      "type": "geometry",
+      "topic": "Разрязване, покриване и сгъване – изрязване с четири среза",
+      "problemTypes": [
+        "C4"
+      ],
+      "isWordProblem": true,
+      "statement": "На чертежа е показан лист с размери 40 × 30, в който има защрихован правоъгълник с размери 10 × 5. Искаме да изрежем защрихования правоъгълник с четири прави среза. Всеки срез е права, която разделя листа на две части, като запазваме частта, съдържаща защрихования правоъгълник. Целта е общата дължина на срезовете да е минимална. Как да постигнем това и каква е минималната дължина? Покажете правилните срезове и запишете крайния отговор. Не е нужно доказателство.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IGO-2018-MAIN-ELEMENTARY-01.png",
+          "role": "question",
+          "width": 666,
+          "height": 487,
+          "alt": "Лист 40 × 30. Малкият правоъгълник е на 10 от левия ръб и на 5 от горния."
+        },
+        {
+          "assetId": "IGO-2018-MAIN-ELEMENTARY-01-2.png",
+          "role": "solution",
+          "width": 612,
+          "height": 581,
+          "alt": "Последователността на четирите среза по страните на правоъгълника."
+        }
+      ],
+      "answer": "65. Режем по дясната, долната, лявата и горната страна в този ред.",
+      "solution": "Първо режем вертикално по дясната страна на оцветения правоъгълник, по цялата височина 30. Следва хоризонтален срез по долната му страна с дължина 15. Остават вертикален срез с дължина 15 отляво и хоризонтален с дължина 5 отгоре. Общо 30 + 15 + 15 + 5 = 65.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IGO-2018-MAIN-ELEMENTARY-01-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IGO-2018-MAIN-ELEMENTARY-02",
+      "title": "Равнолицеви шестоъгълници",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – равнолицеви шестоъгълници",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Изпъкналият шестоъгълник \\(A_1A_2A_3A_4A_5A_6\\) е във вътрешността на изпъкналия шестоъгълник \\(B_1B_2B_3B_4B_5B_6\\), като \\(A_1A_2\\parallel B_1B_2,A_2A_3\\parallel B_2B_3,\\ldots,A_6A_1\\parallel B_6B_1\\). Докажете, че простите шестоъгълници \\(A_1B_2A_3B_4A_5B_6\\) и \\(B_1A_2B_3A_4B_5A_6\\) имат равни лица. (Прост шестоъгълник е този, който не се самопресича.)",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IGO-2018-MAIN-ELEMENTARY-02.png",
+          "role": "solution",
+          "width": 803,
+          "height": 735,
+          "alt": "Двата шестоъгълника, съответните успоредни страни и диагоналите на получените трапеци."
+        }
+      ],
+      "answer": "Двата шестоъгълника имат равни лица.",
+      "solution": "Свързваме съответните върхове на двата първоначални шестоъгълника. Във всеки от шестте трапеца триъгълниците с основа \\(A_iA_{i+1}\\) и върхове \\(B_i\\) и \\(B_{i+1}\\) имат еднаква височина заради успоредността. Към вътрешния шестоъгълник в единия случай прибавяме единия триъгълник от всяка двойка, а в другия – другия. Следователно лицата са равни.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IGO-2018-MAIN-ELEMENTARY-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IGO-2018-MAIN-ELEMENTARY-03",
+      "title": "Ъгъл между ъглополовяща и отсечка в успоредник",
+      "type": "geometry",
+      "topic": "Планиметрия – ъгъл между ъглополовяща и отсечка в успоредник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "На чертежа ABCD е успоредник. Известно е, че ∠D = 60°, AD = 2 и \\(AB=\\sqrt3+1\\). Точка M е средата на AD. Отсечката CK е ъглополовяща на ъгъл C. Намерете ∠CKB.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IGO-2018-MAIN-ELEMENTARY-03.png",
+          "role": "question",
+          "width": 608,
+          "height": 370,
+          "alt": "В успоредника ABCD отсечката MB среща ъглополовящата CK в K."
+        },
+        {
+          "assetId": "IGO-2018-MAIN-ELEMENTARY-03-2.png",
+          "role": "solution",
+          "width": 706,
+          "height": 417,
+          "alt": "Върху AB е построена точка X, за която AX = AM и MX = XB."
+        }
+      ],
+      "answer": "75°.",
+      "solution": "Избираме X върху AB с AX = 1. Тогава \\(XB=\\sqrt3\\), AM = 1 и ∠MAX = 120°. От косинусовата теорема \\(MX=\\sqrt3=XB\\). Имаме ∠MXA = 30°, затова ∠MXB = 150° и ∠MBX = 15°. Следователно ∠CBK = 60° − 15° = 45°. Понеже ∠BCK = 60°, търсеният ъгъл е 180° − 60° − 45° = 75°.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IGO-2018-MAIN-ELEMENTARY-03-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IGO-2018-MAIN-ELEMENTARY-04",
+      "title": "Хорда, допираща се до две окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – хорда, допираща се до две окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Две окръжности с центрове \\(O_1,O_2\\) лежат вътре в окръжност ω и се допират до нея. Хордата AB на ω се допира до двете окръжности, които са от различни страни на хордата. Докажете, че \\(\\angle O_1AO_2+\\angle O_1BO_2>90^\\circ\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IGO-2018-MAIN-ELEMENTARY-04.png",
+          "role": "solution",
+          "width": 1021,
+          "height": 1059,
+          "alt": "Общата хорда-допирателна AB, допирателните през A и B и точките X и Y върху ω."
+        }
+      ],
+      "answer": "\\(\\angle O_1AO_2+\\angle O_1BO_2>90^\\circ\\).",
+      "solution": "Вторите допирателни от A и B към първата вътрешна окръжност се пресичат в C, а тези към втората – в D. В триъгълниците ACB и ADB центровете са на ъглополовящите. Затова търсеният сбор е \\(180^\\circ-(\\angle ACB+\\angle ADB)/2\\).\n\nТочките C и D са извън ω, защото съответните вписани окръжности се допират до ω. Нека X и Y са вторите пресечни точки на AC и BD с ω. По теоремата за външния ъгъл ∠ACB < ∠AXB и ∠ADB < ∠AYB. Но ∠AXB + ∠AYB = 180°, което дава твърдението.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IGO-2018-MAIN-ELEMENTARY-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IGO-2018-MAIN-ELEMENTARY-05",
+      "title": "Отсечки и техните продължения",
+      "type": "geometry",
+      "topic": "Доказателства и стратегии – отсечки и техните продължения",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В равнината са дадени няколко отсечки, никои две от които не се пресичат дори в краищата си. Казваме, че отсечката AB разсича отсечката CD, ако продължението на AB пресича CD в точка между C и D.\nа) Възможно ли е всяка отсечка при продължаване в двете посоки да разсича точно по една друга отсечка във всяка посока?\nб) Наричаме една отсечка обградена, ако от всяка от двете ѝ страни има точно по една отсечка, която я разсича (например AB на чертежа). Възможно ли е всички отсечки да са обградени?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IGO-2018-MAIN-ELEMENTARY-05.png",
+          "role": "question",
+          "width": 417,
+          "height": 429,
+          "alt": "Продължението на AB пресича CD между краищата ѝ."
+        },
+        {
+          "assetId": "IGO-2018-MAIN-ELEMENTARY-05-2.png",
+          "role": "question",
+          "width": 307,
+          "height": 408,
+          "alt": "Двете продължения на средната отсечка разсичат по една друга отсечка."
+        },
+        {
+          "assetId": "IGO-2018-MAIN-ELEMENTARY-05-3.png",
+          "role": "question",
+          "width": 398,
+          "height": 541,
+          "alt": "Обградената отсечка AB и двете отсечки, които я разсичат."
+        },
+        {
+          "assetId": "IGO-2018-MAIN-ELEMENTARY-05-4.png",
+          "role": "solution",
+          "width": 403,
+          "height": 414,
+          "alt": "Краят A е между пресечните точки на правата AB с CD и EF."
+        },
+        {
+          "assetId": "IGO-2018-MAIN-ELEMENTARY-05-5.png",
+          "role": "solution",
+          "width": 838,
+          "height": 864,
+          "alt": "Конструкция от шестнадесет обградени отсечки."
+        }
+      ],
+      "answer": "а) Не. б) Да.",
+      "solution": "а) Нека A е връх на изпъкналата обвивка на всички краища, а AB е една от дадените отсечки. Ако отвъд A и B правата среща съответно EF и CD във вътрешни точки, то A е между тези точки. Така A е в изпъкналата обвивка на C, D, E и F, противоречие.\n\nб) Показаната конструкция използва осем отсечки по страните на осмоъгълник и осем външни отсечки. Продълженията на срещуположните външни отсечки разсичат съответните две страни, а всяка външна отсечка се разсича от продълженията на двете съседни страни.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IGO-2018-MAIN-ELEMENTARY-05-4.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IGO-2018-MAIN-ELEMENTARY-05-5.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IGO-2018-MAIN-INTERMEDIATE-01",
+      "title": "Отсечка в три правоъгълника",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – отсечка в три правоъгълника",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "На чертежа има три правоъгълника. Показани са дължините на някои отсечки. Намерете дължината на отсечката XY.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IGO-2018-MAIN-INTERMEDIATE-01.png",
+          "role": "question",
+          "width": 715,
+          "height": 716,
+          "alt": "Три правоъгълника и обща наклонена права с пети X и Y на два перпендикуляра."
+        },
+        {
+          "assetId": "IGO-2018-MAIN-INTERMEDIATE-01-2.png",
+          "role": "solution",
+          "width": 680,
+          "height": 671,
+          "alt": "Допълване до равнобедрен правоъгълен триъгълник ABC с точки D, X, Y, E върху AC."
+        }
+      ],
+      "answer": "\\(XY=\\frac{9\\sqrt2}{2}\\).",
+      "solution": "Допълваме чертежа до правоъгълния триъгълник ABC, както е показано. Катетите му са AB = 2 + 5 + 3 = 10 и BC = 4 + 6 = 10. Диагоналът AC образува ъгъл 45° с всеки от тях. От получените правоъгълни равнобедрени триъгълници следва \\(AD=CE=2\\sqrt2,\\ DX=\\sqrt2,\\ EY=\\sqrt2/2\\). Затова \\(XY=10\\sqrt2-4\\sqrt2-\\sqrt2-\\sqrt2/2=9\\sqrt2/2\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IGO-2018-MAIN-INTERMEDIATE-01-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IGO-2018-MAIN-INTERMEDIATE-02",
+      "title": "Отношение на части от диагоналите",
+      "type": "geometry",
+      "topic": "Планиметрия – отношение на части от диагоналите",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В изпъкналия четириъгълник ABCD диагоналите AC и BD се пресичат в точка P. Знаем, че ∠DAC = 90° и 2∠ADB = ∠ACB. Ако ∠DBC + 2∠ADC = 180°, докажете, че 2AP = BP.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IGO-2018-MAIN-INTERMEDIATE-02.png",
+          "role": "solution",
+          "width": 784,
+          "height": 474,
+          "alt": "Ъглополовящата CM е и височина в триъгълника CPB."
+        }
+      ],
+      "answer": "2AP = BP.",
+      "solution": "Нека ъглополовящата на ∠PCB среща PB в M. Понеже ∠PCM = ∠PDA и ∠MPC = ∠APD, триъгълниците PMC и PAD са подобни. Значи CM ⟂ PB и тази ъглополовяща е и височина. Оттук PM = MB.\n\nВ △DBC имаме \\(180^\\circ=\\angle DBC+2\\angle ADB+\\angle PCD+\\angle PDC\\). От условието същият сбор е \\(\\angle DBC+2\\angle ADB+2\\angle PDC\\). Следователно ∠PCD = ∠PDC и PC = PD. Подобните триъгълници са еднакви, затова AP = PM = BP/2.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IGO-2018-MAIN-INTERMEDIATE-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IGO-2018-MAIN-INTERMEDIATE-03",
+      "title": "Равни части от две секущи",
+      "type": "geometry",
+      "topic": "Планиметрия – равни части от две секущи",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(\\omega_1,\\omega_2\\) са две окръжности с центрове съответно \\(O_1,O_2\\). Те се пресичат в точките A и B. Правата \\(O_1B\\) пресича \\(\\omega_2\\) за втори път в C, а правата \\(O_2A\\) пресича \\(\\omega_1\\) за втори път в D. Нека X е втората пресечна точка на AC с \\(\\omega_1\\), а Y е втората пресечна точка на BD с \\(\\omega_2\\). Докажете, че CX = DY.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IGO-2018-MAIN-INTERMEDIATE-03.png",
+          "role": "solution",
+          "width": 1047,
+          "height": 781,
+          "alt": "Първоначалните окръжности и двете помощни окръжности през центровете им."
+        }
+      ],
+      "answer": "CX = DY.",
+      "solution": "Триъгълниците ADY и BXC са подобни по два ъгъла. Наистина от вписаността на ADBX и ABCY имаме ∠ADY = ∠BXC и ∠DYA = ∠BCX, като използваме насочени ъгли по модул 180° с обратна ориентация.\n\nРаботим по модул 180°. От симетрията на A и B спрямо \\(O_1O_2\\) имаме \\(\\angle O_1CA=\\angle BCA=\\frac12\\angle BO_2A=\\angle O_1O_2A\\). От теоремата за ъгъла между допирателна и хорда в \\(\\omega_1\\) получаваме \\(\\angle O_1BD=90^\\circ+\\angle BAD=\\angle O_1O_2A\\), понеже \\(AB\\perp O_1O_2\\) и \\(A,D,O_2\\) са колинеарни. Затова \\(\\angle O_1CA=\\angle O_1O_2A=\\angle O_1BD\\), откъдето AC ∥ BD. Вписаният трапец с основи AC и BY е равнобедрен, т.е. AY = BC. Значи подобните триъгълници са еднакви и CX = DY.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IGO-2018-MAIN-INTERMEDIATE-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IGO-2018-MAIN-INTERMEDIATE-04",
+      "title": "Път през стените на многостен",
+      "type": "geometry",
+      "topic": "Стереометрия – път през стените на многостен",
+      "problemTypes": [
+        "C8"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е многостен, всички стени на който са триъгълници. Нека P е произволна точка върху един от ръбовете му, която не е среда или край на ръба. Полагаме \\(P_0=P\\). На всяка стъпка свързваме \\(P_i\\) с медицентъра на една от стените, които я съдържат. Правата пресича отново контура на тази стена в \\(P_{i+1}\\). Продължаваме с \\(P_{i+1}\\) и другата стена, която я съдържа. Докажете, че така не можем да преминем през всички стени. (Медицентърът на триъгълника е пресечната точка на медианите му.)",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IGO-2018-MAIN-INTERMEDIATE-04.png",
+          "role": "solution",
+          "width": 730,
+          "height": 617,
+          "alt": "Двете медиани ограничават възможните положения на входната и изходната точка на стената."
+        }
+      ],
+      "answer": "Минаваме само през стени с общ връх.",
+      "solution": "Нека P е на ръба AB и е по-близо до B. Подреждаме върховете, съседни на A, циклично \\(B_0=B,B_1,\\ldots\\) по посока на първата стъпка и означаваме средите на \\(AB_i\\) с \\(M_i\\). Ако \\(P_i\\) лежи между \\(M_i\\) и \\(B_i\\), лъчът от медицентъра към \\(P_i\\) е между лъчите към тези две точки. Противоположният лъч е между лъчите към \\(B_{i+1}\\) и \\(M_{i+1}\\) по двете медиани. Значи изходната точка е между тях. По индукция оставаме върху стените около A и няма да посетим например другата стена по ръба \\(B_0B_1\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IGO-2018-MAIN-INTERMEDIATE-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IGO-2018-MAIN-INTERMEDIATE-05",
+      "title": "Допирателна и височина в успоредник",
+      "type": "geometry",
+      "topic": "Планиметрия – допирателна и височина в успоредник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABCD е успоредник, за който ∠DAC = 90°. Нека H е петата на перпендикуляра от A към DC, а P е точка на правата AC, такава че правата PD е допирателна към описаната около триъгълника ABD окръжност. Докажете, че ∠PBA = ∠DBH.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IGO-2018-MAIN-INTERMEDIATE-05.png",
+          "role": "solution",
+          "width": 1038,
+          "height": 1101,
+          "alt": "Окръжностите през A, B, D и през P, D, B и помощните точки X и Y."
+        }
+      ],
+      "answer": "∠PBA = ∠DBH.",
+      "solution": "Нека AB и AD срещат окръжността (PDB) за втори път в X и Y. Полагаме ∠CDB = ∠ABD = α и ∠ADB = θ. От допирането и вписаността ∠PXB = ∠PDB = α + θ. Освен това ∠PAX = ∠ACD = ∠DAH. Следователно \\(\\triangle APX\\sim\\triangle AHD\\) и \\(AP/AH=AX/AD\\).\n\nОт \\(\\triangle XAD\\sim\\triangle YAB\\) имаме \\(AX/AD=AY/AB\\), следователно \\(AP/AH=AY/AB\\). Понеже ∠PAY = ∠HAB = 90°, триъгълниците APY и AHB са подобни. Значи ∠HBA = ∠PYA = ∠PBD. Изваждаме общия ъгъл ∠DBA и получаваме ∠DBH = ∠PBA.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IGO-2018-MAIN-INTERMEDIATE-05.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IGO-2018-MAIN-ADVANCED-01",
+      "paperId": "IGO-2018-MAIN-ADVANCED",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 2",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/4.%20Advanced/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e0703684d5ccdfc504982ab7129dfba15e61839cd57cd2f19dd4180f7fff4624"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/4.%20Advanced/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "317e195ce0b2e46b13a5d0816631ebf5ef3c3ceb584bee3bcbaa02e68d999f78"
+        }
+      ],
+      "credit": "Morteza Saghafian · Iranian Geometry Olympiad"
+    },
+    {
+      "problemId": "IGO-2018-MAIN-ADVANCED-02",
+      "paperId": "IGO-2018-MAIN-ADVANCED",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/4.%20Advanced/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e0703684d5ccdfc504982ab7129dfba15e61839cd57cd2f19dd4180f7fff4624"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/4.%20Advanced/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "317e195ce0b2e46b13a5d0816631ebf5ef3c3ceb584bee3bcbaa02e68d999f78"
+        }
+      ],
+      "credit": "Fatemeh Sajadi · Iranian Geometry Olympiad"
+    },
+    {
+      "problemId": "IGO-2018-MAIN-ADVANCED-03",
+      "paperId": "IGO-2018-MAIN-ADVANCED",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/4.%20Advanced/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e0703684d5ccdfc504982ab7129dfba15e61839cd57cd2f19dd4180f7fff4624"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/4.%20Advanced/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "317e195ce0b2e46b13a5d0816631ebf5ef3c3ceb584bee3bcbaa02e68d999f78"
+        }
+      ],
+      "credit": "Mahdi Etesamifard · Iranian Geometry Olympiad"
+    },
+    {
+      "problemId": "IGO-2018-MAIN-ADVANCED-04",
+      "paperId": "IGO-2018-MAIN-ADVANCED",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/4.%20Advanced/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e0703684d5ccdfc504982ab7129dfba15e61839cd57cd2f19dd4180f7fff4624"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 5–6",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/4.%20Advanced/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "317e195ce0b2e46b13a5d0816631ebf5ef3c3ceb584bee3bcbaa02e68d999f78"
+        }
+      ],
+      "credit": "Nikolai Beluhov (Bulgaria) · Iranian Geometry Olympiad"
+    },
+    {
+      "problemId": "IGO-2018-MAIN-ADVANCED-05",
+      "paperId": "IGO-2018-MAIN-ADVANCED",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/4.%20Advanced/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e0703684d5ccdfc504982ab7129dfba15e61839cd57cd2f19dd4180f7fff4624"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 7–8",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/4.%20Advanced/sol#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "317e195ce0b2e46b13a5d0816631ebf5ef3c3ceb584bee3bcbaa02e68d999f78"
+        }
+      ],
+      "credit": "Le Viet An (Vietnam) · Iranian Geometry Olympiad"
+    },
+    {
+      "problemId": "IGO-2018-MAIN-ELEMENTARY-01",
+      "paperId": "IGO-2018-MAIN-ELEMENTARY",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 2",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/2.%20Elementary/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "701ed93bbe3e334d8f6796b73d4aa28feb13027dba33af0dd15cfa8cd9ef2cdd"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/2.%20Elementary/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1fda2db522afd6b2fbef7cbb31b75f745d1ce98de7af40bfb65c6101aeb79bb4"
+        }
+      ],
+      "credit": "Morteza Saghafian · Iranian Geometry Olympiad"
+    },
+    {
+      "problemId": "IGO-2018-MAIN-ELEMENTARY-02",
+      "paperId": "IGO-2018-MAIN-ELEMENTARY",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/2.%20Elementary/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "701ed93bbe3e334d8f6796b73d4aa28feb13027dba33af0dd15cfa8cd9ef2cdd"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/2.%20Elementary/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1fda2db522afd6b2fbef7cbb31b75f745d1ce98de7af40bfb65c6101aeb79bb4"
+        }
+      ],
+      "credit": "Mahdi Etesamifard / Hirad Aalipanah · Iranian Geometry Olympiad"
+    },
+    {
+      "problemId": "IGO-2018-MAIN-ELEMENTARY-03",
+      "paperId": "IGO-2018-MAIN-ELEMENTARY",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/2.%20Elementary/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "701ed93bbe3e334d8f6796b73d4aa28feb13027dba33af0dd15cfa8cd9ef2cdd"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 3",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/2.%20Elementary/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1fda2db522afd6b2fbef7cbb31b75f745d1ce98de7af40bfb65c6101aeb79bb4"
+        }
+      ],
+      "credit": "Mahdi Etesamifard · Iranian Geometry Olympiad"
+    },
+    {
+      "problemId": "IGO-2018-MAIN-ELEMENTARY-04",
+      "paperId": "IGO-2018-MAIN-ELEMENTARY",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 3",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/2.%20Elementary/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "701ed93bbe3e334d8f6796b73d4aa28feb13027dba33af0dd15cfa8cd9ef2cdd"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 4",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/2.%20Elementary/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1fda2db522afd6b2fbef7cbb31b75f745d1ce98de7af40bfb65c6101aeb79bb4"
+        }
+      ],
+      "credit": "Iman Maghsoudi · Iranian Geometry Olympiad"
+    },
+    {
+      "problemId": "IGO-2018-MAIN-ELEMENTARY-05",
+      "paperId": "IGO-2018-MAIN-ELEMENTARY",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 3",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/2.%20Elementary/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "701ed93bbe3e334d8f6796b73d4aa28feb13027dba33af0dd15cfa8cd9ef2cdd"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 5–6",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/2.%20Elementary/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1fda2db522afd6b2fbef7cbb31b75f745d1ce98de7af40bfb65c6101aeb79bb4"
+        }
+      ],
+      "credit": "Morteza Saghafian · Iranian Geometry Olympiad"
+    },
+    {
+      "problemId": "IGO-2018-MAIN-INTERMEDIATE-01",
+      "paperId": "IGO-2018-MAIN-INTERMEDIATE",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 2",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/3.%20Intermediate/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "87005772226a6a330d83a99950603a788fc0789fa8b8162436931227fb95f7f9"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/3.%20Intermediate/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b0bafecc04881bebd493a9be73ef67b7c8c65952318ba9a5b8946c2c69ebe567"
+        }
+      ],
+      "credit": "Hirad Aalipanah · Iranian Geometry Olympiad"
+    },
+    {
+      "problemId": "IGO-2018-MAIN-INTERMEDIATE-02",
+      "paperId": "IGO-2018-MAIN-INTERMEDIATE",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/3.%20Intermediate/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "87005772226a6a330d83a99950603a788fc0789fa8b8162436931227fb95f7f9"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 3",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/3.%20Intermediate/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b0bafecc04881bebd493a9be73ef67b7c8c65952318ba9a5b8946c2c69ebe567"
+        }
+      ],
+      "credit": "Iman Maghsoudi · Iranian Geometry Olympiad"
+    },
+    {
+      "problemId": "IGO-2018-MAIN-INTERMEDIATE-03",
+      "paperId": "IGO-2018-MAIN-INTERMEDIATE",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/3.%20Intermediate/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "87005772226a6a330d83a99950603a788fc0789fa8b8162436931227fb95f7f9"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 4",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/3.%20Intermediate/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b0bafecc04881bebd493a9be73ef67b7c8c65952318ba9a5b8946c2c69ebe567"
+        }
+      ],
+      "credit": "Alireza Dadgarnia · Iranian Geometry Olympiad"
+    },
+    {
+      "problemId": "IGO-2018-MAIN-INTERMEDIATE-04",
+      "paperId": "IGO-2018-MAIN-INTERMEDIATE",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/3.%20Intermediate/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "87005772226a6a330d83a99950603a788fc0789fa8b8162436931227fb95f7f9"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 5",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/3.%20Intermediate/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b0bafecc04881bebd493a9be73ef67b7c8c65952318ba9a5b8946c2c69ebe567"
+        }
+      ],
+      "credit": "Mahdi Etesamifard / Morteza Saghafian · Iranian Geometry Olympiad"
+    },
+    {
+      "problemId": "IGO-2018-MAIN-INTERMEDIATE-05",
+      "paperId": "IGO-2018-MAIN-INTERMEDIATE",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 3",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/3.%20Intermediate/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "87005772226a6a330d83a99950603a788fc0789fa8b8162436931227fb95f7f9"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 6",
+          "url": "https://klasirane.com/api/competitions/IGO/All/2018/3.%20Intermediate/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b0bafecc04881bebd493a9be73ef67b7c8c65952318ba9a5b8946c2c69ebe567"
+        }
+      ],
+      "credit": "Iman Maghsoudi · Iranian Geometry Olympiad"
+    }
+  ]
+}

@@ -14,3 +14,15 @@ The [Klasirane listing](https://klasirane.com/competitions/IGO/All) identifies t
 - [All](https://klasirane.com/competitions/IGO/All) → MAIN
 
 Provider labels include 1. Booklet, 2. Elementary, 3. Intermediate, 4. Advanced. Use the [paper register](../../sources/papers/IGO.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Reading the editions
+
+Use the names and dates printed inside each paper. The 2016, 2018 and 2019 booklets have misleading PDF metadata. The first edition has two levels. In subsequent editions the three collections correspond to the competition levels and carry no inferred school grades.
+
+The [organizer’s history](https://igo-official.com/?lang=en) confirms the dates for 2016–2019. For the later years use the dated covers or the full sheets.
+
+The 2014 booklet includes a separate shortlist problem by Ali Zooelm (PDF p. 6, № 10). Keep this item separate from the numbered Junior and Senior exams. A future shortlist collection needs its own record and a search for the solution.
+
+For 2019 Advanced use the complete booklet (PDF pp. 32–33). The individual question file ends at problem 4. The solution file also includes problem 5.
+
+The register links each division to the relevant annual booklet alongside the individual question and solution files. A shared problem keeps its presentation and citations in each division.
