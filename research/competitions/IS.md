@@ -1,6 +1,6 @@
 # IS · Иван Салабашев
 
-Use the printed paper and matching edition key together. The early archive has material for 2002–2005. Establish the eligible group from the original, including shared grades 8–9 and 10–12. The 2021 primary papers carry the planned date of 4 December. The postponed event took place on 5 December.
+Use the printed paper and matching edition key together. The [Klasirane archive](https://klasirane.com/competitions/SAL/All) covers 2001–2026. In 2001 the groups were grade 2 and the pairs 3–4, 5–6, 7–8, 9–10 and 11–12. From 2006 to 2010 grades 8–9 shared one paper and grades 10–12 shared another. The December 2006 papers do not give an exact contest date. The 2021 primary papers carry the planned date of 4 December. The postponed event took place on 5 December.
 
 ## Grade 8–9, question 13, 2021
 
@@ -8,7 +8,7 @@ The [paper on pages 3–4](../../raw/IS/2021/main/paper-8-9.pdf#page=3) gives 2.
 
 ## Evidence to look for
 
-Look for the missing figures and choices affecting 17 positions, an official answer for question 2 in 2015 and official solutions for three items in 2018. Check the early gaps in 1992–2001 and 2006–2010. Verify each document against the edition before treating it as a new source.
+The Klasirane copies also lack figures or options for 17 questions from 2003–2005. Seek complete originals and the 2018 senior solutions. Check the early gap in 1992–2000. The official 2015 senior solution for question 2 is on page 2 of the Klasirane solutions booklet. Verify each document against the edition before treating it as a new source.
 
 ## Where to check
 
