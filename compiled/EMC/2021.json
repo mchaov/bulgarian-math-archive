@@ -1,0 +1,393 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EMC",
+  "year": 2021,
+  "problems": [
+    {
+      "id": "EMC-2021-MAIN-JUNIOR-01",
+      "title": "Балансирани четворки",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – балансирани четворки",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Казваме, че четворката неотрицателни реални числа (a, b, c, d) е балансирана, ако \\(a+b+c+d=a^2+b^2+c^2+d^2\\). Намерете всички положителни реални числа x, за които \\[(x-a)(x-b)(x-c)(x-d)\\ge0\\] за всяка балансирана четворка (a, b, c, d).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всички x ≥ 3/2.",
+      "solution": "Условието за балансирана четворка е равносилно на \\[\\left(a-\\frac12\\right)^2+\\left(b-\\frac12\\right)^2+\\left(c-\\frac12\\right)^2+\\left(d-\\frac12\\right)^2=1.\\] Затова всяко от четирите числа е най-много 3/2. Когато x ≥ 3/2, всички множители в произведението са неотрицателни. За 0 < x < 1 балансираната четворка (1, 0, 0, 0) дава отрицателно произведение, а за 1 ≤ x < 3/2 същото важи за четворката (3/2, 1/2, 1/2, 1/2)."
+    },
+    {
+      "id": "EMC-2021-MAIN-JUNIOR-02",
+      "title": "Хорди и среда на отсечка",
+      "type": "geometry",
+      "topic": "Планиметрия – хорди и среда на отсечка",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABC е остроъгълен триъгълник, за който AB < AC. Нека X и Y са точки върху малката дъга BC на описаната около ABC окръжност, за които BX = XY = YC. Да предположим, че върху отсечката AY съществува точка N, за която AB = AN = NC. Докажете, че правата NC минава през средата на отсечката AX.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2021-MAIN-JUNIOR-02.png",
+          "role": "solution",
+          "width": 904,
+          "height": 885,
+          "alt": "Равните хорди BX, XY и YC, точката N върху AY и продължението на CN до AX."
+        }
+      ],
+      "answer": "Ако W е пресечната точка на NC и AX, то AW = WX.",
+      "solution": "Нека ъглите на ABC при A, B и C са съответно 3φ, β и γ. Равните хорди определят равни вписани ъгли, така че ∠BAX = ∠XAY = ∠YAC = ∠BCX = φ. От AN = NC следва ∠ACN = ∠NAC = φ. Лъчът CN е вътрешен за ∠ACX = γ + φ и пресича AX в точка W. От синусовата теорема в ANC и ABC и от AN = AB получаваме \\[\\frac{\\sin\\varphi}{\\sin 2\\varphi}=\\frac{AN}{AC}=\\frac{AB}{AC}=\\frac{\\sin\\gamma}{\\sin\\beta}.\\]\n\nВ триъгълника AWC ъглите при C и A са φ и 2φ, а в WXC ъглите при C и X са γ и β, понеже ∠AXC = ∠ABC. Синусовата теорема дава \\[\\frac{AW}{WC}=\\frac{\\sin\\varphi}{\\sin 2\\varphi}=\\frac{\\sin\\gamma}{\\sin\\beta}=\\frac{WX}{WC}.\\] Следователно AW = WX.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2021-MAIN-JUNIOR-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2021-MAIN-JUNIOR-03",
+      "title": "Факториал и точен квадрат",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – факториал и точен квадрат",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ℓ е положително цяло число. Казваме, че положителното цяло число k е хубаво, ако k! + ℓ е квадрат на цяло число. Докажете, че за всяко цяло положително число n ≥ ℓ множеството {1, 2, …, n²} съдържа най-много n² − n + ℓ хубави числа.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Хубавите числа са най-много n² − n + ℓ.",
+      "solution": "За всяко цяло k ≥ ℓ + 1 ще докажем, че поне едно от числата k² − 1 и k² не е хубаво. В противен случай за положителни цели u и v имаме u² = (k² − 1)! + ℓ и v² = (k²)! + ℓ. Изваждаме и получаваме (ku − v)(ku + v) = (k² − 1)ℓ > 0. От ku − v ≥ 1 следва \\[(ku-v)(ku+v)\\ge ku+v>ku>\\sqrt{(k^2)!}.\\]\n\nНо при k ≥ 2 имаме \\[(k^2)!\\ge k^2(k^2-1)(k^2-2)>(k^2-1)^2(k-1)^2,\\] защото \\(k^2-2>(k-1)^2\\). Така квадратният корен от (k²)! надхвърля (k² − 1)(k − 1) ≥ (k² − 1)ℓ, противоречие. За k от ℓ + 1 до n разгледаните двойки не се пресичат, затова поне n − ℓ от числата не са хубави."
+    },
+    {
+      "id": "EMC-2021-MAIN-JUNIOR-04",
+      "title": "Оцветяване на естествените числа",
+      "type": "counting",
+      "topic": "Доказателства и стратегии – оцветяване на естествените числа",
+      "problemTypes": [
+        "B5",
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Нека n е положително цяло число. Морган е оцветила целите числа 1, 2, …, n, всяко с точно един цвят. За всички положителни цели числа a и b, за които a < b и a + b ≤ n, поне две от числата a, b и a + b са с един и същ цвят. Докажете, че има цвят, с който са оцветени поне 2n/5 числа.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Поне 2n/5 от числата са с един и същ цвят.",
+      "solution": "Ако всички числа са едноцветни, твърдението е ясно. Нека A е множеството от числата с цвета на 1, b е най-малкото число извън A, B е множеството от числата с цвета на b и C се състои от останалите числа. За две числа с различни цветове положителната им разлика има един от тези два цвята. Това следва от условието за сбора на по-малкото число и разликата, а ако те са равни, е очевидно.\n\nСъседите на всяко число от C са в A, доколкото са между 1 и n. Наистина, ако x и x + 1 са в C, избираме най-малкото такова x. Тогава x + 1 − b = x − (b − 1) е и в B ∪ C, и в A ∪ C, значи е в C. По същия начин x − b = (x + 1 − b) − 1 е в C. Получихме по-ранна съседна двойка в C. Следователно няма такава двойка, а съсед от B също е невъзможен, защото разликата 1 е в A.\n\nНе може едновременно x, x + 1 да са в B и y, y + 2 да са в C. Иначе избираме минимално x, така че x − 1 е в A. Ако x > y, то r = x − y = (x + 1) − (y + 1) и r + 1 = (x + 1) − y = x − (y − 1) са в B, понеже всяка разлика принадлежи и на B ∪ C, и на B ∪ A. Това противоречи на минималността на x. Ако x < y, то r = (y + 1) − x = (y + 2) − (x + 1) е в B по същата причина. Но тогава x − 1 = y − r е в B ∪ C, противоречие.\n\nАко B няма съседна двойка, всяко число извън A има различен предшественик в A и |A| ≥ n/2. Иначе в C няма две числа с разлика 2. Всички съседи на елементите на C са различни и лежат в A без 1, като допускаме и n + 1. Затова 2|C| ≤ |A| и n ≤ 3|A|/2 + |B|. Следователно поне едно от |A| и |B| е не по-малко от 2n/5."
+    },
+    {
+      "id": "EMC-2021-MAIN-SENIOR-01",
+      "title": "Диагонали между върхове с близки числа",
+      "type": "extrema",
+      "topic": "Броене на фигури – диагонали между върхове с близки числа",
+      "problemTypes": [
+        "C1",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Алиса начертала в равнината правилен 2021-ъгълник. След това Боб записал на всеки негов връх реално число така, че числата на всеки два съседни върха да се различават най-много с 1. После за всяка двойка несъседни върхове, чиито числа се различават най-много с 1, Алиса начертала свързващия ги диагонал. Нека d е броят на начертаните от Алиса диагонали. Намерете най-малката възможна стойност на d.",
+      "responseType": "written",
+      "images": [],
+      "answer": "2018 диагонала.",
+      "solution": "За всеки изпъкнал n-ъгълник с такова означаване се получават поне n − 3 диагонала. При n = 3 това е ясно. При n > 3 премахваме връх с най-голямо число L. Двамата му съседи имат числа в интервала [L − 1, L], затова отсечката между тях е начертан диагонал и служи за страна на останалия (n − 1)-ъгълник. По индукция в него има поне n − 4 начертани диагонала, които са диагонали и на първоначалната фигура. С преминалия в страна диагонал те стават поне n − 3.\n\nЗаписваме по реда на върховете числата 0,5, 1,5, 2,5, …, 1010,5 и след тях 1010, 1009, …, 2, 1. Условието за съседите е изпълнено. Във всяка от двете редици числата на несъседни върхове се различават с поне 2. Между редиците крайните числа 0,5 и 1010,5 не дават диагонали, а всяко от останалите 1009 полуцели числа се свързва с двете най-близки цели числа. Получаваме точно 2 · 1009 = 2018 диагонала."
+    },
+    {
+      "id": "EMC-2021-MAIN-SENIOR-02",
+      "title": "Допирателни и медицентър",
+      "type": "geometry",
+      "topic": "Планиметрия – допирателни и медицентър",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABC е триъгълник, а D, E и F са средите съответно на страните BC, CA и AB. Нека X ≠ A е пресечната точка на AD с описаната около ABC окръжност. Нека Ω е окръжността, която минава през D и X и се допира до описаната около ABC окръжност. Нека Y и Z са пресечните точки на допирателната към Ω в D със симетралите съответно на DE и DF. Нека P е пресечната точка на YE и ZF, а G е медицентърът на ABC. Докажете, че допирателните в B и C към описаната около ABC окръжност и правата PG минават през една точка.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2021-MAIN-SENIOR-02.png",
+          "role": "solution",
+          "width": 1058,
+          "height": 767,
+          "alt": "Окръжността Ω и правата YDZ. Допирателните в B и C се пресичат върху продължението на PG."
+        }
+      ],
+      "answer": "Пресечната точка на допирателните в B и C лежи на PG.",
+      "solution": "Двете окръжности се допират в X, така че хомотетия с център X преобразува описаната около ABC окръжност в Ω и A в D. Допирателната към Ω в D е успоредна на допирателната в A. Хомотетията с център G и коефициент −1/2 преобразува A, B и C съответно в D, E и F. Така и допирателната в D към описаната около DEF окръжност е успоредна на допирателната в A. Следователно тя е правата YZ.\n\nТъй като Y лежи на симетралата на DE, отражението спрямо тази симетрала запазва окръжността през D, E и F и преобразува допирателната YD в YE. Аналогично ZF е допирателната във F. Значи хомотетията с център G преобразува допирателните в B и C съответно в YE и ZF, а пресечната им точка в P. Следователно тази точка лежи на PG.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2021-MAIN-SENIOR-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2021-MAIN-SENIOR-03",
+      "title": "Квадрати на цели числа",
+      "type": "algebra",
+      "topic": "Функции и графики – квадрати на цели числа",
+      "problemTypes": [
+        "E3",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ℕ е множеството на всички положителни цели числа. Намерете всички функции \\(f:\\mathbb N\\to\\mathbb N\\), за които \\[x^2-y^2+2y(f(x)+f(y))\\] е квадрат на цяло число за всички положителни цели числа x и y.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Единственото решение е f(n) = n за всяко положително цяло n.",
+      "solution": "Нека p е нечетно просто число. При x = y = p и x = y = 4p получаваме, че \\(4pf(p)\\) и \\(16pf(4p)\\) са квадрати. Следователно A = f(p)/p и B = f(4p)/p са положителни цели числа. При (x, y) = (4p, p) и (p, 4p) след деление на p² получаваме квадратите 15 + 2(A + B) и −15 + 8(A + B). Умножаваме първия по 4 и изваждаме втория. Разликата е 75, а 75 се представя само по краен брой начини като разлика на два квадрата, защото 75 = (u − v)(u + v) има краен брой разлагания на цели множители.\n\nЗатова A + B, а оттам и A приемат само краен брой стойности. Има положително цяло a, за което f(p) = ap за безброй много прости p. За всяко фиксирано n при (x, y) = (p, n) получаваме, че \\[(p+na)^2+2nf(n)-n^2(a^2+1)\\] е квадрат за всички тези p. Тогава \\(2nf(n)-n^2(a^2+1)=0\\), иначе едно ненулево цяло число би било разлика на квадрати по безброй много начини. Така \\(f(n)=n(a^2+1)/2\\). За p с f(p) = ap следва \\(2a=a^2+1\\), т.е. a = 1. При f(n) = n даденият израз е \\((x+y)^2\\)."
+    },
+    {
+      "id": "EMC-2021-MAIN-SENIOR-04",
+      "title": "Степен на полином",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – степен на полином",
+      "problemTypes": [
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички положителни цели числа d, за които съществуват полиноми P(x) и Q(x) с реални коефициенти, такива че P е от степен d и \\[P(x)^2+1=(x^2+1)Q(x)^2.\\]",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всички нечетни положителни цели числа d.",
+      "solution": "От сравнението на степените следва, че Q има степен d − 1. Понеже лявата страна е положителна за всяко реално x, полиномът Q няма реален корен. Значи степента му е четна и d е нечетно.\n\nОбратно, нека d е нечетно. Развиваме по биномната формула \\[(x+\\sqrt{x^2+1})^d=P(x)+\\sqrt{x^2+1}\\,Q(x),\\] като в P събираме членовете с четна степен на корена, а от останалите изнасяме един корен. Така P и Q са реални полиноми. Всеки събираем в P има степен d и положителен старши коефициент, така че степента на P е d. При замяна на плюса пред корена с минус получаваме \\(P(x)-\\sqrt{x^2+1}\\,Q(x)\\). Умножаваме двете равенства и получаваме \\(P(x)^2-(x^2+1)Q(x)^2=(-1)^d=-1\\), както се иска."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EMC-2021-MAIN-JUNIOR-01",
+      "paperId": "EMC-2021-MAIN-JUNIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2021/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c1c165382b9215a5f201c4bc4f9d90c4a0cfa0c37651a8a2ee6480af320aebed"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2021/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9a3ddecd3e73775767ccefc9c1d75a88b665a204a6a1a0a41562ecddb04ca4d9"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2021-MAIN-JUNIOR-02",
+      "paperId": "EMC-2021-MAIN-JUNIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Junior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2021/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c1c165382b9215a5f201c4bc4f9d90c4a0cfa0c37651a8a2ee6480af320aebed"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 2, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2021/Junior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9a3ddecd3e73775767ccefc9c1d75a88b665a204a6a1a0a41562ecddb04ca4d9"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2021-MAIN-JUNIOR-03",
+      "paperId": "EMC-2021-MAIN-JUNIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Junior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2021/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c1c165382b9215a5f201c4bc4f9d90c4a0cfa0c37651a8a2ee6480af320aebed"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 3, с. 5",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2021/Junior/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9a3ddecd3e73775767ccefc9c1d75a88b665a204a6a1a0a41562ecddb04ca4d9"
+        }
+      ],
+      "credit": "Théo Lenoir · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2021-MAIN-JUNIOR-04",
+      "paperId": "EMC-2021-MAIN-JUNIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Junior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2021/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c1c165382b9215a5f201c4bc4f9d90c4a0cfa0c37651a8a2ee6480af320aebed"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 4, с. 6–7",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2021/Junior/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9a3ddecd3e73775767ccefc9c1d75a88b665a204a6a1a0a41562ecddb04ca4d9"
+        }
+      ],
+      "credit": "Vincent Jugé · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2021-MAIN-SENIOR-01",
+      "paperId": "EMC-2021-MAIN-SENIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Senior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2021/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bb7b01e16b8885d24b59930dc3b6952603e6b947aeeee225f1c494acb75a02b9"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2021/Senior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f27207b2bacb0a272f53babcb6055b0d0bfc669cf00a69b16c8bf2ca54bbe7ea"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2021-MAIN-SENIOR-02",
+      "paperId": "EMC-2021-MAIN-SENIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Senior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2021/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bb7b01e16b8885d24b59930dc3b6952603e6b947aeeee225f1c494acb75a02b9"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 2, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2021/Senior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f27207b2bacb0a272f53babcb6055b0d0bfc669cf00a69b16c8bf2ca54bbe7ea"
+        }
+      ],
+      "credit": "Jakob Jurij Snoj · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2021-MAIN-SENIOR-03",
+      "paperId": "EMC-2021-MAIN-SENIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Senior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2021/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bb7b01e16b8885d24b59930dc3b6952603e6b947aeeee225f1c494acb75a02b9"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 3, с. 5–6",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2021/Senior/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f27207b2bacb0a272f53babcb6055b0d0bfc669cf00a69b16c8bf2ca54bbe7ea"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2021-MAIN-SENIOR-04",
+      "paperId": "EMC-2021-MAIN-SENIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Senior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2021/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bb7b01e16b8885d24b59930dc3b6952603e6b947aeeee225f1c494acb75a02b9"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 4, с. 7–9",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2021/Senior/sol#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f27207b2bacb0a272f53babcb6055b0d0bfc669cf00a69b16c8bf2ca54bbe7ea"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    }
+  ]
+}

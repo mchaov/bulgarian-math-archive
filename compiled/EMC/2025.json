@@ -1,0 +1,370 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EMC",
+  "year": 2025,
+  "problems": [
+    {
+      "id": "EMC-2025-MAIN-JUNIOR-01",
+      "title": "Точки върху обща допирателна",
+      "type": "geometry",
+      "topic": "Планиметрия – точки върху обща допирателна",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Две окръжности ω₁ и ω₂ се пресичат в A и B. По-близката до A тяхна обща допирателна се допира до ω₁ в P и до ω₂ в Q. Допирателната към ω₁ в A пресича ω₂ в C, различна от A. Продължението на AP пресича QC в D. Нека E е центърът на описаната около ABD окръжност. Правите AD и QE се пресичат във F. Докажете, че F лежи на окръжността с диаметър PQ.",
+      "responseType": "written",
+      "images": [],
+      "answer": "F лежи на окръжността с диаметър PQ.",
+      "solution": "Нека α = ∠AQP и β = ∠APQ. Външният ъгъл ∠QAD е α + β. По теоремата за ъгъл между допирателна и хорда ∠ACQ = α, ∠CAB = ∠APB и ∠ABP = β. Като сравним разгънатия ъгъл PAD със сбора от ъглите на APB, получаваме ∠CAD = ∠ABP = β. Следователно ∠QDA = ∠ACQ + ∠DAC = α + β и QA = QD. Понеже и EA = ED, правата QE е симетрала на AD. Така ∠PFQ = 90° и твърдението следва."
+    },
+    {
+      "id": "EMC-2025-MAIN-JUNIOR-02",
+      "title": "Покриване на триъгълник с трапеци",
+      "type": "counting",
+      "topic": "Разрязване, покриване и сгъване – покриване на триъгълник с трапеци",
+      "problemTypes": [
+        "C4"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n е цяло положително число. Разделяме равностранен триъгълник със страна n на равностранни триъгълници със страна 1. Означаваме триъгълниците, през които минава една от височините на големия триъгълник, с \\(a_1,a_2,\\ldots,a_n\\), както на чертежа за n = 4. Нека f(i) е броят на начините да покрием триъгълника след отстраняване на \\(a_i\\), като използваме по една от всяка от показаните фигури (трапеци с основи k − 1 и k за k = 2, …, n).\nа) При четно n намерете f(2) + f(4) + … + f(n).\nб) Докажете, че \\(f(1)+f(2)+\\cdots+f(n)\\ge2^{n-2}\\) за всяко цяло положително n.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2025-MAIN-JUNIOR-02.png",
+          "role": "question",
+          "width": 387,
+          "height": 407,
+          "alt": "Четирите единични триъгълника по височината на равностранен триъгълник със страна 4."
+        },
+        {
+          "assetId": "EMC-2025-MAIN-JUNIOR-02-2.png",
+          "role": "question",
+          "width": 968,
+          "height": 146,
+          "alt": "Редица от трапеци от 3, 5, …, 2n − 1 триъгълничета, с дълги основи 2, 3, …, n."
+        }
+      ],
+      "answer": "а) 0. б) Сборът е поне \\(2^{n-2}\\).",
+      "solution": "Има с n повече триъгълничета с връх нагоре, отколкото с връх надолу. Всеки от n − 1 трапеца покрива най-много с едно повече от първия вид. Следователно липсващият триъгълник е с връх нагоре, т.е. индексът му е нечетен. Нека общият сбор е \\(S_n\\). Имаме \\(S_1=S_2=1\\). При страна n + 1 поставяме най-големия трапец долу и получаваме \\(S_n\\) възможности. Ако го поставим отляво, а следващия отдясно или обратно, остава триъгълник със страна n − 1 със същата ос. Следователно \\(S_{n+1}\\ge S_n+2S_{n-1}\\ge2^{n-2}+2\\cdot2^{n-3}=2^{n-1}\\) по индукция."
+    },
+    {
+      "id": "EMC-2025-MAIN-JUNIOR-03",
+      "title": "Рационално приближение на корен от две",
+      "type": "arithmetic",
+      "topic": "Уравнения и неравенства – рационално приближение на корен от две",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Определете най-голямото цяло положително число n, за което съществуват цели положителни числа a и q, такива че \\(q^6\\le n\\) и \\(\\left|\\sqrt2-\\frac aq\\right|\\le\\frac1{\\sqrt n}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "135.",
+      "solution": "За q ≥ 2 имаме \\(\\left|\\sqrt2-a/q\\right|\\le1/q^3\\le1/8\\), затова \\(\\sqrt2+a/q<3\\). Понеже \\(|2q^2-a^2|\\ge1\\), следва \\(1/q^2\\le|\\sqrt2-a/q|(\\sqrt2+a/q)<3/q^3\\), т.е. q < 3. За n ≥ 64 грешката е най-много 1/8, което изключва q = 1 и при q = 2 оставя само a = 3. Получаваме \\(n\\le1/(3/2-\\sqrt2)^2=68+48\\sqrt2\\), което е между 135 и 136. При n = 135 и двете условия са изпълнени."
+    },
+    {
+      "id": "EMC-2025-MAIN-JUNIOR-04",
+      "title": "Условие за всеки делител",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – условие за всеки делител",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички цели положителни числа n, за които за всеки положителен делител d на n съществува положителен делител k на n, такъв че d + n дели dn + k.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(n=p^m\\) за нечетно просто p и \\(m\\in\\{0,1,2,3,4,6\\}\\).",
+      "solution": "Числото 1 е решение. При d = n е необходимо k = n и n е нечетно. Винаги d дели k и условието се свежда до \\(1+n/d\\mid k/d-d\\). За \\(d\\le\\sqrt n\\) следва k = d². Ако n = ab при взаимно прости a > b > 1, от b² | n следва b | a, невъзможно. Значи \\(n=p^m\\). За \\(d=p^j,\\ m/2<j<m\\) пишем \\(k=p^l\\), където \\(j\\le l\\le m\\). Тогава \\(p^{m-j}+1\\mid p^{m-l+j}+1\\). По модул \\(p^{m-j}+1\\) степента \\(p^{m-j}\\) е −1, така че при деление на показателите остатъкът трябва да е 0, а частното нечетно. Следователно \\(2r(m-j)=2j-l\\le j\\) за цяло r ≥ 1. При \\(j=\\lfloor m/2\\rfloor+1<m\\) получаваме m − 2 ≤ m/2 + 1, т.е. m ≤ 6. За m = 5, j = 3 е нужно 4r ≤ 3, невъзможно. За останалите степени освен k = d² при малките делители и k = n при d = n използваме тройките (m, j, l) = (3, 2, 2), (4, 3, 4), (6, 4, 4), (6, 5, 6), които изпълняват делимостта."
+    },
+    {
+      "id": "EMC-2025-MAIN-SENIOR-01",
+      "title": "Подредени делители на взаимно прости числа",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – подредени делители на взаимно прости числа",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека k ≥ 2 е цяло число. Взаимно простите цели положителни числа m < n имат по точно k положителни делителя. За \\(i\\in\\{1,\\ldots,k\\}\\) означаваме с \\(f_i\\) и \\(d_i\\) съответно i-ия по големина делител на m и n в нарастващ ред. Ако \\(d_i-f_i\\mid n-m\\) за всички \\(i\\in\\{2,\\ldots,k\\}\\), докажете, че \\(d_i\\ge f_i\\) за всички \\(i\\le k/2\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(d_i\\ge f_i\\) при \\(i\\le k/2\\).",
+      "solution": "Нека \\(d_i<f_i\\) за някое \\(i\\le k/2\\). Тогава i ≥ 2. За \\(j=k+1-i>i\\) имаме \\(d_id_j=n>m=f_if_j\\), откъдето \\(d_j>f_j\\). Положителните числа \\(a=f_i-d_i,\\ b=d_j-f_j\\) делят \\(n-m=-ad_j+bf_i\\). Значи \\(a\\mid bf_i\\) и \\(b\\mid ad_j\\). Понеже m и n са взаимно прости, a и \\(f_i\\) са взаимно прости, както и b и \\(d_j\\). Получаваме a | b и b | a, т.е. a = b. Но тогава \\(n-m=a(f_i-d_j)<0\\), тъй като \\(f_i<f_j<d_j\\). Противоречие."
+    },
+    {
+      "id": "EMC-2025-MAIN-SENIOR-02",
+      "title": "Брой различни стойности на функция",
+      "type": "algebra",
+      "topic": "Функции и графики – брой различни стойности на функция",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека f е функция от целите положителни числа в целите положителни числа, такава че за всяко цяло положително k множеството {f(1), f(2), …, f(k)} има точно f(f(k)) елемента. Докажете, че f(f(f(k))) = f(k) за всяко цяло положително k.",
+      "responseType": "written",
+      "images": [],
+      "answer": "f(f(f(k))) = f(k).",
+      "solution": "Нека g(k) = f(f(k)). Тя започва от 1 и при всяка стъпка нараства с 0 или 1. Образът ѝ е начална отсечка или цялото множество от положителни цели числа. Това е и образът на f, защото при краен максимум a на g функцията f има точно a различни стойности, сред които са 1, …, a. Нека новите стойности на f по ред на първата им поява са x₁, x₂, … . При появата на xⱼ броят става j, т.е. f(xⱼ) = j. Следователно върху образа си f е инективна. За всяко j от този образ първите j аргумента са в образа, затова дават различни стойности и g(j) = j. При j = f(k) следва търсеното."
+    },
+    {
+      "id": "EMC-2025-MAIN-SENIOR-03",
+      "title": "Вътрешно допиране на описани окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – вътрешно допиране на описани окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABC е остроъгълен триъгълник с описана окръжност ω. Ъглополовящата при B пресича AC, ω и успоредната на AB права през C съответно в D, E и F. Нека X е другата освен C пресечна точка на ω и описаната около DCF окръжност. Нека Y е точка на CF, такава че YF = YD. Правата XF пресича ω и DY съответно в T и P. Описаната около TDE окръжност пресича правите PF и EY съответно в R и S (освен в T и E). Докажете, че описаните окръжности на PRS и BDC се допират вътрешно.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Двете окръжности се допират вътрешно в Z = PB ∩ CF.",
+      "solution": "Нека Z = PB ∩ CF. Работим с насочени ъгли по модул 180°. От ∠EDR = ∠ETR = ∠ETX = ∠EBX следва DR ∥ BX. Понеже ∠CBF = ∠FBA = ∠BFC = ∠YDF, имаме DY ∥ BC. От вписаните ABCX и DCFX и ъглополовящата получаваме ∠CBA = ∠DBX + ∠XCA + ∠CBF = ∠DBX + ∠XFD + ∠DFC = ∠DBX + ∠PFY. Но ∠DPX = ∠CBA + ∠YFP, т.е. X, D, B, P са на една окръжност. Следователно ∠DCZ = ∠DXF = ∠DBP = ∠DBZ и Z лежи на (BDC). От ∠FRD = ∠PXB = ∠PDB = ∠CBD = ∠FZD следва, че F, R, D, Z лежат на една окръжност. Сега ∠PRZ = ∠PRD + ∠DRZ = ∠PDB + ∠DFZ = ∠YDF + ∠DFY = ∠PYZ, така че Z, P, R, Y са на една окръжност. Накрая ∠YSR = ∠ETR = ∠FDR = ∠FZR = ∠YPR. Значи и S е на същата окръжност. Хомотетията с център Z, която праща C в Y и B в P поради BC ∥ PY, преобразува (BDC) в (PRS). Получаваме вътрешно допиране в Z."
+    },
+    {
+      "id": "EMC-2025-MAIN-SENIOR-04",
+      "title": "Редица с минимум и максимум",
+      "type": "algebra",
+      "topic": "Редици и закономерности – редица с минимум и максимум",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички редици от положителни реални числа \\(a_1,a_2,a_3,\\ldots\\), за които при всяко цяло положително n е изпълнено \\(a_n+\\max(a_{n+1},a_{n+2})=\\frac1{\\min(a_n,a_{n+1})}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Постоянната редица \\(a_n=1/\\sqrt2\\) и периодичните редици с повтаряща се тройка \\((1/x-x,x,x)\\) или нейно циклично преместване, \\(0<x<1/\\sqrt2\\).",
+      "solution": "Нека \\(c=1/\\sqrt2\\). Ако един член е поне c, следващият е най-много c, иначе лявата страна надхвърля 2c, а дясната е най-много 2c. При четири поредни члена a, b, d, e с a, d ≥ c имаме b, e ≤ c, следователно a + d = 1/b = b + d и a = b = c. Два последователни члена със стойност c налагат постоянна редица. Наистина след тях d ≤ c и ако d < c, от второто равенство e = 1/d − c > c, а от третото d + e = 1/d, противоречие. Назад стойността c също е принудителна. В непостоянна редица след член ≥ c следват два под c. Три последователни члена ≤ c са невъзможни, понеже биха принудили първите два да са c. Така точно всеки трети е над c. За поредни членове A, x, y, B с A, B > c получаваме \\(x+B=1/\\min(x,y)\\) и \\(y+B=1/y\\). Ако x ≤ y, използваме строгото намаляване на 1/t − t, а при x > y директно се получава противоречие. Значи x = y и A = B = 1/x − x. Същите равенства определят и евентуалните един или два начални члена под c. Заместването потвърждава всички посочени редици."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EMC-2025-MAIN-JUNIOR-01",
+      "paperId": "EMC-2025-MAIN-JUNIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Junior, № 1, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2025/Junior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2d8a9fed2eae5d57eca87792b7f0ac23a9a3519f1e5d2f9b8e00a8d4c781a64b"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2025/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "edccc1d91ec6757dec95a76b164b9697d4e97d41b1cc68ff0b852a10c052feea"
+        }
+      ],
+      "credit": "Steve Vo Dinh · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2025-MAIN-JUNIOR-02",
+      "paperId": "EMC-2025-MAIN-JUNIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Junior, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2025/Junior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2d8a9fed2eae5d57eca87792b7f0ac23a9a3519f1e5d2f9b8e00a8d4c781a64b"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 2, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2025/Junior/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "edccc1d91ec6757dec95a76b164b9697d4e97d41b1cc68ff0b852a10c052feea"
+        }
+      ],
+      "credit": "Karlo Jokoš · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2025-MAIN-JUNIOR-03",
+      "paperId": "EMC-2025-MAIN-JUNIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Junior, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2025/Junior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2d8a9fed2eae5d57eca87792b7f0ac23a9a3519f1e5d2f9b8e00a8d4c781a64b"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 3, с. 4–5",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2025/Junior/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "edccc1d91ec6757dec95a76b164b9697d4e97d41b1cc68ff0b852a10c052feea"
+        }
+      ],
+      "credit": "Miroslav Marinov · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2025-MAIN-JUNIOR-04",
+      "paperId": "EMC-2025-MAIN-JUNIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Junior, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2025/Junior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2d8a9fed2eae5d57eca87792b7f0ac23a9a3519f1e5d2f9b8e00a8d4c781a64b"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 4, с. 6",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2025/Junior/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "edccc1d91ec6757dec95a76b164b9697d4e97d41b1cc68ff0b852a10c052feea"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2025-MAIN-SENIOR-01",
+      "paperId": "EMC-2025-MAIN-SENIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Senior, № 1, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2025/Senior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5e10d9d68b3de2275792e8fac62f11c692ac8c0b47a7632179f4473bff86f958"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2025/Senior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9d8b579d56c93724eaf5117dda24ecc0de47dfd133db1359d0cf8500b230942c"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2025-MAIN-SENIOR-02",
+      "paperId": "EMC-2025-MAIN-SENIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Senior, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2025/Senior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5e10d9d68b3de2275792e8fac62f11c692ac8c0b47a7632179f4473bff86f958"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 2, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2025/Senior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9d8b579d56c93724eaf5117dda24ecc0de47dfd133db1359d0cf8500b230942c"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2025-MAIN-SENIOR-03",
+      "paperId": "EMC-2025-MAIN-SENIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Senior, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2025/Senior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5e10d9d68b3de2275792e8fac62f11c692ac8c0b47a7632179f4473bff86f958"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 3, с. 5–6",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2025/Senior/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9d8b579d56c93724eaf5117dda24ecc0de47dfd133db1359d0cf8500b230942c"
+        }
+      ],
+      "credit": "Yasser Merabet · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2025-MAIN-SENIOR-04",
+      "paperId": "EMC-2025-MAIN-SENIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Senior, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2025/Senior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5e10d9d68b3de2275792e8fac62f11c692ac8c0b47a7632179f4473bff86f958"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 4, с. 7",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2025/Senior/sol#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9d8b579d56c93724eaf5117dda24ecc0de47dfd133db1359d0cf8500b230942c"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    }
+  ]
+}

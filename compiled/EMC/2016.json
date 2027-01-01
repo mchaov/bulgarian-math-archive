@@ -1,0 +1,472 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EMC",
+  "year": 2016,
+  "problems": [
+    {
+      "id": "EMC-2016-MAIN-JUNIOR-01",
+      "title": "Скакалец върху числовата ос",
+      "type": "patterns",
+      "topic": "Редици и закономерности – скакалец върху числовата ос",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": true,
+      "statement": "Скакалец скача по числовата ос, като започва от нулата. При k-тия скок дължината на скока му е k.\nа) При четна дължина скача наляво, а иначе надясно (най-напред една стъпка надясно, после две наляво, три надясно, четири наляво и т.н.). Ще посети ли всяко цяло число поне веднъж?\nб) При дължина, кратна на три, скача наляво, а иначе надясно (най-напред една стъпка надясно, после две надясно, три наляво, четири надясно и т.н.). Ще посети ли всяко цяло число поне веднъж?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Да. б) Не.",
+      "solution": "Нека \\(x_j\\) е положението след j скока. а) Всяка двойка последователни скокове с дължини 2i − 1 и 2i дава преместване −1. Следователно \\(x_{2k}=-k,\\ x_{2k+1}=k+1\\) за k ≥ 0 и всички цели числа се посещават.\n\nб) Тройката скокове с дължини 3i − 2, 3i − 1 и 3i дава преместване 3(i − 1), така че \\(x_{3k}=3k(k-1)/2\\ge0\\). Следващите два скока са надясно. Отрицателните числа не се достигат."
+    },
+    {
+      "id": "EMC-2016-MAIN-JUNIOR-02",
+      "title": "Среди на дъги и ортоцентър",
+      "type": "geometry",
+      "topic": "Планиметрия – среди на дъги и ортоцентър",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Две окръжности \\(C_1\\) и \\(C_2\\) се пресичат в точки A и B. Точките P и Q лежат съответно върху \\(C_1\\) и \\(C_2\\) и AP = AQ. Отсечката PQ пресича повторно окръжностите \\(C_1\\) и \\(C_2\\) съответно в точките M и N. Нека C е средата на дъгата BP на \\(C_1\\), която не съдържа A, а D е средата на дъгата BQ на \\(C_2\\), която не съдържа A. Нека E е пресечната точка на CM и DN. Докажете, че AE е перпендикулярна на CD.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2016-MAIN-JUNIOR-02.png",
+          "role": "solution",
+          "width": 1188,
+          "height": 965,
+          "alt": "Двете окръжности и точките M и N върху PQ. Правите CM и DN се пресичат в E."
+        }
+      ],
+      "answer": "AE ⊥ CD.",
+      "solution": "Понеже AP = AQ, имаме ∠APQ = ∠AQP. От равните вписани ъгли над хордата AM получаваме ∠ACM = ∠APM = ∠APQ. Понеже C и D са среди на дъгите, AC и AD разполовяват съответно ∠PAB и ∠BAQ. Следователно 2∠CAD = ∠PAQ, откъдето ∠ACM + ∠CAD = 90°. Значи CM ⊥ AD и аналогично DN ⊥ AC. Точката E е ортоцентър на △ACD, следователно AE ⊥ CD.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2016-MAIN-JUNIOR-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2016-MAIN-JUNIOR-03",
+      "title": "Сбор от квадрати на различни рационални числа",
+      "type": "arithmetic",
+      "topic": "Доказателства и стратегии – сбор от квадрати на различни рационални числа",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Докажете, че за всяко положително цяло число n съществуват n различни положителни рационални числа, сборът от квадратите на които е равен на n.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Съществуват за всяко n ≥ 1.",
+      "solution": "За n = 1, 2, 3 вземаме съответно {1}, {1/5, 7/5} и {1, 1/5, 7/5}. Прилагаме силна индукция. Ако n = 4k + r с k ≥ 1 и 0 ≤ r ≤ 3, удвояваме числата от решение за k. Сборът на квадратите става 4k. Заменяме най-малкото число a с 3a/5 и 4a/5. Сборът на квадратите не се променя, числата остават различни и броят им расте с едно. Повтаряме до получаване на 4k числа. Всички имат четен числител в несъкратим вид, защото първо сме умножили по 2, а след това делим само на 5. При r > 0 добавяме началния пример за r. Неговите числители са нечетни, затова няма повторения."
+    },
+    {
+      "id": "EMC-2016-MAIN-JUNIOR-04",
+      "title": "Таблици с нули и единици",
+      "type": "counting",
+      "topic": "Числови пирамиди и таблици – таблици с нули и единици",
+      "problemTypes": [
+        "B2",
+        "A5",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Наричаме двойката положителни цели числа (n, k), k > 1, прекрасна двойка, ако съществува таблица n × n от нули и единици със следните свойства:\n• Във всеки ред има точно k единици.\n• За всеки два реда има точно един стълб, в който и в двата реда стои единица.\nа) Нека d ≠ 1 е делител на n. Намерете всички възможни остатъци на d при деление на 6.\nб) Докажете, че съществуват безброй много прекрасни двойки.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2016-MAIN-JUNIOR-04.png",
+          "role": "solution",
+          "width": 238,
+          "height": 300,
+          "alt": "Примерни таблици за k = 2 и k = 3."
+        },
+        {
+          "assetId": "EMC-2016-MAIN-JUNIOR-04-2.png",
+          "role": "solution",
+          "width": 1340,
+          "height": 1035,
+          "alt": "Таблица от конструкцията за p = 5, с отбелязани позиции на единиците."
+        }
+      ],
+      "answer": "а) 1 и 3. б) За всяко просто число p двойката \\((p^2+p+1,p+1)\\) е прекрасна.",
+      "solution": "Никой стълб не е запълнен само с единици. Иначе останалите n(k − 1) единици трябва да заемат различни стълбове, а те са само n − 1. Ако в даден стълб има повече от k единици, вземаме ред с нула в него. Всяка от k-те единици на този ред може да съвпада с единица на най-много един от редовете, които имат единица в дадения стълб. Това е невъзможно. От общия брой nk следва, че всеки стълб съдържа точно k единици. Броим двойките единици в един стълб и получаваме \\(n\\binom{k}{2}=\\binom n2\\), т.е. n = k² − k + 1.\n\nа) Числото n е нечетно. За прост делител q = 6t + 5 от k³ + 1 = (k + 1)n следва \\(k^3\\equiv-1\\pmod q\\). По малката теорема на Ферма \\(1\\equiv k^{6t+4}\\equiv-k\\pmod q\\). Тогава \\(n\\equiv3\\pmod q\\), противоречие. Следователно простите делители са 3 или от вида 6t + 1. Всеки делител има остатък 1 или 3. Примерите с k = 2 и k = 3 дават n = 3 и n = 7.\n\nб) За просто p вземаме p² точки (x, y) по модул p и още p + 1 точки за направленията – по една за всеки наклон и една за вертикалите. Редовете са p² прави y = ax + b, p вертикални прави x = b и един допълнителен ред. Във всеки ред на права поставяме единици при p-те ѝ точки и при нейното направление. Допълнителният ред има единици само при направленията. Всяка двойка прави с различни направления има точно една обща точка, успоредните имат общо само направлението, а допълнителният ред среща всяка права в нейното направление. Получаваме исканата таблица за всяко просто p.",
+      "solutionSteps": [
+        {
+          "step": 2,
+          "images": [
+            "EMC-2016-MAIN-JUNIOR-04.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "EMC-2016-MAIN-JUNIOR-04-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2016-MAIN-SENIOR-01",
+      "title": "Съставни сборове на последователни членове",
+      "type": "patterns",
+      "topic": "Делимост и остатъци – съставни сборове на последователни членове",
+      "problemTypes": [
+        "A5",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Съществува ли редица \\(a_1,\\ldots,a_{2016}\\) от положителни цели числа, такава че всеки сбор \\(a_r+a_{r+1}+\\cdots+a_s\\), където \\(1\\le r\\le s\\le2016\\), е съставно число, но:\nа) \\(\\text{НОД}(a_i,a_{i+1})=1\\) за всички i = 1, 2, …, 2015,\nб) \\(\\text{НОД}(a_i,a_{i+1})=1\\) за всички i = 1, 2, …, 2015 и \\(\\text{НОД}(a_i,a_{i+2})=1\\) за всички i = 1, 2, …, 2014?\nС НОД(x, y) означаваме най-големия общ делител на x и y.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Да. б) Да.",
+      "solution": "Достатъчно е да построим редица за б). Слагаме \\(a_{-1}=1,\\ a_0=3,\\ a_k=a_{k-1}^2-a_{k-2}^2\\) за k ≥ 1. По индукция \\(a_k\\ge4a_{k-1}-4\\ge a_{k-1}+2\\), защото \\(a_{k-2}\\le a_{k-1}-2\\). Ако просто число дели \\(a_k\\) и един от двата предходни члена, то по рекурентната зависимост дели и другия. Продължавайки назад, стигаме до делител на 1, което е невъзможно. Накрая \\(\\sum_{i=r}^s a_i=a_{s-1}^2-a_{r-2}^2=(a_{s-1}-a_{r-2})(a_{s-1}+a_{r-2})\\). И двата множителя са по-големи от 1."
+    },
+    {
+      "id": "EMC-2016-MAIN-SENIOR-02",
+      "title": "Купчинки бисквити",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – купчинки бисквити",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "За две положителни цели числа a и b Ивица и Марица играят следната игра. Дадени са две купчинки с a и b бисквити. На всеки ход играчът взема 2n бисквити от една купчинка, изяжда n от тях и поставя останалите n върху другата купчинка. На всеки ход n се избира произволно. Играчите се редуват, като Ивица започва. Който не може да направи ход, губи. Ако двамата играят без грешка, намерете всички двойки (a, b), за които Марица има печеливша стратегия.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всички двойки с \\(\\lvert a-b\\rvert\\le1\\).",
+      "solution": "Всяка крайна позиция е с разлика на броя бисквити най-много 1. Един ход променя разликата със знак с 3n, затова от такава позиция се стига до абсолютна разлика поне 2. Обратно, всяка разлика d ≥ 2 се записва като 3n, 3n + 1 или 3n − 1 с n ≥ 1. Понеже d ≥ 2n, можем да вземем 2n бисквити от по-голямата купчинка и да оставим разлика най-много 1. Общият брой бисквити намалява, затова играта завършва и Марица печели точно когато Ивица започва от такава позиция."
+    },
+    {
+      "id": "EMC-2016-MAIN-SENIOR-03",
+      "title": "Функционално уравнение и адитивност",
+      "type": "algebra",
+      "topic": "Функции и графики – функционално уравнение и адитивност",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички функции \\(f:\\mathbb R\\to\\mathbb R\\), за които равенството \\(f(x+y+yf(x))=f(x)+f(y)+xf(y)\\) е изпълнено за всички реални числа x и y.",
+      "responseType": "written",
+      "images": [],
+      "answer": "f(x) = 0 за всяко x или f(x) = x за всяко x.",
+      "solution": "Означаваме равенството с P(x, y). Единствената константа е нулата. За неконстантно решение P(−1, y) дава f(−1) = −1, иначе f приема една и съща стойност навсякъде. Ако f(t) = −1, от P(t, y) следва (1 + t)f(y) = 0, т.е. t = −1.\n\nАко f не е тъждествената функция, избираме u с a = f(u) − u ≠ 0. От P(u, −1) получаваме f(−1 − a) = a − 1. Следователно P(−1 − a, y) дава f(−1 − a + ay) = a − 1 − af(y). При y = 1 следва f(1) = 1. От P(1, y) имаме f(1 + 2y) = 1 + 2f(y) и f(3) = 3. Съчетаваме двете формули за f(2a − 1), за да получим f(a − 1) = −1 − a. Сега P(a − 1, 2 − y) дава за f(−1 − a + ay) и стойността −1 − a + af(2 − y). Оттук f(y) + f(2 − y) = 2.\n\nПри y = 1 + 2t последното равенство и формулата за f(1 + 2t) показват, че f е нечетна. Събираме P(x, y) и P(x, −y). Понеже 1 + f(x) ≠ 0 при x ≠ −1, получаваме f(x + t) + f(x − t) = 2f(x) за всяко t. При x = −1 същото следва от нечетността и симетрията около 1. При t = x имаме f(2x) = 2f(x), а после с полусбора и полуразликата получаваме адитивност.\n\nТака P(x, y) се свежда до f(yf(x)) = xf(y). При y = 1 следва f(f(x)) = x, а като заменим x с f(x), получаваме f(xy) = f(x)f(y). Следователно f е неотрицателна върху квадратите и по адитивност е монотонна. Съвпада с тъждествената функция върху рационалните числа, значи и върху реалните – противоречие. Двете посочени функции удовлетворяват равенството."
+    },
+    {
+      "id": "EMC-2016-MAIN-SENIOR-04",
+      "title": "Окръжности с общи точки",
+      "type": "geometry",
+      "topic": "Планиметрия – окръжности с общи точки",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Окръжностите \\(C_1,C_2\\) се пресичат в X и Y. Нека A, D лежат върху \\(C_1\\), а B, C върху \\(C_2\\), като A, X, C са колинеарни и D, X, B са колинеарни. Допирателната към \\(C_1\\) в D пресича BC и допирателната към \\(C_2\\) в B съответно в P и R. Допирателната към \\(C_2\\) в C пресича AD и допирателната към \\(C_1\\) в A съответно в Q и S. Нека W е пресечната точка на AD с допирателната към \\(C_2\\) в B, а Z – пресечната точка на BC с допирателната към \\(C_1\\) в A. Докажете, че описаните окръжности на триъгълниците YWZ, RSY и PQY имат две общи точки или се допират в една и съща точка.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2016-MAIN-SENIOR-04.png",
+          "role": "solution",
+          "width": 812,
+          "height": 915,
+          "alt": "Разположение на първоначалните окръжности и трите окръжности през Y."
+        },
+        {
+          "assetId": "EMC-2016-MAIN-SENIOR-04-2.png",
+          "role": "solution",
+          "width": 962,
+          "height": 884,
+          "alt": "Пресечните точки K и L на допирателните и вписаните четириъгълници."
+        },
+        {
+          "assetId": "EMC-2016-MAIN-SENIOR-04-3.png",
+          "role": "solution",
+          "width": 1073,
+          "height": 1087,
+          "alt": "Окръжностите през Y и съответно A и B, K и L, D и C."
+        },
+        {
+          "assetId": "EMC-2016-MAIN-SENIOR-04-4.png",
+          "role": "solution",
+          "width": 1145,
+          "height": 1092,
+          "alt": "Втората обща точка M като пресечна точка на FG и JI."
+        },
+        {
+          "assetId": "EMC-2016-MAIN-SENIOR-04-5.png",
+          "role": "solution",
+          "width": 1214,
+          "height": 847,
+          "alt": "Точките H и N за прилагането на теоремата на Паскал."
+        }
+      ],
+      "answer": "Трите окръжности имат втора обща точка или се допират в Y.",
+      "solution": "Нека K е пресечната точка на допирателните в A и D, а L – на тези в B и C. От теоремата за ъгъл между допирателна и хорда ∠WAZ = ∠AXD = ∠BXC = ∠ZBW. Освен това ∠AZB = 180° − ∠AYB. Така W, Z принадлежат на окръжността (ABY). Аналогично P и Q лежат върху (DCY).\n\nОт ∠XDY = ∠XAY и ∠YBX = ∠YCX получаваме △DYB ∼ △AYC и ∠DYB = ∠AYC. Тогава ∠DRB = 180° − ∠AYC = ∠ASC и K, R, S, L са на една окръжност. От същото подобие DY/AY = BY/CY и ∠DYA = ∠BYC, така че △DYA ∼ △BYC. Като прибавим подобните равнобедрени триъгълници AKD и LBC, получаваме ∠KYD = ∠LYB. Следователно ∠KYL = ∠DYB = 180° − ∠DRB и Y също лежи върху (KRSL).\n\nДостатъчно е да се намери втора обща точка на (YKL), (YDC) и (YAB). Нека F и J са вторите пресечни точки на AC и BD с (YDC) освен C и D, а G и I – на BD и AC с (YAB) освен B и A.\n\nПоставяме M = FG ∩ JI. От ∠FDY = 180° − ∠FCY = 180° − ∠XBY = ∠JBY и ∠DFY = ∠DJY = ∠BJY следва △FDY ∼ △JBY. Аналогично ∠DGY = ∠BIY и ∠YDG = ∠YBI дават △DGY ∼ △BIY. Следователно спиралното подобие с център Y, което праща D в B, праща F в J и G в I. Значи ∠YFM = ∠YJM и ∠YGM = ∠YIM. Тогава M лежи на (FYJ) и (GYI), а ∠FMJ = ∠FYJ = ∠DYB = ∠KYL.\n\nОстава да докажем K ∈ FG и L ∈ JI. За H = AG ∩ FD имаме ∠HDX = 180° − ∠FDX = 180° − ∠FMJ = ∠GAI = ∠GAX. Значи H е върху (ADX). Аналогично N = BI ∩ JC е върху (BXC). Теоремата на Паскал за шестоъгълниците AAXDDH и BBXCCN, с допирателни при повторените върхове, дава съответно колинеарност на F, K, G и на J, L, I. Така M е и върху (YKL). При съвпадане на двете общи точки трите окръжности се допират в Y.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2016-MAIN-SENIOR-04.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "EMC-2016-MAIN-SENIOR-04-2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "EMC-2016-MAIN-SENIOR-04-3.png"
+          ]
+        },
+        {
+          "step": 4,
+          "images": [
+            "EMC-2016-MAIN-SENIOR-04-4.png"
+          ]
+        },
+        {
+          "step": 5,
+          "images": [
+            "EMC-2016-MAIN-SENIOR-04-5.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EMC-2016-MAIN-JUNIOR-01",
+      "paperId": "EMC-2016-MAIN-JUNIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2016/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4449227bb7b4a416ee011b3c7f892d431067b189894bd15dcb003fd72a0e7d95"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2016/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8742ff69429158a9a078eedbc3d22846e0782aa8759dedae8f4845095086c7db"
+        }
+      ],
+      "credit": "Matko Ljulj · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2016-MAIN-JUNIOR-02",
+      "paperId": "EMC-2016-MAIN-JUNIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Junior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2016/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4449227bb7b4a416ee011b3c7f892d431067b189894bd15dcb003fd72a0e7d95"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 2, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2016/Junior/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8742ff69429158a9a078eedbc3d22846e0782aa8759dedae8f4845095086c7db"
+        }
+      ],
+      "credit": "Steve Dinh · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2016-MAIN-JUNIOR-03",
+      "paperId": "EMC-2016-MAIN-JUNIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Junior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2016/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4449227bb7b4a416ee011b3c7f892d431067b189894bd15dcb003fd72a0e7d95"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 3, с. 4",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2016/Junior/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8742ff69429158a9a078eedbc3d22846e0782aa8759dedae8f4845095086c7db"
+        }
+      ],
+      "credit": "Daniyar Aubekerov · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2016-MAIN-JUNIOR-04",
+      "paperId": "EMC-2016-MAIN-JUNIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Junior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2016/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4449227bb7b4a416ee011b3c7f892d431067b189894bd15dcb003fd72a0e7d95"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 4, с. 5–7",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2016/Junior/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8742ff69429158a9a078eedbc3d22846e0782aa8759dedae8f4845095086c7db"
+        }
+      ],
+      "credit": "Miroslav Marinov / Daniel Atanasov · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2016-MAIN-SENIOR-01",
+      "paperId": "EMC-2016-MAIN-SENIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Senior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2016/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "84ced478a1d269b757f909ee738881406a8f4a46b0e6f1aa7fb576ec1f16cbf9"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2016/Senior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0ae872eb06d03054e58f11fe2c35d05c1a4c825158d3d2b34ff317977b940d0b"
+        }
+      ],
+      "credit": "Matija Bucić · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2016-MAIN-SENIOR-02",
+      "paperId": "EMC-2016-MAIN-SENIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Senior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2016/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "84ced478a1d269b757f909ee738881406a8f4a46b0e6f1aa7fb576ec1f16cbf9"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 2, с. 3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2016/Senior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0ae872eb06d03054e58f11fe2c35d05c1a4c825158d3d2b34ff317977b940d0b"
+        }
+      ],
+      "credit": "Petar Orlić · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2016-MAIN-SENIOR-03",
+      "paperId": "EMC-2016-MAIN-SENIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Senior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2016/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "84ced478a1d269b757f909ee738881406a8f4a46b0e6f1aa7fb576ec1f16cbf9"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 3, с. 4",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2016/Senior/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0ae872eb06d03054e58f11fe2c35d05c1a4c825158d3d2b34ff317977b940d0b"
+        }
+      ],
+      "credit": "Athanasios Kontogeorgis · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2016-MAIN-SENIOR-04",
+      "paperId": "EMC-2016-MAIN-SENIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Senior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2016/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "84ced478a1d269b757f909ee738881406a8f4a46b0e6f1aa7fb576ec1f16cbf9"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 4, с. 5–9",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2016/Senior/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0ae872eb06d03054e58f11fe2c35d05c1a4c825158d3d2b34ff317977b940d0b"
+        }
+      ],
+      "credit": "Misiakos Panagiotis · Mladi nadareni matematičari „Marin Getaldić“"
+    }
+  ]
+}

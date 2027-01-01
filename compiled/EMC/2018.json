@@ -1,0 +1,402 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EMC",
+  "year": 2018,
+  "problems": [
+    {
+      "id": "EMC-2018-MAIN-JUNIOR-01",
+      "title": "Симетрична система с реципрочни стойности",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – симетрична система с реципрочни стойности",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b, c са ненулеви реални числа, за които \\(a^2+b+c=\\frac1a,\\ b^2+c+a=\\frac1b,\\ c^2+a+b=\\frac1c\\). Докажете, че поне две от числата a, b, c са равни.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Поне две от числата са равни.",
+      "solution": "Да допуснем, че са две по две различни. Като извадим второто равенство от първото и разделим на a − b, получаваме \\(a+b-1+1/(ab)=0\\). Аналогично \\(b+c-1+1/(bc)=0\\). При изваждане следва \\((a-c)(1-1/(abc))=0\\), т.е. abc = 1. Тогава a + b + c = 1. Първото уравнение става \\(a^2+1-a=1/a\\), или \\((a-1)(a^2+1)=0\\). Значи a = 1 и b + c = 0, откъдето abc = −b² ≠ 1. Противоречие."
+    },
+    {
+      "id": "EMC-2018-MAIN-JUNIOR-02",
+      "title": "Делимост на квадратичен израз",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – делимост на квадратичен израз",
+      "problemTypes": [
+        "A5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички двойки положителни цели числа (x, y), за които \\(xy\\mid x^2+2y-1\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "(1, t) и (2t − 1, t) за всяко цяло t ≥ 1, както и (3, 8) и (5, 8).",
+      "solution": "Понеже x дели 2y − 1, записваме 2y − 1 = kx с цяло k ≥ 1. Частното в условието е \\(2(k+x)/(kx+1)\\), което е най-много 2 поради (k − 1)(x − 1) ≥ 0. То е положително цяло число. При частно 2 имаме k = 1 или x = 1, откъдето x = 2y − 1 или x = 1. При частно 1 имаме (k − 2)(x − 2) = 3. Единствените положителни решения (k, x) са (5, 3) и (3, 5), а y = 8. Всички посочени двойки удовлетворяват условието."
+    },
+    {
+      "id": "EMC-2018-MAIN-JUNIOR-03",
+      "title": "Отсечка през средата на AH",
+      "type": "geometry",
+      "topic": "Планиметрия – отсечка през средата на AH",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълен триъгълник ABC с AB < AC и ортоцентър H. Окръжността с център A и радиус AC пресича описаната около △ABC окръжност за втори път в D, а окръжността с център A и радиус AB пресича отсечката AD в K. Правата през K, успоредна на CD, пресича BC в L. Ако M е средата на BC и N е петата на перпендикуляра от H към AL, докажете, че правата MN разполовява отсечката AH.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2018-MAIN-JUNIOR-03.png",
+          "role": "solution",
+          "width": 924,
+          "height": 835,
+          "alt": "Първи чертеж с помощната точка S и петите на височините E и F."
+        },
+        {
+          "assetId": "EMC-2018-MAIN-JUNIOR-03-2.png",
+          "role": "solution",
+          "width": 844,
+          "height": 823,
+          "alt": "Втори чертеж с центъра O на описаната окръжност и средата T на AH."
+        }
+      ],
+      "answer": "MN минава през средата на AH.",
+      "solution": "Нека S = KL ∩ AC. Понеже AD = AC и A, B, C, D лежат на една окръжност, ∠ADC = ∠ACD = ∠ABC. От KS ∥ CD следва AS = AK = AB и ∠ASL = ∠ABL. Значи A, B, L, S лежат на една окръжност и равните хорди AB и AS дават ∠BAL = ∠LAS. Следователно AL е ъглополовяща.\n\nНека E и F са петите на височините от B и C, а T е средата на AH. Точките E, F и N лежат на окръжността с диаметър AH, затова TE = TF. От равните вписани ъгли ∠EAN = ∠NAF следва NE = NF. Понеже E и F лежат и на окръжността с диаметър BC, имаме ME = MF. Така T, N и M са върху симетралата на EF.\n\nДругият чертеж използва центъра O на описаната окръжност. От AH = 2OM и AH ∥ OM следва, че ATMO е успоредник. Имаме ∠HAB = ∠OAC = 90° − ∠ABC и AL разполовява ∠OAH. Тогава ∠MTH = ∠OAH = 2∠NAH = ∠NTH, което отново дава колинеарността.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2018-MAIN-JUNIOR-03.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "EMC-2018-MAIN-JUNIOR-03-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2018-MAIN-JUNIOR-04",
+      "title": "Размени на съседни чаши",
+      "type": "extrema",
+      "topic": "Преместване и поправяне – размени на съседни чаши",
+      "problemTypes": [
+        "D3",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Нека n е положително цяло число. Ана и Банана играят следната игра.\nАна подрежда на маса 2n чаши в редица, обърнати с отвора надолу. След това поставя топче под една от чашите и прави дупка в масата под друга чаша. Банана дава на Ана крайна редица от команди, всяка от които е размяна на две съседни чаши.\nЦелта на Банана е в някакъв момент от играта топчето да падне в дупката. Ако Банана не получава никаква информация за положението на дупката и на топчето в нито един момент, кой е най-малкият брой команди, с които може да постигне целта си?",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(n(3n-2)\\) команди.",
+      "solution": "Необходимо и достатъчно е всяка чаша да стигне и до двата края. Иначе топчето може да е под тази чаша, а дупката в непосетения край. Обратно, по пътя между двата края чашата минава през всички места.\n\nРазделяме чашите в две групи според края, който посещават първо. Всяка двойка чаши трябва да размени местата си поне веднъж. Ако се разменят само веднъж, първоначално лявата трябва да е посетила най-напред левия край, а дясната – десния. Такива двойки са най-много \\(r(2n-r)\\le n^2\\), където r е големината на първата група. Значи са нужни поне \\(2\\binom{2n}2-n^2=n(3n-2)\\) размени.\n\nВ лявата половина извеждаме поред всяка чаша до левия край с общо 1 + … + (n − 1) размени. Аналогично правим това вдясно. Разменяме целите две половини с n² съседни размени и повтаряме процедурата за новите половини. Всички чаши посещават двата края за общо 2n(n − 1) + n² команди."
+    },
+    {
+      "id": "EMC-2018-MAIN-SENIOR-01",
+      "title": "Четни и нечетни разбивания",
+      "type": "counting",
+      "topic": "Комбинации и разположения – четни и нечетни разбивания",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Едно разбиване на положително цяло число е четно, ако всичките му елементи са четни числа. Аналогично, разбиването е нечетно, ако всичките му елементи са нечетни. Намерете всички положителни цели числа n, за които броят на четните разбивания на n е равен на броя на нечетните разбивания на n.\nЗабележка. Разбиване на положително цяло число n е ненамаляваща редица от положителни цели числа със сбор n. Например (2, 3, 4), (1, 2, 2, 2, 2) и (9) са разбивания на 9.",
+      "responseType": "written",
+      "images": [],
+      "answer": "n = 2 или n = 4.",
+      "solution": "За нечетно n няма четни разбивания, а (n) е нечетно разбиване. За четно n на всяко четно разбиване \\((a_1,\\ldots,a_k)\\) съпоставяме нечетното разбиване \\((1,\\ldots,1,a_1-1,\\ldots,a_k-1)\\). Първите k члена са единици. От дължината му намираме k, а от последните k елемента възстановяваме началното разбиване. Следователно съответствието е инекция.\n\nПри n = 2 и n = 4 така се получават всички нечетни разбивания, съответно (1, 1) и двойката (1, 3), (1, 1, 1, 1). При четно n > 4 нечетното разбиване (3, n − 3) няма единици и не се получава по този начин."
+    },
+    {
+      "id": "EMC-2018-MAIN-SENIOR-02",
+      "title": "Центрове на описани окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – центрове на описани окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е триъгълник ABC с AB < AC. Нека k е описаната около △ABC окръжност и O е нейният център. Точка M е средата на дъгата BC на k, несъдържаща A. Нека D е втората пресечна точка на перпендикуляра от M към AB с k, а E е втората пресечна точка на перпендикуляра от M към AC с k. Точките X и Y са пресечните точки съответно на CD и BE с OM. Нека \\(k_b\\) и \\(k_c\\) са описаните окръжности на триъгълниците BDX и CEY съответно. Нека G и H са вторите пресечни точки съответно на \\(k_b\\) с AB и на \\(k_c\\) с AC. С \\(k_a\\) означаваме описаната окръжност на триъгълника AGH.\nДокажете, че O е център на описаната окръжност на \\(\\triangle O_aO_bO_c\\), където \\(O_a,O_b,O_c\\) са центровете съответно на \\(k_a,k_b,k_c\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2018-MAIN-SENIOR-02.png",
+          "role": "solution",
+          "width": 800,
+          "height": 788,
+          "alt": "Окръжностите на триъгълниците ABC, BDX, CEY и AGH с центрове O, O_b, O_c и O_a и означените равни ъгли."
+        }
+      ],
+      "answer": "\\(OO_a=OO_b=OO_c\\).",
+      "solution": "Нека ъглите на ABC са α, β и γ съответно при A, B и C. Понеже M е среда на дъгата BC, ∠BOM = ∠MOC = α. От ∠BDX = ∠BDC = 180° − α следва, че B, D, X, O лежат на една окръжност. Аналогично O лежи и на \\(k_c\\).\n\nОт MD ⟂ AB и ME ⟂ AC и от ∠MAB = ∠CAM = α/2 получаваме ∠DAB = 90° − α/2 − γ = (β − γ)/2 и ∠EAC = β − (90° − α/2) = (β − γ)/2. Така BD = EC и триъгълниците BOD и COE са еднакви. Следователно \\(OO_b=OO_c\\).\n\nВписаните ъгли в \\(k_b,k_c\\) дават ∠AGO = ∠ODB = 90° − ∠DAB и ∠OHA = 180° − ∠OEC = 90° + ∠EAC. Сборът е 180°, т.е. O лежи и на \\(k_a\\). Равните хорди AO и BO се виждат съответно от G и D под равни ъгли. Значи и радиусите \\(OO_a\\) и \\(OO_b\\) са равни.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2018-MAIN-SENIOR-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2018-MAIN-SENIOR-03",
+      "title": "Ограничено множество от положителни числа",
+      "type": "algebra",
+      "topic": "Доказателства и стратегии – ограничено множество от положителни числа",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "За кои реални числа \\(k>1\\) съществува ограничено множество S от положителни реални числа с поне 3 елемента, такова че \\(k(a-b)\\in S\\) за всички \\(a,b\\in S\\) с \\(a>b\\)?\nЗабележка. Множество S от положителни реални числа е ограничено, ако съществува положително реално число M, такова че \\(x<M\\) за всички \\(x\\in S\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(k=2\\) или \\(k=\\frac{1+\\sqrt5}{2}\\).",
+      "solution": "За произволни a > b от S имаме \\(k(a-b)\\le a\\). Иначе итерациите на \\(f(x)=k(x-b)\\) от a остават в S, нарастват и всяка следваща разлика е k пъти предишната, в противоречие с ограничеността. Следователно при фиксирано a всички елементи на S са поне \\((1-1/k)a>0\\).\n\nЧрез мащабиране постигаме точната долна граница на S да е 1. Разликата на два различни елемента е по абсолютна стойност поне \\(1/k\\), затова S е крайно и \\(1\\in S\\). От \\(k(x-1)\\le x\\) следва \\(x\\le L=k/(k-1)\\). За \\(1<x<L\\) числото \\(k(x-1)\\) е по-малък елемент на S. Повтаряйки операцията, стигаме до 1. В обратен ред получаваме \\(G_j=1+1/k+\\cdots+1/k^j\\).\n\nАко \\(G_j\\in S\\) за \\(j\\ge2\\), то и \\(G_{j-1}\\in S\\), но \\(k(G_j-G_{j-1})=1/k^{j-1}<1\\), което е невъзможно. Следователно \\(S=\\{1,1+1/k,L\\}\\), понеже са необходими поне три елемента. Тогава \\(k(L-1-1/k)=1/(k-1)\\) е равно на 1 или на \\(1+1/k\\), т.е. \\(k=2\\) или \\(k^2=k+1\\). Обратно, за 2 работи множеството \\(\\{2,3,4\\}\\), а за \\(\\varphi=(1+\\sqrt5)/2\\) работи \\(\\{\\varphi,1+\\varphi,1+2\\varphi\\}\\), тъй като \\(\\varphi^2=1+\\varphi\\)."
+    },
+    {
+      "id": "EMC-2018-MAIN-SENIOR-04",
+      "title": "Степенни кули",
+      "type": "algebra",
+      "topic": "Степени и логаритми – степенни кули",
+      "problemTypes": [
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека x, y, m, n са цели числа, по-големи от 1, за които \\(x^{x^{\\cdot^{\\cdot^{\\cdot^x}}}}=y^{y^{\\cdot^{\\cdot^{\\cdot^y}}}}\\), където в лявата кула x участва m пъти, а в дясната y участва n пъти. Следва ли, че m = n?\nЗабележка. Това е операцията тетрация, така че началното условие може да се запише и като \\({}^{m}x={}^{n}y\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да, m = n.",
+      "solution": "При x = y твърдението следва от строгото нарастване на кулата с височината. Иначе без ограничение x < y, откъдето m > n. Нека \\(T_0(u)=1\\) и \\(T_{i+1}(u)=u^{T_i(u)}\\). Пишем \\(X=T_{m-1}(x),\\ Y=T_{n-1}(y)\\) и \\(X/Y=b/a>1\\) с взаимно прости a, b. От \\(x^X=y^Y\\) следва \\(x^b=y^a\\), така че по разлагането на прости множители \\(x=z^a,\\ y=z^b\\) за цяло z > 1. Но \\(X/Y=z^{aT_{m-2}(x)-bT_{n-2}(y)}>1\\) е цяло число. Значи a = 1 и \\(y=x^b\\), b > 1.\n\nНека f(r) е броят на последователните логаритмувания при основа x, докато получаваме положителни цели числа. Тогава \\(f(T_m(x))=m\\). Положете \\(Z=T_{n-2}(y)\\). Имаме \\(T_n(y)=x^{bY}\\), където \\(Y=x^{bZ}\\). Ако b не е степен на x, то и \\(bY\\) не е такава, следователно \\(f(T_n(y))=1\\).\n\nАко \\(b=x^t\\) за цяло t ≥ 1, то \\(bY=x^{t+x^t Z}\\). Числото \\(t+x^t Z\\) не може да е степен на x, защото е по-голямо от \\(x^t\\), а не се дели на \\(x^t\\), понеже \\(0<t<x^t\\). Следователно \\(f(T_n(y))=2\\). И в двата случая получаваме m ≤ 2, което противоречи на m > n ≥ 2."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EMC-2018-MAIN-JUNIOR-01",
+      "paperId": "EMC-2018-MAIN-JUNIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2018/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "40d6a569ed817a59936a19a30710fb2e4478560a39d55435eee1e0ca43dc74f3"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 1, с. 1–3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2018/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0d63c99875d714bfd8a4feee5a103fef03fc158064de5b8d3451cfd5d6902d3d"
+        }
+      ],
+      "credit": "Daniel Paleka · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2018-MAIN-JUNIOR-02",
+      "paperId": "EMC-2018-MAIN-JUNIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Junior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2018/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "40d6a569ed817a59936a19a30710fb2e4478560a39d55435eee1e0ca43dc74f3"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 2, с. 4–6",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2018/Junior/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0d63c99875d714bfd8a4feee5a103fef03fc158064de5b8d3451cfd5d6902d3d"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2018-MAIN-JUNIOR-03",
+      "paperId": "EMC-2018-MAIN-JUNIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Junior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2018/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "40d6a569ed817a59936a19a30710fb2e4478560a39d55435eee1e0ca43dc74f3"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 3, с. 7–8",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2018/Junior/sol#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0d63c99875d714bfd8a4feee5a103fef03fc158064de5b8d3451cfd5d6902d3d"
+        }
+      ],
+      "credit": "Miroslav Marinov · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2018-MAIN-JUNIOR-04",
+      "paperId": "EMC-2018-MAIN-JUNIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Junior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2018/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "40d6a569ed817a59936a19a30710fb2e4478560a39d55435eee1e0ca43dc74f3"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 4, с. 9–10",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2018/Junior/sol#page=9",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0d63c99875d714bfd8a4feee5a103fef03fc158064de5b8d3451cfd5d6902d3d"
+        }
+      ],
+      "credit": "Adrian Beker · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2018-MAIN-SENIOR-01",
+      "paperId": "EMC-2018-MAIN-SENIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Senior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2018/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d534a609896da8e18e412002608a67e6c8732f1527c7de723e3c96befbf8763f"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2018/Senior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "729f7f25f2423bc75fa52c3cee6bdba60fbe9803d70a75cad0529e3b2724a014"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2018-MAIN-SENIOR-02",
+      "paperId": "EMC-2018-MAIN-SENIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Senior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2018/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d534a609896da8e18e412002608a67e6c8732f1527c7de723e3c96befbf8763f"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 2, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2018/Senior/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "729f7f25f2423bc75fa52c3cee6bdba60fbe9803d70a75cad0529e3b2724a014"
+        }
+      ],
+      "credit": "Petar Nizić-Nikolac · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2018-MAIN-SENIOR-03",
+      "paperId": "EMC-2018-MAIN-SENIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Senior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2018/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d534a609896da8e18e412002608a67e6c8732f1527c7de723e3c96befbf8763f"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 3, с. 4–7",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2018/Senior/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "729f7f25f2423bc75fa52c3cee6bdba60fbe9803d70a75cad0529e3b2724a014"
+        }
+      ],
+      "credit": "Petar Nizić-Nikolac · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2018-MAIN-SENIOR-04",
+      "paperId": "EMC-2018-MAIN-SENIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Senior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2018/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d534a609896da8e18e412002608a67e6c8732f1527c7de723e3c96befbf8763f"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 4, с. 8",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2018/Senior/sol#page=8",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "729f7f25f2423bc75fa52c3cee6bdba60fbe9803d70a75cad0529e3b2724a014"
+        }
+      ],
+      "credit": "Petar Nizić-Nikolac · Mladi nadareni matematičari „Marin Getaldić“"
+    }
+  ]
+}

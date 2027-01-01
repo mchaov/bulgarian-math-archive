@@ -1,0 +1,419 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EMC",
+  "year": 2013,
+  "problems": [
+    {
+      "id": "EMC-2013-MAIN-JUNIOR-01",
+      "title": "Произведение на първите прости числа",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – произведение на първите прости числа",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "За положително цяло число m нека m? е произведението на първите m прости числа. Определете дали съществуват положителни цели числа m и n, за които m? = n(n + 1)(n + 2)(n + 3).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Такива числа не съществуват.",
+      "solution": "В произведението на първите m прости числа 2 участва точно веднъж, така че m? не се дели на 4. Между четири последователни цели числа има две четни и следователно произведението вдясно се дели на 4. Равенството е невъзможно."
+    },
+    {
+      "id": "EMC-2013-MAIN-JUNIOR-02",
+      "title": "Лица при три успоредни на страните прави",
+      "type": "geometry",
+      "topic": "Планиметрия – лица при три успоредни на страните прави",
+      "problemTypes": [
+        "C6",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Точката P е вътрешна за триъгълника ABC. Правата през P, успоредна на AB, пресича BC и CA съответно в точките L и F. Правата през P, успоредна на BC, пресича CA и BA съответно в точките M и D. Правата през P, успоредна на CA, пресича AB и BC съответно в точките N и E. Докажете, че\n(PDBL)·(PECM)·(PFAN) = 8·(PFM)·(PEL)·(PDN),\nкъдето (XYZ) и (XYZW) означават съответно лицата на триъгълника XYZ и четириъгълника XYZW.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2013-MAIN-JUNIOR-02.png",
+          "role": "solution",
+          "width": 779,
+          "height": 436,
+          "alt": "Разделяне на ABC чрез правите през P. Трите малки триъгълника са с лица X, Y, Z, а успоредниците са разполовени на триъгълници с лица U, V, W."
+        }
+      ],
+      "answer": "(PDBL)·(PECM)·(PFAN) = 8·(PFM)·(PEL)·(PDN).",
+      "solution": "Нека S = (ABC). Триъгълниците PEL, PFM и PDN са подобни на ABC поради успоредността на страните. Нека съответните коефициенти на подобие спрямо ABC са x, y, z. На чертежа лицата им са X = x²S, Y = y²S и Z = z²S. В оригиналния чертеж точките D, L, E, M, F, N от условието са означени съответно с I, D, E, F, G, H.\nТриъгълникът ENB е подобен на ABC с коефициент EN/AC = (EP + PN)/AC = x + z. Като извадим от лицето му X и Z, получаваме (PDBL) = ((x + z)² − x² − z²)S = 2xzS. По същия начин от триъгълниците FLC и MDA получаваме (PECM) = 2xyS и (PFAN) = 2yzS. Произведението е 8x²y²z²S³ = 8XYZ.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2013-MAIN-JUNIOR-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2013-MAIN-JUNIOR-03",
+      "title": "Комбинации на ключалка с шест диска",
+      "type": "logic",
+      "topic": "Графи и мрежи – комбинации на ключалка с шест диска",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Кодова ключалка има 6 въртящи се диска. На всеки диск цифрите са подредени в реда 0, 1, 2, …, 9, като след 9 идва 0. Ключалката се отваря с точно една комбинация. Един ход се състои в завъртане на един от дисковете с една цифра в която и да е посока. Ключалката се отваря веднага, ако текущата комбинация е вярна. В началото дисковете са в положение 000000 и знаем, че тази комбинация не е вярна.\nа) Най-малко колко хода са необходими, за да сме сигурни, че сме намерили вярната комбинация?\nб) Какъв е най-малкият брой ходове, ако знаем, че нито една от комбинациите 000000, 111111, 222222, …, 999999 не е вярна?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 999 998 хода. б) 999 998 хода.",
+      "solution": "а) От 10⁶ комбинации началната е изключена и последната може да се определи чрез изключване. Трябват поне 10⁶ − 2 хода. Можем да обходим всички комбинации точно по веднъж от произволно начало. При един диск се движим все в една посока. Ако умеем да обхождаме n диска, при n + 1 фиксираме последния и обхождаме първите n. Завъртаме последния с една позиция и от достигнатото положение отново обхождаме първите n. Правим това за десетте положения на последния диск.\nб) В официалното решение комбинацията се определя най-късно непосредствено преди хода, с който би била проверена последната възможност. Половината от всички комбинации имат нечетен сбор на цифрите, а десетте изключени са с четен сбор. Всеки ход сменя четността, включително при преход между 9 и 0. От 000000 комбинациите с нечетен сбор се достигат само на нечетни ходове. За да бъдат проверени всичките 500 000, са нужни поне 2·500 000 − 1 хода. Последният може да се спести при определянето на кода. Обходът от а) дава тази граница."
+    },
+    {
+      "id": "EMC-2013-MAIN-JUNIOR-04",
+      "title": "Неравенство с циклични дроби",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – неравенство с циклични дроби",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b, c са положителни реални числа, за които\na/(1 + b + c) + b/(1 + c + a) + c/(1 + a + b) ≥ ab/(1 + a + b) + bc/(1 + b + c) + ca/(1 + c + a).\nДокажете, че\n(a² + b² + c²)/(ab + bc + ca) + a + b + c + 2 ≥ 2(√(ab) + √(bc) + √(ca)).",
+      "responseType": "written",
+      "images": [],
+      "answer": "При даденото условие неравенството е изпълнено.",
+      "solution": "Пишем s = a + b + c, t = ab + bc + ca и R = 1/(1 + b + c) + 1/(1 + c + a) + 1/(1 + a + b). Към двете страни на условието прибавяме a(b + c)/(1 + b + c) и аналогичните два циклични израза. Получаваме s ≥ tR. По неравенството на Коши–Шварц R·[a(1 + b + c) + b(1 + c + a) + c(1 + a + b)] ≥ (√a + √b + √c)². Оттук s(s + 2t) ≥ t(√a + √b + √c)². Делим на t и използваме s² = a² + b² + c² + 2t. След съкращаване на s получаваме търсеното неравенство."
+    },
+    {
+      "id": "EMC-2013-MAIN-SENIOR-01",
+      "title": "Таблици с произведения на съседните числа",
+      "type": "algebra",
+      "topic": "Числови пирамиди и таблици – таблици с произведения на съседните числа",
+      "problemTypes": [
+        "B2",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Във всяка клетка на таблица има реално число. Наричаме такава таблица n × n „глупава“, ако всяко число е равно на произведението на всички числа в съседните клетки. Две клетки са съседни, ако имат обща страна.\nа) Намерете всички „глупави“ таблици 2 × 2.\nб) Намерете всички „глупави“ таблици 3 × 3.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2013-MAIN-SENIOR-01.png",
+          "role": "solution",
+          "width": 130,
+          "height": 95,
+          "alt": "Означения на четирите клетки в таблицата 2 × 2 от подточка а)."
+        },
+        {
+          "assetId": "EMC-2013-MAIN-SENIOR-01-2.png",
+          "role": "solution",
+          "width": 256,
+          "height": 143,
+          "alt": "Таблица 3 × 3 с център abcd и произведенията на съседните числа в ъглите."
+        }
+      ],
+      "answer": "И за двата размера има точно две таблици. В едната всички числа са 0, а в другата всички са 1.",
+      "solution": "а) Означаваме редовете с (a, b) и (c, d). Тогава a = d = bc и b = c = ad, така че a = b² = a⁴. Реалните решения са a = 0 и a = 1 и останалите числа са същите.\nб) Ако има нула, всички съседи също са нули и така се запълва цялата таблица. Иначе нека a, b, c, d са числата съответно горе, вляво, долу и вдясно от центъра. В центъра стои t = abcd, а в ъглите стоят ab, ad, bc, cd. От a = (ab)t(ad) следва t² = c. По същия начин t² = a = b = d. Значи a = a⁸ и понеже a ≠ 0, получаваме a = 1. И двете постоянни таблици удовлетворяват условието.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2013-MAIN-SENIOR-01.png",
+            "EMC-2013-MAIN-SENIOR-01-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2013-MAIN-SENIOR-02",
+      "title": "Палиндроми в аритметична прогресия",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – палиндроми в аритметична прогресия",
+      "problemTypes": [
+        "A5",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Палиндром е редица от цифри, която не се изменя, ако обърнем реда на цифрите ѝ. Докажете, че редицата xₙ = 2013 + 317n, n = 0, 1, 2, …, съдържа безкрайно много числа, чиито десетични записи са палиндроми.",
+      "responseType": "written",
+      "images": [],
+      "answer": "В редицата има безкрайно много такива числа.",
+      "solution": "Между числата 1, 11, 111, … има две с еднакъв остатък при деление на 317. Разликата им е число, съставено от единици, последвани от нули. Премахването на крайните нули запазва делимостта, понеже 10 и 317 са взаимно прости. Така получаваме число само с единици, кратно на 317. Повтаряйки записа му произволен брой пъти, получаваме безкрайно много такива числа y. Числата 1000y + 111 са палиндроми само от единици. Те са по-големи от 2013 и дават същия остатък 111 като 2013 при деление на 317."
+    },
+    {
+      "id": "EMC-2013-MAIN-SENIOR-03",
+      "title": "Палиндроми в двоичен код",
+      "type": "counting",
+      "topic": "Комбинации и разположения – палиндроми в двоичен код",
+      "problemTypes": [
+        "D2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Код наричаме редица от n цифри, всяка от които е 1 или 0. Подредица на кода е палиндром, ако не се изменя при обръщане на реда на цифрите ѝ. Палиндромът е хубав, ако цифрите му заемат последователни места в кода. Например кодът 1101 съдържа 10 палиндрома, от които 6 са хубави.\nа) Какъв е най-малкият възможен брой палиндроми в един код?\nб) Какъв е най-малкият възможен брой хубави палиндроми в един код?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 2^⌊n/2⌋ + 2^⌈n/2⌉ − 2. б) 1 при n = 1 и 2n − 2 при n ≥ 2.",
+      "solution": "а) При k единици и n − k нули подредиците само от еднакви цифри дават 2ᵏ + 2^(n − k) − 2 палиндрома. Ако всички единици предхождат всички нули, други няма. Ако двата броя се различават с поне 2, прехвърлянето на единица от по-големия към по-малкия намалява сбора на степените. Минимумът е при k = ⌊n/2⌋.\nб) Едноцифрените палиндроми са n. Всяка позиция освен последната поява на всяка от двете цифри започва още един хубав палиндром, завършващ при следващата поява на същата цифра. Междинните цифри са еднакви. Следователно за n ≥ 2 трябват поне n − 2 по-дълги палиндрома.\nГраницата се достига за 10, 101 и 1101. В оптимален код с n ≥ 4 първата цифра се среща отново, иначе еднаквите n − 1 крайни цифри биха дали (n − 1)(n − 2)/2 > n − 2 по-дълги палиндрома. Значи от първата позиция започва точно един по-дълъг палиндром. Добавяме отпред 0 или 1. Общо за двата избора има най-много три нови палиндрома с дължина поне 2, започващи от новата позиция. По един е възможен за дължини 2 и 3, а при по-голяма дължина вътрешността е единственият по-дълъг палиндром в началото на стария код. Следователно единият избор добавя само един по-дълъг палиндром. Индукцията доказва, че минимумът е 2n − 2. При n = 1 той е 1."
+    },
+    {
+      "id": "EMC-2013-MAIN-SENIOR-04",
+      "title": "Перпендикуляри от петите на височините",
+      "type": "geometry",
+      "topic": "Планиметрия – перпендикуляри от петите на височините",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В триъгълника ABC точките D, E, F са ортогоналните проекции съответно на A, B, C върху срещуположните страни. Точките X, Y, Z са среди съответно на AD, BE, CF. Докажете, че перпендикулярите от D към YZ, от E към XZ и от F към XY се пресичат в една точка.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2013-MAIN-SENIOR-04.png",
+          "role": "solution",
+          "width": 1118,
+          "height": 906,
+          "alt": "Триъгълник ABC, петите D, E, F на височините, средите X, Y, Z и пресечната точка на перпендикулярите от първото решение."
+        }
+      ],
+      "answer": "Трите перпендикуляра имат обща точка.",
+      "solution": "По теоремата на Карно за триъгълника XYZ е достатъчно да докажем FX² − FY² + DY² − DZ² + EZ² − EX² = 0. От формулата за медианата получаваме 4FX² = 2FA² + 2FD² − AD² и 4FY² = 2FB² + 2FE² − BE². Прилагаме я и за останалите четири члена и след съкращаване лявата страна става (AF² − FB² + DB² − DC² + EC² − EA²)/2. По Питагоровата теорема трите разлики са съответно AC² − BC², AB² − AC² и BC² − AB², така че сборът им е нула. В частния случай, когато ABC е правоъгълен, например при A, то E = F = A и X, Y, Z лежат на права, успоредна на BC. Тогава трите прави съвпадат с AD.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2013-MAIN-SENIOR-04.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EMC-2013-MAIN-JUNIOR-01",
+      "paperId": "EMC-2013-MAIN-JUNIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2013/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f0d69edf935add3224bc5f41427d942730a8456def2466db2dc2adcba565b92e"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2013/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ac4798780afd66aa6c5b02cb25435ab8044c0cad834ba451cb7b3f33a14eecc9"
+        }
+      ],
+      "credit": "Matko Ljulj · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2013-MAIN-JUNIOR-02",
+      "paperId": "EMC-2013-MAIN-JUNIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Junior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2013/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f0d69edf935add3224bc5f41427d942730a8456def2466db2dc2adcba565b92e"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2013/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ac4798780afd66aa6c5b02cb25435ab8044c0cad834ba451cb7b3f33a14eecc9"
+        }
+      ],
+      "credit": "Steve Dinh · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2013-MAIN-JUNIOR-03",
+      "paperId": "EMC-2013-MAIN-JUNIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Junior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2013/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f0d69edf935add3224bc5f41427d942730a8456def2466db2dc2adcba565b92e"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 3, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2013/Junior/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ac4798780afd66aa6c5b02cb25435ab8044c0cad834ba451cb7b3f33a14eecc9"
+        }
+      ],
+      "credit": "Ognjen Stipetić / Grgur Valentić · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2013-MAIN-JUNIOR-04",
+      "paperId": "EMC-2013-MAIN-JUNIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Junior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2013/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f0d69edf935add3224bc5f41427d942730a8456def2466db2dc2adcba565b92e"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 4, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2013/Junior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ac4798780afd66aa6c5b02cb25435ab8044c0cad834ba451cb7b3f33a14eecc9"
+        }
+      ],
+      "credit": "Dimitar Trenevski · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2013-MAIN-SENIOR-01",
+      "paperId": "EMC-2013-MAIN-SENIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Senior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2013/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1206b2795ee0f1b5d121511f642ff59ca213b4e759fed10d79cc47496bac1685"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2013/Senior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d0d1ba36cbe5772c6a06c88b717b27c4effa386541c679244a6b47693ff8fdcc"
+        }
+      ],
+      "credit": "Borna Vukorepa · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2013-MAIN-SENIOR-02",
+      "paperId": "EMC-2013-MAIN-SENIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Senior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2013/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1206b2795ee0f1b5d121511f642ff59ca213b4e759fed10d79cc47496bac1685"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2013/Senior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d0d1ba36cbe5772c6a06c88b717b27c4effa386541c679244a6b47693ff8fdcc"
+        }
+      ],
+      "credit": "Stijn Cambie · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2013-MAIN-SENIOR-03",
+      "paperId": "EMC-2013-MAIN-SENIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Senior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2013/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1206b2795ee0f1b5d121511f642ff59ca213b4e759fed10d79cc47496bac1685"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 3, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2013/Senior/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d0d1ba36cbe5772c6a06c88b717b27c4effa386541c679244a6b47693ff8fdcc"
+        }
+      ],
+      "credit": "Ognjen Stipetić · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2013-MAIN-SENIOR-04",
+      "paperId": "EMC-2013-MAIN-SENIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Senior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2013/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1206b2795ee0f1b5d121511f642ff59ca213b4e759fed10d79cc47496bac1685"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 4, с. 3–5",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2013/Senior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d0d1ba36cbe5772c6a06c88b717b27c4effa386541c679244a6b47693ff8fdcc"
+        }
+      ],
+      "credit": "Matija Bucić · Mladi nadareni matematičari „Marin Getaldić“"
+    }
+  ]
+}

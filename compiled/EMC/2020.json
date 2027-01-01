@@ -1,0 +1,437 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EMC",
+  "year": 2020,
+  "problems": [
+    {
+      "id": "EMC-2020-MAIN-JUNIOR-01",
+      "title": "Средни отсечки и вписан четириъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – средни отсечки и вписан четириъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABC е остроъгълен триъгълник. Нека D и E са средите съответно на страните AB и AC, а точката F е такава, че D е среда на EF. Нека Γ е описаната около триъгълника FDB окръжност. Точката G е върху отсечката CD и средата на BG лежи на Γ. Нека H е втората пресечна точка на Γ и FC. Докажете, че четириъгълникът BHGC е вписан.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2020-MAIN-JUNIOR-01.png",
+          "role": "solution",
+          "width": 1279,
+          "height": 468,
+          "alt": "Вляво са показани средите M на BC и I на BG. Вдясно е построена окръжността Γ. Точките B, F, D, I и H лежат на Γ."
+        }
+      ],
+      "answer": "Точките B, H, G и C лежат на една окръжност.",
+      "solution": "Нека I и M са средите съответно на BG и BC. От свойството на средната отсечка DF = DE = BC/2 = MC и DF ∥ MC. Следователно MCDF е успоредник и MF ∥ CD. Но MI ∥ CG като средна отсечка в BGC, затова M, I и F лежат на една права. Тъй като B, I, H и F са на Γ, ∠BHF = ∠BIF = ∠BGD. Така ∠CHB = 180° − ∠BHF = ∠CGB и BHGC е вписан.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2020-MAIN-JUNIOR-01.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2020-MAIN-JUNIOR-02",
+      "title": "Последователни делители",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – последователни делители",
+      "problemTypes": [
+        "A5",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Положително цяло число \\(k\\ge3\\) се нарича „fibby“, ако съществуват положително цяло число n и положителни цели числа \\(d_1<d_2<\\cdots<d_k\\) със следните свойства: \\(d_{j+2}=d_{j+1}+d_j\\) за всяко \\(1\\le j\\le k-2\\), числата \\(d_1,d_2,\\ldots,d_k\\) са делители на n и всеки друг положителен делител на n е по-малък от \\(d_1\\) или по-голям от \\(d_k\\). Намерете всички числа „fibby“.",
+      "responseType": "written",
+      "images": [],
+      "answer": "3 и 4.",
+      "solution": "Първите четири делителя на 30 са 1, 2, 3, 5 и удовлетворяват условието. Първите три също дават пример. За \\(j\\ge3\\) числото \\(d_j\\) не може да е четно. Иначе \\(d_j/2=(d_{j-2}+d_{j-1})/2\\) би бил делител на n строго между два последователни делителя. Но при \\(k\\ge5\\) числата \\(d_3\\) и \\(d_4\\) тогава са нечетни, а \\(d_5=d_3+d_4\\) е четно. Това е противоречие."
+    },
+    {
+      "id": "EMC-2020-MAIN-JUNIOR-03",
+      "title": "Покриване с плочки F и Z",
+      "type": "geometry",
+      "topic": "Разрязване, покриване и сгъване – покриване с плочки F и Z",
+      "problemTypes": [
+        "C4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са два вида плочки, F и Z, показани на фигурата. Намерете всички положителни цели числа n, за които дъска n × n от n² единични квадратчета може да се покрие без празнини с тези два вида плочки. Позволени са завъртания и отражения. Никои две плочки не трябва да се застъпват и никоя част от плочка не трябва да излиза извън дъската.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2020-MAIN-JUNIOR-03.png",
+          "role": "question",
+          "width": 444,
+          "height": 132,
+          "alt": "Плочка F от шест единични квадрата и плочка Z от четири."
+        },
+        {
+          "assetId": "EMC-2020-MAIN-JUNIOR-03-2.png",
+          "role": "solution",
+          "width": 525,
+          "height": 215,
+          "alt": "Покритие на правоъгълник с височина 4 и нечетна ширина с F в краищата и двойки Z между тях."
+        },
+        {
+          "assetId": "EMC-2020-MAIN-JUNIOR-03-3.png",
+          "role": "solution",
+          "width": 315,
+          "height": 315,
+          "alt": "Шахматно оцветяване на блокове 2 на 2."
+        },
+        {
+          "assetId": "EMC-2020-MAIN-JUNIOR-03-4.png",
+          "role": "solution",
+          "width": 315,
+          "height": 312,
+          "alt": "Оцветени са само квадратчетата в четен ред и нечетен стълб."
+        }
+      ],
+      "answer": "Всички кратни на 4 числа n ≥ 8.",
+      "solution": "Два срещуположно поставени елемента F покриват правоъгълник 3 × 4. Както на чертежа, между тях можем да вмъкваме двойки Z, всяка от които увеличава ширината с 2. Така получаваме всяка нечетна ширина поне 3. За кратно на 4 число n ≥ 8 поставяме една до друга ширините 3 и n − 3 и нареждаме n/4 такива ивици.\n\nПри покриване с a плочки F и b плочки Z имаме 6a + 4b = n², затова n = 2k и a е четно. Оцветяваме шахматно блоковете 2 × 2. Всяка плочка F покрива три черни квадратчета, а всяка Z – едно или три. Общият брой черни квадратчета е четен, значи и b е четно. Оцветяваме наново само квадратчетата в четен ред и нечетен стълб. Всяка F покрива четен брой от тях, всяка Z – точно едно. Затова k² е четно и n е кратно на 4.\n\nПри n = 4 четността и равенството за площите оставят само четири плочки Z. При нужда отразяваме дъската спрямо диагонала, така че плочката в горния ляв ъгъл да заема първите две клетки на първия ред и втората и третата на втория. Тогава и двете възможни положения за плочката в горния десен ъгъл застъпват третата клетка от втория ред.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2020-MAIN-JUNIOR-03-2.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "EMC-2020-MAIN-JUNIOR-03-3.png",
+            "EMC-2020-MAIN-JUNIOR-03-4.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2020-MAIN-JUNIOR-04",
+      "title": "Циклична сума от корени",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – циклична сума от корени",
+      "problemTypes": [
+        "E2",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b, c са положителни реални числа, за които \\(ab+bc+ac=a+b+c\\). Докажете неравенството \\[\\sqrt{a+\\frac bc}+\\sqrt{b+\\frac ca}+\\sqrt{c+\\frac ab}\\le\\sqrt2\\cdot\\min\\left\\{\\frac ab+\\frac bc+\\frac ca,\\frac ba+\\frac cb+\\frac ac\\right\\}.\\]",
+      "responseType": "written",
+      "images": [],
+      "answer": "Даденото неравенство е вярно.",
+      "solution": "Нека m и n са съответно по-малката и по-голямата от двете суми в скобите, като допускаме и равенство. По неравенството на Коши–Шварц за лявата страна L имаме \\[L^2\\le(ac+b+ab+c+bc+a)\\left(\\frac1c+\\frac1a+\\frac1b\\right)=2(a+b+c)\\left(\\frac1a+\\frac1b+\\frac1c\\right)=2(3+m+n).\\]\n\nВ квадрата на m сборът от удвоените произведения по двойки е 2n. Сборът от квадратите на трите дроби е поне 3 по неравенството между средноаритметичното и средногеометричното, защото произведението им е 1. Значи \\(m^2\\ge3+2n\\ge3+m+n\\). Следователно \\(L\\le\\sqrt2\\,m\\)."
+    },
+    {
+      "id": "EMC-2020-MAIN-SENIOR-01",
+      "title": "Диаметър и диагонал на успоредник",
+      "type": "geometry",
+      "topic": "Планиметрия – диаметър и диагонал на успоредник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABCD е успоредник, за който AB > BC. Нека O е точка на правата CD, за която OB = OD, и ω е окръжността с център O и радиус OC. Ако T е втората пресечна точка на ω и CD, докажете, че правите AT и BO и окръжността ω имат обща точка.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2020-MAIN-SENIOR-01.png",
+          "role": "solution",
+          "width": 913,
+          "height": 733,
+          "alt": "Успоредникът ABCD с център X, окръжността ω с диаметър SR′ и общата точка R′ на AT, BO и ω."
+        }
+      ],
+      "answer": "Общата точка е краят на диаметъра на ω по правата BO, разположен от другата страна на O спрямо B.",
+      "solution": "Точките D и C са от различни страни на симетралата на BD, защото CB < CD. Затова O е между D и C. Нека X е пресечната точка на диагоналите на ABCD. Точките X и O са среди съответно на AC и CT, затова XO ∥ AT. Но X е и средата на BD и OB = OD, следователно XO ⟂ BD и AT ⟂ BD.\n\nНека S е точката на ω върху лъча OB, а R′ е диаметрално противоположната точка. Хомотетията с център O и коефициент OC/OB преобразува B и D съответно в S и T. Затова ST е успоредна на BD или съвпада с нея. Понеже SR′ е диаметър, TR′ ⟂ ST. Следователно TR′ съвпада с TA и R′ е търсената обща точка.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2020-MAIN-SENIOR-01.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2020-MAIN-SENIOR-02",
+      "title": "Мутации на пермутации",
+      "type": "counting",
+      "topic": "Комбинации и разположения – мутации на пермутации",
+      "problemTypes": [
+        "D2",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n и k са положителни цели числа. Наричаме наредената n-торка \\((a_1,a_2,\\ldots,a_n)\\) пермутация, ако всяко число от множеството \\(\\{1,2,\\ldots,n\\}\\) се среща в нея точно веднъж. За пермутацията \\((p_1,p_2,\\ldots,p_n)\\) определяме нейната k-мутация като n-торката \\[(p_1+p_{1+k},p_2+p_{2+k},\\ldots,p_n+p_{n+k}),\\] където индексите се вземат по модул n. Намерете всички двойки (n, k), за които всеки две различни пермутации имат различни k-мутации. Например при (n, k) = (4, 2) 2-мутацията на (1, 2, 4, 3) е (1 + 4, 2 + 3, 4 + 1, 3 + 2) = (5, 5, 5, 5).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всички двойки, за които n/НОД(n, k) е нечетно.",
+      "solution": "При прибавяне на k по модул n всеки индекс се връща в началото след най-малко d = n/НОД(n, k) стъпки. Ако пермутациите p и q имат еднаква k-мутация, то \\(p_i-q_i=-(p_{i+k}-q_{i+k})\\). След d стъпки разликата сменя знака си d пъти и се връща към изходната стойност. За нечетно d това е възможно само при нулева разлика за всеки индекс.\n\nПри четно d избираме един цикъл от индекси. В реда на обхождането му записваме в p числата 1, 2, 3, 4, …, d − 1, d, а в q числата 2, 1, 4, 3, …, d, d − 1. Останалите числа разполагаме еднакво извън цикъла. Разликите по цикъла се редуват между −1 и 1, включително при прехода от последната позиция към първата. Така двете различни пермутации имат еднаква k-мутация."
+    },
+    {
+      "id": "EMC-2020-MAIN-SENIOR-03",
+      "title": "Игра с остатъци",
+      "type": "logic",
+      "topic": "Делимост и остатъци – игра с остатъци",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Нека p е просто число. Трой и Абед играят следната игра. Трой записва на дъската положително цяло число X и дава на Абед редица \\((a_n)_{n\\in\\mathbb N}\\) от положителни цели числа. След това Абед прави поредица от ходове. На n-ия ход той заменя записаното на дъската число Y по свой избор с \\(Y+a_n\\) или с \\(Y\\cdot a_n\\). Абед печели, ако в някой момент числото на дъската е кратно на p. Определете може ли Абед да спечели независимо от избора на Трой, ако а) \\(p=10^9+7\\) и б) \\(p=10^9+9\\). И двете числа са прости.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Не. б) Не.",
+      "solution": "Смятаме по модул p. Ако текущият остатък Y не е 0 или 1, Трой избира за следващ член положителен представител на \\(Y/(Y-1)\\). Тогава и двата хода дават един и същ ненулев остатък \\(F(Y)=Y^2/(Y-1)\\). Той не зависи от решението на Абед, така че Трой може да зададе редицата предварително.\n\nа) Трой започва с X = 2. Ако \\(F(Y)=1\\), то \\(Y^2-Y+1=0\\) и \\((-Y)^3=1\\). Понеже p дава остатък 2 при деление на 3, числата 3 и p − 1 са взаимно прости. По малката теорема на Ферма следва −Y = 1. Но при Y = −1 тричленът има стойност 3, различна от нула. Значи правилото може да се прилага безкрайно.\n\nб) Сега p дава остатък 1 при деление на 4. Затова −1 е квадрат по модул p, например по теоремата на Уилсън \\(((p-1)/2)!^2\\equiv-1\\) по модул p. Избираме X с \\((2X-1)^2\\equiv-1\\), т.е. \\(2X^2-2X+1\\equiv0\\). Тогава X не е 0 или 1, а \\(X^2-X+1=1/2\\), така че и F(X) не е 1. Освен това \\[F(F(X))=\\frac{X^4}{(X^2-X+1)(X-1)}=X,\\] защото \\(X^3-(X^2-X+1)(X-1)=2X^2-2X+1=0\\). Трой редува съответните два члена и Абед никога не получава остатък 0."
+    },
+    {
+      "id": "EMC-2020-MAIN-SENIOR-04",
+      "title": "Уравнение за положителна функция",
+      "type": "algebra",
+      "topic": "Функции и графики – уравнение за положителна функция",
+      "problemTypes": [
+        "E3",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ℝ⁺ е множеството на всички положителни реални числа. Намерете всички функции \\(f:\\mathbb R^+\\to\\mathbb R^+\\), за които \\[xf(x+y)+f(xf(y)+1)=f(xf(x))\\] за всички \\(x,y\\in\\mathbb R^+\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Единственото решение е \\(f(x)=1/x\\).",
+      "solution": "При x = 1 получаваме \\(f(y+1)+f(f(y)+1)=f(f(1))=M\\), така че \\(f(t)<M\\) за t > 1. Ако \\(f(a)=f(b)\\) при a < b, то сравнението на равенствата за y = a и y = b дава \\(f(x+a)=f(x+b)\\) за всяко x > 0. Вземаме \\(t=t_0+n(b-a)\\) при \\(t_0>a\\) и фиксираме y > 0. Тогава \\(f(t)=f(t_0)\\) и \\(f(t+y)=f(t_0+y)\\). За достатъчно голямо n имаме \\(tf(t)>1\\) и \\(tf(t+y)>M\\), откъдето \\(M>f(tf(t))>tf(t+y)>M\\). Следователно f е инективна.\n\nКато заменим y с f(y) в равенството при x = 1 и сравним с първоначалното, получаваме \\(f(f(f(y))+1)=f(y+1)\\), т.е. \\(f(f(y))=y\\). Значи f е и сюрективна. Ако \\(xf(x)>1\\), избираме y с \\(f(y)=(xf(x)-1)/x\\). Вторият член вляво става равен на дясната страна, което е невъзможно. Следователно \\(f(x)\\le1/x\\).\n\nПишем \\(G(x)=f(xf(x))\\). Замяната на y с \\(f(t/x)\\) за произволно t > 0 дава \\(G(x)=xf(x+f(t/x))+f(t+1)\\). Ако \\(G(a)>G(b)\\), то за всяко t > 0 имаме \\[0<G(a)-G(b)<af(a+f(t/a))\\le\\frac{a}{a+f(t/a)}.\\] Поради сюрективността на f дясната страна може да е произволно малка. Значи G е константа и по инективност \\(xf(x)=c\\). Замяната на \\(f(x)=c/x\\) в условието дава \\(\\frac{cx}{x+y}+\\frac{cy}{cx+y}=1\\). При x = y следва \\(c^2+c-2=0\\), т.е. c = 1. За c = 1 равенството е изпълнено за всички x и y."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EMC-2020-MAIN-JUNIOR-01",
+      "paperId": "EMC-2020-MAIN-JUNIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2020/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "09acc62ee9c4daeae699c254956bb57b05e4cd93abab79157f58e0ff04f8d464"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2020/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e54dbddde93f31ae57b84c72cfa5726ec0cb11eb834c221d6aa0aadd8c3a9236"
+        }
+      ],
+      "credit": "Art Waeterschoot · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2020-MAIN-JUNIOR-02",
+      "paperId": "EMC-2020-MAIN-JUNIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Junior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2020/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "09acc62ee9c4daeae699c254956bb57b05e4cd93abab79157f58e0ff04f8d464"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 2, с. 3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2020/Junior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e54dbddde93f31ae57b84c72cfa5726ec0cb11eb834c221d6aa0aadd8c3a9236"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2020-MAIN-JUNIOR-03",
+      "paperId": "EMC-2020-MAIN-JUNIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Junior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2020/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "09acc62ee9c4daeae699c254956bb57b05e4cd93abab79157f58e0ff04f8d464"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 3, с. 4–5",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2020/Junior/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e54dbddde93f31ae57b84c72cfa5726ec0cb11eb834c221d6aa0aadd8c3a9236"
+        }
+      ],
+      "credit": "Art Waeterschoot · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2020-MAIN-JUNIOR-04",
+      "paperId": "EMC-2020-MAIN-JUNIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Junior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2020/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "09acc62ee9c4daeae699c254956bb57b05e4cd93abab79157f58e0ff04f8d464"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 4, с. 6–9",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2020/Junior/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e54dbddde93f31ae57b84c72cfa5726ec0cb11eb834c221d6aa0aadd8c3a9236"
+        }
+      ],
+      "credit": "Dorlir Ahmeti · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2020-MAIN-SENIOR-01",
+      "paperId": "EMC-2020-MAIN-SENIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Senior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2020/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00f37528a08aaf953f28c689b015dae997156f6c7cd4dd98bd2861b23f9e89d7"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 1, с. 1–3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2020/Senior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "76dc0144780ea221ca07884855ca05d5d758fe423be28af6c7aed0003f8e158b"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2020-MAIN-SENIOR-02",
+      "paperId": "EMC-2020-MAIN-SENIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Senior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2020/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00f37528a08aaf953f28c689b015dae997156f6c7cd4dd98bd2861b23f9e89d7"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 2, с. 4–5",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2020/Senior/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "76dc0144780ea221ca07884855ca05d5d758fe423be28af6c7aed0003f8e158b"
+        }
+      ],
+      "credit": "Borna Šimić · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2020-MAIN-SENIOR-03",
+      "paperId": "EMC-2020-MAIN-SENIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Senior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2020/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00f37528a08aaf953f28c689b015dae997156f6c7cd4dd98bd2861b23f9e89d7"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 3, с. 6–7",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2020/Senior/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "76dc0144780ea221ca07884855ca05d5d758fe423be28af6c7aed0003f8e158b"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2020-MAIN-SENIOR-04",
+      "paperId": "EMC-2020-MAIN-SENIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Senior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2020/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "00f37528a08aaf953f28c689b015dae997156f6c7cd4dd98bd2861b23f9e89d7"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 4, с. 8–9",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2020/Senior/sol#page=8",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "76dc0144780ea221ca07884855ca05d5d758fe423be28af6c7aed0003f8e158b"
+        }
+      ],
+      "credit": "Amadej Kristjan Kocbek / Jakob Jurij Snoj · Mladi nadareni matematičari „Marin Getaldić“"
+    }
+  ]
+}

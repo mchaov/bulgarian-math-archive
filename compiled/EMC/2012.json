@@ -1,0 +1,364 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EMC",
+  "year": 2012,
+  "problems": [
+    {
+      "id": "EMC-2012-MAIN-JUNIOR-01",
+      "title": "Симетрия на две хорди",
+      "type": "geometry",
+      "topic": "Планиметрия – симетрия на две хорди",
+      "problemTypes": [
+        "C6",
+        "C3"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е триъгълник ABC и точка Q върху вътрешната ъглополовяща на ∠BAC. Описаната около триъгълника BAQ окръжност ω₁ пресича отсечката AC в точка P ≠ C. Окръжността ω₂ е описана около триъгълника CQP. Радиусът на ω₁ е по-голям от радиуса на ω₂. Окръжността с център Q и радиус QA пресича ω₁ в точките A и A₁. Окръжността с център Q и радиус QC пресича ω₁ в точките C₁ и C₂. Докажете, че ∠A₁BC₁ = ∠C₂PA.",
+      "responseType": "written",
+      "images": [],
+      "answer": "∠A₁BC₁ = ∠C₂PA.",
+      "solution": "Нека S₁ е центърът на ω₁. Понеже ∠PAQ = ∠QAB, съответните хорди QP и QB са равни. Също QA = QA₁ и QC₁ = QC₂. Следователно симетрията спрямо QS₁ разменя точките от всяка от двойките P и B, A и A₁, C₁ и C₂. При нея ∠A₁BC₁ преминава в ∠APC₂, равен на ∠C₂PA."
+    },
+    {
+      "id": "EMC-2012-MAIN-JUNIOR-02",
+      "title": "Общ делител за всяка двойка",
+      "type": "logic",
+      "topic": "Делимост и остатъци – общ делител за всяка двойка",
+      "problemTypes": [
+        "A5",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека S е множество от положителни цели числа. За всеки два различни елемента a и b на S е изпълнено НОД(a, b) > 1, а за всеки три различни елемента a, b и c на S е изпълнено НОД(a, b, c) = 1. Възможно ли е S да има 2012 елемента? С НОД се означава най-големият общ делител на посочените числа.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да.",
+      "solution": "На всяка ненаредена двойка различни индекси i, j от 1 до 2012 съпоставяме отделно просто число. Нужни са 2012·2011/2 различни прости числа. Нека aᵢ е произведението на простите числа, съпоставени на двойките, съдържащи i. Числата aᵢ са различни, понеже за i ≠ j и k извън тази двойка простото число за {i, k} дели aᵢ, но не дели aⱼ. Всеки два елемента имат общ прост делител, а никой прост делител не участва в повече от два елемента."
+    },
+    {
+      "id": "EMC-2012-MAIN-JUNIOR-03",
+      "title": "Система за три положителни числа",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – система за три положителни числа",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Съществуват ли положителни реални числа x, y и z, за които едновременно са изпълнени равенствата\nx⁴ + y⁴ + z⁴ = 13,\nx³y³z + y³z³x + z³x³y = 6√3,\nx³yz + y³zx + z³xy = 5√3?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не.",
+      "solution": "Полагаме a = x², b = y², c = z², A = a + b + c, B = ab + bc + ca и C = abc. Получаваме A² − 2B = 13, B√C = 6√3 и A√C = 5√3. Оттук 5B = 6A и A² − 12A/5 − 13 = 0. От двата корена 5 и −13/5 само 5 е положителен, така че B = 6 и C = 3. От неравенството между средното аритметично и средното геометрично на ab, bc, ca следва (B/3)³ ≥ C², т.е. 8 ≥ 9. Това е противоречие."
+    },
+    {
+      "id": "EMC-2012-MAIN-JUNIOR-04",
+      "title": "Шахматисти около кръгла маса",
+      "type": "logic",
+      "topic": "Графи и мрежи – шахматисти около кръгла маса",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Нека k е положително цяло число. На Европейската купа по шахмат всеки двама участници изиграли по една партия, в която единият победил. Нямало ремита. За всеки k играчи имало играч, от когото и k-мата загубили. Броят на участниците бил най-малкият възможен за това k. Възможно ли е на церемонията по закриването всички участници да са седнали около кръгла маса така, че всеки да е до един играч, когото е победил, и един, от когото е загубил?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да, всички могат да се подредят така.",
+      "solution": "Пишем A → B, ако A е победил B. Никое непразно собствено подмножество S не побеждава изцяло останалите. Ако |S| ≤ k, допълваме S до k играчи и общият им победител би бил извън S, което е невъзможно. Ако |S| > k, всеки k от S имат общ победител в S и получаваме по-малък турнир със същото свойство.\nВсеки е загубил от някого. Като преминаваме от играч към негов победител до първото повторение, получаваме цикъл. Избираме най-дълъг цикъл, в който всеки побеждава следващия. Всеки външен играч или бие целия цикъл, или губи от целия цикъл, иначе можем да го вмъкнем между двама поредни играчи. Нека W е групата на първите, а L на вторите. Ако l от L бие w от W, между двама поредни A и B вмъкваме A → l → w → B. Значи W побеждава L и целия цикъл, откъдето W е празно. Самият цикъл побеждава L, така че L също е празно. Подреждаме играчите по цикъла."
+    },
+    {
+      "id": "EMC-2012-MAIN-SENIOR-01",
+      "title": "Сума на две степени",
+      "type": "algebra",
+      "topic": "Делимост и остатъци – сума на две степени",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички положителни цели числа a, b, n и прости числа p, за които a²⁰¹³ + b²⁰¹³ = pⁿ.",
+      "responseType": "written",
+      "images": [],
+      "answer": "a = b = 2ᵏ, p = 2 и n = 2013k + 1 за всяко цяло k ≥ 0.",
+      "solution": "Общият делител d = НОД(a, b) е от вида pᵏ, k ≥ 0. Нека a = dx, b = dy, A = x⁶⁷¹ и B = y⁶⁷¹. Тогава НОД(A, B) = 1 и (A + B)(A² − AB + B²) = p^(n − 2013k). Първият множител е по-голям от 1. Ако вторият е 1, от (A − B)² + AB = 1 следва A = B = 1. Получаваме p = 2 и n = 2013k + 1, което действително дава решения.\nВ противен случай p дели и A + B, и (A + B)² − 3AB, но не дели AB. Следователно p = 3. Вторият множител не се дели на 9, защото 9 дели (A + B)², а не дели 3AB. Значи (A − B)² + AB = 3. Единствените възможни двойки са (1, 2) и (2, 1), а 2 не е 671-ва степен на цяло число."
+    },
+    {
+      "id": "EMC-2012-MAIN-SENIOR-02",
+      "title": "Отражение спрямо страна на триъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – отражение спрямо страна на триъгълник",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABC е остроъгълен триъгълник с ортоцентър H. Отсечките AH и CH пресичат съответно отсечките BC и AB в точките A₁ и C₁. Отсечките BH и A₁C₁ се пресичат в точка D. Нека P е средата на отсечката BH, а D′ е образът на D при симетрия спрямо правата AC. Докажете, че четириъгълникът APCD′ е вписан.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Точките A, P, C и D′ лежат на една окръжност.",
+      "solution": "Понеже ∠BA₁H = ∠BC₁H = 90°, точките B, A₁, H и C₁ лежат на окръжност с диаметър BH и център P. Трите пресечни точки на двойките срещуположни прави, определени от тези четири точки, са C = BA₁ ∩ HC₁, A = BC₁ ∩ HA₁ и D = BH ∩ A₁C₁. По теоремата на Брокар центърът P е ортоцентър на триъгълника ACD. Значи AD ⟂ PC и CD ⟂ PA, откъдето ∠ADC = 180° − ∠APC. Отражението запазва ∠AD′C = ∠ADC. Двата срещуположни ъгъла на APCD′ имат сбор 180°."
+    },
+    {
+      "id": "EMC-2012-MAIN-SENIOR-03",
+      "title": "Неравенство с два кубични корена",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – неравенство с два кубични корена",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Докажете, че за всички положителни реални числа a, b, c, d, e и f е изпълнено неравенството ∛(abc/(a + b + d)) + ∛(def/(c + e + f)) < ∛((a + b + d)(c + e + f)).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Неравенството е строго за всички посочени числа.",
+      "solution": "Нека X = a + b + d и Y = c + e + f. След като разделим на ∛(XY), двете събираеми вляво са средните геометрични съответно на a/X, b/X, c/Y и на d/X, e/Y, f/Y. Сборът им не надминава сбора на двете средни аритметични, който е ((a + b + d)/X + (c + e + f)/Y)/3 = 2/3 < 1."
+    },
+    {
+      "id": "EMC-2012-MAIN-SENIOR-04",
+      "title": "Произведения до получаване на равни числа",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – произведения до получаване на равни числа",
+      "problemTypes": [
+        "B5",
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": true,
+      "statement": "Оля записва n положителни цели числа a₁, a₂, …, aₙ, по-малки от pₙ, където pₙ е n-тото просто число. Олег може да избере две числа x и y, които не са непременно различни, и да замени едното от тях с произведението им xy. Ако има две равни числа, Олег печели. Може ли Олег да си осигури победа?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да за всяко n > 1. При n = 1 това е невъзможно.",
+      "solution": "При n = 1 е записано само едно число. Ако n > 1 и има единица, умножаваме нея по друго записано число и получаваме две равни числа. Иначе представяме всяко число чрез вектора на показателите му при простите числа p₁, …, pₙ₋₁. Тези n вектора в размерност n − 1 са линейно зависими над рационалните числа. Изчистваме знаменателите и делим коефициентите на общия им най-голям делител. Има коефициенти и с двата знака, понеже векторите са ненулеви и неотрицателни. Разделянето по знаци дава равенство на две произведения от степени на две непресичащи се групи числа.\nВъв всяка група с НОД на показателите d можем да получим d-тия корен на произведението. За множители xʳyˢ с r ≥ s заменяме y с xy и продължаваме с x^(r − s)(xy)ˢ, като пропускаме степените с показател нула. Сборът на показателите намалява, а НОД се запазва до оставането на една степен с показател d. Така на дъската се появяват u и v с uᵐ = v^(n₁), където m и n₁ са взаимно прости.\nДокато показателите са различни, ако единият е четен, повдигаме съответната основа на квадрат и делим показателя на две. Ако са нечетни и m > n₁, заменяме последователно v с uv и u с u². Новото равенство е (u²)^((m + n₁)/2) = (uv)^n₁. При n₁ > m разменяме ролите. При всяка стъпка показателите остават взаимно прости и сборът им намалява, затова стигаме до показатели 1 и 1 и две равни числа."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EMC-2012-MAIN-JUNIOR-01",
+      "paperId": "EMC-2012-MAIN-JUNIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2012/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1068122ccbaf94dacf2d584e938a61e0b229649bcf8968ec927475bba03d0928"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2012/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "220b82130d5ce4856d2ca564a212146e38938271924c0be348db669209bf7ceb"
+        }
+      ],
+      "credit": "Matija Bucić · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2012-MAIN-JUNIOR-02",
+      "paperId": "EMC-2012-MAIN-JUNIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Junior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2012/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1068122ccbaf94dacf2d584e938a61e0b229649bcf8968ec927475bba03d0928"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2012/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "220b82130d5ce4856d2ca564a212146e38938271924c0be348db669209bf7ceb"
+        }
+      ],
+      "credit": "Ognjen Stipetić · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2012-MAIN-JUNIOR-03",
+      "paperId": "EMC-2012-MAIN-JUNIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Junior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2012/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1068122ccbaf94dacf2d584e938a61e0b229649bcf8968ec927475bba03d0928"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2012/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "220b82130d5ce4856d2ca564a212146e38938271924c0be348db669209bf7ceb"
+        }
+      ],
+      "credit": "Matko Ljulj · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2012-MAIN-JUNIOR-04",
+      "paperId": "EMC-2012-MAIN-JUNIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Junior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2012/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1068122ccbaf94dacf2d584e938a61e0b229649bcf8968ec927475bba03d0928"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2012/Junior/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "220b82130d5ce4856d2ca564a212146e38938271924c0be348db669209bf7ceb"
+        }
+      ],
+      "credit": "Matija Bucić · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2012-MAIN-SENIOR-01",
+      "paperId": "EMC-2012-MAIN-SENIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Senior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2012/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8ce338059d6b34909281e4d0fa2c161703df18afe6d3373dfc14d72c3d3a0f91"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2012/Senior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8743d2c42726a0dbb914f60310a0f02df120a5bb73b87d106a418868b612cb40"
+        }
+      ],
+      "credit": "Matija Bucić · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2012-MAIN-SENIOR-02",
+      "paperId": "EMC-2012-MAIN-SENIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Senior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2012/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8ce338059d6b34909281e4d0fa2c161703df18afe6d3373dfc14d72c3d3a0f91"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2012/Senior/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8743d2c42726a0dbb914f60310a0f02df120a5bb73b87d106a418868b612cb40"
+        }
+      ],
+      "credit": "Matko Ljulj · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2012-MAIN-SENIOR-03",
+      "paperId": "EMC-2012-MAIN-SENIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Senior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2012/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8ce338059d6b34909281e4d0fa2c161703df18afe6d3373dfc14d72c3d3a0f91"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 3, с. 3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2012/Senior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8743d2c42726a0dbb914f60310a0f02df120a5bb73b87d106a418868b612cb40"
+        }
+      ],
+      "credit": "Dimitar Trenevski · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2012-MAIN-SENIOR-04",
+      "paperId": "EMC-2012-MAIN-SENIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Senior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2012/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8ce338059d6b34909281e4d0fa2c161703df18afe6d3373dfc14d72c3d3a0f91"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 4, с. 3–5",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2012/Senior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8743d2c42726a0dbb914f60310a0f02df120a5bb73b87d106a418868b612cb40"
+        }
+      ],
+      "credit": "Matko Ljulj · Mladi nadareni matematičari „Marin Getaldić“"
+    }
+  ]
+}

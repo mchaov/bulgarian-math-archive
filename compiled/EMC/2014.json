@@ -1,0 +1,429 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EMC",
+  "year": 2014,
+  "problems": [
+    {
+      "id": "EMC-2014-MAIN-JUNIOR-01",
+      "title": "Верни и неверни твърдения за суми от степени",
+      "type": "algebra",
+      "topic": "Степени и логаритми – верни и неверни твърдения за суми от степени",
+      "problemTypes": [
+        "E5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Кои от следните твърдения са верни и кои са неверни? Докажете верните, а за неверните намерете контрапример.\nа) Ако a, b, c са реални числа и a²⁰¹³ + b²⁰¹³ + c²⁰¹³ = 0, то a²⁰¹⁴ + b²⁰¹⁴ + c²⁰¹⁴ = 0.\nб) Ако a, b, c са реални числа и a²⁰¹⁴ + b²⁰¹⁴ + c²⁰¹⁴ = 0, то a²⁰¹⁵ + b²⁰¹⁵ + c²⁰¹⁵ = 0.\nв) Ако a, b, c са реални числа и a²⁰¹³ + b²⁰¹³ + c²⁰¹³ = 0 и a²⁰¹⁵ + b²⁰¹⁵ + c²⁰¹⁵ = 0, то a²⁰¹⁴ + b²⁰¹⁴ + c²⁰¹⁴ = 0.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Невярно. б) Вярно. в) Невярно.",
+      "solution": "а) Вземаме a = 1, b = 2^(1/2013) и c = −3^(1/2013). Сумата на степените с показател 2013 е 1 + 2 − 3 = 0, но тази с показател 2014 е положителна.\nб) Четните степени на реални числа са неотрицателни, затова от равенството следва a = b = c = 0. Тогава и сумата на степените с показател 2015 е нула.\nв) При a = 1, b = 0 и c = −1 двете суми с нечетни показатели са нула, а сумата с четен показател е 2."
+    },
+    {
+      "id": "EMC-2014-MAIN-JUNIOR-02",
+      "title": "Размяна на пешки по върховете на многоъгълник",
+      "type": "logic",
+      "topic": "Преместване и поправяне – размяна на пешки по върховете на многоъгълник",
+      "problemTypes": [
+        "D3",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Във всеки връх на правилен n-ъгълник A₁A₂…Aₙ има по една различима пешка. На всеки ход е позволено или да преместим всички пешки с един връх по часовниковата стрелка, или да разменим пешките във върховете A₁ и A₂. Докажете, че с краен брой такива ходове можем да разменим пешките във върховете\nа) Aᵢ и Aᵢ₊₁ за произволно 1 ≤ i < n,\nб) Aᵢ и Aⱼ за произволни 1 ≤ i < j ≤ n,\nкато във всеки от двата случая всички останали пешки се окажат на първоначалните си места.",
+      "responseType": "written",
+      "images": [],
+      "answer": "И двете размени са възможни с краен брой ходове.",
+      "solution": "а) Завъртаме всички пешки по часовниковата стрелка, докато тези от Aᵢ и Aᵢ₊₁ дойдат на A₁ и A₂. Разменяме ги и със завъртания в същата посока допълваме общия брой завъртания до n. Останалите пешки са направили пълен кръг.\nб) Чрез размени на съседни пешки от а) преместваме пешката от Aᵢ последователно до Aⱼ. Всяка от пешките с номера от i + 1 до j отива с една позиция назад. Преместваме тази с номер j от Aⱼ₋₁ до Aᵢ чрез съседни размени в обратния ред. Така всички междинни пешки се връщат по местата си."
+    },
+    {
+      "id": "EMC-2014-MAIN-JUNIOR-03",
+      "title": "Ъглополовящи и среда на хорда",
+      "type": "geometry",
+      "topic": "Планиметрия – ъглополовящи и среда на хорда",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В триъгълника ABC външната и вътрешната ъглополовяща на ∠CAB пресичат правата BC съответно в точките D и E. Нека F е точка върху отсечката BC. Описаната около триъгълника ADF окръжност пресича AB и AC за втори път съответно в точките I и J. Нека N е средата на IJ, а H е петата на перпендикуляра от E към DN. Докажете, че E е центърът на вписаната в триъгълника AHF окръжност.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2014-MAIN-JUNIOR-03.png",
+          "role": "solution",
+          "width": 766,
+          "height": 672,
+          "alt": "Описаната около ADF окръжност, хордата IJ със среда N, диаметърът DX и перпендикулярът EH."
+        }
+      ],
+      "answer": "E е центърът на вписаната в △AHF окръжност.",
+      "solution": "Нека X е втората пресечна точка на DN с описаната около ADF окръжност. Понеже AD е външна ъглополовяща, вписаните ъгли IAD и JAD са равни или допълнителни и DI = DJ. Затова DN е симетрала на IJ и DX е диаметър. Имаме ∠DAX = ∠DAE = 90°, следователно A, E и X лежат на една права. От ∠XFE = ∠XHE = 90° следва, че X, F, E и H лежат на една окръжност. Аналогично A, D, E и H лежат на окръжност с диаметър DE.\nПри разположението на чертежа получаваме ∠AHE = ∠ADH = ∠AXF = ∠EXF = ∠EHF. Също ∠EFH = ∠EXH = ∠AFD = ∠AFE. Следователно HE и FE са вътрешни ъглополовящи в AHF и се пресичат в E.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2014-MAIN-JUNIOR-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2014-MAIN-JUNIOR-04",
+      "title": "Мултипликативна редица с начални пермутации",
+      "type": "patterns",
+      "topic": "Редици и закономерности – мултипликативна редица с начални пермутации",
+      "problemTypes": [
+        "B1",
+        "A5",
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички безкрайни редици a₁, a₂, a₃, … от положителни цели числа, за които\nа) aₙₘ = aₙaₘ за всички положителни цели числа n, m и\nб) има безкрайно много положителни цели числа n, за които {1, 2, …, n} = {a₁, a₂, …, aₙ}.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Единствената редица е aₙ = n за всяко n ≥ 1.",
+      "solution": "Пишем f(n) = aₙ. От f(1)² = f(1) получаваме f(1) = 1. По б) за произволно големи N функцията f пермутира числата от 1 до N. Значи върху положителните цели числа тя е биекция. Всяко съставно число се изобразява в съставно по а). И обратно, ако f(n) = uv с u, v > 1, вземаме прообразите им x и y. От f(xy) = f(n) следва xy = n, така че n е съставно. Значи f пермутира простите числа.\nНека p и q са последователни прости числа, p < q. Избираме достатъчно голямо N от б) и k с pᵏ ≤ N < pᵏ⁺¹. Тогава pᵏ⁺¹ < qᵏ, тъй като (q/p)ᵏ расте неограничено. В частност f(p)ᵏ = f(pᵏ) ≤ N < qᵏ, следователно f(p) ≤ p. По индукция всяко просто число остава на мястото си, защото всички по-малки прости числа вече са заети. От а) и разлагането на прости множители следва f(n) = n. Тази редица изпълнява и двете условия."
+    },
+    {
+      "id": "EMC-2014-MAIN-SENIOR-01",
+      "title": "Сума на степени с брой делители в показателя",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – сума на степени с брой делители в показателя",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Докажете, че има безкрайно много положителни цели числа, които не могат да се представят във вида a^d(a) + b^d(b), където a и b са положителни цели числа. За положително цяло число a с d(a) се означава броят на положителните му делители.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Например всички числа 4t + 3 за цели t ≥ 0.",
+      "solution": "Ако a е точен квадрат, всяка негова положителна цяла степен е квадрат. В противен случай делителите му се групират по двойки от различни числа r и a/r. Тогава d(a) е четно и a^d(a) отново е квадрат. Следователно изразът е сбор от два квадрата. При деление на 4 всеки квадрат дава остатък 0 или 1, така че сборът никога не дава остатък 3."
+    },
+    {
+      "id": "EMC-2014-MAIN-SENIOR-02",
+      "title": "Коне и царици върху правоъгълна дъска",
+      "type": "logic",
+      "topic": "Преместване и поправяне – коне и царици върху правоъгълна дъска",
+      "problemTypes": [
+        "D3",
+        "C4",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Джек и Лиза играят върху дъска m × n, където m, n > 2. Лиза започва, като поставя кон на дъската. После Джек и Лиза се редуват да поставят по една нова фигура по следните правила.\n1. Джек поставя царица върху свободно поле на две полета по хоризонтала и едно по вертикала или на едно по хоризонтала и две по вертикала от последния кон на Лиза.\n2. Лиза поставя кон върху свободно поле в същия ред, колона или диагонал като последната царица на Джек.\nКойто не може да постави фигура, губи. За кои двойки (m, n) Лиза има печеливша стратегия?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2014-MAIN-SENIOR-02.png",
+          "role": "solution",
+          "width": 644,
+          "height": 136,
+          "alt": "Разпределение на полетата по двойки за дъски 2 × 4 и 3 × 4."
+        },
+        {
+          "assetId": "EMC-2014-MAIN-SENIOR-02-2.png",
+          "role": "solution",
+          "width": 357,
+          "height": 197,
+          "alt": "Петнадесет двойки полета на ход на кон върху дъска 5 × 6."
+        },
+        {
+          "assetId": "EMC-2014-MAIN-SENIOR-02-3.png",
+          "role": "solution",
+          "width": 302,
+          "height": 130,
+          "alt": "Девет двойки полета на ход на кон върху дъска 3 × 6."
+        }
+      ],
+      "answer": "Точно когато и m, и n са нечетни.",
+      "solution": "Ако и двата размера са нечетни, Лиза поставя кон в ъгъла. Останалата част от неговия ред се разделя на хоризонтални домина, а останалите редове се покриват с вертикални домина. След всеки ход на Джек Лиза заема другото поле на същото домино и така винаги има ход.\nАко поне един размер е четен, Джек разделя полетата по двойки на ход на кон едно от друго и винаги заема другото поле от двойката на последния кон. Така Лиза първа остава без ход. На схемите еднаквите числа в рамките на всяка отделна таблица означават двойките.\nДъска със страна, кратна на 4, разделяме на ивици с ширина 4. Другият размер се разлага на двойки и при нужда една тройка. Използваме схемите 2 × 4 и 3 × 4. Ако никоя страна не е кратна на 4, едната е 6 + 4k, а другата е 3 + 4l, 5 + 4l или 6 + 4l за цели k, l ≥ 0. Отделяме ивиците с ширина 4. Остават дъски 3 × 6, 5 × 6 или 6 × 6. Първите две са показани, а последната разделяме на две дъски 3 × 6.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2014-MAIN-SENIOR-02.png",
+            "EMC-2014-MAIN-SENIOR-02-2.png",
+            "EMC-2014-MAIN-SENIOR-02-3.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2014-MAIN-SENIOR-03",
+      "title": "Успоредник от вписан четириъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – успоредник от вписан четириъгълник",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABCD е вписан четириъгълник, в който пресечната точка на вътрешните ъглополовящи на ∠ABC и ∠ADC лежи върху диагонала AC. Нека M е средата на AC. Правата през D, успоредна на BC, пресича правата BM в E, а описаната около ABCD окръжност във F, където F ≠ D. Докажете, че BCEF е успоредник.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2014-MAIN-SENIOR-03.png",
+          "role": "solution",
+          "width": 846,
+          "height": 696,
+          "alt": "Вписаният четириъгълник ABCD, точките I и M на AC и пресечната точка G на BE и CF."
+        }
+      ],
+      "answer": "Четириъгълникът BCEF е успоредник.",
+      "solution": "Нека I е пресечната точка на ъглополовящите. По теоремата за ъглополовящата AB/BC = AI/IC = AD/CD, т.е. AB·CD = AD·BC. По теоремата на Птолемей BD·AC = AB·CD + AD·BC = 2AD·BC. Понеже CM = AC/2, следва BC/CM = BD/DA. Освен това ∠BCM = ∠BDA като вписани ъгли над хордата BA. Следователно △BCM и △BDA са подобни и ∠MBC = ∠ABD. Понеже ∠ABD и ∠AFD са вписани над AD, а FD ∥ BC, получаваме BM ∥ AF, като разглеждаме насочени ъгли по модул 180°.\nНека G е пресечната точка на BE и CF. По свойството на средната отсечка в ACF точката G е среда на CF. От EF ∥ BC и CG = GF следва, че триъгълниците GBC и GEF са еднакви. Значи BG = GE и диагоналите на BCEF се разполовяват взаимно.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2014-MAIN-SENIOR-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2014-MAIN-SENIOR-04",
+      "title": "Функционално уравнение с квадрати на аргументите",
+      "type": "algebra",
+      "topic": "Функции и графики – функционално уравнение с квадрати на аргументите",
+      "problemTypes": [
+        "E3",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички функции f от ℝ в ℝ, за които за всички x, y ∈ ℝ е изпълнено равенството\nf(x²) + f(2y²) = (f(x + y) + f(y))(f(x − y) + f(y)).",
+      "responseType": "written",
+      "images": [],
+      "answer": "f(x) = 0 за всяко x, f(x) = 1/2 за всяко x или f(x) = x² за всяко x.",
+      "solution": "Нека P(x, y) означава даденото равенство. От P(0, 0) получаваме f(0) = 0 или 1/2. Сравняваме P(0, x) и P(0, −x) и намираме f(x)² = f(−x)².\nПри f(0) = 1/2 от P(x, 0) имаме f(x²) = (f(x) + 1/2)² − 1/2. Сравнение при x и −x показва, че f е четна. Нека a = f(x) и t = a + 1/2. Тогава P(0, x) дава f(2x²) = 4a² − 1/2. Заместваме в P(x², x²) и получаваме t⁴ + 4(t² − 1/2)² − 1 = (4a² − 1 + t²)t², т.е. t²(4a − 2) = 0. Значи a = ±1/2 и f(2x²) = 1/2. От четността f е константата 1/2.\nПри f(0) = 0 имаме f(x²) = f(x)² и f е неотрицателна за неотрицателни аргументи. Сравнението на P(x, y) с P(x, −y) дава (f(y) − f(−y))(f(x + y) + f(x − y)) = 0. Ако за някое y > 0 първият множител е ненулев, то при x = 2y получаваме f(3y) + f(y) = 0. Следователно f(y) = 0 и f(−y) = 0, противоречие. Значи f е четна. От P(0, x) следва f(2x²) = 4f(x)², откъдето f(2x) = 4f(x) за всяко x.\nНека a = f(x), b = f(y), u = f(x + y), v = f(x − y). От P(x, y) и P(y, x) следва (a − b)(2a + 2b − u − v) = 0. При a = b прилагаме същото равенство за x + y и x − y и получаваме (u − v)(2u + 2v − 8a) = 0. Ако и u = v, от P(x, y) и P(x + y, x − y) имаме 4a² = u² + 2au и 5u² = (4a + u)², така че a = u = 0. Във всички случаи u + v = 2a + 2b. Тогава P(x, y) дава uv = (a − b)² и (u − a − b)² = 4ab.\nПишем g(x) = √f(x), r = g(x), s = g(y). Последните равенства показват, че g(x + y) и g(x − y) в някакъв ред са r + s и |r − s|. Имаме g(x²) = r² и g(2x) = 2r. Прилагаме същото правило към x² + y² и 2xy. Ако U = g(x² + y²), V = 2g(xy), то U + V и |U − V| са съответно (r + s)² и (r − s)², защото x² + y² ± 2xy = (x ± y)². Значи U и V в някакъв ред са r² + s² и 2rs. При r ≥ s и r > 0 заместваме x, y с 2x, y/2. Числото V не се променя, но новите възможности са 4r² + s²/4 и 2rs. Понеже 4r² + s²/4 > r² + s², следва V = 2rs, U = r² + s². При r = s = 0 това също е вярно.\nПолучихме g(x² + y²) = g(x²) + g(y²). На неотрицателните числа g е адитивна и неотрицателна, следователно е монотонна и g(t) = tg(1), първо за рационални, после и за реални t ≥ 0. Понеже g(1)² = g(1), имаме g(1) = 0 или 1. Четността дава f(x) = 0 или f(x) = x² върху цялата реална ос. Трите намерени функции удовлетворяват равенството при пряко заместване."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EMC-2014-MAIN-JUNIOR-01",
+      "paperId": "EMC-2014-MAIN-JUNIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2014/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fc2843030796ea6319dcf736839fcdab99eabe6395cfa7d539851c35a73688c5"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2014/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6221a4b8a5c5c12530a5f5f692c58cbd09b7ac9a8679d7df2b8d32d30627502f"
+        }
+      ],
+      "credit": "Matko Ljulj · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2014-MAIN-JUNIOR-02",
+      "paperId": "EMC-2014-MAIN-JUNIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Junior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2014/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fc2843030796ea6319dcf736839fcdab99eabe6395cfa7d539851c35a73688c5"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2014/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6221a4b8a5c5c12530a5f5f692c58cbd09b7ac9a8679d7df2b8d32d30627502f"
+        }
+      ],
+      "credit": "Matija Bucić · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2014-MAIN-JUNIOR-03",
+      "paperId": "EMC-2014-MAIN-JUNIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Junior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2014/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fc2843030796ea6319dcf736839fcdab99eabe6395cfa7d539851c35a73688c5"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2014/Junior/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6221a4b8a5c5c12530a5f5f692c58cbd09b7ac9a8679d7df2b8d32d30627502f"
+        }
+      ],
+      "credit": "Steve Dinh · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2014-MAIN-JUNIOR-04",
+      "paperId": "EMC-2014-MAIN-JUNIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Junior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2014/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fc2843030796ea6319dcf736839fcdab99eabe6395cfa7d539851c35a73688c5"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 4, с. 2–4",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2014/Junior/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6221a4b8a5c5c12530a5f5f692c58cbd09b7ac9a8679d7df2b8d32d30627502f"
+        }
+      ],
+      "credit": "Matko Ljulj · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2014-MAIN-SENIOR-01",
+      "paperId": "EMC-2014-MAIN-SENIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Senior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2014/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b34b48e5c0844e122d64f3c7314379f11c232b87e6b2cc606a7e9ef78d9e7ddb"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2014/Senior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a5e20a554870cf26560f5b90ed5131513ff064bfe08981127e2a3c17ef615d27"
+        }
+      ],
+      "credit": "Borna Vukorepa · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2014-MAIN-SENIOR-02",
+      "paperId": "EMC-2014-MAIN-SENIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Senior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2014/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b34b48e5c0844e122d64f3c7314379f11c232b87e6b2cc606a7e9ef78d9e7ddb"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2014/Senior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a5e20a554870cf26560f5b90ed5131513ff064bfe08981127e2a3c17ef615d27"
+        }
+      ],
+      "credit": "Stijn Cambie · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2014-MAIN-SENIOR-03",
+      "paperId": "EMC-2014-MAIN-SENIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Senior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2014/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b34b48e5c0844e122d64f3c7314379f11c232b87e6b2cc606a7e9ef78d9e7ddb"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 3, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2014/Senior/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a5e20a554870cf26560f5b90ed5131513ff064bfe08981127e2a3c17ef615d27"
+        }
+      ],
+      "credit": "Steve Dinh · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2014-MAIN-SENIOR-04",
+      "paperId": "EMC-2014-MAIN-SENIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Senior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2014/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b34b48e5c0844e122d64f3c7314379f11c232b87e6b2cc606a7e9ef78d9e7ddb"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 4, с. 3–6",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2014/Senior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a5e20a554870cf26560f5b90ed5131513ff064bfe08981127e2a3c17ef615d27"
+        }
+      ],
+      "credit": "Matija Bucić · Mladi nadareni matematičari „Marin Getaldić“"
+    }
+  ]
+}

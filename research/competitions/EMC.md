@@ -14,3 +14,11 @@ The [Klasirane listing](https://klasirane.com/competitions/EMC/All) identifies t
 - [All](https://klasirane.com/competitions/EMC/All) → MAIN
 
 Provider labels include Junior, Senior. Use the [paper register](../../sources/papers/EMC.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Reading the editions
+
+Use the printed category and contest window on the question sheet or solution booklet. Some PDF title fields carry an earlier year. Junior and Senior numbering starts again at 1 in each edition.
+
+For 2017, both problem sheets give 9–17 December. The solution booklets give 9–23 December. The paper dates use the problem sheets.
+
+The compiled statements are Bulgarian translations. The original formulations, alternative proofs and point allocations remain in the linked PDFs. Consult the appearance credit for the problem author when printed.

@@ -1,0 +1,355 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EMC",
+  "year": 2023,
+  "problems": [
+    {
+      "id": "EMC-2023-MAIN-JUNIOR-01",
+      "title": "Равенство с три най-големи общи делителя",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – равенство с три най-големи общи делителя",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b, c са цели положителни числа и НОД(a, b) + НОД(a, c) + НОД(b, c) = b + c + 2023. Докажете, че НОД(b, c) = 2023. С НОД(x, y) се означава най-големият общ делител на x и y.",
+      "responseType": "written",
+      "images": [],
+      "answer": "НОД(b, c) = 2023.",
+      "solution": "Ако първите два делителя са съответно по-малки от b и c, те са най-много b/2 и c/2. Тогава НОД(b, c) надхвърля (b + c)/2, което е невъзможно. Нека без ограничение НОД(a, b) = b. Ако НОД(a, c) ≤ c/2, то НОД(b, c) > c/2 и значи е равен на c. Тогава c дели b и b дели a, противоречие. Следователно НОД(a, c) = c и остава НОД(b, c) = 2023."
+    },
+    {
+      "id": "EMC-2023-MAIN-JUNIOR-02",
+      "title": "Промени в изпъкналата обвивка",
+      "type": "geometry",
+      "topic": "Планиметрия – промени в изпъкналата обвивка",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": true,
+      "statement": "Нека n ≥ 5 е цяло число. Дадени са n точки в равнината, никои три от които не са колинеарни. Всеки ден Том изтрива по една точка, докато останат три. На i-ия ден (1 ≤ i ≤ n − 3), преди да изтрие точката, той записва броя v(i) на върховете на изпъкналата обвивка на точките в този момент. Накрая записва v(n − 2) = 3. Намерете най-голямата възможна стойност на |v(1) − v(2)| + |v(2) − v(3)| + … + |v(n − 3) − v(n − 2)| при всички начални разположения и ходове. Изпъкналата обвивка е най-малкият изпъкнал многоъгълник, съдържащ всички точки във вътрешността си или по границата си.",
+      "responseType": "written",
+      "images": [],
+      "answer": "2n − 8.",
+      "solution": "Всяка точка става връх най-много веднъж и после остава връх до изтриването си. Началните върхове не се добавят, а трите крайни не се изтриват. Броят на промените е до 2n − v(1) − 3. При нарастване на v едно изтриване и едно добавяне взаимно се унищожават в сумата, затова тя е до 2n − 8. Ако v не нараства, сумата е до n − 3 ≤ 2n − 8. Разполагаме n − 1 точки по дъга, по-малка от полуокръжност, и добавяме пресечната точка на допирателните в краищата ѝ. Първо изтриваме нея. Броят на върховете от 3 става n − 1, а после намалява по един до 3."
+    },
+    {
+      "id": "EMC-2023-MAIN-JUNIOR-03",
+      "title": "Радикален център на три окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – радикален център на три окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълен триъгълник ABC с AB < AC. Нека M и N са средите съответно на BC и AB. Окръжността с диаметър AB пресича правите BC, AM и AC съответно в D, E и F (освен в A или B). Нека G е средата на FC. Докажете, че правите NF, DE и GM се пресичат в една точка.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Трите прави се пресичат в една точка.",
+      "solution": "Отразяваме A спрямо M в A′ и F спрямо N във F′. От теоремата на Талес D и F са пети на височини. Имаме CA′ ∥ AB и A′B ∥ AC ∥ BF′. От ∠DCA′ = ∠ABC = ∠DEA′ следва, че D, E, C, A′ лежат на една окръжност. От NF = NA следва ∠F′FA = ∠BAC = ∠CA′F′, така че F′, F, C, A′ също лежат на една окръжност. Радикалните оси на тези две окръжности и първоначалната са CA′, FF′ и DE. За пресечната им точка Z ъглите при F и C на ZFC са равни поради NF = NA и CA′ ∥ AB. Значи Z лежи на симетралата на FC. Тя е GM, тъй като MF = MC като радиуси на окръжността с диаметър BC."
+    },
+    {
+      "id": "EMC-2023-MAIN-JUNIOR-04",
+      "title": "Минимум на претеглена сума",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – минимум на претеглена сума",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Наричаме наредена 2023-орка от цели неотрицателни числа \\((a_1,\\ldots,a_{2023})\\) сладка, ако \\(a_1+\\cdots+a_{2023}=2023\\) и \\(\\frac{a_1}{2^1}+\\cdots+\\frac{a_{2023}}{2^{2023}}\\le1\\). Определете най-голямото цяло положително L, за което \\(a_1+2a_2+\\cdots+2023a_{2023}\\ge L\\) за всяка сладка 2023-орка.",
+      "responseType": "written",
+      "images": [],
+      "answer": "L = 22 228.",
+      "solution": "Ако има положителни членове на места i и k ≥ i + 2, намаляваме всеки с 1 и увеличаваме члена на място i + 1 с 2. Сборът остава 2023, вторият израз намалява с \\(2^{-k}\\), а претеглената сума не расте. Възможностите са крайно много, затова стигаме до членове a > 0 и b ≥ 0 на две съседни места i и i + 1. Тогава \\(a+b=2023\\), \\(2023+a=2a+b\\le2^{i+1}\\) и търсим минимум на 2023i + b. Най-малкият възможен индекс е 10, за който a ≤ 25 и b ≥ 1998. При a = 25 и b = 1998 получаваме 22 228, а за i ≥ 11 стойността е по-голяма."
+    },
+    {
+      "id": "EMC-2023-MAIN-SENIOR-01",
+      "title": "Затвореност при корен от разлика на квадрати",
+      "type": "arithmetic",
+      "topic": "Доказателства и стратегии – затвореност при корен от разлика на квадрати",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Определете всички множества S от реални числа с най-малък елемент 1, за които при x, y ∈ S и x > y имаме √(x² − y²) ∈ S.",
+      "responseType": "written",
+      "images": [],
+      "answer": "{√1, √2, …, √n} за цяло n ≥ 1 или множеството на квадратните корени на всички цели положителни числа.",
+      "solution": "За x ∈ S, x > 1, можем да вземем y = 1 и да повторим операцията. Така √(x² − k) ∈ S за всяко цяло положително k < x². Ако x² не е цяло, при k = ⌊x²⌋ получаваме елемент между 0 и 1, невъзможно. Следователно елементите са корени на цели положителни числа и заедно с всеки от тях присъстват всички по-малки такива корени. Всички изброени множества удовлетворяват условието."
+    },
+    {
+      "id": "EMC-2023-MAIN-SENIOR-02",
+      "title": "Равни радиуси на описани окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – равни радиуси на описани окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В триъгълник ABC е дадено ∠BAC = 90°. Вписаната окръжност се допира до BC, CA и AB съответно в D, E и F. Точката M е средата на EF, а P е ортогоналната проекция на A върху BC. Нека K е пресечната точка на MP и AD. Докажете, че описаните окръжности на триъгълниците AFE и PDK имат равни радиуси.",
+      "responseType": "written",
+      "images": [],
+      "answer": "И двата радиуса са EF/2.",
+      "solution": "Нека I е вписаният център, H е ортоцентърът на DEF, а S = EF ∩ BC. Четириъгълникът AEIF е квадрат. Понеже I е описан център на DEF, а M е средата на EF, имаме векторно DH = 2IM = IA. Значи DH = EF и AH ∥ ID, така че A, H, P са колинеарни. Правата EF е полярната на A спрямо вписаната окръжност, а BC е допирателната в D. Оттук AD е полярната на S и IS ⟂ AD. Четириъгълникът AMPS е вписан поради правите ъгли при M и P. Симетрията на A и I спрямо EF и DH ∥ AM дават ∠HPK = ∠APM = ∠ASM = ∠ISM = ∠DAM = ∠HDK. Следователно D, K, H, P лежат на окръжност с диаметър DH = EF."
+    },
+    {
+      "id": "EMC-2023-MAIN-SENIOR-03",
+      "title": "Цикли при промяна на двоични низове",
+      "type": "counting",
+      "topic": "Графи и мрежи – цикли при промяна на двоични низове",
+      "problemTypes": [
+        "D5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n е цяло положително число, а \\(B_n\\) е множеството на двоичните низове с дължина n. За низ \\(s_1s_2\\ldots s_n\\) преброяваме максималните блокове от еднакви последователни цифри. Ако броят им е b, заменяме \\(s_b\\) с \\(1-s_b\\). Например 10110 преминава в 10100, защото 1|0|11|0 има четири блока. Низът a е потомък на низ b, ако се получава от него с краен брой такива операции. Подмножество на \\(B_n\\) е разделено, ако никои два негови елемента нямат общ потомък. Определете най-големия брой елементи на разделено подмножество.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(2^{n-2}\\) при n ≥ 2. При n = 1 максимумът е 1.",
+      "solution": "Всеки низ достига цикъл и можем да вземем по един низ за всеки различен цикъл. За n = 1, 2 чрез пряка проверка има по един цикъл. Нека n ≥ 3. При b = 1 или n след един ход се влиза в двуцикъл. При различни съседи на променяната цифра броят блокове остава същият и следващият ход връща низа. В по-дълъг цикъл следователно b би се изменяло само с ±2. Вземаме максималното b = k в него. Цифрата на място k е различна от двата си равни съседи и се обръща. До следващата поява на k блока тази цифра не се променя, а съседите ѝ изобщо не се менят поради четността. При следващия ход се получават k + 2 блока, противоречие. За двуцикъл с k блока точно една от двете граници до позиция k разделя блокове. Избираме началната цифра и останалите k − 2 граници измежду n − 3. Двете положения на границата до k дават един цикъл. Общият брой е \\(\\sum_{k=2}^{n-1}2\\binom{n-3}{k-2}=2^{n-2}\\)."
+    },
+    {
+      "id": "EMC-2023-MAIN-SENIOR-04",
+      "title": "Инективност и точни квадрати",
+      "type": "algebra",
+      "topic": "Функции и графики – инективност и точни квадрати",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадена е функция f от целите положителни числа в целите положителни числа, такава че за всички цели положителни x, y числото f(x) + y е точен квадрат тогава и само тогава, когато x + f(y) е точен квадрат. Докажете, че f е инективна, т.е. f(x) ≠ f(y) за всеки две различни x и y.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Функцията f е инективна.",
+      "solution": "Да допуснем f(a) = f(b) = c при a > b. За всяко цяло x > √c числата f(x² − c) + a и f(x² − c) + b са квадрати. Разликата a − b се представя само по краен брой начини като разлика на квадрати, затова някоя стойност m на f(x² − c) се среща безброй пъти. За y > √m тогава f(y² − m) + x² − c е квадрат за безброй x, което налага f(y² − m) = c. По симетрия f(x² − c) = m за всяко x > √c. За останалите z числото f(z) − m не може да има вид t² − y² при y > √m, иначе z + c би било квадрат. При t = y + 1 и t = y + 2 така се изключват всички достатъчно големи нечетни числа и кратни на 4. Следователно за някакво M винаги f(z) ≤ M или f(z) ≡ m + 2 (mod 4). Избираме w в достатъчно голям интервал между съседни квадрати така, че w + m ≡ 0 (mod 4) и w + 1, …, w + M да не са квадрати. Тогава w + f(z) никога не е квадрат. Но за z = d² − f(w) > 0 условието изисква точно това."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EMC-2023-MAIN-JUNIOR-01",
+      "paperId": "EMC-2023-MAIN-JUNIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Junior, № 1, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2023/Junior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "188bebd2e24b4cdeed72b78ce24b5d16c68578b4eda946b7e085f922e34c39fe"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2023/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21cd455b275688ff685b9b001d843402579557f1f3fc4f56825787db17ad7168"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2023-MAIN-JUNIOR-02",
+      "paperId": "EMC-2023-MAIN-JUNIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Junior, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2023/Junior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "188bebd2e24b4cdeed72b78ce24b5d16c68578b4eda946b7e085f922e34c39fe"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2023/Junior/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21cd455b275688ff685b9b001d843402579557f1f3fc4f56825787db17ad7168"
+        }
+      ],
+      "credit": "Ivan Novak / Namik Agić · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2023-MAIN-JUNIOR-03",
+      "paperId": "EMC-2023-MAIN-JUNIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Junior, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2023/Junior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "188bebd2e24b4cdeed72b78ce24b5d16c68578b4eda946b7e085f922e34c39fe"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 3, с. 3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2023/Junior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21cd455b275688ff685b9b001d843402579557f1f3fc4f56825787db17ad7168"
+        }
+      ],
+      "credit": "Michal Pecho · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2023-MAIN-JUNIOR-04",
+      "paperId": "EMC-2023-MAIN-JUNIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Junior, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2023/Junior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "188bebd2e24b4cdeed72b78ce24b5d16c68578b4eda946b7e085f922e34c39fe"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 4, с. 4",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2023/Junior/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21cd455b275688ff685b9b001d843402579557f1f3fc4f56825787db17ad7168"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2023-MAIN-SENIOR-01",
+      "paperId": "EMC-2023-MAIN-SENIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Senior, № 1, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2023/Senior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "588590171be53591fb63033e5b8c7a9d9ea33303c0e132190661cb46ec9445fb"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2023/Senior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5b2ac05d8c7dc20ad1e8762b56cea03689ddbaac74a3d08776d8e0b108a2496f"
+        }
+      ],
+      "credit": "Adian Anibal Santos Sepčić · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2023-MAIN-SENIOR-02",
+      "paperId": "EMC-2023-MAIN-SENIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Senior, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2023/Senior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "588590171be53591fb63033e5b8c7a9d9ea33303c0e132190661cb46ec9445fb"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2023/Senior/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5b2ac05d8c7dc20ad1e8762b56cea03689ddbaac74a3d08776d8e0b108a2496f"
+        }
+      ],
+      "credit": "Kyprianos-Iason Prodromidis · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2023-MAIN-SENIOR-03",
+      "paperId": "EMC-2023-MAIN-SENIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Senior, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2023/Senior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "588590171be53591fb63033e5b8c7a9d9ea33303c0e132190661cb46ec9445fb"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 3, с. 3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2023/Senior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5b2ac05d8c7dc20ad1e8762b56cea03689ddbaac74a3d08776d8e0b108a2496f"
+        }
+      ],
+      "credit": "Viktor Simjanoski · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2023-MAIN-SENIOR-04",
+      "paperId": "EMC-2023-MAIN-SENIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Senior, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2023/Senior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "588590171be53591fb63033e5b8c7a9d9ea33303c0e132190661cb46ec9445fb"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 4, с. 4",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2023/Senior/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5b2ac05d8c7dc20ad1e8762b56cea03689ddbaac74a3d08776d8e0b108a2496f"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    }
+  ]
+}

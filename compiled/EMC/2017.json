@@ -1,0 +1,436 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EMC",
+  "year": 2017,
+  "problems": [
+    {
+      "id": "EMC-2017-MAIN-JUNIOR-01",
+      "title": "Диофантово уравнение с куб",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – диофантово уравнение с куб",
+      "problemTypes": [
+        "A5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички двойки цели числа (x, y), които удовлетворяват уравнението \\(x^2y+y^2=x^3\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "(0, 0) и (−4, −8).",
+      "solution": "При x = 0 получаваме y = 0. Ако x ≠ 0, от \\(x^2\\mid y^2\\) следва \\(x\\mid y\\). Полагаме y = kx, където k е цяло число. След делене на x² получаваме k² = x(1 − k). Понеже k² и 1 − k са взаимно прости, 1 − k = ±1. При k = 0 би било x = 0, а при k = 2 се получава x = −4, y = −8. И двете посочени двойки удовлетворяват уравнението."
+    },
+    {
+      "id": "EMC-2017-MAIN-JUNIOR-02",
+      "title": "Покриване с правилни шестоъгълници",
+      "type": "geometry",
+      "topic": "Разрязване, покриване и сгъване – покриване с правилни шестоъгълници",
+      "problemTypes": [
+        "C4",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Един правилен шестоъгълник в равнината наричаме „сладък“, ако лицето му е 1. Възможно ли е да се разположат 2 000 000 сладки шестоъгълника в равнината така, че обединението на вътрешностите им да е изпъкнал многоъгълник с лице поне 1 900 000?\nЗабележка. Множество S в равнината се нарича изпъкнало, ако за всеки две точки от S всяка точка от отсечката, която ги свързва, също принадлежи на S. Шестоъгълниците могат да се застъпват.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2017-MAIN-JUNIOR-02.png",
+          "role": "solution",
+          "width": 516,
+          "height": 424,
+          "alt": "Триъгълна подредба в четири реда от по един, два, три и четири шестоъгълника."
+        },
+        {
+          "assetId": "EMC-2017-MAIN-JUNIOR-02-2.png",
+          "role": "solution",
+          "width": 633,
+          "height": 513,
+          "alt": "Два допълнителни шестоъгълника, показани в червено, запълват една вдлъбнатина."
+        }
+      ],
+      "answer": "Да.",
+      "solution": "Подреждаме шестоъгълниците като пчелна пита в триъгълна форма, с по един в първия ред, два във втория и т.н. При n реда техният брой и лицето на фигурата са n(n + 1)/2. За n = 1950 получаваме 1 902 225.\n\nПо всяка от трите страни има 1949 вдлъбнатини. Както на втория чертеж, запълваме всяка с два застъпващи се шестоъгълника, разположени с ръбове по отсечката между двата съседни външни върха. Границата става изпъкнала. Трябват още 1949 · 3 · 2 = 11 694 шестоъгълника. Общият брой е под 2 000 000, затова останалите поставяме върху вече използвани шестоъгълници.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2017-MAIN-JUNIOR-02.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "EMC-2017-MAIN-JUNIOR-02-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2017-MAIN-JUNIOR-03",
+      "title": "Окръжност с диаметър MY",
+      "type": "geometry",
+      "topic": "Планиметрия – окръжност с диаметър MY",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABC е остроъгълен триъгълник. С H и M означаваме съответно ортоцентъра на ABC и средата на страната BC. Нека Y е точка върху AC, такава че YH ⊥ MH, а Q е точка върху BH, такава че QA ⊥ AM. Нека J е втората пресечна точка на MQ с окръжността с диаметър MY. Докажете, че HJ е перпендикулярна на AM.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2017-MAIN-JUNIOR-03.png",
+          "role": "solution",
+          "width": 917,
+          "height": 1368,
+          "alt": "Положението на H, Y, J и M и помощните точки P и R, симетрични на A и H спрямо M."
+        }
+      ],
+      "answer": "HJ ⊥ AM.",
+      "solution": "От ∠MHY = 90° следва, че H, M, J, Y лежат на една окръжност и ∠HJM = ∠HYM. За HJ ∥ QA е достатъчно да докажем ∠HYM = ∠AQM, т.е. подобие на правоъгълните триъгълници HYM и AQM.\n\nНека P и R са симетричните точки на A и H спрямо M. Четириъгълниците ABPC и HBRC са успоредници. От CR ∥ HB и HB ⊥ AC следва ∠YCR = ∠YHR = 90°, затова Y, H, R, C са на една окръжност. Получаваме ∠YRH = ∠YCH = 90° − ∠BAC. Аналогично BP ∥ AC и BQ ⊥ AC, така че ∠PBQ = ∠PAQ = 90°. Оттук ∠QPA = ∠QBA = 90° − ∠BAC. Следователно △AQP ∼ △HYR и AQ/HY = AP/HR = AM/HM. Това дава търсеното подобие и HJ ⊥ AM.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2017-MAIN-JUNIOR-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2017-MAIN-JUNIOR-04",
+      "title": "Неравенство с кубична форма",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – неравенство с кубична форма",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Реалните числа x, y, z удовлетворяват \\(x^2+y^2+z^2=3\\). Докажете неравенството \\(x^3-(y^2+yz+z^2)x+y^2z+yz^2\\le3\\sqrt3\\) и намерете всички тройки (x, y, z), при които има равенство.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Равенство има при \\((\\sqrt3,0,0)\\) и \\((-\\sqrt3/3,2\\sqrt3/3,2\\sqrt3/3)\\).",
+      "solution": "Лявата страна се разлага като \\(T=(x-y)(x-z)(x+y+z)\\). По неравенството между средното геометрично и средното аритметично за квадратите на трите множителя \\(\\sqrt[3]{T^2}\\le\\frac{(x-y)^2+(x-z)^2+(x+y+z)^2}3=\\frac{6+x^2+2yz}3\\le3\\). Следователно \\(T\\le3\\sqrt3\\).\n\nЗа равенство трябва y = z и трите множителя да имат абсолютна стойност √3. Понеже първите два са равни, за положително произведение x + 2y = √3. Съчетаваме това с x − y = ±√3 и получаваме посочените две тройки. И двете дават равенство."
+    },
+    {
+      "id": "EMC-2017-MAIN-SENIOR-01",
+      "title": "Тъждествена функция върху естествените числа",
+      "type": "algebra",
+      "topic": "Функции и графики – тъждествена функция върху естествените числа",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички функции \\(f:\\mathbb N\\to\\mathbb N\\), за които неравенството \\(f(x)+yf(f(x))\\le x(1+f(y))\\) е изпълнено за всички положителни цели числа x и y.",
+      "responseType": "written",
+      "images": [],
+      "answer": "f(x) = x за всяко положително цяло число x.",
+      "solution": "При x = y = 1 получаваме f(f(1)) ≤ 1, значи f(f(1)) = 1. Заместваме x = 1 и y = f(1) и получаваме 2f(1) ≤ 2, откъдето f(1) = 1. При x = 1 следва f(y) ≥ y. При y = 1 вече имаме \\(f(x)+f(f(x))\\le2x\\le2f(x)\\le f(x)+f(f(x))\\). Всички неравенства са равенства, значи f(x) = x. Тази функция дава равенство в условието."
+    },
+    {
+      "id": "EMC-2017-MAIN-SENIOR-02",
+      "title": "Смени във футболен мач",
+      "type": "extrema",
+      "topic": "Графи и мрежи – смени във футболен мач",
+      "problemTypes": [
+        "D5",
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Приятелски футболен мач продължава 90 минути. Разглеждаме единия отбор, трениран от сър Алекс, който във всеки момент играе с 11 футболисти.\nа) Сър Алекс иска всеки от играчите му да играе еднакъв цял брой минути, но общо по-малко от 60 минути. Какъв е най-малкият необходим брой футболисти?\nб) За намерения в а) брой футболисти какъв е най-малкият необходим брой смени, така че всички да играят еднакъв брой минути?\nЗабележка. Смени могат да се извършват само след положителен цял брой минути. Вече сменените играчи могат да се връщат в игра колкото пъти е необходимо. Няма ограничение за броя на смените.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2017-MAIN-SENIOR-02.png",
+          "role": "solution",
+          "width": 1030,
+          "height": 702,
+          "alt": "В синьо са отбелязани петминутните интервали за игра на всеки от 18-те футболисти."
+        }
+      ],
+      "answer": "а) 18 футболисти. б) 17 смени.",
+      "solution": "а) Ако n футболисти играят по k минути, nk = 11 · 90 = 990 и k < 60. Следователно n ≥ 17 и n дели 990. Най-малката възможност е n = 18, k = 55. Подреждаме играчите по кръг и пускаме първите 11. На всеки пет минути изместваме групата с едно място напред. В 18-те интервала всеки играе в 11 от тях. Нужни са 17 смени.\n\nб) Представяме играчите като върхове на граф и свързваме двама при смяна на единия с другия. Ако смените са под 17, графът е несвързан. В най-малката компонента има m ≤ 9 играчи и във всеки момент точно r от тях са на терена, защото смените не напускат компонентата. Следователно 55m = 90r. Понеже 11 и 18 са взаимно прости, 18 дели m, невъзможно. Конструкцията постига долната граница.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2017-MAIN-SENIOR-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2017-MAIN-SENIOR-03",
+      "title": "Допиране на две описани окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – допиране на две описани окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABC е разностранен триъгълник и вписаната му окръжност се допира до страните BC, CA и AB съответно в точките D, E и F. Правата AD пресича тази окръжност за втори път в X. На правата FX е избрана точка M така, че четириъгълникът AFEM да е вписан. Правите AM и DE се пресичат в L, а Q е средата на отсечката AE. Точката T върху правата LQ е такава, че четириъгълникът ALDT е вписан. Нека S е точка, за която TFSA е успоредник, а N е втората пресечна точка на описаната около △ASX окръжност с правата TS. Докажете, че описаните окръжности на триъгълниците TAN и LSA се допират.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2017-MAIN-SENIOR-03.png",
+          "role": "solution",
+          "width": 1240,
+          "height": 977,
+          "alt": "Конструкцията с вписаната окръжност и двете окръжности, които се допират в A."
+        }
+      ],
+      "answer": "Допират се в A с обща допирателна AX.",
+      "solution": "Нека P е средата на AF, R е втората пресечна точка на EX с (AFE), а K = AR ∩ DF. От ъглите между допирателна и хорда и вписаните четириъгълници DEXF и AFEM имаме ∠AEX = ∠EDX = ∠EFX = ∠EAM. Значи AL ∥ EX и аналогично AK ∥ FX. Освен това ∠EDA = ∠EAL, т.е. AL е допирателна към (AED).\n\nОт LA² = LE · LD следва, че L лежи върху радикалната ос на вписаната окръжност и точковата окръжност A. Аналогично K е на тази ос. Понеже PA = PF и QA = QE, оста е PQ ∥ FE. От AL ∥ EX, AK ∥ FX и вписаността на XFDE следва, че AKDL е вписан. Следователно K = T, т.е. T, F, D са колинеарни. Диагоналът TS на успоредника минава през P, затова TS ∥ FE. От AT ∥ FS и AT ∥ FX получаваме F, X, S на една права.\n\nОт (ANXS) и NS ∥ FE имаме ∠NAX = ∠NSX = ∠EFX. От (ALDT) и (XEDF) следва ∠NTA = ∠LTA = ∠LDA = ∠EDX = ∠EFX. Така AX е допирателна към (TAN). Също AS ∥ FD дава ∠XAS = ∠XDF, а ∠ALS = ∠ALT = ∠ADT = ∠XDF. Следователно AX е допирателна и към (LSA) в A.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2017-MAIN-SENIOR-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2017-MAIN-SENIOR-04",
+      "title": "Итерации на полином",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – итерации на полином",
+      "problemTypes": [
+        "E1",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички полиноми P с цели коефициенти, за които P(0) ≠ 0 и \\(P^n(m)\\cdot P^m(n)\\) е квадрат на цяло число за всички неотрицателни цели числа n и m.\nЗабележка. За неотрицателно цяло число k и цяло число n определяме \\(P^0(n)=n\\) и \\(P^k(n)=P(P^{k-1}(n))\\) при k > 0.",
+      "responseType": "written",
+      "images": [],
+      "answer": "P(x) = x + 1.",
+      "solution": "Нека \\(a_n=P^n(0)\\). При m = 0 получаваме, че \\(na_n\\) е точен квадрат. За произволно просто число \\(p>\\max\\{\\lvert P(0)\\rvert,2\\}\\) следва \\(p\\mid a_p\\). Значи по модул p редицата се връща в нулата след p стъпки. Най-малкият период дели p и не е 1, понеже P(0) не се дели на p. Периодът е p и първите p члена дават всички остатъци. Следователно P е биекция по модул p.\n\nАко степента на P е поне 2, полиномът Q(x) = P(x + 1) − P(x) не е константа. По теоремата на Шур безброй много прости числа делят ненулеви стойности на Q при цели аргументи. За такова достатъчно голямо просто число биективността се нарушава. Значи P(x) = ax + b. От n = 1, m = 0 следва, че b е положителен точен квадрат.\n\nИмаме \\(a_p=b(1+a+\\cdots+a^{p-1})\\). За всяко достатъчно голямо просто p от \\(p\\mid a_p\\) следва \\(p\\mid a^p-1\\). По малката теорема на Ферма p дели a − 1, затова a = 1. Сега n = 1, m = 4 дава, че \\(4b^2+17b+4\\) е квадрат. Той е строго между \\((2b+2)^2\\) и \\((2b+5)^2\\). От двата междинни квадрата получаваме b = 1 или b = 12. Само 1 е квадрат. При P(x) = x + 1 произведението е (m + n)² за всички m, n."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EMC-2017-MAIN-JUNIOR-01",
+      "paperId": "EMC-2017-MAIN-JUNIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2017/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "46c14abadb65aef0dd93a858736ba395e630c672772d8ad2866228da19acf06a"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2017/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7715851e6a83ec1175c7d6f32295bb94b7c9dd17bd67eb7cf546cded0588b90"
+        }
+      ],
+      "credit": "Daniel Paleka · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2017-MAIN-JUNIOR-02",
+      "paperId": "EMC-2017-MAIN-JUNIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Junior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2017/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "46c14abadb65aef0dd93a858736ba395e630c672772d8ad2866228da19acf06a"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 2, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2017/Junior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7715851e6a83ec1175c7d6f32295bb94b7c9dd17bd67eb7cf546cded0588b90"
+        }
+      ],
+      "credit": "Josip Pupić / Borna Vukorepa · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2017-MAIN-JUNIOR-03",
+      "paperId": "EMC-2017-MAIN-JUNIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Junior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2017/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "46c14abadb65aef0dd93a858736ba395e630c672772d8ad2866228da19acf06a"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 3, с. 5–6",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2017/Junior/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7715851e6a83ec1175c7d6f32295bb94b7c9dd17bd67eb7cf546cded0588b90"
+        }
+      ],
+      "credit": "Steve Dinh · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2017-MAIN-JUNIOR-04",
+      "paperId": "EMC-2017-MAIN-JUNIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Junior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2017/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "46c14abadb65aef0dd93a858736ba395e630c672772d8ad2866228da19acf06a"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 4, с. 7",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2017/Junior/sol#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7715851e6a83ec1175c7d6f32295bb94b7c9dd17bd67eb7cf546cded0588b90"
+        }
+      ],
+      "credit": "Miroslav Marinov · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2017-MAIN-SENIOR-01",
+      "paperId": "EMC-2017-MAIN-SENIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Senior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2017/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "36f7734ee4799eab0c62c4e45aa0dd06f3b2966e62c64019256f304b20ecbcac"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2017/Senior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3604eab6f29605b0a47c63b24eecc1e480d51220fddf047a79f5f6fce5090ed8"
+        }
+      ],
+      "credit": "Adrian Beker · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2017-MAIN-SENIOR-02",
+      "paperId": "EMC-2017-MAIN-SENIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Senior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2017/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "36f7734ee4799eab0c62c4e45aa0dd06f3b2966e62c64019256f304b20ecbcac"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 2, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2017/Senior/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3604eab6f29605b0a47c63b24eecc1e480d51220fddf047a79f5f6fce5090ed8"
+        }
+      ],
+      "credit": "Athanasios Kontogeorgis / Demetres Christofides · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2017-MAIN-SENIOR-03",
+      "paperId": "EMC-2017-MAIN-SENIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Senior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2017/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "36f7734ee4799eab0c62c4e45aa0dd06f3b2966e62c64019256f304b20ecbcac"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 3, с. 4–5",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2017/Senior/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3604eab6f29605b0a47c63b24eecc1e480d51220fddf047a79f5f6fce5090ed8"
+        }
+      ],
+      "credit": "Andrej Ilievski · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2017-MAIN-SENIOR-04",
+      "paperId": "EMC-2017-MAIN-SENIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Senior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2017/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "36f7734ee4799eab0c62c4e45aa0dd06f3b2966e62c64019256f304b20ecbcac"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 4, с. 6–7",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2017/Senior/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3604eab6f29605b0a47c63b24eecc1e480d51220fddf047a79f5f6fce5090ed8"
+        }
+      ],
+      "credit": "Adrian Beker · Mladi nadareni matematičari „Marin Getaldić“"
+    }
+  ]
+}

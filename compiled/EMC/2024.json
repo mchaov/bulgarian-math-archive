@@ -1,0 +1,379 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EMC",
+  "year": 2024,
+  "problems": [
+    {
+      "id": "EMC-2024-MAIN-JUNIOR-01",
+      "title": "Изтриване на последната цифра",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – изтриване на последната цифра",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Виске записала на дъската 2024-цифрено цяло положително число. На всеки ход тя изтрива последната му цифра d и заменя старото число със сбора от останалото число и 2d. Повтаря същото с новото число. След няколко хода Виске забелязала, че полученото число е същото като на предишния ход, и спряла. От кое най-малко 2024-цифрено число може да е започнала?",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(10^{2023}+4\\).",
+      "solution": "За неподвижно число 10x + d = x + 2d, т.е. 9x = d. Единственото положително такова число е 19. Понеже 2(10x + d) = 19x + (x + 2d), делимостта на 19 е равносилна преди и след хода. Всяко кратно на 19 над 19 строго намалява, затова достига 19. По малката теорема на Ферма \\(10^{2023}\\equiv10^7\\equiv15\\pmod{19}\\), така че прибавяме 4."
+    },
+    {
+      "id": "EMC-2024-MAIN-JUNIOR-02",
+      "title": "Екстремуми на суми от минимуми и максимуми",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – екстремуми на суми от минимуми и максимуми",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека X е най-голямата възможна стойност на min{bc, 2 − a²} + min{ac, 2 − b²} + min{ab, 2 − c²} за положителни реални a, b и c. Нека Y е най-малката възможна стойност на max{a², 2 − bc} + max{b², 2 − ac} + max{c², 2 − ab} за положителни реални a, b и c. Докажете, че X = Y.",
+      "responseType": "written",
+      "images": [],
+      "answer": "X = Y = 3.",
+      "solution": "Понеже min{bc, 2 − a²} = 2 − max{2 − bc, a²}, двете суми дават общо 6 и X = 6 − Y. Всеки максимум е поне средното аритметично на аргументите си. Затова втората сума е поне 3 + (a² + b² + c² − ab − bc − ca)/2 ≥ 3. При a = b = c = 1 тя е точно 3."
+    },
+    {
+      "id": "EMC-2024-MAIN-JUNIOR-03",
+      "title": "Допирателна, успоредна на страна",
+      "type": "geometry",
+      "topic": "Планиметрия – допирателна, успоредна на страна",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В триъгълник ABC вписаната окръжност ω има център I. Правата ℓ е допирателна към ω, успоредна на BC и различна от BC. Нека D е пресечната точка на ℓ и AC, а M е средата на ID. Докажете, че ∠AMD = ∠DBC.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2024-MAIN-JUNIOR-03.png",
+          "role": "solution",
+          "width": 544,
+          "height": 491,
+          "alt": "Първо решение с точките E и F върху AB и BC и средата M на ID."
+        },
+        {
+          "assetId": "EMC-2024-MAIN-JUNIOR-03-2.png",
+          "role": "solution",
+          "width": 547,
+          "height": 505,
+          "alt": "Второ решение с описаната около ADM окръжност, пресечната точка E и допирната точка K."
+        }
+      ],
+      "answer": "∠AMD = ∠DBC.",
+      "solution": "Нека E = ℓ ∩ AB и F = DI ∩ BC. Понеже ℓ и BC са успоредни допирателни, DI разполовява ∠CDE, а I е среда на DF. Така ∠ADI = ∠BFI = 90° + ∠C/2 = ∠AIB. Заедно с ∠DAI = ∠BAI и ∠ABI = ∠FBI получаваме △ADI ∼ △AIB ∼ △IFB. Следователно AD/DM = 2AD/DI = 2IF/BF = DF/BF. Понеже ∠ADM = ∠DFB, имаме △AMD ∼ △DBF и ∠AMD = ∠DBC. На втората фигура E е точката от другото решение в оригинала.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2024-MAIN-JUNIOR-03.png",
+            "EMC-2024-MAIN-JUNIOR-03-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2024-MAIN-JUNIOR-04",
+      "title": "Подмножества, съдържащи фиксиран елемент",
+      "type": "counting",
+      "topic": "Комбинации и разположения – подмножества, съдържащи фиксиран елемент",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека F е семейство от различни подмножества на {1, 2, …, n}, такова че за всички A, B ∈ F е изпълнено Aᶜ ∪ B ∈ F. Тук Aᶜ е множеството на всички елементи на {1, 2, …, n}, които не принадлежат на A. Докажете, че всяко k ∈ {1, 2, …, n} принадлежи на поне половината множества от F.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всяко k принадлежи на поне половината множества от F.",
+      "solution": "Прилагаме условието два пъти и получаваме (Aᶜ ∪ B)ᶜ ∪ B = A ∪ B ∈ F. Фиксираме k. Ако има множества без k, нека T е обединението на всички тях. Тогава T ∈ F и k ∉ T. На всяко S ∈ F без k съпоставяме Tᶜ ∪ S ∈ F, което съдържа k. Това съответствие е инективно, защото пресичането на образа с T възстановява S. Ако няма множества без k, твърдението е непосредствено."
+    },
+    {
+      "id": "EMC-2024-MAIN-SENIOR-01",
+      "title": "Двоични двойки в множество",
+      "type": "counting",
+      "topic": "Графи и мрежи – двоични двойки в множество",
+      "problemTypes": [
+        "D5"
+      ],
+      "isWordProblem": false,
+      "statement": "Наричаме двойка различни числа (a, b) двоична, ако ab + 1 е степен на двойката. Колко най-много двоични двойки може да има в множество S от n цели положителни числа?",
+      "responseType": "written",
+      "images": [],
+      "answer": "n − 1.",
+      "solution": "Числата \\(2^k-1\\) за 1 ≤ k ≤ n дават n − 1 двойки с 1. Свързваме двоичните двойки с ребра. Ако има цикъл, избираме в него ребро xy с максимално \\(xy+1=2^a\\). За съседните ребра нека \\(ux+1=2^b\\) и \\(yv+1=2^c\\). Тогава b, c < a. Числата x и y са нечетни. След изваждане получаваме \\(x\\mid 2^{a-b}-1\\) и \\(y\\mid 2^{a-c}-1\\). Но \\((ux+1)(yv+1)>xy+1\\), значи b + c > a. Произведението \\((2^{a-b}-1)(2^{a-c}-1)\\) е положително, дели се на xy и е по-малко от \\(2^a-1=xy\\), противоречие. Граф без цикли има най-много n − 1 ребра."
+    },
+    {
+      "id": "EMC-2024-MAIN-SENIOR-02",
+      "title": "Магически интервали върху окръжност",
+      "type": "counting",
+      "topic": "Доказателства и стратегии – магически интервали върху окръжност",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Нека n е цяло положително число. По окръжност са подредени последователно числата 1, 2, …, 2n + 1 и някои са отбелязани. За 1 ≤ k ≤ 2n + 1 нека \\(I_k\\) е интервалът по окръжността от k до k + n включително, като при преминаване на 2n + 1 се продължава от 1. Интервалът е магически, ако съдържа строго повече от половината отбелязани числа. Докажете, че следните твърдения са равносилни.\n1. Поне n + 1 интервала са магически.\n2. Броят на отбелязаните числа е нечетен.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Твърденията са равносилни.",
+      "solution": "Нека са отбелязани m числа. Интервалите \\(I_i\\) и \\(I_{i+n}\\) покриват окръжността и имат точно една обща позиция. Значи сборът на броевете отбелязани числа в тях е m или m + 1. При нечетно m на всеки немагически интервал така се съпоставя магически. При четно m на всеки магически се съпоставя немагически. Отместването с n е биекция, затова в първия случай поне n + 1 интервала са магически, а във втория поне n + 1 са немагически."
+    },
+    {
+      "id": "EMC-2024-MAIN-SENIOR-03",
+      "title": "Полуокръжност и успоредник",
+      "type": "geometry",
+      "topic": "Планиметрия – полуокръжност и успоредник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ω е полуокръжност с диаметър AB и M е средата на AB. Точките X и Y са в същата полуравнина спрямо AB като ω, а AMXY е успоредник. Нека I е центърът на вписаната в MXY окръжност. Правите MX и MY пресичат ω съответно в C и D. Нека T е пресечната точка на AC и BD. Правата MT пресича XY в E. Ако P е пресечната точка на EI и AB, а Q е проекцията на E върху AB, докажете, че M е средата на PQ.",
+      "responseType": "written",
+      "images": [],
+      "answer": "M е средата на PQ.",
+      "solution": "Окръжността през C, D и T се допира до MX и MY. За първата допирателна използваме насочените ъгли ∠MCT = ∠MCA = ∠CAM = ∠CAB = ∠CDB = ∠CDT, а за втората аналогично. Инверсията с център T и степен, равна на степента на T спрямо ω, разменя C с A и D с B. Окръжността CDT се преобразува в AB, затова допирателната ѝ в T е успоредна на AB и XY. Хомотетия с център M, която изпраща тази допирателна в XY, показва, че E е допирната точка на външновписаната срещу M окръжност. Нека N е петата на височината от M. По свойството на допирната точка на външновписаната окръжност EI минава през средата Z на MN. От еднаквите триъгълници MPZ и NEZ следва MP = NE, а NE = MQ от правоъгълника MNEQ. Точките P и Q са от различни страни на M."
+    },
+    {
+      "id": "EMC-2024-MAIN-SENIOR-04",
+      "title": "Функция върху положителните реални числа",
+      "type": "algebra",
+      "topic": "Функции и графики – функция върху положителните реални числа",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички функции f от положителните реални числа в положителните реални числа, за които f(x + yf(x)) = xf(1 + y) при всички положителни реални x и y.",
+      "responseType": "written",
+      "images": [],
+      "answer": "f(x) = x.",
+      "solution": "За x > 1 имаме f(x) ≥ 1, иначе при y = (1 − x)/(f(x) − 1) двата аргумента съвпадат и x = 1. За t > 1 вземаме 1 < x < t и y = (t − x)/f(x). Тогава f(t) ≥ x > 1. Ако f(t) < t за някое t > 0, същата замяна с x = f(t) дава f(1 + y) = 1, невъзможно. Следователно f(x) ≥ x. От условието получаваме \\(f(x)/x\\le(f(1+y)-1)/y\\) за всички x, y. Значи числото C = sup {f(x)/x ∣ x > 0} е крайно и f(t) ≥ 1 + C(t − 1) при t > 1. Фиксираме x и за големи y имаме \\(1+C(x+yf(x)-1)\\le xf(1+y)\\le xC(1+y)\\). Делим на Cy и оставяме y да расте неограничено. Получаваме f(x) ≤ x, т.е. f(x) = x, което удовлетворява условието."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EMC-2024-MAIN-JUNIOR-01",
+      "paperId": "EMC-2024-MAIN-JUNIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Junior, № 1, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2024/Junior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c5d18610be796b5e3ccb90d7e0886f9fd624b27cb70e347d0e6d73e7c20451ad"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2024/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8870815b6316e1c29f0d557500098994d808107119264bcf6c9d154501789abf"
+        }
+      ],
+      "credit": "Kai Chen · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2024-MAIN-JUNIOR-02",
+      "paperId": "EMC-2024-MAIN-JUNIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Junior, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2024/Junior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c5d18610be796b5e3ccb90d7e0886f9fd624b27cb70e347d0e6d73e7c20451ad"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2024/Junior/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8870815b6316e1c29f0d557500098994d808107119264bcf6c9d154501789abf"
+        }
+      ],
+      "credit": "Ognjen Tešić · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2024-MAIN-JUNIOR-03",
+      "paperId": "EMC-2024-MAIN-JUNIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Junior, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2024/Junior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c5d18610be796b5e3ccb90d7e0886f9fd624b27cb70e347d0e6d73e7c20451ad"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 3, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2024/Junior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8870815b6316e1c29f0d557500098994d808107119264bcf6c9d154501789abf"
+        }
+      ],
+      "credit": "Weihua Wang · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2024-MAIN-JUNIOR-04",
+      "paperId": "EMC-2024-MAIN-JUNIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Junior, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2024/Junior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c5d18610be796b5e3ccb90d7e0886f9fd624b27cb70e347d0e6d73e7c20451ad"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 4, с. 5–6",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2024/Junior/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8870815b6316e1c29f0d557500098994d808107119264bcf6c9d154501789abf"
+        }
+      ],
+      "credit": "Stijn Cambie / Mohammad Javad Moghaddas Mehr · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2024-MAIN-SENIOR-01",
+      "paperId": "EMC-2024-MAIN-SENIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Senior, № 1, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2024/Senior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "cb3ba706c35c93d8750ed45e752794d3bc5a3c9d1f0b9f5ca41fd740dc87ee55"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2024/Senior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "dcf602315a0338aa633b7c44374a40bd6ae69530b92ae819425af5e22bbb2640"
+        }
+      ],
+      "credit": "Oleksii Masalitin · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2024-MAIN-SENIOR-02",
+      "paperId": "EMC-2024-MAIN-SENIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Senior, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2024/Senior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "cb3ba706c35c93d8750ed45e752794d3bc5a3c9d1f0b9f5ca41fd740dc87ee55"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 2, с. 3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2024/Senior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "dcf602315a0338aa633b7c44374a40bd6ae69530b92ae819425af5e22bbb2640"
+        }
+      ],
+      "credit": "Andrei Constantinescu · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2024-MAIN-SENIOR-03",
+      "paperId": "EMC-2024-MAIN-SENIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Senior, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2024/Senior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "cb3ba706c35c93d8750ed45e752794d3bc5a3c9d1f0b9f5ca41fd740dc87ee55"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 3, с. 4",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2024/Senior/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "dcf602315a0338aa633b7c44374a40bd6ae69530b92ae819425af5e22bbb2640"
+        }
+      ],
+      "credit": "Michal Pecho · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2024-MAIN-SENIOR-04",
+      "paperId": "EMC-2024-MAIN-SENIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Senior, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2024/Senior/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "cb3ba706c35c93d8750ed45e752794d3bc5a3c9d1f0b9f5ca41fd740dc87ee55"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 4, с. 5–6",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2024/Senior/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "dcf602315a0338aa633b7c44374a40bd6ae69530b92ae819425af5e22bbb2640"
+        }
+      ],
+      "credit": "Ioannis Galamatis · Mladi nadareni matematičari „Marin Getaldić“"
+    }
+  ]
+}

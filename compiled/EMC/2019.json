@@ -1,0 +1,390 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EMC",
+  "year": 2019,
+  "problems": [
+    {
+      "id": "EMC-2019-MAIN-JUNIOR-01",
+      "title": "Означения на естествените числа",
+      "type": "extrema",
+      "topic": "Доказателства и стратегии – означения на естествените числа",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Всяко положително цяло число е означено с число от множеството {0, 1, 2} по следното правило: ако положителното цяло число k е означено с j, то числото k + j е означено с 0. Нека S е сборът на означенията на първите 2019 положителни цели числа. Намерете най-голямата възможна стойност на S.",
+      "responseType": "written",
+      "images": [],
+      "answer": "2021",
+      "solution": "Нека a, b и c са броевете съответно на двойките, единиците и нулите сред първите 2019 означения. За всяка двойка до позиция 2017 има отделна нула две места по-нататък. Следователно a ≤ c + 2 и S = 2a + b ≤ a + b + c + 2 = 2021.\n\nЗаписваме три пъти блока 210, после 502 пъти блока 2200 и накрая 22, последвано от безкрайно много нули. Правилото е изпълнено. Първите 9 + 2008 + 2 = 2019 означения имат сбор 9 + 2008 + 4 = 2021."
+    },
+    {
+      "id": "EMC-2019-MAIN-JUNIOR-02",
+      "title": "Неравенство за рекурентна редица",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – неравенство за рекурентна редица",
+      "problemTypes": [
+        "E2",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Редицата \\(x_1,x_2,x_3,\\ldots\\) е определена чрез \\(x_1=\\sqrt2\\) и \\(x_{n+1}=x_n+\\frac1{x_n}\\) за \\(n\\in\\mathbb N\\). Докажете неравенството \\[\\frac{x_1^2}{2x_1x_2-1}+\\frac{x_2^2}{2x_2x_3-1}+\\cdots+\\frac{x_{2018}^2}{2x_{2018}x_{2019}-1}+\\frac{x_{2019}^2}{2x_{2019}x_{2020}-1}>\\frac{2019^2}{x_{2019}^2+\\frac1{x_{2019}^2}}.\\]",
+      "responseType": "written",
+      "images": [],
+      "answer": "Неравенството е строго.",
+      "solution": "Имаме \\(x_{n+1}^2-x_n^2=2+\\frac1{x_n^2}\\) и \\(2x_nx_{n+1}-1=2x_n^2+1\\). Значи n-тото събираемо е \\(\\frac1{x_{n+1}^2-x_n^2}\\).\n\nОт неравенството между средноаритметичното и среднохармоничното за положителните разлики получаваме \\[\\sum_{n=1}^{2019}\\frac1{x_{n+1}^2-x_n^2}>\\frac{2019^2}{x_{2020}^2-x_1^2}=\\frac{2019^2}{x_{2019}^2+\\frac1{x_{2019}^2}}.\\] Равенството е невъзможно, защото още първите две разлики са различни."
+    },
+    {
+      "id": "EMC-2019-MAIN-JUNIOR-03",
+      "title": "Успоредни хорди и центрове на окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – успоредни хорди и центрове на окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Около триъгълника ABC е описана окръжност ω. През B и C са прекарани съответно правите \\(l_B\\) и \\(l_C\\), като \\(l_B\\parallel l_C\\). Вторите им пресечни точки с ω са съответно D и E. Нека D и E са в същата полуравнина относно BC като A. Правата DA пресича \\(l_C\\) във F, а EA пресича \\(l_B\\) в G. Нека O, O₁ и O₂ са центровете на описаните окръжности съответно на ABC, ADG и AEF, а P е центърът на описаната окръжност на OO₁O₂. Докажете, че \\(l_B\\parallel OP\\parallel l_C\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2019-MAIN-JUNIOR-03.png",
+          "role": "solution",
+          "width": 1208,
+          "height": 1200,
+          "alt": "Успоредните хорди BD и CE, триъгълниците ADG и AEF и центровете O, O₁, O₂ и P."
+        }
+      ],
+      "answer": "\\(l_B\\parallel OP\\parallel l_C\\).",
+      "solution": "Използваме насочени ъгли по модул 180°. Централите OO₁ и OO₂ са перпендикулярни на общите хорди AD и AE. По теоремата за ъгъл между допирателна и хорда в окръжността на ADG имаме ∠(O₁A, O₁O) = ∠(GA, GD) = ∠(AE, BD), понеже двете прави в първия ъгъл са перпендикулярни съответно на допирателната в A и на AD. Аналогично ∠(O₂A, O₂O) = ∠(AD, CE).\n\nРазликата на тези ъгли е ∠(AE, AD), защото BD ∥ CE. Тя е равна и на ∠(O₂O, O₁O), следователно A, O₁ и O₂ лежат на една права. Ако t е допирателната в O към окръжността на OO₁O₂, то ∠(t, OO₁) = ∠(O₂O, O₂O₁) = ∠(CE, AD). Понеже OO₁ ⟂ AD, получаваме t ⟂ CE и OP ∥ CE ∥ BD.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2019-MAIN-JUNIOR-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2019-MAIN-JUNIOR-04",
+      "title": "Периодичност на рационална редица",
+      "type": "patterns",
+      "topic": "Редици и закономерности – периодичност на рационална редица",
+      "problemTypes": [
+        "B1",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека u е положително рационално число, а m е положително цяло число. Определяме редицата \\(q_1,q_2,\\ldots\\) с \\(q_1=u\\) и следното правило за \\(n\\ge2\\). Ако \\(q_{n-1}=\\frac ab\\) за взаимно прости положителни цели числа a и b, то \\(q_n=\\frac{a+mb}{b+1}\\). Намерете всички положителни цели числа m, за които при всяко положително рационално число u редицата е периодична от някой член нататък. Това означава, че съществуват положителни цели числа c и t, за които \\(q_n=q_{n+t}\\) за всяко \\(n\\ge c\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всички нечетни положителни цели числа m.",
+      "solution": "Пишем членовете като несъкратими дроби. За четно m вземаме u = 1. По индукция \\(q_n=(1+mn(n-1)/2)/n\\). Числителят дава остатък 1 при деление на n, затова съкращаване няма и знаменателите растат неограничено.\n\nПри нечетно m във всеки четири последователни прехода има съкращаване. Наистина, без съкращаване знаменателят сменя четността си на всяка стъпка. След две стъпки тя се възстановява, но числителят нараства с m(2b + 1), т.е. сменя четността си. Така сред четири поредни получени двойки има една с четни числител и знаменател, което е невъзможно.\n\nЗа четири стъпки от знаменател b получаваме най-много b/2 + 4, защото поне веднъж делим поне на 2, а всяка стъпка добавя 1. Значи знаменателите са ограничени, например от B = max(b₁, 8) + 3. Аналогично за четири стъпки от числител a получаваме най-много a/2 + 4mB. Следователно и числителите са ограничени. Има само краен брой възможни дроби. При повторение на дроб правилото възпроизвежда цялата следваща редица."
+    },
+    {
+      "id": "EMC-2019-MAIN-SENIOR-01",
+      "title": "Сбор на два делителя",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – сбор на два делителя",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "За положителни цели числа a и b нека \\(\\gcd(a,b)\\) означава най-големия им общ делител. Намерете всички двойки положителни цели числа (m, n), за които при всеки две положителни цели числа x и y, такива че \\(x\\mid m\\) и \\(y\\mid n\\), е изпълнено \\(\\gcd(x+y,mn)>1\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Няма такива двойки.",
+      "solution": "За произволни m и n избираме x = m, а за y вземаме произведението на всички различни прости делители на n, които не делят m. При празно произведение y = 1. Тогава y дели n. Всеки прост делител на mn дели точно едно от x и y и затова не дели x + y. Следователно най-големият общ делител на x + y и mn е 1."
+    },
+    {
+      "id": "EMC-2019-MAIN-SENIOR-02",
+      "title": "Красота на изпъкнала дъска",
+      "type": "extrema",
+      "topic": "Комбинации и разположения – красота на изпъкнала дъска",
+      "problemTypes": [
+        "D2",
+        "B2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n е положително цяло число. Дъска n × n от n² единични квадратчета, всяко оцветено в черно или бяло, наричаме изпъкнала, ако за всяко черно квадратче квадратчето непосредствено вляво от него (ако съществува) и квадратчето непосредствено над него (ако съществува) също са черни. Красотата на дъската е броят на двойките нейни квадратчета (u, v), в които u е черно, v е бяло и двете са в един ред или един стълб. Намерете най-голямата възможна красота на изпъкнала дъска n × n.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(\\frac{n^3-n}3\\)",
+      "solution": "Нека \\(a_i\\) е броят на черните квадратчета в ред i отгоре надолу и \\(a_{n+1}=0\\). Черните квадратчета във всеки ред са в началото му, като \\(a_1\\ge\\cdots\\ge a_n\\). Точно \\(a_i-a_{i+1}\\) стълба имат по i черни квадратчета. Затова красотата е \\[\\sum_{i=1}^n\\big(a_i(n-a_i)+(a_i-a_{i+1})i(n-i)\\big)=\\sum_{i=1}^na_i(2n+1-2i-a_i).\\]\n\nЗа целочислено \\(a_i\\) максимумът на съответния квадратен тричлен се достига при \\(a_i=n-i\\) или \\(n+1-i\\). Изборът \\(a_i=n+1-i\\) за всички редове дава изпъкнала дъска с красота \\(\\sum_{k=1}^n k(k-1)=(n^3-n)/3\\)."
+    },
+    {
+      "id": "EMC-2019-MAIN-SENIOR-03",
+      "title": "Ортоцентър и допирни точки",
+      "type": "geometry",
+      "topic": "Планиметрия – ортоцентър и допирни точки",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В остроъгълен триъгълник ABC с AB ≠ AC нека I и O са центровете съответно на вписаната и описаната окръжност. Вписаната окръжност се допира до BC, CA и AB съответно в D, E и F. Докажете, че ако правата през I, успоредна на EF, правата през D, успоредна на AO, и височината от A се пресичат в една точка, то тази точка е ортоцентърът на триъгълника ABC.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2019-MAIN-SENIOR-03.png",
+          "role": "solution",
+          "width": 1086,
+          "height": 764,
+          "alt": "Вписаната окръжност, диаметърът TD и успоредникът AHDT. Точките A, T, O и D₁ са колинеарни."
+        }
+      ],
+      "answer": "Общата точка е ортоцентърът на ABC.",
+      "solution": "Нека H е общата точка, а T е втората пресечна точка на DI с вписаната окръжност. От AE = AF и IE = IF имаме AI ⟂ EF, значи IH ⟂ AI. Правата AI е ъглополовяща и на ∠HAO, защото ∠BAH = ∠OAC = 90° − ∠ABC. Следователно образът на H при отражение в AI лежи на AO и е симетричен на H спрямо I. Същата централна симетрия изпраща D в T. Поради HD ∥ AO следва T ∈ AO. Значи AHDT е успоредник и AH = DT.\n\nНека D₁ е допирната точка на външновписаната срещу A окръжност с BC. Хомотетията с център A, която изпраща вписаната окръжност в нея, изпраща T в D₁, защото и двете точки са най-високите по посока от BC към A. От равните допирателни BD = CD₁ = (AB + BC − AC)/2, т.е. средата M на BC е среда на DD₁. Понеже OM ∥ DT и O лежи на TD₁, имаме AH = DT = 2OM.\n\nВземаме O за начало на векторите. От успоредника \\(\\overrightarrow{AH}=2\\overrightarrow{OM}=\\overrightarrow{OB}+\\overrightarrow{OC}\\). Тогава \\(\\overrightarrow{BH}=\\overrightarrow{OA}+\\overrightarrow{OC}\\) е перпендикулярен на \\(\\overrightarrow{AC}=\\overrightarrow{OC}-\\overrightarrow{OA}\\), защото OA = OC. Следователно H е ортоцентърът.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2019-MAIN-SENIOR-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2019-MAIN-SENIOR-04",
+      "title": "Функционално уравнение и инективност",
+      "type": "algebra",
+      "topic": "Функции и графики – функционално уравнение и инективност",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички функции \\(f:\\mathbb R\\to\\mathbb R\\), за които \\[f(x)+f(yf(x)+f(y))=f(x+2f(y))+xy\\] за всички реални числа x и y.",
+      "responseType": "written",
+      "images": [],
+      "answer": "f(x) = x + 1 за всяко реално x.",
+      "solution": "Нека P(x, y) означава даденото равенство и a = f(0). Ако f(x) = f(y) = t, изваждаме P(x, y) от P(x, x) и получаваме f(xt + t) − f(yt + t) = x(x − y). След размяна на x и y и събиране излиза (x − y)² = 0. Значи f е инективна.\n\nОт P(x, 0) следва f(x + 2a) = f(x) + f(a), в частност f(−a) = 0. От P(x, −a) имаме f(−af(x)) = −ax, което при x = −a дава a = a². Ако a = 0, от P(0, y) и инективността следва f(y) = 2f(y) за всяко y, невъзможно. Затова a = 1 и f(−f(x)) = −x показва, че f е сюрективна.\n\nВ P(x + 2, y) използваме f(x + 2) = f(x) + f(1) и изваждаме P(x, y). При z = yf(x) + f(y) получаваме f(z + yf(1)) = f(z) + 2y. За y ≠ 0 можем да изберем x така, че z = 0. Следователно f(yf(1)) = 1 + 2y, което важи и за y = 0. При y = −1/2 инективността и f(−1) = 0 дават f(1) = 2. Така f(2y) = 1 + 2y. Прякото заместване на f(x) = x + 1 дава и от двете страни x + xy + 2y + 3."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EMC-2019-MAIN-JUNIOR-01",
+      "paperId": "EMC-2019-MAIN-JUNIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2019/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "64c9bfbf23a3e41636d0bef53dcebc0ccba44b693c62592ec2983e748dbeba72"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2019/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "38288fdb187bf824c2892dcd8fec44a253b174e2a8dd8940dc4c4ffebf5128b8"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2019-MAIN-JUNIOR-02",
+      "paperId": "EMC-2019-MAIN-JUNIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Junior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2019/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "64c9bfbf23a3e41636d0bef53dcebc0ccba44b693c62592ec2983e748dbeba72"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 2, с. 3–5",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2019/Junior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "38288fdb187bf824c2892dcd8fec44a253b174e2a8dd8940dc4c4ffebf5128b8"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2019-MAIN-JUNIOR-03",
+      "paperId": "EMC-2019-MAIN-JUNIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Junior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2019/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "64c9bfbf23a3e41636d0bef53dcebc0ccba44b693c62592ec2983e748dbeba72"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 3, с. 6–7",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2019/Junior/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "38288fdb187bf824c2892dcd8fec44a253b174e2a8dd8940dc4c4ffebf5128b8"
+        }
+      ],
+      "credit": "Stefan Lozanovski · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2019-MAIN-JUNIOR-04",
+      "paperId": "EMC-2019-MAIN-JUNIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Junior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2019/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "64c9bfbf23a3e41636d0bef53dcebc0ccba44b693c62592ec2983e748dbeba72"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 4, с. 8",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2019/Junior/sol#page=8",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "38288fdb187bf824c2892dcd8fec44a253b174e2a8dd8940dc4c4ffebf5128b8"
+        }
+      ],
+      "credit": "Petar Nizić-Nikolac · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2019-MAIN-SENIOR-01",
+      "paperId": "EMC-2019-MAIN-SENIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Senior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2019/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f20a856f5b6c546dd97fe1111f367116b2925bc9f01e5c6d906d09bb80d1ec6"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2019/Senior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7cfc840f0b085862071e40a52a86da50da33a7366999960bddcfdc7eebae7618"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2019-MAIN-SENIOR-02",
+      "paperId": "EMC-2019-MAIN-SENIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Senior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2019/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f20a856f5b6c546dd97fe1111f367116b2925bc9f01e5c6d906d09bb80d1ec6"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 2, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2019/Senior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7cfc840f0b085862071e40a52a86da50da33a7366999960bddcfdc7eebae7618"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2019-MAIN-SENIOR-03",
+      "paperId": "EMC-2019-MAIN-SENIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Senior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2019/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f20a856f5b6c546dd97fe1111f367116b2925bc9f01e5c6d906d09bb80d1ec6"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 3, с. 5–6",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2019/Senior/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7cfc840f0b085862071e40a52a86da50da33a7366999960bddcfdc7eebae7618"
+        }
+      ],
+      "credit": "Petar Nizić-Nikolac · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2019-MAIN-SENIOR-04",
+      "paperId": "EMC-2019-MAIN-SENIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Senior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2019/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f20a856f5b6c546dd97fe1111f367116b2925bc9f01e5c6d906d09bb80d1ec6"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 4, с. 7",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2019/Senior/sol#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7cfc840f0b085862071e40a52a86da50da33a7366999960bddcfdc7eebae7618"
+        }
+      ],
+      "credit": "Adrian Beker · Mladi nadareni matematičari „Marin Getaldić“"
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EMC",
+  "year": 2022,
+  "problems": [
+    {
+      "id": "EMC-2022-MAIN-JUNIOR-01",
+      "title": "Делители и разлики на квадрати",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – делители и разлики на квадрати",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички цели положителни числа n, за които съществуват три техни положителни делителя a > b > c, такива че a² − b², b² − c² и a² − c² също са делители на n.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всички положителни кратни на 60.",
+      "solution": "При 60 | n можем да изберем 4, 2 и 1, защото и трите разлики 12, 3 и 15 делят 60. Обратно, две от числата са с еднаква четност и разликата на квадратите им се дели на 4. Ако никое число не се дели на 3, всички квадрати дават остатък 1 по модул 3. Ако никое не се дели на 5, три квадрата дават само два възможни остатъка 1 и 4 по модул 5. Така и 3, и 5 делят някое от числата или разлика на квадрати. Следователно 60 | n."
+    },
+    {
+      "id": "EMC-2022-MAIN-JUNIOR-02",
+      "title": "Цяла част на разлика от квадрати",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – цяла част на разлика от квадрати",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички двойки положителни реални числа (x, y), за които xy е цяло число и x + y = ⌊x² − y²⌋. С ⌊z⌋ се означава най-голямото цяло число, което не надхвърля z. Например ⌊17⌋ = 17, ⌊8,2⌋ = 8 и ⌊−5,4⌋ = −6.",
+      "responseType": "written",
+      "images": [],
+      "answer": "(n + 1, n) за всяко цяло n ≥ 1.",
+      "solution": "Имаме x > y. Числата a = x + y и D = (x − y)² = a² − 4xy са цели положителни, а a = ⌊a√D⌋. Остатъкът на D при деление на 4 е 0 или 1. При D > 1 следва D ≥ 4, откъдето a ≥ 2a, невъзможно. Затова x − y = 1 и xy = (a² − 1)/4 е цяло число, така че a е нечетно. При a = 2n + 1 получаваме (n + 1, n). Всички тези двойки изпълняват равенството."
+    },
+    {
+      "id": "EMC-2022-MAIN-JUNIOR-03",
+      "title": "Хомотетия и вписана окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – хомотетия и вписана окръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В остроъгълен триъгълник ABC имаме BC < AC. Вписаната окръжност τ с център I се допира до BC и AC съответно в D и E. Точката M от τ е такава, че BM ∥ DE и M и B са от една и съща страна на ъглополовящата на ∠BCA. Правите BM и CM пресичат τ за втори път съответно във F и H. Точката J лежи на правата AC и JM ∥ EH. Правата JF пресича τ за втори път в K. Докажете, че ME и KH са успоредни.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2022-MAIN-JUNIOR-03.png",
+          "role": "solution",
+          "width": 951,
+          "height": 920,
+          "alt": "Окръжността τ, правите през J и построенията в триъгълника ABC."
+        }
+      ],
+      "answer": "ME ∥ KH.",
+      "solution": "Нека T е втората пресечна точка на CF с τ. Хордите FM и DE са успоредни, затова симетрията спрямо ъглополовящата при C разменя M и F, както и H и T. Хомотетията с център C, която праща H в M, праща T във F и E в J поради EH ∥ JM. Следователно CJ е допирателна към описаната около MFJ окръжност. От теоремата за ъгъл между допирателна и хорда и вписаните ъгли получаваме ∠EMH = ∠CEH = ∠CJM = 180° − ∠MFJ = ∠KFM = ∠MHK. Оттук ME ∥ KH.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2022-MAIN-JUNIOR-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2022-MAIN-JUNIOR-04",
+      "title": "Семейство от подмножества",
+      "type": "counting",
+      "topic": "Комбинации и разположения – семейство от подмножества",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека X = {1, 2, …, 300}. Наричаме семейство F от различни подмножества на X, включително евентуално празното множество, хубаво, ако за всеки три не непременно различни множества A, B, C от F най-много три от осемте сечения \\(U\\cap V\\cap W\\), където \\(U\\in\\{A,\\overline A\\}\\), \\(V\\in\\{B,\\overline B\\}\\), \\(W\\in\\{C,\\overline C\\}\\), са непразни. Тук \\(\\overline S=X\\setminus S\\). Колко най-много множества може да съдържа хубаво семейство?",
+      "responseType": "written",
+      "images": [],
+      "answer": "8.",
+      "solution": "Разделяме X на три непразни части и вземаме всичките осем обединения на части, включително ∅. Обратно, можем да добавим допълненията, защото те само разменят сеченията. При повече от осем множества избираме пет, съдържащи 1, и записваме характеристичните им колони. Във всеки три колони има най-много три различни реда. Ако в ред има 110 в някакви три колони, то има и 111 (за елемента 1), както и ред с различни първи две цифри, понеже колоните са различни. Значи една от първите две колони се състои само от единици. Махаме такава колона, ако я има, и оставяме четири от останалите. Всеки ред сега има 0, 1 или 4 единици. За да са различни колоните, трябва да се срещат поне три от четирите реда с една единица. В съответните три колони заедно със 111 получаваме четири различни реда, което е невъзможно."
+    },
+    {
+      "id": "EMC-2022-MAIN-SENIOR-01",
+      "title": "Игра с оцветяване на върхове",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – игра с оцветяване на върхове",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Нека n ≥ 3 е цяло число. Алиса и Боб се редуват да оцветяват върховете на правилен n-ъгълник. Алиса започва. Отначало всички върхове са неоцветени и двамата имат по 0 точки. На своя ход играчът оцветява един неоцветен връх V и получава k точки, където k е броят на вече оцветените съседи на V (0, 1 или 2). Когато всички върхове са оцветени, печели играчът с повече точки. При равенство няма победител. Определете за кои n ≥ 3 Алиса има печеливша стратегия и за кои Боб има печеливша стратегия.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Алиса печели при нечетно n, Боб при четно n.",
+      "solution": "При четно n Боб избира ос през средите на две срещуположни страни и отговаря с огледалния на избрания от Алиса връх. Преди всяка двойка ходове оцветяването е симетрично. Двамата получават еднакво точки освен при краищата на пресечените от оста страни, където Боб получава по една точка повече за новия съсед. Боб печели с 2 точки. При нечетно n Алиса оцветява произволен връх, после отговаря огледално спрямо оста през него и средата на срещуположната страна. По същата причина тя печели с 1 точка."
+    },
+    {
+      "id": "EMC-2022-MAIN-SENIOR-02",
+      "title": "Произведение с условие за делимост",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – произведение с условие за делимост",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Наричаме цялото положително число n хубаво, ако съществуват цяло положително k и не непременно различни цели положителни числа \\(d_1,\\ldots,d_k\\), за които \\(n=d_1d_2\\cdots d_k\\) и \\(d_i^2\\mid n+d_i\\) за всяко \\(i=1,\\ldots,k\\).\nа) Има ли безброй много хубави числа?\nб) Има ли хубаво число, по-голямо от 1, което е точен квадрат?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Да. б) Не.",
+      "solution": "а) Числото 1 е хубаво. Ако n е хубаво, добавяме множителя n + 1. За старите множители \\(d_i^2\\mid n^2+n+d_i\\), а \\(n(n+1)+(n+1)=(n+1)^2\\). Така получаваме все по-големи хубави числа.\nб) Махаме единиците. Ако n > 1 е квадрат, един множител не стига, тъй като n² не дели 2n при n ≥ 4. От \\(d_i\\mid n/d_i+1\\) следва, че множителите са два по два взаимно прости, значи са различни квадрати. Умножаваме условията и разкриваме скобите по модул \\(n^2\\). Остават \\(n+\\sum n^2/d_i\\), откъдето \\(1/n+\\sum 1/d_i\\) е цяло число. Но обратните стойности на различни квадрати над 1 имат сбор под 1, тъй като \\(1/j^2<1/(j-1)-1/j\\) за j ≥ 2. Противоречие."
+    },
+    {
+      "id": "EMC-2022-MAIN-SENIOR-03",
+      "title": "Функционално уравнение с кубове",
+      "type": "algebra",
+      "topic": "Функции и графики – функционално уравнение с кубове",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички функции f от множеството на реалните числа в себе си, за които f(x³) + f(y)³ + f(z)³ = 3xyz за всички реални x, y, z с x + y + z = 0.",
+      "responseType": "written",
+      "images": [],
+      "answer": "f(x) = x за всяко реално x.",
+      "solution": "От тройките (0, 0, 0), (0, y, −y) и (x, −x, 0) последователно следват f(0) = 0, нечетност и f(x³) = f(x)³. При z = −x − y получаваме f(x + y)³ = f(x)³ + f(y)³ + 3xy(x + y). Значи \\(g(x)=f(x)^3-x^3\\) е адитивна и \\(f(nx)^3=n^3x^3+ng(x)\\) за всяко положително цяло n. Понеже \\(f((nx)^3)^3=f(nx)^9\\), имаме \\(n^9x^9+n^3g(x^3)=(n^3x^3+ng(x))^3\\). Двата полинома съвпадат за безброй стойности на n. Сравняваме коефициентите на \\(n^7\\) и получаваме \\(3x^6g(x)=0\\), т.е. f(x) = x. Проверката следва от x³ + y³ + z³ = 3xyz при x + y + z = 0."
+    },
+    {
+      "id": "EMC-2022-MAIN-SENIOR-04",
+      "title": "Смесено вписани окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – смесено вписани окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Точките A, B, C, D и E лежат в този ред по часовниковата стрелка върху окръжност τ, като AB ∥ CE и ∠ABC > 90°. Окръжността k се допира до AD, CE и τ, като допирната точка с τ е върху дъгата ED, която не съдържа A, B и C. Допирателната към k през A, различна от AD, пресича τ за втори път във F. Докажете, че съществува окръжност, допираща се до BD, BF, CE и τ.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2022-MAIN-SENIOR-04.png",
+          "role": "solution",
+          "width": 893,
+          "height": 494,
+          "alt": "Вписаните окръжности на ABD и ABC и пресечната точка T на общите допирателни."
+        },
+        {
+          "assetId": "EMC-2022-MAIN-SENIOR-04-2.png",
+          "role": "solution",
+          "width": 893,
+          "height": 791,
+          "alt": "Средите P и Q на дъгите AB и центровете на четирите окръжности."
+        },
+        {
+          "assetId": "EMC-2022-MAIN-SENIOR-04-3.png",
+          "role": "solution",
+          "width": 893,
+          "height": 608,
+          "alt": "Образите на двете допирни точки при хомотетиите от D и C."
+        },
+        {
+          "assetId": "EMC-2022-MAIN-SENIOR-04-4.png",
+          "role": "solution",
+          "width": 893,
+          "height": 737,
+          "alt": "Двете смесено вписани окръжности при A и B и общата допирателна CE."
+        },
+        {
+          "assetId": "EMC-2022-MAIN-SENIOR-04-5.png",
+          "role": "solution",
+          "width": 892,
+          "height": 870,
+          "alt": "Построенията от второто решение с допирните точки и правата AX."
+        }
+      ],
+      "answer": "Търсената е смесено вписаната при B окръжност на триъгълника BDF.",
+      "solution": "Използваме лемата от първото решение. В помощния вписан четириъгълник ABCD другата обща външна допирателна ℓ към вписаните окръжности на ABD и ABC е успоредна на CD. Действително, центровете I₁, I₂ лежат на една окръжност с A и B, защото ∠AI₁B = ∠AI₂B. Правата I₁I₂ разполовява ъгъла между AB и ℓ. От вписаните ъгли и ъглополовящите при A и B той е ∠DAB − ∠ABC, равен на ъгъла между AB и CD.\nНека P и Q са средите на дъгите AB съответно със и без C и D. За всеки от двата триъгълника означаваме с I, r вписания център и радиус, а с J, ρ центъра и радиуса на окръжността, допираща се до бедрата при върха и вътрешно до τ в T. Използваме свойството на смесено вписаната окръжност, че P, I, T са колинеарни. През J строим успоредна на PT до пресичането ѝ с PQ в R. От равнобедрения трапец TJRP и подобието QJR ∼ QIP следва PR = JT = ρ и IJ/ρ = QI/QP. Но QI = QA и при двата триъгълника. При равните ъгли θ при D и C имаме \\(r/\\rho=1-(IJ/\\rho)\\sin(\\theta/2)\\). Затова двете хомотетии с центрове D и C, пращащи вписаните окръжности в смесено вписаните, имат един и същ коефициент. Понеже ℓ ∥ CD, образите на ℓ съвпадат и са успоредни на CD.\nПрилагаме лемата с обща основа DF и върхове A и B от условието. Допирателната към k откъм AB, успоредна на AB, е именно CE. Тя се допира и до смесено вписаната при B окръжност. Последният чертеж е към втория начин в оригинала.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2022-MAIN-SENIOR-04.png",
+            "EMC-2022-MAIN-SENIOR-04-2.png",
+            "EMC-2022-MAIN-SENIOR-04-3.png",
+            "EMC-2022-MAIN-SENIOR-04-4.png",
+            "EMC-2022-MAIN-SENIOR-04-5.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EMC-2022-MAIN-JUNIOR-01",
+      "paperId": "EMC-2022-MAIN-JUNIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2022/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b226c99b5a6ff7c27e4f068773a1a775a91b82ce5b616a1430aa0f2adeb44461"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2022/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "239881da41928d1ff2d5344ef2f79f41cc99f657869a1640f24a157924dd91aa"
+        }
+      ],
+      "credit": "Kims Georgs Pavlovs · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2022-MAIN-JUNIOR-02",
+      "paperId": "EMC-2022-MAIN-JUNIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Junior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2022/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b226c99b5a6ff7c27e4f068773a1a775a91b82ce5b616a1430aa0f2adeb44461"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 2, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2022/Junior/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "239881da41928d1ff2d5344ef2f79f41cc99f657869a1640f24a157924dd91aa"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2022-MAIN-JUNIOR-03",
+      "paperId": "EMC-2022-MAIN-JUNIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Junior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2022/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b226c99b5a6ff7c27e4f068773a1a775a91b82ce5b616a1430aa0f2adeb44461"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 3, с. 4–5",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2022/Junior/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "239881da41928d1ff2d5344ef2f79f41cc99f657869a1640f24a157924dd91aa"
+        }
+      ],
+      "credit": "Steve Vo Dinh · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2022-MAIN-JUNIOR-04",
+      "paperId": "EMC-2022-MAIN-JUNIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Junior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2022/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b226c99b5a6ff7c27e4f068773a1a775a91b82ce5b616a1430aa0f2adeb44461"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 4, с. 6–8",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2022/Junior/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "239881da41928d1ff2d5344ef2f79f41cc99f657869a1640f24a157924dd91aa"
+        }
+      ],
+      "credit": "Miroslav Marinov · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2022-MAIN-SENIOR-01",
+      "paperId": "EMC-2022-MAIN-SENIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Senior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2022/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "aa78d8e0c5515fed01839d262026e4e990a6631d2f66bbb790e38d4aca9ad702"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 1, с. 1–3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2022/Senior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "215818d96487f02e7e3493d910dd74b91d21efb402d360cf6a08aaac1b945499"
+        }
+      ],
+      "credit": "Josip Pupić · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2022-MAIN-SENIOR-02",
+      "paperId": "EMC-2022-MAIN-SENIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Senior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2022/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "aa78d8e0c5515fed01839d262026e4e990a6631d2f66bbb790e38d4aca9ad702"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 2, с. 4–5",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2022/Senior/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "215818d96487f02e7e3493d910dd74b91d21efb402d360cf6a08aaac1b945499"
+        }
+      ],
+      "credit": "Ivan Novak · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2022-MAIN-SENIOR-03",
+      "paperId": "EMC-2022-MAIN-SENIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Senior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2022/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "aa78d8e0c5515fed01839d262026e4e990a6631d2f66bbb790e38d4aca9ad702"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 3, с. 6–8",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2022/Senior/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "215818d96487f02e7e3493d910dd74b91d21efb402d360cf6a08aaac1b945499"
+        }
+      ],
+      "credit": "Kyprianos-Iason Prodromidis · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2022-MAIN-SENIOR-04",
+      "paperId": "EMC-2022-MAIN-SENIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Senior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2022/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "aa78d8e0c5515fed01839d262026e4e990a6631d2f66bbb790e38d4aca9ad702"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 4, с. 9–13",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2022/Senior/sol#page=9",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "215818d96487f02e7e3493d910dd74b91d21efb402d360cf6a08aaac1b945499"
+        }
+      ],
+      "credit": "Steve Vo Dinh · Mladi nadareni matematičari „Marin Getaldić“"
+    }
+  ]
+}

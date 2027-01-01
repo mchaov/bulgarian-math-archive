@@ -1,0 +1,430 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EMC",
+  "year": 2015,
+  "problems": [
+    {
+      "id": "EMC-2015-MAIN-JUNIOR-01",
+      "title": "Обхождане на дъска с остатъци",
+      "type": "logic",
+      "topic": "Графи и мрежи – обхождане на дъска с остатъци",
+      "problemTypes": [
+        "D5",
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Дадена е дъска n × n. Редовете са номерирани от 1 до n отгоре надолу, а колоните – от 1 до n отляво надясно. Във всяко поле с координати (x, y) е записано числото x² + y². Поставяме фигура в произволно начално поле. На всяка стъпка можем да я преместим в друго, още непосетено поле, ако е изпълнено поне едно от следните условия:\n• числата в двете полета имат един и същ остатък при деление на n,\n• двете полета са симетрични спрямо центъра на дъската.\nМогат ли да се посетят всички полета при:\nа) n = 4,\nб) n = 5?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2015-MAIN-JUNIOR-01.png",
+          "role": "solution",
+          "width": 633,
+          "height": 179,
+          "alt": "Таблици на числата и остатъците им за дъска 4 × 4."
+        },
+        {
+          "assetId": "EMC-2015-MAIN-JUNIOR-01-2.png",
+          "role": "solution",
+          "width": 694,
+          "height": 212,
+          "alt": "Таблици на числата и остатъците им за дъска 5 × 5."
+        }
+      ],
+      "answer": "а) Не. б) Да.",
+      "solution": "а) Заменяме числата с остатъците им. За n = 4 осемте полета с остатък 1 са точно полетата, чиито координати са с различна четност. Централната симетрия запазва това свойство. Нито един от двата вида ходове не свързва тези полета с останалите осем.\n\nб) За n = 5 обхождаме последователно групите с остатъци 3, 2, 4, 0, 1. Във всяка група можем да минем през всички нейни полета в произволен ред с избрани начало и край. Започваме от (3, 3) и използваме за преход между съседните групи следните двойки симетрични полета: (2, 2) → (4, 4), (1, 4) → (5, 2), (3, 5) → (3, 1), (2, 1) → (4, 5). В последната група довършваме обхождането в произволен ред.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2015-MAIN-JUNIOR-01.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "EMC-2015-MAIN-JUNIOR-01-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2015-MAIN-JUNIOR-02",
+      "title": "Минимум при фиксирано произведение",
+      "type": "extrema",
+      "topic": "Алгебрични изрази – минимум при фиксирано произведение",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека m, n, p са фиксирани положителни реални числа с mnp = 8. Намерете в зависимост от тези константи най-малката стойност на \\(x^2+y^2+z^2+mxy+nxz+pyz\\), където x, y, z са произволни положителни реални числа с xyz = 8. Кога се достига тя? Решете задачата за:\nа) m = n = p = 2,\nб) произволни фиксирани положителни реални числа m, n, p.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 36 при x = y = z = 2. б) \\(6\\sqrt[3]2(\\sqrt[3]{m^2}+\\sqrt[3]{n^2}+\\sqrt[3]{p^2})\\) при \\(x=\\sqrt[3]{4p},\\ y=\\sqrt[3]{4n},\\ z=\\sqrt[3]{4m}\\).",
+      "solution": "а) Изразът е (x + y + z)². От неравенството между средното аритметично и средното геометрично x + y + z ≥ 3∛(xyz) = 6, с равенство точно при x = y = z = 2.\n\nб) От xyz = 8 имаме \\(x^2+pyz=x^2+4p/x+4p/x\\ge 3\\sqrt[3]{16p^2}\\), с равенство при x³ = 4p. Аналогично групираме y² с nxz и z² с mxy. Събираме трите оценки. Условията за равенство са съвместими, понеже \\((4p)(4n)(4m)=512=8^3\\)."
+    },
+    {
+      "id": "EMC-2015-MAIN-JUNIOR-03",
+      "title": "Почти съвършени числа",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – почти съвършени числа",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "С d(n) означаваме броя на положителните делители на n. За положително цяло число n определяме \\(f(n)=d(k_1)+d(k_2)+\\cdots+d(k_m)\\), където \\(1=k_1<k_2<\\cdots<k_m=n\\) са всички делители на n. Наричаме цяло число n > 1 почти съвършено, ако f(n) = n. Намерете всички почти съвършени числа.",
+      "responseType": "written",
+      "images": [],
+      "answer": "3, 18 и 36.",
+      "solution": "За взаимно прости u и v всеки делител на uv се записва еднозначно като произведение на делители на u и v. Понеже d е мултипликативна, от сумирането получаваме f(uv) = f(u)f(v). За просто p имаме \\(f(p^a)=1+2+\\cdots+(a+1)=(a+1)(a+2)/2\\).\n\nРазглеждаме множителите \\(r_p(a)=f(p^a)/p^a\\). Отношението на два последователни е \\((a+3)/(p(a+1))\\). За a ≥ 1 и p ≥ 5 имаме \\(r_p(a)\\le3/5\\). За p = 3 първите две стойности са 1 и 2/3, после са под 2/3. За p = 2 първите три са 3/2, 3/2, 5/4, а нататък са под 1. За да е произведението 1, остава или само 3, или 3² в съчетание с 2 или 2². Получаваме 3, 18 и 36."
+    },
+    {
+      "id": "EMC-2015-MAIN-JUNIOR-04",
+      "title": "Права на центровете",
+      "type": "geometry",
+      "topic": "Планиметрия – права на центровете",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълен триъгълник ABC. Точките B′ и A′ са съответно върху симетралите на AC и BC, като B′A ⊥ AB и A′B ⊥ AB. Нека P е точка от отсечката AB, а O е центърът на описаната около △ABC окръжност. Точките D и E са съответно върху BC и AC, като DP ⊥ BO и EP ⊥ AO. Нека O′ е центърът на описаната около △CDE окръжност. Докажете, че B′, A′ и O′ лежат на една права.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2015-MAIN-JUNIOR-04.png",
+          "role": "solution",
+          "width": 793,
+          "height": 610,
+          "alt": "Положение на окръжностите и точките при избрана точка P върху AB."
+        },
+        {
+          "assetId": "EMC-2015-MAIN-JUNIOR-04-2.png",
+          "role": "solution",
+          "width": 699,
+          "height": 558,
+          "alt": "Построение с продължението на PE и втората пресечна точка D′."
+        }
+      ],
+      "answer": "Точките B′, A′ и O′ са колинеарни.",
+      "solution": "Нека M е средата на AB. От B′A = B′C и B′A ⊥ AB следва B′M² − B′C² = AM². Същото важи за A′. Точките T с TM² − TC² = AM² образуват права, перпендикулярна на CM. Достатъчно е да проверим равенството за O′.\n\nИмаме ∠APE = ∠BPD = ∠ACB, затова ∠EPD + ∠EO′D = 180° и E, P, D, O′ са на една окръжност. Правата PO′ е ъглополовяща на ∠EPD и е перпендикулярна на AB. Отразената спрямо нея точка D е втората пресечна точка D′ на PE с описаната около △CDE окръжност, така че PD′ = PD. Ако PE = PD, правите PE и PD са допирателни, понеже ∠EO′P = ∠EDP = ∠ACB и ∠EPO′ = 90° − ∠ACB. Тогава D′ = E.\n\nОт подобието на △APE и △DPB имаме PE · PD = AP · PB. По степен на точка O′P² − O′C² = PE · PD′. Следователно O′M² − O′C² = AP · PB + PM² = AM², както трябваше да докажем. За P = A или P = B центърът е съответно B′ или A′.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2015-MAIN-JUNIOR-04.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "EMC-2015-MAIN-JUNIOR-04-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2015-MAIN-SENIOR-01",
+      "title": "Делимост за нечетни показатели",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – делимост за нечетни показатели",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Множеството A = {a, b, c} съдържа три положителни цели числа. Докажете, че можем да изберем подмножество B = {x, y} на A, такова че за всички нечетни положителни цели числа m и n да е изпълнено \\(10\\mid x^my^n-x^ny^m\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Винаги може да се избере такава двойка.",
+      "solution": "При m = n разликата е нула. Нека n > m. Разликата е \\(x^my^m(y^{n-m}-x^{n-m})\\) и винаги е четна. Понеже n − m е четно, последната скоба се дели на (y − x)(y + x) при y ≠ ±x. Ако има кратно на 5, избираме го с произволно друго число. Иначе трите остатъка по модул 5 попадат в двете групи {1, 4} и {2, 3}. Два са в една и съща група, така че разликата или сборът на съответните числа се дели на 5. Във всеки случай избраната двойка работи за всички m и n."
+    },
+    {
+      "id": "EMC-2015-MAIN-SENIOR-02",
+      "title": "Неравенство с реципрочни сборове",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – неравенство с реципрочни сборове",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b, c са положителни реални числа с abc = 1. Докажете, че \\(\\frac{a+b+c+3}4\\ge\\frac1{a+b}+\\frac1{b+c}+\\frac1{c+a}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Неравенството е вярно, с равенство при a = b = c = 1.",
+      "solution": "От неравенството между средното аритметично и средното геометрично \\(ab+c\\ge2\\sqrt{abc}\\) и \\(ac+b\\ge2\\sqrt{abc}\\). Така \\((a+1)(b+c)\\ge4\\), откъдето \\((a+1)/4\\ge1/(b+c)\\). Събираме с двете аналогични оценки при циклична смяна на буквите. За равенство са нужни ab = c, ac = b и bc = a, т.е. a = b = c = 1."
+    },
+    {
+      "id": "EMC-2015-MAIN-SENIOR-03",
+      "title": "Медиана и ортогонална проекция",
+      "type": "geometry",
+      "topic": "Планиметрия – медиана и ортогонална проекция",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Окръжностите \\(k_1\\) и \\(k_2\\) се пресичат в точки A и B, като \\(k_1\\) минава през центъра O на \\(k_2\\). Правата p пресича \\(k_1\\) в точките K и O, а \\(k_2\\) в точките L и M, като L е между K и O. Точка P е ортогоналната проекция на L върху правата AB. Докажете, че правата KP е успоредна на медианата от M в триъгълника ABM.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EMC-2015-MAIN-SENIOR-03.png",
+          "role": "solution",
+          "width": 1453,
+          "height": 978,
+          "alt": "Пресичащите се окръжности, общата хорда AB, точките M, O, L, K върху p и перпендикулярите OC и LP."
+        }
+      ],
+      "answer": "Ако C е средата на AB, то KP ∥ MC.",
+      "solution": "Нека α = ∠BKA. Понеже O е среда на дъгата AB на първата окръжност, KO е ъглополовяща. От двете окръжности ∠BLA = 180° − ∠BMA = 180° − ∠BOA/2 = 90° + α/2. Така L е център на вписаната окръжност на △ABK. Понеже LM е диаметър на втората окръжност, BM ⊥ BL и M е центърът на външновписаната окръжност срещу K.\n\nНека радиусите са r и R. Вземаме AB за хоризонтална ос с начало C и K над нея. От равните допирателни към двете окръжности следва, че допирните им точки върху AB са симетрични спрямо C. Следователно P(t; 0), L(t; r), M(−t; −R). От подобието с център K имаме KL/KM = r/R, т.е. \\(K=(RL-rM)/(R-r)\\) за радиус-векторите. Затова \\(\\overrightarrow{PK}=\\frac{2r}{R-r}(t,R)\\), което е успоредно на MC.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EMC-2015-MAIN-SENIOR-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMC-2015-MAIN-SENIOR-04",
+      "title": "Разпределяне на математици в две зали",
+      "type": "logic",
+      "topic": "Графи и мрежи – разпределяне на математици в две зали",
+      "problemTypes": [
+        "D5"
+      ],
+      "isWordProblem": true,
+      "statement": "Група математици участва в конференция. Наричаме един математик k-доволен, ако в залата му има поне k души, на които той се възхищава, или поне k други души, които му се възхищават. Известно е, че когато всички участници са в една зала, всеки е поне (3k + 1)-доволен. Докажете, че участниците могат да се разпределят в две непразни зали така, че всеки да е поне k-доволен в своята зала. Възхищението не е непременно взаимно и никой не се възхищава на себе си.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Такова разпределение винаги съществува.",
+      "solution": "Насочваме ребро от всеки участник към всеки, на когото се възхищава. Наричаме непразна група добра, ако във вътрешния ѝ граф всеки връх има поне k входящи или поне k изходящи ребра. Две непресичащи се добри групи са достатъчни. Наистина, избираме такива A, B с максимален общ брой върхове. Ако остават върхове C, то B ∪ C не е добра. Някой x от C има и двете степени в B ∪ C под k. В поне едната посока към A има поне k ребра и можем да го добавим към A – противоречие.\n\nНаричаме множество тясно, ако всяко негово непразно подмножество съдържа връх с двете вътрешни степени най-много k. Избираме минимална по включване добра група. Всички нейни собствени непразни подмножества имат връх с двете степени под k и връщането на един връх ги увеличава най-много с 1. Значи групата е тясна. Ако допълнението ѝ не е тясно, то съдържа добра група и сме готови.\n\nОстава да изберем разбиение на две тесни множества A и B с максимален общ брой вътрешни ребра. Връх с двете степени най-много k в A има поне 2k + 1 ребра в една посока към B, а по симетрия и A съдържа поне 2k + 1 върха. Ако A няма добро подмножество, можем да добавим произволен връх към A, запазвайки теснотата, защото във всяко непразно подмножество досега е имало връх с двете степени под k. Избираме в B връх с двете вътрешни степени най-много k и го преместваме в A. Губим най-много 2k ребра, но печелим поне 2k + 1. Това противоречи на максималността. Значи и A, и B съдържат добра група, което завършва доказателството."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EMC-2015-MAIN-JUNIOR-01",
+      "paperId": "EMC-2015-MAIN-JUNIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Junior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2015/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b26c5fe94feb6e490abb7b7c84ce14f8a9c23fc7d49a1d5673f293234fb25479"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2015/Junior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3c936ef3caaf0b643b6e6c39b11709bae6333112eea599be814f4a8f239df9c2"
+        }
+      ],
+      "credit": "Josip Pupić · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2015-MAIN-JUNIOR-02",
+      "paperId": "EMC-2015-MAIN-JUNIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Junior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2015/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b26c5fe94feb6e490abb7b7c84ce14f8a9c23fc7d49a1d5673f293234fb25479"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 2, с. 3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2015/Junior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3c936ef3caaf0b643b6e6c39b11709bae6333112eea599be814f4a8f239df9c2"
+        }
+      ],
+      "credit": "Stijn Cambie · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2015-MAIN-JUNIOR-03",
+      "paperId": "EMC-2015-MAIN-JUNIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Junior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2015/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b26c5fe94feb6e490abb7b7c84ce14f8a9c23fc7d49a1d5673f293234fb25479"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 3, с. 4–5",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2015/Junior/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3c936ef3caaf0b643b6e6c39b11709bae6333112eea599be814f4a8f239df9c2"
+        }
+      ],
+      "credit": "Paulius Ašvydis · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2015-MAIN-JUNIOR-04",
+      "paperId": "EMC-2015-MAIN-JUNIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Junior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2015/Junior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b26c5fe94feb6e490abb7b7c84ce14f8a9c23fc7d49a1d5673f293234fb25479"
+        },
+        {
+          "label": "Решение и оценяване, Junior, № 4, с. 6–7",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2015/Junior/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3c936ef3caaf0b643b6e6c39b11709bae6333112eea599be814f4a8f239df9c2"
+        }
+      ],
+      "credit": "Steve Dinh · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2015-MAIN-SENIOR-01",
+      "paperId": "EMC-2015-MAIN-SENIOR",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Senior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2015/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "75df976d12e5af6f5d33902d87c1c2dbb6052463bcd6f9132ac39c975ba3756c"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2015/Senior/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8abb8fb641e9187fefbe13918e956acc33bd4976538d72b85a702f265ba9e92c"
+        }
+      ],
+      "credit": "Tomi Dimovski · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2015-MAIN-SENIOR-02",
+      "paperId": "EMC-2015-MAIN-SENIOR",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Senior, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2015/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "75df976d12e5af6f5d33902d87c1c2dbb6052463bcd6f9132ac39c975ba3756c"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2015/Senior/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8abb8fb641e9187fefbe13918e956acc33bd4976538d72b85a702f265ba9e92c"
+        }
+      ],
+      "credit": "Dimitar Trenevski · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2015-MAIN-SENIOR-03",
+      "paperId": "EMC-2015-MAIN-SENIOR",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Senior, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2015/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "75df976d12e5af6f5d33902d87c1c2dbb6052463bcd6f9132ac39c975ba3756c"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 3, с. 3",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2015/Senior/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8abb8fb641e9187fefbe13918e956acc33bd4976538d72b85a702f265ba9e92c"
+        }
+      ],
+      "credit": "Matko Ljulj · Mladi nadareni matematičari „Marin Getaldić“"
+    },
+    {
+      "problemId": "EMC-2015-MAIN-SENIOR-04",
+      "paperId": "EMC-2015-MAIN-SENIOR",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Senior, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2015/Senior/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "75df976d12e5af6f5d33902d87c1c2dbb6052463bcd6f9132ac39c975ba3756c"
+        },
+        {
+          "label": "Решение и оценяване, Senior, № 4, с. 4",
+          "url": "https://klasirane.com/api/competitions/EMC/All/2015/Senior/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8abb8fb641e9187fefbe13918e956acc33bd4976538d72b85a702f265ba9e92c"
+        }
+      ],
+      "credit": "Matija Bucić · Mladi nadareni matematičari „Marin Getaldić“"
+    }
+  ]
+}
