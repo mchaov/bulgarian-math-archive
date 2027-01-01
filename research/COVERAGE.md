@@ -43,7 +43,7 @@ Select the competition for the research brief or the paper count for its registe
 | [MB · Конкурс „Минко Балкански“](competitions/MB.md) | active | [28](../sources/papers/MB.json) | 1998–2025 | 120 | 0 | 0 | 0 | 0 | — |
 | [JBMO · Младежка Балканиада по математика](competitions/JBMO.md) | active | [75](../sources/papers/JBMO.json) | 2006–2026 | 228 | 0 | 0 | 0 | 19 | — |
 | [MZP · Математически звезди](competitions/MZP.md) | active | [135](../sources/papers/MZP.json) | 2005–2008, 2010–2013, 2017–2021 | 674 | 18 | 2 | 0 | 43 | — |
-| [OBLK · Областен математически турнир – Кърджали](competitions/OBLK.md) | active | [0](../sources/papers/OBLK.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [OBLK · Областен математически турнир – Кърджали](competitions/OBLK.md) | active | [60](../sources/papers/OBLK.json) | 2009–2010, 2012–2015 | 413 | 7 | 0 | 0 | 0 | — |
 
 ## Collections
 
@@ -53,16 +53,16 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | ---: | --- | ---: |
 | 1 | Първи клас | 2,245 |
 | 2 | Втори клас | 3,812 |
-| 3 | Трети клас | 5,118 |
-| 4 | Четвърти клас | 5,917 |
-| 5 | Пети клас | 5,484 |
-| 6 | Шести клас | 5,403 |
-| 7 | Седми клас | 6,111 |
-| 8 | Осми клас | 4,895 |
-| 9 | Девети клас | 4,636 |
-| 10 | Десети клас | 4,442 |
-| 11 | Единадесети клас | 4,808 |
-| 12 | Дванадесети клас | 4,779 |
+| 3 | Трети клас | 5,160 |
+| 4 | Четвърти клас | 5,959 |
+| 5 | Пети клас | 5,526 |
+| 6 | Шести клас | 5,444 |
+| 7 | Седми клас | 6,153 |
+| 8 | Осми клас | 4,936 |
+| 9 | Девети клас | 4,677 |
+| 10 | Десети клас | 4,484 |
+| 11 | Единадесети клас | 4,850 |
+| 12 | Дванадесети клас | 4,821 |
 | 13 | Балканска олимпиада по математика | 307 |
 | 14 | Международна олимпиада по математика | 581 |
 | 15 | Ключът към знанието · група 11+ | 0 |
@@ -75,4 +75,4 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 22 | Иранска олимпиада по геометрия · напреднало ниво (Advanced) | 60 |
 | 23 | Младежка Балканиада по математика | 228 |
 
-59,272 problem and collection pairs across 23 collections.
+59,689 problem and collection pairs across 23 collections.
