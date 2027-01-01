@@ -32,7 +32,7 @@ Select the competition for the research brief or the paper count for its registe
 | [PMT · Пловдивски математически турнир](competitions/PMT.md) | active | [0](../sources/papers/PMT.json) | — | 0 | 0 | 0 | 0 | 12 | 2027-05-01 |
 | [SMT · Софийски математически турнир](competitions/SMT.md) | active | [206](../sources/papers/SMT.json) | 1999–2019, 2021–2026 | 2,642 | 148 | 9 | 1 | 7 | 2027-01-28 |
 | [SP · Стоян Попратилов](competitions/SP.md) | active | [0](../sources/papers/SP.json) | — | 0 | 0 | 0 | 0 | 33 | 2027-01-05 |
-| [VMS · Великденско](competitions/VMS.md) | active | [236](../sources/papers/VMS.json) | 2004–2019, 2021–2026 | 3,794 | 83 | 0 | 21 | 1 | 2027-04-24 |
+| [VMS · Великденско](competitions/VMS.md) | active | [240](../sources/papers/VMS.json) | 2004–2019, 2021–2026 | 3,800 | 137 | 0 | 21 | 1 | 2027-04-24 |
 | [ZMT · Зимен математически турнир „Атанас Радев“](competitions/ZMT.md) | active | [165](../sources/papers/ZMT.json) | 1982, 1998, 2000–2001, 2003–2026 | 623 | 16 | 0 | 0 | 162 | 2027-01-10 |
 
 ## Collections
@@ -41,11 +41,11 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 
 | ID | Collection | Distinct problems |
 | ---: | --- | ---: |
-| 1 | Първи клас | 2,227 |
-| 2 | Втори клас | 3,773 |
-| 3 | Трети клас | 4,621 |
+| 1 | Първи клас | 2,230 |
+| 2 | Втори клас | 3,775 |
+| 3 | Трети клас | 4,622 |
 | 4 | Четвърти клас | 5,385 |
-| 5 | Пети клас | 4,907 |
+| 5 | Пети клас | 4,908 |
 | 6 | Шести клас | 4,846 |
 | 7 | Седми клас | 5,584 |
 | 8 | Осми клас | 4,630 |
@@ -56,4 +56,4 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 13 | Балканска олимпиада по математика | 307 |
 | 14 | Международна олимпиада по математика | 579 |
 
-53,930 problem and collection pairs across 14 collections.
+53,937 problem and collection pairs across 14 collections.

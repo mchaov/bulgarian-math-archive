@@ -16,11 +16,27 @@ The [18 April 2015 paper](https://zanayamath.com/wp-content/uploads/sastezania/v
 - [Grade 9](../../raw/VMS/2007/main/paper-9-iztok.pdf) matches all 15 Ruse positions. Use the [answer row](../../raw/VMS/2007/main/key-9-iztok.pdf) for question 6. Both papers give 90° for а. The short note below the row prints 120° beside а. At 11 the key gives 10% with annual compounding.
 - [Grade 10](../../raw/VMS/2007/main/paper-10-iztok.pdf) matches the Ruse scan, including the order of the choices. [Стефчо Наков’s table and solutions](../../raw/VMS/2007/main/key-10-nakov.pdf) agree with all 15 answers. Keep the independent grading until organizer confirmation.
 
+The 2007 Изток keys also cover 57 Ruse answers in grades 2, 3, 5 and 8.
+
+- [Grade 2](../../raw/VMS/2007/klasirane-main-2-sol-85b1b0fffa5f.pdf) gives 6 for question 2 despite different distractors. At 6 only Ruse limits the count to fewer than 70. The magic square at 15 matches Ruse grade 3 number 11.
+- [Grade 3](../../raw/VMS/2007/klasirane-main-3-sol-342ccf621e4f.pdf) gives а at 8. Both sheets print 76 м for that option. The circles at 11 are specific to Изток.
+- [Grade 5](../../raw/VMS/2007/klasirane-main-5-sol-e9220769f00f.pdf) uses a trapezoid area of 31.2 cm² at 8. Ruse uses 93.6 cm².
+- [Grade 8](../../raw/VMS/2007/klasirane-main-8-sol-6af4a786a343.pdf) covers the same questions in the same order. The Изток header gives 29 April and Ruse gives 22 April.
+
 ## Evidence to look for
 
-Check missing drawings and official answers for 2005, grades 2, 3, 5 and 8 in 2007, grade 7 in 2008, grade 1 in 2009 and the three reserve questions for grade 9 in 2010. The [Pleven source page](https://smb-pleven.com/?page_id=236) lists eleven grade links for 2016. Use the site's grade 1 through 11 labels to locate them without storing embedded access keys.
+Check missing drawings and official answers for 2005, the remaining Ruse variants in 2007 (grade 1 numbers 7, 11 and 13, grade 2 numbers 6 and 15, grade 5 number 8), grade 7 in 2008, grade 1 in 2009 and the three reserve questions for grade 9 in 2010. The [Pleven source page](https://smb-pleven.com/?page_id=236) lists eleven grade links for 2016. Use the site's grade 1 through 11 labels to locate them without storing embedded access keys.
 
 The [2024 grade 10 key](../../raw/VMS/2024/main/paper-10.pdf#page=4) gives Б for question 4. Both the [original](../../raw/VMS/2024/main/paper-10.pdf#page=1) and the [copy at Заная](https://zanayamath.com/wp-content/uploads/sastezania/velikdensko-matematichesko-sastezanie/velikdensko-matematichesko-sastezanie-2024-10-klas-zadachi.pdf#page=1) label 1/4 and 1/3 as Б. Look for an organizer clarification that distinguishes the choices.
+
+## Klasirane copies
+
+- The 2007 Изток variants for grades 1, 2, 3 and 5 have separate paper IDs ending in `-IZTOK`. The same problem can occur in a different grade. For example, the grade 2 magic square at № 15 is № 11 on the Русе grade 3 paper.
+- The [2025 listing for grades 9–12](../../raw/VMS/2025/klasirane-egmo-9-12-probs-57640181a5d8.pdf) contains EGMO papers for 13–14 April in Bulgarian and English. Keep the original URL and match it under EGMO. The Easter competition took place on 26 April.
+- The 2025 grade 2 links are reversed. The questions link holds the answer table. The solutions link holds the two pages of questions.
+- In the 2024 grade 10 copy, question 4 still assigns Б to both fractions. The key repeats the letter alone.
+- The 2018 grade 1 copy uses chicks and two groups of eggs for question 11. The archived edition uses hens. Both keys award the same answer.
+- The 2015 and 2016 grade 12 copies confirm the 17 and 28 positions respectively.
 
 ## Where to check
 

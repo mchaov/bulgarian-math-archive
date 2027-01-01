@@ -5845,7 +5845,8 @@
       "responseType": "written",
       "statement": "Дадена е функцията \\(f(x)=\\sin^6 x+\\cos^6 x\\) за \\(x\\in[0,2\\pi]\\). а) При \\(t=\\sin 2x\\) изразете f(x) чрез t. б) Намерете най-голямата и най-малката стойност на f(x) и за кои x се достигат. Запишете подробно решение.",
       "answer": "а) \\(1-\\frac{3t^2}{4}\\). б) Максимум 1 при \\(x=\\frac{\\pi}{2},\\frac{3\\pi}{2}\\). Минимум \\(\\frac14\\) при \\(x=\\frac{\\pi}{4},\\frac{3\\pi}{4},\\frac{5\\pi}{4},\\frac{7\\pi}{4}\\).",
-      "images": []
+      "images": [],
+      "solution": "а) Разлагаме сбора от кубовете на \\(\\sin^2 x\\) и \\(\\cos^2 x\\). Понеже \\(\\sin^2 x+\\cos^2 x=1\\), получаваме\n\\[f(x)=\\sin^4 x-\\sin^2 x\\cos^2 x+\\cos^4 x=1-3\\sin^2 x\\cos^2 x.\\]\nИзползваме \\(t=\\sin 2x=2\\sin x\\cos x\\). Следователно \\(f(x)=1-\\frac{3}{4}t^2\\).\n\nб) От \\(-1\\le t\\le 1\\) следва \\(0\\le t^2\\le 1\\). Най-малката стойност на \\(f\\) е \\(\\frac14\\) при \\(t^2=1\\), тоест \\(\\sin 2x=\\pm1\\). Получаваме \\(x\\in\\{\\frac{\\pi}{4},\\frac{3\\pi}{4},\\frac{5\\pi}{4},\\frac{7\\pi}{4}\\}\\). Най-голямата стойност е \\(1\\) при \\(t^2=0\\), тоест \\(\\sin 2x=0\\). За максимума в официалния ключ са посочени \\(x=\\frac{\\pi}{2}\\) и \\(x=\\frac{3\\pi}{2}\\)."
     }
   ],
   "appearances": [
@@ -10794,7 +10795,7 @@
       "number": "13",
       "primary": true,
       "answerBasis": "official-key",
-      "solutionBasis": "unavailable",
+      "solutionBasis": "official-solution",
       "citations": [
         {
           "label": "Условие, № 13, с. 2",
@@ -10811,6 +10812,14 @@
             "key"
           ],
           "documentId": "95d9af04a575fd37a52608291a0e21c5afd3b7cb953cb802630ede9f31ccc98e"
+        },
+        {
+          "url": "https://klasirane.com/api/competitions/VMS/All/2018/11%20%D0%BA%D0%BB/sol#page=1",
+          "label": "Решение и оценяване на № 13а и 13б, с. 1",
+          "documentId": "84b1d165a4a377017c1cb37ac7edb054bf5518bbe6b314852c39ec1060defb00",
+          "roles": [
+            "solution"
+          ]
         }
       ]
     }
