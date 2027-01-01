@@ -1,0 +1,1846 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "DDMS",
+  "year": 2008,
+  "problems": [
+    {
+      "id": "DDMS-2008-MAIN-10-01",
+      "title": "Зависимост между два корена",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – зависимост между два корена",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "За кои стойности на реалното число a корените x₁ и x₂ на уравнението x² + (a − 1)x + 2a − 8 = 0 удовлетворяват равенството 2x₁ − x₂ + 6 = 0?",
+      "responseType": "written",
+      "images": [],
+      "answer": "a = 4",
+      "solution": "Използвайте формулите на Виет и даденото равенство, за да образувате и решите система."
+    },
+    {
+      "id": "DDMS-2008-MAIN-10-02",
+      "title": "Медицентър върху вписана окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – медицентър върху вписана окръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е равнобедреният триъгълник ABC (AC = BC), медицентърът на който лежи на вписаната в триъгълника окръжност. Намерете радиуса на тази окръжност, ако AC = 10 см.",
+      "responseType": "written",
+      "images": [],
+      "answer": "2√6/3 см",
+      "solution": "Нека H е среда на AB, M е медицентърът и O е центърът на вписаната окръжност. O и M лежат на CH, OM = OH = r. От CM : MH = 2 : 1 следва CM = 4r. AO е ъглополовяща, следователно AH/AC = OH/OC = 1/5. Тогава AH = 2 см, CH = √(100 − 4) = 4√6 см и r = CH/6."
+    },
+    {
+      "id": "DDMS-2008-MAIN-10-03",
+      "title": "Страни на трапец по ъглополовящи",
+      "type": "geometry",
+      "topic": "Планиметрия – страни на трапец по ъглополовящи",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Ъглополовящите на ъглите BCD и CDA в трапеца ABCD се пресичат в точката K от основата AB. Да се намерят страните на трапеца, ако височината му е равна на 12 и DK = 15, CK = 13.",
+      "responseType": "written",
+      "images": [],
+      "answer": "AB = 29,4, BC = 16,9, CD = 14, DA = 12,5",
+      "solution": "Нека KN ⟂ DC, DM ⟂ AB, CP ⟂ AB. Получаваме MK = DN = 9 и NC = KP = 5. От AB ∥ CD и ъглополовящите следва AD = AK = x и BK = BC = y. Тогава AM = x − 9, BP = y − 5. В AMD и BPC имаме x² = 12² + (x − 9)² и y² = 12² + (y − 5)². Значи x = 12,5 и y = 16,9. AB = x + y, CD = CN + DN."
+    },
+    {
+      "id": "DDMS-2008-MAIN-10-04",
+      "title": "Уравнение с корени в знаменателите",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – уравнение с корени в знаменателите",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението 10/(√(x + 2) − 1) − 5/(√(x + 2) + 1) + 8/(√(x + 2) − 5) + 2/(√(x + 2) + 5) = 0.",
+      "responseType": "written",
+      "images": [],
+      "answer": "x = 7",
+      "solution": "Полагаме t = √(x + 2) ≥ 0. Групирането по двойки дава (5t + 15)/(t² − 1) + (10t + 30)/(t² − 25) = 0, т.е. 5(t + 3)(1/(t² − 1) + 2/(t² − 25)) = 0."
+    },
+    {
+      "id": "DDMS-2008-MAIN-11-01",
+      "title": "Включване на решения на неравенства",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – включване на решения на неравенства",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "а) Решете неравенството (100x² − 1)/(x + 3) ≥ 0. б) Намерете стойностите на параметъра a, за които неравенството 2x² + ax + 1 < 0 има решения, всяко от които удовлетворява неравенството от а).",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) x ∈ (−3, −1/10] ∪ [1/10, +∞). б) a ∈ [−51/5, −2√2) ∪ (2√2, 19/3].",
+      "solution": "а) Разложете числителя на (10x − 1)(10x + 1) и приложете метода на интервалите. б) За f(x) = 2x² + ax + 1 трябва a² > 8 и интервалът между корените да се съдържа в единия от двата интервала в а). Върхът −a/4 е във вътрешността му, а f трябва да е неотрицателна в крайните му гранични точки."
+    },
+    {
+      "id": "DDMS-2008-MAIN-11-02",
+      "title": "Тригонометричен израз във втори квадрант",
+      "type": "algebra",
+      "topic": "Тригонометрия – тригонометричен израз във втори квадрант",
+      "problemTypes": [
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете стойността на израза (sin α − 2cos α)/(sin α + 2cos α), ако sin⁴ α + cos⁴ α = 17/25 и α ∈ (90°, 180°).",
+      "responseType": "written",
+      "images": [],
+      "answer": "−5/3",
+      "solution": "След деление с cos α изразът става (tg α − 2)/(tg α + 2). При u = tg² α имаме sin² α = u/(u + 1), cos² α = 1/(u + 1). Решаваме (u/(u + 1))² + (1/(u + 1))² = 17/25. От квадранта и tg α ≠ −2 остава tg α = −1/2."
+    },
+    {
+      "id": "DDMS-2008-MAIN-11-03",
+      "title": "Дължина на чевиана и лице",
+      "type": "geometry",
+      "topic": "Планиметрия – дължина на чевиана и лице",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Точка D лежи върху страната AB на △ABC, AD = 2 см, BD = 3 см, ∠ACD = 30° и AC : CB = 4 : 3. Намерете дължината на CD и лицето на △ABC.",
+      "responseType": "written",
+      "images": [],
+      "answer": "CD = 6√111/37 см, S(ABC) = 75√3/37 см²",
+      "solution": "При ∠BDC = φ от синусовата теорема в ACD и BCD получаваме AC = 4sin φ, BC = 3sin φ и sin ∠BCD = 1. Значи ∠BCD = 90°. В ABC намираме sin φ = 5/√37, AC = 20/√37, BC = 15/√37. Ползваме S(ABC) = AC·BC·sin ∠ACB/2 = AB·CD·sin φ/2."
+    },
+    {
+      "id": "DDMS-2008-MAIN-11-04",
+      "title": "Отбори с капитани",
+      "type": "counting",
+      "topic": "Комбинации и разположения – отбори с капитани",
+      "problemTypes": [
+        "D2",
+        "D4"
+      ],
+      "isWordProblem": true,
+      "statement": "От 9 ученици трябва да се съставят три отбора. Всеки отбор трябва да се състои от капитан и двама обикновени състезатели. По колко различни начини могат да се съставят отборите? Каква е вероятността двама предварително определени измежду деветте ученици да са в един и същи отбор?",
+      "responseType": "written",
+      "images": [],
+      "answer": "45 360 начина, вероятност 1/12",
+      "solution": "Капитаните се избират по 9·8·7 = 504 начина. За първия отбор има 15 избора на още двама, за втория 6, за третия остават двама. Получаваме 504·15·6 = 45 360. В упътването са разгледани три случая за двамата ученици – без капитан между тях, с първия за капитан или с втория за капитан. Посочени са по 1260 изхода, общо 3780, и вероятност 3780/45 360 = 1/12."
+    },
+    {
+      "id": "DDMS-2008-MAIN-12-01",
+      "title": "Трапец с допирателна страна",
+      "type": "geometry",
+      "topic": "Планиметрия – трапец с допирателна страна",
+      "problemTypes": [
+        "C6",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Окръжност с център, лежащ върху диагонала AC на трапец ABCD, минава през върховете A и D, пресича основата AB и се допира до бедрото BC в точка C. Ако AD = 5√2 и BC = 10√13, да се пресметне лицето на трапеца.",
+      "responseType": "written",
+      "images": [],
+      "answer": "135",
+      "solution": "AC е диаметър и ∠ADC = 90°. Височината CH е равна на AD и е височина към хипотенузата на правоъгълния ABC. От BCH получаваме BH = 25√2. Понеже CB² = BH·AB, имаме AB = 26√2. Тогава AH = CD = √2 и S = (26√2 + √2)·5√2/2 = 135."
+    },
+    {
+      "id": "DDMS-2008-MAIN-12-02",
+      "title": "Корени в аритметична прогресия",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – корени в аритметична прогресия",
+      "problemTypes": [
+        "E2",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Уравнението x² + 4ax + 5(b + 1) = 0 има корени x₁ и x₂, а числата y₁ и y₂ са корени на y² + 3ay + b² + 4 = 0. Да се намерят стойностите на параметрите a и b, за които числата x₁, y₁, x₂ и y₂, взети в този ред, образуват аритметична прогресия.",
+      "responseType": "written",
+      "images": [],
+      "answer": "a = ±2, b = 2 или a = ±2√5/3, b = 2/3",
+      "solution": "От прогресията и формулите на Виет x₁ + x₂ = 2y₁ = −4a и y₁ + y₂ = 2x₂ = −3a. Заместваме x = −3a/2 и y = −2a в уравненията и решаваме получената система."
+    },
+    {
+      "id": "DDMS-2008-MAIN-12-03",
+      "title": "Равенство на логаритми",
+      "type": "algebra",
+      "topic": "Степени и логаритми – равенство на логаритми",
+      "problemTypes": [
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението log_(13−x²)(3·4^(x+2) − 18 + 4^(−x)) = log_(x+1)(3·4^(x+2) − 18 + 4^(−x)).",
+      "responseType": "written",
+      "images": [],
+      "answer": "3 и log₄(1/3)",
+      "solution": "Двете основи трябва да са положителни и различни от 1, а аргументът да е положителен. След преминаване към една основа или аргументът е 1, или 13 − x² = x + 1. В първия случай положете y = 4^x. При проверката използвайте −1 < log₄(1/3) < 0."
+    },
+    {
+      "id": "DDMS-2008-MAIN-12-04",
+      "title": "Ъглополовяща и медиана към хипотенузата",
+      "type": "geometry",
+      "topic": "Планиметрия – ъглополовяща и медиана към хипотенузата",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "В правоъгълен △ABC височината CH към хипотенузата пресича ъглополовящата AL в точка P, а медианата AM – в точка Q. Ако PL : AP = 2 : 1, да се намери отношението QM : AQ.",
+      "responseType": "written",
+      "images": [],
+      "answer": "4",
+      "solution": "Нека ∠BAC = α. Тогава ∠BCH = α и ∠ACH = 90° − α. PL/AP = S(CPL)/S(CAP) = (CL/CA)·tg α = tg(α/2)·tg α = 2. С формулата за двоен ъгъл намираме tg(α/2) = 1/√2, tg α = 2√2. Аналогично QM/AQ = S(CQM)/S(CQA) = (CM/CA)·tg α = tg² α/2 = 4."
+    },
+    {
+      "id": "DDMS-2008-MAIN-4-01",
+      "title": "Разлика на две неизвестни",
+      "type": "arithmetic",
+      "topic": "Скрити числа и везни – разлика на две неизвестни",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете разликата на числата B и A, ако А е неизвестното число от равенството 7·А − 240 : 8 = 140·2 + 60·3, а В е неизвестното число от равенството 292 + 84 = В − (56 + 79).",
+      "responseType": "written",
+      "images": [],
+      "answer": "441",
+      "solution": "7·А = 280 + 180 + 30, А = 490 : 7 = 70, В = 376 + 135 = 511. В − А = 441."
+    },
+    {
+      "id": "DDMS-2008-MAIN-4-04",
+      "title": "Две обиколки на триъгълник",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – две обиколки на триъгълник",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери обиколката на триъгълника АВС, ако: а) АВ = 15 см, ВС е с 4 см по-къса от АВ, а АС е три пъти по-къса от АВ, б) АВ = 92 см и е с 27 см по-дълга от ВС, а АС е с 18 см по-дълга от ВС.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 31 см, б) 240 см",
+      "solution": "а) ВС = 15 − 4 = 11 см, АС = 15 : 3 = 5 см. Р = 15 + 11 + 5 = 31 см. б) ВС = 92 − 27 = 65 см, АС = 65 + 18 = 83 см. Р = 92 + 65 + 83 = 240 см."
+    },
+    {
+      "id": "DDMS-2008-MAIN-4-05",
+      "title": "Апартаменти в блок",
+      "type": "arithmetic",
+      "topic": "Пресмятане и сравняване – апартаменти в блок",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": true,
+      "statement": "В един жилищен блок има 48 апартамента – по два двустайни и един тристаен на етаж. Да се намери по колко апартамента от двата вида има в този жилищен блок.",
+      "responseType": "written",
+      "images": [],
+      "answer": "32 двустайни и 16 тристайни",
+      "solution": "На етаж има 3 апартамента. Етажите са 48 : 3 = 16, значи има 16·2 = 32 двустайни и 16·1 = 16 тристайни."
+    },
+    {
+      "id": "DDMS-2008-MAIN-4-08",
+      "title": "Квадрати върху триъгълник",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – квадрати върху триъгълник",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери обиколката на фигурата, ако AB = 5 см, AC = 3 см и BC = 4 см (ABKM, BCQP и ACRL са квадрати).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "DDMS-2008-MAIN-4-08.png",
+          "role": "question",
+          "width": 582,
+          "height": 534,
+          "alt": "Квадрати ABKM, BCQP и ACRL външно върху страните на триъгълник ABC."
+        }
+      ],
+      "answer": "36 см",
+      "solution": "Всяка страна на триъгълника участва три пъти в обиколката и тя е 3·5 + 3·3 + 3·4 = 36 см."
+    },
+    {
+      "id": "DDMS-2008-MAIN-5-01",
+      "title": "Деленията на Пинокио",
+      "type": "arithmetic",
+      "topic": "Пресмятане и сравняване – деленията на Пинокио",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": true,
+      "statement": "Пинокио разделил едно число на 3 и получил 246. Кое число щеше да получи Пинокио, ако беше разделил същото число на 18?",
+      "responseType": "written",
+      "images": [],
+      "answer": "41",
+      "solution": "Понеже 18 : 3 = 6, новото частно е 246 : 6 = 41."
+    },
+    {
+      "id": "DDMS-2008-MAIN-5-02",
+      "title": "Сравнение на числа по разряди",
+      "type": "arithmetic",
+      "topic": "Цифри и разряди – сравнение на числа по разряди",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека А = (4 + 8·12)·27 − 23 760 : 9 и В = 3 стохиляди + 11 десетохиляди + 15 хиляди + 18 стотици + 7 десетици + 30 единици. а) Колко пъти числото В е по-голямо от числото А? б) С колко А е по-малко от В?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 7115 пъти, б) с 426 840",
+      "solution": "А = (4 + 96)·27 − 2640 = 60. В = 3·100 000 + 11·10 000 + 15·1000 + 18·100 + 7·10 + 30 = 426 900. а) 426 900 : 60 = 7115. б) 426 900 − 60 = 426 840."
+    },
+    {
+      "id": "DDMS-2008-MAIN-5-03",
+      "title": "Калинка на стълба",
+      "type": "measurement",
+      "topic": "Маршрути – калинка на стълба",
+      "problemTypes": [
+        "D1"
+      ],
+      "isWordProblem": true,
+      "statement": "Калинка се изкачва по стълба, като се движи от точка А до точка В, а след това от точка В до точка С и т.н. до върха О. Колко метра е изминала калинката?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "DDMS-2008-MAIN-5-03.png",
+          "role": "question",
+          "width": 405,
+          "height": 342,
+          "alt": "Стъпаловиден път от А през В и С до О с обща височина 4 м и ширина 5 м."
+        }
+      ],
+      "answer": "9 м",
+      "solution": "Сумата на хоризонталните участъци е 5 м, а на вертикалните е 4 м."
+    },
+    {
+      "id": "DDMS-2008-MAIN-5-04",
+      "title": "Петнадесетото четирицифрено число",
+      "type": "counting",
+      "topic": "Комбинации и разположения – петнадесетото четирицифрено число",
+      "problemTypes": [
+        "D2",
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "От цифрите 2, 3, 6 и 8 са написани всички възможни четирицифрени числа с различни цифри. Тези числа са подредени по големина във възходящ ред. Кое число стои на 15-то място в тази редица?",
+      "responseType": "written",
+      "images": [],
+      "answer": "6328",
+      "solution": "Най-малките 6 числа започват с 2, следващите 6 с 3. Следват 6238, 6283 и 6328 е 15-ото число."
+    },
+    {
+      "id": "DDMS-2008-MAIN-5-05",
+      "title": "Рожден ден на Димитър",
+      "type": "time",
+      "topic": "Делимост и остатъци – рожден ден на Димитър",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Тази година Димитър ще празнува именния си ден на 26 октомври в неделя. Рожденият си ден празнувал 45 дена преди тази дата. В кой ден от седмицата Димитър е празнувал рождения си ден?",
+      "responseType": "written",
+      "images": [],
+      "answer": "В четвъртък",
+      "solution": "45 = 7·6 + 3, т.е. преди 6 седмици и 3 дни. Три дни преди неделя е четвъртък."
+    },
+    {
+      "id": "DDMS-2008-MAIN-5-06",
+      "title": "Милиметри в обиколка",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – милиметри в обиколка",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Обиколката на квадрат е 4 дм 8 см. Основата на равнобедрен триъгълник е с 3 см по-къса от страната на квадрата, а бедрото му е 1 дм 4 мм. Колко милиметра е обиколката на триъгълника?",
+      "responseType": "written",
+      "images": [],
+      "answer": "298 мм",
+      "solution": "Страната на квадрата е 48 : 4 = 12 см, основата е 12 − 3 = 9 см = 90 мм. Бедрото е 104 мм и обиколката е 90 + 2·104 = 298 мм."
+    },
+    {
+      "id": "DDMS-2008-MAIN-5-07",
+      "title": "Разлика на произведения",
+      "type": "arithmetic",
+      "topic": "Скрити числа и везни – разлика на произведения",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Клео умножила естественото число А с 54, а Ема умножила същото число с 23. Разликата на получените произведения била 392491. а) Намерете числото А. б) Рики увеличила числото А с 1000. Кое число е получила тя?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) А = 12 661, б) 13 661",
+      "solution": "А·(54 − 23) = 392 491, А = 392 491 : 31 = 12 661. Рики получила 12 661 + 1000 = 13 661."
+    },
+    {
+      "id": "DDMS-2008-MAIN-5-08",
+      "title": "Трева около езерце",
+      "type": "measurement",
+      "topic": "Обиколка, лице и измерване – трева около езерце",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": true,
+      "statement": "В парк направили изкуствено езерце с форма на правоъгълник с широчина 3 м и лице 57 кв.м. Езерцето оградили с ивица тревна площ така, че водата и тревната площ общо също имат формата на правоъгълник с лице 175 кв.м. Покрай двете по-дълги страни на езерцето тревната площ е широка 2 м, а покрай двете му по-къси страни – х м. На колко метра е равно х?",
+      "responseType": "written",
+      "images": [],
+      "answer": "x = 3 м",
+      "solution": "Дължината на езерото е 57 : 3 = 19 м. Градинката има ширина 3 + 2 + 2 = 7 м и дължина 175 : 7 = 25 м. От 2x + 19 = 25 следва x = 3."
+    },
+    {
+      "id": "DDMS-2008-MAIN-6-01",
+      "title": "Израз с дроби и общ делител",
+      "type": "fractions",
+      "topic": "Дроби, отношения и проценти – израз с дроби и общ делител",
+      "problemTypes": [
+        "A6",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Пресметнете стойността на израза X = a − b : (c − 2 2/3), където a = 3,3·41 + 1,7·41 − 5·38,2, b = 6 : (1/3) − 0,8 : (1,5 / ((3/2)·0,4·(50/(1 : (1/2))))), а c е най-големият общ делител на числата 18, 48 и 126.",
+      "responseType": "written",
+      "images": [],
+      "answer": "11",
+      "solution": "a = (3,3 + 1,7)·41 − 191 = 14. Получаваме b = 6·3 − 0,8·(1,5·0,4·25)/1,5 = 10 и c = НОД(18, 48, 126) = 6. Така X = 14 − 10 : (6 − 8/3) = 14 − 3 = 11."
+    },
+    {
+      "id": "DDMS-2008-MAIN-6-02",
+      "title": "Подарък от четирима приятели",
+      "type": "fractions",
+      "topic": "Дроби, отношения и проценти – подарък от четирима приятели",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": true,
+      "statement": "Четирима приятели събрали пари за подарък. Първият дал 40% от цената му; вторият дал 25% от парите на първия; третият дал половината от парите на първите двама, а четвъртият – останалите 4 лева. Колко струва подаръкът?",
+      "responseType": "written",
+      "images": [],
+      "answer": "16 лв.",
+      "solution": "Четиримата дали съответно 40%, 10%, 25% и 25%. Щом 25% от цената са 4 лв., цената е 16 лв."
+    },
+    {
+      "id": "DDMS-2008-MAIN-6-03",
+      "title": "Робинзон и Петкан обикалят остров",
+      "type": "measurement",
+      "topic": "Маршрути – робинзон и Петкан обикалят остров",
+      "problemTypes": [
+        "D1"
+      ],
+      "isWordProblem": true,
+      "statement": "Една сутрин Робинзон и Петкан се разделили до счупената лодка и всеки тръгнал да изследва брега на острова. Всеки ден Робинзон изминавал по 25 км, а Петкан – по 35 км. Ако обиколката на острова е 120 км, на колко километра от счупената лодка Робинзон и Петкан ще бъдат отново заедно, ако: а) тръгнат в различни посоки? б) тръгнат в една посока?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 50 км, б) 60 км",
+      "solution": "а) От 25x + 35x = 120 следва x = 2 дни. Робинзон извървял 50 км, Петкан 70 км. б) От 35y − 25y = 120 получаваме y = 12 дни. Робинзон извървял 300 км, Петкан 420 км. Пълната обиколка е 120 км, затова са на 60 км от лодката."
+    },
+    {
+      "id": "DDMS-2008-MAIN-7-01",
+      "title": "Модули и степени",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – модули и степени",
+      "problemTypes": [
+        "E1",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Пресметнете стойността на израза: а) A = ∣−3 + a∣/∣−1∣ + 2·∣a + (−1)∣ + ∣−a∣, ако a = −8, б) B = 7⁷⁷/(7⁷⁷ + 7⁷⁷ + 7⁷⁷), в) C = 2²⁵·(a² − 2a − 4)⁶/(2⁵ − 1)⁷, ако a = −3/4.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 37, б) 1/3, в) 2/31"
+    },
+    {
+      "id": "DDMS-2008-MAIN-7-03",
+      "title": "Триъгълник между среди на отсечки",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – триъгълник между среди на отсечки",
+      "problemTypes": [
+        "C2",
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В △ABC с лице 112 см², точките M, N, P и Q са среди съответно на отсечките AB, CM, AN и MP, а точката D е вътрешна за отсечката NQ и я дели в отношение 5 : 2, считано от N. Намерете S(PQD).",
+      "responseType": "written",
+      "images": [],
+      "answer": "2 см²",
+      "solution": "При S(PQD) = x използваме пропорционалността на лицата при обща височина. S(PQN) = 7x/2, S(PMN) = 7x, S(AMN) = 14x, S(AMC) = 28x, S(ABC) = 56x = 112. Следователно x = 2."
+    },
+    {
+      "id": "DDMS-2008-MAIN-8-01",
+      "title": "Средно аритметично на цели решения",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – средно аритметично на цели решения",
+      "problemTypes": [
+        "E2",
+        "D4"
+      ],
+      "isWordProblem": false,
+      "statement": "Решете неравенството (3x − 4)²/4 − (1/4)(x + (((2x + 1)² − 1)/2 − x)/2) ≤ (2x − 3)²/2 и пресметнете средното аритметично на всички негови цели решения от интервала (−5, 3].",
+      "responseType": "written",
+      "images": [],
+      "answer": "x ≥ −4/3, средното аритметично е 1.",
+      "solution": "Целите числа в интервала [−4/3, 3] са −1, 0, 1, 2, 3."
+    },
+    {
+      "id": "DDMS-2008-MAIN-8-02",
+      "title": "Уравнение и разлагане на множители",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – уравнение и разлагане на множители",
+      "problemTypes": [
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "а) Решете уравнението 12x² − 6x(x − 1)(x + 1) − 2(x − 2)(x² + 2x + 4) = −(2x − 1)³ − 8x. б) Разложете на множители многочлена a² + 6a + 5 − 4b − b² и намерете числената му стойност при a = 18²·(−6)³·8²/12⁶ и b = (x + ∣x − 6∣)/(∣x + 4∣ − ∣x + 5∣), ако −4 < x < 6.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) x = −3/4. б) (a − b + 1)(a + b + 5), стойност −55/4.",
+      "solution": "б) Прибавете и извадете 4, представете израза като (a + 3)² − (b + 2)² и използвайте разлика на квадрати. a = −3/2, b = −6."
+    },
+    {
+      "id": "DDMS-2008-MAIN-8-03",
+      "title": "Симетрали на бедра",
+      "type": "geometry",
+      "topic": "Планиметрия – симетрали на бедра",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е равнобедрен △ABC с основа AB. Ако ∠ACB = 120° и симетралите на страните AC и BC се пресичат в точка O, да се докаже, че а) AB е симетрала на отсечката CO, б) четириъгълникът AOBC е ромб, в) ако AB пресича CO в точка P и AB = 12 см, намерете разстоянието от P до страната на ромба.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) AB е симетрала на CO. б) AOBC е ромб. в) 3 см.",
+      "solution": "За а) и б) използвайте, че △ACO и △BCO са равностранни. За в) използвайте, че катет срещу ъгъл от 30° е равен на половината от хипотенузата."
+    },
+    {
+      "id": "DDMS-2008-MAIN-8-04",
+      "title": "Правоъгълник в успоредник",
+      "type": "geometry",
+      "topic": "Планиметрия – правоъгълник в успоредник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Точка M е средата на страната AB на успоредника ABCD, а точка N е средата на CD. AB = 2·BC. а) Да се намерят мерките на ∠ANB и ∠CMD. б) Ако AN и DM се пресичат в точка P, а BN и CM – в точка Q, да се докаже, че PQ = AD.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 90°, 90°. б) PQ = AD.",
+      "solution": "а) AMND е успоредник, понеже AM и DN са успоредни и равни. MN = AD = AB/2 и △ANB е правоъгълен, аналогично и △DMC. б) AMCN и BMDN са успоредници, следователно MQNP също е успоредник. От а) той е правоъгълник и PQ = MN = AD."
+    },
+    {
+      "id": "DDMS-2008-MAIN-9-01",
+      "title": "Екстремум на дроб и единствен корен",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – екстремум на дроб и единствен корен",
+      "problemTypes": [
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете: а) най-голямата стойност на израза x/(2x + y) + y/(2y + x) − 2/3, ако x > 0 и y > 0, б) стойностите на параметъра a, при които уравнението ax² + √3·x + a = 0 има един корен.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 0. б) 0, ±√3/2.",
+      "solution": "а) Изразът се свежда до −(x − y)²/(3(2x² + 5xy + 2y²)). Най-голямата стойност 0 се достига при x = y. б) Разгледайте a = 0 и a ≠ 0 с D = 0."
+    },
+    {
+      "id": "DDMS-2008-MAIN-9-02",
+      "title": "Пресмятане на радикали",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – пресмятане на радикали",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Пресметнете: а) 3/(2 − √5) + 5/(2 + √5) − 1/(3 + √5) − 9√5/4, б) √(6 + 2√6 + 2√3 + 2√2)·(√3 − √2 + 1) − 2√3.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) −16 3/4. б) 2.",
+      "solution": "а) Рационализирайте знаменателите. б) Използвайте 6 + 2√6 + 2√3 + 2√2 = (1 + √2 + √3)²."
+    },
+    {
+      "id": "DDMS-2008-MAIN-9-03",
+      "title": "Диагонали на равнобедрен трапец",
+      "type": "geometry",
+      "topic": "Планиметрия – диагонали на равнобедрен трапец",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В равнобедрен трапец ABCD (AB ∥ CD) с пресечна точка на диагоналите M, ∠DAB = 50° и ∠AMD = 40°. Намерете мярката на ∠ACB.",
+      "responseType": "written",
+      "images": [],
+      "answer": "110°",
+      "solution": "Използвайте, че ъглите при основата са равни и △AMB е равнобедрен."
+    },
+    {
+      "id": "DDMS-2008-MAIN-9-04",
+      "title": "Отношение на части от страна",
+      "type": "geometry",
+      "topic": "Планиметрия – отношение на части от страна",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Точка M е средата на страната AC в триъгълника ABC. Точка N лежи на правата AB така, че A е между N и B, а AB = 2AN. Правата NM пресича страната BC в точка K. Пресметнете отношението BK/KC.",
+      "responseType": "written",
+      "images": [],
+      "answer": "3",
+      "solution": "През M и C прекарваме успоредни на AB прави, които пресичат съответно BC и правата MN в P и Q. P е среда на BC, а CQ = NA. Четириъгълникът MPQC е успоредник и K е среда на CP."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "DDMS-2008-MAIN-10-01",
+      "paperId": "DDMS-2008-MAIN-10",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, 10. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/10%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "03e1b86e93910f78e8a845f125b962b618cce00da3d8637f5ce1561e7ff6a5d8"
+        },
+        {
+          "label": "Решение и оценяване, 10. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/10%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "711bef33a1d2bf10b12af4ae1292d4064d0084040f728790d91ca21520202533"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-10-02",
+      "paperId": "DDMS-2008-MAIN-10",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, 10. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/10%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "03e1b86e93910f78e8a845f125b962b618cce00da3d8637f5ce1561e7ff6a5d8"
+        },
+        {
+          "label": "Решение и оценяване, 10. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/10%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "711bef33a1d2bf10b12af4ae1292d4064d0084040f728790d91ca21520202533"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-10-03",
+      "paperId": "DDMS-2008-MAIN-10",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, 10. клас, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/10%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "03e1b86e93910f78e8a845f125b962b618cce00da3d8637f5ce1561e7ff6a5d8"
+        },
+        {
+          "label": "Решение и оценяване, 10. клас, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/10%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "711bef33a1d2bf10b12af4ae1292d4064d0084040f728790d91ca21520202533"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-10-04",
+      "paperId": "DDMS-2008-MAIN-10",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, 10. клас, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/10%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "03e1b86e93910f78e8a845f125b962b618cce00da3d8637f5ce1561e7ff6a5d8"
+        },
+        {
+          "label": "Решение и оценяване, 10. клас, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/10%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "711bef33a1d2bf10b12af4ae1292d4064d0084040f728790d91ca21520202533"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-11-01",
+      "paperId": "DDMS-2008-MAIN-11",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, 11. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/11%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c64ab75dd14ec4f8143739a4a4e86d7f6cdc26f45b364e8bf7363a4f35e5e7e9"
+        },
+        {
+          "label": "Решение и оценяване, 11. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/11%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cd91f994f9866db4493cef416faf8ed8282748a107dfd21b5abb39a7558384fb"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-11-02",
+      "paperId": "DDMS-2008-MAIN-11",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, 11. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/11%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c64ab75dd14ec4f8143739a4a4e86d7f6cdc26f45b364e8bf7363a4f35e5e7e9"
+        },
+        {
+          "label": "Решение и оценяване, 11. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/11%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cd91f994f9866db4493cef416faf8ed8282748a107dfd21b5abb39a7558384fb"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-11-03",
+      "paperId": "DDMS-2008-MAIN-11",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, 11. клас, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/11%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c64ab75dd14ec4f8143739a4a4e86d7f6cdc26f45b364e8bf7363a4f35e5e7e9"
+        },
+        {
+          "label": "Решение и оценяване, 11. клас, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/11%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cd91f994f9866db4493cef416faf8ed8282748a107dfd21b5abb39a7558384fb"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-11-04",
+      "paperId": "DDMS-2008-MAIN-11",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, 11. клас, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/11%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c64ab75dd14ec4f8143739a4a4e86d7f6cdc26f45b364e8bf7363a4f35e5e7e9"
+        },
+        {
+          "label": "Решение и оценяване, 11. клас, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/11%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cd91f994f9866db4493cef416faf8ed8282748a107dfd21b5abb39a7558384fb"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-12-01",
+      "paperId": "DDMS-2008-MAIN-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, 12. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "22ac8722e2e64b1a1c0087a567033098a7fda1f547333c37ad0e4df62697088c"
+        },
+        {
+          "label": "Решение и оценяване, 12. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "abd0cbe961a299e7d8b6001a98c00f7dd52950e02a08be900497251586516b70"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-12-02",
+      "paperId": "DDMS-2008-MAIN-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, 12. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "22ac8722e2e64b1a1c0087a567033098a7fda1f547333c37ad0e4df62697088c"
+        },
+        {
+          "label": "Решение и оценяване, 12. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "abd0cbe961a299e7d8b6001a98c00f7dd52950e02a08be900497251586516b70"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-12-03",
+      "paperId": "DDMS-2008-MAIN-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, 12. клас, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "22ac8722e2e64b1a1c0087a567033098a7fda1f547333c37ad0e4df62697088c"
+        },
+        {
+          "label": "Решение и оценяване, 12. клас, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "abd0cbe961a299e7d8b6001a98c00f7dd52950e02a08be900497251586516b70"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-12-04",
+      "paperId": "DDMS-2008-MAIN-12",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, 12. клас, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "22ac8722e2e64b1a1c0087a567033098a7fda1f547333c37ad0e4df62697088c"
+        },
+        {
+          "label": "Решение и оценяване, 12. клас, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "abd0cbe961a299e7d8b6001a98c00f7dd52950e02a08be900497251586516b70"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-4-01",
+      "paperId": "DDMS-2008-MAIN-4",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, 4. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5b9be191939e8734f4126ce655e31fa160e7a4c21f44e18c55f2ce8337af0383"
+        },
+        {
+          "label": "Решение и оценяване, 4. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a3d3594b59a665da5ff3d6600c8713156854e48336b01f21a09a2d4267561ebc"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2009-2-14",
+      "paperId": "DDMS-2008-MAIN-4",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, 4. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5b9be191939e8734f4126ce655e31fa160e7a4c21f44e18c55f2ce8337af0383"
+        },
+        {
+          "label": "Решение и оценяване, 4. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a3d3594b59a665da5ff3d6600c8713156854e48336b01f21a09a2d4267561ebc"
+        }
+      ],
+      "presentation": {
+        "statement": "За едно двуцифрено число е известно, че цифрата на единиците е три пъти по-голяма от цифрата на десетиците. Ако се разменят цифрите, се получава число, което е с 36 по-голямо от първоначалното число. Кое е то?",
+        "responseType": "written",
+        "images": [],
+        "answer": "26",
+        "solution": "Възможностите са 13, 26, 39, но само 62 − 26 = 36."
+      }
+    },
+    {
+      "problemId": "IS-2006-4-05",
+      "paperId": "DDMS-2008-MAIN-4",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, 4. клас, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5b9be191939e8734f4126ce655e31fa160e7a4c21f44e18c55f2ce8337af0383"
+        },
+        {
+          "label": "Решение и оценяване, 4. клас, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a3d3594b59a665da5ff3d6600c8713156854e48336b01f21a09a2d4267561ebc"
+        }
+      ],
+      "presentation": {
+        "statement": "На чертежа отсечката ВС е три пъти по-голяма от отсечката АВ, а отсечката АС е с 36 см по-дълга от АВ. Колко сантиметра е отсечката АС?",
+        "responseType": "written",
+        "images": [
+          {
+            "assetId": "DDMS-2008-MAIN-4-03.png",
+            "role": "question",
+            "width": 579,
+            "height": 81,
+            "alt": "Точки А, В и С върху отсечката АС, като В е между А и С."
+          }
+        ],
+        "answer": "48 см",
+        "solution": "ВС = 36 см, АВ = 36 : 3 = 12 см, АС = 12 + 36 = 48 см."
+      }
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-4-04",
+      "paperId": "DDMS-2008-MAIN-4",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, 4. клас, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5b9be191939e8734f4126ce655e31fa160e7a4c21f44e18c55f2ce8337af0383"
+        },
+        {
+          "label": "Решение и оценяване, 4. клас, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a3d3594b59a665da5ff3d6600c8713156854e48336b01f21a09a2d4267561ebc"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-4-05",
+      "paperId": "DDMS-2008-MAIN-4",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, 4. клас, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5b9be191939e8734f4126ce655e31fa160e7a4c21f44e18c55f2ce8337af0383"
+        },
+        {
+          "label": "Решение и оценяване, 4. клас, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a3d3594b59a665da5ff3d6600c8713156854e48336b01f21a09a2d4267561ebc"
+        }
+      ]
+    },
+    {
+      "problemId": "KMS-2007-MAIN-4-07",
+      "paperId": "DDMS-2008-MAIN-4",
+      "position": "6",
+      "number": "6",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, 4. клас, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5b9be191939e8734f4126ce655e31fa160e7a4c21f44e18c55f2ce8337af0383"
+        },
+        {
+          "label": "Решение и оценяване, 4. клас, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a3d3594b59a665da5ff3d6600c8713156854e48336b01f21a09a2d4267561ebc"
+        }
+      ],
+      "presentation": {
+        "statement": "Мария, Петя и Ели садили цветя. Мария садила 5 часа и засадила 60 цветя, Петя садила 4 часа, а Ели работила 6 часа и засадила 66 цветя. За един час Петя засадила толкова цветя повече от Мария, колкото Ели за един час засаждала по-малко от Мария. Колко цветя е засадила Петя?",
+        "responseType": "written",
+        "images": [],
+        "answer": "52 цветя",
+        "solution": "За час Мария засажда 60 : 5 = 12 цветя, а Ели 66 : 6 = 11, с едно по-малко. Петя е засадила 4·13 = 52 цветя."
+      }
+    },
+    {
+      "problemId": "SMT-2000-MAIN-3-20",
+      "paperId": "DDMS-2008-MAIN-4",
+      "position": "7",
+      "number": "7",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, 4. клас, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5b9be191939e8734f4126ce655e31fa160e7a4c21f44e18c55f2ce8337af0383"
+        },
+        {
+          "label": "Решение и оценяване, 4. клас, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a3d3594b59a665da5ff3d6600c8713156854e48336b01f21a09a2d4267561ebc"
+        }
+      ],
+      "presentation": {
+        "statement": "В кухнята на семейство Мечови имало кошница с круши. Дошъл татко Мечок и изял 5 круши. След него се вмъкнал малкият Мечо и изял половината от останалите. Мама Меца се върнала от пазар и оставила в кошницата толкова круши, колкото е най-малкото двуцифрено число, записано с еднакви цифри. На обяд се оказало, че в чинията на всеки от тримата има по 5 круши, а в кошницата няма нито една. Колко круши е имало първоначално в кошницата?",
+        "responseType": "written",
+        "images": [],
+        "answer": "13 круши",
+        "solution": "Мама Меца добавя 11 круши. Проследяваме броя им от края към началото. Получаваме 3·5 = 15, 15 − 11 = 4, 4·2 = 8, 8 + 5 = 13."
+      }
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-4-08",
+      "paperId": "DDMS-2008-MAIN-4",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, 4. клас, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5b9be191939e8734f4126ce655e31fa160e7a4c21f44e18c55f2ce8337af0383"
+        },
+        {
+          "label": "Решение и оценяване, 4. клас, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a3d3594b59a665da5ff3d6600c8713156854e48336b01f21a09a2d4267561ebc"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-5-01",
+      "paperId": "DDMS-2008-MAIN-5",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, 5. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "07dc3809b31b5a221404860f1a1e4a60ede0328a8cf246373f551da5e6fcd1ac"
+        },
+        {
+          "label": "Решение и оценяване, 5. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4a76178fdb7737fc2c7e7f55876aa14b5f268280f7fd671935ffcec5915198fd"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-5-02",
+      "paperId": "DDMS-2008-MAIN-5",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, 5. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "07dc3809b31b5a221404860f1a1e4a60ede0328a8cf246373f551da5e6fcd1ac"
+        },
+        {
+          "label": "Решение и оценяване, 5. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4a76178fdb7737fc2c7e7f55876aa14b5f268280f7fd671935ffcec5915198fd"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-5-03",
+      "paperId": "DDMS-2008-MAIN-5",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, 5. клас, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "07dc3809b31b5a221404860f1a1e4a60ede0328a8cf246373f551da5e6fcd1ac"
+        },
+        {
+          "label": "Решение и оценяване, 5. клас, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4a76178fdb7737fc2c7e7f55876aa14b5f268280f7fd671935ffcec5915198fd"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-5-04",
+      "paperId": "DDMS-2008-MAIN-5",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, 5. клас, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "07dc3809b31b5a221404860f1a1e4a60ede0328a8cf246373f551da5e6fcd1ac"
+        },
+        {
+          "label": "Решение и оценяване, 5. клас, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4a76178fdb7737fc2c7e7f55876aa14b5f268280f7fd671935ffcec5915198fd"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-5-05",
+      "paperId": "DDMS-2008-MAIN-5",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, 5. клас, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "07dc3809b31b5a221404860f1a1e4a60ede0328a8cf246373f551da5e6fcd1ac"
+        },
+        {
+          "label": "Решение и оценяване, 5. клас, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4a76178fdb7737fc2c7e7f55876aa14b5f268280f7fd671935ffcec5915198fd"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-5-06",
+      "paperId": "DDMS-2008-MAIN-5",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, 5. клас, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "07dc3809b31b5a221404860f1a1e4a60ede0328a8cf246373f551da5e6fcd1ac"
+        },
+        {
+          "label": "Решение и оценяване, 5. клас, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4a76178fdb7737fc2c7e7f55876aa14b5f268280f7fd671935ffcec5915198fd"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-5-07",
+      "paperId": "DDMS-2008-MAIN-5",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, 5. клас, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "07dc3809b31b5a221404860f1a1e4a60ede0328a8cf246373f551da5e6fcd1ac"
+        },
+        {
+          "label": "Решение и оценяване, 5. клас, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4a76178fdb7737fc2c7e7f55876aa14b5f268280f7fd671935ffcec5915198fd"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-5-08",
+      "paperId": "DDMS-2008-MAIN-5",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, 5. клас, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "07dc3809b31b5a221404860f1a1e4a60ede0328a8cf246373f551da5e6fcd1ac"
+        },
+        {
+          "label": "Решение и оценяване, 5. клас, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4a76178fdb7737fc2c7e7f55876aa14b5f268280f7fd671935ffcec5915198fd"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-6-01",
+      "paperId": "DDMS-2008-MAIN-6",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, 6. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8188d0b4e21da99370660e4ff435b737386ac98c65b5e6f865f4c2737394ba59"
+        },
+        {
+          "label": "Решение и оценяване, 6. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bc44054fd971bda7e7ce4493dc6da08acf7e02077f282e6a04872ddb98308d38"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-6-02",
+      "paperId": "DDMS-2008-MAIN-6",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, 6. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8188d0b4e21da99370660e4ff435b737386ac98c65b5e6f865f4c2737394ba59"
+        },
+        {
+          "label": "Решение и оценяване, 6. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bc44054fd971bda7e7ce4493dc6da08acf7e02077f282e6a04872ddb98308d38"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-6-03",
+      "paperId": "DDMS-2008-MAIN-6",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, 6. клас, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8188d0b4e21da99370660e4ff435b737386ac98c65b5e6f865f4c2737394ba59"
+        },
+        {
+          "label": "Решение и оценяване, 6. клас, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bc44054fd971bda7e7ce4493dc6da08acf7e02077f282e6a04872ddb98308d38"
+        }
+      ]
+    },
+    {
+      "problemId": "IS-2006-6-11",
+      "paperId": "DDMS-2008-MAIN-6",
+      "position": "4",
+      "number": "4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, 6. клас, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8188d0b4e21da99370660e4ff435b737386ac98c65b5e6f865f4c2737394ba59"
+        },
+        {
+          "label": "Решение и оценяване, 6. клас, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bc44054fd971bda7e7ce4493dc6da08acf7e02077f282e6a04872ddb98308d38"
+        }
+      ],
+      "presentation": {
+        "statement": "На фигурата ABCD е трапец, а BECD е успоредник. Ако AB = 2·BE, S(ABO) = 4 и S(BEC) = 3, да се намери лицето на △COD.",
+        "responseType": "written",
+        "images": [
+          {
+            "assetId": "DDMS-2008-MAIN-6-04.png",
+            "role": "question",
+            "width": 561,
+            "height": 348,
+            "alt": "Трапец ABCD и успоредник BECD с точка О на пресичане на AC и BD."
+          }
+        ],
+        "answer": "1",
+        "solution": "S(ABC) = 2S(BEC) = 6 поради общата височина. S(BOC) = S(ABC) − S(ABO) = 2. S(BECD) = 2S(BEC) = 6. Тогава S(DOC) = 6 − 3 − 2 = 1."
+      }
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-7-01",
+      "paperId": "DDMS-2008-MAIN-7",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 1, 7. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0c67193b1be78abaf7e9d96d9ab8829e25be3bd3f197746c129a9b51f8f45ff6"
+        },
+        {
+          "label": "Официален ключ, 7. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "e857ca105f14671668913388125bcff1fb0576ea793de07396d6e783a60a8a9d"
+        }
+      ]
+    },
+    {
+      "problemId": "IS-2006-7-09",
+      "paperId": "DDMS-2008-MAIN-7",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, 7. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0c67193b1be78abaf7e9d96d9ab8829e25be3bd3f197746c129a9b51f8f45ff6"
+        },
+        {
+          "label": "Решение и оценяване, 7. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e857ca105f14671668913388125bcff1fb0576ea793de07396d6e783a60a8a9d"
+        }
+      ],
+      "presentation": {
+        "statement": "Разстоянието между градовете А и В е 84 км. От А към В и от В към А едновременно тръгнали велосипедисти. Те се движели с постоянни скорости, разликата между които била 2 км/ч. Ако велосипедистите са се срещнали след 168 минути, намерете скоростта на по-бавния велосипедист.",
+        "responseType": "written",
+        "images": [],
+        "answer": "14 км/ч",
+        "solution": "168 мин = 2,8 ч. Сборът на скоростите е 84 : 2,8 = 30 км/ч. Ако по-малката е x, то x + x + 2 = 30."
+      }
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-7-03",
+      "paperId": "DDMS-2008-MAIN-7",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, 7. клас, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0c67193b1be78abaf7e9d96d9ab8829e25be3bd3f197746c129a9b51f8f45ff6"
+        },
+        {
+          "label": "Решение и оценяване, 7. клас, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e857ca105f14671668913388125bcff1fb0576ea793de07396d6e783a60a8a9d"
+        }
+      ]
+    },
+    {
+      "problemId": "VMS-2005-MAIN-11-12-31",
+      "paperId": "DDMS-2008-MAIN-7",
+      "position": "4",
+      "number": "4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, 7. клас, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0c67193b1be78abaf7e9d96d9ab8829e25be3bd3f197746c129a9b51f8f45ff6"
+        },
+        {
+          "label": "Решение и оценяване, 7. клас, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e857ca105f14671668913388125bcff1fb0576ea793de07396d6e783a60a8a9d"
+        }
+      ],
+      "presentation": {
+        "statement": "Измеренията на правоъгълен паралелепипед са три последователни числа. Обемът и сумата от трите му различни ръба се изразяват с едно и също число. Да се намери това число.",
+        "responseType": "written",
+        "images": [],
+        "answer": "6",
+        "solution": "Нека измеренията са n − 1, n и n + 1. Тогава (n − 1)n(n + 1) = 3n, (n − 1)(n + 1) = 3 и n² = 4, значи n = 2."
+      }
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-8-01",
+      "paperId": "DDMS-2008-MAIN-8",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, 8. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d5d2f12415bf3424925ffbcc83f834e55b30efe925fb46b6b9c394800fcb680f"
+        },
+        {
+          "label": "Решение и оценяване, 8. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7d87775d68f8251142a84a3a9ff7f8a9d9732b5eed78d8a3a4b5766f654914e7"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-8-02",
+      "paperId": "DDMS-2008-MAIN-8",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, 8. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d5d2f12415bf3424925ffbcc83f834e55b30efe925fb46b6b9c394800fcb680f"
+        },
+        {
+          "label": "Решение и оценяване, 8. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7d87775d68f8251142a84a3a9ff7f8a9d9732b5eed78d8a3a4b5766f654914e7"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-8-03",
+      "paperId": "DDMS-2008-MAIN-8",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, 8. клас, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d5d2f12415bf3424925ffbcc83f834e55b30efe925fb46b6b9c394800fcb680f"
+        },
+        {
+          "label": "Решение и оценяване, 8. клас, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7d87775d68f8251142a84a3a9ff7f8a9d9732b5eed78d8a3a4b5766f654914e7"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-8-04",
+      "paperId": "DDMS-2008-MAIN-8",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, 8. клас, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d5d2f12415bf3424925ffbcc83f834e55b30efe925fb46b6b9c394800fcb680f"
+        },
+        {
+          "label": "Решение и оценяване, 8. клас, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7d87775d68f8251142a84a3a9ff7f8a9d9732b5eed78d8a3a4b5766f654914e7"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-9-01",
+      "paperId": "DDMS-2008-MAIN-9",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, 9. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2fd67acbfa7ce5befad801d59f2d77452183997aa8b7dab98208f776fb0eac73"
+        },
+        {
+          "label": "Решение и оценяване, 9. клас, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/9%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9688f7817ced38b55546ba60bc4d37b121308fb7872f119d74bbf59e05ccb66a"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-9-02",
+      "paperId": "DDMS-2008-MAIN-9",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, 9. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2fd67acbfa7ce5befad801d59f2d77452183997aa8b7dab98208f776fb0eac73"
+        },
+        {
+          "label": "Решение и оценяване, 9. клас, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/9%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9688f7817ced38b55546ba60bc4d37b121308fb7872f119d74bbf59e05ccb66a"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-9-03",
+      "paperId": "DDMS-2008-MAIN-9",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, 9. клас, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2fd67acbfa7ce5befad801d59f2d77452183997aa8b7dab98208f776fb0eac73"
+        },
+        {
+          "label": "Решение и оценяване, 9. клас, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/9%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9688f7817ced38b55546ba60bc4d37b121308fb7872f119d74bbf59e05ccb66a"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2008-MAIN-9-04",
+      "paperId": "DDMS-2008-MAIN-9",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, 9. клас, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2fd67acbfa7ce5befad801d59f2d77452183997aa8b7dab98208f776fb0eac73"
+        },
+        {
+          "label": "Решение и оценяване, 9. клас, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/DDMS/All/2008/9%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "9688f7817ced38b55546ba60bc4d37b121308fb7872f119d74bbf59e05ccb66a"
+        }
+      ]
+    }
+  ]
+}
