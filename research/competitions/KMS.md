@@ -22,9 +22,17 @@ For grade 6 in 2016, the [full paper](../../raw/KMS/2016/klasirane-6-probs-61743
 
 For grade 12 in 2016, the [Изток key](../../raw/KMS/2016/KMS-2016-12-klas-otg-c45c3da6ba.pdf) and [СМБ – Русе, page 13](../../raw/KMS/2016/otg_KMS16-2454d98b85.pdf#page=13) give б for 10 and 1/20 for 14. The [Klasirane copy](../../raw/KMS/2016/klasirane-12-sol-4b5ca61d3bba.pdf) gives А and 20/62. Retain the organizer answers unless a dated correction supersedes them.
 
+## Grade 4, 13 December 2015
+
+The [dated Изток paper](../../raw/KMS/2015/klasirane-4-probs-12d11899a447.pdf) confirms 13 December 2015 for the questions in the [copy headed 2014](../../raw/KMS/2015/KMS-2015-4-klas-U-86d81ba40c.pdf). The [accompanying key](../../raw/KMS/2015/klasirane-4-sol-15bca5f4ecd1.pdf) accepts both Б) СРК and Г) РСК for 6. The [other key](../../raw/KMS/2015/KMS-2015-4-klas-otg-15c3e37de4.pdf) lists only Г) РСК. Use the complete marking scheme with the dated paper.
+
 ## Grade 10, 13 December 2015
 
 Use the [Заная copy](../../raw/KMS/2015/KMS-2015-10-klas-zanaya.pdf) for interval endpoints in 7 and 8 and the full denominator in 8. The [Изток answer row](../../raw/KMS/2015/KMS-2015-10-klas-otg-1e7d18157a.pdf) gives А and Б. The [earlier copy](../../raw/KMS/2015/KMS-2015-10-klas-U-db0b9fe0d7.pdf) preserves the original graph.
+
+## Additional material, 13 December 2014
+
+[Grade 7 grading, page 3](../../raw/KMS/2014/klasirane-7-sol-4feaa724fde1.pdf#page=3) supplies worked solutions for 23–24 and the diagram for 24. The [grade 8 grading file](../../raw/KMS/2014/klasirane-8-sol-874a1eab3eaa.pdf) also contains a separate vector problem. The diagram is at the foot of page 1. Its statement and the marked answer follow on page 2. Keep the printed label „Допълнителна задача“.
 
 ## Senior language variants, 9 December 2006
 
@@ -58,7 +66,7 @@ The [Заная paper](../../raw/KMS/2018/KMS-2018-5-paper-zanaya.pdf) supplies 
 
 ## Evidence to look for
 
-Verify the 2015 grade 4 date. Check the [2007 grade 1 picture paper](../../raw/KMS/2007/KMS2007_1-_kl-9318b2bd1c.pdf) against the original instructions for the books, number wheels and house (1, 7 and 9). Verify the independent solutions for the other seven tasks when a key is available. Check older primary keys, particularly 2009–2016, and the 2006–2008 English papers.
+Check the [2007 grade 1 picture paper](../../raw/KMS/2007/KMS2007_1-_kl-9318b2bd1c.pdf) against the original instructions for the books, number wheels and house (1, 7 and 9). Verify the independent solutions for the other seven tasks when a key is available. Check older primary keys, particularly 2009–2016, and the 2006–2008 English papers.
 
 ## Where to check
 

@@ -6,7 +6,7 @@ Generated from the current catalogs and research records. Run npm run report aft
 
 The [paper registers](../sources/papers/) identify 1,621 unresolved positions and 82 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 461 papers and 2,440 known positions. Of these, 297 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 460 papers and 2,429 known positions. Of these, 297 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -36,97 +36,6 @@ The [review queue](tracking.json) contains 461 papers and 2,440 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/1%20%D0%BA%D0%BB/sol>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/2%20%D0%BA%D0%BB/probs>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/2%20%D0%BA%D0%BB/sol>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/3%20%D0%BA%D0%BB/probs>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/3%20%D0%BA%D0%BB/sol>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/4%20%D0%BA%D0%BB/probs>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/4%20%D0%BA%D0%BB/sol>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/5%20%D0%BA%D0%BB/probs>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/5%20%D0%BA%D0%BB/sol>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/6%20%D0%BA%D0%BB/probs>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/6%20%D0%BA%D0%BB/sol>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/7%20%D0%BA%D0%BB/probs>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/7%20%D0%BA%D0%BB/sol>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/8%20%D0%BA%D0%BB/probs>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/8%20%D0%BA%D0%BB/sol>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/9%20%D0%BA%D0%BB/probs>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/9%20%D0%BA%D0%BB/sol>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/10%20%D0%BA%D0%BB/probs>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/10%20%D0%BA%D0%BB/sol>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/11%20%D0%BA%D0%BB/probs>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/11%20%D0%BA%D0%BB/sol>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/12%20%D0%BA%D0%BB/probs>
-- KMS · 2015 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2015/12%20%D0%BA%D0%BB/sol>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/2%20%D0%BA%D0%BB/probs>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/2%20%D0%BA%D0%BB/sol>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/3%20%D0%BA%D0%BB/probs>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/3%20%D0%BA%D0%BB/sol>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/4%20%D0%BA%D0%BB/probs>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/4%20%D0%BA%D0%BB/sol>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/5%20%D0%BA%D0%BB/probs>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/5%20%D0%BA%D0%BB/sol>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/6%20%D0%BA%D0%BB/probs>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/6%20%D0%BA%D0%BB/sol>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/7%20%D0%BA%D0%BB/probs>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/7%20%D0%BA%D0%BB/sol>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/8%20%D0%BA%D0%BB/probs>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/8%20%D0%BA%D0%BB/sol>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/9%20%D0%BA%D0%BB/probs>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/9%20%D0%BA%D0%BB/sol>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/10%20%D0%BA%D0%BB/probs>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/11%20%D0%BA%D0%BB/probs>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/11%20%D0%BA%D0%BB/sol>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/12%20%D0%BA%D0%BB/probs>
-- KMS · 2014 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2014/12%20%D0%BA%D0%BB/sol>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/1%20%D0%BA%D0%BB/probs>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/1%20%D0%BA%D0%BB/sol>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/2%20%D0%BA%D0%BB/probs>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/2%20%D0%BA%D0%BB/sol>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/3%20%D0%BA%D0%BB/probs>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/3%20%D0%BA%D0%BB/sol>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/4%20%D0%BA%D0%BB/sol>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/5%20%D0%BA%D0%BB/probs>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/5%20%D0%BA%D0%BB/sol>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/6%20%D0%BA%D0%BB/probs>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/6%20%D0%BA%D0%BB/sol>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/7%20%D0%BA%D0%BB/probs>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/7%20%D0%BA%D0%BB/sol>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/8%20%D0%BA%D0%BB/probs>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/8%20%D0%BA%D0%BB/sol>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/9%20%D0%BA%D0%BB/probs>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/9%20%D0%BA%D0%BB/sol>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/10%20%D0%BA%D0%BB/probs>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/10%20%D0%BA%D0%BB/sol>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/11%20%D0%BA%D0%BB/probs>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/11%20%D0%BA%D0%BB/sol>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/12%20%D0%BA%D0%BB/probs>
-- KMS · 2013 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2013/12%20%D0%BA%D0%BB/sol>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/1%20%D0%BA%D0%BB/probs>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/1%20%D0%BA%D0%BB/sol>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/2%20%D0%BA%D0%BB/probs>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/2%20%D0%BA%D0%BB/sol>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/3%20%D0%BA%D0%BB/probs>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/3%20%D0%BA%D0%BB/sol>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/4%20%D0%BA%D0%BB/probs>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/4%20%D0%BA%D0%BB/sol>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/5%20%D0%BA%D0%BB/probs>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/5%20%D0%BA%D0%BB/sol>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/6%20%D0%BA%D0%BB/probs>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/6%20%D0%BA%D0%BB/sol>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/7%20%D0%BA%D0%BB/probs>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/7%20%D0%BA%D0%BB/sol>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/8%20%D0%BA%D0%BB/probs>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/8%20%D0%BA%D0%BB/sol>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/9%20%D0%BA%D0%BB/probs>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/9%20%D0%BA%D0%BB/sol>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/10%20%D0%BA%D0%BB/probs>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/10%20%D0%BA%D0%BB/sol>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/11%20%D0%BA%D0%BB/probs>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/11%20%D0%BA%D0%BB/sol>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/12%20%D0%BA%D0%BB/probs>
-- KMS · 2012 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2012/12%20%D0%BA%D0%BB/sol>
 - KMS · 2011 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2011/1%20%D0%BA%D0%BB/probs>
 - KMS · 2011 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2011/1%20%D0%BA%D0%BB/sol>
 - KMS · 2011 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2011/2%20%D0%BA%D0%BB/probs>
@@ -462,7 +371,6 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [KMS-2007-MAIN-11-12-EN](competitions/KMS.md) | reviewed | 28, 46 |
 | [KMS-2008-MAIN-11-12-EN](competitions/KMS.md) | reviewed | 27 |
 | [KMS-2008-MAIN-7](competitions/KMS.md) | reviewed | 5, 35 |
-| [KMS-2015-MAIN-4](competitions/KMS.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10а, 10б |
 | [KMS-2020-MAIN-1](competitions/KMS.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | [KMS-2020-MAIN-3](competitions/KMS.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
 | [KMS-2020-MAIN-5](competitions/KMS.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
