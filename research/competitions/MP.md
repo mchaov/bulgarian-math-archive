@@ -4,7 +4,7 @@ The organizer's corrections take precedence. For 2023, use 1015 for grade 4 ques
 
 ## Evidence to look for
 
-Find the 2018–2022 papers, including original questions matching the 2021 and 2022 answer tables. Obtain the colour diagram for 2023 grade 4 question 14. Check the 2009 key against any clarifications.
+Find the 2018–2022 papers, including original questions matching the 2021 and 2022 answer tables. Find a copy of 2023 grade 4 question 14 with the shaded cells visible. The [Klasirane copy](https://klasirane.com/competitions/MP/All) also shows an unshaded 3 × 5 grid. For 2009, keep the separate grade 8 and 9 keys for the repeated questions (grade 8 numbers 11–12 and grade 9 numbers 12–13). Check for an organizer correction.
 
 ## Where to check
 
