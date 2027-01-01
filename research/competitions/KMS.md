@@ -14,6 +14,14 @@ The 2020 listing spans two printed dates. Grades 3 and 5 give [13 December 2020]
 
 The 2021 listing includes [grade 4 on 10 December](../../raw/KMS/2021/klasirane-2021-4-probs-340296a412f1.pdf) and grades 1, 2, 3 and 5 on 12 December. The index supplies keys for grades 1–4. Seek the [grade 5](../../raw/KMS/2021/klasirane-2021-5-probs-2264529aa28d.pdf) key and grading for all seven papers listed under 2020. Their ungraded choices remain in the research queue. Check the treatment of the shared root in [grade 7 question 20](../../raw/KMS/2021/klasirane-2020-7-probs-ddc1270e4c8d.pdf#page=2) against any recovered grading.
 
+## Printed keys and a complete statement, 2016–2018
+
+For grade 1 in 2018, the [Изток key](../../raw/KMS/2018/KMS-2018-1-klas-OTG-b4ea134e2a.pdf) counts three rectangles in 8. The [Klasirane copy](../../raw/KMS/2018/klasirane-1-sol-175cb8a6a291.pdf) lists five. Both give 8 for the final expression. Retain the organizer’s count. For grade 8 question 7, keep б) 45° from the [Изток key](../../raw/KMS/2018/KMS-2018-8-klas-OTG-028f7493fd.pdf). The [other key](../../raw/KMS/2018/klasirane-8-sol-d6036cb204dd.pdf) lists в for the same choices.
+
+For grade 6 in 2016, the [full paper](../../raw/KMS/2016/klasirane-6-probs-6174315e1cba.pdf) includes the last line of 10. The [solution](../../raw/KMS/2016/klasirane-6-sol-ead51cfcfdd2.pdf) gives 16, 20 and 24 years.
+
+For grade 12 in 2016, the [Изток key](../../raw/KMS/2016/KMS-2016-12-klas-otg-c45c3da6ba.pdf) and [СМБ – Русе, page 13](../../raw/KMS/2016/otg_KMS16-2454d98b85.pdf#page=13) give б for 10 and 1/20 for 14. The [Klasirane copy](../../raw/KMS/2016/klasirane-12-sol-4b5ca61d3bba.pdf) gives А and 20/62. Retain the organizer answers unless a dated correction supersedes them.
+
 ## Grade 10, 13 December 2015
 
 Use the [Заная copy](../../raw/KMS/2015/KMS-2015-10-klas-zanaya.pdf) for interval endpoints in 7 and 8 and the full denominator in 8. The [Изток answer row](../../raw/KMS/2015/KMS-2015-10-klas-otg-1e7d18157a.pdf) gives А and Б. The [earlier copy](../../raw/KMS/2015/KMS-2015-10-klas-U-db0b9fe0d7.pdf) preserves the original graph.
@@ -50,7 +58,7 @@ The [Заная paper](../../raw/KMS/2018/KMS-2018-5-paper-zanaya.pdf) supplies 
 
 ## Evidence to look for
 
-Recover the end of 2016 grade 6 question 10. Verify the 2015 grade 4 date. Check the [2007 grade 1 picture paper](../../raw/KMS/2007/KMS2007_1-_kl-9318b2bd1c.pdf) against the original instructions for the books, number wheels and house (1, 7 and 9). Verify the independent solutions for the other seven tasks when a key is available. Check older primary keys, particularly 2009–2016, and the 2006–2008 English papers.
+Verify the 2015 grade 4 date. Check the [2007 grade 1 picture paper](../../raw/KMS/2007/KMS2007_1-_kl-9318b2bd1c.pdf) against the original instructions for the books, number wheels and house (1, 7 and 9). Verify the independent solutions for the other seven tasks when a key is available. Check older primary keys, particularly 2009–2016, and the 2006–2008 English papers.
 
 ## Where to check
 

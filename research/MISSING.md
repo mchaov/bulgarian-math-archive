@@ -2,7 +2,7 @@
 
 [Contribution ledger](LEDGER.md) · [How to contribute](../CONTRIBUTING.md#give-us-a-lead)
 
-**2,475 missing questions or subparts across 184 papers.**
+**2,474 missing questions or subparts across 183 papers.**
 
 Choose a [competition](#competitions) or search for a year or paper ID. A clearer copy of one page may supply a missing diagram or answer choice.
 
@@ -13,7 +13,7 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 3. Select **Share source** beside the paper to open a GitHub issue. Add the printed number, public URL and page, and explain what the source confirms. Leave out personal data and private links.
 
 <details>
-<summary>Start with one question · 12 papers with one missing position (notes in Bulgarian)</summary>
+<summary>Start with one question · 11 papers with one missing position (notes in Bulgarian)</summary>
 
 - [`CH-1994-MAIN-10-12`](#ch) · № 94–23 — И в двата екземпляра на с. 4 липсва началото на № 94–23. Решението на с. 4–5 посочва Д) 147. Условието не се възстановява от решението.
 - [`CH-2007-MAIN-11-12`](#ch) · № 17 — На с. 3 вариант Г прекъсва след втория знак за корен, липсва краят на формулата. Ключът отбелязва А. Търси се пълна тема с всички варианти.
@@ -22,11 +22,10 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 - [`CH-2009-MAIN-5-6`](#ch) · № 4 — На с. 1 са дадени схемата и въпросът, но липсват вариантите за избор. Официалният ключ сочи само А. Няма как да се свери стойността на А.
 - [`CH-2012-MAIN-7-8`](#ch) · № 25 — На с. 4 темата завършва с № 24. В таблицата на ИМИ – БАН за № 25 е даден отговор А. Липсват условието и вариантите за избор.
 - [`MP-2023-MAIN-4`](#mp) · № 14 — В наличния чертеж на с. 1 липсва нужното оцветяване. Поправката посочва 15. Потърсете пълната тема, без да възстановявате условие по отговора.
-- [`KMS-2007-MAIN-11-12-EN`](#kms) · № 28 — В № 28 липсва чертежът на трапеца с правите ъгли и дължините. В ключа е отбелязано a.
-- [`KMS-2016-MAIN-6`](#kms) · № 10 — На с. 1 текстът на № 10 прекъсва след „3/4 от“. Няма втора страница. Условието не се възстановява от решението.
 - [`KP-2010-IND-4`](#kp) · № 9 — В темата за IV клас липсва разположението на кутийките. Отговорът 8 не определя кои кутийки са съседни.
 - [`KP-2016-TEAM-6`](#kp) · № 4 — В оригинала на СМБ и в копието липсват чертежите за случаи 2 и 4 на с. 3. На с. 4 също е отрязана дясната страна. Не възстановяваме условието по решението.
 - [`IMO-2004-SELECTION-2`](#imo) · № 3 — В темата за № 3 е отпечатан само въпросителен знак.
+- [`KMS-2007-MAIN-11-12-EN`](#kms) · № 28 — В № 28 липсва чертежът на трапеца с правите ъгли и дължините. В ключа е отбелязано a.
 
 </details>
 
@@ -44,9 +43,9 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | [Хитър Петър](#hp) | 4 | 60 |
 | [Балканска олимпиада по математика](#bmo) | 2 | 6 |
 | [Национална олимпиада](#nom) | 1 | 4 |
-| [Коледно](#kms) | 2 | 2 |
 | [Академик Кирил Попов](#kp) | 2 | 2 |
 | [Международна олимпиада по математика](#imo) | 1 | 1 |
+| [Коледно](#kms) | 1 | 1 |
 
 ## MBG
 
@@ -297,15 +296,6 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | --- | --- | --- | --- | --- | --- |
 | `NOM-2007-MUN-4-SOFIA` | 18.03.2007 | Grade 4 | `1–4` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20NOM-2007-MUN-4-SOFIA) |
 
-## KMS
-
-[Коледно · research brief](competitions/KMS.md) · [All competitions](#competitions)
-
-| Paper ID | Date or period | Audience | Missing positions | Evidence | Contribute |
-| --- | --- | --- | --- | --- | --- |
-| `KMS-2007-MAIN-11-12-EN` | 08.12.2007 | Grades 11, 12 | `28` | Incomplete paper | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20KMS-2007-MAIN-11-12-EN) |
-| `KMS-2016-MAIN-6` | 10.12.2016 | Grade 6 | `10` | Incomplete paper | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20KMS-2016-MAIN-6) |
-
 ## KP
 
 [Академик Кирил Попов · research brief](competitions/KP.md) · [All competitions](#competitions)
@@ -322,6 +312,14 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | Paper ID | Date or period | Audience | Missing positions | Evidence | Contribute |
 | --- | --- | --- | --- | --- | --- |
 | `IMO-2004-SELECTION-2` | 30–31.05.2004 | Международна олимпиада по математика | `3` | Incomplete paper | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20IMO-2004-SELECTION-2) |
+
+## KMS
+
+[Коледно · research brief](competitions/KMS.md) · [All competitions](#competitions)
+
+| Paper ID | Date or period | Audience | Missing positions | Evidence | Contribute |
+| --- | --- | --- | --- | --- | --- |
+| `KMS-2007-MAIN-11-12-EN` | 08.12.2007 | Grades 11, 12 | `28` | Incomplete paper | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20KMS-2007-MAIN-11-12-EN) |
 
 ## How this list changes
 
