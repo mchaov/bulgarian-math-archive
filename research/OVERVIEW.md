@@ -23,5 +23,5 @@ The archive monitors 25 competitions and has published material for 21. Closed i
 
 - [Document inventory](../sources/documents.json) covers 9,174 unique originals and attachments, with 9,204 source paths.
 - [Image inventory](../assets/manifest.json) covers 13,439 logical images and 13,281 unique PNGs. 52 images accompany research only.
-- [Source decisions](../sources/scouting.json) cover 5,805 reviewed links. 7,045 discovered leads still await decisions. A lead does not establish a new question.
-- [Watch list](../sources/websites.json) includes 139 pages. The earliest recorded follow-up date is 2027-01-05.
+- [Source decisions](../sources/scouting.json) cover 6,218 reviewed links. 7,045 discovered leads still await decisions. A lead does not establish a new question.
+- [Watch list](../sources/websites.json) includes 140 pages. The earliest recorded follow-up date is 2027-01-05.
