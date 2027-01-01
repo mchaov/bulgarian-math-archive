@@ -2,6 +2,12 @@
 
 Compare regional copies by content. Several issues have independent English-language papers. Preserve the printed date for grade 10 in 2014 separately from the other grades. A different regional URL can point to the same original.
 
+## Grades 7 and 8, 10 December 2023
+
+The [grade 7 key](../../raw/KMS/2023/klasirane-7-sol-1cdf5ded4c98.pdf) marks choices 1–20 in dark cells on page 1. Page 2 gives the equations, results and scoring for 21 and 22. For the polynomial in 13, keep the 2023 mark в) 1 on this appearance. The same problem appeared as 8 in 2022 with its own grading.
+
+The [90-minute grade 8 paper](../../raw/KMS/2023/8.klas_-345cfab7a2.pdf) gives В for 1. The [120-minute copy](../../raw/KMS/2023/klasirane-8-probs-91543236bce9.pdf) has a [separate key](../../raw/KMS/2023/klasirane-8-sol-b5efe734a1a5.pdf) giving Г and 2 − √3. Keep the published pairing with the 90-minute sheet. Look for an organizer amendment identifying which version it covers.
+
 ## Grade 10, 13 December 2015
 
 Use the [Заная copy](../../raw/KMS/2015/KMS-2015-10-klas-zanaya.pdf) for interval endpoints in 7 and 8 and the full denominator in 8. The [Изток answer row](../../raw/KMS/2015/KMS-2015-10-klas-otg-1e7d18157a.pdf) gives А and Б. The [earlier copy](../../raw/KMS/2015/KMS-2015-10-klas-U-db0b9fe0d7.pdf) preserves the original graph.
@@ -38,10 +44,11 @@ The [Заная paper](../../raw/KMS/2018/KMS-2018-5-paper-zanaya.pdf) supplies 
 
 ## Evidence to look for
 
-Recover the end of 2016 grade 6 question 10. Verify the 2015 grade 4 date. Recover the [2023 grade 7 key](https://smb-pleven.com/?page_id=207) to grade choices 1–20 and check the independent solutions for 21–22. The [Plovdiv copy](../../raw/KMS/2023/7.klas-2023-698f662085.pdf) contains only the questions. Check the [2007 grade 1 picture paper](../../raw/KMS/2007/KMS2007_1-_kl-9318b2bd1c.pdf) against the original instructions for the books, number wheels and house (1, 7 and 9). Verify the independent solutions for the other seven tasks when a key is available. Check older primary keys, particularly 2009–2016, and the 2006–2008 English papers. Seek evidence of editions for 2020 and 2021 before assigning positions.
+Recover the end of 2016 grade 6 question 10. Verify the 2015 grade 4 date. Check the [2007 grade 1 picture paper](../../raw/KMS/2007/KMS2007_1-_kl-9318b2bd1c.pdf) against the original instructions for the books, number wheels and house (1, 7 and 9). Verify the independent solutions for the other seven tasks when a key is available. Check older primary keys, particularly 2009–2016, and the 2006–2008 English papers. Seek evidence of editions for 2020 and 2021 before assigning positions.
 
 ## Where to check
 
+- [Класиране · Коледно математическо състезание](https://klasirane.com/competitions/KMS/All)
 - [Заная · Коледно състезание](https://zanayamath.com/zadachi-ot-sastezania/koledno-matematichesko-sastezanie/)
 - [СМБ – Плевен · архив на теми и отговори](https://smb-pleven.com/?page_id=207)
 - [СМБ – Изток · задачи и отговори](https://smbiztok.com/)

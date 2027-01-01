@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 1,560 unresolved positions and 82 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 1,540 unresolved positions and 82 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 455 papers and 2,379 known positions. Of these, 236 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 454 papers and 2,359 known positions. Of these, 216 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -36,75 +36,6 @@ The [review queue](tracking.json) contains 455 papers and 2,379 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/1%20%D0%BA%D0%BB/probs>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/1%20%D0%BA%D0%BB/sol>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/2%20%D0%BA%D0%BB/probs>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/2%20%D0%BA%D0%BB/sol>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/3%20%D0%BA%D0%BB/probs>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/3%20%D0%BA%D0%BB/sol>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/4%20%D0%BA%D0%BB/probs>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/4%20%D0%BA%D0%BB/sol>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/5%20%D0%BA%D0%BB/probs>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/5%20%D0%BA%D0%BB/sol>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/6%20%D0%BA%D0%BB/probs>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/6%20%D0%BA%D0%BB/sol>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/7%20%D0%BA%D0%BB/probs>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/7%20%D0%BA%D0%BB/sol>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/8%20%D0%BA%D0%BB/probs>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/8%20%D0%BA%D0%BB/sol>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/9%20%D0%BA%D0%BB/probs>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/9%20%D0%BA%D0%BB/sol>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/10%20%D0%BA%D0%BB/probs>
-- KMS · 2025 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2025/10%20%D0%BA%D0%BB/sol>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/1%20%D0%BA%D0%BB/probs>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/1%20%D0%BA%D0%BB/sol>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/2%20%D0%BA%D0%BB/probs>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/2%20%D0%BA%D0%BB/sol>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/3%20%D0%BA%D0%BB/probs>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/3%20%D0%BA%D0%BB/sol>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/4%20%D0%BA%D0%BB/probs>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/4%20%D0%BA%D0%BB/sol>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/5%20%D0%BA%D0%BB/probs>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/5%20%D0%BA%D0%BB/sol>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/6%20%D0%BA%D0%BB/probs>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/6%20%D0%BA%D0%BB/sol>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/7%20%D0%BA%D0%BB/probs>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/7%20%D0%BA%D0%BB/sol>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/8%20%D0%BA%D0%BB/probs>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/8%20%D0%BA%D0%BB/sol>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/9%20%D0%BA%D0%BB/probs>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/9%20%D0%BA%D0%BB/sol>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/10%20%D0%BA%D0%BB/probs>
-- KMS · 2024 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2024/10%20%D0%BA%D0%BB/sol>
-- KMS · 2023 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2023/1%20%D0%BA%D0%BB/probs>
-- KMS · 2023 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2023/1%20%D0%BA%D0%BB/sol>
-- KMS · 2023 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2023/2%20%D0%BA%D0%BB/probs>
-- KMS · 2023 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2023/2%20%D0%BA%D0%BB/sol>
-- KMS · 2023 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2023/3%20%D0%BA%D0%BB/probs>
-- KMS · 2023 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2023/3%20%D0%BA%D0%BB/sol>
-- KMS · 2023 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2023/4%20%D0%BA%D0%BB/probs>
-- KMS · 2023 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2023/4%20%D0%BA%D0%BB/sol>
-- KMS · 2023 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2023/5%20%D0%BA%D0%BB/probs>
-- KMS · 2023 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2023/5%20%D0%BA%D0%BB/sol>
-- KMS · 2023 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2023/6%20%D0%BA%D0%BB/probs>
-- KMS · 2023 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2023/6%20%D0%BA%D0%BB/sol>
-- KMS · 2023 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2023/7%20%D0%BA%D0%BB/probs>
-- KMS · 2023 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2023/7%20%D0%BA%D0%BB/sol>
-- KMS · 2023 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2023/8%20%D0%BA%D0%BB/probs>
-- KMS · 2023 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2023/8%20%D0%BA%D0%BB/sol>
-- KMS · 2022 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2022/1%20%D0%BA%D0%BB/sol>
-- KMS · 2022 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2022/2%20%D0%BA%D0%BB/probs>
-- KMS · 2022 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2022/2%20%D0%BA%D0%BB/sol>
-- KMS · 2022 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2022/3%20%D0%BA%D0%BB/probs>
-- KMS · 2022 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2022/3%20%D0%BA%D0%BB/sol>
-- KMS · 2022 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2022/4%20%D0%BA%D0%BB/probs>
-- KMS · 2022 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2022/4%20%D0%BA%D0%BB/sol>
-- KMS · 2022 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2022/5%20%D0%BA%D0%BB/probs>
-- KMS · 2022 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2022/5%20%D0%BA%D0%BB/sol>
-- KMS · 2022 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2022/6%20%D0%BA%D0%BB/probs>
-- KMS · 2022 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2022/6%20%D0%BA%D0%BB/sol>
-- KMS · 2022 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2022/7%20%D0%BA%D0%BB/probs>
-- KMS · 2022 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2022/7%20%D0%BA%D0%BB/sol>
 - KMS · 2021 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2021/1%20%D0%BA%D0%BB/probs>
 - KMS · 2021 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2021/1%20%D0%BA%D0%BB/sol>
 - KMS · 2021 · MAIN · <https://klasirane.com/api/competitions/KMS/All/2021/2%20%D0%BA%D0%BB/probs>
@@ -645,7 +576,6 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [KMS-2008-MAIN-7](competitions/KMS.md) | reviewed | 5, 35 |
 | [KMS-2015-MAIN-4](competitions/KMS.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10а, 10б |
 | [KMS-2016-MAIN-6](competitions/KMS.md) | reviewed | 10 |
-| [KMS-2023-MAIN-7](competitions/KMS.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
 | [KMS-2026-MAIN-3](competitions/KMS.md) | incomplete | Unconfirmed |
 | [KP-2009-TEAM-6](competitions/KP.md) | reviewed | 1 |
 | [KP-2010-IND-4](competitions/KP.md) | reviewed | 9 |
