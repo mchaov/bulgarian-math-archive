@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 6,257 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 6,293 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 628 papers and 5,946 known positions. Of these, 4963 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 637 papers and 5,982 known positions. Of these, 4999 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -78,26 +78,6 @@ The [review queue](tracking.json) contains 628 papers and 5,946 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
-- VAS · 2024 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2024/5%20%D0%BA%D0%BB/probs>
-- VAS · 2024 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2024/5%20%D0%BA%D0%BB/sol>
-- VAS · 2024 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2024/6%20%D0%BA%D0%BB/probs>
-- VAS · 2024 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2024/6%20%D0%BA%D0%BB/sol>
-- VAS · 2024 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2024/7%20%D0%BA%D0%BB/probs>
-- VAS · 2024 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2024/7%20%D0%BA%D0%BB/sol>
-- VAS · 2024 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2024/8%20%D0%BA%D0%BB/probs>
-- VAS · 2024 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2024/8%20%D0%BA%D0%BB/sol>
-- VAS · 2024 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2024/9-10%20%D0%BA%D0%BB/probs>
-- VAS · 2024 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2024/9-10%20%D0%BA%D0%BB/sol>
-- VAS · 2024 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2024/11-12%20%D0%BA%D0%BB/probs>
-- VAS · 2024 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2024/11-12%20%D0%BA%D0%BB/sol>
-- VAS · 2020 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2020/7%20%D0%BA%D0%BB/probs>
-- VAS · 2020 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2020/7%20%D0%BA%D0%BB/sol>
-- VAS · 2020 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2020/8%20%D0%BA%D0%BB/probs>
-- VAS · 2020 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2020/8%20%D0%BA%D0%BB/sol>
-- VAS · 2020 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2020/9-10%20%D0%BA%D0%BB/probs>
-- VAS · 2020 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2020/9-10%20%D0%BA%D0%BB/sol>
-- VAS · 2020 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2020/11-12%20%D0%BA%D0%BB/probs>
-- VAS · 2020 · MAIN · <https://klasirane.com/api/competitions/VAS/All/2020/11-12%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 
@@ -647,6 +627,15 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [SP-2024-MAIN-7](competitions/SP.md) | inaccessible | Unconfirmed |
 | [SP-2024-MAIN-8](competitions/SP.md) | inaccessible | Unconfirmed |
 | [SP-2024-MAIN-9](competitions/SP.md) | inaccessible | Unconfirmed |
+| [VAS-2020-MAIN-11-12](competitions/VAS.md) | incomplete | 1, 2, 3, 4 |
+| [VAS-2020-MAIN-7-8](competitions/VAS.md) | incomplete | 1, 2, 3, 4 |
+| [VAS-2020-MAIN-9-10](competitions/VAS.md) | incomplete | 1, 2, 3, 4 |
+| [VAS-2024-MAIN-11-12](competitions/VAS.md) | incomplete | 1, 2, 3, 4 |
+| [VAS-2024-MAIN-5](competitions/VAS.md) | incomplete | 1, 2, 3, 4 |
+| [VAS-2024-MAIN-6](competitions/VAS.md) | incomplete | 1, 2, 3, 4 |
+| [VAS-2024-MAIN-7](competitions/VAS.md) | incomplete | 1, 2, 3, 4 |
+| [VAS-2024-MAIN-8](competitions/VAS.md) | incomplete | 1, 2, 3, 4 |
+| [VAS-2024-MAIN-9-10](competitions/VAS.md) | incomplete | 1, 2, 3, 4 |
 | [VMS-2024-MAIN-10](competitions/VMS.md) | reviewed | 4 |
 | [ZMT-1983-MAIN-10](competitions/ZMT.md) | incomplete | 1, 2, 3 |
 | [ZMT-1983-MAIN-11](competitions/ZMT.md) | incomplete | 1, 2, 3 |
