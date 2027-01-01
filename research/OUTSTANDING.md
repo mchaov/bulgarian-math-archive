@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 471 papers and 2,665 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 8 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 9 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -30,6 +30,7 @@ The [review queue](tracking.json) contains 471 papers and 2,665 known positions.
 - KMS · initial check · <https://klasirane.com/competitions/KMS/All>
 - CH · initial check · <https://klasirane.com/competitions/CHH/All>
 - EMT · initial check · <https://klasirane.com/competitions/EMT/All>
+- MP · initial check · <https://klasirane.com/competitions/MP/All>
 - NSCHP · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NSTM · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 
@@ -40,6 +41,198 @@ The [review queue](tracking.json) contains 471 papers and 2,665 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
+- MP · 2026 · MAIN · <https://klasirane.com/api/competitions/MP/All/2026/3%20%D0%BA%D0%BB/probs>
+- MP · 2026 · MAIN · <https://klasirane.com/api/competitions/MP/All/2026/3%20%D0%BA%D0%BB/sol>
+- MP · 2026 · MAIN · <https://klasirane.com/api/competitions/MP/All/2026/4%20%D0%BA%D0%BB/probs>
+- MP · 2026 · MAIN · <https://klasirane.com/api/competitions/MP/All/2026/4%20%D0%BA%D0%BB/sol>
+- MP · 2026 · MAIN · <https://klasirane.com/api/competitions/MP/All/2026/5%20%D0%BA%D0%BB/probs>
+- MP · 2026 · MAIN · <https://klasirane.com/api/competitions/MP/All/2026/5%20%D0%BA%D0%BB/sol>
+- MP · 2026 · MAIN · <https://klasirane.com/api/competitions/MP/All/2026/6%20%D0%BA%D0%BB/probs>
+- MP · 2026 · MAIN · <https://klasirane.com/api/competitions/MP/All/2026/6%20%D0%BA%D0%BB/sol>
+- MP · 2026 · MAIN · <https://klasirane.com/api/competitions/MP/All/2026/7%20%D0%BA%D0%BB/probs>
+- MP · 2026 · MAIN · <https://klasirane.com/api/competitions/MP/All/2026/7%20%D0%BA%D0%BB/sol>
+- MP · 2025 · MAIN · <https://klasirane.com/api/competitions/MP/All/2025/3%20%D0%BA%D0%BB/probs>
+- MP · 2025 · MAIN · <https://klasirane.com/api/competitions/MP/All/2025/3%20%D0%BA%D0%BB/sol>
+- MP · 2025 · MAIN · <https://klasirane.com/api/competitions/MP/All/2025/4%20%D0%BA%D0%BB/probs>
+- MP · 2025 · MAIN · <https://klasirane.com/api/competitions/MP/All/2025/4%20%D0%BA%D0%BB/sol>
+- MP · 2025 · MAIN · <https://klasirane.com/api/competitions/MP/All/2025/5%20%D0%BA%D0%BB/probs>
+- MP · 2025 · MAIN · <https://klasirane.com/api/competitions/MP/All/2025/5%20%D0%BA%D0%BB/sol>
+- MP · 2025 · MAIN · <https://klasirane.com/api/competitions/MP/All/2025/6%20%D0%BA%D0%BB/probs>
+- MP · 2025 · MAIN · <https://klasirane.com/api/competitions/MP/All/2025/6%20%D0%BA%D0%BB/sol>
+- MP · 2025 · MAIN · <https://klasirane.com/api/competitions/MP/All/2025/7%20%D0%BA%D0%BB/probs>
+- MP · 2025 · MAIN · <https://klasirane.com/api/competitions/MP/All/2025/7%20%D0%BA%D0%BB/sol>
+- MP · 2024 · MAIN · <https://klasirane.com/api/competitions/MP/All/2024/3%20%D0%BA%D0%BB/probs>
+- MP · 2024 · MAIN · <https://klasirane.com/api/competitions/MP/All/2024/3%20%D0%BA%D0%BB/sol>
+- MP · 2024 · MAIN · <https://klasirane.com/api/competitions/MP/All/2024/4%20%D0%BA%D0%BB/probs>
+- MP · 2024 · MAIN · <https://klasirane.com/api/competitions/MP/All/2024/4%20%D0%BA%D0%BB/sol>
+- MP · 2024 · MAIN · <https://klasirane.com/api/competitions/MP/All/2024/5%20%D0%BA%D0%BB/probs>
+- MP · 2024 · MAIN · <https://klasirane.com/api/competitions/MP/All/2024/5%20%D0%BA%D0%BB/sol>
+- MP · 2024 · MAIN · <https://klasirane.com/api/competitions/MP/All/2024/6%20%D0%BA%D0%BB/probs>
+- MP · 2024 · MAIN · <https://klasirane.com/api/competitions/MP/All/2024/6%20%D0%BA%D0%BB/sol>
+- MP · 2024 · MAIN · <https://klasirane.com/api/competitions/MP/All/2024/7%20%D0%BA%D0%BB/probs>
+- MP · 2024 · MAIN · <https://klasirane.com/api/competitions/MP/All/2024/7%20%D0%BA%D0%BB/sol>
+- MP · 2023 · MAIN · <https://klasirane.com/api/competitions/MP/All/2023/3%20%D0%BA%D0%BB/probs>
+- MP · 2023 · MAIN · <https://klasirane.com/api/competitions/MP/All/2023/3%20%D0%BA%D0%BB/sol>
+- MP · 2023 · MAIN · <https://klasirane.com/api/competitions/MP/All/2023/4%20%D0%BA%D0%BB/probs>
+- MP · 2023 · MAIN · <https://klasirane.com/api/competitions/MP/All/2023/4%20%D0%BA%D0%BB/sol>
+- MP · 2023 · MAIN · <https://klasirane.com/api/competitions/MP/All/2023/5%20%D0%BA%D0%BB/probs>
+- MP · 2023 · MAIN · <https://klasirane.com/api/competitions/MP/All/2023/5%20%D0%BA%D0%BB/sol>
+- MP · 2023 · MAIN · <https://klasirane.com/api/competitions/MP/All/2023/6%20%D0%BA%D0%BB/probs>
+- MP · 2023 · MAIN · <https://klasirane.com/api/competitions/MP/All/2023/6%20%D0%BA%D0%BB/sol>
+- MP · 2023 · MAIN · <https://klasirane.com/api/competitions/MP/All/2023/7%20%D0%BA%D0%BB/probs>
+- MP · 2023 · MAIN · <https://klasirane.com/api/competitions/MP/All/2023/7%20%D0%BA%D0%BB/sol>
+- MP · 2017 · MAIN · <https://klasirane.com/api/competitions/MP/All/2017/3%20%D0%BA%D0%BB/probs>
+- MP · 2017 · MAIN · <https://klasirane.com/api/competitions/MP/All/2017/3%20%D0%BA%D0%BB/sol>
+- MP · 2017 · MAIN · <https://klasirane.com/api/competitions/MP/All/2017/4%20%D0%BA%D0%BB/probs>
+- MP · 2017 · MAIN · <https://klasirane.com/api/competitions/MP/All/2017/4%20%D0%BA%D0%BB/sol>
+- MP · 2017 · MAIN · <https://klasirane.com/api/competitions/MP/All/2017/5%20%D0%BA%D0%BB/probs>
+- MP · 2017 · MAIN · <https://klasirane.com/api/competitions/MP/All/2017/5%20%D0%BA%D0%BB/sol>
+- MP · 2017 · MAIN · <https://klasirane.com/api/competitions/MP/All/2017/6%20%D0%BA%D0%BB/probs>
+- MP · 2017 · MAIN · <https://klasirane.com/api/competitions/MP/All/2017/6%20%D0%BA%D0%BB/sol>
+- MP · 2017 · MAIN · <https://klasirane.com/api/competitions/MP/All/2017/7%20%D0%BA%D0%BB/probs>
+- MP · 2017 · MAIN · <https://klasirane.com/api/competitions/MP/All/2017/7%20%D0%BA%D0%BB/sol>
+- MP · 2017 · MAIN · <https://klasirane.com/api/competitions/MP/All/2017/8%20%D0%BA%D0%BB/probs>
+- MP · 2017 · MAIN · <https://klasirane.com/api/competitions/MP/All/2017/8%20%D0%BA%D0%BB/sol>
+- MP · 2017 · MAIN · <https://klasirane.com/api/competitions/MP/All/2017/9%20%D0%BA%D0%BB/probs>
+- MP · 2017 · MAIN · <https://klasirane.com/api/competitions/MP/All/2017/9%20%D0%BA%D0%BB/sol>
+- MP · 2016 · MAIN · <https://klasirane.com/api/competitions/MP/All/2016/3%20%D0%BA%D0%BB/probs>
+- MP · 2016 · MAIN · <https://klasirane.com/api/competitions/MP/All/2016/3%20%D0%BA%D0%BB/sol>
+- MP · 2016 · MAIN · <https://klasirane.com/api/competitions/MP/All/2016/4%20%D0%BA%D0%BB/probs>
+- MP · 2016 · MAIN · <https://klasirane.com/api/competitions/MP/All/2016/4%20%D0%BA%D0%BB/sol>
+- MP · 2016 · MAIN · <https://klasirane.com/api/competitions/MP/All/2016/5%20%D0%BA%D0%BB/probs>
+- MP · 2016 · MAIN · <https://klasirane.com/api/competitions/MP/All/2016/5%20%D0%BA%D0%BB/sol>
+- MP · 2016 · MAIN · <https://klasirane.com/api/competitions/MP/All/2016/6%20%D0%BA%D0%BB/probs>
+- MP · 2016 · MAIN · <https://klasirane.com/api/competitions/MP/All/2016/6%20%D0%BA%D0%BB/sol>
+- MP · 2016 · MAIN · <https://klasirane.com/api/competitions/MP/All/2016/7%20%D0%BA%D0%BB/probs>
+- MP · 2016 · MAIN · <https://klasirane.com/api/competitions/MP/All/2016/7%20%D0%BA%D0%BB/sol>
+- MP · 2016 · MAIN · <https://klasirane.com/api/competitions/MP/All/2016/8%20%D0%BA%D0%BB/probs>
+- MP · 2016 · MAIN · <https://klasirane.com/api/competitions/MP/All/2016/8%20%D0%BA%D0%BB/sol>
+- MP · 2016 · MAIN · <https://klasirane.com/api/competitions/MP/All/2016/9%20%D0%BA%D0%BB/probs>
+- MP · 2016 · MAIN · <https://klasirane.com/api/competitions/MP/All/2016/9%20%D0%BA%D0%BB/sol>
+- MP · 2015 · MAIN · <https://klasirane.com/api/competitions/MP/All/2015/3%20%D0%BA%D0%BB/probs>
+- MP · 2015 · MAIN · <https://klasirane.com/api/competitions/MP/All/2015/3%20%D0%BA%D0%BB/sol>
+- MP · 2015 · MAIN · <https://klasirane.com/api/competitions/MP/All/2015/4%20%D0%BA%D0%BB/probs>
+- MP · 2015 · MAIN · <https://klasirane.com/api/competitions/MP/All/2015/4%20%D0%BA%D0%BB/sol>
+- MP · 2015 · MAIN · <https://klasirane.com/api/competitions/MP/All/2015/5%20%D0%BA%D0%BB/probs>
+- MP · 2015 · MAIN · <https://klasirane.com/api/competitions/MP/All/2015/5%20%D0%BA%D0%BB/sol>
+- MP · 2015 · MAIN · <https://klasirane.com/api/competitions/MP/All/2015/6%20%D0%BA%D0%BB/probs>
+- MP · 2015 · MAIN · <https://klasirane.com/api/competitions/MP/All/2015/6%20%D0%BA%D0%BB/sol>
+- MP · 2015 · MAIN · <https://klasirane.com/api/competitions/MP/All/2015/7%20%D0%BA%D0%BB/probs>
+- MP · 2015 · MAIN · <https://klasirane.com/api/competitions/MP/All/2015/7%20%D0%BA%D0%BB/sol>
+- MP · 2015 · MAIN · <https://klasirane.com/api/competitions/MP/All/2015/8%20%D0%BA%D0%BB/probs>
+- MP · 2015 · MAIN · <https://klasirane.com/api/competitions/MP/All/2015/8%20%D0%BA%D0%BB/sol>
+- MP · 2014 · MAIN · <https://klasirane.com/api/competitions/MP/All/2014/3%20%D0%BA%D0%BB/probs>
+- MP · 2014 · MAIN · <https://klasirane.com/api/competitions/MP/All/2014/3%20%D0%BA%D0%BB/sol>
+- MP · 2014 · MAIN · <https://klasirane.com/api/competitions/MP/All/2014/4%20%D0%BA%D0%BB/probs>
+- MP · 2014 · MAIN · <https://klasirane.com/api/competitions/MP/All/2014/4%20%D0%BA%D0%BB/sol>
+- MP · 2014 · MAIN · <https://klasirane.com/api/competitions/MP/All/2014/5%20%D0%BA%D0%BB/probs>
+- MP · 2014 · MAIN · <https://klasirane.com/api/competitions/MP/All/2014/5%20%D0%BA%D0%BB/sol>
+- MP · 2014 · MAIN · <https://klasirane.com/api/competitions/MP/All/2014/6%20%D0%BA%D0%BB/probs>
+- MP · 2014 · MAIN · <https://klasirane.com/api/competitions/MP/All/2014/6%20%D0%BA%D0%BB/sol>
+- MP · 2014 · MAIN · <https://klasirane.com/api/competitions/MP/All/2014/7%20%D0%BA%D0%BB/probs>
+- MP · 2014 · MAIN · <https://klasirane.com/api/competitions/MP/All/2014/7%20%D0%BA%D0%BB/sol>
+- MP · 2013 · MAIN · <https://klasirane.com/api/competitions/MP/All/2013/3%20%D0%BA%D0%BB/probs>
+- MP · 2013 · MAIN · <https://klasirane.com/api/competitions/MP/All/2013/3%20%D0%BA%D0%BB/sol>
+- MP · 2013 · MAIN · <https://klasirane.com/api/competitions/MP/All/2013/4%20%D0%BA%D0%BB/probs>
+- MP · 2013 · MAIN · <https://klasirane.com/api/competitions/MP/All/2013/4%20%D0%BA%D0%BB/sol>
+- MP · 2013 · MAIN · <https://klasirane.com/api/competitions/MP/All/2013/5%20%D0%BA%D0%BB/probs>
+- MP · 2013 · MAIN · <https://klasirane.com/api/competitions/MP/All/2013/5%20%D0%BA%D0%BB/sol>
+- MP · 2013 · MAIN · <https://klasirane.com/api/competitions/MP/All/2013/6%20%D0%BA%D0%BB/probs>
+- MP · 2013 · MAIN · <https://klasirane.com/api/competitions/MP/All/2013/6%20%D0%BA%D0%BB/sol>
+- MP · 2013 · MAIN · <https://klasirane.com/api/competitions/MP/All/2013/7%20%D0%BA%D0%BB/probs>
+- MP · 2013 · MAIN · <https://klasirane.com/api/competitions/MP/All/2013/7%20%D0%BA%D0%BB/sol>
+- MP · 2012 · MAIN · <https://klasirane.com/api/competitions/MP/All/2012/3%20%D0%BA%D0%BB/probs>
+- MP · 2012 · MAIN · <https://klasirane.com/api/competitions/MP/All/2012/3%20%D0%BA%D0%BB/sol>
+- MP · 2012 · MAIN · <https://klasirane.com/api/competitions/MP/All/2012/4%20%D0%BA%D0%BB/probs>
+- MP · 2012 · MAIN · <https://klasirane.com/api/competitions/MP/All/2012/4%20%D0%BA%D0%BB/sol>
+- MP · 2012 · MAIN · <https://klasirane.com/api/competitions/MP/All/2012/5%20%D0%BA%D0%BB/probs>
+- MP · 2012 · MAIN · <https://klasirane.com/api/competitions/MP/All/2012/5%20%D0%BA%D0%BB/sol>
+- MP · 2012 · MAIN · <https://klasirane.com/api/competitions/MP/All/2012/6%20%D0%BA%D0%BB/probs>
+- MP · 2012 · MAIN · <https://klasirane.com/api/competitions/MP/All/2012/6%20%D0%BA%D0%BB/sol>
+- MP · 2012 · MAIN · <https://klasirane.com/api/competitions/MP/All/2012/7%20%D0%BA%D0%BB/probs>
+- MP · 2012 · MAIN · <https://klasirane.com/api/competitions/MP/All/2012/7%20%D0%BA%D0%BB/sol>
+- MP · 2012 · MAIN · <https://klasirane.com/api/competitions/MP/All/2012/8%20%D0%BA%D0%BB/probs>
+- MP · 2012 · MAIN · <https://klasirane.com/api/competitions/MP/All/2012/8%20%D0%BA%D0%BB/sol>
+- MP · 2012 · MAIN · <https://klasirane.com/api/competitions/MP/All/2012/9%20%D0%BA%D0%BB/probs>
+- MP · 2012 · MAIN · <https://klasirane.com/api/competitions/MP/All/2012/9%20%D0%BA%D0%BB/sol>
+- MP · 2011 · MAIN · <https://klasirane.com/api/competitions/MP/All/2011/3%20%D0%BA%D0%BB/probs>
+- MP · 2011 · MAIN · <https://klasirane.com/api/competitions/MP/All/2011/3%20%D0%BA%D0%BB/sol>
+- MP · 2011 · MAIN · <https://klasirane.com/api/competitions/MP/All/2011/4%20%D0%BA%D0%BB/probs>
+- MP · 2011 · MAIN · <https://klasirane.com/api/competitions/MP/All/2011/4%20%D0%BA%D0%BB/sol>
+- MP · 2011 · MAIN · <https://klasirane.com/api/competitions/MP/All/2011/5%20%D0%BA%D0%BB/probs>
+- MP · 2011 · MAIN · <https://klasirane.com/api/competitions/MP/All/2011/5%20%D0%BA%D0%BB/sol>
+- MP · 2011 · MAIN · <https://klasirane.com/api/competitions/MP/All/2011/6%20%D0%BA%D0%BB/probs>
+- MP · 2011 · MAIN · <https://klasirane.com/api/competitions/MP/All/2011/6%20%D0%BA%D0%BB/sol>
+- MP · 2011 · MAIN · <https://klasirane.com/api/competitions/MP/All/2011/7%20%D0%BA%D0%BB/probs>
+- MP · 2011 · MAIN · <https://klasirane.com/api/competitions/MP/All/2011/7%20%D0%BA%D0%BB/sol>
+- MP · 2011 · MAIN · <https://klasirane.com/api/competitions/MP/All/2011/8%20%D0%BA%D0%BB/probs>
+- MP · 2011 · MAIN · <https://klasirane.com/api/competitions/MP/All/2011/8%20%D0%BA%D0%BB/sol>
+- MP · 2010 · MAIN · <https://klasirane.com/api/competitions/MP/All/2010/3%20%D0%BA%D0%BB/probs>
+- MP · 2010 · MAIN · <https://klasirane.com/api/competitions/MP/All/2010/3%20%D0%BA%D0%BB/sol>
+- MP · 2010 · MAIN · <https://klasirane.com/api/competitions/MP/All/2010/4%20%D0%BA%D0%BB/probs>
+- MP · 2010 · MAIN · <https://klasirane.com/api/competitions/MP/All/2010/4%20%D0%BA%D0%BB/sol>
+- MP · 2010 · MAIN · <https://klasirane.com/api/competitions/MP/All/2010/5%20%D0%BA%D0%BB/probs>
+- MP · 2010 · MAIN · <https://klasirane.com/api/competitions/MP/All/2010/5%20%D0%BA%D0%BB/sol>
+- MP · 2010 · MAIN · <https://klasirane.com/api/competitions/MP/All/2010/6%20%D0%BA%D0%BB/probs>
+- MP · 2010 · MAIN · <https://klasirane.com/api/competitions/MP/All/2010/6%20%D0%BA%D0%BB/sol>
+- MP · 2010 · MAIN · <https://klasirane.com/api/competitions/MP/All/2010/7%20%D0%BA%D0%BB/probs>
+- MP · 2010 · MAIN · <https://klasirane.com/api/competitions/MP/All/2010/7%20%D0%BA%D0%BB/sol>
+- MP · 2009 · MAIN · <https://klasirane.com/api/competitions/MP/All/2009/3%20%D0%BA%D0%BB/probs>
+- MP · 2009 · MAIN · <https://klasirane.com/api/competitions/MP/All/2009/3%20%D0%BA%D0%BB/sol>
+- MP · 2009 · MAIN · <https://klasirane.com/api/competitions/MP/All/2009/4%20%D0%BA%D0%BB/probs>
+- MP · 2009 · MAIN · <https://klasirane.com/api/competitions/MP/All/2009/4%20%D0%BA%D0%BB/sol>
+- MP · 2009 · MAIN · <https://klasirane.com/api/competitions/MP/All/2009/5%20%D0%BA%D0%BB/probs>
+- MP · 2009 · MAIN · <https://klasirane.com/api/competitions/MP/All/2009/5%20%D0%BA%D0%BB/sol>
+- MP · 2009 · MAIN · <https://klasirane.com/api/competitions/MP/All/2009/6%20%D0%BA%D0%BB/probs>
+- MP · 2009 · MAIN · <https://klasirane.com/api/competitions/MP/All/2009/6%20%D0%BA%D0%BB/sol>
+- MP · 2009 · MAIN · <https://klasirane.com/api/competitions/MP/All/2009/7%20%D0%BA%D0%BB/probs>
+- MP · 2009 · MAIN · <https://klasirane.com/api/competitions/MP/All/2009/7%20%D0%BA%D0%BB/sol>
+- MP · 2009 · MAIN · <https://klasirane.com/api/competitions/MP/All/2009/8%20%D0%BA%D0%BB/probs>
+- MP · 2009 · MAIN · <https://klasirane.com/api/competitions/MP/All/2009/8%20%D0%BA%D0%BB/sol>
+- MP · 2009 · MAIN · <https://klasirane.com/api/competitions/MP/All/2009/9%20%D0%BA%D0%BB/probs>
+- MP · 2009 · MAIN · <https://klasirane.com/api/competitions/MP/All/2009/9%20%D0%BA%D0%BB/sol>
+- MP · 2008 · MAIN · <https://klasirane.com/api/competitions/MP/All/2008/3%20%D0%BA%D0%BB/probs>
+- MP · 2008 · MAIN · <https://klasirane.com/api/competitions/MP/All/2008/3%20%D0%BA%D0%BB/sol>
+- MP · 2008 · MAIN · <https://klasirane.com/api/competitions/MP/All/2008/4%20%D0%BA%D0%BB/probs>
+- MP · 2008 · MAIN · <https://klasirane.com/api/competitions/MP/All/2008/4%20%D0%BA%D0%BB/sol>
+- MP · 2008 · MAIN · <https://klasirane.com/api/competitions/MP/All/2008/5%20%D0%BA%D0%BB/probs>
+- MP · 2008 · MAIN · <https://klasirane.com/api/competitions/MP/All/2008/5%20%D0%BA%D0%BB/sol>
+- MP · 2008 · MAIN · <https://klasirane.com/api/competitions/MP/All/2008/6%20%D0%BA%D0%BB/probs>
+- MP · 2008 · MAIN · <https://klasirane.com/api/competitions/MP/All/2008/6%20%D0%BA%D0%BB/sol>
+- MP · 2008 · MAIN · <https://klasirane.com/api/competitions/MP/All/2008/7%20%D0%BA%D0%BB/probs>
+- MP · 2008 · MAIN · <https://klasirane.com/api/competitions/MP/All/2008/7%20%D0%BA%D0%BB/sol>
+- MP · 2008 · MAIN · <https://klasirane.com/api/competitions/MP/All/2008/9%20%D0%BA%D0%BB/probs>
+- MP · 2008 · MAIN · <https://klasirane.com/api/competitions/MP/All/2008/9%20%D0%BA%D0%BB/sol>
+- MP · 2007 · MAIN · <https://klasirane.com/api/competitions/MP/All/2007/3%20%D0%BA%D0%BB/probs>
+- MP · 2007 · MAIN · <https://klasirane.com/api/competitions/MP/All/2007/3%20%D0%BA%D0%BB/sol>
+- MP · 2007 · MAIN · <https://klasirane.com/api/competitions/MP/All/2007/4%20%D0%BA%D0%BB/probs>
+- MP · 2007 · MAIN · <https://klasirane.com/api/competitions/MP/All/2007/4%20%D0%BA%D0%BB/sol>
+- MP · 2007 · MAIN · <https://klasirane.com/api/competitions/MP/All/2007/5%20%D0%BA%D0%BB/probs>
+- MP · 2007 · MAIN · <https://klasirane.com/api/competitions/MP/All/2007/5%20%D0%BA%D0%BB/sol>
+- MP · 2007 · MAIN · <https://klasirane.com/api/competitions/MP/All/2007/6%20%D0%BA%D0%BB/probs>
+- MP · 2007 · MAIN · <https://klasirane.com/api/competitions/MP/All/2007/6%20%D0%BA%D0%BB/sol>
+- MP · 2007 · MAIN · <https://klasirane.com/api/competitions/MP/All/2007/7%20%D0%BA%D0%BB/probs>
+- MP · 2007 · MAIN · <https://klasirane.com/api/competitions/MP/All/2007/7%20%D0%BA%D0%BB/sol>
+- MP · 2007 · MAIN · <https://klasirane.com/api/competitions/MP/All/2007/8%20%D0%BA%D0%BB/probs>
+- MP · 2007 · MAIN · <https://klasirane.com/api/competitions/MP/All/2007/8%20%D0%BA%D0%BB/sol>
+- MP · 2006 · MAIN · <https://klasirane.com/api/competitions/MP/All/2006/4%20%D0%BA%D0%BB/probs>
+- MP · 2006 · MAIN · <https://klasirane.com/api/competitions/MP/All/2006/4%20%D0%BA%D0%BB/sol>
+- MP · 2006 · MAIN · <https://klasirane.com/api/competitions/MP/All/2006/5%20%D0%BA%D0%BB/probs>
+- MP · 2006 · MAIN · <https://klasirane.com/api/competitions/MP/All/2006/5%20%D0%BA%D0%BB/sol>
+- MP · 2006 · MAIN · <https://klasirane.com/api/competitions/MP/All/2006/6%20%D0%BA%D0%BB/probs>
+- MP · 2006 · MAIN · <https://klasirane.com/api/competitions/MP/All/2006/6%20%D0%BA%D0%BB/sol>
+- MP · 2006 · MAIN · <https://klasirane.com/api/competitions/MP/All/2006/7%20%D0%BA%D0%BB/probs>
+- MP · 2006 · MAIN · <https://klasirane.com/api/competitions/MP/All/2006/7%20%D0%BA%D0%BB/sol>
+- MP · 2006 · MAIN · <https://klasirane.com/api/competitions/MP/All/2006/8%20%D0%BA%D0%BB/probs>
+- MP · 2006 · MAIN · <https://klasirane.com/api/competitions/MP/All/2006/8%20%D0%BA%D0%BB/sol>
+- MP · 2005 · MAIN · <https://klasirane.com/api/competitions/MP/All/2005/4%20%D0%BA%D0%BB/probs>
+- MP · 2005 · MAIN · <https://klasirane.com/api/competitions/MP/All/2005/4%20%D0%BA%D0%BB/sol>
+- MP · 2005 · MAIN · <https://klasirane.com/api/competitions/MP/All/2005/5%20%D0%BA%D0%BB/probs>
+- MP · 2005 · MAIN · <https://klasirane.com/api/competitions/MP/All/2005/5%20%D0%BA%D0%BB/sol>
+- MP · 2005 · MAIN · <https://klasirane.com/api/competitions/MP/All/2005/6%20%D0%BA%D0%BB/probs>
+- MP · 2005 · MAIN · <https://klasirane.com/api/competitions/MP/All/2005/6%20%D0%BA%D0%BB/sol>
+- MP · 2005 · MAIN · <https://klasirane.com/api/competitions/MP/All/2005/7%20%D0%BA%D0%BB/probs>
+- MP · 2005 · MAIN · <https://klasirane.com/api/competitions/MP/All/2005/7%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 
