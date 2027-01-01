@@ -45,7 +45,7 @@ Select the competition for the research brief or the paper count for its registe
 | [MZP · Математически звезди](competitions/MZP.md) | active | [135](../sources/papers/MZP.json) | 2005–2008, 2010–2013, 2017–2021 | 674 | 18 | 2 | 0 | 43 | — |
 | [OBLK · Областен математически турнир – Кърджали](competitions/OBLK.md) | active | [60](../sources/papers/OBLK.json) | 2009–2010, 2012–2015 | 413 | 7 | 0 | 0 | 0 | — |
 | [VAS · Олимпийциада](competitions/VAS.md) | active | [9](../sources/papers/VAS.json) | — | 0 | 0 | 0 | 0 | 9 | — |
-| [PPMG · ППМГ Бургас Challenge](competitions/PPMG.md) | active | [0](../sources/papers/PPMG.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [PPMG · ППМГ Бургас Challenge](competitions/PPMG.md) | active | [19](../sources/papers/PPMG.json) | 2019–2020, 2022–2023 | 77 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
@@ -57,14 +57,14 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 2 | Втори клас | 3,812 |
 | 3 | Трети клас | 5,160 |
 | 4 | Четвърти клас | 5,959 |
-| 5 | Пети клас | 5,526 |
-| 6 | Шести клас | 5,444 |
-| 7 | Седми клас | 6,153 |
-| 8 | Осми клас | 4,936 |
-| 9 | Девети клас | 4,677 |
-| 10 | Десети клас | 4,484 |
-| 11 | Единадесети клас | 4,850 |
-| 12 | Дванадесети клас | 4,821 |
+| 5 | Пети клас | 5,546 |
+| 6 | Шести клас | 5,460 |
+| 7 | Седми клас | 6,173 |
+| 8 | Осми клас | 4,956 |
+| 9 | Девети клас | 4,698 |
+| 10 | Десети клас | 4,505 |
+| 11 | Единадесети клас | 4,871 |
+| 12 | Дванадесети клас | 4,842 |
 | 13 | Балканска олимпиада по математика | 307 |
 | 14 | Международна олимпиада по математика | 581 |
 | 15 | Ключът към знанието · група 11+ | 0 |
@@ -77,4 +77,4 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 22 | Иранска олимпиада по геометрия · напреднало ниво (Advanced) | 60 |
 | 23 | Младежка Балканиада по математика | 228 |
 
-59,689 problem and collection pairs across 23 collections.
+59,849 problem and collection pairs across 23 collections.

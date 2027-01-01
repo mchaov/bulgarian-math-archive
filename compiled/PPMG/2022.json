@@ -1,0 +1,832 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "PPMG",
+  "year": 2022,
+  "problems": [
+    {
+      "id": "PPMG-2022-MAIN-5-01",
+      "title": "Различни суми в домина",
+      "type": "counting",
+      "topic": "Числови пирамиди и таблици – различни суми в домина",
+      "problemTypes": [
+        "B2"
+      ],
+      "isWordProblem": false,
+      "statement": "(6 точки) Поставете числата от 5 до 14 в клетките на дадената таблица така, че сумата на числата във всички домина да е различно число („домино“ ще наричаме фигура, която се състои от две клетки с обща страна).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "PPMG-2022-MAIN-5-01.png",
+          "role": "question",
+          "width": 408,
+          "height": 321,
+          "alt": "Таблица от три реда с общ ляв край и съответно четири, три и три клетки."
+        },
+        {
+          "assetId": "PPMG-2022-MAIN-5-01-2.png",
+          "role": "solution",
+          "width": 390,
+          "height": 308,
+          "alt": "Примерното попълване на трите реда на таблицата."
+        }
+      ],
+      "answer": "Пример по редове отгоре надолу: (5, 6, 8, 11), (7, 9, 12), (10, 13, 14).",
+      "solution": "При показаното попълване хоризонталните домина имат суми 11, 14, 19, 16, 21, 23 и 27. Вертикалните имат суми 12, 15, 20, 17, 22 и 26. Всичките 13 суми са различни.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "PPMG-2022-MAIN-5-01-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PPMG-2022-MAIN-5-02",
+      "title": "Лица в успоредник",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – лица в успоредник",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "(6 точки) Даден е успоредник ABCD. Точка M е вътрешна за △ABD. Лицата на △ABM и △BCM са съответно 10 кв. см и 17 кв. см. Колко кв. см е лицето на △BDM?",
+      "responseType": "written",
+      "images": [],
+      "answer": "7 кв. см.",
+      "solution": "Сборът от лицата на ABM и CDM е половината от лицето на успоредника, защото основите AB и CD са равни, а сборът на височините към тях е височината на успоредника. Същото важи за BCM и ADM. Ако лицето на ADM е x, половината от лицето на ABCD е x + 17, а лицето на CDM е x + 7. Лицето на BMDC е 17 + x + 7 = x + 24. Като извадим лицето на BCD, получаваме за BDM лицето (x + 24) − (x + 17) = 7 кв. см."
+    },
+    {
+      "id": "PPMG-2022-MAIN-5-03",
+      "title": "Промени в числителя и знаменателя",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – промени в числителя и знаменателя",
+      "problemTypes": [
+        "A5",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "statement": "(7 точки) Дадена е дробта 2/3. Разрешено е или да увеличаваме числителя на дробта с 2022, или да увеличаваме знаменателя на дробта с 2021. Възможно ли е в някакъв момент да получим дроб, равна на дробта 3/5?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не е възможно.",
+      "solution": "Всяка дроб с цели числител и знаменател, равна на 3/5, има числител, кратен на 3. Но 2022 се дели на 3 и след всеки разрешен ход числителят продължава да дава остатък 2 при деление на 3."
+    },
+    {
+      "id": "PPMG-2022-MAIN-5-04",
+      "title": "Преселения по мостове",
+      "type": "logic",
+      "topic": "Графи и мрежи – преселения по мостове",
+      "problemTypes": [
+        "D5",
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "(7 точки) Дадена е карта на три острова A, B, C, както и пътищата между тях. Остров A има 100 жители, остров B има 125 жители, а остров C има 77 жители. От време на време, на някой остров се извършва преселение: по всеки мост, излизащ от този остров, се мести по един човек към съседен остров. Възможно ли е след някакво време на остров A да има 77 жители, на остров B да има 125 жители, а на остров C да има 100 жители?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "PPMG-2022-MAIN-5-04.png",
+          "role": "question",
+          "width": 677,
+          "height": 503,
+          "alt": "Три моста между A и C, два между A и B и два между B и C."
+        }
+      ],
+      "answer": "Не е възможно.",
+      "solution": "Нека преселенията от A, B, C са съответно x, y, z. На B идват по двама от A или C, а при преселение от B го напускат четирима. Значи 125 + 2x − 4y + 2z = 125, откъдето 2y = x + z. За A би трябвало 100 − 5x + 2y + 3z = 77. След заместване се получава 100 − 4x + 4z = 77. Лявата страна е кратна на 4, а дясната не е."
+    },
+    {
+      "id": "PPMG-2022-MAIN-6-01",
+      "title": "Многоликата ламя",
+      "type": "logic",
+      "topic": "Делимост и остатъци – многоликата ламя",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "(6 точки) Митичната Многолика ламя има три глави. Ако изяде юнак, ѝ порастват нови шест глави. Ако пийне вода, ѝ порастват нови девет глави. Ако спи в продължение на десет години, тогава ѝ порастват нови 20 глави. Многоликата ламя не може да губи глави. Кое е най-голямото естествено число, което не може никога да бъде брой на главите на Многоликата ламя?",
+      "responseType": "written",
+      "images": [],
+      "answer": "46",
+      "solution": "За 46 глави са нужни още 43. Ако ламята спи нула или един път, остават 43 или 23, които не се делят на 3. След два съня остават 3, а най-малкото увеличение е 6. Възможни са 47 = 3 + 6 + 9 + 9 + 20, 48 = 3 + 5 · 9, 49 = 3 + 6 + 2 · 20, 50 = 3 + 3 · 9 + 20, 51 = 3 + 2 · 6 + 4 · 9 и 52 = 3 + 9 + 2 · 20. От шестте последователни числа с прибавяне на шестици се получават всички по-големи."
+    },
+    {
+      "id": "PPMG-2022-MAIN-6-02",
+      "title": "Отсечка в успоредник",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – отсечка в успоредник",
+      "problemTypes": [
+        "C2",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "statement": "(6 точки) Даден е успоредник ABCD. Точка K лежи на страната AD, а точките L и M лежат на отсечката BK, като точка M е между B и L. Ако знаем, че BK = 24 cm, \\(8S_{KLC} = 3S_{ABK} + 3S_{DKC}\\) и \\(8S_{MBC} = S_{ABCD}\\), намерете дължината на отсечката ML.",
+      "responseType": "written",
+      "images": [],
+      "answer": "9 cm",
+      "solution": "Нека \\(S_{ABCD}=S\\). Триъгълникът BCK има същата основа и височина като успоредника, затова лицето му е S/2. Тогава \\(S_{ABK}+S_{DKC}=S/2\\), откъдето \\(S_{KLC}=3S/16\\). Следователно \\(S_{LMC}=S/2-3S/16-S/8=3S/16\\). Триъгълниците MLC и BKC имат обща височина от C. Ето защо ML = 24 · (3/16) : (1/2) = 9 cm."
+    },
+    {
+      "id": "PPMG-2022-MAIN-6-03",
+      "title": "Числа едно срещу друго върху окръжност",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – числа едно срещу друго върху окръжност",
+      "problemTypes": [
+        "B5",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "(7 точки) Числата 1, 2, 3, …, 200 са разпределени върху окръжност в някакъв ред. За всяко естествено число n > 1, сред 99-те числа, които стоят след него по часовниковата стрелка, се срещат точно толкова от числата 1, 2, …, n − 1, колкото се срещат и в 99-те числа преди n по часовниковата стрелка. Намерете кое число стои срещу числото 111.\nЗабележка: Винаги има едно число, което не попада в нито една от двете групи от 99 числа.",
+      "responseType": "written",
+      "images": [],
+      "answer": "112",
+      "solution": "Числото 1 не може да е само в едната група на 2, затова е срещу 2. Да приемем, че всички двойки (1, 2), (3, 4), …, (n − 1, n) за четно n са разположени срещуположно. От всяка такава двойка в двете групи на n + 2 попада по едно число. За да останат бройките равни, n + 1 не трябва да попадне в никоя група, значи е срещу n + 2. Така и 111 е срещу 112."
+    },
+    {
+      "id": "PPMG-2022-MAIN-6-04",
+      "title": "Пътят на автобуса",
+      "type": "logic",
+      "topic": "Маршрути – пътят на автобуса",
+      "problemTypes": [
+        "D1",
+        "D5"
+      ],
+      "isWordProblem": true,
+      "statement": "(7 точки) На дадената карта са изобразени шест населени места и пътищата между тях. До всеки път е указана неговата дължина в километри. От град A тръгнал автобус, който пътувал точно 3333 км и се озовал обратно в град A (като при пътуването също може да преминава през A). Докажете, че автобусът е минал през пътя между B и C поне веднъж.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "PPMG-2022-MAIN-6-04.png",
+          "role": "question",
+          "width": 622,
+          "height": 571,
+          "alt": "Пътищата в км са AB 36, BC 21, CD 18, DE 24, EA 12, AF 15, BF 27, CF 21, DF 15 и EF 15."
+        }
+      ],
+      "answer": "Автобусът е минал по BC поне веднъж.",
+      "solution": "Ако не ползваме BC, всички пътища между външните градове имат четна дължина. Пътищата от и до F са с нечетна дължина. При връщане в A всяко влизане във F е придружено от излизане, затова общото разстояние би било четно. Но 3333 е нечетно, следователно маршрутът включва BC."
+    },
+    {
+      "id": "PPMG-2022-MAIN-7-8-01",
+      "title": "Оценки от контролна работа",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – оценки от контролна работа",
+      "problemTypes": [
+        "E2",
+        "A6"
+      ],
+      "isWordProblem": true,
+      "statement": "(6 точки) В училище била проведена много трудна контролна по математика. Една трета от всички ученици и още 20 ученици получили двойка, една четвърт от всички ученици и още 30 получили тройка, а има поне един ученик, който е изкарал четворка. Вярно ли е, че е задължително броят на двойкаджиите да е повече от този на тройкаджиите?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да.",
+      "solution": "Броят на учениците се дели на 3 и на 4, затова е \\(12m\\). Двойките са \\(4m+20\\), а тройките са \\(3m+30\\). Останалите ученици са \\(12m-(4m+20)-(3m+30)=5m-50\\). Има поне една четворка, затова \\(5m-50>0\\) и \\(m>10\\). Двойките са с \\(m-10>0\\) повече от тройките."
+    },
+    {
+      "id": "PPMG-2022-MAIN-7-8-02",
+      "title": "Перпендикулярни прави в успоредник",
+      "type": "geometry",
+      "topic": "Планиметрия – перпендикулярни прави в успоредник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "(6 точки) Даден е успоредник \\(ABCD\\). Точка \\(P\\) е вътрешна за успоредника, като е изпълнено равенството \\(AP=AD\\). Точките \\(M\\) и \\(N\\) са съответно средите на отсечките \\(AB\\) и \\(CP\\). Докажете, че правите \\(DP\\) и \\(MN\\) са перпендикулярни.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "PPMG-2022-MAIN-7-8-02.png",
+          "role": "solution",
+          "width": 706,
+          "height": 401,
+          "alt": "Успоредник ABCD с вътрешна точка P и среди M, N и H на AB, CP и DP. При H е означен прав ъгъл."
+        }
+      ],
+      "answer": "\\(DP\\perp MN\\).",
+      "solution": "Нека \\(H\\) е средата на \\(DP\\). Понеже \\(HN\\) е средна отсечка в \\(\\triangle PCD\\), имаме \\(HN\\parallel CD\\parallel AB\\) и \\(HN=CD/2=AM\\). Значи \\(AMNH\\) е успоредник и \\(MN\\parallel AH\\). Медианата \\(AH\\) към основата на равнобедрения \\(\\triangle ADP\\) е перпендикулярна на \\(DP\\). Следователно \\(MN\\perp DP\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "PPMG-2022-MAIN-7-8-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PPMG-2022-MAIN-7-8-03",
+      "title": "Суми от последователни квадрати по окръжност",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – суми от последователни квадрати по окръжност",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "(7 точки) Стефан разполага с 2022 естествени числа \\(a_1,a_2,\\ldots,a_{2022}\\). Той решил да запише върху окръжност техните квадрати \\(a_1^2,\\ldots,a_{2022}^2\\) и забелязал, че сумата на всеки 47 последователни числа върху окръжността се дели на \\(47^2\\). Възможно ли е някое от числата \\(a_1,a_2,\\ldots,a_{2022}\\) да не се дели на 47?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не. Всички числа се делят на 47.",
+      "solution": "Нека \\(S\\) е сборът на всички квадрати. Ако пропуснем произволен квадрат \\(a_i^2\\), останалите \\(2021=43\\cdot47\\) квадрата образуват 43 последователни групи по 47. Затова \\(S-a_i^2\\) се дели на \\(47^2\\) за всяко \\(i\\). Сборът на 47 последователни квадрата е сравним с \\(47S\\) по модул \\(47^2\\) и е кратен на \\(47^2\\). Оттук \\(47\\mid S\\), следователно \\(47\\mid a_i^2\\). Понеже 47 е просто, то дели всяко \\(a_i\\)."
+    },
+    {
+      "id": "PPMG-2022-MAIN-7-8-04",
+      "title": "Обръщане на редица от камъчета",
+      "type": "extrema",
+      "topic": "Преместване и поправяне – обръщане на редица от камъчета",
+      "problemTypes": [
+        "D3",
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "(7 точки) Гаго разполага с редица от 100 клетки, като във всяка от тях е разположено едно камъче. Гаго може да плати 1 лев и да размени две съседни камъчета. Освен това, той може безплатно да размени две камъчета, между които има точно три други камъчета. Колко е най-малката възможна сума, която може да заплати Гаго, за да пренареди камъчетата в обратен на първоначалния ред?",
+      "responseType": "written",
+      "images": [],
+      "answer": "50 лева.",
+      "solution": "Камъче \\(n\\) трябва да отиде от клетка \\(n\\) в клетка \\(101-n\\), която е с противоположна четност. Безплатният ход запазва четността, затова всяко камъче участва поне веднъж в платен ход. Нужни са поне \\(100/2=50\\) лева.\n\nРазменяме срещу 49 лева двойките \\((2,3),(4,5),\\ldots,(98,99)\\). Преместваме безплатно камъче 1 в клетка 5, а камъче 100 в клетка 4 чрез стъпки през четири позиции. С последния лев разменяме тези две камъчета. Сега всяко камъче е в клетка със същия остатък по модул 4 като целевата. В рамките на всеки клас по модул 4 съседните му позиции се разменят безплатно, затова можем да завършим подреждането."
+    },
+    {
+      "id": "PPMG-2022-MAIN-9-12-01",
+      "title": "Пирати и средна възраст",
+      "type": "probability-statistics",
+      "topic": "Вероятности и статистика – пирати и средна възраст",
+      "problemTypes": [
+        "D4"
+      ],
+      "isWordProblem": true,
+      "statement": "В таверната „Златният сандък“ са седнали няколко пирати, като някои от тях пият ром, а други – бренди. Средната възраст на пиещите бренди е 47, а средната възраст на пиещите ром е 23. Когато пиратът Едуард решава да изпие бутилката си с бренди и да си поръча бутилка ром, двете средни възрасти – тази на пиещите ром и тази на пиещите бренди – се увеличили с 2 години. Ако никой друг не е променил избора си на питие, намерете колко пирати има в таверната.",
+      "responseType": "written",
+      "images": [],
+      "answer": "12 пирати.",
+      "solution": "Нека първоначално x души пият ром и y души пият бренди, а Едуард е на s години. След смяната (23x + s)/(x + 1) = 25 и (47y − s)/(y − 1) = 49. Следователно x = (s − 25)/2 и y = (49 − s)/2. Общият брой е x + y = 12."
+    },
+    {
+      "id": "PPMG-2022-MAIN-9-12-02",
+      "title": "Бургаски числа и техните степени",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – бургаски числа и техните степени",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека наричаме едно естествено число „бургаско“, ако сумата на неговите делители, включително 1, но без да броим самото число, е с 1 по-малко от самото число. Намерете всички „бургаски“ числа, които имат точна степен, която също е „бургаска“.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Числата от вида 2ᵐ.",
+      "solution": "Нека n и nᵏ са „бургаски“, k ≥ 2. Ако d₁, …, dₗ са собствените делители на n, то d₁ + … + dₗ = n − 1. Числата dᵢnʲ за 0 ≤ j < k са различни собствени делители на nᵏ, защото за дадено j са в интервала [nʲ; nʲ⁺¹). Сумата им е (n − 1)(1 + n + … + nᵏ⁻¹) = nᵏ − 1, следователно други няма. Ако n има два или повече прости делителя и p участва в него с показател r, то pʳ⁺¹ дели nᵏ, но не е сред изброените делители. Затова за n > 1 имаме n = pᵐ. Тогава (pᵐ − 1)/(p − 1) = pᵐ − 1, откъдето p = 2. Действително за степените на 2 сборът на собствените делители е с единица по-малък от числото и всяка тяхна степен отново е степен на 2."
+    },
+    {
+      "id": "PPMG-2022-MAIN-9-12-03",
+      "title": "Три ортоцентъра в квадрат",
+      "type": "geometry",
+      "topic": "Планиметрия – три ортоцентъра в квадрат",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Точка M лежи на страната CD на квадрата ABCD. Нека X, Y и Z са центровете на вписаните окръжности за △AMD, △BCM и △ABM съответно. Нека H_X, H_Y и H_Z са ортоцентровете на △AXD, △BYC и △ABZ съответно. Докажете, че точките H_X, H_Y и H_Z лежат на една права.",
+      "responseType": "written",
+      "images": [],
+      "answer": "H_X, H_Y и H_Z са колинеарни.",
+      "solution": "От ъглополовящите при D и C следва X ∈ BD и Y ∈ AC. Затова AC е височина в △AXD, а BD – в △BYC. Избираме P ∈ AM и Q ∈ BM с AP = BQ = AB. В равнобедрения △ADP ъглополовящата AX е перпендикулярна на DP. Аналогично BY ⟂ CQ. Значи H_X = DP ∩ AC и H_Y = CQ ∩ BD. От равнобедрените триъгълници ABP и BAQ имаме AZ ⟂ BP и BZ ⟂ AQ, т.е. H_Z = AQ ∩ BP. За △BPD и △QAC правите BQ, PA и DC минават през M. По теоремата на Дезарг пресечните точки на съответните страни H_X, H_Y и H_Z лежат на една права."
+    },
+    {
+      "id": "PPMG-2022-MAIN-9-12-04",
+      "title": "Монета върху окръжност",
+      "type": "logic",
+      "topic": "Маршрути – монета върху окръжност",
+      "problemTypes": [
+        "D1"
+      ],
+      "isWordProblem": true,
+      "statement": "На окръжност с обиколка 101 см са отбелязани 101 точки, като отбелязаните точки делят окръжността на равни дъги с дължина 1 см. Стефан поставил в една от тези точки монета и започнал да я мести по окръжността, като на всеки ход той мести монетата по посока на часовниковата стрелка на разстояние 6, 7, 8, 9 или 10 см (разстоянието се мери по окръжността). Освен това, Стефан няма право да приключи хода си в точка, в която вече е приключвал предишен ход. В един момент Стефан осъзнал, че е направил точно 45 хода до този момент. Докажете, че каквито и да са били тези 45 хода, той може да направи още един ход.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Стефан винаги може да направи 46-и ход.",
+      "solution": "Номерираме точките по часовниковата стрелка, като крайната точка след 45 хода е 0. Ако няма следващ ход, Стефан вече е завършвал ходове във всяка от точките 6, 7, 8, 9 и 10. Разстоянието от 6 до 10 е само 4 см, така че при едно преминаване през този участък монетата може да спре най-много веднъж. От първото такова спиране до крайното 0 следователно са изминати поне 494 см, защото 4·101 + (101 − 10) > 494. Но за 45 хода се изминават най-много 450 см. Полученото противоречие доказва твърдението."
+    },
+    {
+      "id": "PPMG-2022-MAIN-9-12-05",
+      "title": "Перпендикуляр от ортоцентъра към медиана",
+      "type": "geometry",
+      "topic": "Планиметрия – перпендикуляр от ортоцентъра към медиана",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълен триъгълник ABC с ортоцентър H. Точка M е средата на страната BC, C₁ е петата на височината от върха C към страната AB, а P е петата на перпендикуляра от H към медианата AM. Правата C₁P пресича правата през C, която е успоредна на AM, в точка N. Докажете, че AN = AB.",
+      "responseType": "written",
+      "images": [],
+      "answer": "AN = AB.",
+      "solution": "Ъглите AC₁H и APH са прави, затова AC₁PH е вписан. Понеже M е средата на хипотенузата на △CC₁B, ∠CC₁M = ∠C₁CM = 90° − ∠ABC = ∠HAB. Значи MC₁ е допирателна към окръжността през A, C₁, P и H. От степента на M получаваме MP·MA = MC₁² = MB². Тогава △PMB ∼ △BMA и ∠MPB = ∠MBA = ∠MBC₁, следователно C₁BMP е вписан. Оттук ∠NC₁B = ∠PC₁B = ∠PMC = ∠AMC = ∠BCN, защото CN ∥ AM. Така C₁BCN е вписан и BC е диаметър. Значи AM ⟂ BN, а M е център на окръжността и MB = MN. Правата AM е симетрала на BN и AN = AB."
+    },
+    {
+      "id": "PPMG-2022-MAIN-9-12-06",
+      "title": "Просто число, получено чрез най-малко общо кратно",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – просто число, получено чрез най-малко общо кратно",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека с [a, b] бележим най-малкото общо кратно на a и b. Естествените числа m и n са такива, че числото p = [m, n]/(m + 1) + [m, n]/(n + 1) е просто. Докажете, че 4p + 5 е точен квадрат на естествено число.",
+      "responseType": "written",
+      "images": [],
+      "answer": "При подходящо подреждане на m и n имаме 4p + 5 = (2n + 1)².",
+      "solution": "Имаме [m, n](m + n + 2) = p(m + 1)(n + 1). Ако p дели m + n + 2, то [m, n] дели (m + 1)(n + 1), така че m дели n + 1 и n дели m + 1. По симетрия при m ≤ n остава n = m или n = m + 1 и m дели 2. Двойките (1, 1), (1, 2), (2, 3) не дават просто p. Следователно p дели [m, n], например m = pk.\nАко n = pt, то [k, t] дели (pk + 1)(pt + 1), затова k и t са взаимно прости. Получаваме kt/(pk + 1) + kt/(pt + 1) = 1. Сумата е по-малка от (k + t)/p и поне (k + t)/(p + 1), откъдето k + t = p + 1. Равенството в долната оценка изисква k = t = 1, невъзможно за просто p.\nАко p не дели n, то [k, n] дели (pk + 1)(n + 1), така че k и n са взаимно прости. Тогава kn/(pk + 1) + kn/(n + 1) = 1. От kn < n + 1 следва k = 1. Така n/(p + 1) + n/(n + 1) = 1, т.е. p = n² + n − 1 и 4p + 5 = (2n + 1)²."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "PPMG-2022-MAIN-5-01",
+      "paperId": "PPMG-2022-MAIN-5",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "afb5622a73a435c012f9dd2844a15ce372f2e31f9d6c36b0f428b3981c66f511"
+        },
+        {
+          "label": "Решение и оценяване, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "456eb56760729a4e8f844c5549e1de864f1a6c28a854120973c2554db91e4506"
+        }
+      ]
+    },
+    {
+      "problemId": "PPMG-2022-MAIN-5-02",
+      "paperId": "PPMG-2022-MAIN-5",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "afb5622a73a435c012f9dd2844a15ce372f2e31f9d6c36b0f428b3981c66f511"
+        },
+        {
+          "label": "Решение и оценяване, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "456eb56760729a4e8f844c5549e1de864f1a6c28a854120973c2554db91e4506"
+        }
+      ]
+    },
+    {
+      "problemId": "PPMG-2022-MAIN-5-03",
+      "paperId": "PPMG-2022-MAIN-5",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "afb5622a73a435c012f9dd2844a15ce372f2e31f9d6c36b0f428b3981c66f511"
+        },
+        {
+          "label": "Решение и оценяване, № 5.3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "456eb56760729a4e8f844c5549e1de864f1a6c28a854120973c2554db91e4506"
+        }
+      ]
+    },
+    {
+      "problemId": "PPMG-2022-MAIN-5-04",
+      "paperId": "PPMG-2022-MAIN-5",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "afb5622a73a435c012f9dd2844a15ce372f2e31f9d6c36b0f428b3981c66f511"
+        },
+        {
+          "label": "Решение и оценяване, № 5.4, с. 2",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/5%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "456eb56760729a4e8f844c5549e1de864f1a6c28a854120973c2554db91e4506"
+        }
+      ]
+    },
+    {
+      "problemId": "PPMG-2022-MAIN-6-01",
+      "paperId": "PPMG-2022-MAIN-6",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e95ed52dd2380dff81ed7e986f137ed6209b502131c663e8c0fea3e06e4d4f15"
+        },
+        {
+          "label": "Решение и оценяване, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d4300f31e0f74f98594e921c07facbc5159a4b16096d49fa2799dcf5054788ac"
+        }
+      ]
+    },
+    {
+      "problemId": "PPMG-2022-MAIN-6-02",
+      "paperId": "PPMG-2022-MAIN-6",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e95ed52dd2380dff81ed7e986f137ed6209b502131c663e8c0fea3e06e4d4f15"
+        },
+        {
+          "label": "Решение и оценяване, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d4300f31e0f74f98594e921c07facbc5159a4b16096d49fa2799dcf5054788ac"
+        }
+      ]
+    },
+    {
+      "problemId": "PPMG-2022-MAIN-6-03",
+      "paperId": "PPMG-2022-MAIN-6",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e95ed52dd2380dff81ed7e986f137ed6209b502131c663e8c0fea3e06e4d4f15"
+        },
+        {
+          "label": "Решение и оценяване, № 6.3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d4300f31e0f74f98594e921c07facbc5159a4b16096d49fa2799dcf5054788ac"
+        }
+      ]
+    },
+    {
+      "problemId": "PPMG-2022-MAIN-6-04",
+      "paperId": "PPMG-2022-MAIN-6",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e95ed52dd2380dff81ed7e986f137ed6209b502131c663e8c0fea3e06e4d4f15"
+        },
+        {
+          "label": "Решение и оценяване, № 6.4, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/6%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d4300f31e0f74f98594e921c07facbc5159a4b16096d49fa2799dcf5054788ac"
+        }
+      ]
+    },
+    {
+      "problemId": "PPMG-2022-MAIN-7-8-01",
+      "paperId": "PPMG-2022-MAIN-7-8",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bfc0737e13ca1990e424ee09b95e42de5d237953aa9757b595c126a90188e05d"
+        },
+        {
+          "label": "Решение и оценяване, Задача 7-8.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "87b27fc1b38407c354ef3948c2ace0841eccec43ef31fd18b849327af953a498"
+        }
+      ]
+    },
+    {
+      "problemId": "PPMG-2022-MAIN-7-8-02",
+      "paperId": "PPMG-2022-MAIN-7-8",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bfc0737e13ca1990e424ee09b95e42de5d237953aa9757b595c126a90188e05d"
+        },
+        {
+          "label": "Решение и оценяване, Задача 7-8.2, с. 1, чертеж на с. 2",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "87b27fc1b38407c354ef3948c2ace0841eccec43ef31fd18b849327af953a498"
+        }
+      ]
+    },
+    {
+      "problemId": "PPMG-2022-MAIN-7-8-03",
+      "paperId": "PPMG-2022-MAIN-7-8",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bfc0737e13ca1990e424ee09b95e42de5d237953aa9757b595c126a90188e05d"
+        },
+        {
+          "label": "Решение и оценяване, Задача 7-8.3, с. 2",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "87b27fc1b38407c354ef3948c2ace0841eccec43ef31fd18b849327af953a498"
+        }
+      ]
+    },
+    {
+      "problemId": "PPMG-2022-MAIN-7-8-04",
+      "paperId": "PPMG-2022-MAIN-7-8",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bfc0737e13ca1990e424ee09b95e42de5d237953aa9757b595c126a90188e05d"
+        },
+        {
+          "label": "Решение и оценяване, Задача 7-8.4, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "87b27fc1b38407c354ef3948c2ace0841eccec43ef31fd18b849327af953a498"
+        }
+      ]
+    },
+    {
+      "problemId": "PPMG-2022-MAIN-9-12-01",
+      "paperId": "PPMG-2022-MAIN-9-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Първи ден, 21.05.2022 г., № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "07bb8ea164b30f43fcc9aa98b3cac15206aec220785eec98ee68ae75dac27c09"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bb94a8d44671e3836ba8e525cd0287fa40472171a3c577874f24cfc361f53f8c"
+        }
+      ]
+    },
+    {
+      "problemId": "PPMG-2022-MAIN-9-12-02",
+      "paperId": "PPMG-2022-MAIN-9-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Първи ден, 21.05.2022 г., № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "07bb8ea164b30f43fcc9aa98b3cac15206aec220785eec98ee68ae75dac27c09"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bb94a8d44671e3836ba8e525cd0287fa40472171a3c577874f24cfc361f53f8c"
+        }
+      ]
+    },
+    {
+      "problemId": "PPMG-2022-MAIN-9-12-03",
+      "paperId": "PPMG-2022-MAIN-9-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Първи ден, 21.05.2022 г., № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "07bb8ea164b30f43fcc9aa98b3cac15206aec220785eec98ee68ae75dac27c09"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/9-12%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bb94a8d44671e3836ba8e525cd0287fa40472171a3c577874f24cfc361f53f8c"
+        }
+      ]
+    },
+    {
+      "problemId": "PPMG-2022-MAIN-9-12-04",
+      "paperId": "PPMG-2022-MAIN-9-12",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Втори ден, 22.05.2022 г., № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/9-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "07bb8ea164b30f43fcc9aa98b3cac15206aec220785eec98ee68ae75dac27c09"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/9-12%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bb94a8d44671e3836ba8e525cd0287fa40472171a3c577874f24cfc361f53f8c"
+        }
+      ]
+    },
+    {
+      "problemId": "PPMG-2022-MAIN-9-12-05",
+      "paperId": "PPMG-2022-MAIN-9-12",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Втори ден, 22.05.2022 г., № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/9-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "07bb8ea164b30f43fcc9aa98b3cac15206aec220785eec98ee68ae75dac27c09"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 3",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/9-12%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bb94a8d44671e3836ba8e525cd0287fa40472171a3c577874f24cfc361f53f8c"
+        }
+      ],
+      "credit": "Решение на Кристиан Минчев · ППМГ „Акад. Никола Обрешков“ – Бургас"
+    },
+    {
+      "problemId": "PPMG-2022-MAIN-9-12-06",
+      "paperId": "PPMG-2022-MAIN-9-12",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Втори ден, 22.05.2022 г., № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/9-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "07bb8ea164b30f43fcc9aa98b3cac15206aec220785eec98ee68ae75dac27c09"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/PPMG/All/2022/9-12%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bb94a8d44671e3836ba8e525cd0287fa40472171a3c577874f24cfc361f53f8c"
+        }
+      ]
+    }
+  ]
+}
