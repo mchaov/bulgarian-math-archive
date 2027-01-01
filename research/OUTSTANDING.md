@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 566 papers and 5,462 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 38 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 39 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -62,6 +62,7 @@ The [review queue](tracking.json) contains 566 papers and 5,462 known positions.
 - EMC · initial check · <https://klasirane.com/competitions/EMC/All>
 - EGMO · initial check · <https://klasirane.com/competitions/EGMO/All>
 - IGO · initial check · <https://klasirane.com/competitions/IGO/All>
+- IGO · initial check · <https://igo-official.com/?lang=en>
 
 ## Queued documents
 
