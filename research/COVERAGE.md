@@ -12,7 +12,7 @@ Select the competition for the research brief or the paper count for its registe
 | [BK · Българско кенгуру](competitions/BK.md) | active | [35](../sources/papers/BK.json) | 2022, 2025 | 94 | 4 | 147 | 0 | 0 | 2027-01-20 |
 | [BMO · Балканска олимпиада по математика](competitions/BMO.md) | active | [62](../sources/papers/BMO.json) | 1984–2026 | 307 | 1 | 0 | 0 | 11 | 2027-05-10 |
 | [CH · Черноризец Храбър](competitions/CH.md) | active | [139](../sources/papers/CH.json) | 1992–2000, 2002–2024 | 2,752 | 567 | 6 | 0 | 27 | 2027-01-05 |
-| [EK · Европейско кенгуру](competitions/EK.md) | active | [267](../sources/papers/EK.json) | 2005–2019, 2021–2026 | 4,242 | 810 | 231 | 3 | 17 | 2027-03-18 |
+| [EK · Европейско кенгуру](competitions/EK.md) | active | [268](../sources/papers/EK.json) | 2005–2019, 2021–2026 | 4,242 | 810 | 249 | 3 | 18 | 2027-03-18 |
 | [EKP · Европейско кенгуру Плюс](competitions/EKP.md) | closed | [51](../sources/papers/EKP.json) | — | 0 | 0 | 119 | 0 | 0 | — |
 | [EMT · Есенен математически турнир](competitions/EMT.md) | active | [112](../sources/papers/EMT.json) | 2007–2019, 2022–2026 | 438 | 7 | 0 | 0 | 0 | 2027-01-05 |
 | [FG · Финансова грамотност](competitions/FG.md) | active | [27](../sources/papers/FG.json) | 2024–2026 | 189 | 0 | 0 | 0 | 34 | 2027-02-08 |
