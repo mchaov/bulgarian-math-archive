@@ -2,7 +2,7 @@
 
 [Contribution ledger](LEDGER.md) · [How to contribute](../CONTRIBUTING.md#give-us-a-lead)
 
-**2,474 missing questions or subparts across 187 papers.**
+**2,694 missing questions or subparts across 198 papers.**
 
 Choose a [competition](#competitions) or search for a year or paper ID. A clearer copy of one page may supply a missing diagram or answer choice.
 
@@ -34,7 +34,7 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 
 | Competition | Papers | Missing positions |
 | --- | ---: | ---: |
-| [Математика без граници](#mbg) | 57 | 869 |
+| [Математика без граници](#mbg) | 68 | 1,089 |
 | [Черноризец Храбър](#ch) | 27 | 507 |
 | [Европейско кенгуру](#ek) | 11 | 249 |
 | [Финансова грамотност](#fg) | 34 | 238 |
@@ -55,8 +55,16 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 
 | Paper ID | Date or period | Audience | Missing positions | Evidence | Contribute |
 | --- | --- | --- | --- | --- | --- |
+| `MBG-2017-AUTUMN-7` | 15–25.10.2017 | Grade 7 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2017-AUTUMN-7) |
+| `MBG-2017-AUTUMN-8` | 15–25.10.2017 | Grade 8 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2017-AUTUMN-8) |
+| `MBG-2017-AUTUMN-9-12` | 15–25.10.2017 | Grades 9–12 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2017-AUTUMN-9-12) |
+| `MBG-2017-FINAL-6` | 01–03.07.2017 | Grade 6 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2017-FINAL-6) |
+| `MBG-2020-WINTER-1` | Зима 2020 | Grade 1 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2020-WINTER-1) |
 | `MBG-2022-SEMI-7` | 15.05.2022 | Grade 7 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2022-SEMI-7) |
 | `MBG-2022-SEMI-8` | 15.05.2022 | Grade 8 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2022-SEMI-8) |
+| `MBG-2023-SEMI-7` | 29.04.2023 | Grade 7 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2023-SEMI-7) |
+| `MBG-2023-SEMI-8` | 29.04.2023 | Grade 8 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2023-SEMI-8) |
+| `MBG-2023-SEMI-9-12` | 29.04.2023 | Grades 9–12 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2023-SEMI-9-12) |
 | `MBG-2024-FINAL-1` | 29.06.2024 | Grade 1 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2024-FINAL-1) |
 | `MBG-2024-FINAL-2` | 29.06.2024 | Grade 2 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2024-FINAL-2) |
 | `MBG-2024-FINAL-3` | 29.06.2024 | Grade 3 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2024-FINAL-3) |
@@ -94,6 +102,9 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | `MBG-2025-TEAM-7` | 29.06.2025 | Grade 7 | `@, #, &, §, *` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2025-TEAM-7) |
 | `MBG-2025-TEAM-8` | 29.06.2025 | Grade 8 | `@, #, &, §, *` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2025-TEAM-8) |
 | `MBG-2025-TEAM-9-12` | 29.06.2025 | Grades 9–12 | `@, #, &, §, *` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2025-TEAM-9-12) |
+| `MBG-2025-WINTER-1` | 23.01–10.02.2025 | Grade 1 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2025-WINTER-1) |
+| `MBG-2025-WINTER-2` | 23.01–10.02.2025 | Grade 2 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2025-WINTER-2) |
+| `MBG-2025-WINTER-4` | 23.01–10.02.2025 | Grade 4 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2025-WINTER-4) |
 | `MBG-2026-FINAL-1` | 04.07.2026 | Grade 1 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2026-FINAL-1) |
 | `MBG-2026-FINAL-2` | 04.07.2026 | Grade 2 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2026-FINAL-2) |
 | `MBG-2026-FINAL-3` | 04.07.2026 | Grade 3 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20MBG-2026-FINAL-3) |

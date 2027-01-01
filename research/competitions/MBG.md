@@ -4,7 +4,18 @@ A collection may span several years and rounds. Preserve an organizer's document
 
 ## Evidence to look for
 
-Find complete statements for 889 keyed positions across 64 papers. These include no. 10 of the 2026 grade 4 final, which also needs clarification. Confirm numbering separately for the 48 groups without it.
+Find complete statements or clarify the grading for 1,109 positions across 75 papers. These include no. 10 of the 2026 grade 4 final. Confirm numbering separately for the 37 groups without it.
+
+The answer tables explicitly number 20 positions each for 11 previously unnumbered groups. Look for the full papers for autumn 2017 (grades 7, 8 and 9–12), the 2017 final (grade 6), winter 2020 (grade 1), the 2023 semifinal (grades 7, 8 and 9–12) and winter 2025 (grades 1, 2 and 4).
+
+## Klasirane copies
+
+- For grade 1 in spring 2014, the competition paper has a distinct ID ending in `-KL`. Positions 2 and 15 trade places relative to the collection. Question 14 has three comparisons and question 19 asks for the side of a square. Keep the two sets of answers separate.
+- The [2014 relay](../../raw/MBG/2014/klasirane-team-1-probs-316cac952e95.pdf#page=2) for grade 1 is dated 22 June. The [winter 2015 paper](../../raw/MBG/2015/klasirane-winter-1-probs-3143b596282c.pdf) for grade 1 has ten questions.
+- In autumn 2018, grades 9–12 № 16, the [Bulgarian paper](../../raw/MBG/2018/autumn/paper-9-12.pdf#page=4) asks for a count. The [Bulgarian key](../../raw/MBG/2018/klasirane-autumn-1-12-sol-890b5f453e9e.pdf) gives 10. The [English paper](../../raw/MBG/2018/autumn/paper-9-12-en.pdf#page=4) asks for the sum and its [key](../../raw/MBG/2018/autumn/key-1-12.pdf) gives 11 111 111 111. For grade 6 № 8, the Bulgarian copy gives 81. Keep 107 from the organizer’s own key. The same problem appears as № 8 in [the 2020 semifinal](../../raw/MBG/2020/semi/) for grades 5–7, where all three answer columns give 107.
+- In the senior relay file listed for 2015, the second set of five questions on page 2 repeats the 2016 relay. It is dated 2 July 2015 in this copy. Match by the five questions. The diagram is in the organizer’s copy.
+- In autumn 2016, grade 5, the two links are reversed. Use the document headings to select the questions and the answer sheet.
+- For grade 5 № 19 in the 2023 final, the organizer gives 43. The Klasirane copy of the key gives 75.
 
 ## Grading decisions
 
