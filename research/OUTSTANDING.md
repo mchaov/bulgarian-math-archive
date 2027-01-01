@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 566 papers and 5,462 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 39 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 40 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -61,6 +61,7 @@ The [review queue](tracking.json) contains 566 papers and 5,462 known positions.
 - DDMS · initial check · <https://klasirane.com/competitions/DDMS/All>
 - EMC · initial check · <https://klasirane.com/competitions/EMC/All>
 - EGMO · initial check · <https://klasirane.com/competitions/EGMO/All>
+- EGMO · initial check · <https://klasirane.com/competitions/KEGMO/All>
 - IGO · initial check · <https://klasirane.com/competitions/IGO/All>
 - IGO · initial check · <https://igo-official.com/?lang=en>
 
@@ -71,6 +72,24 @@ The [review queue](tracking.json) contains 566 papers and 5,462 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
+- EGMO · 2026 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2026/9-12%20%D0%BA%D0%BB/probs>
+- EGMO · 2026 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2026/9-12%20%D0%BA%D0%BB/sol>
+- EGMO · 2025 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2025/9-12%20%D0%BA%D0%BB/probs>
+- EGMO · 2025 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2025/9-12%20%D0%BA%D0%BB/sol>
+- EGMO · 2024 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2024/9-12%20%D0%BA%D0%BB/probs>
+- EGMO · 2024 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2024/9-12%20%D0%BA%D0%BB/sol>
+- EGMO · 2023 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2023/9-12%20%D0%BA%D0%BB/probs>
+- EGMO · 2023 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2023/9-12%20%D0%BA%D0%BB/sol>
+- EGMO · 2022 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2022/9-12%20%D0%BA%D0%BB/probs>
+- EGMO · 2021 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2021/9-12%20%D0%BA%D0%BB/probs>
+- EGMO · 2021 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2021/9-12%20%D0%BA%D0%BB/sol>
+- EGMO · 2019 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2019/9-12%20%D0%BA%D0%BB/probs>
+- EGMO · 2018 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2018/9-12%20%D0%BA%D0%BB/probs>
+- EGMO · 2017 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2017/9-12%20%D0%BA%D0%BB/probs>
+- EGMO · 2017 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2017/9-12%20%D0%BA%D0%BB/sol>
+- EGMO · 2016 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2016/9-12%20%D0%BA%D0%BB/probs>
+- EGMO · 2016 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2016/9-12%20%D0%BA%D0%BB/sol>
+- EGMO · 2015 · SELECTION · <https://klasirane.com/api/competitions/KEGMO/All/2015/9-12%20%D0%BA%D0%BB/probs>
 
 ## Hosts awaiting approval
 
