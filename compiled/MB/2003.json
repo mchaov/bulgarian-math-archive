@@ -1,0 +1,265 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "MB",
+  "year": 2003,
+  "problems": [
+    {
+      "id": "MB-2003-MAIN-9-12-01",
+      "title": "Проекции върху външни ъглополовящи",
+      "type": "geometry",
+      "topic": "Планиметрия – проекции върху външни ъглополовящи",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В триъгълника ABC точките D и E са ортогоналните проекции на C върху ъглополовящите на външните ъгли съответно при A и B. Докажете, че дължината на DE е равна на половината от обиколката на ABC.",
+      "responseType": "written",
+      "images": [],
+      "answer": "DE = (AC + AB + BC)/2.",
+      "solution": "Нека G, H и I са проекциите на D, C и E върху AB. С α = ∠CAB имаме DG = AD cos(α/2) = AC sin(α/2) cos(α/2) = CH/2. Аналогично EI = CH/2. Следователно DE е успоредна на AB и пресича AC и BC в средите им M и N. Те са среди на хипотенузите на правоъгълните триъгълници ADC и BEC. Така DE = DM + MN + NE = (AC + AB + BC)/2."
+    },
+    {
+      "id": "MB-2003-MAIN-9-12-02",
+      "title": "Равни сборове след премахване на число",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – равни сборове след премахване на число",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са естествено число k и 2k + 1 естествени числа n₁, n₂, …, n₂ₖ₊₁ със следното свойство. За всяко i от 1 до 2k + 1 след отстраняване на nᵢ останалите 2k числа могат да бъдат разделени на две групи от по k числа с равни сборове. Докажете, че n₁ = n₂ = … = n₂ₖ₊₁.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всички числа са равни.",
+      "solution": "Да изберем контрапример с най-малък сбор. При премахване на произволно число сборът на останалите е четен, така че всички числа имат еднаква четност. Ако са четни, ги делим на 2. Ако са нечетни, изваждаме 1 от всяко. Равенството на сборовете в двете равномощни групи се запазва, както и наличието на различни числа. Получаваме по-малък контрапример, което е невъзможно."
+    },
+    {
+      "id": "MB-2003-MAIN-9-12-03",
+      "title": "Ортоцентър и центрове на две окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – ортоцентър и центрове на две окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека H е ортоцентърът на триъгълника ABC, O е центърът на описаната му окръжност, а I е центърът на вписаната му окръжност.\n1. Докажете, че ∠ACO и ∠BCH са равни.\n2. Докажете, че OH и CI са перпендикулярни тогава и само тогава, когато ∠ACB = 60°.",
+      "responseType": "written",
+      "images": [],
+      "answer": "1. ∠ACO = ∠BCH. 2. OH ⟂ CI ⇔ ∠ACB = 60°.",
+      "solution": "От централния ъгъл над хордата AC и от CH ⟂ AB получаваме ∠ACO = 90° − ∠ABC = ∠BCH при ориентиране на ъглите както в решението. Следователно CI е ъглополовяща в конфигурацията COH. Тя е перпендикулярна на OH точно когато O и H са симетрични спрямо нея. С R = CO = AC/(2 sin ∠ABC) насочената дължина по височината от C до H е 2R cos ∠ACB. Условието за симетрия е 2R cos ∠ACB = R, т.е. ∠ACB = 60°."
+    },
+    {
+      "id": "MB-2003-MAIN-9-12-04",
+      "title": "Петдесет диаманта",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – петдесет диаманта",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Дадени са 50 диаманта с обща маса 1 кг. Докажете, че винаги могат да се намерят две подмножества от тях, разликата между сумарните маси на които е по-малка от 10⁻¹⁵ кг.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Съществуват две различни подмножества с разлика в масите под 10⁻¹⁵ кг.",
+      "solution": "Подреждаме по маса всичките 2⁵⁰ подмножества, включително празното. Между 0 и 1 кг има 2⁵⁰ − 1 последователни разлики, чийто сбор е 1 кг. Една от тях е най-много 1/(2⁵⁰ − 1) кг, а 2⁵⁰ − 1 = 1024⁵ − 1 > 10¹⁵. Общите диаманти могат да се премахнат и от двете подмножества."
+    },
+    {
+      "id": "MB-2003-MAIN-9-12-05",
+      "title": "Диагонал и най-кратки пътища в правоъгълна мрежа",
+      "type": "counting",
+      "topic": "Броене на фигури – диагонал и най-кратки пътища в правоъгълна мрежа",
+      "problemTypes": [
+        "C1",
+        "D1"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека m и n са естествени числа и ABCD е правоъгълник m × n, съставен от mn малки квадрата 1 × 1.\n1. Докажете, че диагоналът AC преминава през точно m + n − d малки квадрата, където d е най-големият общ делител на m и n.\n2. Колко са пътищата с минимална дължина m + n от A до C по страните на малките квадрати?",
+      "responseType": "written",
+      "images": [],
+      "answer": "1. m + n − d. 2. (m + n)!/(m!n!).",
+      "solution": "Диагоналът пресича m − 1 вътрешни вертикали и n − 1 вътрешни хоризонтали. При d − 1 вътрешни решетъчни точки по него двете пресичания съвпадат. С началното квадратче получаваме 1 + (m − 1) + (n − 1) − (d − 1) = m + n − d. За най-кратък път избираме в кои m от общо m + n стъпки да се движим надясно. Всички останали са нагоре."
+    },
+    {
+      "id": "MB-2003-MAIN-9-12-06",
+      "title": "Степен на просто число във факториел",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – степен на просто число във факториел",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "За естествено m и просто число ℓ означаваме с fℓ(m) най-голямото цяло k, за което ℓᵏ дели произведението на целите числа от 1 до m.\n1. Докажете, че fℓ(m) = [m/ℓ] + [m/ℓ²] + [m/ℓ³] + …, където [x] е цялата част на x, т.е. най-голямото цяло число, което не надхвърля x.\n2. Докажете, че за всяко цяло a ≥ 1 има безкрайно много цели числа m, за които m − f₂(m) = a.\n3. Докажете, че за всяко цяло a ≥ 1 и всяко просто число ℓ ≥ 3 уравнението m − fℓ(m) = a има само краен брой решения m.",
+      "responseType": "written",
+      "images": [],
+      "answer": "1. Сборът брои всички множители ℓ. 2. Подходящи са всички m с точно a единици в двоичния запис. 3. Всяко решение е най-много 2a.",
+      "solution": "Във факториела [m/ℓ] числа дават поне един множител ℓ, [m/ℓ²] дават още един и така нататък. При ℓ = 2 единица на позиция j в двоичния запис на m допринася за f₂(m) със сумата 2ʲ⁻¹ + … + 1 = 2ʲ − 1, а за m с 2ʲ. Затова разликата е броят на единиците. Например (2ᵃ − 1) · 2ᵏ за k ≥ 0 дава безкрайно много решения. При ℓ ≥ 3 имаме fℓ(m) ≤ m/3 + m/9 + … = m/2, така че a ≥ m/2 и m ≤ 2a."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "MB-2003-MAIN-9-12-01",
+      "paperId": "MB-2003-MAIN-9-12",
+      "position": "1",
+      "number": "I",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Задача I, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2003/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f8e94ae46dee7c12d4bd5666440c2f0eb873d0a823b881c3e9c5fe7970aefea9"
+        },
+        {
+          "label": "Решение и оценяване, Задача I, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2003/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e06f81ccfcbac49267b2618eb530b285a423c9b779edceefa7a31eee98fab619"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2003-MAIN-9-12-02",
+      "paperId": "MB-2003-MAIN-9-12",
+      "position": "2",
+      "number": "II",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Задача II, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2003/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f8e94ae46dee7c12d4bd5666440c2f0eb873d0a823b881c3e9c5fe7970aefea9"
+        },
+        {
+          "label": "Решение и оценяване, Задача II, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2003/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e06f81ccfcbac49267b2618eb530b285a423c9b779edceefa7a31eee98fab619"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2003-MAIN-9-12-03",
+      "paperId": "MB-2003-MAIN-9-12",
+      "position": "3",
+      "number": "III",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Задача III, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2003/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f8e94ae46dee7c12d4bd5666440c2f0eb873d0a823b881c3e9c5fe7970aefea9"
+        },
+        {
+          "label": "Решение и оценяване, Задача III, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2003/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e06f81ccfcbac49267b2618eb530b285a423c9b779edceefa7a31eee98fab619"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2003-MAIN-9-12-04",
+      "paperId": "MB-2003-MAIN-9-12",
+      "position": "4",
+      "number": "IV",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Задача IV, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2003/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f8e94ae46dee7c12d4bd5666440c2f0eb873d0a823b881c3e9c5fe7970aefea9"
+        },
+        {
+          "label": "Решение и оценяване, Задача IV, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2003/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e06f81ccfcbac49267b2618eb530b285a423c9b779edceefa7a31eee98fab619"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2003-MAIN-9-12-05",
+      "paperId": "MB-2003-MAIN-9-12",
+      "position": "5",
+      "number": "V",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Задача V, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2003/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f8e94ae46dee7c12d4bd5666440c2f0eb873d0a823b881c3e9c5fe7970aefea9"
+        },
+        {
+          "label": "Решение и оценяване, Задача V, с. 2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2003/9-12%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e06f81ccfcbac49267b2618eb530b285a423c9b779edceefa7a31eee98fab619"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2003-MAIN-9-12-06",
+      "paperId": "MB-2003-MAIN-9-12",
+      "position": "6",
+      "number": "VI",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Задача VI, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2003/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f8e94ae46dee7c12d4bd5666440c2f0eb873d0a823b881c3e9c5fe7970aefea9"
+        },
+        {
+          "label": "Решение и оценяване, Задача VI, с. 2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2003/9-12%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e06f81ccfcbac49267b2618eb530b285a423c9b779edceefa7a31eee98fab619"
+        }
+      ]
+    }
+  ]
+}

@@ -14,3 +14,11 @@ The [Klasirane listing](https://klasirane.com/competitions/MB/All) identifies th
 - [All](https://klasirane.com/competitions/MB/All) → MAIN
 
 Provider labels include 9-12 кл. Use the [paper register](../../sources/papers/MB.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Reading the editions
+
+The 1998–2025 bilingual papers are translated into Bulgarian. Each edition has one common paper. The 1998 and 2002 covers establish May only. For 2025 the date on the cover agrees with the heading of the solutions, despite the old footer.
+
+The listed materials for 2004, 2006, 2008 and 2011–2013 contain no grading files. A separate check of the contest indexes found no additional keys. Independent answers and explanations are marked accordingly. In 2004 II the two conventions for natural numbers are given separately.
+
+The solutions filed under 2009 have a 2007 heading. Match by actual statement and subpart. The 2009 first problem uses an independent conclusion, and position 3 stays outside the compiled set. For 2014 II.1(b) and the 2023 II diagram, see the edition notes for differences between the printed materials.

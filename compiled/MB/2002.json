@@ -1,0 +1,264 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "MB",
+  "year": 2002,
+  "problems": [
+    {
+      "id": "MB-2002-MAIN-9-12-01",
+      "title": "Допиране до окръжност и нейна хорда",
+      "type": "geometry",
+      "topic": "Планиметрия – допиране до окръжност и нейна хорда",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека A и B са две точки от окръжност 𝒞. Окръжностите 𝒞₁ и 𝒞₂ допират 𝒞 съответно в A₁ и A₂, а отсечката AB съответно в B₁ и B₂. Точките A₁ и A₂ принадлежат на една от двете дъги на 𝒞 с краища A и B. С M означаваме средата на другата дъга.\n1. Докажете, че A₁, B₁ и M са колинеарни.\n2. Докажете, че A₁, A₂, B₂ и B₁ лежат на една окръжност.",
+      "responseType": "written",
+      "images": [],
+      "answer": "1. M, A₁ и B₁ са на една права. 2. A₁, A₂, B₂ и B₁ са на една окръжност.",
+      "solution": "Инверсията с център M и радиус R = MA = MB разменя 𝒞 и правата AB. Окръжностите, допиращи се до тях в разглеждания сегмент, остават на мястото си. Действително за център S и радиус r на такава окръжност и център O на 𝒞 имаме SO = MO − r. Проектирането върху MO дава MS² − r² = MA². Затова A₁ се изобразява в B₁, а A₂ в B₂. Получаваме необходимата колинеарност и MA₁ · MB₁ = R² = MA₂ · MB₂, което доказва и т. 2."
+    },
+    {
+      "id": "MB-2002-MAIN-9-12-02",
+      "title": "Познанства край маса",
+      "type": "logic",
+      "topic": "Графи и мрежи – познанства край маса",
+      "problemTypes": [
+        "D5"
+      ],
+      "isWordProblem": true,
+      "statement": "Десет души седят около маса. Първият познава точно един от останалите, вторият познава точно двама от останалите и така нататък до деветия, който познава всички останали деветима. Колко души познава десетият?",
+      "responseType": "written",
+      "images": [],
+      "answer": "5 души.",
+      "solution": "Деветият познава всички, така че първият познава само него. Осмият познава всички без първия, следователно вторият познава само осмия и деветия. Аналогично седмият не познава само първите двама, а третият познава само последните трима от седми до девети. Шестият не познава само първите трима, а четвъртият познава точно хората от шести до девети. Петият познава всички без първите четирима. Така десетият познава точно хората от пети до девети."
+    },
+    {
+      "id": "MB-2002-MAIN-9-12-03",
+      "title": "Дефиниционна област и монотонност на дробна функция",
+      "type": "algebra",
+      "topic": "Функции и графики – дефиниционна област и монотонност на дробна функция",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b и c са реални числа с 0 < a < 1 и 0 < b < c < 1. Дадена е функцията f(x) = (a² − 2cx + c²)/(1 − 2bx + b²).\n1. Намерете дефиниционната ѝ област.\n2. Докажете, че f е строго намаляваща във всеки интервал от дефиниционната си област.",
+      "responseType": "written",
+      "images": [],
+      "answer": "1. Всички реални числа освен (1 + b²)/(2b). 2. Функцията е строго намаляваща от двете страни на изключената точка.",
+      "solution": "Знаменателят е нула единствено при x = (1 + b²)/(2b). В останалите точки f′(x) = 2[bc(c − b) + ba² − c]/(1 − 2bx + b²)². Изразът в квадратните скоби е по-малък от bc(c − b) + b − c = (b − c)(1 − bc) < 0. Отрицателната производна доказва твърдението поотделно във всеки интервал."
+    },
+    {
+      "id": "MB-2002-MAIN-9-12-04",
+      "title": "Делимост на разлика с биномен коефициент",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – делимост на разлика с биномен коефициент",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека p е нечетно просто число. Докажете, че (p + 1)(p + 2)…(2p − 1)/(1 · 2 · … · (p − 1)) − 1 е цяло число, което се дели на p².",
+      "responseType": "written",
+      "images": [],
+      "answer": "Изразът е целочислено кратно на p².",
+      "solution": "Дробта е биномният коефициент за избор на p − 1 елемента от 2p − 1. Знаменателите на дробите 1/k за 1 ≤ k < p са обратими по модул p². Като развием произведението от 1 + p/k и извадим 1, по модул p² остава p(1 + 1/2 + … + 1/(p − 1)). Събираме по двойки 1/k + 1/(p − k) = p/[k(p − k)]. Всяка двойка носи още един множител p, което доказва делимостта."
+    },
+    {
+      "id": "MB-2002-MAIN-9-12-05",
+      "title": "Четири конкурентни прави в описан четириъгълник",
+      "type": "geometry",
+      "topic": "Координати и вектори – четири конкурентни прави в описан четириъгълник",
+      "problemTypes": [
+        "C7"
+      ],
+      "isWordProblem": false,
+      "statement": "Вписаната в четириъгълника ABCD окръжност 𝒞 допира страните AB, BC, CD и DA съответно в точките M, N, P и Q. Докажете, че правите AC, BD, MP и NQ минават през една и съща точка.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Диагоналите и двете прави през срещуположните допирни точки са конкурентни.",
+      "solution": "Нека вписаната окръжност е единичната в комплексната равнина, а x, y, z, t са координатите съответно на N, P, Q, M. Понеже модулите им са 1, допирателната в x има уравнение u + x²ū = 2x. Следователно координатите на върховете са a = 2zt/(z + t), b = 2tx/(t + x), c = 2xy/(x + y) и d = 2yz/(y + z). Правите NQ и MP имат уравнения u + xzū = x + z и u + tyū = t + y. Решението им дава ū = (x + z − t − y)/(xz − ty) и u = [xz(t + y) − ty(x + z)]/(xz − ty). Като заместим тези изрази и използваме x̄ = 1/x и аналогичните равенства, получаваме (u − a)(c̄ − ā) = (ū − ā)(c − a) и (u − b)(d̄ − b̄) = (ū − b̄)(d − b). Това са условията за принадлежност съответно към AC и BD."
+    },
+    {
+      "id": "MB-2002-MAIN-9-12-06",
+      "title": "Двете най-големи числа в ред и стълб",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – двете най-големи числа в ред и стълб",
+      "problemTypes": [
+        "B5",
+        "B2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n ≥ 2 е цяло число. Във всяко от n² малки квадратчета 1 × 1 на квадрат n × n е записано реално число. Сборът на двете най-големи числа във всеки ред е α, а сборът на двете най-големи числа във всеки стълб е β. Докажете, че α = β. Можете първо да разгледате n = 3, а после да използвате индукция, като за прехода от n − 1 към n премахнете реда и стълба с най-голямото число.",
+      "responseType": "written",
+      "images": [],
+      "answer": "α = β.",
+      "solution": "След евентуално транспониране приемаме α ≥ β. Доказваме по-силно твърдение, като допускаме сборовете в стълбовете да са най-много β. При n = 2 общият сбор е 2α ≤ 2β. Нека n > 2. Премахваме реда и стълба на едно максимално число M. Във всеки останал ред премахнатото число е най-много β − M ≤ α − M, а второто по големина число в реда е поне α − M. Следователно сборът на двете най-големи числа в реда не се променя. Съответните сборове по стълбове не могат да нараснат. По индукция α = β."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "MB-2002-MAIN-9-12-01",
+      "paperId": "MB-2002-MAIN-9-12",
+      "position": "1",
+      "number": "I",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Задача I, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2002/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7e0e1e2191be8a6366f1cc936efef10ccb9cbc94c60d156420d75b3e74b31813"
+        },
+        {
+          "label": "Решение и оценяване, Задача I, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2002/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "20476894dacb4714e3b4666b2d993af2dced72dd64266fec1f60eced8652b7e9"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2002-MAIN-9-12-02",
+      "paperId": "MB-2002-MAIN-9-12",
+      "position": "2",
+      "number": "II",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Задача II, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2002/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7e0e1e2191be8a6366f1cc936efef10ccb9cbc94c60d156420d75b3e74b31813"
+        },
+        {
+          "label": "Решение и оценяване, Задача II, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2002/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "20476894dacb4714e3b4666b2d993af2dced72dd64266fec1f60eced8652b7e9"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2002-MAIN-9-12-03",
+      "paperId": "MB-2002-MAIN-9-12",
+      "position": "3",
+      "number": "III",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Задача III, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2002/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7e0e1e2191be8a6366f1cc936efef10ccb9cbc94c60d156420d75b3e74b31813"
+        },
+        {
+          "label": "Решение и оценяване, Задача III, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2002/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "20476894dacb4714e3b4666b2d993af2dced72dd64266fec1f60eced8652b7e9"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2002-MAIN-9-12-04",
+      "paperId": "MB-2002-MAIN-9-12",
+      "position": "4",
+      "number": "IV",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Задача IV, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2002/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7e0e1e2191be8a6366f1cc936efef10ccb9cbc94c60d156420d75b3e74b31813"
+        },
+        {
+          "label": "Решение и оценяване, Задача IV, с. 2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2002/9-12%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "20476894dacb4714e3b4666b2d993af2dced72dd64266fec1f60eced8652b7e9"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2002-MAIN-9-12-05",
+      "paperId": "MB-2002-MAIN-9-12",
+      "position": "5",
+      "number": "V",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Задача V, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2002/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7e0e1e2191be8a6366f1cc936efef10ccb9cbc94c60d156420d75b3e74b31813"
+        },
+        {
+          "label": "Решение и оценяване, Задача V, с. 2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2002/9-12%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "20476894dacb4714e3b4666b2d993af2dced72dd64266fec1f60eced8652b7e9"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2002-MAIN-9-12-06",
+      "paperId": "MB-2002-MAIN-9-12",
+      "position": "6",
+      "number": "VI",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Задача VI, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2002/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7e0e1e2191be8a6366f1cc936efef10ccb9cbc94c60d156420d75b3e74b31813"
+        },
+        {
+          "label": "Решение и оценяване, Задача VI, с. 2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2002/9-12%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "20476894dacb4714e3b4666b2d993af2dced72dd64266fec1f60eced8652b7e9"
+        }
+      ]
+    }
+  ]
+}

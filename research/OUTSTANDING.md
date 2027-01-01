@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 5,773 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 5,774 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 566 papers and 5,462 known positions. Of these, 4479 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 567 papers and 5,463 known positions. Of these, 4480 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -72,56 +72,6 @@ The [review queue](tracking.json) contains 566 papers and 5,462 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
-- MB · 2025 · MAIN · <https://klasirane.com/api/competitions/MB/All/2025/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2025 · MAIN · <https://klasirane.com/api/competitions/MB/All/2025/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2024 · MAIN · <https://klasirane.com/api/competitions/MB/All/2024/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2024 · MAIN · <https://klasirane.com/api/competitions/MB/All/2024/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2023 · MAIN · <https://klasirane.com/api/competitions/MB/All/2023/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2023 · MAIN · <https://klasirane.com/api/competitions/MB/All/2023/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2022 · MAIN · <https://klasirane.com/api/competitions/MB/All/2022/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2022 · MAIN · <https://klasirane.com/api/competitions/MB/All/2022/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2021 · MAIN · <https://klasirane.com/api/competitions/MB/All/2021/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2021 · MAIN · <https://klasirane.com/api/competitions/MB/All/2021/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2020 · MAIN · <https://klasirane.com/api/competitions/MB/All/2020/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2020 · MAIN · <https://klasirane.com/api/competitions/MB/All/2020/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2019 · MAIN · <https://klasirane.com/api/competitions/MB/All/2019/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2019 · MAIN · <https://klasirane.com/api/competitions/MB/All/2019/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2018 · MAIN · <https://klasirane.com/api/competitions/MB/All/2018/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2018 · MAIN · <https://klasirane.com/api/competitions/MB/All/2018/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2017 · MAIN · <https://klasirane.com/api/competitions/MB/All/2017/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2017 · MAIN · <https://klasirane.com/api/competitions/MB/All/2017/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2016 · MAIN · <https://klasirane.com/api/competitions/MB/All/2016/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2016 · MAIN · <https://klasirane.com/api/competitions/MB/All/2016/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2015 · MAIN · <https://klasirane.com/api/competitions/MB/All/2015/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2015 · MAIN · <https://klasirane.com/api/competitions/MB/All/2015/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2014 · MAIN · <https://klasirane.com/api/competitions/MB/All/2014/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2014 · MAIN · <https://klasirane.com/api/competitions/MB/All/2014/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2013 · MAIN · <https://klasirane.com/api/competitions/MB/All/2013/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2012 · MAIN · <https://klasirane.com/api/competitions/MB/All/2012/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2011 · MAIN · <https://klasirane.com/api/competitions/MB/All/2011/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2010 · MAIN · <https://klasirane.com/api/competitions/MB/All/2010/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2010 · MAIN · <https://klasirane.com/api/competitions/MB/All/2010/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2009 · MAIN · <https://klasirane.com/api/competitions/MB/All/2009/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2009 · MAIN · <https://klasirane.com/api/competitions/MB/All/2009/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2008 · MAIN · <https://klasirane.com/api/competitions/MB/All/2008/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2007 · MAIN · <https://klasirane.com/api/competitions/MB/All/2007/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2007 · MAIN · <https://klasirane.com/api/competitions/MB/All/2007/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2006 · MAIN · <https://klasirane.com/api/competitions/MB/All/2006/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2005 · MAIN · <https://klasirane.com/api/competitions/MB/All/2005/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2005 · MAIN · <https://klasirane.com/api/competitions/MB/All/2005/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2004 · MAIN · <https://klasirane.com/api/competitions/MB/All/2004/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2003 · MAIN · <https://klasirane.com/api/competitions/MB/All/2003/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2003 · MAIN · <https://klasirane.com/api/competitions/MB/All/2003/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2002 · MAIN · <https://klasirane.com/api/competitions/MB/All/2002/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2002 · MAIN · <https://klasirane.com/api/competitions/MB/All/2002/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2001 · MAIN · <https://klasirane.com/api/competitions/MB/All/2001/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2001 · MAIN · <https://klasirane.com/api/competitions/MB/All/2001/9-12%20%D0%BA%D0%BB/sol>
-- MB · 2000 · MAIN · <https://klasirane.com/api/competitions/MB/All/2000/9-12%20%D0%BA%D0%BB/probs>
-- MB · 2000 · MAIN · <https://klasirane.com/api/competitions/MB/All/2000/9-12%20%D0%BA%D0%BB/sol>
-- MB · 1999 · MAIN · <https://klasirane.com/api/competitions/MB/All/1999/9-12%20%D0%BA%D0%BB/probs>
-- MB · 1999 · MAIN · <https://klasirane.com/api/competitions/MB/All/1999/9-12%20%D0%BA%D0%BB/sol>
-- MB · 1998 · MAIN · <https://klasirane.com/api/competitions/MB/All/1998/9-12%20%D0%BA%D0%BB/probs>
-- MB · 1998 · MAIN · <https://klasirane.com/api/competitions/MB/All/1998/9-12%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 
@@ -405,6 +355,7 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [KZ-2023-FIRST-7](competitions/KZ.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 1@2.1, 2@2.2, 3@2.3 |
 | [KZ-2023-FIRST-8](competitions/KZ.md) | incomplete | 1, 2, 3, 4, 5, 6 |
 | [KZ-2023-FIRST-9](competitions/KZ.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [MB-2009-MAIN-9-12](competitions/MB.md) | reviewed | 3 |
 | [MBG-2017-AUTUMN-7](competitions/MBG.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
 | [MBG-2017-AUTUMN-8](competitions/MBG.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
 | [MBG-2017-AUTUMN-9-12](competitions/MBG.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |

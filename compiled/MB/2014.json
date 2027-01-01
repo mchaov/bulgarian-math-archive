@@ -1,0 +1,198 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "MB",
+  "year": 2014,
+  "problems": [
+    {
+      "id": "MB-2014-MAIN-9-12-01",
+      "title": "Пресечна точка и ъглополовяща при полуокръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – пресечна точка и ъглополовяща при полуокръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека l е права, а Γ е полуокръжност от едната страна на l с център O върху l. Нека C и D са различни точки от Γ, като допирателните към Γ в C и D пресичат l съответно в B и A, а O лежи върху отсечката AB. Нека E = BD ∩ AC, F е ортогоналната проекция на E върху l и G = BC ∩ AD.\n\n1. Докажете, че E, F и G лежат на една права. Може да използвате теоремата на Чева.\n\n2. От предходния резултат изведете, че EF е ъглополовяща на ∠CFD.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MB-2014-MAIN-9-12-01.png",
+          "role": "solution",
+          "width": 1244,
+          "height": 732,
+          "alt": "Полуокръжността Γ, допирателните от G и правата GF, която минава през E."
+        }
+      ],
+      "answer": "1. E, F и G са колинеарни. 2. ∠CFE = ∠EFD.",
+      "solution": "1. Нека F′ е проекцията на G върху l. От подобията на GAF′ и OAD и на GBF′ и OBC следва AF′/AD = GF′/OD = GF′/OC = BF′/BC. При това GD = GC като допирателни от G. Значи (AF′/F′B) · (BC/CG) · (GD/DA) = 1. По теоремата на Чева в ABG правите AC, BD и GF′ минават през една точка. Следователно E е на GF′ и F′ = F.\n\n2. От ∠OFG = ∠ODG = ∠OCG = 90° точките C, F, O, D и G са на окръжността с диаметър OG. В нея хордите DG и CG са равни, затова ∠DFG = ∠GFC.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MB-2014-MAIN-9-12-01.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MB-2014-MAIN-9-12-02",
+      "title": "Рекурентно приближение на квадратен корен",
+      "type": "algebra",
+      "topic": "Редици и закономерности – рекурентно приближение на квадратен корен",
+      "problemTypes": [
+        "B1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадена е редица от неотрицателни реални числа с рекурентна зависимост \\[u_{n+1}=\\frac12\\left(u_n+\\frac a{u_n}\\right),\\quad n\\in\\mathbb N.\\]\n\n1. Като използвате функцията \\(f_a(x)=\\frac12(x+a/x)\\), докажете неравенствата\n\nа) \\(f_a(x)\\ge\\sqrt a\\) за всяко \\(x>0\\).\n\nб) \\(f_a(x)\\ge x\\) за всяко \\(x\\ge\\sqrt a\\).\n\nМонотонно растяща или монотонно намаляваща е редицата \\((u_n)_{n\\ge1}\\)?\n\n2. Нека \\(v_n=\\frac{u_n-\\sqrt a}{u_n+\\sqrt a}\\). Докажете, че \\(v_{n+1}=v_n^2\\) за всяко \\(n\\in\\mathbb N\\).\n\n3. От предходните резултати изведете \\[0\\le u_n-\\sqrt a\\le (u_1+\\sqrt a)\\left(\\frac{u_0-\\sqrt a}{u_0+\\sqrt a}\\right)^{2^n},\\quad n\\ge1.\\]\n\n4. Каква е границата на \\((u_n)_{n\\ge0}\\)?",
+      "responseType": "written",
+      "images": [],
+      "answer": "От \\(n=1\\) редицата е ненарастваща и границата ѝ е \\(\\sqrt a\\). В II.1.б и в двата езикови варианта е отпечатано ≥. Във втория метод на официалното решение на с. 2 е използвано ≤.",
+      "solution": "1. При \\(x>0\\) имаме \\(f_a(x)-\\sqrt a=(x-\\sqrt a)^2/(2x)\\ge0\\). При \\(x\\ge\\sqrt a\\) получаваме \\(a/x\\le x\\), затова \\(f_a(x)\\le x\\), както е в официалното решение. Така \\(u_n\\ge\\sqrt a\\) и \\(u_{n+1}\\le u_n\\) за \\(n\\ge1\\).\n\n2. След заместване и умножение на числителя и знаменателя по \\(2u_n\\) получаваме \\(v_{n+1}=(u_n-\\sqrt a)^2/(u_n+\\sqrt a)^2=v_n^2\\).\n\n3. Оттук \\(v_n=v_0^{2^n}\\). За \\(n\\ge1\\) имаме \\(0\\le u_n-\\sqrt a=(u_n+\\sqrt a)v_n\\le (u_1+\\sqrt a)v_0^{2^n}\\).\n\n4. Понеже редицата е ненарастваща от първия член нататък и е ограничена отдолу, тя има граница L. От \\(2u_nu_{n+1}=u_n^2+a\\) следва \\(L^2=a\\), а \\(L\\ge0\\) дава \\(L=\\sqrt a\\)."
+    },
+    {
+      "id": "MB-2014-MAIN-9-12-03",
+      "title": "Полиноми със стойности всички рационални числа",
+      "type": "algebra",
+      "topic": "Делимост и остатъци – полиноми със стойности всички рационални числа",
+      "problemTypes": [
+        "A5",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички полиноми P с рационални коефициенти, за които за всяко \\(y\\in\\mathbb Q\\) съществува \\(x\\in\\mathbb Q\\) с \\(P(x)=y\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Точно полиномите от първа степен \\(P(x)=ax+b\\), където \\(a,b\\in\\mathbb Q\\) и \\(a\\neq0\\).",
+      "solution": "Умножението с общ знаменател запазва свойството. Нека \\(P(x)=\\sum_{i=0}^n a_ix^i\\) е с цели коефициенти и \\(n\\ge2\\). Избираме просто s, което не дели \\(a_n\\). За несъкратима дроб p/q с \\(P(p/q)=1/s\\) получаваме \\[s\\sum_{i=0}^n a_ip^i q^{n-i}=q^n.\\]\n\nЗначи s дели q. Делим на s и разглеждаме по модул s. Понеже \\(n\\ge2\\), числото \\(q^n/s\\) се дели на s и отляво остава \\(a_np^n\\equiv0\\pmod{s}\\), невъзможно. Константите не са решения. Всеки полином от първа степен е решение с \\(x=(y-b)/a\\)."
+    },
+    {
+      "id": "MB-2014-MAIN-9-12-04",
+      "title": "Симетричен сбор с биномни коефициенти",
+      "type": "algebra",
+      "topic": "Комбинации и разположения – симетричен сбор с биномни коефициенти",
+      "problemTypes": [
+        "D2",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a и b са естествени числа. Изчислете \\[\\sum_{i=0}^a\\binom{b+i}{i}\\frac{1}{2^{b+i}}+\\sum_{i=0}^b\\binom{a+i}{i}\\frac{1}{2^{a+i}}.\\]",
+      "responseType": "written",
+      "images": [],
+      "answer": "2.",
+      "solution": "Означаваме първия сбор с F(a, b). Имаме \\(F(0,b)+F(b,0)=2^{-b}+\\sum_{i=0}^b 2^{-i}=2\\). За положителни a и b разлагаме биномните коефициенти по формулата на Паскал. Втората част започва от i = 1 и след смяна на индекса получаваме \\(F(a,b)=(F(a,b-1)+F(a-1,b))/2\\). Прибавяме аналогичното равенство с разменени a и b. Търсеният сбор е средно аритметично на два такива сбора с по-малка сума на аргументите. От индукция по a + b той е 2."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "MB-2014-MAIN-9-12-01",
+      "paperId": "MB-2014-MAIN-9-12",
+      "position": "1",
+      "number": "I",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Задача I, с. 3",
+          "url": "https://klasirane.com/api/competitions/MB/All/2014/9-12%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d817c15f82a6302308733a0af310fbd89778153ba5affc96cb681d861ceb4644"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2014/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e1d1c1e19045e95d87b879310f3e55f50cb4e5fcf9335f41e023b36fbe941501"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2014-MAIN-9-12-02",
+      "paperId": "MB-2014-MAIN-9-12",
+      "position": "2",
+      "number": "II",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Задача II, с. 3",
+          "url": "https://klasirane.com/api/competitions/MB/All/2014/9-12%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d817c15f82a6302308733a0af310fbd89778153ba5affc96cb681d861ceb4644"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2014/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e1d1c1e19045e95d87b879310f3e55f50cb4e5fcf9335f41e023b36fbe941501"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2014-MAIN-9-12-03",
+      "paperId": "MB-2014-MAIN-9-12",
+      "position": "3",
+      "number": "III",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Задача III, с. 3",
+          "url": "https://klasirane.com/api/competitions/MB/All/2014/9-12%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d817c15f82a6302308733a0af310fbd89778153ba5affc96cb681d861ceb4644"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2014/9-12%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e1d1c1e19045e95d87b879310f3e55f50cb4e5fcf9335f41e023b36fbe941501"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2014-MAIN-9-12-04",
+      "paperId": "MB-2014-MAIN-9-12",
+      "position": "4",
+      "number": "IV",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Задача IV, с. 3",
+          "url": "https://klasirane.com/api/competitions/MB/All/2014/9-12%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d817c15f82a6302308733a0af310fbd89778153ba5affc96cb681d861ceb4644"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 3",
+          "url": "https://klasirane.com/api/competitions/MB/All/2014/9-12%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e1d1c1e19045e95d87b879310f3e55f50cb4e5fcf9335f41e023b36fbe941501"
+        }
+      ]
+    }
+  ]
+}

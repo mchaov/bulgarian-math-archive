@@ -1,0 +1,207 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "MB",
+  "year": 2017,
+  "problems": [
+    {
+      "id": "MB-2017-MAIN-9-12-01",
+      "title": "Делимост на разлика с биномен коефициент",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – делимост на разлика с биномен коефициент",
+      "problemTypes": [
+        "A5",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека p е просто число. Докажете, че \\(p^2\\mid\\binom{2p}{p}-2\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(\\binom{2p}{p}\\equiv2\\pmod{p^2}\\).",
+      "solution": "За да изберем p елемента измежду две групи от по p елемента, можем да вземем k от първата и p − k от втората. Следователно \\[\\binom{2p}{p}=\\sum_{k=0}^p\\binom pk\\binom p{p-k}=2+\\sum_{k=1}^{p-1}\\binom pk^2.\\] За \\(1\\le k<p\\) числото \\(\\binom pk\\) се дели на p, понеже в числителя участва p, а в знаменателя няма множител p. Значи всеки квадрат в последния сбор се дели на \\(p^2\\)."
+    },
+    {
+      "id": "MB-2017-MAIN-9-12-02",
+      "title": "Постоянна точка на права през D",
+      "type": "geometry",
+      "topic": "Планиметрия – постоянна точка на права през D",
+      "problemTypes": [
+        "C6",
+        "C3"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е триъгълник ABC. Нека D е произволна точка върху страната AB. Точките E и F лежат съответно на BC и CA и ∠ADF = ∠BDE = ∠ACB. Правите AE и BF се пресичат в D′. Докажете, че правата DD′ минава през постоянна точка за всички възможни положения на D.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MB-2017-MAIN-9-12-02.png",
+          "role": "solution",
+          "width": 831,
+          "height": 626,
+          "alt": "Точките D, E и F и пресечната точка D′ на AE и BF."
+        },
+        {
+          "assetId": "MB-2017-MAIN-9-12-02-2.png",
+          "role": "solution",
+          "width": 819,
+          "height": 1140,
+          "alt": "Постоянната точка P е симетрична на C спрямо AB. Петата на височината от C е средата на CP."
+        }
+      ],
+      "answer": "Постоянната точка е отражението на C спрямо AB.",
+      "solution": "От ∠BDE = ∠ACB следва ∠ADE + ∠ACE = 180°, т.е. ADEC е вписан четириъгълник. Аналогично BCFD е вписан. Така ∠EAD = ∠ECD = ∠BCD = ∠BFD. Значи A, D, D′ и F лежат на една окръжност.\n\nСледователно ∠FDD′ = ∠FAD′ = ∠CAE = ∠CDE. Като използваме и ∠ADF = ∠BDE, получаваме ∠ADD′ = ∠BDC. Значи отражението на правата DC спрямо AB е DD′. Тя минава през отражението на C независимо от избора на D.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MB-2017-MAIN-9-12-02.png",
+            "MB-2017-MAIN-9-12-02-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MB-2017-MAIN-9-12-03",
+      "title": "Долна граница за синус",
+      "type": "algebra",
+      "topic": "Тригонометрия – долна граница за синус",
+      "problemTypes": [
+        "E4",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Съществува ли константа \\(C>0\\), такава че за всяко положително цяло число n е изпълнено \\[\\left|\\sin\\left(\\sqrt[2017]{2017}\\,\\pi n\\right)\\right|\\ge\\frac{C}{n^{2017}}?\\]",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да. Може да се вземе \\(C=2/(2017\\cdot2018)\\).",
+      "solution": "Нека \\(N=2017\\), \\(\\alpha=\\sqrt[N]{N}\\), а k е най-близкото цяло число до \\(n\\alpha\\). За \\(r=k/n\\) имаме \\(|r^N-N|\\ge1/n^N\\), понеже α е ирационално число и \\(k^N-Nn^N\\) е ненулево цяло число.\n\nЩе докажем \\(|r-\\alpha|\\ge1/(N(N+1)n^N)\\). Това е непосредствено при \\(|r-\\alpha|\\ge1/N^2\\). В противния случай \\(\\max(r,\\alpha)\\le\\alpha(1+1/N^2)\\). От биномната формула \\((1+1/N^2)^{N-1}\\le1/(1-(N-1)/N^2)<1+1/N\\), тъй като j-тият биномен коефициент е най-много \\((N-1)^j\\). Така всяко от N-те събираеми в \\((r^N-\\alpha^N)/(r-\\alpha)\\) е най-много \\(N(1+1/N)=N+1\\), откъдето следва оценката.\n\nПонеже \\(|n\\alpha-k|\\le1/2\\), от вдлъбнатостта на синуса върху \\([0,\\pi/2]\\) получаваме \\[|\\sin(\\pi n\\alpha)|\\ge2|n\\alpha-k|\\ge\\frac2{N(N+1)n^{N-1}}\\ge\\frac2{N(N+1)n^N}.\\]"
+    },
+    {
+      "id": "MB-2017-MAIN-9-12-04",
+      "title": "Откриване на вълшебната монета",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – откриване на вълшебната монета",
+      "problemTypes": [
+        "B5",
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Дяволът предизвиква младите математици Алис и Боб на следната игра. Той показва на Алис маса, върху която са подредени в редица N монети, всяка с ези или тура нагоре. Посочва ѝ една от монетите, която е вълшебна, макар да изглежда като останалите. Алис трябва да избере една монета, не непременно вълшебната, и да я обърне. След това дяволът вика Боб, който не е видял нищо от случилото се, и го пита коя е вълшебната монета. Имат ли Алис и Боб печеливша стратегия? Ако имат, посочете такава.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Печеливша стратегия съществува точно когато \\(N=2^m\\) за неотрицателно цяло m.",
+      "solution": "От всяка начална подредба Алис може да получи точно N различни подредби с един ход. За да съобщи всяка от N-те възможни монети, отговорите на Боб за тези подредби трябва да са различни. Фиксираме една монета. От всяка от \\(2^N\\) начални подредби има точно един ход до подредба, на която Боб я посочва. До всяка такава крайна подредба се стига от N начални. Следователно N дели \\(2^N\\) и е степен на 2.\n\nОбратно, при \\(N=2^m\\) даваме на монетите различни двоични номера от 0 до N − 1 с по m цифри. Алис събира по модул 2 във всяка позиция номерата на монетите с ези нагоре. Нека получава s, а целта е номер k. Тя обръща монетата с номер, получен от s и k чрез същото събиране. Това променя сумата точно на k, независимо дали монетата се добавя или премахва. Боб пресмята новата сума и посочва съответната монета."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "MB-2017-MAIN-9-12-01",
+      "paperId": "MB-2017-MAIN-9-12",
+      "position": "1",
+      "number": "I",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Задача I, с. 3",
+          "url": "https://klasirane.com/api/competitions/MB/All/2017/9-12%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ddd30213e0a129f26f7f9b1d39d5c9b6ad936a88a9edcfb0565a75a97e6ef2b3"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2017/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7a798ef00970a57eff30421c4c7ede915d7c779ce4179236d8c52b84c141129d"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2017-MAIN-9-12-02",
+      "paperId": "MB-2017-MAIN-9-12",
+      "position": "2",
+      "number": "II",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Задача II, с. 3",
+          "url": "https://klasirane.com/api/competitions/MB/All/2017/9-12%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ddd30213e0a129f26f7f9b1d39d5c9b6ad936a88a9edcfb0565a75a97e6ef2b3"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2017/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7a798ef00970a57eff30421c4c7ede915d7c779ce4179236d8c52b84c141129d"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2017-MAIN-9-12-03",
+      "paperId": "MB-2017-MAIN-9-12",
+      "position": "3",
+      "number": "III",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Задача III, с. 3",
+          "url": "https://klasirane.com/api/competitions/MB/All/2017/9-12%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ddd30213e0a129f26f7f9b1d39d5c9b6ad936a88a9edcfb0565a75a97e6ef2b3"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2017/9-12%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7a798ef00970a57eff30421c4c7ede915d7c779ce4179236d8c52b84c141129d"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2017-MAIN-9-12-04",
+      "paperId": "MB-2017-MAIN-9-12",
+      "position": "4",
+      "number": "IV",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Задача IV, с. 3",
+          "url": "https://klasirane.com/api/competitions/MB/All/2017/9-12%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ddd30213e0a129f26f7f9b1d39d5c9b6ad936a88a9edcfb0565a75a97e6ef2b3"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 3",
+          "url": "https://klasirane.com/api/competitions/MB/All/2017/9-12%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7a798ef00970a57eff30421c4c7ede915d7c779ce4179236d8c52b84c141129d"
+        }
+      ]
+    }
+  ]
+}

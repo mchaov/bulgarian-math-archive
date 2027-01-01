@@ -1,0 +1,265 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "MB",
+  "year": 2001,
+  "problems": [
+    {
+      "id": "MB-2001-MAIN-9-12-01",
+      "title": "Единични вектори и тригонометрични равенства",
+      "type": "algebra",
+      "topic": "Тригонометрия – единични вектори и тригонометрични равенства",
+      "problemTypes": [
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са реални числа a, b, c и d, за които a² + b² = 1 и c² + d² = 1.\n1. Докажете, че |ac − bd| ≤ 1. Кога има равенство?\n2. Нека освен това ac + bd = 0. Пресметнете ab + cd.",
+      "responseType": "written",
+      "images": [],
+      "answer": "1. Равенство има точно за (c, d) = (a, −b) или (−a, b). 2. ab + cd = 0.",
+      "solution": "Пишем a = cos α, b = sin α, c = cos β и d = sin β. Тогава |ac − bd| = |cos(α + β)| ≤ 1, с равенство при sin(α + β) = 0, което дава двете посочени възможности. При ac + bd = cos(α − β) = 0 имаме (c, d) = ±(b, −a), следователно cd = −ab."
+    },
+    {
+      "id": "MB-2001-MAIN-9-12-02",
+      "title": "Центрове на квадрати върху успоредник",
+      "type": "geometry",
+      "topic": "Планиметрия – центрове на квадрати върху успоредник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABCD е успоредник. Вън от него върху страните му са построени квадратите AA₂B₁B, BB₂C₁C, CC₂D₁D и DD₂A₁A. Докажете, че центровете на тези четири квадрата образуват квадрат.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Центровете образуват квадрат.",
+      "solution": "Нека центровете в посочения ред са M, N, P и Q. Имаме MB = PC = AB/√2 и NB = NC = BC/√2. Понеже диагоналите на квадратите сключват със страните ъгли по 45°, ∠MBN = ∠PCN. Следователно MNB и PNC са еднакви и MN = NP, ∠MNB = ∠PNC. От ∠BNC = 90° следва ∠MNP = 90°. Централната симетрия на успоредника разменя M с P и N с Q, така че MNPQ е успоредник с две равни съседни страни и прав ъгъл."
+    },
+    {
+      "id": "MB-2001-MAIN-9-12-03",
+      "title": "Подреждане на семейни двойки около маса",
+      "type": "counting",
+      "topic": "Комбинации и разположения – подреждане на семейни двойки около маса",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Нека n е естествено число. Искаме да настаним n семейни двойки (n мъже и n жени) около кръгла маса с 2n места така, че всеки мъж да седи между две жени.\n1. По колко начина е възможно това?\n2. В колко от тях всеки мъж е до съпругата си?\n3. За n ≤ 5 намерете броя на подрежданията, при които никой мъж не е до съпругата си.",
+      "responseType": "written",
+      "images": [],
+      "answer": "1. 2(n!)². 2. 4n!. 3. При фиксирани мъже съответно 0, 0, 1, 2 и 13 подреждания на жените, общо 0, 0, 12, 96 и 3120.",
+      "solution": "За мъжете избираме едната от двете редуващи се групи места и ги подреждаме по 2n! начина. Жените се настаняват по n! начина. За да са съпрузите един до друг, всички съпруги трябва да са отдясно на мъжете си или всички отляво. Така се получават 4n! подреждания по броенето на организатора. За т. 3 фиксираме мъжете по ред 1, …, n. В пролуката след мъж i поставяме по ред всяка още неизползвана жена, различна от съпругите на i и на следващия мъж, като след n следва 1. Изброяването за n от 1 до 5 дава съответно 0, 0, 1, 2 и 13 възможности, които умножаваме по 2n!."
+    },
+    {
+      "id": "MB-2001-MAIN-9-12-04",
+      "title": "Медиана, ъглополовяща и височина от един връх",
+      "type": "geometry",
+      "topic": "Планиметрия – медиана, ъглополовяща и височина от един връх",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В триъгълника ABC отсечките CM, CI и CH са съответно медианата, ъглополовящата и височината от върха C. Намерете ъглите на ABC във всеки от следните случаи.\n1. Ъглите ACM, MCH и HCB са равни.\n2. Ъглите ACM, MCI, ICH и HCB са равни.",
+      "responseType": "written",
+      "images": [],
+      "answer": "1. 30°, 60° и 90°. 2. 22,5°, 67,5° и 90°.",
+      "solution": "Нека O е центърът на описаната окръжност. От ∠ACO = 90° − ∠ABC = ∠BCH и ∠ACM = ∠HCB следва, че O е върху CM. Тъй като O е и на симетралата на AB, получаваме O = M и ∠ACB = 90°. В първия случай всеки от трите равни ъгъла е 30°, а във втория всеки от четирите е 22,5°. Понеже MA = MC, имаме ∠CAB = ∠ACM, което дава съответните останали ъгли."
+    },
+    {
+      "id": "MB-2001-MAIN-9-12-05",
+      "title": "Максимален сбор при нулева сума на кубовете",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – максимален сбор при нулева сума на кубовете",
+      "problemTypes": [
+        "E2",
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n е естествено число и x₁, x₂, …, xₙ са реални числа от [−1, 1], за които x₁³ + x₂³ + … + xₙ³ = 0.\n1. При n = 2 намерете x₁ + x₂.\n2. Докажете, че x₁ + … + xₙ ≤ n/3 и че при 1 ≤ n ≤ 8 стойността n/3 не се достига. Можете да въведете f(x) = 4x³ − 3x и да потърсите минимума ѝ в [−1, 1].\n3. При n = 9 намерете x₁, …, x₉, отговарящи на условието, за които в т. 2 се достига равенство.\n4. При n = 3 от т. 2 знаем, че x₁ + x₂ + x₃ < 1. Коя е максималната стойност на този сбор?",
+      "responseType": "written",
+      "images": [],
+      "answer": "1. 0. 2. Горната граница n/3 не се достига при n ≤ 8. 3. Осем числа 1/2 и едно −1. 4. ∛4 − 1.",
+      "solution": "1. От x₁³ = −x₂³ следва x₁ = −x₂.\n2. За x ∈ [−1, 1] имаме f(x) + 1 = (x + 1)(2x − 1)² ≥ 0. Сумираме и получаваме −3Σxᵢ ≥ −n. Равенство изисква всички числа да са −1 или 1/2. Нулевата сума на кубовете тогава изисква по осем половинки на всяка минус единица, което е невъзможно за n ≤ 8 и дава примера в т. 3.\n4. При два неположителни члена сумата е неположителна. Иначе пишем членовете като x, y, −z с x, y, z ≥ 0 и x³ + y³ = z³. От ((x + y)/2)³ ≤ (x³ + y³)/2 = z³/2 получаваме x + y − z ≤ z(∛4 − 1) ≤ ∛4 − 1. Равенство има при x = y = 1/∛2, z = 1."
+    },
+    {
+      "id": "MB-2001-MAIN-9-12-06",
+      "title": "Безкрайно много решения с 2001 неизвестни",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – безкрайно много решения с 2001 неизвестни",
+      "problemTypes": [
+        "E2",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Разгледайте решенията в естествени числа на уравнението X₁² + X₂² + … + X₂₀₀₁² − 2001X₁X₂…X₂₀₀₁ = 0.\n1. Намерете явно съвсем просто решение.\n2. Нека (a₁, a₂, …, a₂₀₀₁) е решение с a₁ ≤ a₂ ≤ … ≤ a₂₀₀₁. Разглеждайки уравнението като квадратен тричлен по X₁, постройте друго решение.\n3. Изведете от т. 1 и т. 2 алгоритъм за получаване на безкрайно много решения в естествени числа.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Започваме от 2001 единици и многократно заменяме най-малкия член с 2001 пъти произведението на останалите минус него.",
+      "solution": "Поставяме X₁ = … = X₂₀₀₁ = 1. Ако едно решение е подредено, сумата на двата корена относно X₁ е 2001a₂…a₂₀₀₁. Следователно другият корен е 2001a₂…a₂₀₀₁ − a₁. За положителните решения той е по-голям от a₁, понеже е по-голям от 2a₂ − a₁ ≥ a₁. Заместваме, пренареждаме и повтаряме. Сборът строго нараства и поради симетрията на уравнението винаги имаме решение."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "MB-2001-MAIN-9-12-01",
+      "paperId": "MB-2001-MAIN-9-12",
+      "position": "1",
+      "number": "I",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Задача I, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2001/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "976fb1a838c38cd6c85b8d6dfc97721fa546c7f06e501e6f67405cdebb22dae0"
+        },
+        {
+          "label": "Решение и оценяване, Задача I, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2001/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "50bd95c72f54667fdb37eae11ad629f708d93b6d28f38ae84cf8bbbc37ac728f"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2001-MAIN-9-12-02",
+      "paperId": "MB-2001-MAIN-9-12",
+      "position": "2",
+      "number": "II",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Задача II, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2001/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "976fb1a838c38cd6c85b8d6dfc97721fa546c7f06e501e6f67405cdebb22dae0"
+        },
+        {
+          "label": "Решение и оценяване, Задача II, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2001/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "50bd95c72f54667fdb37eae11ad629f708d93b6d28f38ae84cf8bbbc37ac728f"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2001-MAIN-9-12-03",
+      "paperId": "MB-2001-MAIN-9-12",
+      "position": "3",
+      "number": "III",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Задача III, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2001/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "976fb1a838c38cd6c85b8d6dfc97721fa546c7f06e501e6f67405cdebb22dae0"
+        },
+        {
+          "label": "Решение и оценяване, Задача III, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2001/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "50bd95c72f54667fdb37eae11ad629f708d93b6d28f38ae84cf8bbbc37ac728f"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2001-MAIN-9-12-04",
+      "paperId": "MB-2001-MAIN-9-12",
+      "position": "4",
+      "number": "IV",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Задача IV, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2001/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "976fb1a838c38cd6c85b8d6dfc97721fa546c7f06e501e6f67405cdebb22dae0"
+        },
+        {
+          "label": "Решение и оценяване, Задача IV, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2001/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "50bd95c72f54667fdb37eae11ad629f708d93b6d28f38ae84cf8bbbc37ac728f"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2001-MAIN-9-12-05",
+      "paperId": "MB-2001-MAIN-9-12",
+      "position": "5",
+      "number": "V",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Задача V, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2001/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "976fb1a838c38cd6c85b8d6dfc97721fa546c7f06e501e6f67405cdebb22dae0"
+        },
+        {
+          "label": "Решение и оценяване, Задача V, с. 2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2001/9-12%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "50bd95c72f54667fdb37eae11ad629f708d93b6d28f38ae84cf8bbbc37ac728f"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2001-MAIN-9-12-06",
+      "paperId": "MB-2001-MAIN-9-12",
+      "position": "6",
+      "number": "VI",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Задача VI, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2001/9-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "976fb1a838c38cd6c85b8d6dfc97721fa546c7f06e501e6f67405cdebb22dae0"
+        },
+        {
+          "label": "Решение и оценяване, Задача VI, с. 2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2001/9-12%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "50bd95c72f54667fdb37eae11ad629f708d93b6d28f38ae84cf8bbbc37ac728f"
+        }
+      ]
+    }
+  ]
+}

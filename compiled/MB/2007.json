@@ -1,0 +1,288 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "MB",
+  "year": 2007,
+  "problems": [
+    {
+      "id": "MB-2007-MAIN-9-12-01",
+      "title": "Сумата на медианите спрямо периметъра",
+      "type": "geometry",
+      "topic": "Планиметрия – сумата на медианите спрямо периметъра",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b и c са дължините съответно на страните BC, AC и AB на триъгълника ABC, а \\(m_a,m_b,m_c\\) са дължините на медианите от A, B и C.\nа) Докажете, че \\(\\dfrac34\\le\\dfrac{m_a+m_b+m_c}{a+b+c}\\le1\\). Възможно ли е равенство в някое от тези неравенства?\nб) Може ли долната или горната граница да бъде подобрена?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) В неизроден триъгълник двете неравенства са строги. б) Нито една граница не може да се подобри.",
+      "solution": "а) За медицентъра G имаме \\(AG+GB>AB\\) и още две аналогични неравенства. При събиране получаваме \\(4(m_a+m_b+m_c)/3>a+b+c\\). Нека \\(M_A,M_B,M_C\\) са средите на страните срещу съответните върхове. От триъгълника \\(BM_BM_A\\) имаме \\(m_b<BM_A+M_AM_B=(a+c)/2\\). Събираме трите такива оценки и получаваме горната граница.\n\nб) Когато C клони към точка на отсечката AB, в границата c = a + b и отношението е \\(3/4+\\lvert a-b\\rvert/(4(a+b))\\). При C в средата на AB получаваме 3/4, а при C в A получаваме 1. По непрекъснатост и двете граници са точни."
+    },
+    {
+      "id": "MB-2007-MAIN-9-12-02",
+      "title": "Неравенство за четири реални числа",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – неравенство за четири реални числа",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Реалните числа a, b, c и d удовлетворяват \\(ac-bd=1\\). Докажете, че \\(a^2+b^2+c^2+d^2+ad+bc\\ge\\sqrt3\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Изразът е поне \\(\\sqrt3\\).",
+      "solution": "Полагаме \\(x=a^2+b^2,\\ y=c^2+d^2,\\ z=ad+bc\\). Тогава \\(xy=z^2+(ac-bd)^2=z^2+1\\). Следователно \\((x+y)^2\\ge4xy=4z^2+4\\ge(\\sqrt3-z)^2\\), понеже последната разлика е \\((\\sqrt3z+1)^2\\). Така \\(x+y\\ge\\sqrt3-z\\), което е исканото."
+    },
+    {
+      "id": "MB-2007-MAIN-9-12-03",
+      "title": "Кога да се приеме сумата от зара",
+      "type": "probability-statistics",
+      "topic": "Вероятности и статистика – кога да се приеме сумата от зара",
+      "problemTypes": [
+        "D4",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Казино предлага следната игра. Хвърля се обикновен зар със стени от 1 до 6. Може да приемете в евро сумата, която показва зарът, или да я откажете. При отказ хвърляте отново и пак може да приемете или откажете предложената сума. След втори отказ следва трето, последно хвърляне и този път сте длъжни да приемете сумата.\nКаква максимална сума M в евро би платил играч за участие, за да печели средно? С други думи, коя е минималната цена M, на която казиното може да предлага играта, без да губи средно? Например при M = 0,99 казиното губи във всяка игра, защото играчът плаща 0,99 и получава между 1 и 6. При M > 6 никой не би играл.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Очакваната печалба преди такса е \\(14/3=4{,}666\\ldots\\) евро. Играчът би платил най-много 4,66 евро с точност до цент.",
+      "solution": "При третото хвърляне очакваме 7/2 евро. На второто приемаме 4, 5 или 6, така че след отказ от първото очакването е \\((4+5+6+3\\cdot7/2)/6=17/4\\). Следователно на първото приемаме 5 и 6. Максималната средна сума е \\((5+6+4\\cdot17/4)/6=14/3\\) евро. Това е точният праг. Най-високата цена под него в цели центове е 4,66 евро."
+    },
+    {
+      "id": "MB-2007-MAIN-9-12-04",
+      "title": "Център на вписаната окръжност и медицентър",
+      "type": "geometry",
+      "topic": "Координати и вектори – център на вписаната окръжност и медицентър",
+      "problemTypes": [
+        "C7"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека I е центърът на вписаната окръжност на триъгълника ABC, който не е равностранен, а G е неговият медицентър (пресечната точка на медианите). Докажете, че GI е успоредна на една от страните тогава и само тогава, когато дължините на страните могат да се подредят в аритметична прогресия.",
+      "responseType": "written",
+      "images": [],
+      "answer": "GI е успоредна на страната, чиято дължина е средноаритметично на другите две.",
+      "solution": "Означаваме с a, b, c страните срещу A, B, C и избираме начало O извън равнината на триъгълника. Пишем \\(u=\\overrightarrow{OA},v=\\overrightarrow{OB},w=\\overrightarrow{OC}\\). Понеже \\(\\overrightarrow{OI}=(au+bv+cw)/(a+b+c)\\), а \\(\\overrightarrow{OG}=(u+v+w)/3\\), имаме \\(3(a+b+c)\\overrightarrow{IG}=(b+c-2a)u+(a+c-2b)v+(a+b-2c)w\\). Векторите u, v, w са линейно независими. Коефициентите се сумират до нула, така че IG е успореден на AB точно при \\(a+b=2c\\). Аналогично за другите две страни."
+    },
+    {
+      "id": "MB-2007-MAIN-9-12-05",
+      "title": "Прост делител на 2007",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – прост делител на 2007",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека p е най-големият прост делител на 2007. Докажете, че за никои естествени числа x и k числото p не дели \\(x^{2k}+2008^{2007}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "p = 223 и няма такива x и k.",
+      "solution": "Имаме \\(2007=3^2\\cdot223\\) и \\(2008\\equiv1\\pmod{223}\\). Ако \\(x^{2k}\\equiv-1\\pmod{223}\\), то x не се дели на 223 при k > 0. Повдигайки на нечетната степен 111, получаваме \\(x^{222k}\\equiv-1\\pmod{223}\\), а от малката теорема на Ферма лявата страна е сравнима с 1. Това е противоречие. За k = 0, когато степента е определена, сумата има остатък 2."
+    },
+    {
+      "id": "MB-2007-MAIN-9-12-06",
+      "title": "Брой правилни подредби на скоби",
+      "type": "counting",
+      "topic": "Комбинации и разположения – брой правилни подредби на скоби",
+      "problemTypes": [
+        "D2",
+        "D1"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n ≥ 1 е естествено число. Намерете броя \\(M_n\\) на различните начини да се подредят правилно n отварящи скоби „(“ и n затварящи скоби „)“. Правилно означава при четене отляво надясно броят на затварящите скоби никога да не надминава броя на отварящите. Например за n = 2 правилните подредби са (()) и ()().\nУпътване. \\(M_n\\) е и броят на различните планински профили от n изкачвания и n спускания, които не слизат под нивото на земята. Фигурата показва възможните профили за n = 2.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MB-2007-MAIN-9-12-06.png",
+          "role": "question",
+          "width": 981,
+          "height": 224,
+          "alt": "Двата допустими профила от две изкачвания и две спускания над нивото на земята."
+        },
+        {
+          "assetId": "MB-2007-MAIN-9-12-06-2.png",
+          "role": "solution",
+          "width": 1511,
+          "height": 709,
+          "alt": "Черният профил слиза под нулата, а червеният показва отражението на частта след първото слизане."
+        }
+      ],
+      "answer": "\\(M_n=\\dfrac1{n+1}\\binom{2n}{n}\\).",
+      "solution": "Заменяме отварящата скоба с изкачване и затварящата със спускане. Всички пътища с n изкачвания и n спускания са \\(\\binom{2n}n\\). Ако пътят слиза под нулата, след първото достигане на височина −1 разменяме всяко изкачване със спускане и обратно. Полученият път завършва на −2, т.е. има \\(n-1\\) изкачвания и \\(n+1\\) спускания. Обратната операция е същата, защото всеки такъв път стига до −1. Изваждаме неправилните и получаваме \\(M_n=\\binom{2n}n-\\binom{2n}{n-1}=\\binom{2n}n/(n+1)\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MB-2007-MAIN-9-12-06-2.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "MB-2007-MAIN-9-12-01",
+      "paperId": "MB-2007-MAIN-9-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2007/9-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1e8447dbbdc528234e1432fa5c3a146d889128b501453b3a8b86d1ebf67f43bf"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2007/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d53add553d612ef7ebe1a8375487c8551eff7397346d1410c1cc8b3477b338e0"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2007-MAIN-9-12-02",
+      "paperId": "MB-2007-MAIN-9-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2007/9-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1e8447dbbdc528234e1432fa5c3a146d889128b501453b3a8b86d1ebf67f43bf"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2007/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d53add553d612ef7ebe1a8375487c8551eff7397346d1410c1cc8b3477b338e0"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2007-MAIN-9-12-03",
+      "paperId": "MB-2007-MAIN-9-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2007/9-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1e8447dbbdc528234e1432fa5c3a146d889128b501453b3a8b86d1ebf67f43bf"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MB/All/2007/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d53add553d612ef7ebe1a8375487c8551eff7397346d1410c1cc8b3477b338e0"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2007-MAIN-9-12-04",
+      "paperId": "MB-2007-MAIN-9-12",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2007/9-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1e8447dbbdc528234e1432fa5c3a146d889128b501453b3a8b86d1ebf67f43bf"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2007/9-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d53add553d612ef7ebe1a8375487c8551eff7397346d1410c1cc8b3477b338e0"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2007-MAIN-9-12-05",
+      "paperId": "MB-2007-MAIN-9-12",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2007/9-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1e8447dbbdc528234e1432fa5c3a146d889128b501453b3a8b86d1ebf67f43bf"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2007/9-12%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d53add553d612ef7ebe1a8375487c8551eff7397346d1410c1cc8b3477b338e0"
+        }
+      ]
+    },
+    {
+      "problemId": "MB-2007-MAIN-9-12-06",
+      "paperId": "MB-2007-MAIN-9-12",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2007/9-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1e8447dbbdc528234e1432fa5c3a146d889128b501453b3a8b86d1ebf67f43bf"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/MB/All/2007/9-12%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d53add553d612ef7ebe1a8375487c8551eff7397346d1410c1cc8b3477b338e0"
+        }
+      ]
+    }
+  ]
+}
