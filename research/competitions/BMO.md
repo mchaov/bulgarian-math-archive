@@ -1,10 +1,18 @@
 # BMO · Балканска олимпиада по математика
 
-Collection 13 covers senior Balkan finals and Bulgarian selection tests. The 43 finals from 1984 through 2026 each have four problems. The 19 published selection papers include two distinct papers in 2018. Keep junior competitions separate. The 2020 and 2021 selection papers share problems with IMO. Retain each paper's grading and credit.
+Collection 13 covers senior Balkan finals and Bulgarian selection tests. The 43 finals from 1984 through 2026 each have four problems. The 19 compiled selection papers include two distinct papers in 2018. Eleven more selection papers have numbered entries awaiting date evidence. Keep junior competitions separate. The 2020 and 2021 selection papers share problems with IMO. Retain each paper's grading and credit.
 
 ## Evidence to look for
 
-Establish precise dates and missing statements for the 67 positions in 11 selection papers. Look for official methods for the 2009, 2010 and 2017 finals and 2017–2018 trials. Check the host's 2023 solution link against the official document before treating either address as a new edition.
+Find a date or documented period for the 68 positions on 11 Bulgarian selection papers. The international final has its own date. Look for official methods for the 2009, 2010 and 2017 finals and 2017–2018 trials. Check the host's 2023 solution link against the official document before treating either address as a new edition.
+
+## Bulgarian selection papers
+
+- The [1989 test](../../raw/BMO/1989/) omits the summand in № 4 in both copies. Find the complete formula.
+- The [2000 test](../../raw/BMO/2000/) has eight problems. The heading of № 8 on page 2 starts with the digit 3. Keep both polynomial subparts together.
+- The 2017 paper and the second 2018 sitting still need official methods for eight and three positions respectively.
+- The [2024 papers](../../raw/BMO/2024/) mask № 2 and № 4. The credits on page 10 identify RMM 2024 Extralist NT1 and A4. Find complete originals. The 2025 solution booklet leaves the method and marking for № 1 empty.
+- The [2026 English collection](../../raw/shared/2026_bgr_competitions.pdf#page=65) contains all eight statements and solutions in section 4. For № 1, 3, 6 and 7, absent in the Bulgarian copies, see pages 65, 66, 70 and 71 respectively. The collection date is the publication date.
 
 ## Where to check
 

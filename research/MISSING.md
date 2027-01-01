@@ -2,7 +2,7 @@
 
 [Contribution ledger](LEDGER.md) · [How to contribute](../CONTRIBUTING.md#give-us-a-lead)
 
-**2,694 missing questions or subparts across 198 papers.**
+**2,691 missing questions or subparts across 198 papers.**
 
 Choose a [competition](#competitions) or search for a year or paper ID. A clearer copy of one page may supply a missing diagram or answer choice.
 
@@ -43,8 +43,8 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | [Българско кенгуру](#bk) | 21 | 147 |
 | [Хитър Петър](#hp) | 4 | 60 |
 | [Софийски математически турнир](#smt) | 3 | 9 |
-| [Балканска олимпиада по математика](#bmo) | 2 | 6 |
 | [Национална олимпиада](#nom) | 1 | 4 |
+| [Балканска олимпиада по математика](#bmo) | 2 | 3 |
 | [Академик Кирил Попов](#kp) | 2 | 2 |
 | [Международна олимпиада по математика](#imo) | 1 | 1 |
 | [Коледно](#kms) | 1 | 1 |
@@ -303,15 +303,6 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | `SMT-2007-MAIN-3` | 17.11.2007 | Grade 3 | `10` | Incomplete paper | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20SMT-2007-MAIN-3) |
 | `SMT-2008-MAIN-5` | 25.10.2008 | Grade 5 | `10–13` | Incomplete paper | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20SMT-2008-MAIN-5) |
 
-## BMO
-
-[Балканска олимпиада по математика · research brief](competitions/BMO.md) · [All competitions](#competitions)
-
-| Paper ID | Date or period | Audience | Missing positions | Evidence | Contribute |
-| --- | --- | --- | --- | --- | --- |
-| `BMO-2024-SELECTION` | 2024 | Балканска олимпиада по математика | `2, 4` | Original needed | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20BMO-2024-SELECTION) |
-| `BMO-2026-SELECTION` | 2026 | Балканска олимпиада по математика | `1, 3, 6, 7` | Original needed | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20BMO-2026-SELECTION) |
-
 ## NOM
 
 [Национална олимпиада · research brief](competitions/NOM.md) · [All competitions](#competitions)
@@ -319,6 +310,15 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | Paper ID | Date or period | Audience | Missing positions | Evidence | Contribute |
 | --- | --- | --- | --- | --- | --- |
 | `NOM-2007-MUN-4-SOFIA` | 18.03.2007 | Grade 4 | `1–4` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20NOM-2007-MUN-4-SOFIA) |
+
+## BMO
+
+[Балканска олимпиада по математика · research brief](competitions/BMO.md) · [All competitions](#competitions)
+
+| Paper ID | Date or period | Audience | Missing positions | Evidence | Contribute |
+| --- | --- | --- | --- | --- | --- |
+| `BMO-1989-SELECTION` | — | Балканска олимпиада по математика | `4` | Original needed | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20BMO-1989-SELECTION) |
+| `BMO-2024-SELECTION` | — | Балканска олимпиада по математика | `2, 4` | Original needed | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20BMO-2024-SELECTION) |
 
 ## KP
 
