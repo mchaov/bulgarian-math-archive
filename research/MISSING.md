@@ -2,7 +2,7 @@
 
 [Contribution ledger](LEDGER.md) · [How to contribute](../CONTRIBUTING.md#give-us-a-lead)
 
-**2,690 missing questions or subparts across 197 papers.**
+**2,732 missing questions or subparts across 200 papers.**
 
 Choose a [competition](#competitions) or search for a year or paper ID. A clearer copy of one page may supply a missing diagram or answer choice.
 
@@ -41,6 +41,7 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | [Пловдивски математически турнир](#pmt) | 12 | 180 |
 | [Българско кенгуру](#bk) | 21 | 147 |
 | [Хитър Петър](#hp) | 4 | 60 |
+| [Австралийско кенгуру](#ak) | 3 | 42 |
 | [Софийски математически турнир](#smt) | 3 | 9 |
 | [Национална олимпиада](#nom) | 1 | 4 |
 | [Балканска олимпиада по математика](#bmo) | 2 | 3 |
@@ -290,6 +291,16 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | `HP-2003-MAIN-5` | 29.03.2003 | Grade 5 | `1–15` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20HP-2003-MAIN-5) |
 | `HP-2003-MAIN-6` | 29.03.2003 | Grade 6 | `1–15` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20HP-2003-MAIN-6) |
 | `HP-2003-MAIN-7` | 29.03.2003 | Grade 7 | `1–15` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20HP-2003-MAIN-7) |
+
+## AK
+
+[Австралийско кенгуру · research brief](competitions/AK.md) · [All competitions](#competitions)
+
+| Paper ID | Date or period | Audience | Missing positions | Evidence | Contribute |
+| --- | --- | --- | --- | --- | --- |
+| `AK-2001-MAIN-9-10` | — | Grades 9, 10 | `25–30` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20AK-2001-MAIN-9-10) |
+| `AK-2001-MAIN-11-12` | — | Grades 11, 12 | `1–30` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20AK-2001-MAIN-11-12) |
+| `AK-2018-MAIN-3-4` | — | Grades 3, 4 | `25–30` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20AK-2018-MAIN-3-4) |
 
 ## SMT
 

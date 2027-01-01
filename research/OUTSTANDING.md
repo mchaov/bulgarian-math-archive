@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 3,373 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 5,773 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 486 papers and 3,062 known positions. Of these, 2079 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 566 papers and 5,462 known positions. Of these, 4479 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -66,209 +66,6 @@ The [review queue](tracking.json) contains 486 papers and 3,062 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
-- AK · 2024 · MAIN · <https://klasirane.com/api/competitions/AK/All/2024/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2024 · MAIN · <https://klasirane.com/api/competitions/AK/All/2024/3-4%20%D0%BA%D0%BB/sol>
-- AK · 2024 · MAIN · <https://klasirane.com/api/competitions/AK/All/2024/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2024 · MAIN · <https://klasirane.com/api/competitions/AK/All/2024/5-6%20%D0%BA%D0%BB/sol>
-- AK · 2024 · MAIN · <https://klasirane.com/api/competitions/AK/All/2024/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2024 · MAIN · <https://klasirane.com/api/competitions/AK/All/2024/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2024 · MAIN · <https://klasirane.com/api/competitions/AK/All/2024/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2024 · MAIN · <https://klasirane.com/api/competitions/AK/All/2024/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2024 · MAIN · <https://klasirane.com/api/competitions/AK/All/2024/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2024 · MAIN · <https://klasirane.com/api/competitions/AK/All/2024/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2023 · MAIN · <https://klasirane.com/api/competitions/AK/All/2023/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2023 · MAIN · <https://klasirane.com/api/competitions/AK/All/2023/3-4%20%D0%BA%D0%BB/sol>
-- AK · 2023 · MAIN · <https://klasirane.com/api/competitions/AK/All/2023/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2023 · MAIN · <https://klasirane.com/api/competitions/AK/All/2023/5-6%20%D0%BA%D0%BB/sol>
-- AK · 2023 · MAIN · <https://klasirane.com/api/competitions/AK/All/2023/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2023 · MAIN · <https://klasirane.com/api/competitions/AK/All/2023/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2023 · MAIN · <https://klasirane.com/api/competitions/AK/All/2023/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2023 · MAIN · <https://klasirane.com/api/competitions/AK/All/2023/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2023 · MAIN · <https://klasirane.com/api/competitions/AK/All/2023/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2023 · MAIN · <https://klasirane.com/api/competitions/AK/All/2023/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2022 · MAIN · <https://klasirane.com/api/competitions/AK/All/2022/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2022 · MAIN · <https://klasirane.com/api/competitions/AK/All/2022/3-4%20%D0%BA%D0%BB/sol>
-- AK · 2022 · MAIN · <https://klasirane.com/api/competitions/AK/All/2022/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2022 · MAIN · <https://klasirane.com/api/competitions/AK/All/2022/5-6%20%D0%BA%D0%BB/sol>
-- AK · 2022 · MAIN · <https://klasirane.com/api/competitions/AK/All/2022/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2022 · MAIN · <https://klasirane.com/api/competitions/AK/All/2022/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2022 · MAIN · <https://klasirane.com/api/competitions/AK/All/2022/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2022 · MAIN · <https://klasirane.com/api/competitions/AK/All/2022/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2022 · MAIN · <https://klasirane.com/api/competitions/AK/All/2022/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2022 · MAIN · <https://klasirane.com/api/competitions/AK/All/2022/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2021 · MAIN · <https://klasirane.com/api/competitions/AK/All/2021/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2021 · MAIN · <https://klasirane.com/api/competitions/AK/All/2021/3-4%20%D0%BA%D0%BB/sol>
-- AK · 2021 · MAIN · <https://klasirane.com/api/competitions/AK/All/2021/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2021 · MAIN · <https://klasirane.com/api/competitions/AK/All/2021/5-6%20%D0%BA%D0%BB/sol>
-- AK · 2021 · MAIN · <https://klasirane.com/api/competitions/AK/All/2021/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2021 · MAIN · <https://klasirane.com/api/competitions/AK/All/2021/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2021 · MAIN · <https://klasirane.com/api/competitions/AK/All/2021/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2021 · MAIN · <https://klasirane.com/api/competitions/AK/All/2021/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2021 · MAIN · <https://klasirane.com/api/competitions/AK/All/2021/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2021 · MAIN · <https://klasirane.com/api/competitions/AK/All/2021/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2020 · MAIN · <https://klasirane.com/api/competitions/AK/All/2020/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2020 · MAIN · <https://klasirane.com/api/competitions/AK/All/2020/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2020 · MAIN · <https://klasirane.com/api/competitions/AK/All/2020/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2020 · MAIN · <https://klasirane.com/api/competitions/AK/All/2020/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2020 · MAIN · <https://klasirane.com/api/competitions/AK/All/2020/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2018 · MAIN · <https://klasirane.com/api/competitions/AK/All/2018/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2018 · MAIN · <https://klasirane.com/api/competitions/AK/All/2018/3-4%20%D0%BA%D0%BB/sol>
-- AK · 2018 · MAIN · <https://klasirane.com/api/competitions/AK/All/2018/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2018 · MAIN · <https://klasirane.com/api/competitions/AK/All/2018/5-6%20%D0%BA%D0%BB/sol>
-- AK · 2018 · MAIN · <https://klasirane.com/api/competitions/AK/All/2018/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2018 · MAIN · <https://klasirane.com/api/competitions/AK/All/2018/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2018 · MAIN · <https://klasirane.com/api/competitions/AK/All/2018/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2018 · MAIN · <https://klasirane.com/api/competitions/AK/All/2018/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2018 · MAIN · <https://klasirane.com/api/competitions/AK/All/2018/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2018 · MAIN · <https://klasirane.com/api/competitions/AK/All/2018/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2017 · MAIN · <https://klasirane.com/api/competitions/AK/All/2017/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2017 · MAIN · <https://klasirane.com/api/competitions/AK/All/2017/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2017 · MAIN · <https://klasirane.com/api/competitions/AK/All/2017/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2017 · MAIN · <https://klasirane.com/api/competitions/AK/All/2017/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2017 · MAIN · <https://klasirane.com/api/competitions/AK/All/2017/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2016 · MAIN · <https://klasirane.com/api/competitions/AK/All/2016/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2016 · MAIN · <https://klasirane.com/api/competitions/AK/All/2016/3-4%20%D0%BA%D0%BB/sol>
-- AK · 2016 · MAIN · <https://klasirane.com/api/competitions/AK/All/2016/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2016 · MAIN · <https://klasirane.com/api/competitions/AK/All/2016/5-6%20%D0%BA%D0%BB/sol>
-- AK · 2016 · MAIN · <https://klasirane.com/api/competitions/AK/All/2016/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2016 · MAIN · <https://klasirane.com/api/competitions/AK/All/2016/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2016 · MAIN · <https://klasirane.com/api/competitions/AK/All/2016/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2016 · MAIN · <https://klasirane.com/api/competitions/AK/All/2016/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2016 · MAIN · <https://klasirane.com/api/competitions/AK/All/2016/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2016 · MAIN · <https://klasirane.com/api/competitions/AK/All/2016/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2015 · MAIN · <https://klasirane.com/api/competitions/AK/All/2015/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2015 · MAIN · <https://klasirane.com/api/competitions/AK/All/2015/3-4%20%D0%BA%D0%BB/sol>
-- AK · 2015 · MAIN · <https://klasirane.com/api/competitions/AK/All/2015/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2015 · MAIN · <https://klasirane.com/api/competitions/AK/All/2015/5-6%20%D0%BA%D0%BB/sol>
-- AK · 2015 · MAIN · <https://klasirane.com/api/competitions/AK/All/2015/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2015 · MAIN · <https://klasirane.com/api/competitions/AK/All/2015/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2015 · MAIN · <https://klasirane.com/api/competitions/AK/All/2015/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2015 · MAIN · <https://klasirane.com/api/competitions/AK/All/2015/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2015 · MAIN · <https://klasirane.com/api/competitions/AK/All/2015/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2015 · MAIN · <https://klasirane.com/api/competitions/AK/All/2015/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2014 · MAIN · <https://klasirane.com/api/competitions/AK/All/2014/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2014 · MAIN · <https://klasirane.com/api/competitions/AK/All/2014/3-4%20%D0%BA%D0%BB/sol>
-- AK · 2014 · MAIN · <https://klasirane.com/api/competitions/AK/All/2014/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2014 · MAIN · <https://klasirane.com/api/competitions/AK/All/2014/5-6%20%D0%BA%D0%BB/sol>
-- AK · 2014 · MAIN · <https://klasirane.com/api/competitions/AK/All/2014/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2014 · MAIN · <https://klasirane.com/api/competitions/AK/All/2014/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2014 · MAIN · <https://klasirane.com/api/competitions/AK/All/2014/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2014 · MAIN · <https://klasirane.com/api/competitions/AK/All/2014/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2014 · MAIN · <https://klasirane.com/api/competitions/AK/All/2014/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2014 · MAIN · <https://klasirane.com/api/competitions/AK/All/2014/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2013 · MAIN · <https://klasirane.com/api/competitions/AK/All/2013/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2013 · MAIN · <https://klasirane.com/api/competitions/AK/All/2013/3-4%20%D0%BA%D0%BB/sol>
-- AK · 2013 · MAIN · <https://klasirane.com/api/competitions/AK/All/2013/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2013 · MAIN · <https://klasirane.com/api/competitions/AK/All/2013/5-6%20%D0%BA%D0%BB/sol>
-- AK · 2013 · MAIN · <https://klasirane.com/api/competitions/AK/All/2013/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2013 · MAIN · <https://klasirane.com/api/competitions/AK/All/2013/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2013 · MAIN · <https://klasirane.com/api/competitions/AK/All/2013/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2013 · MAIN · <https://klasirane.com/api/competitions/AK/All/2013/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2013 · MAIN · <https://klasirane.com/api/competitions/AK/All/2013/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2013 · MAIN · <https://klasirane.com/api/competitions/AK/All/2013/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2012 · MAIN · <https://klasirane.com/api/competitions/AK/All/2012/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2012 · MAIN · <https://klasirane.com/api/competitions/AK/All/2012/3-4%20%D0%BA%D0%BB/sol>
-- AK · 2012 · MAIN · <https://klasirane.com/api/competitions/AK/All/2012/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2012 · MAIN · <https://klasirane.com/api/competitions/AK/All/2012/5-6%20%D0%BA%D0%BB/sol>
-- AK · 2012 · MAIN · <https://klasirane.com/api/competitions/AK/All/2012/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2012 · MAIN · <https://klasirane.com/api/competitions/AK/All/2012/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2012 · MAIN · <https://klasirane.com/api/competitions/AK/All/2012/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2012 · MAIN · <https://klasirane.com/api/competitions/AK/All/2012/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2012 · MAIN · <https://klasirane.com/api/competitions/AK/All/2012/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2012 · MAIN · <https://klasirane.com/api/competitions/AK/All/2012/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2011 · MAIN · <https://klasirane.com/api/competitions/AK/All/2011/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2011 · MAIN · <https://klasirane.com/api/competitions/AK/All/2011/3-4%20%D0%BA%D0%BB/sol>
-- AK · 2011 · MAIN · <https://klasirane.com/api/competitions/AK/All/2011/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2011 · MAIN · <https://klasirane.com/api/competitions/AK/All/2011/5-6%20%D0%BA%D0%BB/sol>
-- AK · 2011 · MAIN · <https://klasirane.com/api/competitions/AK/All/2011/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2011 · MAIN · <https://klasirane.com/api/competitions/AK/All/2011/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2011 · MAIN · <https://klasirane.com/api/competitions/AK/All/2011/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2011 · MAIN · <https://klasirane.com/api/competitions/AK/All/2011/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2011 · MAIN · <https://klasirane.com/api/competitions/AK/All/2011/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2011 · MAIN · <https://klasirane.com/api/competitions/AK/All/2011/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2010 · MAIN · <https://klasirane.com/api/competitions/AK/All/2010/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2010 · MAIN · <https://klasirane.com/api/competitions/AK/All/2010/3-4%20%D0%BA%D0%BB/sol>
-- AK · 2010 · MAIN · <https://klasirane.com/api/competitions/AK/All/2010/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2010 · MAIN · <https://klasirane.com/api/competitions/AK/All/2010/5-6%20%D0%BA%D0%BB/sol>
-- AK · 2010 · MAIN · <https://klasirane.com/api/competitions/AK/All/2010/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2010 · MAIN · <https://klasirane.com/api/competitions/AK/All/2010/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2010 · MAIN · <https://klasirane.com/api/competitions/AK/All/2010/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2010 · MAIN · <https://klasirane.com/api/competitions/AK/All/2010/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2010 · MAIN · <https://klasirane.com/api/competitions/AK/All/2010/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2010 · MAIN · <https://klasirane.com/api/competitions/AK/All/2010/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2009 · MAIN · <https://klasirane.com/api/competitions/AK/All/2009/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2009 · MAIN · <https://klasirane.com/api/competitions/AK/All/2009/3-4%20%D0%BA%D0%BB/sol>
-- AK · 2009 · MAIN · <https://klasirane.com/api/competitions/AK/All/2009/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2009 · MAIN · <https://klasirane.com/api/competitions/AK/All/2009/5-6%20%D0%BA%D0%BB/sol>
-- AK · 2009 · MAIN · <https://klasirane.com/api/competitions/AK/All/2009/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2009 · MAIN · <https://klasirane.com/api/competitions/AK/All/2009/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2009 · MAIN · <https://klasirane.com/api/competitions/AK/All/2009/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2009 · MAIN · <https://klasirane.com/api/competitions/AK/All/2009/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2009 · MAIN · <https://klasirane.com/api/competitions/AK/All/2009/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2009 · MAIN · <https://klasirane.com/api/competitions/AK/All/2009/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2008 · MAIN · <https://klasirane.com/api/competitions/AK/All/2008/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2008 · MAIN · <https://klasirane.com/api/competitions/AK/All/2008/3-4%20%D0%BA%D0%BB/sol>
-- AK · 2008 · MAIN · <https://klasirane.com/api/competitions/AK/All/2008/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2008 · MAIN · <https://klasirane.com/api/competitions/AK/All/2008/5-6%20%D0%BA%D0%BB/sol>
-- AK · 2008 · MAIN · <https://klasirane.com/api/competitions/AK/All/2008/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2008 · MAIN · <https://klasirane.com/api/competitions/AK/All/2008/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2008 · MAIN · <https://klasirane.com/api/competitions/AK/All/2008/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2008 · MAIN · <https://klasirane.com/api/competitions/AK/All/2008/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2008 · MAIN · <https://klasirane.com/api/competitions/AK/All/2008/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2008 · MAIN · <https://klasirane.com/api/competitions/AK/All/2008/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2007 · MAIN · <https://klasirane.com/api/competitions/AK/All/2007/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2007 · MAIN · <https://klasirane.com/api/competitions/AK/All/2007/3-4%20%D0%BA%D0%BB/sol>
-- AK · 2007 · MAIN · <https://klasirane.com/api/competitions/AK/All/2007/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2007 · MAIN · <https://klasirane.com/api/competitions/AK/All/2007/5-6%20%D0%BA%D0%BB/sol>
-- AK · 2007 · MAIN · <https://klasirane.com/api/competitions/AK/All/2007/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2007 · MAIN · <https://klasirane.com/api/competitions/AK/All/2007/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2007 · MAIN · <https://klasirane.com/api/competitions/AK/All/2007/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2007 · MAIN · <https://klasirane.com/api/competitions/AK/All/2007/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2007 · MAIN · <https://klasirane.com/api/competitions/AK/All/2007/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2007 · MAIN · <https://klasirane.com/api/competitions/AK/All/2007/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2006 · MAIN · <https://klasirane.com/api/competitions/AK/All/2006/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2006 · MAIN · <https://klasirane.com/api/competitions/AK/All/2006/3-4%20%D0%BA%D0%BB/sol>
-- AK · 2006 · MAIN · <https://klasirane.com/api/competitions/AK/All/2006/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2006 · MAIN · <https://klasirane.com/api/competitions/AK/All/2006/5-6%20%D0%BA%D0%BB/sol>
-- AK · 2006 · MAIN · <https://klasirane.com/api/competitions/AK/All/2006/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2006 · MAIN · <https://klasirane.com/api/competitions/AK/All/2006/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2006 · MAIN · <https://klasirane.com/api/competitions/AK/All/2006/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2006 · MAIN · <https://klasirane.com/api/competitions/AK/All/2006/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2006 · MAIN · <https://klasirane.com/api/competitions/AK/All/2006/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2006 · MAIN · <https://klasirane.com/api/competitions/AK/All/2006/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2005 · MAIN · <https://klasirane.com/api/competitions/AK/All/2005/3-4%20%D0%BA%D0%BB/probs>
-- AK · 2005 · MAIN · <https://klasirane.com/api/competitions/AK/All/2005/3-4%20%D0%BA%D0%BB/sol>
-- AK · 2005 · MAIN · <https://klasirane.com/api/competitions/AK/All/2005/5-6%20%D0%BA%D0%BB/probs>
-- AK · 2005 · MAIN · <https://klasirane.com/api/competitions/AK/All/2005/5-6%20%D0%BA%D0%BB/sol>
-- AK · 2005 · MAIN · <https://klasirane.com/api/competitions/AK/All/2005/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2005 · MAIN · <https://klasirane.com/api/competitions/AK/All/2005/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2005 · MAIN · <https://klasirane.com/api/competitions/AK/All/2005/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2005 · MAIN · <https://klasirane.com/api/competitions/AK/All/2005/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2005 · MAIN · <https://klasirane.com/api/competitions/AK/All/2005/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2005 · MAIN · <https://klasirane.com/api/competitions/AK/All/2005/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2004 · MAIN · <https://klasirane.com/api/competitions/AK/All/2004/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2004 · MAIN · <https://klasirane.com/api/competitions/AK/All/2004/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2004 · MAIN · <https://klasirane.com/api/competitions/AK/All/2004/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2004 · MAIN · <https://klasirane.com/api/competitions/AK/All/2004/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2004 · MAIN · <https://klasirane.com/api/competitions/AK/All/2004/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2004 · MAIN · <https://klasirane.com/api/competitions/AK/All/2004/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2003 · MAIN · <https://klasirane.com/api/competitions/AK/All/2003/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2003 · MAIN · <https://klasirane.com/api/competitions/AK/All/2003/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2003 · MAIN · <https://klasirane.com/api/competitions/AK/All/2003/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2003 · MAIN · <https://klasirane.com/api/competitions/AK/All/2003/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2003 · MAIN · <https://klasirane.com/api/competitions/AK/All/2003/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2003 · MAIN · <https://klasirane.com/api/competitions/AK/All/2003/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2002 · MAIN · <https://klasirane.com/api/competitions/AK/All/2002/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2002 · MAIN · <https://klasirane.com/api/competitions/AK/All/2002/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2002 · MAIN · <https://klasirane.com/api/competitions/AK/All/2002/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2002 · MAIN · <https://klasirane.com/api/competitions/AK/All/2002/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2002 · MAIN · <https://klasirane.com/api/competitions/AK/All/2002/11-12%20%D0%BA%D0%BB/probs>
-- AK · 2002 · MAIN · <https://klasirane.com/api/competitions/AK/All/2002/11-12%20%D0%BA%D0%BB/sol>
-- AK · 2001 · MAIN · <https://klasirane.com/api/competitions/AK/All/2001/7-8%20%D0%BA%D0%BB/probs>
-- AK · 2001 · MAIN · <https://klasirane.com/api/competitions/AK/All/2001/7-8%20%D0%BA%D0%BB/sol>
-- AK · 2001 · MAIN · <https://klasirane.com/api/competitions/AK/All/2001/9-10%20%D0%BA%D0%BB/probs>
-- AK · 2001 · MAIN · <https://klasirane.com/api/competitions/AK/All/2001/9-10%20%D0%BA%D0%BB/sol>
-- AK · 2001 · MAIN · <https://klasirane.com/api/competitions/AK/All/2001/11-12%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 
@@ -352,6 +149,86 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 
 | Paper | State | Pending numbers |
 | --- | --- | --- |
+| [AK-2001-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2001-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2001-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2002-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2002-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2002-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2003-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2003-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2003-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2004-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2004-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2004-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2005-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2005-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2005-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2010-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2010-MAIN-3-4](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2010-MAIN-5-6](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2010-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2010-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2011-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2011-MAIN-3-4](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2011-MAIN-5-6](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2011-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2011-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2013-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2013-MAIN-3-4](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2013-MAIN-5-6](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2013-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2013-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2014-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2014-MAIN-3-4](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2014-MAIN-5-6](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2014-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2014-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2015-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2015-MAIN-3-4](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2015-MAIN-5-6](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2015-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2015-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2016-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2016-MAIN-3-4](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2016-MAIN-5-6](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2016-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2016-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2017-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2017-MAIN-3-4](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2017-MAIN-5-6](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2017-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2017-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2018-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2018-MAIN-3-4](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2018-MAIN-5-6](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2018-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2018-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2020-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2020-MAIN-3-4](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2020-MAIN-5-6](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2020-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2020-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2021-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2021-MAIN-3-4](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2021-MAIN-5-6](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2021-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2021-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2022-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2022-MAIN-3-4](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2022-MAIN-5-6](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2022-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2022-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2023-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2023-MAIN-3-4](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2023-MAIN-5-6](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2023-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2023-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2024-MAIN-11-12](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2024-MAIN-3-4](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2024-MAIN-5-6](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2024-MAIN-7-8](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [AK-2024-MAIN-9-10](competitions/AK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
 | [BMO-1989-SELECTION](competitions/BMO.md) | incomplete | 1, 2, 3, 4 |
 | [BMO-1991-SELECTION](competitions/BMO.md) | incomplete | 1, 2, 3, 4 |
 | [BMO-1992-SELECTION](competitions/BMO.md) | incomplete | 1, 2, 3, 4 |
