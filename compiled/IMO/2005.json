@@ -569,6 +569,64 @@
       "solution": "Съединяваме с ребро всеки двама непознати. Ако има две ребра без общ връх, образуваме от тях две двойки, а останалите двама оставяме поотделно.\n\nВ противен случай ребрата се пресичат по двойки. Те или имат общ връх, или образуват триъгълник. Действително, при ребра AB и AC всяко ребро без A е BC. В първия случай останалите петима се познават взаимно, което противоречи на условието. Във втория вземаме тримата от триъгълника заедно и всеки от останалите поотделно.",
       "responseType": "written",
       "images": []
+    },
+    {
+      "id": "IMO-2005-SELECTION-EN-06",
+      "title": "Девет души в четири групи",
+      "type": "logic",
+      "topic": "Графи и мрежи – девет души в четири групи",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "В група от девет души не могат да се изберат четирима, всеки от които познава останалите трима. Докажете, че деветимата могат да се разделят на четири групи така, че никой да не познава друг човек в своята група.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IMO-2005-SELECTION-EN-06.png",
+          "role": "solution",
+          "width": 1324,
+          "height": 890,
+          "alt": "Оригинално решение на английски за № 6, част 1 от 3, PDF с. 170."
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-EN-06-2.png",
+          "role": "solution",
+          "width": 1324,
+          "height": 746,
+          "alt": "Оригинално решение на английски за № 6, част 2 от 3, PDF с. 170."
+        },
+        {
+          "assetId": "IMO-2005-SELECTION-EN-06-3.png",
+          "role": "solution",
+          "width": 1324,
+          "height": 635,
+          "alt": "Оригинално решение на английски за № 6, част 3 от 3, PDF с. 171."
+        }
+      ],
+      "answer": "Да, деветимата могат да се разделят на четири такива групи.",
+      "solution": "Свързваме всяка двойка познати със синьо ребро, а всяка двойка непознати с червено. Търсим четири групи без сини ребра. За шест върха официалното решение първо доказва, че ако разделянето на три такива групи е невъзможно, няма червен триъгълник.\n\nВтората лема характеризира този изключителен случай. Червените ребра образуват цикъл с пет върха, а шестият връх не принадлежи на цикъла.\n\nСред деветимата има червен триъгълник, защото няма четирима взаимни познати. Ако останалите шестима се разделят на три подходящи групи, триъгълникът образува четвъртата. Иначе прилагаме втората лема. Разглеждаме връзките на шестия връх с тримата от червения триъгълник и прегрупираме върховете, както в приложеното решение.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IMO-2005-SELECTION-EN-06.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "IMO-2005-SELECTION-EN-06-2.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "IMO-2005-SELECTION-EN-06-3.png"
+          ]
+        }
+      ]
     }
   ],
   "appearances": [
@@ -913,6 +971,341 @@
           "documentId": "21025f1ceb24190d405be8dad929a6984d4d6eadcb2cf49ce043c6d4945d2a7c"
         }
       ]
+    },
+    {
+      "problemId": "IMO-2005-SELECTION-01",
+      "paperId": "IMO-2005-SELECTION-EN",
+      "position": "1",
+      "number": "1",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Английско издание, PDF с. 40, № 1",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMC_2003-2006.pdf#page=40",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8366d0d6946a8b942c2fb051d8c727426b5e6eab5b2fb45ad20350e1e6aae7fc"
+        },
+        {
+          "label": "Решение и оценяване, Английско издание, PDF с. 167, № 1",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMC_2003-2006.pdf#page=167",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8366d0d6946a8b942c2fb051d8c727426b5e6eab5b2fb45ad20350e1e6aae7fc"
+        }
+      ],
+      "presentation": {
+        "statement": "Даден е остроъгълен триъгълник ABC. Намерете геометричното място на точките M във вътрешността му, за които \\(AB-FG=\\frac{MF\\cdot AG+MG\\cdot BF}{CM}\\), където F и G са петите на перпендикулярите от M съответно към правите BC и AC.",
+        "answer": "Отсечката CD, където O е центърът на описаната окръжност, а D е пресечната точка на OC и AB.",
+        "solution": "Проектираме A и B върху правата FG в точките P и Q. От вписания четириъгълник CFMG и подобието на триъгълниците APG и CFM получаваме PG = MF · AG / CM. Аналогично QF = MG · BF / CM. Равенството е изпълнено при AB ∥ FG, откъдето M лежи на правата CO.",
+        "responseType": "written",
+        "solutionSteps": [
+          {
+            "step": 1,
+            "images": [
+              "IMO-2005-SELECTION-01.png"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "assetId": "IMO-2005-SELECTION-01.png",
+            "role": "solution",
+            "width": 1324,
+            "height": 903,
+            "alt": "Оригинално решение на английски за № 1, част 1 от 1, PDF с. 167. Чертеж на ABC с перпендикулярите AP и BQ към FG и отсечката CD през центъра O."
+          }
+        ]
+      },
+      "credit": "Peter Boyvalenkov, Nikolai Nikolov · превод от английски по Bulgarian Mathematical Competitions 2003–2006"
+    },
+    {
+      "problemId": "IMO-2005-SELECTION-02",
+      "paperId": "IMO-2005-SELECTION-EN",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Английско издание, PDF с. 40, № 2",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMC_2003-2006.pdf#page=40",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8366d0d6946a8b942c2fb051d8c727426b5e6eab5b2fb45ad20350e1e6aae7fc"
+        },
+        {
+          "label": "Решение и оценяване, Английско издание, PDF с. 167, № 2",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMC_2003-2006.pdf#page=167",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8366d0d6946a8b942c2fb051d8c727426b5e6eab5b2fb45ad20350e1e6aae7fc"
+        }
+      ],
+      "presentation": {
+        "statement": "Намерете броя на подмножествата B на множеството {1, 2, …, 2005}, за които сборът на елементите на B е сравним с 2006 по модул 2048.",
+        "answer": "\\(2^{1994}\\).",
+        "solution": "От множеството {1, 2, 4, …, 1024} всеки остатък от 0 до 2047 се получава точно веднъж като сбор на подмножество. Добавянето на нов елемент запазва равния брой за всеки остатък, защото старите подмножества се допълват от същия брой с изместени остатъци. Търсеният брой е 2²⁰⁰⁵ / 2048 = 2¹⁹⁹⁴.",
+        "responseType": "written",
+        "solutionSteps": [
+          {
+            "step": 1,
+            "images": [
+              "IMO-2005-SELECTION-02.png"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "assetId": "IMO-2005-SELECTION-02.png",
+            "role": "solution",
+            "width": 1324,
+            "height": 638,
+            "alt": "Оригинално решение на английски за № 2, част 1 от 1, PDF с. 167."
+          }
+        ]
+      },
+      "credit": "Emil Kolev · превод от английски по Bulgarian Mathematical Competitions 2003–2006"
+    },
+    {
+      "problemId": "IMO-2005-SELECTION-03",
+      "paperId": "IMO-2005-SELECTION-EN",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Английско издание, PDF с. 40, № 3",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMC_2003-2006.pdf#page=40",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8366d0d6946a8b942c2fb051d8c727426b5e6eab5b2fb45ad20350e1e6aae7fc"
+        },
+        {
+          "label": "Решение и оценяване, Английско издание, PDF с. 167–169, № 3",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMC_2003-2006.pdf#page=167",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8366d0d6946a8b942c2fb051d8c727426b5e6eab5b2fb45ad20350e1e6aae7fc"
+        }
+      ],
+      "presentation": {
+        "statement": "Нека ℝ∗ е множеството на ненулевите реални числа. Намерете всички функции f от ℝ∗ в ℝ∗, за които \\(f(x^2+y)=f^2(x)+\\frac{f(xy)}{f(x)}\\) за всички x, y ∈ ℝ∗ с y ≠ −x².",
+        "answer": "f(x) = x.",
+        "solution": "Полагаме α = f(1) и последователно заместваме y = 1 и x = 1 в даденото уравнение.\n\nПолучаваме f(x² + 1) = f²(x) + 1 и f(y + 1) = α² + f(y)/α. Двата израза за f(5) водят до произведение на α − 1 с положителен множител, откъдето α = 1.\n\nОт f(y + 1) = f(y) + 1 и първоначалното равенство следва f(x) = x за положителните рационални числа. Равенството f(x²) = f²(x) дава положителност за x > 0, а от уравнението следва и строга монотонност там. Така се получава f(x) = x за всяко x > 0.\n\nЗа x < 0 избираме y < 0 с x² + y > 0. Понеже xy > 0, уравнението дава y = xy/f(x), следователно f(x) = x. Замяната потвърждава решението.",
+        "responseType": "written",
+        "solutionSteps": [
+          {
+            "step": 1,
+            "images": [
+              "IMO-2005-SELECTION-03.png"
+            ]
+          },
+          {
+            "step": 2,
+            "images": [
+              "IMO-2005-SELECTION-03-2.png"
+            ]
+          },
+          {
+            "step": 3,
+            "images": [
+              "IMO-2005-SELECTION-03-3.png"
+            ]
+          },
+          {
+            "step": 4,
+            "images": [
+              "IMO-2005-SELECTION-03-4.png"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "assetId": "IMO-2005-SELECTION-03.png",
+            "role": "solution",
+            "width": 1324,
+            "height": 355,
+            "alt": "Оригинално решение на английски за № 3, част 1 от 4, PDF с. 167."
+          },
+          {
+            "assetId": "IMO-2005-SELECTION-03-2.png",
+            "role": "solution",
+            "width": 1324,
+            "height": 984,
+            "alt": "Оригинално решение на английски за № 3, част 2 от 4, PDF с. 168."
+          },
+          {
+            "assetId": "IMO-2005-SELECTION-03-3.png",
+            "role": "solution",
+            "width": 1324,
+            "height": 1048,
+            "alt": "Оригинално решение на английски за № 3, част 3 от 4, PDF с. 168."
+          },
+          {
+            "assetId": "IMO-2005-SELECTION-03-4.png",
+            "role": "solution",
+            "width": 1324,
+            "height": 125,
+            "alt": "Оригинално решение на английски за № 3, част 4 от 4, PDF с. 169."
+          }
+        ]
+      },
+      "credit": "Alexander Ivanov · превод от английски по Bulgarian Mathematical Competitions 2003–2006"
+    },
+    {
+      "problemId": "IMO-2005-SELECTION-04",
+      "paperId": "IMO-2005-SELECTION-EN",
+      "position": "4",
+      "number": "4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Английско издание, PDF с. 40, № 4",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMC_2003-2006.pdf#page=40",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8366d0d6946a8b942c2fb051d8c727426b5e6eab5b2fb45ad20350e1e6aae7fc"
+        },
+        {
+          "label": "Решение и оценяване, Английско издание, PDF с. 169, № 4",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMC_2003-2006.pdf#page=169",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8366d0d6946a8b942c2fb051d8c727426b5e6eab5b2fb45ad20350e1e6aae7fc"
+        }
+      ],
+      "presentation": {
+        "statement": "Реалните числа \\(a_1,a_2,\\ldots,a_{2005},b_1,b_2,\\ldots,b_{2005}\\) са такива, че за всяко реално число x и за всяко i = 1, 2, …, 2005 е изпълнено \\((a_i x-b_i)^2\\ge\\sum_{1\\le j\\le 2005,\\,j\\ne i}(a_jx-b_j)\\). Колко най-много от числата \\(a_i\\) и \\(b_i\\) могат да са положителни?",
+        "answer": "4009.",
+        "solution": "Ако всички aᵢ са положителни, избираме i, за което отношението bᵢ/aᵢ е максимално. При x малко над този максимум неравенството за i се нарушава. Границата 4009 е достижима, като първите 2004 числа aᵢ са единици, последното е −1, а всички bᵢ са равни на едно и също достатъчно голямо положително число.",
+        "responseType": "written",
+        "solutionSteps": [
+          {
+            "step": 1,
+            "images": [
+              "IMO-2005-SELECTION-04.png"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "assetId": "IMO-2005-SELECTION-04.png",
+            "role": "solution",
+            "width": 1324,
+            "height": 695,
+            "alt": "Оригинално решение на английски за № 4, част 1 от 1, PDF с. 169."
+          }
+        ]
+      },
+      "credit": "Nazar Agakhanov, Nikolai Nikolov · превод от английски по Bulgarian Mathematical Competitions 2003–2006"
+    },
+    {
+      "problemId": "IMO-2005-SELECTION-05",
+      "paperId": "IMO-2005-SELECTION-EN",
+      "position": "5",
+      "number": "5",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Английско издание, PDF с. 40, № 5",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMC_2003-2006.pdf#page=40",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8366d0d6946a8b942c2fb051d8c727426b5e6eab5b2fb45ad20350e1e6aae7fc"
+        },
+        {
+          "label": "Решение и оценяване, Английско издание, PDF с. 169–170, № 5",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMC_2003-2006.pdf#page=169",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8366d0d6946a8b942c2fb051d8c727426b5e6eab5b2fb45ad20350e1e6aae7fc"
+        }
+      ],
+      "presentation": {
+        "statement": "Даден е остроъгълен триъгълник ABC с AC ≠ BC, ортоцентър H и център на вписаната окръжност I. Правите CH и CI пресичат описаната окръжност на триъгълника за втори път съответно в D и L. Докажете, че ∠CIH = 90° тогава и само тогава, когато ∠IDL = 90°.",
+        "answer": "∠CIH = 90° ⇔ ∠IDL = 90°.",
+        "solution": "Проектираме H върху CL в точката Q. Нека O е центърът на описаната окръжност, S е точката срещу L на диаметъра, а P е пресечната точка на CL и DS. Чрез средите на отсечки и подобни триъгълници получаваме LP · LQ = LB².\n\nОт ∠LBI = ∠LIB следва LB = LI. Така LP · LQ = LI², следователно Q съвпада с I точно когато P съвпада с I. Двете съвпадения изразяват съответно ∠CIH = 90° и ∠IDL = 90°.",
+        "responseType": "written",
+        "solutionSteps": [
+          {
+            "step": 1,
+            "images": [
+              "IMO-2005-SELECTION-05.png"
+            ]
+          },
+          {
+            "step": 2,
+            "images": [
+              "IMO-2005-SELECTION-05-2.png"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "assetId": "IMO-2005-SELECTION-05.png",
+            "role": "solution",
+            "width": 1324,
+            "height": 1162,
+            "alt": "Оригинално решение на английски за № 5, част 1 от 2, PDF с. 169. Чертеж на описаната окръжност, ортоцентъра H и проекцията му Q върху CL."
+          },
+          {
+            "assetId": "IMO-2005-SELECTION-05-2.png",
+            "role": "solution",
+            "width": 1324,
+            "height": 357,
+            "alt": "Оригинално решение на английски за № 5, част 2 от 2, PDF с. 170."
+          }
+        ]
+      },
+      "credit": "Stoyan Atanassov · превод от английски по Bulgarian Mathematical Competitions 2003–2006"
+    },
+    {
+      "problemId": "IMO-2005-SELECTION-EN-06",
+      "paperId": "IMO-2005-SELECTION-EN",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Английско издание, PDF с. 40, № 6",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMC_2003-2006.pdf#page=40",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8366d0d6946a8b942c2fb051d8c727426b5e6eab5b2fb45ad20350e1e6aae7fc"
+        },
+        {
+          "label": "Решение и оценяване, Английско издание, PDF с. 170–171, № 6",
+          "url": "https://www.math.bas.bg/smb/izmat/izvanredna/resources/BMC_2003-2006.pdf#page=170",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8366d0d6946a8b942c2fb051d8c727426b5e6eab5b2fb45ad20350e1e6aae7fc"
+        }
+      ],
+      "credit": "Emil Kolev · превод от английски по Bulgarian Mathematical Competitions 2003–2006"
     }
   ]
 }

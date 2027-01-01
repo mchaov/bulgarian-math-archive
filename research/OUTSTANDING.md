@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 2,301 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 2,318 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 478 papers and 2,926 known positions. Of these, 1007 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 477 papers and 2,925 known positions. Of these, 1024 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -54,55 +54,6 @@ The [review queue](tracking.json) contains 478 papers and 2,926 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
-- IMO · 2026 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2026/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2026 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2026/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2025 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2025/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2025 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2025/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2024 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2024/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2024 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2024/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2023 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2023/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2023 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2023/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2022 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2022/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2022 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2022/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2021 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2021/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2021 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2021/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2020 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2020/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2020 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2020/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2019 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2019/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2019 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2019/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2018 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2018/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2018 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2018/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2017 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2017/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2017 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2017/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2016 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2016/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2016 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2016/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2015 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2015/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2015 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2015/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2014 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2014/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2014 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2014/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2013 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2013/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2013 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2013/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2012 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2012/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2012 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2012/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2011 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2011/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2011 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2011/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2010 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2010/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2010 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2010/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2009 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2009/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2009 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2009/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2008 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2008/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2008 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2008/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2007 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2007/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2007 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2007/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2006 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2006/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2006 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2006/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2005 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2005/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2005 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2005/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2004 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2004/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2004 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2004/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 2003 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2003/9-12%20%D0%BA%D0%BB/probs>
-- IMO · 2003 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/2003/9-12%20%D0%BA%D0%BB/sol>
-- IMO · 1994 · SELECTION · <https://klasirane.com/api/competitions/KMOM/All/1994/9-12%20%D0%BA%D0%BB/probs>
 
 ## Hosts awaiting approval
 
@@ -277,7 +228,6 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [FG-2026-MAIN-3](competitions/FG.md) | incomplete | 1, 2, 3, 4, 5, 6, 7 |
 | [FG-2026-MAIN-4](competitions/FG.md) | incomplete | 1, 2, 3, 4, 5, 6, 7 |
 | [IMO-1994-SELECTION](competitions/IMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
-| [IMO-2004-SELECTION-2](competitions/IMO.md) | reviewed | 3 |
 | [IMO-2016-SELECTION](competitions/IMO.md) | incomplete | 1, 2, 3, 4, 5, 6 |
 | [IS-2005-MAIN-4](competitions/IS.md) | reviewed | 13 |
 | [KMS-2006-MAIN-1](competitions/KMS.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
