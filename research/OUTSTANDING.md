@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 478 papers and 2,925 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 20 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 21 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -42,6 +42,7 @@ The [review queue](tracking.json) contains 478 papers and 2,925 known positions.
 - KP · initial check · <https://klasirane.com/competitions/KPOP/1-%D0%98%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D0%BD%D0%BE>
 - KP · initial check · <https://klasirane.com/competitions/KPOP/2-%D0%9E%D1%82%D0%B1%D0%BE%D1%80%D0%BD%D0%BE>
 - MP · initial check · <https://klasirane.com/competitions/MP/All>
+- BMO · initial check · <https://klasirane.com/competitions/KBOM/All>
 - NSCHP · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NSTM · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 
@@ -52,6 +53,58 @@ The [review queue](tracking.json) contains 478 papers and 2,925 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
+- BMO · 2026 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2026/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2026 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2026/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2025 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2025/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2025 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2025/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2024 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2024/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2024 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2024/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2023 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2023/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2023 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2023/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2022 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2022/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2022 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2022/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2021 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2021/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2021 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2021/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2020 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2020/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2020 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2020/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2019 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2019/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2019 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2019/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2018 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2018/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2018 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2018/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2017 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2017/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2016 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2016/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2016 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2016/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2015 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2015/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2015 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2015/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2014 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2014/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2014 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2014/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2013 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2013/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2013 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2013/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2012 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2012/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2012 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2012/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2011 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2011/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2011 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2011/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2010 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2010/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2010 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2010/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2009 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2009/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2009 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2009/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2008 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2008/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2008 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2008/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2007 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2007/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2007 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2007/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2006 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2006/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2006 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2006/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2005 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2005/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2005 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2005/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2004 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2004/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2004 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2004/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2003 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2003/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2003 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2003/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2000 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/2000/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 1994 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/1994/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 1992 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/1992/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 1991 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/1991/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 1989 · SELECTION · <https://klasirane.com/api/competitions/KBOM/All/1989/9-12%20%D0%BA%D0%BB/probs>
 
 ## Hosts awaiting approval
 
