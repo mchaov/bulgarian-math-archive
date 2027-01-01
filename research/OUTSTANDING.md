@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 477 papers and 2,925 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 27 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 28 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -48,6 +48,7 @@ The [review queue](tracking.json) contains 477 papers and 2,925 known positions.
 - KP · initial check · <https://klasirane.com/competitions/KPOP/2-%D0%9E%D1%82%D0%B1%D0%BE%D1%80%D0%BD%D0%BE>
 - MP · initial check · <https://klasirane.com/competitions/MP/All>
 - BMO · initial check · <https://klasirane.com/competitions/KBOM/All>
+- BMO · initial check · <https://klasirane.com/competitions/BMO/All>
 - IMO · initial check · <https://klasirane.com/competitions/KMOM/All>
 - NSCHP · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NSTM · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
@@ -59,6 +60,45 @@ The [review queue](tracking.json) contains 477 papers and 2,925 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
+- BMO · 2026 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2026/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2026 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2026/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2025 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2025/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2025 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2025/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2024 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2024/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2024 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2024/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2023 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2023/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2023 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2023/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2022 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2022/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2022 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2022/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2021 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2021/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2021 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2021/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2020 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2020/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2020 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2020/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2019 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2019/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2019 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2019/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2018 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2018/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2018 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2018/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2017 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2017/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2017 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2017/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2016 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2016/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2016 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2016/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2015 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2015/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2015 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2015/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2014 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2014/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2014 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2014/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2013 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2013/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2013 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2013/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2012 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2012/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2012 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2012/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2011 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2011/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2011 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2011/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2010 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2010/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2010 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2010/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2009 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2009/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2009 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2009/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2008 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2008/9-12%20%D0%BA%D0%BB/probs>
+- BMO · 2008 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2008/9-12%20%D0%BA%D0%BB/sol>
+- BMO · 2007 · FINAL · <https://klasirane.com/api/competitions/BMO/All/2007/9-12%20%D0%BA%D0%BB/probs>
 
 ## Hosts awaiting approval
 
