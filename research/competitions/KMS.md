@@ -8,6 +8,12 @@ The [grade 7 key](../../raw/KMS/2023/klasirane-7-sol-1cdf5ded4c98.pdf) marks cho
 
 The [90-minute grade 8 paper](../../raw/KMS/2023/8.klas_-345cfab7a2.pdf) gives В for 1. The [120-minute copy](../../raw/KMS/2023/klasirane-8-probs-91543236bce9.pdf) has a [separate key](../../raw/KMS/2023/klasirane-8-sol-b5efe734a1a5.pdf) giving Г and 2 − √3. Keep the published pairing with the 90-minute sheet. Look for an organizer amendment identifying which version it covers.
 
+## Winter papers listed under 2020 and 2021
+
+The 2020 listing spans two printed dates. Grades 3 and 5 give [13 December 2020](../../raw/KMS/2020/klasirane-2020-3-probs-dad0344621f0.pdf). Grades 2, 4, 6 and 7 give [14 February 2021](../../raw/KMS/2021/klasirane-2020-2-probs-75ddaff8fb7d.pdf). Keep the February papers separate from the December 2021 papers. The [first-grade sheet](../../raw/KMS/2020/klasirane-2020-1-probs-846dc86ca4b6.pdf) has ten illustrated questions and no date. Seek a dated copy matching both pages.
+
+The 2021 listing includes [grade 4 on 10 December](../../raw/KMS/2021/klasirane-2021-4-probs-340296a412f1.pdf) and grades 1, 2, 3 and 5 on 12 December. The index supplies keys for grades 1–4. Seek the [grade 5](../../raw/KMS/2021/klasirane-2021-5-probs-2264529aa28d.pdf) key and grading for all seven papers listed under 2020. Their ungraded choices remain in the research queue. Check the treatment of the shared root in [grade 7 question 20](../../raw/KMS/2021/klasirane-2020-7-probs-ddc1270e4c8d.pdf#page=2) against any recovered grading.
+
 ## Grade 10, 13 December 2015
 
 Use the [Заная copy](../../raw/KMS/2015/KMS-2015-10-klas-zanaya.pdf) for interval endpoints in 7 and 8 and the full denominator in 8. The [Изток answer row](../../raw/KMS/2015/KMS-2015-10-klas-otg-1e7d18157a.pdf) gives А and Б. The [earlier copy](../../raw/KMS/2015/KMS-2015-10-klas-U-db0b9fe0d7.pdf) preserves the original graph.
@@ -44,7 +50,7 @@ The [Заная paper](../../raw/KMS/2018/KMS-2018-5-paper-zanaya.pdf) supplies 
 
 ## Evidence to look for
 
-Recover the end of 2016 grade 6 question 10. Verify the 2015 grade 4 date. Check the [2007 grade 1 picture paper](../../raw/KMS/2007/KMS2007_1-_kl-9318b2bd1c.pdf) against the original instructions for the books, number wheels and house (1, 7 and 9). Verify the independent solutions for the other seven tasks when a key is available. Check older primary keys, particularly 2009–2016, and the 2006–2008 English papers. Seek evidence of editions for 2020 and 2021 before assigning positions.
+Recover the end of 2016 grade 6 question 10. Verify the 2015 grade 4 date. Check the [2007 grade 1 picture paper](../../raw/KMS/2007/KMS2007_1-_kl-9318b2bd1c.pdf) against the original instructions for the books, number wheels and house (1, 7 and 9). Verify the independent solutions for the other seven tasks when a key is available. Check older primary keys, particularly 2009–2016, and the 2006–2008 English papers.
 
 ## Where to check
 
