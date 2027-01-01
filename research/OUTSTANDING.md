@@ -38,6 +38,30 @@ The [review queue](tracking.json) contains 470 papers and 2,647 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/1%20%D0%BA%D0%BB/probs>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/1%20%D0%BA%D0%BB/sol>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/2%20%D0%BA%D0%BB/probs>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/2%20%D0%BA%D0%BB/sol>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/3%20%D0%BA%D0%BB/probs>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/3%20%D0%BA%D0%BB/sol>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/4%20%D0%BA%D0%BB/probs>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/4%20%D0%BA%D0%BB/sol>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/5%20%D0%BA%D0%BB/probs>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/5%20%D0%BA%D0%BB/sol>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/6%20%D0%BA%D0%BB/probs>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/6%20%D0%BA%D0%BB/sol>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/7%20%D0%BA%D0%BB/probs>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/7%20%D0%BA%D0%BB/sol>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/8%20%D0%BA%D0%BB/probs>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/8%20%D0%BA%D0%BB/sol>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/9%20%D0%BA%D0%BB/probs>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/9%20%D0%BA%D0%BB/sol>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/10%20%D0%BA%D0%BB/probs>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/10%20%D0%BA%D0%BB/sol>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/11%20%D0%BA%D0%BB/probs>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/11%20%D0%BA%D0%BB/sol>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/12%20%D0%BA%D0%BB/probs>
+- EK · 2016 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2016/12%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 
