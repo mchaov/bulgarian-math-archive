@@ -4,7 +4,11 @@ Distinguish ХП and ХПб by the paper heading, particularly when an answer ke
 
 ## Evidence to look for
 
-Locate the four papers for grades 4–7 from 2003. The known announcement and key establish the numbers. Look for the key for the 2006 grade 6 ХПб paper and any later organizer corrections.
+Locate the four papers for grades 4–7 from 2003. The known announcement and key establish the numbers. Look for an official proof of the 2006 grade 6 ХПб. Both the organizer’s sheet and the [Klasirane copy](https://klasirane.com/competitions/HP/All) give only а) and в). Keep the independent proof labelled as such.
+
+## Source differences
+
+For 2026 grade 2 question 9, use the organizer’s order, Г) 9 and Д) 8. The mirror reverses those choices while retaining the answer Г. For 2018 grade 4 questions 13 and 15, retain the conditions in the organizer’s paper.
 
 ## Where to check
 
