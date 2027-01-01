@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 477 papers and 2,925 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 29 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 30 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -30,6 +30,7 @@ The [review queue](tracking.json) contains 477 papers and 2,925 known positions.
 - VMS · initial check · <https://klasirane.com/competitions/VMS/All>
 - HP · initial check · <https://klasirane.com/competitions/HP/All>
 - SMT · initial check · <https://klasirane.com/competitions/SMT/All>
+- MO · initial check · <https://klasirane.com/competitions/MOSM/All>
 - MBG · initial check · <https://klasirane.com/competitions/MBG/1-%D0%95%D1%81%D0%B5%D0%BD>
 - MBG · initial check · <https://klasirane.com/competitions/MBG/2-%D0%97%D0%B8%D0%BC%D0%B0>
 - MBG · initial check · <https://klasirane.com/competitions/MBG/3-%D0%9F%D1%80%D0%BE%D0%BB%D0%B5%D1%82>
@@ -61,6 +62,54 @@ The [review queue](tracking.json) contains 477 papers and 2,925 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
+- MO · 2018 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2018/1%20%D0%BA%D0%BB/probs>
+- MO · 2018 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2018/1%20%D0%BA%D0%BB/sol>
+- MO · 2018 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2018/2%20%D0%BA%D0%BB/probs>
+- MO · 2018 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2018/2%20%D0%BA%D0%BB/sol>
+- MO · 2018 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2018/3%20%D0%BA%D0%BB/probs>
+- MO · 2018 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2018/3%20%D0%BA%D0%BB/sol>
+- MO · 2018 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2018/4%20%D0%BA%D0%BB/probs>
+- MO · 2018 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2018/4%20%D0%BA%D0%BB/sol>
+- MO · 2017 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2017/1%20%D0%BA%D0%BB/probs>
+- MO · 2017 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2017/1%20%D0%BA%D0%BB/sol>
+- MO · 2017 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2017/2%20%D0%BA%D0%BB/probs>
+- MO · 2017 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2017/2%20%D0%BA%D0%BB/sol>
+- MO · 2017 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2017/3%20%D0%BA%D0%BB/probs>
+- MO · 2017 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2017/3%20%D0%BA%D0%BB/sol>
+- MO · 2017 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2017/4%20%D0%BA%D0%BB/probs>
+- MO · 2017 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2017/4%20%D0%BA%D0%BB/sol>
+- MO · 2016 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2016/1%20%D0%BA%D0%BB/probs>
+- MO · 2016 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2016/1%20%D0%BA%D0%BB/sol>
+- MO · 2016 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2016/2%20%D0%BA%D0%BB/probs>
+- MO · 2016 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2016/2%20%D0%BA%D0%BB/sol>
+- MO · 2016 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2016/3%20%D0%BA%D0%BB/probs>
+- MO · 2016 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2016/3%20%D0%BA%D0%BB/sol>
+- MO · 2016 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2016/4%20%D0%BA%D0%BB/probs>
+- MO · 2016 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2016/4%20%D0%BA%D0%BB/sol>
+- MO · 2015 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2015/1%20%D0%BA%D0%BB/probs>
+- MO · 2015 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2015/1%20%D0%BA%D0%BB/sol>
+- MO · 2015 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2015/2%20%D0%BA%D0%BB/probs>
+- MO · 2015 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2015/2%20%D0%BA%D0%BB/sol>
+- MO · 2015 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2015/3%20%D0%BA%D0%BB/probs>
+- MO · 2015 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2015/3%20%D0%BA%D0%BB/sol>
+- MO · 2015 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2015/4%20%D0%BA%D0%BB/probs>
+- MO · 2015 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2015/4%20%D0%BA%D0%BB/sol>
+- MO · 2014 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/probs>
+- MO · 2014 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/sol>
+- MO · 2014 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/probs>
+- MO · 2014 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/sol>
+- MO · 2014 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2014/3%20%D0%BA%D0%BB/probs>
+- MO · 2014 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2014/3%20%D0%BA%D0%BB/sol>
+- MO · 2014 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2014/4%20%D0%BA%D0%BB/probs>
+- MO · 2014 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2014/4%20%D0%BA%D0%BB/sol>
+- MO · 2013 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2013/1%20%D0%BA%D0%BB/probs>
+- MO · 2013 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2013/1%20%D0%BA%D0%BB/sol>
+- MO · 2013 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2013/2%20%D0%BA%D0%BB/probs>
+- MO · 2013 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2013/2%20%D0%BA%D0%BB/sol>
+- MO · 2013 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2013/3%20%D0%BA%D0%BB/probs>
+- MO · 2013 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2013/3%20%D0%BA%D0%BB/sol>
+- MO · 2013 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2013/4%20%D0%BA%D0%BB/probs>
+- MO · 2013 · MAIN · <https://klasirane.com/api/competitions/MOSM/All/2013/4%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 
