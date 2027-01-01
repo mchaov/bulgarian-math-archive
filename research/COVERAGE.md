@@ -37,6 +37,7 @@ Select the competition for the research brief or the paper count for its registe
 | [KZ · Ключът към знанието](competitions/KZ.md) | active | [60](../sources/papers/KZ.json) | 2023–2026 | 869 | 24 | 0 | 0 | 9 | — |
 | [AK · Австралийско кенгуру](competitions/AK.md) | active | [103](../sources/papers/AK.json) | 2006–2009, 2012 | 544 | 146 | 42 | 0 | 80 | — |
 | [DDMS · Димитровденско математическо състезание](competitions/DDMS.md) | active | [188](../sources/papers/DDMS.json) | 2004–2020, 2022–2023 | 966 | 101 | 0 | 0 | 0 | — |
+| [EMC · Европейска математическа купа](competitions/EMC.md) | active | [0](../sources/papers/EMC.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
@@ -60,5 +61,7 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 14 | Международна олимпиада по математика | 581 |
 | 15 | Ключът към знанието · група 11+ | 0 |
 | 16 | Димитровденско математическо състезание · възрастни | 46 |
+| 17 | Европейска математическа купа · младша възраст | 0 |
+| 18 | Европейска математическа купа · старша възраст | 0 |
 
-57,412 problem and collection pairs across 16 collections.
+57,412 problem and collection pairs across 18 collections.
