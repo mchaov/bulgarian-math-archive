@@ -4,7 +4,7 @@ The early papers have a single audience. The organizer's account identifies grad
 
 ## Evidence to look for
 
-Find the papers corresponding to the 500 answers from 2001, 2016, 2018, 2019, 2025 and 2026, the online grade 3–4 question 20 from 2020 and the six incomplete statements from 1994, 2007, 2008, 2009 and 2012. Preserve the documented exception for grade 5–6 question 19 in 2002. The organizer prints Х outside the choice set and the identified mirror gives В.
+Find the papers corresponding to the 500 answers from 2001, 2016, 2018, 2019, 2025 and 2026. The [Klasirane index](https://klasirane.com/competitions/CHH/All) also supplies grading material for 2016, 2018 and 2019. For 2020 grades 3–4, the key distinguishes the printed and online versions of question 20. Recover the online statement before applying its answer. Check the remaining incomplete statements and choices in CH-1994-MAIN-10-12 № 94–23, CH-2007-MAIN-11-12 № 17, CH-2008-MAIN-11-12 № 19, CH-2009-MAIN-2 № 5, CH-2009-MAIN-5-6 № 4, CH-2012-MAIN-7-8 № 25. Preserve the documented exception for grade 5–6 question 19 in 2002. The organizer prints Х outside the choice set and the identified mirror gives В.
 
 ## Where to check
 
