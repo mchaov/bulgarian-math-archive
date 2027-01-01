@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 477 papers and 2,925 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 31 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 33 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -55,6 +55,8 @@ The [review queue](tracking.json) contains 477 papers and 2,925 known positions.
 - IMO · initial check · <https://klasirane.com/competitions/IMO/All>
 - NSCHP · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NSTM · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
+- KZ · initial check · <https://klasirane.com/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3>
+- KZ · initial check · <https://klasirane.com/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3>
 
 ## Queued documents
 
@@ -63,6 +65,118 @@ The [review queue](tracking.json) contains 477 papers and 2,925 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
+- KZ · 2026 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2026/3%20%D0%BA%D0%BB/probs>
+- KZ · 2026 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2026/3%20%D0%BA%D0%BB/sol>
+- KZ · 2026 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2026/4%20%D0%BA%D0%BB/probs>
+- KZ · 2026 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2026/4%20%D0%BA%D0%BB/sol>
+- KZ · 2026 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2026/5%20%D0%BA%D0%BB/probs>
+- KZ · 2026 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2026/5%20%D0%BA%D0%BB/sol>
+- KZ · 2026 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2026/6%20%D0%BA%D0%BB/probs>
+- KZ · 2026 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2026/6%20%D0%BA%D0%BB/sol>
+- KZ · 2026 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2026/7%20%D0%BA%D0%BB/probs>
+- KZ · 2026 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2026/7%20%D0%BA%D0%BB/sol>
+- KZ · 2026 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2026/8%20%D0%BA%D0%BB/probs>
+- KZ · 2026 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2026/9%20%D0%BA%D0%BB/probs>
+- KZ · 2026 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2026/10%20%D0%BA%D0%BB/probs>
+- KZ · 2026 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2026/11%2B%20%D0%BA%D0%BB/probs>
+- KZ · 2026 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2026/3%20%D0%BA%D0%BB/probs>
+- KZ · 2026 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2026/3%20%D0%BA%D0%BB/sol>
+- KZ · 2026 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2026/4%20%D0%BA%D0%BB/probs>
+- KZ · 2026 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2026/4%20%D0%BA%D0%BB/sol>
+- KZ · 2026 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2026/5%20%D0%BA%D0%BB/probs>
+- KZ · 2026 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2026/5%20%D0%BA%D0%BB/sol>
+- KZ · 2026 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2026/6%20%D0%BA%D0%BB/probs>
+- KZ · 2026 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2026/6%20%D0%BA%D0%BB/sol>
+- KZ · 2026 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2026/7%20%D0%BA%D0%BB/probs>
+- KZ · 2026 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2026/7%20%D0%BA%D0%BB/sol>
+- KZ · 2026 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2026/8%20%D0%BA%D0%BB/probs>
+- KZ · 2026 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2026/9%20%D0%BA%D0%BB/probs>
+- KZ · 2026 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2026/10%20%D0%BA%D0%BB/probs>
+- KZ · 2026 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2026/11%2B%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2025/3%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2025/3%20%D0%BA%D0%BB/sol>
+- KZ · 2025 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2025/4%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2025/4%20%D0%BA%D0%BB/sol>
+- KZ · 2025 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2025/5%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2025/5%20%D0%BA%D0%BB/sol>
+- KZ · 2025 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2025/6%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2025/6%20%D0%BA%D0%BB/sol>
+- KZ · 2025 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2025/7%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2025/7%20%D0%BA%D0%BB/sol>
+- KZ · 2025 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2025/8%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2025/9%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2025/10%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2025/11%2B%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2025/3%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2025/3%20%D0%BA%D0%BB/sol>
+- KZ · 2025 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2025/4%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2025/4%20%D0%BA%D0%BB/sol>
+- KZ · 2025 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2025/5%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2025/5%20%D0%BA%D0%BB/sol>
+- KZ · 2025 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2025/6%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2025/6%20%D0%BA%D0%BB/sol>
+- KZ · 2025 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2025/7%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2025/7%20%D0%BA%D0%BB/sol>
+- KZ · 2025 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2025/8%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2025/9%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2025/10%20%D0%BA%D0%BB/probs>
+- KZ · 2025 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2025/11%2B%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2024/3%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2024/3%20%D0%BA%D0%BB/sol>
+- KZ · 2024 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2024/4%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2024/4%20%D0%BA%D0%BB/sol>
+- KZ · 2024 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2024/5%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2024/5%20%D0%BA%D0%BB/sol>
+- KZ · 2024 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2024/6%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2024/6%20%D0%BA%D0%BB/sol>
+- KZ · 2024 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2024/7%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2024/7%20%D0%BA%D0%BB/sol>
+- KZ · 2024 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2024/8%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2024/9%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2024/10%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2024/11%2B%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2024/3%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2024/3%20%D0%BA%D0%BB/sol>
+- KZ · 2024 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2024/4%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2024/4%20%D0%BA%D0%BB/sol>
+- KZ · 2024 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2024/5%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2024/5%20%D0%BA%D0%BB/sol>
+- KZ · 2024 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2024/6%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2024/6%20%D0%BA%D0%BB/sol>
+- KZ · 2024 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2024/7%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2024/7%20%D0%BA%D0%BB/sol>
+- KZ · 2024 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2024/8%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2024/9%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2024/10%20%D0%BA%D0%BB/probs>
+- KZ · 2024 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2024/11%2B%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2023/3%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2023/3%20%D0%BA%D0%BB/sol>
+- KZ · 2023 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2023/4%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2023/4%20%D0%BA%D0%BB/sol>
+- KZ · 2023 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2023/5%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2023/5%20%D0%BA%D0%BB/sol>
+- KZ · 2023 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2023/6%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2023/6%20%D0%BA%D0%BB/sol>
+- KZ · 2023 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2023/7%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2023/7%20%D0%BA%D0%BB/sol>
+- KZ · 2023 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2023/8%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2023/9%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2023/10%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · FIRST · <https://klasirane.com/api/competitions/KZ/1-1%20%D0%BA%D1%80%D1%8A%D0%B3/2023/11%2B%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2023/3%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2023/3%20%D0%BA%D0%BB/sol>
+- KZ · 2023 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2023/4%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2023/4%20%D0%BA%D0%BB/sol>
+- KZ · 2023 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2023/5%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2023/5%20%D0%BA%D0%BB/sol>
+- KZ · 2023 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2023/6%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2023/6%20%D0%BA%D0%BB/sol>
+- KZ · 2023 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2023/7%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2023/7%20%D0%BA%D0%BB/sol>
+- KZ · 2023 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2023/8%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2023/9%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2023/10%20%D0%BA%D0%BB/probs>
+- KZ · 2023 · SECOND · <https://klasirane.com/api/competitions/KZ/2-2%20%D0%BA%D1%80%D1%8A%D0%B3/2023/11%2B%20%D0%BA%D0%BB/probs>
 
 ## Hosts awaiting approval
 
