@@ -43,6 +43,7 @@ Select the competition for the research brief or the paper count for its registe
 | [MB · Конкурс „Минко Балкански“](competitions/MB.md) | active | [28](../sources/papers/MB.json) | 1998–2025 | 120 | 0 | 0 | 0 | 0 | — |
 | [JBMO · Младежка Балканиада по математика](competitions/JBMO.md) | active | [75](../sources/papers/JBMO.json) | 2006–2026 | 228 | 0 | 0 | 0 | 19 | — |
 | [MZP · Математически звезди](competitions/MZP.md) | active | [135](../sources/papers/MZP.json) | 2005–2008, 2010–2013, 2017–2021 | 674 | 18 | 2 | 0 | 43 | — |
+| [OBLK · Областен математически турнир – Кърджали](competitions/OBLK.md) | active | [0](../sources/papers/OBLK.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
