@@ -313,6 +313,85 @@
       "images": [],
       "answer": "486",
       "solution": "В допустима пермутация на числата до n − 1 поставяме n накрая, непосредствено пред n − 1 или непосредствено пред n − 2. Това са всички възможности, а при изтриване на n получаваме отново допустима пермутация. Започваме от двете пермутации на 1 и 2. След пет увеличения броят е 2·3⁵ = 486."
+    },
+    {
+      "id": "JBMO-2023-FINAL-01",
+      "title": "Факториели и степени на 5",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – факториели и степени на 5",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички двойки положителни цели числа (a, b), за които a! + b и b! + a са степени на 5.",
+      "responseType": "written",
+      "images": [],
+      "answer": "(1, 4), (4, 1) и (5, 5).",
+      "solution": "Да приемем b ≤ a. При равенство a((a − 1)! + 1) е степен на 5. Значи a е степен на 5, но при a > 5 вторият множител е по-голям от 1 и не се дели на 5. Остава a = 5. При b = 1 числата a + 1 и a! + 1 налагат a = 4, понеже за a ≥ 5 второто не се дели на 5. Ако 1 < b < a, от b(a!/b + 1) следва, че b е степен на 5. При b > 5 множителят a!/b е кратен на 5, затова b = 5. Тогава 5 ∣ a и a ≥ 10, така че a! + 5 е по-голямо от 5, но не се дели на 25. Връщаме и симетричната двойка."
+    },
+    {
+      "id": "JBMO-2023-FINAL-02",
+      "title": "Равенство при три различни знаменателя",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – равенство при три различни знаменателя",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "За неотрицателни реални числа x, y, z, не всички нули, докажете, че (2x² − x + y + z)/(x + y² + z²) + (2y² + x − y + z)/(x² + y + z²) + (2z² + x + y − z)/(x² + y² + z) ≥ 3. Намерете всички тройки (x, y, z), при които има равенство.",
+      "responseType": "written",
+      "images": [],
+      "answer": "(t, t, t) за t > 0 и всички пермутации на (t, t, 1 − t) за 0 ≤ t ≤ 1.",
+      "solution": "Нека знаменателите са A, B и C. Като прибавим по 2 към всяка дроб, получаваме общ числител A + B + C. По Коши (A + B + C)(1/A + 1/B + 1/C) ≥ 9. След изваждане на 6 получаваме твърдението. Равенство има при A = B = C, т.е. за всяка двойка променливи те са равни или дават сбор 1. Ако не са и трите равни, две съвпадат и третата ги допълва до 1."
+    },
+    {
+      "id": "JBMO-2023-FINAL-03",
+      "title": "Игра със сборове по редове и стълбове",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – игра със сборове по редове и стълбове",
+      "problemTypes": [
+        "B5",
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Алиса и Боб играят върху празна таблица 100 × 100. Редуват се, като започва Алиса. На ход играчът избира още неизползвано цяло число от 1 до 100² и го записва в празна клетка. Когато таблицата се запълни, резултатът на Алиса е най-големият от сборовете по редове, а на Боб е най-големият от сборовете по стълбове. Печели играчът с по-висок резултат, а при равенство никой не печели. Има ли играч с печеливша стратегия и кой е той?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Боб има печеливша стратегия.",
+      "solution": "Боб сдвоява клетките във всеки ред по съседни стълбове (1, 2), (3, 4) и т.н., но в последния ред заменя първите две двойки с (1, 3) и (2, 4). На число j отговаря с 10001 − j в другата клетка от двойката. Така всеки ред има сбор 50 · 10001. Ако Боб не спечели, от общия сбор следва, че и всички стълбове имат точно този сбор. Тогава първите две клетки в последния ред дават сбор 10001, но първата и третата също. Това повтаря число, което е невъзможно."
+    },
+    {
+      "id": "JBMO-2023-FINAL-04",
+      "title": "Окръжност през два центъра и среда на отсечка",
+      "type": "geometry",
+      "topic": "Планиметрия – окръжност през два центъра и среда на отсечка",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В остроъгълния триъгълник ABC с център на описаната окръжност O точката D е петата на височината от A към BC, а M е средата на OD. Нека Oᵦ и O꜀ са центровете на описаните окръжности на △AOC и △AOB съответно. Ако AO = AD, докажете, че A, Oᵦ, M и O꜀ лежат на една окръжност.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2023-FINAL-04.png",
+          "role": "solution",
+          "width": 951,
+          "height": 1106,
+          "alt": "Точката T е пресечната точка на трите симетрали в △AOD."
+        }
+      ],
+      "answer": "A, Oᵦ, M и O꜀ лежат на една окръжност.",
+      "solution": "Нека Mᵦ и M꜀ са средите на AC и AB. Те и M лежат на окръжността с диаметър AO, защото AM ⟂ OD. Правите AM, OᵦO꜀ и MᵦM꜀ са симетралите на OD, AO и AD и се пресичат в T. Освен това Mᵦ, M꜀, Oᵦ, O꜀ са на една окръжност. Действително ∠M꜀MᵦOᵦ = 90° + ∠ACB = 90° + ∠AOB/2 = ∠M꜀O꜀Oᵦ по модул 180°, като използваме MᵦM꜀ ∥ BC, MᵦOᵦ ⟂ AC и симетралите през O꜀. При съвпадение на съответните точки равенството на произведенията следва пряко. От степента на T получаваме TA · TM = TMᵦ · TM꜀ = TOᵦ · TO꜀, което доказва твърдението.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2023-FINAL-04.png"
+          ]
+        }
+      ]
     }
   ],
   "appearances": [
@@ -858,6 +937,114 @@
             "solution"
           ],
           "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-FINAL-01",
+      "paperId": "JBMO-2023-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2023/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dc7c5813f105397664987a6c84ded47526d9bee093927f70ddfb84aa1788da59"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2023/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "236d72650d613ac08a8955074cac081f9bfda7893224bcc27edb914c9573881f"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-FINAL-02",
+      "paperId": "JBMO-2023-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2023/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dc7c5813f105397664987a6c84ded47526d9bee093927f70ddfb84aa1788da59"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2023/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "236d72650d613ac08a8955074cac081f9bfda7893224bcc27edb914c9573881f"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-FINAL-03",
+      "paperId": "JBMO-2023-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2023/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dc7c5813f105397664987a6c84ded47526d9bee093927f70ddfb84aa1788da59"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 3",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2023/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "236d72650d613ac08a8955074cac081f9bfda7893224bcc27edb914c9573881f"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-FINAL-04",
+      "paperId": "JBMO-2023-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2023/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dc7c5813f105397664987a6c84ded47526d9bee093927f70ddfb84aa1788da59"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 4–5",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2023/7-8%20%D0%BA%D0%BB/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "236d72650d613ac08a8955074cac081f9bfda7893224bcc27edb914c9573881f"
         }
       ]
     }

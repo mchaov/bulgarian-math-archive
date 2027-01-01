@@ -1,0 +1,246 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "JBMO",
+  "year": 2015,
+  "problems": [
+    {
+      "id": "JBMO-2015-FINAL-01",
+      "title": "Квадрати на прости числа",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – квадрати на прости числа",
+      "problemTypes": [
+        "A5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички прости числа a, b, c и цели положителни числа k, които удовлетворяват равенството a² + b² + 16c² = 9k² + 1.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2015-FINAL-01.png",
+          "role": "solution",
+          "width": 1191,
+          "height": 285,
+          "alt": "Възможни остатъци по модул 3 на квадратите на a, b и c и на техния сбор."
+        }
+      ],
+      "answer": "(a, b, c, k) = (37, 3, 3, 13), (17, 3, 3, 7), (3, 37, 3, 13), (3, 17, 3, 7) или (3, 3, 2, 3).",
+      "solution": "По модул 3 получаваме a² + b² + c² ≡ 1. Всеки квадрат има остатък 0 или 1, затова точно две от простите числа са равни на 3. При a = b = 3 следва (3k − 4c)(3k + 4c) = 17. Множителите са 1 и 17, откъдето c = 2, k = 3. При a = c = 3 имаме (3k − b)(3k + b) = 152. Двата множителя са положителни с еднаква четност, т.е. са 2 и 76 или 4 и 38. Така (b, k) = (37, 13) или (17, 7). Разменяме a и b за другите две решения.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2015-FINAL-01.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2015-FINAL-02",
+      "title": "Минимум на сбор от три дроби",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – минимум на сбор от три дроби",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b, c са положителни реални числа, за които a + b + c = 3. Намерете най-малката стойност на \\(A=\\frac{2-a^3}{a}+\\frac{2-b^3}{b}+\\frac{2-c^3}{c}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "3 при a = b = c = 1.",
+      "solution": "Замествайки \\(a^2+b^2+c^2=9-2(ab+bc+ca)\\), получаваме \\(A=2(ab+bc+ca)(1+1/(abc))-9\\). От \\((x+y+z)^2\\ge3(xy+yz+zx)\\) за x = ab, y = bc, z = ca следва \\((ab+bc+ca)^2\\ge3abc(a+b+c)=9abc\\). Значи \\(ab+bc+ca\\ge3\\sqrt{abc}\\). Освен това \\(1+1/(abc)\\ge2/\\sqrt{abc}\\). Умножаваме и получаваме A ≥ 2·6 − 9 = 3. Равенство има точно за a = b = c = 1."
+    },
+    {
+      "id": "JBMO-2015-FINAL-03",
+      "title": "Два равни ъгъла в остроъгълен триъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – два равни ъгъла в остроъгълен триъгълник",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABC е остроъгълен триъгълник, а правите ℓ₁ и ℓ₂ са перпендикулярни на AB съответно през точките A и B. Нека M е средата на страната AB, а перпендикулярите от M към правите AC и BC пресичат ℓ₁ и ℓ₂ съответно в точките E и F. Ако D е пресечната точка на правите EF и MC, докажете, че ∠ADB = ∠EMF.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2015-FINAL-03.png",
+          "role": "solution",
+          "width": 864,
+          "height": 534,
+          "alt": "Точките E, F върху перпендикулярите през A и B, петите H, G и пресечната точка D на EF и MC."
+        }
+      ],
+      "answer": "∠ADB = ∠EMF.",
+      "solution": "Нека H = ME ∩ AC и G = MF ∩ BC. От подобието на MHA и MAE и аналогично при B получаваме MH·ME = MA² = MB² = MG·MF. Следователно E, H, G, F лежат на една окръжност и ∠FEH = ∠HGM. Понеже CHMG също е вписан четириъгълник, ∠CMH = ∠HGC. Значи ∠FEH + ∠CMH = ∠HGM + ∠HGC = 90° и CM ⟂ EF. От вписаните четириъгълници FDMB и EAMD следва ∠DFM = ∠DBM и ∠DEM = ∠DAM. Затова EMF и ADB са подобни и ∠EMF = ∠ADB.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2015-FINAL-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2015-FINAL-04",
+      "title": "Игра с L-форми",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – игра с L-форми",
+      "problemTypes": [
+        "B5",
+        "C4"
+      ],
+      "isWordProblem": true,
+      "statement": "L-форма е една от следните четири фигури, всяка от които е съставена от три единични квадратчета. Дадени са неограничен брой L-форми и дъска 5 × 5, съставена от 25 единични квадратчета. Нека k ≤ 25 е цяло положително число. Двама играчи A и B играят на следната игра: започвайки с A и редувайки се, те отбелязват по едно неотбелязано преди това единично квадратче. Играта завършва, когато двамата играчи отбележат общо k единични квадратчета. Едно разполагане на L-форми върху неотбелязани единични квадратчета се нарича добро, ако L-формите не се застъпват и всяка от тях покрива точно три неотбелязани единични квадратчета от дъската. B печели, ако при всяко добро разполагане на L-форми поне три неотбелязани единични квадратчета остават непокрити. Намерете най-малката стойност на k, за която B има печеливша стратегия.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2015-FINAL-04.png",
+          "role": "question",
+          "width": 579,
+          "height": 141,
+          "alt": "Четирите положения на L-форма от три единични квадратчета."
+        },
+        {
+          "assetId": "JBMO-2015-FINAL-04-2.png",
+          "role": "solution",
+          "width": 375,
+          "height": 363,
+          "alt": "Осем L-форми покриват цялата дъска без горното ляво квадратче, означено с X."
+        },
+        {
+          "assetId": "JBMO-2015-FINAL-04-3.png",
+          "role": "solution",
+          "width": 333,
+          "height": 327,
+          "alt": "Петте квадратчета, номерирани от 1 до 5 в долния десен ъгъл за стратегията на B."
+        }
+      ],
+      "answer": "k = 4",
+      "solution": "При k = 1 играчът A отбелязва горния ляв ъгъл и използва покритието от първия чертеж към решението. При k = 2 пропуска формата, върху която B е отбелязал квадратче, и оставя само две свободни квадратчета. При k = 3 вторият ход на A е в същата пропусната форма и остава само едно свободно квадратче. При k = 4 трябва да се покрият всичките 21 свободни квадратчета, за да не спечели B. Завъртаме дъската така, че първият ход на A да е извън долните два реда. В означенията на втория чертеж B отбелязва 1. Ако A не отбележи 2, 3 или 4, B отбелязва 3 и квадратче 2 не може да се покрие. Ако A отбележи 2, B отбелязва 5 и не може да се покрие 3. Ако A отбележи 3 или 4, B отбелязва другото и оставя 2 непокриваемо. При всяко разполагане остават поне три непокрити квадратчета, защото броят им се дели на 3.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2015-FINAL-04-2.png",
+            "JBMO-2015-FINAL-04-3.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "JBMO-2015-FINAL-01",
+      "paperId": "JBMO-2015-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2015/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2158fc78146193fbf89cdd5134e13d387a4c062e35a752ab1516e94ce50e1b58"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2015/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "26e6b599c0e18023eb5e5298d955b01ba96d03ce54528b58fa01c2e2f5c1ea30"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2015-FINAL-02",
+      "paperId": "JBMO-2015-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2015/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2158fc78146193fbf89cdd5134e13d387a4c062e35a752ab1516e94ce50e1b58"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2015/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "26e6b599c0e18023eb5e5298d955b01ba96d03ce54528b58fa01c2e2f5c1ea30"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2015-FINAL-03",
+      "paperId": "JBMO-2015-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2015/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2158fc78146193fbf89cdd5134e13d387a4c062e35a752ab1516e94ce50e1b58"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2015/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "26e6b599c0e18023eb5e5298d955b01ba96d03ce54528b58fa01c2e2f5c1ea30"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2015-FINAL-04",
+      "paperId": "JBMO-2015-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2015/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2158fc78146193fbf89cdd5134e13d387a4c062e35a752ab1516e94ce50e1b58"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2015/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "26e6b599c0e18023eb5e5298d955b01ba96d03ce54528b58fa01c2e2f5c1ea30"
+        }
+      ]
+    }
+  ]
+}

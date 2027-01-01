@@ -130,6 +130,86 @@
       "images": [],
       "answer": "\\(3+\\frac{1}{224}\\).",
       "solution": "Избираме 224 числа, равни на 3, и 448 числа, равни на \\(3+1/224\\). Сборът е 2018. Представяме \\(n=224q+r\\) с \\(0\\le q\\le2\\) и \\(1\\le r\\le224\\). Избираме r тройки и 224q числа от втория вид, с което получаваме цял сбор.\n\nАко \\(a_{672}<3+1/224\\), по условие има 224 числа с цял сбор, по-малък от \\(224(3+1/224)=673\\), т.е. най-много 672. Сборът на останалите е под \\(448(3+1/224)=1346\\). Така общият сбор би бил под 2018, което е невъзможно."
+    },
+    {
+      "id": "JBMO-2018-FINAL-01",
+      "title": "Разлика на пети степени",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – разлика на пети степени",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички двойки (m, n) от цели числа, за които m⁵ − n⁵ = 16mn.",
+      "responseType": "written",
+      "images": [],
+      "answer": "(0, 0) и (−2, 2).",
+      "solution": "Ако едно от числата е нула, и двете са нула. Иначе пишем m = da, n = db с d = НОД(|m|, |n|) и взаимно прости a, b. Получаваме d³(a⁵ − b⁵) = 16ab. Понеже a и b са взаимно прости, и двете делят d³, значи d³ = abr с цяло r и r(a⁵ − b⁵) = 16. Ако някое от |a|, |b| е поне 2, разликата на различните пети степени е по абсолютна стойност поне 2⁵ − 1⁵ = 31. Остава a и b да са 1 и −1. Понеже ab < 0, имаме a < b, следователно a = −1, b = 1 и d³ = 8. Проверяваме, че (−2, 2) е решение."
+    },
+    {
+      "id": "JBMO-2018-FINAL-02",
+      "title": "Различни цифри във всеки разред",
+      "type": "extrema",
+      "topic": "Комбинации и разположения – различни цифри във всеки разред",
+      "problemTypes": [
+        "D2",
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са n трицифрени числа със следните свойства: (1) Никое число не съдържа цифрата 0. (2) Сборът от цифрите на всяко число е 9. (3) Всеки две числа имат различна цифра на единиците. (4) Всеки две числа имат различна цифра на десетиците. (5) Всеки две числа имат различна цифра на стотиците. Намерете най-голямата възможна стойност на n.",
+      "responseType": "written",
+      "images": [],
+      "answer": "5",
+      "solution": "Трицифрените числа без нула и със сбор на цифрите 9 са 28, защото избираме две от осемте междини между девет единици, за да ги разделим на три непразни групи. Ако изберем число с цифри a, b, c, изключваме a + b − 2 други числа със същата цифра c на единиците, a + c − 2 със същите десетици и b + c − 2 със същите стотици. Това са общо 12 различни числа, защото две съвпадащи цифри по места определят и третата. Едно неизбрано число се изключва най-много три пъти, затова n + 12n/3 ≤ 28, т.е. n ≤ 5. Пример са 144, 252, 315, 423, 531."
+    },
+    {
+      "id": "JBMO-2018-FINAL-03",
+      "title": "Циклична система с рационални числа",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – циклична система с рационални числа",
+      "problemTypes": [
+        "E1",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека k > 1 и n > 2018 са естествени числа, като n е нечетно. Ненулевите рационални числа \\(x_1,x_2,\\ldots,x_n\\) са не всичките равни и изпълняват условията \\(x_1+\\frac{k}{x_2}=x_2+\\frac{k}{x_3}=x_3+\\frac{k}{x_4}=\\cdots=x_{n-1}+\\frac{k}{x_n}=x_n+\\frac{k}{x_1}\\). а) Изразете произведението \\(x_1x_2\\ldots x_n\\) чрез k и n. б) Намерете най-малкото k, за което съществуват \\(n,x_1,x_2,\\ldots,x_n\\), изпълняващи дадените условия.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) \\(\\pm k^{(n-1)/2}\\sqrt{k}\\). б) 4.",
+      "solution": "При циклична номерация равенството на два съседни члена би довело до равенство на всички. От условието \\(x_i-x_{i+1}=k(x_{i+1}-x_{i+2})/(x_{i+1}x_{i+2})\\). Умножаваме n-те равенства и съкращаваме ненулевите разлики. Така \\((x_1\\cdots x_n)^2=k^n\\). Двата знака са възможни чрез смяна на знаците на всички членове, защото n е нечетно. Произведението е рационално, затова \\(\\sqrt{k}\\) е рационално и k е точен квадрат. Следователно k ≥ 4. За k = 4 нека n = 2019 и \\(x_{3j}=4,\\ x_{3j-1}=1,\\ x_{3j-2}=-2\\) за j = 1, 2, …, 673. Всяка от дадените суми е равна на 2."
+    },
+    {
+      "id": "JBMO-2018-FINAL-04",
+      "title": "Отражения на върхове и обща точка",
+      "type": "geometry",
+      "topic": "Планиметрия – отражения на върхове и обща точка",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Триъгълникът ABC е остроъгълен и A′, B′, C′ са симетричните точки на A, B и C съответно при отражение относно BC, CA и AB. Описаните окръжности за триъгълниците ABB′ и ACC′ се пресичат за втори път в точка A₁. По аналогичен начин дефинираме точки B₁ и C₁. Докажете, че правите AA₁, BB₁ и CC₁ се пресичат в една точка.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2018-FINAL-04.png",
+          "role": "solution",
+          "width": 960,
+          "height": 813,
+          "alt": "Описаните окръжности на ABB′ и ACC′, центровете O₁ и O₂ и общата хорда AA₁."
+        }
+      ],
+      "answer": "Общата точка е центърът O на описаната около ABC окръжност.",
+      "solution": "Нека O₁ и O₂ са центровете на описаните окръжности на ABB′ и ACC′. Симетралата на BB′ е AC, така че O₁ лежи на AC и на симетралата на AB. Аналогично O₂ лежи на AB и на симетралата на AC. Следователно OO₁ ⟂ AO₂ и OO₂ ⟂ AO₁, т.е. O е ортоцентърът на AO₁O₂. Значи AO ⟂ O₁O₂. Общата хорда AA₁ също е перпендикулярна на O₁O₂ и минава през A, затова съдържа O. Аналогично BB₁ и CC₁ минават през O.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2018-FINAL-04.png"
+          ]
+        }
+      ]
     }
   ],
   "appearances": [
@@ -346,6 +426,114 @@
             "solution"
           ],
           "documentId": "2ba78907c349fce123f1005e3b0ae5b1d0195610fc0d4030b150c73f2c319e2e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2018-FINAL-01",
+      "paperId": "JBMO-2018-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2018/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1063c521c835d4c94b0021cd058db5649bfc6e2bbb33b990551c781648457b41"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2018/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "62c7e7e711642590291cf209102a6a63613c5fb5b8847df3aed3632ee35f657c"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2018-FINAL-02",
+      "paperId": "JBMO-2018-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2018/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1063c521c835d4c94b0021cd058db5649bfc6e2bbb33b990551c781648457b41"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2018/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "62c7e7e711642590291cf209102a6a63613c5fb5b8847df3aed3632ee35f657c"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2018-FINAL-03",
+      "paperId": "JBMO-2018-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2018/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1063c521c835d4c94b0021cd058db5649bfc6e2bbb33b990551c781648457b41"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 3",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2018/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "62c7e7e711642590291cf209102a6a63613c5fb5b8847df3aed3632ee35f657c"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2018-FINAL-04",
+      "paperId": "JBMO-2018-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2018/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1063c521c835d4c94b0021cd058db5649bfc6e2bbb33b990551c781648457b41"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 4",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2018/7-8%20%D0%BA%D0%BB/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "62c7e7e711642590291cf209102a6a63613c5fb5b8847df3aed3632ee35f657c"
         }
       ]
     }

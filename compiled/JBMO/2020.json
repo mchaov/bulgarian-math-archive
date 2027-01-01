@@ -126,6 +126,85 @@
       "images": [],
       "answer": "40.",
       "solution": "Нека a ≥ b са дължините на две съседни страни и a = bq + r, където 0 ≤ r < b. Тогава a + b = (q + 1)b + r ≥ 2(r + 1) + r = 3r + 2. След сумиране по всички върхове получаваме 4040 ≥ 3 · 1320 + 2n и n ≤ 40. Равенство се достига с редуващи се страни 67 и 34. Например поставяме ги последователно по 40-те посоки на страните на правилен 40-ъгълник. Противоположните вектори се компенсират и във всеки връх остатъкът е 33."
+    },
+    {
+      "id": "JBMO-2020-FINAL-01",
+      "title": "Числа и реципрочните им в две равенства",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – числа и реципрочните им в две равенства",
+      "problemTypes": [
+        "E2",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички тройки реални числа (a, b, c), за които a + b + c = 1/a + 1/b + 1/c и a² + b² + c² = 1/a² + 1/b² + 1/c².",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всички пермутации на (t, 1/t, 1) и (t, 1/t, −1) за реално t ≠ 0.",
+      "solution": "С едновременна смяна на знаците можем да приемем abc > 0. Нека S = a + b + c, P = ab + bc + ca. Първото уравнение дава S = P/(abc), а като го повдигнем на квадрат и извадим второто, получаваме P = S/(abc). Ако едното е нула, то и другото е нула и a² + b² + c² = 0, невъзможно. Следователно abc = 1, S = P и (a − 1)(b − 1)(c − 1) = 0. Едното число е 1, а другите две са реципрочни. Връщаме и противоположните знаци."
+    },
+    {
+      "id": "JBMO-2020-FINAL-02",
+      "title": "Допирателна и диаметрално противоположна точка",
+      "type": "geometry",
+      "topic": "Планиметрия – допирателна и диаметрално противоположна точка",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABC е правоъгълен триъгълник с ∠BAC = 90° и E е петата на перпендикуляра от A към BC. На правата AB е взета точка Z ≠ A с AB = BZ. Описаната около △AEZ окръжност (c) пресича ZC повторно в D, а F е диаметрално противоположната точка на D в (c). Правите FE и CZ се пресичат в P. Допирателната към (c) в Z пресича PA в T. Докажете, че T, E, B и Z лежат на една окръжност.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2020-FINAL-02.png",
+          "role": "solution",
+          "width": 906,
+          "height": 1065,
+          "alt": "Окръжността през A, E и Z с диаметър DF и допирателните през T."
+        }
+      ],
+      "answer": "T, E, B и Z лежат на една окръжност.",
+      "solution": "Понеже ∠EDC = ∠EAB = ∠BCA и ∠FED = 90°, получаваме ∠EPD = ∠EAC. Следователно E, A, C, P са на една окръжност, ∠CPA = 90° и PB = AB = BZ. От ∠EPD = ∠EBA следва, че P, E, B, Z са на една окръжност. Сега ∠PAE = ∠PCE = ∠ZPB − ∠PBE = ∠PZB − ∠PZE = ∠EZB. Значи PA е допирателна в A и TA = TZ. Тогава ∠PTZ = 180° − 2∠TAB = 2∠PZB = ∠PBA, т.е. T също лежи на (PEBZ).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2020-FINAL-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2020-FINAL-03",
+      "title": "Игра с поредни числа и съставен сбор",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – игра с поредни числа и съставен сбор",
+      "problemTypes": [
+        "B5",
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Алиса избира множество A = {1, 2, …, n} за естествено число n ≥ 2. Започвайки с Боб, двамата се редуват да избират по едно число от A. Боб започва с произволно число. Всяко следващо трябва да не е избирано досега и да се различава с 1 от някое вече избрано число. Играта завършва, когато всички числа са избрани. Алиса печели, ако сборът на избраните от нея числа е съставен. В противен случай печели Боб. Кой има печеливша стратегия?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Алиса, например при n = 8.",
+      "solution": "Алиса избира n = 8. Следните редове задават отговорите ѝ при всички възможни ходове на Боб. Цифрите са последователните ходове, започвайки с Боб.\n12345678, 23145678, 23415678, 32145678, 32451678, 32456178, 45362178, 45367821, 45673218, 45673281, 45678321, 54321678, 54326718, 54326781, 54632178, 54637821, 67543821, 67548321, 67854321, 76854321, 76584321, 87654321.\nСборът на цифрите на четни места във всеки ред е четно число над 2 или е 15 или 21."
+    },
+    {
+      "id": "JBMO-2020-FINAL-04",
+      "title": "Просто число от разлика на две степени",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – просто число от разлика на две степени",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички двойки прости числа (p, q), за които 1 + (p^q − q^p)/(p + q) е просто число.",
+      "responseType": "written",
+      "images": [],
+      "answer": "(2, 5).",
+      "solution": "Нека числото е r. Имаме p ≠ q и p^q − q^p = (r − 1)(p + q). От малката теорема на Ферма по модул p получаваме p ∣ rq, т.е. r = p. Ако p е нечетно, по модул q получаваме q ∣ p − 2, т.е. q < p. Но q^p ≡ 1 (mod p − 1), така че редът на q по модул p − 1 дели p и е по-малък от p. Следователно той е 1 и p − 1 дели q − 1, противоречие. Остава p = 2 и 2^q = q² + q + 2. За q ≥ 6 лявата страна е по-голяма по индукция, а от по-малките прости числа работи само 5."
     }
   ],
   "appearances": [
@@ -342,6 +421,114 @@
             "solution"
           ],
           "documentId": "feeed85c8551d127484afcb7e643746ba8500e0767efae923b05c18aaa346d54"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2020-FINAL-01",
+      "paperId": "JBMO-2020-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2020/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a03328a54607b0adf11edcdc31f7dc59230a0e71f6d5c7a5eebd365d8961e3c5"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2020/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "298e49bb3c49c41b00c11daf02590980ec6e6e7c86db731f46cc5106c5a760e6"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2020-FINAL-02",
+      "paperId": "JBMO-2020-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2020/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a03328a54607b0adf11edcdc31f7dc59230a0e71f6d5c7a5eebd365d8961e3c5"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2020/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "298e49bb3c49c41b00c11daf02590980ec6e6e7c86db731f46cc5106c5a760e6"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2020-FINAL-03",
+      "paperId": "JBMO-2020-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2020/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a03328a54607b0adf11edcdc31f7dc59230a0e71f6d5c7a5eebd365d8961e3c5"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 4",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2020/7-8%20%D0%BA%D0%BB/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "298e49bb3c49c41b00c11daf02590980ec6e6e7c86db731f46cc5106c5a760e6"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2020-FINAL-04",
+      "paperId": "JBMO-2020-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2020/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a03328a54607b0adf11edcdc31f7dc59230a0e71f6d5c7a5eebd365d8961e3c5"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 5",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2020/7-8%20%D0%BA%D0%BB/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "298e49bb3c49c41b00c11daf02590980ec6e6e7c86db731f46cc5106c5a760e6"
         }
       ]
     }

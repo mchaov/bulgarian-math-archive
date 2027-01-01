@@ -309,6 +309,85 @@
           ]
         }
       ]
+    },
+    {
+      "id": "JBMO-2026-FINAL-01",
+      "title": "Сума от три дроби с четвърти степени",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – сума от три дроби с четвърти степени",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b и c са положителни реални числа, за които a² + b² + c² ≥ 3. Докажете, че a⁴/(a² + 2b + 2c) + b⁴/(b² + 2c + 2a) + c⁴/(c² + 2a + 2b) ≥ 3/5.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Неравенството е вярно.",
+      "solution": "Нека t = a² + b² + c². От 2b ≤ b² + 1 и 2c ≤ c² + 1 получаваме, че първият знаменател е най-много t + 2. Същото важи за останалите. Следователно сумата е поне (a⁴ + b⁴ + c⁴)/(t + 2) ≥ t²/[3(t + 2)]. Последната дроб е поне 3/5, защото (t − 3)(5t + 6) ≥ 0."
+    },
+    {
+      "id": "JBMO-2026-FINAL-02",
+      "title": "Две условия за делимост на двойка числа",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – две условия за делимост на двойка числа",
+      "problemTypes": [
+        "A5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички двойки положителни цели числа (a, b), за които a + 1 дели b + 2 и b дели 2a².",
+      "responseType": "written",
+      "images": [],
+      "answer": "(2, 1), (3, 2), (3, 18) и (a, 2a) за всяко цяло a ≥ 1.",
+      "solution": "Ако b < a, то b = a − 1 и a − 1 дели 2, откъдето получаваме първите две двойки. Нека b ≥ a и kb = 2a². По модул a + 1 имаме −2k ≡ 2, затова 2k + 2 = p(a + 1). От k ≤ 2a следва 1 ≤ p ≤ 3. При p = 1 числото a − 1 = 2k дели 4a², следователно дели 4 и a е 3 или 5. Проверката оставя само (3, 18). При p = 2 имаме k = a и b = 2a. При p = 3 числото 3a + 1 = 2k дели 4a² и значи дели 4. Получената двойка (1, 1) не изпълнява първото условие."
+    },
+    {
+      "id": "JBMO-2026-FINAL-03",
+      "title": "Лампите на Аладин",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – лампите на Аладин",
+      "problemTypes": [
+        "B5",
+        "D3"
+      ],
+      "isWordProblem": true,
+      "statement": "Нека n ≥ 3 е цяло число. В кръг са разположени n цветни лампи. Всяко натискане на бутона на лампа сменя цвета ѝ в реда зелено → червено → синьо → зелено. В началото всички лампи са червени. На всеки ход Аладин избира лампа L, без да натиска бутона ѝ, натиска веднъж бутона на съседката ѝ по часовниковата стрелка и два пъти бутона на съседката ѝ обратно на часовниковата стрелка. За всяко n намерете най-големия брой лампи, които могат да светят едновременно в зелено след краен брой ходове.",
+      "responseType": "written",
+      "images": [],
+      "answer": "n при 3 ∣ n, n − 1 при нечетно n, неделимо на 3, и n − 2 при четно n, неделимо на 3.",
+      "solution": "Означаваме червено, синьо и зелено с 0, 1 и 2 по модул 3. Ходът прехвърля единица между две лампи през една. При нечетно n стъпката 2 обхожда всички лампи, а при четно n се получават два отделни цикъла с по n/2 лампи. Във всеки цикъл сумата остава 0 по модул 3. Всяко разпределение с такава сума е достижимо, защото можем да прехвърляме единици последователно по цикъла и да нагласяме всички цветове освен последния, който се определя от сумата. Значи при дължина, кратна на 3, всички лампи в цикъла стават зелени, а иначе точно една трябва да остане червена или синя."
+    },
+    {
+      "id": "JBMO-2026-FINAL-04",
+      "title": "Три окръжности и допирателна през вписания център",
+      "type": "geometry",
+      "topic": "Планиметрия – три окръжности и допирателна през вписания център",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В триъгълник ABC е изпълнено AB ≠ AC и I е центърът на вписаната му окръжност. Точките P и Q са вътрешни за триъгълника и PB = PC > QC = QB. Правите BP и CQ се пресичат в X. Правата AI е допирателна към описаната окръжност на триъгълника IPQ. Докажете, че описаните окръжности на триъгълниците ABQ, ACP и PQX имат обща точка.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2026-FINAL-04.png",
+          "role": "solution",
+          "width": 1342,
+          "height": 873,
+          "alt": "Продължението на AI минава през M, а окръжностите през A се пресичат повторно в R."
+        }
+      ],
+      "answer": "Трите окръжности имат обща точка.",
+      "solution": "Нека AB < AC, а M е второто сечение на AI с (ABC). Точките M, P, Q лежат на симетралата на BC. Понеже M е средата на дъгата BC, която не съдържа A, и AI е допирателна към (IPQ), имаме MB² = MI² = MP · MQ. Значи MB е допирателна към (BPQ). От ∠MBQ = ∠MPB получаваме ∠QBC + ∠PBC = 90° − ∠BAC/2. Нека R е второто сечение на (ABQ) и (ACP). Тогава ∠PXQ = ∠PBC + ∠QCB = 90° − ∠BAC/2. По вписаните ъгли ∠PRQ = ∠PCA + ∠ABQ = 180° − ∠BAC − ∠PBC − ∠QBC = ∠PXQ (по модул 180°). Следователно R е и на (PQX).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2026-FINAL-04.png"
+          ]
+        }
+      ]
     }
   ],
   "appearances": [
@@ -635,6 +714,118 @@
           "documentId": "2042aa8a1e57aaf86fdf659ee4e0b048e51be16729fa6262aa2705ba6ecf8036"
         }
       ]
+    },
+    {
+      "problemId": "JBMO-2026-FINAL-01",
+      "paperId": "JBMO-2026-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2026/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8e93ce032153f1b1cfb6dd95fc356cfe248fca7539c13ce8344a86c36ecb1bc9"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2026/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1529d68f9e0702f7a97b3fb31f4e5cf6baf7929448c5be7c03d621039a98dafc"
+        }
+      ],
+      "credit": "Сърбия · Младежка Балканиада по математика"
+    },
+    {
+      "problemId": "JBMO-2026-FINAL-02",
+      "paperId": "JBMO-2026-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2026/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8e93ce032153f1b1cfb6dd95fc356cfe248fca7539c13ce8344a86c36ecb1bc9"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2026/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1529d68f9e0702f7a97b3fb31f4e5cf6baf7929448c5be7c03d621039a98dafc"
+        }
+      ],
+      "credit": "Казахстан · Младежка Балканиада по математика"
+    },
+    {
+      "problemId": "JBMO-2026-FINAL-03",
+      "paperId": "JBMO-2026-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2026/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8e93ce032153f1b1cfb6dd95fc356cfe248fca7539c13ce8344a86c36ecb1bc9"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 3",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2026/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1529d68f9e0702f7a97b3fb31f4e5cf6baf7929448c5be7c03d621039a98dafc"
+        }
+      ],
+      "credit": "Албания · Младежка Балканиада по математика"
+    },
+    {
+      "problemId": "JBMO-2026-FINAL-04",
+      "paperId": "JBMO-2026-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2026/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8e93ce032153f1b1cfb6dd95fc356cfe248fca7539c13ce8344a86c36ecb1bc9"
+        },
+        {
+          "label": "Официален ключ, № 4, с. 4",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2026/7-8%20%D0%BA%D0%BB/sol#page=4",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1529d68f9e0702f7a97b3fb31f4e5cf6baf7929448c5be7c03d621039a98dafc"
+        }
+      ],
+      "credit": "България · Младежка Балканиада по математика"
     }
   ]
 }

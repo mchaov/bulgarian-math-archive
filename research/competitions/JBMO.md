@@ -23,3 +23,13 @@ The Klasirane KMBOM listing covers selection tests and tie-breaks. The printed d
 - The 2012 question file includes additional solutions on page 5. The proof of problem 1 confirms the parallel lines where the statement has a missing symbol.
 - The 2016 sheets have no paired official grading. Their independent solutions remain identified as such.
 - The second 2024 test uses the geometry question on the printed sheet and page 8 of the solutions. The authors explicitly reject the alternate problem on page 11 because it overlaps the senior Balkan Olympiad. The original booklet preserves that proposal.
+
+## International finals
+
+The [JBMO final papers](https://klasirane.com/competitions/JBMO/All) share the junior competition collection with the selection tests. The printed Bulgarian versions take precedence when available. Klasirane lists 28 finals from 1998 through 2026. There is no 2000 entry.
+
+- The two scans listed under 2001 print 2011. Problems 1 and 4 refer to 2001. The separately indexed 2011 questions differ. Confirm the date and edition before publishing either group.
+- The 2006 solution PDF includes individual results after the proofs. The four answers and diagrams cite the mathematical pages. The mixed PDF is excluded from the archive.
+- Only the first page of the 2010 question file belongs to this final. Page 2 is a separate grade 8 tournament. The 2011 listing lacks grading material.
+- The question sheet listed under 2014 repeats the 23 June 2013 paper. The 2014 solutions include the four actual questions. The 2019 Bulgarian sheet controls the domains in problems 1 and 3.
+- The final page of the 2026 solutions ends during problem 4. The conclusion follows the printed statement. The explanation includes an independent final step.

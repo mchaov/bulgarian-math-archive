@@ -124,6 +124,85 @@
       "images": [],
       "answer": "182 жълтици.",
       "solution": "Двата най-често срещани цвята дават общо поне \\(2\\cdot2013/11=366\\) точки. Избираме 365 от тях. Сред нечетен брой точки по окръжност в два цвята винаги има две съседни едноцветни, защото цветовете не могат да се редуват циклично. Свързваме ги и ги отделяме. Отсечката не пресича хорди между оставащите точки. Повтаряме до една точка и получаваме 182 хорди.\n\nРазбойникът може да повтаря циклично 11-те цвята. За \\(11n\\) такива точки ще докажем по индукция, че хордите са най-много n − 1. При n = 1 няма хорда. Ако има хорди, избираме между всички дъги, отрязани от тях, такава с най-малко вътрешни точки. Нито една вътрешна точка не е използвана, иначе има по-къса дъга или пресичане. Изтриваме тези точки и единия край на хордата. Премахнатите точки са положителен брой цели блокове от по 11 и остава същата циклична подредба. По индукция има най-много n − 2 останали хорди, т.е. общо най-много n − 1. При n = 183 получаваме търсената граница."
+    },
+    {
+      "id": "JBMO-2013-FINAL-01",
+      "title": "Делимост на два израза",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – делимост на два израза",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички наредени двойки цели положителни числа (a, b), за които числата \\(\\frac{a^3b-1}{a+1}\\) и \\(\\frac{b^3a+1}{b-1}\\) са също цели положителни.",
+      "responseType": "written",
+      "images": [],
+      "answer": "(1, 3), (2, 2) и (3, 3).",
+      "solution": "Имаме b > 1. От a³b − 1 = b(a³ + 1) − (b + 1) и делимостта на a³ + 1 на a + 1 следва, че a + 1 дели b + 1. От b³a + 1 = a(b³ − 1) + (a + 1) получаваме, че b − 1 дели a + 1. Следователно b − 1 дели и b + 1, а оттам и 2. За b = 2 числото a + 1 дели 3, т.е. a = 2. За b = 3 то дели 4, т.е. a = 1 или a = 3. И трите двойки удовлетворяват условието."
+    },
+    {
+      "id": "JBMO-2013-FINAL-02",
+      "title": "Три среди на една права",
+      "type": "geometry",
+      "topic": "Планиметрия – три среди на една права",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълен триъгълник ABC, за който AB < AC и O е центърът на описаната му окръжност ω. Нека D е точка върху отсечката BC така, че ∠BAD = ∠CAO и E е втората пресечна точка на ω и правата AD. Ако M, N и P са средите съответно на отсечките BE, OD и AC, докажете, че точките M, N и P лежат на една права.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2013-FINAL-02.png",
+          "role": "solution",
+          "width": 1176,
+          "height": 1084,
+          "alt": "Окръжността ω, височината AD и успоредникът MOPD с пресечна точка N на диагоналите."
+        }
+      ],
+      "answer": "M, N и P са колинеарни.",
+      "solution": "Понеже ∠BAD = ∠CAO = 90° − ∠ABC, имаме AD ⟂ BC. В правоъгълния триъгълник BDE получаваме MB = ME = MD и ∠MDE = ∠MED = ∠ACB. Така MD ⟂ AC и MD ∥ OP, защото P е среда на хордата AC. Също AP = PC = PD, затова ∠PDC = ∠ACB = ∠BED и PD ⟂ BE. Понеже M е среда на хордата BE, имаме PD ∥ OM. Следователно MOPD е успоредник и средата N на диагонала OD е и среда на MP.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2013-FINAL-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2013-FINAL-03",
+      "title": "Произведение при ограничение за ab",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – произведение при ограничение за ab",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Докажете, че \\(\\left(a+2b+\\frac{2}{a+1}\\right)\\left(b+2a+\\frac{2}{b+1}\\right)\\ge 16\\), където a и b са положителни реални числа така, че ab ≥ 1.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Произведението е поне 16.",
+      "solution": "От неравенството между средното аритметично и средното геометрично \\(\\frac{a+1}{2}+\\frac2{a+1}\\ge2\\). Затова първият множител е поне \\((a+4b+3)/2\\), а вторият е поне \\((b+4a+3)/2\\). По неравенството на Коши–Шварц \\((a+4b+3)(b+4a+3)\\ge(\\sqrt{ab}+4\\sqrt{ab}+3)^2\\ge64\\). Делим на 4 и получаваме исканото."
+    },
+    {
+      "id": "JBMO-2013-FINAL-04",
+      "title": "Възстановяване на числа по сумите им",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – възстановяване на числа по сумите им",
+      "problemTypes": [
+        "B5",
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Нека n е естествено число. Двама играчи Алиса и Боби играят на следната игра. Алиса избира n числа, не задължително различни. Алиса записва на лист хартия всички възможни суми по двойки и предава листа на Боби. (Броят на сумите е n(n − 1)/2 и не е задължително сумите да са различни.) Боби печели играта, ако от първия опит намери вярно първоначалните n числа, избрани от Алиса. Може ли Боби да е сигурен, че е победител в следните случаи: а) n = 5, б) n = 6, в) n = 8? Обосновете отговорите си! (Например, в случая n = 4 Алиса може да избере числата 1, 5, 7 и 9, които имат същите суми по двойки както и числата 2, 4, 6 и 10, откъдето следва, че Боби не може да е сигурен, че е победител.)",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Да. б) Да. в) Не.",
+      "solution": "Подреждаме числата a ≤ b ≤ c ≤ d ≤ e ≤ … и намираме сбора S, като разделим сбора на всички суми на n − 1. а) От S изваждаме най-малката и най-голямата сума a + b и d + e и получаваме c. Втората най-малка сума a + c и втората най-голяма c + e дават a и e, а после b и d. б) Знаем a + b, a + c, d + f и e + f. Чрез изваждане от S на две от тях получаваме c + d, c + e и b + d. Вече знаем a + f = S − (b + d) − (c + e) и b + e = S − (a + f) − (c + d). Заличаваме деветте известни суми по веднъж. От оставащите шест най-малките три са a + d, a + e и b + c в някакъв ред. От сбора им изваждаме c + d и b + e и получаваме 2a. После намираме последователно b, c, d, e и f. в) Двата избора 1, 5, 7, 9, 12, 14, 16, 20 и 2, 4, 6, 10, 11, 15, 17, 19 дават едни и същи 28 суми по двойки."
     }
   ],
   "appearances": [
@@ -340,6 +419,114 @@
             "solution"
           ],
           "documentId": "641dfd16c61ca4ea4e07a9a836a72e175903a676011e53e6760f61655b55789e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2013-FINAL-01",
+      "paperId": "JBMO-2013-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2013/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0f2ceb99fd1fb1a7984f297c8d8e2eee7520a580d78932e17a893fd0146366fb"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2013/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2022b13c56066b8421fdff43ccd4c20f3378388d79d28dc9bda8f8ea1b94a7ee"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2013-FINAL-02",
+      "paperId": "JBMO-2013-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2013/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0f2ceb99fd1fb1a7984f297c8d8e2eee7520a580d78932e17a893fd0146366fb"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2013/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2022b13c56066b8421fdff43ccd4c20f3378388d79d28dc9bda8f8ea1b94a7ee"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2013-FINAL-03",
+      "paperId": "JBMO-2013-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2013/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0f2ceb99fd1fb1a7984f297c8d8e2eee7520a580d78932e17a893fd0146366fb"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2013/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2022b13c56066b8421fdff43ccd4c20f3378388d79d28dc9bda8f8ea1b94a7ee"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2013-FINAL-04",
+      "paperId": "JBMO-2013-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2013/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0f2ceb99fd1fb1a7984f297c8d8e2eee7520a580d78932e17a893fd0146366fb"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 5",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2013/7-8%20%D0%BA%D0%BB/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2022b13c56066b8421fdff43ccd4c20f3378388d79d28dc9bda8f8ea1b94a7ee"
         }
       ]
     }

@@ -185,6 +185,110 @@
       "images": [],
       "answer": "а) Не. б) Да.",
       "solution": "а) При \\(y=z=2019/4035,\\ x=-2y-2019\\) и трите квадратни множителя стават нули. Полученото \\(0=2019^2\\) е невъзможно.\n\nб) Слагаме \\(u=x/2019,\\ v=y/2019\\). Достатъчно е да изразим 1 като сбор на полиномни кратни на \\((1+u+v)^2,u^2,v^2\\). В произведението \\((1+u+v)^2(1-2uv-2u-2v)\\), ако пропуснем всички членове, кратни на \\(u^2\\) или \\(v^2\\), остава \\(1-8uv\\). Умножаваме още по \\(1+8uv\\), за да остане само 1. Така вземаме \\(A=(1-2uv-2u-2v)(1+8uv)\\), а членовете на \\(1-(1+u+v)^2A\\) разпределяме между \\(u^2B\\) и \\(v^2C\\) според делимостта им. След връщане на x, y и умножение по \\(2019^2\\) получаваме търсеното тъждество."
+    },
+    {
+      "id": "JBMO-2019-FINAL-01",
+      "title": "Произведение на три различни прости числа",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – произведение на три различни прости числа",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички прости числа p, за които съществуват положителни цели числа x, y и z, такива че числото \\(x^p+y^p+z^p-x-y-z\\) е произведение на точно три различни прости числа.",
+      "responseType": "written",
+      "images": [],
+      "answer": "p = 2, 3 или 5.",
+      "solution": "За p = 2, 3 и 5 избираме съответно (x, y, z) = (4, 4, 3), (3, 2, 1) и (2, 1, 1). Всеки път получаваме 30 = 2·3·5. Нека p ≥ 7. За всяко цяло t разликата \\(t^p-t\\) се дели на 2 и 3, понеже p е нечетно, а по малката теорема на Ферма и на p. Следователно изразът трябва да е 6p. Поне едно от x, y, z е поне 2, така че изразът е поне \\(2^p-2>6p\\). Последното е вярно за p = 7 и се запазва при увеличение на показателя с 1, защото прирастът е \\(2^p>6\\). Получихме противоречие."
+    },
+    {
+      "id": "JBMO-2019-FINAL-02",
+      "title": "Оценка за произведение на два корена",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – оценка за произведение на два корена",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b са две различни реални числа. Нека c е положително реално число, за което a⁴ − 2019a = b⁴ − 2019b = c. Докажете, че −√c < ab < 0.",
+      "responseType": "written",
+      "images": [],
+      "answer": "−√c < ab < 0.",
+      "solution": "Изваждаме и делим на a − b ≠ 0, откъдето (a + b)(a² + b²) = 2019. Значи a + b ≠ 0. Като съберем дадените равенства, намираме 2c = a⁴ + b⁴ − (a + b)²(a² + b²) = −2ab(a² + ab + b²). Понеже a² + ab + b² = (a² + b² + (a + b)²)/2 > 0, следва ab < 0. Освен това a² + ab + b² = (a + b)² − ab > −ab. Умножаваме по −ab > 0 и получаваме c > (ab)², което доказва и долната граница."
+    },
+    {
+      "id": "JBMO-2019-FINAL-03",
+      "title": "Симетрала, ортоцентър и описана окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – симетрала, ортоцентър и описана окръжност",
+      "problemTypes": [
+        "C6",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Триъгълник ABC е остроъгълен и AB < AC. Симетралата на страната BC пресича правите AB и AC съответно в точки P и Q. Нека H е ортоцентърът на триъгълник ABC, а M и N са съответно средите на отсечките BC и PQ. Докажете, че правите HM и AN се пресичат върху описаната около триъгълника ABC окръжност.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2019-FINAL-03.png",
+          "role": "solution",
+          "width": 516,
+          "height": 789,
+          "alt": "Симетралата PQ, ортоцентърът H и пресечната точка L на AN и HM върху окръжността с диаметър AD."
+        }
+      ],
+      "answer": "Пресечната точка на HM и AN лежи на описаната около ABC окръжност.",
+      "solution": "Имаме ∠APQ = 90° − ∠CBA = ∠HCB и ∠AQP = 90° − ∠ACB = ∠CBH. От подобието на APQ и HCB и съответните среди N и M получаваме подобието на AQN и HBM. Следователно ∠ANQ = ∠HMB. За L = AN ∩ HM това дава ∠MLN = 180° − ∠LMB − ∠NML = 90°, тъй като MN ⟂ BC. Диаметрално противоположната на A точка D е симетрична на H спрямо M, защото BD ∥ CH и CD ∥ BH. Така D лежи на HM и ∠DLA = 90°. Значи L е на окръжността с диаметър AD.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2019-FINAL-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2019-FINAL-04",
+      "title": "Черни полета с ограничение за съседство",
+      "type": "extrema",
+      "topic": "Комбинации и разположения – черни полета с ограничение за съседство",
+      "problemTypes": [
+        "D2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Таблица 5 × 100 е разделена на 500 единични квадратни полета, от които n са черни, а останалите – бели. Едно поле се нарича съседно на друго, ако имат обща страна. Всяко поле има най-много две съседни черни полета. Намерете най-голямото възможно n.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2019-FINAL-04.png",
+          "role": "solution",
+          "width": 466,
+          "height": 308,
+          "alt": "Пример за оцветяването на таблица 5 × 8 с черна граница и частично оцветен среден ред."
+        },
+        {
+          "assetId": "JBMO-2019-FINAL-04-2.png",
+          "role": "solution",
+          "width": 674,
+          "height": 308,
+          "alt": "Три вида фрагменти с еднакви букви при групите полета с общ съсед."
+        }
+      ],
+      "answer": "302",
+      "solution": "Оцветяваме черни всички гранични полета и целия среден ред без второто и предпоследното поле. Така имаме 206 + 96 = 302 черни полета, а всяко поле има най-много два черни съседа. На първата фигура е показан същият начин за таблица 5 × 8. За горната граница броим черните съседи на двестате полета от втория и четвъртия ред. Те са общо най-много 400 с повторенията. Веднъж броим първия и последния ред и по двете крайни полета на втория и четвъртия ред, общо 204 позиции. Останалите броим два пъти. Ако съответните броеве черни полета са a и b, то a + 2b ≤ 400 и a ≤ 204. Затова 2n = 2a + 2b ≤ 604. Вторият чертеж показва и друго доказателство. Първият фрагмент, 24 копия на средния и последният фрагмент покриват таблицата. Във всеки фрагмент полетата с една буква имат общ съсед, затова най-много две са черни. С двете необозначени полета това дава най-много 2·(5 + 24·6 + 1) + 2 = 302.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2019-FINAL-04.png",
+            "JBMO-2019-FINAL-04-2.png"
+          ]
+        }
+      ]
     }
   ],
   "appearances": [
@@ -401,6 +505,114 @@
             "solution"
           ],
           "documentId": "fd5d1560661d2a8b6bb422d3e35b726d5c16650a38832d804f58a584da003f8a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2019-FINAL-01",
+      "paperId": "JBMO-2019-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2019/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1f446a954eb75c5cda53ba9f05ac65e26ab9b3657d0ada33388e8a3b63782c4f"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2019/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "91a66cb4ecaacdd4742afac87ebd70b556be5281fecec93875e84dbf886cc666"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2019-FINAL-02",
+      "paperId": "JBMO-2019-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2019/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1f446a954eb75c5cda53ba9f05ac65e26ab9b3657d0ada33388e8a3b63782c4f"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2019/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "91a66cb4ecaacdd4742afac87ebd70b556be5281fecec93875e84dbf886cc666"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2019-FINAL-03",
+      "paperId": "JBMO-2019-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2019/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1f446a954eb75c5cda53ba9f05ac65e26ab9b3657d0ada33388e8a3b63782c4f"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 4",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2019/7-8%20%D0%BA%D0%BB/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "91a66cb4ecaacdd4742afac87ebd70b556be5281fecec93875e84dbf886cc666"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2019-FINAL-04",
+      "paperId": "JBMO-2019-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2019/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1f446a954eb75c5cda53ba9f05ac65e26ab9b3657d0ada33388e8a3b63782c4f"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 5–6",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2019/7-8%20%D0%BA%D0%BB/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "91a66cb4ecaacdd4742afac87ebd70b556be5281fecec93875e84dbf886cc666"
         }
       ]
     }

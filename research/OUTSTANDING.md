@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 6,201 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 6,257 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 614 papers and 5,890 known positions. Of these, 4907 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 628 papers and 5,946 known positions. Of these, 4963 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -75,61 +75,7 @@ The [review queue](tracking.json) contains 614 papers and 5,890 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
-- JBMO · 2026 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2026/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2026 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2026/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2025 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2025/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2025 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2025/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2024 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2024/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2024 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2024/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2023 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2023/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2023 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2023/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2022 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2022/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2022 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2022/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2021 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2021/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2021 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2021/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2020 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2020/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2020 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2020/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2019 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2019/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2019 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2019/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2018 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2018/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2018 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2018/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2017 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2017/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2017 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2017/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2016 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2016/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2016 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2016/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2015 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2015/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2015 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2015/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2014 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2014/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2014 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2014/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2013 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2013/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2013 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2013/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2012 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2012/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2012 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2012/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2011 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2011/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2010 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2010/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2010 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2010/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2009 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2009/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2009 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2009/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2008 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2008/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2008 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2008/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2007 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2007/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2007 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2007/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/probs>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2005 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2005/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2005 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2005/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2004 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2004/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2004 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2004/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2003 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2003/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2003 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2003/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2002 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2002/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2002 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2002/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 2001 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2001/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 2001 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2001/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 1999 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/1999/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 1999 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/1999/7-8%20%D0%BA%D0%BB/sol>
-- JBMO · 1998 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/1998/7-8%20%D0%BA%D0%BB/probs>
-- JBMO · 1998 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/1998/7-8%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 
@@ -141,9 +87,10 @@ The [review queue](tracking.json) contains 614 papers and 5,890 known positions.
 
 ## External citations
 
-63 distinct URLs have web-only evidence or lack a confirmed local match. Check the paper and edition before associating an alternate copy.
+64 distinct URLs have web-only evidence or lack a confirmed local match. Check the paper and edition before associating an alternate copy.
 
 - unresolved · IMO-1985-FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
+- web-only · JBMO-2006-FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
 - unresolved · KP-2014-IND-7, KP-2014-TEAM-8, KP-2014-IND-2, KP-2014-IND-3, KP-2014-IND-4, KP-2014-IND-5, KP-2014-IND-6, KP-2014-IND-8, KP-2014-TEAM-2, KP-2014-TEAM-3, KP-2014-TEAM-4, KP-2014-TEAM-5, KP-2014-TEAM-6, KP-2014-TEAM-7 · <https://drive.google.com/file/d/0B5D38RxA1dACZVM5Tm1qa1Q2ZlE/view>
 - unresolved · KP-2015-IND-8, KP-2015-IND-2, KP-2015-IND-3, KP-2015-IND-4, KP-2015-IND-5, KP-2015-IND-6, KP-2015-IND-7 · <https://drive.google.com/file/d/0B5D38RxA1dACa1owc01lcDE0Z3M/view>
 - unresolved · KP-2015-TEAM-2, KP-2015-TEAM-3, KP-2015-TEAM-4, KP-2015-TEAM-5, KP-2015-TEAM-6, KP-2015-TEAM-7, KP-2015-TEAM-8 · <https://drive.google.com/file/d/0B5D38RxA1dACSHRPWWRGSnM2TW8/view>
@@ -386,11 +333,25 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [IMO-1994-SELECTION](competitions/IMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
 | [IMO-2016-SELECTION](competitions/IMO.md) | incomplete | 1, 2, 3, 4, 5, 6 |
 | [IS-2005-MAIN-4](competitions/IS.md) | reviewed | 13 |
+| [JBMO-1998-FINAL](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
+| [JBMO-1999-FINAL](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
+| [JBMO-2001-FINAL](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
+| [JBMO-2002-FINAL](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
+| [JBMO-2003-FINAL](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
 | [JBMO-2003-SELECTION-1](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
+| [JBMO-2004-FINAL](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
+| [JBMO-2005-FINAL](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
+| [JBMO-2007-FINAL](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
+| [JBMO-2008-FINAL](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
+| [JBMO-2009-FINAL](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
+| [JBMO-2011-FINAL](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
 | [JBMO-2011-SELECTION-SCAN1](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
 | [JBMO-2011-SELECTION-SCAN2](competitions/JBMO.md) | incomplete | 5, 6, 7, 8 |
+| [JBMO-2014-FINAL](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
+| [JBMO-2016-FINAL](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
 | [JBMO-2017-SELECTION-1](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
 | [JBMO-2017-SELECTION-2](competitions/JBMO.md) | incomplete | 5, 6, 7, 8 |
+| [JBMO-2021-FINAL](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
 | [KMS-2006-MAIN-1](competitions/KMS.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | [KMS-2006-MAIN-11-12-EN](competitions/KMS.md) | reviewed | 30 |
 | [KMS-2007-MAIN-1](competitions/KMS.md) | reviewed | 1, 7, 9 |

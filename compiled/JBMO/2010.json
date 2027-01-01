@@ -164,6 +164,85 @@
       "images": [],
       "answer": "Равенство се достига точно при a = b = 0.",
       "solution": "Първият и четвъртият корен са дължините на векторите \\((2+a,3+b)\\) и \\((2-a,3-b)\\). Сборът на дължините е поне дължината на сбора \\((4,6)\\), т.е. \\(2\\sqrt{13}\\). Вторият и третият корен съответстват на \\((2-a,3+b)\\) и \\((2+a,3-b)\\) и имат същата долна граница. Събираме двете оценки. За равенство векторите във всяка двойка трябва да са колинеарни, което дава \\(6a=4b\\) и \\(-6a=4b\\). Следователно \\(a=b=0\\), а при тези стойности равенството действително е изпълнено."
+    },
+    {
+      "id": "JBMO-2010-FINAL-01",
+      "title": "Ненулев сбор на четири неизвестни",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – ненулев сбор на четири неизвестни",
+      "problemTypes": [
+        "E2",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Реалните числа \\(a,b,c,d\\) изпълняват равенствата \\(abc-d=1,\\ bcd-a=2,\\ cda-b=3\\) и \\(dab-c=-6\\). Да се докаже, че сборът на \\(a,b,c,d\\) не е 0.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(a+b+c+d\\ne0\\).",
+      "solution": "Ако сборът е 0, събирането на равенствата дава \\(abc+bcd+cda+dab=0\\). Следователно \\(bc(a+d)=-da(c+b)=da(a+d)\\). Сборът \\(a+d\\) не е нула, понеже от първите две равенства \\((bc-1)(a+d)=3\\). Получаваме \\(bc=da\\). Аналогично чрез \\(b+d\\ne0\\) от първото и третото равенство намираме \\(cd=ab\\). Събирайки, получаваме \\(c(b+d)=a(b+d)\\), т.е. \\(c=a\\), което противоречи на второто и четвъртото равенство."
+    },
+    {
+      "id": "JBMO-2010-FINAL-02",
+      "title": "Квадрат на нечетно число и степен на две",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – квадрат на нечетно число и степен на две",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички естествени числа \\(n\\ge1\\), за които \\(n\\cdot2^{n+1}+1\\) е точен квадрат.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(n=3\\).",
+      "solution": "Пишем \\(n2^{n+1}+1=(2x+1)^2\\) с естествено \\(x\\), откъдето \\(n2^{n-1}=x(x+1)\\). Съседните числа са взаимно прости. Едното е кратно на \\(2^{n-1}\\), а другото е най-много \\(n\\). Затова \\(2^{n-1}\\le n+1\\), невъзможно при \\(n\\ge4\\), както се вижда с индукция от \\(8>5\\). За \\(n=1,2,3\\) стойностите са 5, 17 и \\(49=7^2\\)."
+    },
+    {
+      "id": "JBMO-2010-FINAL-03",
+      "title": "Ъглополовящи и симетрала в разностранен триъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – ъглополовящи и симетрала в разностранен триъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В разностранен триъгълник \\(ABC\\) са построени вътрешните ъглополовящи \\(AL\\) и \\(BK\\) (\\(L\\) е от \\(BC\\), \\(K\\) е от \\(AC\\)). Симетралата на \\(BK\\) пресича правата \\(AL\\) в точка \\(M\\). През точка \\(L\\) е построена права, успоредна на \\(MK\\), която пресича \\(BK\\) в точка \\(N\\). Докажете, че \\(LN=NA\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(LN=NA\\).",
+      "solution": "В триъгълника \\(ABK\\) ъглополовящата при \\(A\\) и симетралата на \\(BK\\) се пресичат върху описаната окръжност, т.е. \\(A,B,M,K\\) лежат на една окръжност. От вписаните ъгли, \\(BK\\) и \\(LN\\parallel MK\\) получаваме \\(\\angle KBA=\\angle KBL=\\angle KMA=\\angle NLA\\). Също \\(\\angle LNB=\\angle MKB=\\angle MAB\\), затова \\(L,N,A,B\\) лежат на една окръжност. Следователно \\(\\angle LAN=\\angle NBL=\\angle NLA\\), откъдето \\(LN=NA\\)."
+    },
+    {
+      "id": "JBMO-2010-FINAL-04",
+      "title": "Покриване с Г-образни плочки и квадрати",
+      "type": "counting",
+      "topic": "Разрязване, покриване и сгъване – покриване с Г-образни плочки и квадрати",
+      "problemTypes": [
+        "C4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Правоъгълник \\(9\\times7\\) е покрит с плочки от два типа. Първият тип плочки са Г-образни, покриват три единични полета с общ връх и могат да се завъртат многократно на \\(90^\\circ\\). Вторият тип плочки са квадрати с размери \\(2\\times2\\). Нека \\(n\\ge0\\) е броят плочки от втория тип. Намерете всички възможни стойности на \\(n\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2010-FINAL-04.png",
+          "role": "solution",
+          "width": 481,
+          "height": 336,
+          "alt": "Покриване на правоъгълника 9 × 7 с пет номерирани плочки, шест буквени области 2 × 3 и празна област 2 × 6."
+        }
+      ],
+      "answer": "\\(n=0\\) или \\(n=3\\).",
+      "solution": "Нека плочките от първия тип са \\(m\\). От \\(3m+4n=63\\) следва \\(3\\mid n\\). Номерираме редовете и стълбовете от 1 и оцветяваме 20-те клетки с две нечетни координати. Всяка плочка покрива най-много една оцветена клетка, следователно \\(m+n\\ge20\\). Изваждаме \\(3m+3n\\ge60\\) от равенството за лицето и получаваме \\(n\\le3\\). На схемата всяка буквена област \\(2\\times3\\) се покрива с две Г-образни плочки, а всеки номер означава една такава плочка. Празната област \\(2\\times6\\) се разделя или на два правоъгълника \\(2\\times3\\), или на три квадрата \\(2\\times2\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2010-FINAL-04.png"
+          ]
+        }
+      ]
     }
   ],
   "appearances": [
@@ -382,6 +461,118 @@
           "documentId": "2d8d9566931b5d32c00e8cb303b73ba9150b045e8ae44d1c43cd8c82172acd9a"
         }
       ]
+    },
+    {
+      "problemId": "JBMO-2010-FINAL-01",
+      "paperId": "JBMO-2010-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Финал, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2010/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ab253506a3c4a3772eab653e23e28dffddebe1b32c36f2aadeb59eb76e5c9bb9"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2010/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "54706c517ae9282d4a38e2706e66d0c394d738c544cc6bedb0c96d81eec36a11"
+        }
+      ],
+      "credit": "Молдова · МБОМ, Румъния · Молдова, Турция, Ирина Шаркова (България) и Сърбия"
+    },
+    {
+      "problemId": "JBMO-2010-FINAL-02",
+      "paperId": "JBMO-2010-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Финал, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2010/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ab253506a3c4a3772eab653e23e28dffddebe1b32c36f2aadeb59eb76e5c9bb9"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2010/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "54706c517ae9282d4a38e2706e66d0c394d738c544cc6bedb0c96d81eec36a11"
+        }
+      ],
+      "credit": "Турция · МБОМ, Румъния · Молдова, Турция, Ирина Шаркова (България) и Сърбия"
+    },
+    {
+      "problemId": "JBMO-2010-FINAL-03",
+      "paperId": "JBMO-2010-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Финал, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2010/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ab253506a3c4a3772eab653e23e28dffddebe1b32c36f2aadeb59eb76e5c9bb9"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2010/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "54706c517ae9282d4a38e2706e66d0c394d738c544cc6bedb0c96d81eec36a11"
+        }
+      ],
+      "credit": "Ирина Шаркова (България) · МБОМ, Румъния · Молдова, Турция, Ирина Шаркова (България) и Сърбия"
+    },
+    {
+      "problemId": "JBMO-2010-FINAL-04",
+      "paperId": "JBMO-2010-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Финал, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2010/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ab253506a3c4a3772eab653e23e28dffddebe1b32c36f2aadeb59eb76e5c9bb9"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2010/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "54706c517ae9282d4a38e2706e66d0c394d738c544cc6bedb0c96d81eec36a11"
+        }
+      ],
+      "credit": "Сърбия · МБОМ, Румъния · Молдова, Турция, Ирина Шаркова (България) и Сърбия"
     }
   ]
 }

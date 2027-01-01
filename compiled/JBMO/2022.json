@@ -190,6 +190,85 @@
       "images": [],
       "answer": "Трите прави се пресичат в една точка.",
       "solution": "Нека H е ортоцентърът и M е средата на AB. От HD = DE, CH = 2OM, CE = 2FD и CD ∥ OM следва, че F е средата на CH и FHMO е успоредник. Триъгълникът MHE е равнобедрен, така че ∠OFE = ∠MHE = ∠MEF. Значи FOME е равнобедрен трапец и е вписан. Ако допирателната в E пресича AB в S, то ∠SEO = ∠SMO = 90°. Следователно S, E, M, O и F са на окръжността с диаметър OS и ∠SFO = 90°."
+    },
+    {
+      "id": "JBMO-2022-FINAL-01",
+      "title": "Разлика от кубове между две кратни на произведението",
+      "type": "arithmetic",
+      "topic": "Уравнения и неравенства – разлика от кубове между две кратни на произведението",
+      "problemTypes": [
+        "E2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички двойки положителни цели числа (a, b), за които 11ab ≤ a³ − b³ ≤ 12ab.",
+      "responseType": "written",
+      "images": [],
+      "answer": "(5, 2).",
+      "solution": "Нека t = a − b > 0. От a³ − b³ = 3tab + t³ получаваме (11 − 3t)b(b + t) ≤ t³ ≤ (12 − 3t)b(b + t). Дясното неравенство дава t < 4. При t ≤ 2 лявата страна е поне 10, а t³ ≤ 8. При t = 3 имаме 2b(b + 3) ≤ 27 ≤ 3b(b + 3), откъдето b = 2 и a = 5."
+    },
+    {
+      "id": "JBMO-2022-FINAL-02",
+      "title": "Допирателна през ортоцентъра и среди на отсечки",
+      "type": "geometry",
+      "topic": "Планиметрия – допирателна през ортоцентъра и среди на отсечки",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABC е остроъгълен триъгълник, в който AH = HD, където H е ортоцентърът, а D ∈ BC е петата на височината от A. Правата ℓ през H е допирателна към описаната около △BHC окръжност и пресича AB и AC съответно в S и T. Нека M и N са средите съответно на BH и CH. Докажете, че SM и TN са успоредни.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2022-FINAL-02.png",
+          "role": "solution",
+          "width": 1346,
+          "height": 939,
+          "alt": "Допирателната ST през H и средите K, M и N на AB, BH и CH."
+        }
+      ],
+      "answer": "SM ∥ TN.",
+      "solution": "От допирането следва ∠SHB = ∠HCB = ∠HAB. Значи △AHB и △HSB са подобни. При това подобие средата K на AB съответства на средата M на HB. Понеже H е средата на AD, имаме HK ∥ BC и ∠AHK = 90°. Следователно ∠HSM = 90°. Аналогично ∠HTN = 90°, т.е. SM и TN са перпендикулярни на една и съща права.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2022-FINAL-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2022-FINAL-03",
+      "title": "Разлика между степени на прости числа",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – разлика между степени на прости числа",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички четворки положителни цели числа (p, q, a, b), където p и q са прости числа и a > 1, за които pᵃ = 1 + 5qᵇ.",
+      "responseType": "written",
+      "images": [],
+      "answer": "(2, 3, 4, 1) и (3, 2, 4, 4).",
+      "solution": "По четност точно едно от простите числа е 2. Ако p = 2, по модул 5 имаме a = 4c. От (2ᶜ − 1)(2ᶜ + 1)(2^(2c) + 1) = 5qᵇ следва q = 3, понеже единият от първите два множителя се дели на 3. Последният не се дели на 3, значи е 5. Така c = b = 1. Ако q = 2 и a е нечетно, (pᵃ − 1)/(p − 1) е нечетен делител на 5 · 2ᵇ, по-голям от 5. Значи a = 2c. Едно от числата pᶜ − 1 и pᶜ + 1 се дели на 2, но не на 4, т.е. е 2 или 10. От възможностите 1, 3, 9, 11 за pᶜ само 9 дава решение, с p = 3 и a = b = 4."
+    },
+    {
+      "id": "JBMO-2022-FINAL-04",
+      "title": "Разбиване на двойки със сбор степен на 3",
+      "type": "counting",
+      "topic": "Комбинации и разположения – разбиване на двойки със сбор степен на 3",
+      "problemTypes": [
+        "D2",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Наричаме четното положително цяло число n хубаво, ако множеството {1, 2, …, n} може да се разбие на n/2 двойки със сбор на числата във всяка двойка степен на 3. Например 6 е хубаво заради двойките {1, 2}, {3, 6}, {4, 5}. Колко са хубавите положителни цели числа, по-малки от 3²⁰²²?",
+      "responseType": "written",
+      "images": [],
+      "answer": "2²⁰²² − 1.",
+      "solution": "Ако 3ᵏ ≤ n < 3^(k + 1) и n е хубаво, партньорът на 3ᵏ е 2 · 3ᵏ. При S = 3^(k + 1) всички числа от S − n до n се сдвояват по правилото z ↔ S − z, защото по-голямото от двете е над 3ᵏ и единственият възможен сбор е S. Значи S − n − 1 е хубаво или нула. Обратно, за всяко такова число под 3ᵏ добавянето на тези двойки дава хубаво n. Ако aₖ е броят на хубавите числа под 3ᵏ, то a₁ = 1 и aₖ₊₁ = 2aₖ + 1, т.е. aₖ = 2ᵏ − 1."
     }
   ],
   "appearances": [
@@ -514,6 +593,114 @@
             "solution"
           ],
           "documentId": "c7a1778756a230092fe5bcce3133b31299ed48a281cfe5c1b9780485b8b6544e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2022-FINAL-01",
+      "paperId": "JBMO-2022-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2022/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "65afee9aa3451e387c0a258e4919d166f9ec827f3866a251f10b93985b6e4ede"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2022/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "168953668777d7d636c316df266217c29ed9b23238aee79dc125d733823bb3f8"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2022-FINAL-02",
+      "paperId": "JBMO-2022-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2022/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "65afee9aa3451e387c0a258e4919d166f9ec827f3866a251f10b93985b6e4ede"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2022/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "168953668777d7d636c316df266217c29ed9b23238aee79dc125d733823bb3f8"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2022-FINAL-03",
+      "paperId": "JBMO-2022-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2022/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "65afee9aa3451e387c0a258e4919d166f9ec827f3866a251f10b93985b6e4ede"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 6–7",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2022/7-8%20%D0%BA%D0%BB/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "168953668777d7d636c316df266217c29ed9b23238aee79dc125d733823bb3f8"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2022-FINAL-04",
+      "paperId": "JBMO-2022-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2022/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "65afee9aa3451e387c0a258e4919d166f9ec827f3866a251f10b93985b6e4ede"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 8",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2022/7-8%20%D0%BA%D0%BB/sol#page=8",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "168953668777d7d636c316df266217c29ed9b23238aee79dc125d733823bb3f8"
         }
       ]
     }

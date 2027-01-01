@@ -260,6 +260,101 @@
       "images": [],
       "answer": "За m = 991, 993, 995, 997, 999 съответно n = 121, 155, 201, 335, 1001. За четно m няма такова n.",
       "solution": "И двата множителя трябва да са нечетни. Пишем \\(m=1000-k\\). Тогава \\(mn=1000(n-1)+(1000-kn)\\). Ако \\(kn\\le1000\\), последната скоба е между 0 и 999, а цифрата на хилядите е последната цифра на четното число n − 1. Значи трябва \\(n>1000/k\\).\n\nЗа k = 1, 3, 5 първите нечетни числа над границата са 1001, 335, 201 и произведенията са съответно 999999, 333995, 199995. За k = 7 нечетните n от 143 до 153 дават 141999, 143985, 145971, 147957, 149943, 151929, а при n = 155 получаваме 153915. За k = 9 числата 113, 115, 117, 119 дават 111983, 113965, 115947, 117929, а n = 121 дава 119911. Така всички намерени стойности са минимални."
+    },
+    {
+      "id": "JBMO-2012-FINAL-01",
+      "title": "Неравенство с шест отношения и три корена",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – неравенство с шест отношения и три корена",
+      "problemTypes": [
+        "E2",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(a,b,c\\) са положителни реални числа, за които \\(a+b+c=1\\). Докажете, че \\(\\frac ab+\\frac ba+\\frac bc+\\frac cb+\\frac ca+\\frac ac+6\\ge2\\sqrt2\\left(\\sqrt{\\frac{1-a}a}+\\sqrt{\\frac{1-b}b}+\\sqrt{\\frac{1-c}c}\\right)\\). Кога се достига равенство?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Равенство има точно при \\(a=b=c=\\frac13\\).",
+      "solution": "Заместваме \\(1-a=b+c,\\ 1-b=c+a,\\ 1-c=a+b\\). Разликата на лявата и дясната страна става \\(\\left(\\sqrt{\\frac{b+c}a}-\\sqrt2\\right)^2+\\left(\\sqrt{\\frac{c+a}b}-\\sqrt2\\right)^2+\\left(\\sqrt{\\frac{a+b}c}-\\sqrt2\\right)^2\\ge0\\). Трите квадрата са едновременно нула точно когато \\(1-a=2a,\\ 1-b=2b,\\ 1-c=2c\\), т.е. \\(a=b=c=\\frac13\\)."
+    },
+    {
+      "id": "JBMO-2012-FINAL-02",
+      "title": "Две пресичащи се окръжности с обща допирателна",
+      "type": "geometry",
+      "topic": "Планиметрия – две пресичащи се окръжности с обща допирателна",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Окръжностите \\(k_1\\) и \\(k_2\\) се пресичат в две различни точки \\(A\\) и \\(B\\). Правата \\(t\\) е тяхна обща допирателна, която се допира до \\(k_1\\) и \\(k_2\\) съответно в \\(M\\) и \\(N\\). Ако \\(t\\perp AM\\) и \\(MN=2AM\\), намерете \\(\\angle NMB\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2012-FINAL-02.png",
+          "role": "solution",
+          "width": 818,
+          "height": 309,
+          "alt": "Втората конструкция в решенията с точка C върху общата допирателна MN и правата AB."
+        }
+      ],
+      "answer": "\\(45^\\circ\\).",
+      "solution": "Нека \\(C\\) е пресечната точка на \\(MN\\) и \\(AB\\). От степента на \\(C\\) спрямо двете окръжности \\(CN^2=CB\\cdot CA=CM^2\\). Следователно \\(CM=CN=MN/2=AM\\). Правоъгълният триъгълник \\(ACM\\) е равнобедрен, а \\(AM\\) е диаметър на \\(k_1\\), така че \\(MB\\perp AB\\). Получаваме \\(\\angle NMB=\\angle CMB=\\angle BCM=45^\\circ\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2012-FINAL-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2012-FINAL-03",
+      "title": "Пирони и разноцветни конци",
+      "type": "counting",
+      "topic": "Графи и мрежи – пирони и разноцветни конци",
+      "problemTypes": [
+        "D5",
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Върху дъска има \\(n\\) пирона, всеки два от които са свързани с конец. Всеки конец е оцветен в един от \\(n\\) дадени различни цвята. За всеки три различни цвята съществуват три пирона, свързани с конци в тези три цвята. Може ли \\(n\\) да е:\nа) 6?\nб) 7?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2012-FINAL-03.png",
+          "role": "solution",
+          "width": 711,
+          "height": 710,
+          "alt": "Седем пирона във върховете на правилен седмоъгълник с номера на седемте цвята на конците."
+        }
+      ],
+      "answer": "а) Не. б) Да.",
+      "solution": "а) При 6 пирона всеки син конец участва в четири триъгълника. Заедно със синьото трябва да се срещнат \\(\\binom52=10\\) двойки други цветове. Затова са нужни поне три сини конеца. Същото важи за всеки цвят. Необходими са поне 18 конеца, а има само 15.\n\nб) Поставяме пироните във върховете на правилен седмоъгълник, оцветяваме страните различно и всеки диагонал в цвета на успоредната му страна. Еквивалентно номерираме пироните и цветовете от 0 до 6 и за \\(x,y\\) избираме цвят \\(x+y\\) по модул 7. За различни цветове \\(p,q,r\\) полагаме \\(s=4(p+q+r)\\) и \\(x=s-r,\\ y=s-q,\\ z=s-p\\) по модул 7. Пироните са различни, а \\(x+y\\equiv p,\\ x+z\\equiv q,\\ y+z\\equiv r\\pmod7\\), както се изисква.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2012-FINAL-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2012-FINAL-04",
+      "title": "Уравнение със степени на четири прости числа",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – уравнение със степени на четири прости числа",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички положителни цели числа \\(x,y,z,t\\), за които \\(2^x\\cdot3^y+5^z=7^t\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\((x,y,z,t)=(3,1,2,2)\\).",
+      "solution": "По модул 3 получаваме \\(z=2c\\). Ако \\(t=2d+1\\), по модул 4 е необходимо \\(x=1\\). Тогава по модул 24 имаме \\(2\\cdot3^y+1\\equiv7\\), т.е. \\(3^{y-1}\\equiv1\\pmod4\\) и \\(y=2b+1\\). По модул 5 това дава \\((-1)^b\\equiv2(-1)^d\\), невъзможно. Следователно \\(t=2d\\).\n\nРазлагаме \\(2^x3^y=(7^d-5^c)(7^d+5^c)\\). Множителите са четни с най-голям общ делител 2. Ако първият е \\(2^{x-1}\\), а вторият \\(2\\cdot3^y\\), то \\(7^d=2^{x-2}+3^y\\), откъдето по модул 3 числото \\(x\\) е четно, а \\(x=2\\) е невъзможно по четност. Тогава \\(7^d-5^c\\) се дели на 8. По модул 4 получаваме четно \\(d\\), а по модул 8 и четно \\(c\\). Това противоречи на \\(7^d-5^c=2^{x-1}\\) по модул 3.\n\nАко вторият множител е \\(2^{x-1}\\), а първият \\(2\\cdot3^y\\), то \\(2^{x-1}\\ge12\\) и \\(x\\ge5\\). По модул 4 от \\(7^d+5^c=2^{x-1}\\) следва, че \\(d\\) е нечетно, но \\(7^d=2^{x-2}+3^y\\) по модул 8 дава \\(7\\equiv3^y\\), невъзможно.\n\nОстава \\(7^d-5^c=2\\). Последната цифра на \\(7^d\\) е 7, значи \\(d\\equiv1\\pmod4\\). При \\(c\\ge2\\) по модул 25 следва \\(7\\equiv2\\), понеже \\(7^4\\equiv1\\pmod{25}\\). Затова \\(c=d=1\\), а \\(2^x3^y=49-25=24\\), откъдето \\(x=3,y=1\\)."
     }
   ],
   "appearances": [
@@ -692,6 +787,114 @@
             "solution"
           ],
           "documentId": "33b09c7820316b37bed802fc522a12d791546f2576afb3eadcc3fa987d4c87d3"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2012-FINAL-01",
+      "paperId": "JBMO-2012-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Финал, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2012/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "36cbf664f85395fb2907e72b1fa09282064b613f4d6469166466cea1a9c40520"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2012/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e8ba3fe630e4aa86c606b6bb7c5a9b26e18622e463ad75e56b944d2d78fbe568"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2012-FINAL-02",
+      "paperId": "JBMO-2012-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Финал, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2012/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "36cbf664f85395fb2907e72b1fa09282064b613f4d6469166466cea1a9c40520"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2012/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e8ba3fe630e4aa86c606b6bb7c5a9b26e18622e463ad75e56b944d2d78fbe568"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2012-FINAL-03",
+      "paperId": "JBMO-2012-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Финал, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2012/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "36cbf664f85395fb2907e72b1fa09282064b613f4d6469166466cea1a9c40520"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 3",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2012/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e8ba3fe630e4aa86c606b6bb7c5a9b26e18622e463ad75e56b944d2d78fbe568"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2012-FINAL-04",
+      "paperId": "JBMO-2012-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Финал, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2012/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "36cbf664f85395fb2907e72b1fa09282064b613f4d6469166466cea1a9c40520"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 4–5",
+          "url": "https://klasirane.com/api/competitions/JBMO/All/2012/7-8%20%D0%BA%D0%BB/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e8ba3fe630e4aa86c606b6bb7c5a9b26e18622e463ad75e56b944d2d78fbe568"
         }
       ]
     }
