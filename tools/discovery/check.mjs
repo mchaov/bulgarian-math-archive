@@ -3,6 +3,7 @@ import { parseArgs } from "node:util";
 import { activeSeries, check, json, main, root, safe, session, today, workPath } from "./session.mjs";
 import { discover } from "./pages.mjs";
 import { candidateDocuments, reviewScouting, scoutKey } from "../review/scouting.mjs";
+import { klasiraneEntry } from "../archive/klasirane.mjs";
 
 function reserve(base) {
   const start = today();
@@ -19,13 +20,23 @@ function reserve(base) {
 }
 
 export async function inspect(base, options, { fetchImpl = fetch, log = console.log } = {}) {
-  const { run: resume, series, year, round } = options;
+  const { run: resume, series, year, round, indexed, register } = options;
   check(year === undefined || /^\d{4}$/.test(year), "Expected an event year");
-  const filters = { series: series?.toUpperCase(), year: year ? Number(year) : undefined, round: round?.toUpperCase() };
+  const filters = { series: series?.toUpperCase(), year: year ? Number(year) : undefined, round: round?.toUpperCase(), indexed };
+  if (register) {
+    check(!resume && !indexed && !round && !year && /^[A-Z]+$/.test(filters.series ?? "") &&
+      filters.series !== "EKP", "Register just one open series in a fresh session");
+    const id = reserve(base);
+    const run = { id, started: today(), filters, registration: true, checks: [], archives: [],
+      events: [], papers: [], notes: [], watchPages: {}, candidates: [] };
+    session(base, id).persist(run);
+    log("Stage registration in", workPath(id) + "/staged");
+    return run;
+  }
   const existing = resume && session(base, resume);
   if (existing) {
     existing.editable();
-    check(existing.findings && Object.entries(filters).every(([k, v]) => v === undefined ||
+    check(existing.findings && !existing.findings.registration && Object.entries(filters).every(([k, v]) => v === undefined ||
       v === existing.findings.filters[k]), "Resume an existing run with its original scope");
   }
   const scope = existing ? existing.findings.filters : filters;
@@ -35,12 +46,18 @@ export async function inspect(base, options, { fetchImpl = fetch, log = console.
   check(selected.length, "Unknown or inactive series or round");
   const reviewed = reviewScouting(json(base, "sources/scouting.json"), sources);
   const tracking = json(base, "research/tracking.json");
+  let candidates = candidateDocuments(reviewed, scope, tracking.archived);
+  if (scope.indexed !== undefined) {
+    check(scope.series && scope.indexed && selected[0].pages.some(p => klasiraneEntry(p.url)?.code === scope.indexed),
+      "Choose one series with an approved Klasirane page for this code");
+    candidates = candidates.filter(doc => klasiraneEntry(doc.url)?.code === scope.indexed);
+  }
   const current = existing || session(base, reserve(base));
   const run = current.findings ?? {
     id: current.path.split("/").at(-1), started: today(), filters,
     checks: [], archives: [], events: [], papers: [], notes: [],
     watchPages: Object.fromEntries(selected.map(s => [s.id, s.pages.map(p => p.url)])),
-    candidates: candidateDocuments(reviewed, filters, tracking.archived),
+    candidates,
   };
   if (existing) {
     for (const item of selected) {
@@ -50,6 +67,10 @@ export async function inspect(base, options, { fetchImpl = fetch, log = console.
     }
   } else current.persist(run);
   for (const doc of run.candidates) log(run.id, doc.series, "document", doc.kind, doc.url);
+  if (scope.indexed) {
+    log("Review", current.path + "/findings.json");
+    return run;
+  }
   const documents = json(base, "sources/documents.json").documents;
   for (const item of selected) {
     const known = new Set([
@@ -75,8 +96,8 @@ export async function inspect(base, options, { fetchImpl = fetch, log = console.
 }
 
 if (main(import.meta.url)) {
-  const { values } = parseArgs({ options: Object.fromEntries(
-    ["run", "series", "year", "round"].map(key => [key, { type: "string" }])
-  ) });
+  const { values } = parseArgs({ options: { register: { type: "boolean" }, ...Object.fromEntries(
+    ["run", "series", "year", "round", "indexed"].map(key => [key, { type: "string" }])
+  ) } });
   await inspect(root, values);
 }

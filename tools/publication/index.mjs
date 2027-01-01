@@ -1,6 +1,7 @@
 import { existsSync } from "node:fs";
 import { parseArgs, isDeepStrictEqual } from "node:util";
-import { activeSeries, check, fileHash, json, main, root, safe, sha256, workPath } from "../discovery/session.mjs";
+import { check, fileHash, json, main, root, safe, sha256, workPath } from "../discovery/session.mjs";
+import { reviewScope } from "../review/scope.mjs";
 import { review } from "../review/findings.mjs";
 import { match } from "../review/match.mjs";
 import { manifest, runTool } from "./files.mjs";
@@ -24,7 +25,7 @@ export function publish(base, run, { approval, execute = runTool } = {}) {
   assertCurrent();
   const findings = json(base, findingsPath);
   check(findings.id === run, "Wrong review session");
-  const reviewed = review(findings, activeSeries(base));
+  const reviewed = review(findings, reviewScope(base, staged, findings));
   match(base, staged, reviewed);
   execute(base, "validation", "--overlay", staged);
   if (approval !== undefined) {

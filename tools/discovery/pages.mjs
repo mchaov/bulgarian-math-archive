@@ -1,6 +1,7 @@
 import { isUtf8 } from "node:buffer";
 import { JSDOM, VirtualConsole } from "jsdom";
-import { download, participantMaterial, sourceURL } from "../archive/http.mjs";
+import { download, excludedSource, participantMaterial, sourceURL } from "../archive/http.mjs";
+import { klasiraneEntry, klasiraneScope } from "../archive/klasirane.mjs";
 
 const rounds = {
   AUTUMN: /есен|осен|autumn|esen/i,
@@ -43,7 +44,7 @@ function linksOnPage(document, options, known) {
     let url, path;
     try {
       url = sourceURL(anchor.href);
-      if (participantMaterial(decodeURIComponent(url))) continue;
+      if (excludedSource(url) || (klasiraneEntry(document.URL) && !klasiraneScope(url, [document.URL]))) continue;
       path = decodeURIComponent(new URL(url).pathname).split("/").at(-1);
     } catch {
       continue;
@@ -51,7 +52,9 @@ function linksOnPage(document, options, known) {
     const label = (anchor.textContent.trim() || anchor.title || anchor.querySelector("img")?.alt || path)
       .replace(/\s+/g, " ").trim();
     const text = label + " " + path;
-    const kind = classify(text);
+    const entry = klasiraneEntry(url);
+    if (entry && (participantMaterial(text) || (options.year && entry.role && entry.year !== Number(options.year)))) continue;
+    const kind = entry ? ({ questions: "paper", keys: "key" }[entry.role] ?? "index") : classify(text);
     if (!kind || links.has(url) || url === document.URL || !relevant(text, options.year, options.round)) continue;
     links.set(url, { url, label: label.slice(0, 250), kind, known: known.has(url) });
   }

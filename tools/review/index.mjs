@@ -2,17 +2,18 @@ import { parseArgs } from "node:util";
 import { review } from "./findings.mjs";
 import { match } from "./match.mjs";
 import { stageResearch } from "./state.mjs";
-import { activeSeries, check, fileHash, main, root, save, session } from "../discovery/session.mjs";
+import { check, fileHash, main, root, save, session } from "../discovery/session.mjs";
+import { reviewScope } from "./scope.mjs";
 import { manifest, runTool } from "../publication/files.mjs";
 
 export function inspectReview(base, id, { prepare = false, execute = runTool } = {}) {
   const current = session(base, id);
   check(current.findings, "Missing findings");
-  const sources = activeSeries(base);
+  const staged = current.path + "/staged";
+  const sources = reviewScope(base, staged, current.findings);
   const reviewResult = review(current.findings, sources);
   if (!prepare) return reviewResult;
   current.editable();
-  const staged = current.path + "/staged";
   match(base, staged, reviewResult);
   stageResearch(base, staged, current.findings, sources);
   execute(base, "reporting", "--overlay", staged);

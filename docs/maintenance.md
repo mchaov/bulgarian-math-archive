@@ -8,6 +8,14 @@ A human can examine the [open questions](../research/OUTSTANDING.md), [watch lis
 
 Keep one decision per competition and URL. The URL key ignores page fragments, preserves query parameters and compares escaped Cyrillic characters consistently. Record the referrer, first observation and latest inspection dates, evidence, and next step. For a direct document add `year`, `round` and `queuedOn`. Move the queue date forward only after seeing evidence of a possible revision. A new host needs explicit maintainer approval for this competition. Preserve `needs-approval` until the organizer and publication link are confirmed. Never include a private link, participant list, results table or registration file.
 
+### Register a series or add approved indexed sources
+
+Use `npm run check -- --series EMT --register` to open an offline metadata review. Stage a copy of `sources/websites.json` in the session. For a new, confirmed series, also stage its catalog entry, any new collections, an empty paper register and a competition brief. Preserve existing entries and closed identities.
+
+For approved [Klasirane listings](../sources/klasirane-resources.json), call `stageIndexedSources(base, run, code, selections)` from [indexed.mjs](../tools/discovery/indexed.mjs) once. Pass the repository root, session ID, exact provider code and an array of reviewed `{url, round, evidence}` entries. Use the archive round and copy each document URL verbatim. Review and publish the metadata batch before downloading.
+
+Use `npm run check -- --series EMT --indexed EMT --year 2025 --round MAIN` for a fresh, offline selection from the approved index. Only the matching document decisions enter the session. Keep the original video URL on corresponding appearances. Never fetch videos or lookup endpoints.
+
 ## 2. Check monitored pages
 
 ```sh
@@ -24,6 +32,8 @@ The scanner visits configured pages sequentially, without executing embedded scr
 - Retry `failed` pages. Record a deferred investigation if the page remains inaccessible. Respect access limits.
 
 ## 3. Preserve a verified original
+
+For local PDF or PDF-only ZIP review, install Python 3.11+ and PyMuPDF in a virtual environment. For scans, enable Bulgarian Windows OCR or install Tesseract with Bulgarian data. Run `python -B tools/extraction/extract.py INPUT .work/NEW-DIRECTORY --sha256 HASH`. The output contains numbered PNGs and `review.json`. Use `--members FILE` to verify an existing ZIP member inventory or `--ocr always` for a broken text layer. Compare formulas, choices, tables and drawings with each page before transcription. Keep unsupported bundles in research.
 
 Choose an exact public link from the session or a queued direct document. Confirm the issuing organization, year, competition, variant, audience, printed edition and document role. Check the URL and attribution manually. The following URL illustrates the argument format.
 

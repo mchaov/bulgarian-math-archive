@@ -3,6 +3,7 @@ import { parseArgs } from "node:util";
 import { activeSeries, check, fileHash, json, main, root, safe, session, today } from "../discovery/session.mjs";
 import { canArchive, reviewScouting, scoutKey } from "../review/scouting.mjs";
 import { detectFormat, download, sourceURL } from "./http.mjs";
+import { klasiraneEntry } from "./klasirane.mjs";
 
 // A download is an untrusted review candidate. Only a separate, approved batch adds originals.
 export async function archive(base, { run, url, series }, fetchImpl = fetch) {
@@ -15,6 +16,9 @@ export async function archive(base, { run, url, series }, fetchImpl = fetch) {
   check(findings && item && (!findings.filters.series || findings.filters.series === id),
     "Choose a series in the session");
   const target = sourceURL(url);
+  check(!findings.registration && (!klasiraneEntry(target) || target === url) &&
+    (findings.filters.indexed === undefined || klasiraneEntry(target)?.code === findings.filters.indexed),
+  "Choose an exact document in this indexed session");
   const host = value => new URL(value).hostname.replace(/^www\./, "");
   check(item.pages.some(p => host(p.url) === host(target)), "Host needs approval for this competition");
   const reviewed = reviewScouting(json(base, "sources/scouting.json"), sources);
