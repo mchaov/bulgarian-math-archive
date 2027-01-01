@@ -6113,6 +6113,772 @@
       "answer": "Коефициенти 5, 1 и 6. Най-малкият им сбор е 12.",
       "solution": "Нека положителните цели коефициенти са x, y, z в реда на задачите. За да изпревари вторият първия, трябва 7x + 10y + 14z > 13x + 15y + 8z, т.е. 6z > 6x + 5y. Значи z ≥ x + 1. За да изпревари третият втория, трябва 10x + 8y + 12z > 7x + 10y + 14z, т.е. 3x > 2y + 2z.\n\nСледователно 3x > 2y + 2x + 2, откъдето x ≥ 2y + 3 ≥ 5 и z ≥ 6. Сборът е поне 5 + 1 + 6 = 12. При коефициенти 5, 1, 6 резултатите в първоначалния ред стават 128, 129, 130. Това е търсеното класиране и минимумът е достигнат.",
       "images": []
+    },
+    {
+      "id": "EK-2007-REG-9-10-04",
+      "title": "Три среди на отсечки",
+      "topic": "Отношение на лица на триъгълници по основи и височини",
+      "type": "geometry",
+      "problemTypes": [
+        "A6",
+        "C2",
+        "C6"
+      ],
+      "isWordProblem": false,
+      "responseType": "choice",
+      "statement": "Даден е △ABC, в който D е среда на AB, E е среда на DB, а F е среда на BC. Да се намери лицето на △AEF, ако лицето на △ABC е 96.",
+      "answer": "36",
+      "choices": [
+        {
+          "label": "A",
+          "text": "16"
+        },
+        {
+          "label": "B",
+          "text": "24"
+        },
+        {
+          "label": "C",
+          "text": "32"
+        },
+        {
+          "label": "D",
+          "text": "36"
+        },
+        {
+          "label": "E",
+          "text": "48"
+        }
+      ],
+      "correctChoice": "D",
+      "images": []
+    },
+    {
+      "id": "EK-2007-REG-9-10-05",
+      "title": "Мидичките на Роси",
+      "topic": "Отношение на количества след преместване на част от едното",
+      "type": "fractions",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": true,
+      "responseType": "choice",
+      "statement": "Роси разпределила събраните на плажа 2007 мидички поравно в 3 торбички A, B и C, след което \\(\\frac{2}{3}\\) от мидичките в A преместила в C. Намерете отношението на мидичките в A и C.",
+      "answer": "1:5",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1:2"
+        },
+        {
+          "label": "B",
+          "text": "1:3"
+        },
+        {
+          "label": "C",
+          "text": "2:3"
+        },
+        {
+          "label": "D",
+          "text": "1:5"
+        },
+        {
+          "label": "E",
+          "text": "3:2"
+        }
+      ],
+      "correctChoice": "D",
+      "images": []
+    },
+    {
+      "id": "EK-2007-REG-9-10-06",
+      "title": "Международна организация",
+      "topic": "Последователни годишни увеличения с един и същ процент",
+      "type": "fractions",
+      "problemTypes": [
+        "A6",
+        "A4"
+      ],
+      "isWordProblem": true,
+      "responseType": "choice",
+      "statement": "Една международна организация има 32 члена. Колко члена ще има организацията след 3 години, ако всяка година броят на членовете се увеличава с 50% в сравнение с предишната?",
+      "answer": "108",
+      "choices": [
+        {
+          "label": "A",
+          "text": "182"
+        },
+        {
+          "label": "B",
+          "text": "128"
+        },
+        {
+          "label": "C",
+          "text": "108"
+        },
+        {
+          "label": "D",
+          "text": "96"
+        },
+        {
+          "label": "E",
+          "text": "80"
+        }
+      ],
+      "correctChoice": "C",
+      "images": []
+    },
+    {
+      "id": "EK-2007-REG-9-10-07",
+      "title": "Най-кратките маршрути на царя",
+      "topic": "Броене на най-къси пътища с вертикални и диагонални ходове",
+      "type": "counting",
+      "problemTypes": [
+        "D1",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "responseType": "choice",
+      "statement": "Царят (изобразен с триъгълниче) трябва да се придвижи с минимален брой ходове от горното ляво квадратче до долното дясно, като се премества само в съседни квадратчета по хоризонтал, вертикал или диагонал. Да се намери броят на различните маршрути.",
+      "answer": "4",
+      "choices": [
+        {
+          "label": "A",
+          "text": "129"
+        },
+        {
+          "label": "B",
+          "text": "20"
+        },
+        {
+          "label": "C",
+          "text": "16"
+        },
+        {
+          "label": "D",
+          "text": "8"
+        },
+        {
+          "label": "E",
+          "text": "4"
+        }
+      ],
+      "correctChoice": "E",
+      "images": [
+        {
+          "assetId": "EK-2007-REG-9-10-07-question.png",
+          "alt": "Дъска с пет реда и четири стълба. С триъгълници са означени горното ляво и долното дясно квадратче.",
+          "width": 328,
+          "height": 398,
+          "role": "question"
+        }
+      ]
+    },
+    {
+      "id": "EK-2007-REG-9-10-08",
+      "title": "Буквите R и G",
+      "topic": "Попълване на таблица с равен брой букви във всеки ред и стълб",
+      "type": "logic",
+      "problemTypes": [
+        "B2",
+        "B3",
+        "B4"
+      ],
+      "isWordProblem": false,
+      "responseType": "choice",
+      "statement": "В квадратчетата на таблицата трябва да се поставят буквите R и G така, че във всеки ред и всеки стълб да има точно по две букви R и по две букви G. Намерете стойностите на XY в този ред.",
+      "answer": "RR",
+      "choices": [
+        {
+          "label": "A",
+          "text": "RR"
+        },
+        {
+          "label": "B",
+          "text": "RG"
+        },
+        {
+          "label": "C",
+          "text": "GR"
+        },
+        {
+          "label": "D",
+          "text": "GG"
+        },
+        {
+          "label": "E",
+          "text": "не е възможно да се определи"
+        }
+      ],
+      "correctChoice": "A",
+      "images": [
+        {
+          "assetId": "EK-2007-REG-9-10-08-question.png",
+          "alt": "Таблица 4 × 4. В първия ред има R в първата и третата клетка, във втория ред има R в третата, а в третия ред G в четвъртата. X и Y са във втория стълб на третия и четвъртия ред.",
+          "width": 445,
+          "height": 429,
+          "role": "question"
+        }
+      ]
+    },
+    {
+      "id": "EK-2007-REG-9-10-09",
+      "title": "Различни цифри за буквите в KANGAROO",
+      "topic": "Минимална разлика чрез разпределяне на цифри по разряди",
+      "type": "extrema",
+      "problemTypes": [
+        "A2",
+        "A3",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "responseType": "choice",
+      "statement": "Ако на различните букви съответстват различни цифри, намерете възможно най-малката стойност на израза 2007 − KAN − GA − ROO.",
+      "answer": "110",
+      "choices": [
+        {
+          "label": "A",
+          "text": "100"
+        },
+        {
+          "label": "B",
+          "text": "110"
+        },
+        {
+          "label": "C",
+          "text": "112"
+        },
+        {
+          "label": "D",
+          "text": "119"
+        },
+        {
+          "label": "E",
+          "text": "129"
+        }
+      ],
+      "correctChoice": "B",
+      "images": []
+    },
+    {
+      "id": "EK-2007-REG-9-10-10",
+      "title": "Отсечки от два върха",
+      "topic": "Броене на области в триъгълник, разделен от пресичащи се отсечки",
+      "type": "counting",
+      "problemTypes": [
+        "C1",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "responseType": "choice",
+      "statement": "От върховете B и C на △ABC са прекарани по две отсечки към срещуположните страни, които разделят триъгълника на 9 незастъпващи се части. На колко незастъпващи се части ще се раздели триъгълникът, ако от върховете B и C се прекарат по четири отсечки към срещуположните страни?",
+      "answer": "25",
+      "choices": [
+        {
+          "label": "A",
+          "text": "16"
+        },
+        {
+          "label": "B",
+          "text": "25"
+        },
+        {
+          "label": "C",
+          "text": "36"
+        },
+        {
+          "label": "D",
+          "text": "42"
+        },
+        {
+          "label": "E",
+          "text": "49"
+        }
+      ],
+      "correctChoice": "B",
+      "images": [
+        {
+          "assetId": "EK-2007-REG-9-10-10-question.png",
+          "alt": "Триъгълник ABC с две отсечки от B към AC и две от C към AB. Отсечките разделят триъгълника на девет части.",
+          "width": 553,
+          "height": 362,
+          "role": "question"
+        }
+      ]
+    },
+    {
+      "id": "EK-2007-REG-9-10-11",
+      "title": "Дванадесет жители на острова",
+      "topic": "Брой лъжци според взаимно изключващи се твърдения на групи",
+      "type": "logic",
+      "problemTypes": [
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "choice",
+      "statement": "На един остров живеят само рицари и лъжци. Рицарите винаги казват истината, а лъжците винаги лъжат. Един ден 12 жители на острова, между които имало както рицари, така и лъжци, изказали няколко твърдения. Двама казали: „Точно двама от нас 12-те са лъжци.“ Други четирима казали: „Точно четирима от нас 12-те са лъжци.“ Останалите шест казали: „Точно шестима от нас 12-те са лъжци.“ Колко са лъжците измежду 12-те?",
+      "answer": "6",
+      "choices": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "4"
+        },
+        {
+          "label": "C",
+          "text": "6"
+        },
+        {
+          "label": "D",
+          "text": "8"
+        },
+        {
+          "label": "E",
+          "text": "10"
+        }
+      ],
+      "correctChoice": "C",
+      "images": []
+    },
+    {
+      "id": "EK-2007-REG-9-10-15",
+      "title": "Куче на въже край къща",
+      "topic": "Обиколка на достижима област, ограничена от кръгови дъги",
+      "type": "geometry",
+      "problemTypes": [
+        "C2",
+        "C6"
+      ],
+      "isWordProblem": true,
+      "responseType": "choice",
+      "statement": "В ъгъла C на къщата от чертежа е вързано куче с помощта на въже, което е дълго 10 m. Основата на къщата е правоъгълник ABCD с размери 6 m и 4 m. Да се намери обиколката в метри на областта, в която може да попадне кучето.",
+      "answer": "20π m",
+      "choices": [
+        {
+          "label": "A",
+          "text": "20π"
+        },
+        {
+          "label": "B",
+          "text": "22π"
+        },
+        {
+          "label": "C",
+          "text": "40π"
+        },
+        {
+          "label": "D",
+          "text": "88π"
+        },
+        {
+          "label": "E",
+          "text": "100π"
+        }
+      ],
+      "correctChoice": "A",
+      "images": [
+        {
+          "assetId": "EK-2007-REG-9-10-15-question.png",
+          "alt": "Куче на въже с дължина 10 m, закрепено в горния десен ъгъл C на правоъгълна къща с CD = 6 m и AD = 4 m.",
+          "width": 412,
+          "height": 268,
+          "role": "question"
+        }
+      ]
+    },
+    {
+      "id": "EK-2007-REG-9-10-17",
+      "title": "От равностранен триъгълник до успоредник",
+      "topic": "Сравняване на периметри след изрязване и съединяване на еднакви трапеци",
+      "type": "geometry",
+      "problemTypes": [
+        "C2",
+        "C4",
+        "C6"
+      ],
+      "isWordProblem": false,
+      "responseType": "choice",
+      "statement": "От равностранен триъгълник е изрязана една от ъгловите му части така, че е получен трапец. От хартия изрязваме втори трапец, еднакъв на първия, и залепваме двата трапеца по такъв начин, че да имат общо бедро и да образуват успоредник. Периметърът на получения успоредник е с 10 см по-голям от периметъра на равностранния триъгълник. Да се намери периметърът на равностранния триъгълник в сантиметри.",
+      "answer": "30 см",
+      "choices": [
+        {
+          "label": "A",
+          "text": "10"
+        },
+        {
+          "label": "B",
+          "text": "30"
+        },
+        {
+          "label": "C",
+          "text": "40"
+        },
+        {
+          "label": "D",
+          "text": "60"
+        },
+        {
+          "label": "E",
+          "text": "данните са недостатъчни"
+        }
+      ],
+      "correctChoice": "B",
+      "images": []
+    },
+    {
+      "id": "EK-2007-REG-9-10-18",
+      "title": "Последната буква от KANGAROO",
+      "topic": "Многократно задраскване на нечетните позиции в периодична редица",
+      "type": "patterns",
+      "problemTypes": [
+        "B1",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "responseType": "choice",
+      "statement": "Думата KANGAROO (в превод от английски език означава кенгуру) е написана 20 пъти една след друга: KANGAROOKANGAROO... KANGAROO. Задраскват се всички букви, които стоят на нечетни места. В новата последователност от букви отново се задраскват буквите на нечетните места и този процес продължава, докато накрая остане една буква. Коя е оставащата буква?",
+      "answer": "O",
+      "choices": [
+        {
+          "label": "A",
+          "text": "K"
+        },
+        {
+          "label": "B",
+          "text": "A"
+        },
+        {
+          "label": "C",
+          "text": "N"
+        },
+        {
+          "label": "D",
+          "text": "G"
+        },
+        {
+          "label": "E",
+          "text": "O"
+        }
+      ],
+      "correctChoice": "E",
+      "images": []
+    },
+    {
+      "id": "EK-2007-REG-9-10-20",
+      "title": "Маршрути в правоъгълен триъгълник",
+      "topic": "Броене на пътища надолу и надясно по катети и хипотенузи",
+      "type": "counting",
+      "problemTypes": [
+        "D1",
+        "B2",
+        "D5"
+      ],
+      "isWordProblem": false,
+      "responseType": "choice",
+      "statement": "Правоъгълният триъгълник от чертежа е разделен на по-малки правоъгълни триъгълничета. От точката A трябва да се стигне в точката B, като се разрешава преместване от връх във връх по хипотенузите на по-малките триъгълничета надолу и надясно или по техните катети отново само надолу и надясно. Намерете броя на различните маршрути от A до B.",
+      "answer": "90",
+      "choices": [
+        {
+          "label": "A",
+          "text": "16"
+        },
+        {
+          "label": "B",
+          "text": "27"
+        },
+        {
+          "label": "C",
+          "text": "64"
+        },
+        {
+          "label": "D",
+          "text": "90"
+        },
+        {
+          "label": "E",
+          "text": "111"
+        }
+      ],
+      "correctChoice": "D",
+      "images": [
+        {
+          "assetId": "EK-2007-REG-9-10-20-question.png",
+          "alt": "Правоъгълен триъгълник, разделен на малки триъгълници с хоризонтални, вертикални и наклонени отсечки. A е в горния ляв връх, а B е в долния десен.",
+          "width": 545,
+          "height": 523,
+          "role": "question"
+        }
+      ]
+    },
+    {
+      "id": "EK-2007-REG-9-10-22",
+      "title": "Монета около правилен шестоъгълник",
+      "topic": "Дължина на траектория от отсечки и кръгови дъги",
+      "type": "geometry",
+      "problemTypes": [
+        "C2",
+        "C6"
+      ],
+      "isWordProblem": true,
+      "responseType": "choice",
+      "statement": "Монета с радиус 1 см се търкаля по външността на правилен шестоъгълник със страна 1 см. Намерете дължината в сантиметри на една пълна обиколка на центъра на монетата.",
+      "answer": "(6 + 2π) см",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\(6+\\frac{\\pi}{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "6 + π"
+        },
+        {
+          "label": "C",
+          "text": "12 + π"
+        },
+        {
+          "label": "D",
+          "text": "6 + 2π"
+        },
+        {
+          "label": "E",
+          "text": "12 + 2π"
+        }
+      ],
+      "correctChoice": "D",
+      "images": []
+    },
+    {
+      "id": "EK-2007-REG-9-10-23",
+      "title": "Два правилни триъгълника и шестоъгълник",
+      "topic": "Зависимост между лицата на правилни многоъгълници при обща окръжност",
+      "type": "geometry",
+      "problemTypes": [
+        "C2",
+        "C6",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "responseType": "choice",
+      "statement": "Около окръжност е описан правилен триъгълник с лице S₁, а в окръжността е вписан правилен шестоъгълник с лице S₂. Върховете на шестоъгълника през един образуват правилен триъгълник с лице S₃. Посочете вярната зависимост.",
+      "answer": "\\(S_2=\\sqrt{S_1S_3}\\)",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\(S_2=\\sqrt{S_1S_3}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(S_2=\\frac{S_1+S_3}{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(S_1=S_2+S_3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(S_2=\\sqrt{S_1^2S_3^2}\\)"
+        },
+        {
+          "label": "E",
+          "text": "\\(S_1=S_2+3S_3\\)"
+        }
+      ],
+      "correctChoice": "A",
+      "images": []
+    },
+    {
+      "id": "EK-2007-REG-9-10-24",
+      "title": "Точен квадрат и точен куб",
+      "topic": "Брой делители чрез показатели на прости множители",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "responseType": "choice",
+      "statement": "С A е означено най-малкото естествено число, за което числото 10 · A е точен квадрат, а числото 6 · A е точен куб. Намерете броя на делителите на A.",
+      "answer": "72",
+      "choices": [
+        {
+          "label": "A",
+          "text": "30"
+        },
+        {
+          "label": "B",
+          "text": "40"
+        },
+        {
+          "label": "C",
+          "text": "54"
+        },
+        {
+          "label": "D",
+          "text": "72"
+        },
+        {
+          "label": "E",
+          "text": "96"
+        }
+      ],
+      "correctChoice": "D",
+      "images": []
+    },
+    {
+      "id": "EK-2007-REG-9-10-25",
+      "title": "Диамантените колиета в сейфа",
+      "topic": "Еднозначно разлагане на произведение на два множителя",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A5",
+        "B4"
+      ],
+      "isWordProblem": true,
+      "responseType": "choice",
+      "statement": "В един сейф има дамски колиета с един и същ брой диаманти върху тях. Известно е, че броят на всички диаманти, който е число между 200 и 300, определя еднозначно броя на колиетата. Намерете броя на колиетата в сейфа.",
+      "answer": "17 колиета.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "16"
+        },
+        {
+          "label": "B",
+          "text": "17"
+        },
+        {
+          "label": "C",
+          "text": "19"
+        },
+        {
+          "label": "D",
+          "text": "25"
+        },
+        {
+          "label": "E",
+          "text": "друг отговор"
+        }
+      ],
+      "correctChoice": "B",
+      "images": []
+    },
+    {
+      "id": "EK-2007-REG-9-10-26",
+      "title": "Допиращи се окръжности в квадрат",
+      "topic": "Сбор на радиуси чрез дължината на диагонал на квадрат",
+      "type": "geometry",
+      "problemTypes": [
+        "C6",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "choice",
+      "statement": "Центровете на две окръжности лежат на един от диагоналите на квадрат със страна 1. Окръжностите се допират външно една до друга и всяка от тях се допира до две от страните на квадрата. Да се намери сумата от радиусите на двете окръжности.",
+      "answer": "\\(2-\\sqrt{2}\\)",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{1}{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{1}{\\sqrt{2}}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\sqrt{2}-1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2-\\sqrt{2}\\)"
+        },
+        {
+          "label": "E",
+          "text": "не може да се определи"
+        }
+      ],
+      "correctChoice": "D",
+      "images": []
+    },
+    {
+      "id": "EK-2007-REG-9-10-29",
+      "title": "Сбор от кубовете на два корена",
+      "topic": "Формули на Виет и разлагане на сбор от кубове",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "responseType": "choice",
+      "statement": "Ако a и b са реалните корени на уравнението x² − 3x + 1 = 0, да се намери a³ + b³.",
+      "answer": "18",
+      "choices": [
+        {
+          "label": "A",
+          "text": "12"
+        },
+        {
+          "label": "B",
+          "text": "14"
+        },
+        {
+          "label": "C",
+          "text": "16"
+        },
+        {
+          "label": "D",
+          "text": "18"
+        },
+        {
+          "label": "E",
+          "text": "24"
+        }
+      ],
+      "correctChoice": "D",
+      "images": []
+    },
+    {
+      "id": "EK-2007-REG-9-10-30",
+      "title": "Сбор на дроби с квадратни корени",
+      "topic": "Рационализиране на знаменатели и телескопичен сбор",
+      "type": "algebra",
+      "problemTypes": [
+        "E1",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "responseType": "choice",
+      "statement": "Да се пресметне сумата \\(\\frac{1}{2\\sqrt{1}+1\\sqrt{2}}+\\frac{1}{3\\sqrt{2}+2\\sqrt{3}}+\\ldots+\\frac{1}{100\\sqrt{99}+99\\sqrt{100}}\\).",
+      "answer": "\\(\\frac{9}{10}\\)",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{999}{1000}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{99}{100}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{9}{10}\\)"
+        },
+        {
+          "label": "D",
+          "text": "9"
+        },
+        {
+          "label": "E",
+          "text": "1"
+        }
+      ],
+      "correctChoice": "C",
+      "images": []
     }
   ],
   "appearances": [
@@ -11626,6 +12392,1166 @@
             "question"
           ],
           "documentId": "3735efabbf5f944b0f411c55c5b405e44b3d859ce7ce05e1ef2d68884398704b"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2007-REG-11-12-02",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "1",
+      "number": "1",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Три момчета имат общо 30 топки. Ако Бен даде 5 топки на Ген, Ген даде 4 на Ден, а Ден даде 2 на Бен, тримата ще имат по равен брой топки. Колко топки е имал Ден в началото?",
+        "answer": "8 топки.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "8"
+          },
+          {
+            "label": "B",
+            "text": "9"
+          },
+          {
+            "label": "C",
+            "text": "11"
+          },
+          {
+            "label": "D",
+            "text": "13"
+          },
+          {
+            "label": "E",
+            "text": "15"
+          }
+        ],
+        "correctChoice": "A",
+        "images": []
+      }
+    },
+    {
+      "problemId": "EK-2007-REG-7-8-04",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Намерете сбора на точките върху невидимите стени на зарчетата.",
+        "answer": "27 точки.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "15"
+          },
+          {
+            "label": "B",
+            "text": "12"
+          },
+          {
+            "label": "C",
+            "text": "7"
+          },
+          {
+            "label": "D",
+            "text": "27"
+          },
+          {
+            "label": "E",
+            "text": "друг отговор"
+          }
+        ],
+        "correctChoice": "D",
+        "images": [
+          {
+            "assetId": "EK-2007-REG-9-10-02-question.png",
+            "alt": "Две зарчета едно до друго. На лявото горе има една точка, отпред две. На дясното горе са четири, отпред шест, а отдясно две.",
+            "width": 410,
+            "height": 259,
+            "role": "question"
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "EK-2013-REG-SOP-10-12-15",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Анонсирайки резултатите от томболата, говорителят съобщил, че печеливши билети са тези, чиито номера са поне петцифрени числа и съдържат най-много три цифри, които са по-големи от 2. Намерете броя на печелившите билети, чиито номера са измежду числата: 1022, 22222, 102334, 213343 и 3042531.",
+        "answer": "2 билета.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "1"
+          },
+          {
+            "label": "B",
+            "text": "2"
+          },
+          {
+            "label": "C",
+            "text": "3"
+          },
+          {
+            "label": "D",
+            "text": "4"
+          },
+          {
+            "label": "E",
+            "text": "5"
+          }
+        ],
+        "correctChoice": "B",
+        "images": []
+      }
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-04",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-05",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-06",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-07",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-08",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 2",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-09",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 9, с. 2",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 9, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-10",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 10, с. 2",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 10, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-11",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 11, с. 2",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 11, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2007-REG-7-8-14",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "12",
+      "number": "12",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 12, с. 2",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 12, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "На каква степен трябва да се повдигне числото \\(4^4\\), за да се получи \\(8^8\\)?",
+        "answer": "3",
+        "choices": [
+          {
+            "label": "A",
+            "text": "2"
+          },
+          {
+            "label": "B",
+            "text": "3"
+          },
+          {
+            "label": "C",
+            "text": "4"
+          },
+          {
+            "label": "D",
+            "text": "8"
+          },
+          {
+            "label": "E",
+            "text": "16"
+          }
+        ],
+        "correctChoice": "B",
+        "images": []
+      }
+    },
+    {
+      "problemId": "EK-2007-REG-7-8-18",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "13",
+      "number": "13",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 13, с. 2",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 13, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "До кои от конструкциите може да бъде доведена дадената конструкция след ротация в пространството?",
+        "answer": "W и Y",
+        "choices": [
+          {
+            "label": "A",
+            "text": "W и Y"
+          },
+          {
+            "label": "B",
+            "text": "X и Z"
+          },
+          {
+            "label": "C",
+            "text": "само Y"
+          },
+          {
+            "label": "D",
+            "text": "нито една"
+          },
+          {
+            "label": "E",
+            "text": "W, X и Y"
+          }
+        ],
+        "correctChoice": "A",
+        "images": [
+          {
+            "assetId": "EK-2007-REG-9-10-13-question-1.png",
+            "alt": "Изходна пространствена конструкция с дълга долна част и по-къса горна част, свързани в единия край. Скритите ръбове са означени с пунктир.",
+            "width": 240,
+            "height": 248,
+            "role": "question"
+          },
+          {
+            "assetId": "EK-2007-REG-9-10-13-question-2.png",
+            "alt": "Четири конструкции с видими и скрити ръбове, означени отляво надясно с W, X, Y и Z.",
+            "width": 896,
+            "height": 248,
+            "role": "question"
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "EK-2013-REG-SOP-10-12-18",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "14",
+      "number": "14",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 14, с. 2",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 14, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Участниците в Международното математическо състезание „Европейско Кенгуру“ решавали една интересна задача. Оказало се, че броят на момчетата, които успели да решат задачата, бил равен на броя на момичетата, които не успели да се справят с тази задача. Кои са повече – тези, които са решили задачата, или момичетата?",
+        "answer": "двата броя са равни",
+        "choices": [
+          {
+            "label": "A",
+            "text": "момичетата"
+          },
+          {
+            "label": "B",
+            "text": "тези, които са решили задачата"
+          },
+          {
+            "label": "C",
+            "text": "двата броя са равни"
+          },
+          {
+            "label": "D",
+            "text": "не е възможно да се отговори"
+          },
+          {
+            "label": "E",
+            "text": "друг отговор"
+          }
+        ],
+        "correctChoice": "C",
+        "images": []
+      }
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-15",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "15",
+      "number": "15",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 15, с. 3",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 15, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2013-REG-SOP-10-12-19",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "16",
+      "number": "16",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 16, с. 3",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 16, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Точно в 21:00 часа се движа с колата си със скорост 100 км/ч. Ако продължа с тази скорост, бензинът в резервоара ще ми стигне за 80 км, а най-близката бензиностанция се намира на 100 км. Количеството бензин, което е нужно, за да измина 1 км с моята кола, е право пропорционално на скоростта на колата. Целта ми е да стигна до бензиностанцията възможно по-скоро. В колко часа може да стане това?",
+        "answer": "22:15",
+        "choices": [
+          {
+            "label": "A",
+            "text": "22:12"
+          },
+          {
+            "label": "B",
+            "text": "22:15"
+          },
+          {
+            "label": "C",
+            "text": "22:20"
+          },
+          {
+            "label": "D",
+            "text": "22:25"
+          },
+          {
+            "label": "E",
+            "text": "22:30"
+          }
+        ],
+        "correctChoice": "B",
+        "images": []
+      }
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-17",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "17",
+      "number": "17",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 17, с. 3",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 17, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-18",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "18",
+      "number": "18",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 18, с. 3",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 18, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2013-REG-SOP-10-12-16",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "19",
+      "number": "19",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 19, с. 3",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 19, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Две училища организират съревнование по тенис на маса помежду си. В съревнованието участват по 5 ученици от всяко училище, като се играят срещи на двойки. Всички възможни двойки от участниците от едното училище се срещат точно по веднъж с всички възможни двойки от участниците от второто училище. По колко срещи трябва да изиграе всеки ученик?",
+        "answer": "40 срещи.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "10"
+          },
+          {
+            "label": "B",
+            "text": "20"
+          },
+          {
+            "label": "C",
+            "text": "30"
+          },
+          {
+            "label": "D",
+            "text": "40"
+          },
+          {
+            "label": "E",
+            "text": "50"
+          }
+        ],
+        "correctChoice": "D",
+        "images": []
+      }
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-20",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "20",
+      "number": "20",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 20, с. 3",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 20, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2013-REG-SOP-10-12-17",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "21",
+      "number": "21",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 21, с. 3",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 21, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Всеки двама от жителите на едно село са с различен брой косми на главата. Няма жител с точно 2007 косми на главата. Джо е с най-много косми, а броят на жителите на селото е по-голям от броя на космите на главата на Джо. Намерете възможно най-големият брой жители на селото.",
+        "answer": "2007",
+        "choices": [
+          {
+            "label": "A",
+            "text": "1"
+          },
+          {
+            "label": "B",
+            "text": "2006"
+          },
+          {
+            "label": "C",
+            "text": "2007"
+          },
+          {
+            "label": "D",
+            "text": "2008"
+          },
+          {
+            "label": "E",
+            "text": "2009"
+          }
+        ],
+        "correctChoice": "C",
+        "images": []
+      }
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-22",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "22",
+      "number": "22",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 22, с. 4",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 22, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-23",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "23",
+      "number": "23",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 23, с. 4",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 23, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-24",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "24",
+      "number": "24",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 24, с. 4",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 24, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-25",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "25",
+      "number": "25",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 25, с. 4",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 25, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-26",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "26",
+      "number": "26",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 26, с. 4",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 26, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2007-REG-7-8-28",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "27",
+      "number": "27",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 27, с. 4",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 27, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Един паяк-математик направил паяжина с показаните на чертежа размери. Да се намери x, ако стойността му е цяло число.",
+        "answer": "13",
+        "choices": [
+          {
+            "label": "A",
+            "text": "11"
+          },
+          {
+            "label": "B",
+            "text": "13"
+          },
+          {
+            "label": "C",
+            "text": "15"
+          },
+          {
+            "label": "D",
+            "text": "17"
+          },
+          {
+            "label": "E",
+            "text": "19"
+          }
+        ],
+        "correctChoice": "B",
+        "images": [
+          {
+            "assetId": "EK-2007-REG-9-10-27-question.png",
+            "alt": "Паяжина с външни страни 16, 10, 28, 28, 28, 10 и 18. По двата лъча вляво са означени съответно x и x, 17 и 17. Във вътрешната част са дадени още дължини 5, 5 и 9.",
+            "width": 451,
+            "height": 324,
+            "role": "question"
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "EK-2007-REG-11-12-28",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "28",
+      "number": "28",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 28, с. 4",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 28, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ],
+      "presentation": {
+        "responseType": "choice",
+        "statement": "Петима души решават да направят томбола, като всеки осигурява по един подарък. По колко различни начина могат да се разпределят петте подаръка между петимата, ако никой не получава собствения си подарък?",
+        "answer": "44",
+        "choices": [
+          {
+            "label": "A",
+            "text": "5"
+          },
+          {
+            "label": "B",
+            "text": "10"
+          },
+          {
+            "label": "C",
+            "text": "44"
+          },
+          {
+            "label": "D",
+            "text": "50"
+          },
+          {
+            "label": "E",
+            "text": "120"
+          }
+        ],
+        "correctChoice": "C",
+        "images": []
+      }
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-29",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "29",
+      "number": "29",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 29, с. 4",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 29, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
+        }
+      ]
+    },
+    {
+      "problemId": "EK-2007-REG-9-10-30",
+      "paperId": "EK-2007-REG-9-10",
+      "position": "30",
+      "number": "30",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 30, с. 4",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c89f9d2c72e4ce3f1175eda1ed226c54ed542f1d8f1ff106d3f93fdda0030245"
+        },
+        {
+          "label": "Официален ключ, № 30, с. 1",
+          "url": "https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2007/9%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "ac86ec8ab42b36894def0c7d77747dcde4ac33ec9849c3b4d21bdaf2dcd1dfa2"
         }
       ]
     }

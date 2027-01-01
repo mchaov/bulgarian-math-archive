@@ -6,6 +6,10 @@ Preserve regional, final, adapted and French-language variants and the edition-s
 
 For questions 5 and 6 use the [organizer’s grade 3 key](../../raw/EK/2018/REG/3-combined.pdf#page=5), D (5) and C (16). The [Ministry overview](../../raw/EK/2018/supplementary/EK-2018-REG-mon-key.pdf#page=1) gives B for both. The adapted papers [through grade 6](../../raw/EK/2018/REG/SOP1-6-combined.pdf) at 12 and 13 and [grades 7–9](../../raw/EK/2018/REG/SOP7-9-combined.pdf) at 5 and 6 agree with the grade 3 key. All three papers share the existing problem IDs.
 
+## Regional round, 24 March 2007
+
+The [grades 9–10 paper](../../raw/EK/2007/klasirane-reg-9-10-probs-c89f9d2c72e4.pdf) contains all 30 questions. The two Klasirane copies are identical. The organizer’s key and the Klasirane table agree throughout the 9–10 row.
+
 ## National round, 30 May 2008
 
 For grades 11–12 the [organizer file](../../raw/EK/2008/FINAL/11-12-paper.pdf) ends at 48,180 bytes. The [complete paper](../../raw/EK/2008/FINAL/11-12-paper-zanaya.pdf) shows all seven questions and both diagrams. Question 2 specifies a radius of 1. Its drawing places the arc endpoints at the midpoints of the sides of the unit square. Look for an official key or correction for this question.
@@ -28,13 +32,15 @@ All 246 labels in the [Pleven key](../../raw/EK/2013/supplementary/EK-2013-REG-p
 
 ## Regional round, 22 March 2008
 
+The grade 9 and 10 question links in the Klasirane 2008 index serve the [21 March 2009 paper](../../raw/EK/2009/klasirane-reg-9-10-probs-b99f521d1e22.pdf). For 2008, use the [22 March paper](../../raw/EK/2008/REG/9-10-paper.pdf) with the 9–10 row of the 2008 table.
+
 The [grade 7 link](../../raw/EK/2008/REG/key-zanaya-7.pdf) and [grade 11 link](../../raw/EK/2008/REG/key-zanaya-11.pdf) on Заная give the same six rows with 162 answers. Match by row and number. Neither copy covers the adapted papers.
 
 The [grade 2 darts question](../../raw/EK/2008/REG/2-paper.pdf#page=3) requires two hits and gives B (6). [Grades 3–4, question 19](../../raw/EK/2008/REG/3-4-paper.pdf#page=3) and [grades 5–6, question 16](../../raw/EK/2008/REG/5-6-paper.pdf#page=3) omit that restriction and give D (9). Counting a miss as zero adds three possible totals of 0, 2 and 3.
 
 ## Evidence to look for
 
-Seek the grade 9–10 statements from 2007 and the three adapted papers from 2019. Seek the adapted regional keys for grades 7–9 and 10–12 from 2008.
+Seek the three adapted papers from 2019. Seek the adapted regional keys for grades 7–9 and 10–12 from 2008.
 
 ## Where to check
 

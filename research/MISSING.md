@@ -2,7 +2,7 @@
 
 [Contribution ledger](LEDGER.md) · [How to contribute](../CONTRIBUTING.md#give-us-a-lead)
 
-**2,474 missing questions or subparts across 183 papers.**
+**2,444 missing questions or subparts across 182 papers.**
 
 Choose a [competition](#competitions) or search for a year or paper ID. A clearer copy of one page may supply a missing diagram or answer choice.
 
@@ -35,8 +35,8 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | --- | ---: | ---: |
 | [Математика без граници](#mbg) | 57 | 869 |
 | [Черноризец Храбър](#ch) | 27 | 507 |
-| [Европейско кенгуру](#ek) | 10 | 258 |
 | [Финансова грамотност](#fg) | 34 | 238 |
+| [Европейско кенгуру](#ek) | 9 | 228 |
 | [Математически предизвикателства](#mp) | 11 | 201 |
 | [Пловдивски математически турнир](#pmt) | 12 | 180 |
 | [Българско кенгуру](#bk) | 21 | 147 |
@@ -145,23 +145,6 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | `CH-2026-MAIN-9-10` | 08.11.2026 | Grades 9, 10 | `1–30` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20CH-2026-MAIN-9-10) |
 | `CH-2026-MAIN-11-12` | 08.11.2026 | Grades 11, 12 | `1–30` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20CH-2026-MAIN-11-12) |
 
-## EK
-
-[Европейско кенгуру · research brief](competitions/EK.md) · [All competitions](#competitions)
-
-| Paper ID | Date or period | Audience | Missing positions | Evidence | Contribute |
-| --- | --- | --- | --- | --- | --- |
-| `EK-2007-REG-9-10` | 24.03.2007 | Grades 9, 10 | `1–30` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2007-REG-9-10) |
-| `EK-2016-REG-2` | 19.03.2016 | Grade 2 | `1–24` | Permission to archive | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2016-REG-2) |
-| `EK-2016-REG-3-4` | 19.03.2016 | Grades 3, 4 | `1–24` | Permission to archive | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2016-REG-3-4) |
-| `EK-2016-REG-5-6` | 19.03.2016 | Grades 5, 6 | `1–30` | Permission to archive | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2016-REG-5-6) |
-| `EK-2016-REG-7-8` | 19.03.2016 | Grades 7, 8 | `1–30` | Permission to archive | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2016-REG-7-8) |
-| `EK-2016-REG-9-10` | 19.03.2016 | Grades 9, 10 | `1–30` | Permission to archive | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2016-REG-9-10) |
-| `EK-2016-REG-11-12` | 19.03.2016 | Grades 11, 12 | `1–30` | Permission to archive | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2016-REG-11-12) |
-| `EK-2019-MAIN-SOP-1-6` | 23.03.2019 | Grades 1–6 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2019-MAIN-SOP-1-6) |
-| `EK-2019-MAIN-SOP-7-9` | 23.03.2019 | Grades 7–9 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2019-MAIN-SOP-7-9) |
-| `EK-2019-MAIN-SOP-10-12` | 23.03.2019 | Grades 10–12 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2019-MAIN-SOP-10-12) |
-
 ## FG
 
 [Финансова грамотност · research brief](competitions/FG.md) · [All competitions](#competitions)
@@ -202,6 +185,22 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | `FG-2026-MAIN-2` | 07.02.2026 | Grade 2 | `1–7` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20FG-2026-MAIN-2) |
 | `FG-2026-MAIN-3` | 07.02.2026 | Grade 3 | `1–7` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20FG-2026-MAIN-3) |
 | `FG-2026-MAIN-4` | 07.02.2026 | Grade 4 | `1–7` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20FG-2026-MAIN-4) |
+
+## EK
+
+[Европейско кенгуру · research brief](competitions/EK.md) · [All competitions](#competitions)
+
+| Paper ID | Date or period | Audience | Missing positions | Evidence | Contribute |
+| --- | --- | --- | --- | --- | --- |
+| `EK-2016-REG-2` | 19.03.2016 | Grade 2 | `1–24` | Permission to archive | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2016-REG-2) |
+| `EK-2016-REG-3-4` | 19.03.2016 | Grades 3, 4 | `1–24` | Permission to archive | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2016-REG-3-4) |
+| `EK-2016-REG-5-6` | 19.03.2016 | Grades 5, 6 | `1–30` | Permission to archive | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2016-REG-5-6) |
+| `EK-2016-REG-7-8` | 19.03.2016 | Grades 7, 8 | `1–30` | Permission to archive | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2016-REG-7-8) |
+| `EK-2016-REG-9-10` | 19.03.2016 | Grades 9, 10 | `1–30` | Permission to archive | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2016-REG-9-10) |
+| `EK-2016-REG-11-12` | 19.03.2016 | Grades 11, 12 | `1–30` | Permission to archive | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2016-REG-11-12) |
+| `EK-2019-MAIN-SOP-1-6` | 23.03.2019 | Grades 1–6 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2019-MAIN-SOP-1-6) |
+| `EK-2019-MAIN-SOP-7-9` | 23.03.2019 | Grades 7–9 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2019-MAIN-SOP-7-9) |
+| `EK-2019-MAIN-SOP-10-12` | 23.03.2019 | Grades 10–12 | `1–20` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2019-MAIN-SOP-10-12) |
 
 ## MP
 
