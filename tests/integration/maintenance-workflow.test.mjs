@@ -151,6 +151,19 @@ test("path traversal, unreviewed changes and mismatched evidence cannot be stage
   assert.throws(attempt, /Unexpected staged/);
 });
 
+test("a video solution must match the link reviewed for the same position", t => {
+  const base = baseFor(t);
+  const videoSolution = "https://youtu.be/AbC_dEf-123?t=30";
+  save(base, staged + compiled, { ...edition, appearances: [{ ...appearance, videoSolution }] });
+  save(base, staged + papers, register);
+  const attempt = () => inspectReview(base, run, { prepare: true, execute });
+  save(base, path + "/findings.json", findings);
+  assert.throws(attempt, /Evidence mismatch/);
+  const reviewed = { ...paper, positions: [{ ...row, videoSolution }] };
+  save(base, path + "/findings.json", { ...findings, papers: [reviewed] });
+  assert.equal(attempt().counts.verified, 1);
+});
+
 test("repeats and corrections protect stable IDs, inherited content and original positions", t => {
   const base = baseFor(t);
   const old = { ...appearance, primary: false, position: "14", number: "14" };

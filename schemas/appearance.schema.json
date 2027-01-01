@@ -39,6 +39,12 @@
         "unavailable"
       ]
     },
+    "videoSolution": {
+      "description": "YouTube solution for this paper and position, including any timestamp or playlist context.",
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://(?:(?:www\\.|m\\.)?youtube\\.com/watch\\?v=[\\w-]{11}(?=&|#|$)|youtu\\.be/[\\w-]{11}(?=\\?|#|$))(?:[?&](?:list|index|t|start|end|feature|si)=[\\w.-]+)*(?:#t=[0-9hms]+)?$"
+    },
     "citations": {
       "type": "array",
       "items": {

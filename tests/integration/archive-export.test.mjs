@@ -14,6 +14,8 @@ const validate = schemas(fs);
 test('combined data has a reproducible digest and no dependencies on an edition path', () => {
   const full = archive(fs,validate);
   const edition = full.editions.find(ed => ed.competitionId === 'IS' && ed.year === 2018);
+  const videoSolution = 'https://www.youtube.com/watch?v=AbC_dEf-123&list=PLabc&index=3&t=186s';
+  edition.appearances[0] = {...edition.appearances[0], videoSolution};
   const input = {
     ...full, editions:[edition], registers:full.registers.filter(r => r.competitionId === 'IS'),
     assets:{version:1,assets:[]}, documents:{version:1,documents:[]},
@@ -21,6 +23,7 @@ test('combined data has a reproducible digest and no dependencies on an edition 
   const make = () => bundle({data:input,totals:counts(input)});
   const first = make();
   validate('export',first);
+  assert.equal(first.editions[0].appearances[0].videoSolution,videoSolution);
   const {sha256, ...payload} = first;
   assert.equal(sha(JSON.stringify(payload)),sha256);
   assert.equal(make().sha256,sha256);
@@ -37,6 +40,22 @@ test('combined data has a reproducible digest and no dependencies on an edition 
   assert.ok(mutable('research/MISSING.md'));
   assert.ok(mutable('research/MISSING.html'));
   assert.ok(!mutable('research/other.html'));
+});
+
+test('video solutions accept only direct public YouTube links on individual appearances', () => {
+  const edition = fs.load('compiled/IS/2018.json');
+  const appearance = edition.appearances[0];
+  const withVideo = videoSolution => validate('appearance', {...appearance, videoSolution});
+  const watch = 'https://www.youtube.com/watch?v=AbC_dEf-123';
+  withVideo(watch);
+  withVideo('https://youtu.be/AbC_dEf-123?t=1m23s');
+  assert.throws(() => validate('problem', {...edition.problems[0],videoSolution:watch}));
+  for (const url of [null, '', 'http://youtu.be/AbC_dEf-123', 'https://youtu.be/short',
+    'https://www.youtube.com/playlist?list=PLabc', 'https://example.org/video',
+    'https://www.youtube.com.evil.example/watch?v=AbC_dEf-123', watch + '&token=private',
+    watch + '&v=XXXXXXXXXXX', 'https://user@youtu.be/AbC_dEf-123']) {
+    assert.throws(() => withVideo(url), /videoSolution/);
+  }
 });
 
 test('the contribution ledger counts active papers once and preserves separate subparts', () => {

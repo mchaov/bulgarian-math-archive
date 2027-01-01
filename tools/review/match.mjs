@@ -37,7 +37,8 @@ function matchRow(review, key, appearance, action) {
   const row = review.ready.get(key)?.row;
   const has = (role, url) => appearance.citations.some(c => c.roles.includes(role) && c.url === url);
   check(row?.action === action && row.id === appearance.problemId && row.answerBasis === appearance.answerBasis &&
-    row.solutionBasis === appearance.solutionBasis && has("question", row.questionUrl) &&
+    row.solutionBasis === appearance.solutionBasis && row.videoSolution === appearance.videoSolution &&
+    has("question", row.questionUrl) &&
     (row.answerBasis === "best-effort" || has(row.answerBasis === "official-key" ? "key" : "solution", row.keyUrl)) &&
     (row.solutionBasis !== "official-solution" || has("solution", row.solutionUrl)), "Evidence mismatch " + key);
 }

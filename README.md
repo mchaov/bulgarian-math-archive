@@ -53,7 +53,7 @@
 | [catalog](catalog/) | Състезания, колекции, математически теми, методи и видове отговори |
 | [compiled](compiled/) | Един файл за състезание и година, например [Иван Салабашев, 2018 г.](compiled/IS/2018.json) |
 | [raw](raw/) | Оригинални теми, ключове, решения, сканирани документи и приложения |
-| [sources](sources/) | [Опис на документите](sources/documents.json), външни адреси и [регистри по състезания](sources/papers/) |
+| [sources](sources/) | [Опис на документите](sources/documents.json), [регистри по състезания](sources/papers/) и [списък с връзки към теми, отговори и решения от Klasirane](sources/klasirane-resources.json) |
 | [assets](assets/) | Изображения към условията, възможните отговори и решенията и [опис на файловете](assets/manifest.json) |
 | [research](research/OVERVIEW.md) | Текущо състояние, източници за проверка и неясноти |
 | [schemas](schemas/) | Формално описание на данните чрез JSON Schema |

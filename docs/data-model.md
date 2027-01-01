@@ -11,7 +11,7 @@ To find a problem by competition and year, open `compiled/<code>/<year>.json`. T
 | [Edition](../schemas/edition.schema.json) | `competitionId` and `year` | The canonical problems introduced here and all appearances in this competition year |
 | [Paper](../schemas/paper.schema.json) | `id` | Date or period, round, variant, eligible collections, sources and ordered positions |
 | [Problem](../schemas/problem.schema.json) | `id` | Title, classification, question, response, images, answer and any solution |
-| [Appearance](../schemas/appearance.schema.json) | `paperId` and `position` | `problemId`, printed number, grading evidence, citations and optional alternative presentation |
+| [Appearance](../schemas/appearance.schema.json) | `paperId` and `position` | `problemId`, printed number, grading evidence, citations, optional video solution and alternative presentation |
 | [Document](../sources/documents.json) | `id` | SHA-256, local path, public sources, provenance and recorded reuse terms |
 | [Illustration](../assets/manifest.json) | `id` | Logical name, physical PNG, checksum, dimensions, description and use |
 
@@ -27,6 +27,12 @@ Treat IDs as stable identifiers. Look up relationships through their fields. A f
 For example, the canonical [EK 2007](../compiled/EK/2007.json) problem `EK-2007-REG-2-16` has answer 65 under choice `C`. [BK 2025](../compiled/BK/2025.json) uses the same ID in `BK-2025-MAIN-2`, position `5`. Its wording and choices differ. The correct label there is `B`.
 
 For a complete non-choice question, the exact string `No answer available` in the effective `answer` field marks an unconfirmed answer. Its appearance uses `answerBasis: "best-effort"` and `solutionBasis: "unavailable"`. Exclude this marker from automatic grading. An official key with an unavailable explanation still supplies a usable answer. See the [grading rules](editorial-guidelines.md#record-grading-evidence).
+
+## Video solutions
+
+Set `videoSolution` on each appearance covered by a video. The [Klasirane index](../sources/klasirane-resources.json) provides trusted video associations. Match its competition, edition, round and group to the paper, then copy `video` exactly, including timestamps and playlist parameters. One video can cover multiple questions. No playback or availability check is needed. Omit the field for an uncertain paper match or a missing URL. Keep `video_lookup` in the source index only.
+
+Use the same HTTPS YouTube watch or `youtu.be` URL in the verified findings row and the compiled appearance. The combined export preserves the link. A video supplements the written evidence. It does not change `answerBasis`, `solutionBasis` or required citations. A repeat can have its own link and never inherits one from another appearance.
 
 ## Collections and dates
 

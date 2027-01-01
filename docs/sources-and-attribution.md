@@ -11,6 +11,12 @@ A contributor should be able to follow a citation to the exact question, answer,
 
 The [watch list](../sources/websites.json) identifies pages to inspect. The [scouting record](../sources/scouting.json) explains how a URL was evaluated. Neither replaces a citation on a published appearance.
 
+## Klasirane resource index
+
+The maintainer has approved Klasirane as a source across competitions, including linked mathematical documents and ZIP archives. The [resource index](../sources/klasirane-resources.json) preserves the supplied snapshot dated 2026-12-31. It lists external resources separately from the [inventory of archived files](../sources/documents.json).
+
+Identify a listing by Klasirane’s `code`, `round`, `year_label` and `group`. Preserve suffixes such as `2025a` and `2025n`. The `keys` field may link to an answer key, worked solutions or a booklet. A null field means the snapshot lists no link for that resource. The index alone does not establish a document’s contents, publisher or reuse terms.
+
 ## Map documents to files
 
 Use the [document inventory](../sources/documents.json) and its [schema](../schemas/document.schema.json). Compute the lowercase SHA-256 digest of the original bytes. Both `id` and `sha256` use that digest.
