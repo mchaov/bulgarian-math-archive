@@ -4,13 +4,13 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 5,774 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 5,773 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 567 papers and 5,463 known positions. Of these, 4480 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 566 papers and 5,462 known positions. Of these, 4479 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 40 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 39 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -63,7 +63,6 @@ The [review queue](tracking.json) contains 567 papers and 5,463 known positions.
 - EGMO · initial check · <https://klasirane.com/competitions/EGMO/All>
 - IGO · initial check · <https://klasirane.com/competitions/IGO/All>
 - IGO · initial check · <https://igo-official.com/?lang=en>
-- MB · initial check · <https://klasirane.com/competitions/MB/All>
 
 ## Queued documents
 
@@ -355,7 +354,6 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [KZ-2023-FIRST-7](competitions/KZ.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 1@2.1, 2@2.2, 3@2.3 |
 | [KZ-2023-FIRST-8](competitions/KZ.md) | incomplete | 1, 2, 3, 4, 5, 6 |
 | [KZ-2023-FIRST-9](competitions/KZ.md) | incomplete | 1, 2, 3, 4, 5, 6 |
-| [MB-2009-MAIN-9-12](competitions/MB.md) | reviewed | 3 |
 | [MBG-2017-AUTUMN-7](competitions/MBG.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
 | [MBG-2017-AUTUMN-8](competitions/MBG.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
 | [MBG-2017-AUTUMN-9-12](competitions/MBG.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |

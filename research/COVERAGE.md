@@ -40,7 +40,7 @@ Select the competition for the research brief or the paper count for its registe
 | [EMC · Европейска математическа купа](competitions/EMC.md) | active | [28](../sources/papers/EMC.json) | 2012–2025 | 112 | 0 | 0 | 0 | 0 | — |
 | [EGMO · Европейска олимпиада за момичета](competitions/EGMO.md) | active | [15](../sources/papers/EGMO.json) | 2012–2026 | 92 | 0 | 0 | 0 | 0 | — |
 | [IGO · Иранска олимпиада по геометрия (IGO)](competitions/IGO.md) | active | [35](../sources/papers/IGO.json) | 2014–2025 | 172 | 3 | 0 | 0 | 0 | — |
-| [MB · Конкурс „Минко Балкански“](competitions/MB.md) | active | [28](../sources/papers/MB.json) | 1998–2025 | 119 | 0 | 0 | 1 | 1 | — |
+| [MB · Конкурс „Минко Балкански“](competitions/MB.md) | active | [28](../sources/papers/MB.json) | 1998–2025 | 120 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
@@ -56,10 +56,10 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 6 | Шести клас | 5,255 |
 | 7 | Седми клас | 6,012 |
 | 8 | Осми клас | 4,895 |
-| 9 | Девети клас | 4,635 |
-| 10 | Десети клас | 4,441 |
-| 11 | Единадесети клас | 4,807 |
-| 12 | Дванадесети клас | 4,778 |
+| 9 | Девети клас | 4,636 |
+| 10 | Десети клас | 4,442 |
+| 11 | Единадесети клас | 4,808 |
+| 12 | Дванадесети клас | 4,779 |
 | 13 | Балканска олимпиада по математика | 307 |
 | 14 | Международна олимпиада по математика | 581 |
 | 15 | Ключът към знанието · група 11+ | 0 |
@@ -71,4 +71,4 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 21 | Иранска олимпиада по геометрия · средно ниво (Intermediate) | 60 |
 | 22 | Иранска олимпиада по геометрия · напреднало ниво (Advanced) | 60 |
 
-58,267 problem and collection pairs across 22 collections.
+58,271 problem and collection pairs across 22 collections.
