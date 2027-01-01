@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 637 papers and 5,982 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 45 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 46 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -69,6 +69,7 @@ The [review queue](tracking.json) contains 637 papers and 5,982 known positions.
 - MZP · initial check · <https://klasirane.com/competitions/MZP/All>
 - OBLK · initial check · <https://klasirane.com/competitions/OBLK/All>
 - VAS · initial check · <https://klasirane.com/competitions/VAS/All>
+- PPMG · initial check · <https://klasirane.com/competitions/PPMG/All>
 
 ## Queued documents
 
@@ -78,6 +79,41 @@ The [review queue](tracking.json) contains 637 papers and 5,982 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
+- PPMG · 2023 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2023/5%20%D0%BA%D0%BB/probs>
+- PPMG · 2023 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2023/5%20%D0%BA%D0%BB/sol>
+- PPMG · 2023 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2023/6%20%D0%BA%D0%BB/probs>
+- PPMG · 2023 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2023/6%20%D0%BA%D0%BB/sol>
+- PPMG · 2023 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2023/7-8%20%D0%BA%D0%BB/probs>
+- PPMG · 2023 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2023/7-8%20%D0%BA%D0%BB/sol>
+- PPMG · 2023 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2023/9-12%20%D0%BA%D0%BB/probs>
+- PPMG · 2023 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2023/9-12%20%D0%BA%D0%BB/sol>
+- PPMG · 2022 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2022/5%20%D0%BA%D0%BB/probs>
+- PPMG · 2022 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2022/5%20%D0%BA%D0%BB/sol>
+- PPMG · 2022 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2022/6%20%D0%BA%D0%BB/probs>
+- PPMG · 2022 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2022/6%20%D0%BA%D0%BB/sol>
+- PPMG · 2022 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2022/7-8%20%D0%BA%D0%BB/probs>
+- PPMG · 2022 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2022/7-8%20%D0%BA%D0%BB/sol>
+- PPMG · 2022 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2022/9-12%20%D0%BA%D0%BB/probs>
+- PPMG · 2022 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2022/9-12%20%D0%BA%D0%BB/sol>
+- PPMG · 2021 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2021/5%20%D0%BA%D0%BB/probs>
+- PPMG · 2021 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2021/5%20%D0%BA%D0%BB/sol>
+- PPMG · 2021 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2021/7-8%20%D0%BA%D0%BB/probs>
+- PPMG · 2021 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2021/7-8%20%D0%BA%D0%BB/sol>
+- PPMG · 2021 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2021/9-12%20%D0%BA%D0%BB/probs>
+- PPMG · 2021 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2021/9-12%20%D0%BA%D0%BB/sol>
+- PPMG · 2020 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2020/5%20%D0%BA%D0%BB/probs>
+- PPMG · 2020 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2020/5%20%D0%BA%D0%BB/sol>
+- PPMG · 2020 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2020/6%20%D0%BA%D0%BB/probs>
+- PPMG · 2020 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2020/6%20%D0%BA%D0%BB/sol>
+- PPMG · 2020 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2020/7-8%20%D0%BA%D0%BB/probs>
+- PPMG · 2020 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2020/7-8%20%D0%BA%D0%BB/sol>
+- PPMG · 2020 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2020/9-12%20%D0%BA%D0%BB/probs>
+- PPMG · 2020 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2020/9-12%20%D0%BA%D0%BB/sol>
+- PPMG · 2019 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2019/5%20%D0%BA%D0%BB/probs>
+- PPMG · 2019 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2019/6%20%D0%BA%D0%BB/probs>
+- PPMG · 2019 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2019/7-8%20%D0%BA%D0%BB/probs>
+- PPMG · 2019 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2019/9-12%20%D0%BA%D0%BB/probs>
+- PPMG · 2019 · MAIN · <https://klasirane.com/api/competitions/PPMG/All/2019/9-12%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 

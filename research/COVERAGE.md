@@ -45,6 +45,7 @@ Select the competition for the research brief or the paper count for its registe
 | [MZP · Математически звезди](competitions/MZP.md) | active | [135](../sources/papers/MZP.json) | 2005–2008, 2010–2013, 2017–2021 | 674 | 18 | 2 | 0 | 43 | — |
 | [OBLK · Областен математически турнир – Кърджали](competitions/OBLK.md) | active | [60](../sources/papers/OBLK.json) | 2009–2010, 2012–2015 | 413 | 7 | 0 | 0 | 0 | — |
 | [VAS · Олимпийциада](competitions/VAS.md) | active | [9](../sources/papers/VAS.json) | — | 0 | 0 | 0 | 0 | 9 | — |
+| [PPMG · ППМГ Бургас Challenge](competitions/PPMG.md) | active | [0](../sources/papers/PPMG.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
