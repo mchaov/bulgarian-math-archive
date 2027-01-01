@@ -6,7 +6,7 @@ Generated from the current catalogs and research records. Run npm run report aft
 
 42,161 distinct problems have 45,831 appearances in 3,942 published papers. 3,670 appearances reuse a stable problem ID, including 3,126 with alternate presentations.
 
-The archive monitors 31 competitions and has published material for 27. Closed investigations are retained in the [competition catalog](../catalog/competitions.json).
+The archive monitors 32 competitions and has published material for 27. Closed investigations are retained in the [competition catalog](../catalog/competitions.json).
 
 ## Grading evidence
 
@@ -23,5 +23,5 @@ The archive monitors 31 competitions and has published material for 27. Closed i
 
 - [Document inventory](../sources/documents.json) covers 13,762 unique originals and attachments, with 13,792 source paths.
 - [Image inventory](../assets/manifest.json) covers 14,757 logical images and 14,599 unique PNGs. 59 images accompany research only.
-- [Source decisions](../sources/scouting.json) cover 11,012 reviewed links. 7,045 discovered leads still await decisions. A lead does not establish a new question.
-- [Watch list](../sources/websites.json) includes 166 pages. The earliest recorded follow-up date is 2027-01-05.
+- [Source decisions](../sources/scouting.json) cover 11,063 reviewed links. 7,045 discovered leads still await decisions. A lead does not establish a new question.
+- [Watch list](../sources/websites.json) includes 167 pages. The earliest recorded follow-up date is 2027-01-05.

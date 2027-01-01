@@ -40,6 +40,7 @@ Select the competition for the research brief or the paper count for its registe
 | [EMC · Европейска математическа купа](competitions/EMC.md) | active | [28](../sources/papers/EMC.json) | 2012–2025 | 112 | 0 | 0 | 0 | 0 | — |
 | [EGMO · Европейска олимпиада за момичета](competitions/EGMO.md) | active | [15](../sources/papers/EGMO.json) | 2012–2026 | 92 | 0 | 0 | 0 | 0 | — |
 | [IGO · Иранска олимпиада по геометрия (IGO)](competitions/IGO.md) | active | [35](../sources/papers/IGO.json) | 2014–2025 | 172 | 3 | 0 | 0 | 0 | — |
+| [MB · Конкурс „Минко Балкански“](competitions/MB.md) | active | [0](../sources/papers/MB.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
