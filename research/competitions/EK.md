@@ -6,6 +6,14 @@ Preserve regional, final, adapted and French-language variants and the edition-s
 
 For questions 5 and 6 use the [organizer’s grade 3 key](../../raw/EK/2018/REG/3-combined.pdf#page=5), D (5) and C (16). The [Ministry overview](../../raw/EK/2018/supplementary/EK-2018-REG-mon-key.pdf#page=1) gives B for both. The adapted papers [through grade 6](../../raw/EK/2018/REG/SOP1-6-combined.pdf) at 12 and 13 and [grades 7–9](../../raw/EK/2018/REG/SOP7-9-combined.pdf) at 5 and 6 agree with the grade 3 key. All three papers share the existing problem IDs.
 
+## Early regional papers indexed by Klasirane
+
+The two 2005 links for grades 9–10 share a [Bulgarian answer table](../../raw/EK/2005/klasirane-reg-9-10-sol-482e0d6a2351.pdf). Find the matching statement paper and confirm its date and numbering before assigning answers.
+
+The four grade groups from 23 March 2002 and the combined grades 8–9 paper from 18 March 2000 each have 30 choice questions. Seek the corresponding Bulgarian keys. The 2000 heading distinguishes the old and new school systems.
+
+The [grades 9–10 scan](../../raw/EK/1999/klasirane-reg-9-10-probs-77c7c9625faa.pdf) and [grades 11–12 scan](../../raw/EK/1999/klasirane-reg-11-12-probs-00b8e2fa2fe8.pdf) appear under 1999. Neither prints a date. Several questions use 2003, including the school admissions data in grades 11–12, question 7. Check the edition against dated originals and find the keys.
+
 ## Regional round, 24 March 2007
 
 The [grades 9–10 paper](../../raw/EK/2007/klasirane-reg-9-10-probs-c89f9d2c72e4.pdf) contains all 30 questions. The two Klasirane copies are identical. The organizer’s key and the Klasirane table agree throughout the 9–10 row.

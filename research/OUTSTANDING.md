@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 1,596 unresolved positions and 82 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 1,809 unresolved positions and 83 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 461 papers and 2,434 known positions. Of these, 302 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 470 papers and 2,647 known positions. Of these, 515 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -38,62 +38,6 @@ The [review queue](tracking.json) contains 461 papers and 2,434 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/2%20%D0%BA%D0%BB/probs>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/2%20%D0%BA%D0%BB/sol>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/3%20%D0%BA%D0%BB/probs>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/3%20%D0%BA%D0%BB/sol>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/4%20%D0%BA%D0%BB/probs>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/4%20%D0%BA%D0%BB/sol>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/5%20%D0%BA%D0%BB/probs>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/5%20%D0%BA%D0%BB/sol>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/6%20%D0%BA%D0%BB/probs>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/6%20%D0%BA%D0%BB/sol>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/7%20%D0%BA%D0%BB/probs>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/7%20%D0%BA%D0%BB/sol>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/8%20%D0%BA%D0%BB/probs>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/8%20%D0%BA%D0%BB/sol>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/9%20%D0%BA%D0%BB/probs>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/9%20%D0%BA%D0%BB/sol>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/10%20%D0%BA%D0%BB/probs>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/10%20%D0%BA%D0%BB/sol>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/11%20%D0%BA%D0%BB/probs>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/11%20%D0%BA%D0%BB/sol>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/12%20%D0%BA%D0%BB/probs>
-- EK · 2006 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2006/12%20%D0%BA%D0%BB/sol>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/2%20%D0%BA%D0%BB/probs>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/2%20%D0%BA%D0%BB/sol>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/3%20%D0%BA%D0%BB/probs>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/3%20%D0%BA%D0%BB/sol>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/4%20%D0%BA%D0%BB/probs>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/4%20%D0%BA%D0%BB/sol>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/5%20%D0%BA%D0%BB/probs>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/5%20%D0%BA%D0%BB/sol>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/6%20%D0%BA%D0%BB/probs>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/6%20%D0%BA%D0%BB/sol>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/7%20%D0%BA%D0%BB/probs>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/7%20%D0%BA%D0%BB/sol>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/8%20%D0%BA%D0%BB/probs>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/8%20%D0%BA%D0%BB/sol>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/9%20%D0%BA%D0%BB/sol>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/10%20%D0%BA%D0%BB/sol>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/11%20%D0%BA%D0%BB/probs>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/11%20%D0%BA%D0%BB/sol>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/12%20%D0%BA%D0%BB/probs>
-- EK · 2005 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2005/12%20%D0%BA%D0%BB/sol>
-- EK · 2002 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2002/5%20%D0%BA%D0%BB/probs>
-- EK · 2002 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2002/6%20%D0%BA%D0%BB/probs>
-- EK · 2002 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2002/7%20%D0%BA%D0%BB/probs>
-- EK · 2002 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2002/8%20%D0%BA%D0%BB/probs>
-- EK · 2002 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2002/9%20%D0%BA%D0%BB/probs>
-- EK · 2002 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2002/10%20%D0%BA%D0%BB/probs>
-- EK · 2002 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2002/11%20%D0%BA%D0%BB/probs>
-- EK · 2002 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2002/12%20%D0%BA%D0%BB/probs>
-- EK · 2000 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2000/8%20%D0%BA%D0%BB/probs>
-- EK · 2000 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/2000/9%20%D0%BA%D0%BB/probs>
-- EK · 1999 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/1999/9%20%D0%BA%D0%BB/probs>
-- EK · 1999 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/1999/10%20%D0%BA%D0%BB/probs>
-- EK · 1999 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/1999/11%20%D0%BA%D0%BB/probs>
-- EK · 1999 · REG · <https://klasirane.com/api/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3/1999/12%20%D0%BA%D0%BB/probs>
 
 ## Hosts awaiting approval
 
@@ -215,6 +159,15 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [CH-2026-MAIN-5-6](competitions/CH.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
 | [CH-2026-MAIN-7-8](competitions/CH.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
 | [CH-2026-MAIN-9-10](competitions/CH.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [EK-1999-REG-11-12](competitions/EK.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [EK-1999-REG-9-10](competitions/EK.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [EK-2000-REG-8-9](competitions/EK.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [EK-2002-REG-11-12](competitions/EK.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [EK-2002-REG-5-6](competitions/EK.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [EK-2002-REG-7-8](competitions/EK.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [EK-2002-REG-9-10](competitions/EK.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
+| [EK-2005-REG-3-4](competitions/EK.md) | reviewed | 17, 19, 20 |
+| [EK-2005-REG-9-10](competitions/EK.md) | incomplete | Unconfirmed |
 | [EK-2008-FINAL-11-12](competitions/EK.md) | reviewed | 2 |
 | [EK-2016-FINAL-3-4](competitions/EK.md) | reviewed | 1, 2, 3, 4, 5 |
 | [EK-2016-REG-11-12](competitions/EK.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |

@@ -2,7 +2,7 @@
 
 [Contribution ledger](LEDGER.md) · [How to contribute](../CONTRIBUTING.md#give-us-a-lead)
 
-**2,444 missing questions or subparts across 182 papers.**
+**2,447 missing questions or subparts across 183 papers.**
 
 Choose a [competition](#competitions) or search for a year or paper ID. A clearer copy of one page may supply a missing diagram or answer choice.
 
@@ -36,7 +36,7 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | [Математика без граници](#mbg) | 57 | 869 |
 | [Черноризец Храбър](#ch) | 27 | 507 |
 | [Финансова грамотност](#fg) | 34 | 238 |
-| [Европейско кенгуру](#ek) | 9 | 228 |
+| [Европейско кенгуру](#ek) | 10 | 231 |
 | [Математически предизвикателства](#mp) | 11 | 201 |
 | [Пловдивски математически турнир](#pmt) | 12 | 180 |
 | [Българско кенгуру](#bk) | 21 | 147 |
@@ -192,6 +192,7 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 
 | Paper ID | Date or period | Audience | Missing positions | Evidence | Contribute |
 | --- | --- | --- | --- | --- | --- |
+| `EK-2005-REG-3-4` | 19.03.2005 | Grades 3, 4 | `17, 19, 20` | Incomplete paper | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2005-REG-3-4) |
 | `EK-2016-REG-2` | 19.03.2016 | Grade 2 | `1–24` | Permission to archive | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2016-REG-2) |
 | `EK-2016-REG-3-4` | 19.03.2016 | Grades 3, 4 | `1–24` | Permission to archive | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2016-REG-3-4) |
 | `EK-2016-REG-5-6` | 19.03.2016 | Grades 5, 6 | `1–30` | Permission to archive | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20EK-2016-REG-5-6) |
