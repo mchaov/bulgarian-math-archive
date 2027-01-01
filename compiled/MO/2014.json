@@ -671,6 +671,38 @@
       "answer": "На закуска.",
       "solution": "Започваме с обяд. Преди всяка закуска има вечеря, а преди тази вечеря трябва да е имало обяд. След всяка закуска, освен ако е последният ден, пак има обяд. Подреждаме дните на групи от един или повече обеди, после вечеря и закуска.\n\nЗа да има колкото обеди, толкова и закуски, никъде не може да има допълнителен обяд или недовършена група. Значи се повтарят обяд, вечеря, закуска. Дните са 31 + 8 = 39, точно 13 тройки. Последният ден е със закуска.",
       "images": []
+    },
+    {
+      "id": "MO-2014-3-BG-06",
+      "title": "Сборът за „двадесет и три“ при дадени сборове 32 и 38",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A3",
+        "A1"
+      ],
+      "isWordProblem": false,
+      "topic": "Търсене на различни цифри по два зададени сбора",
+      "responseType": "written",
+      "statement": "На дъската са написани ребусите, където еднаквите букви са еднакви цифри и различните букви са различни цифри. Д+В+А+Д+Е+С+Е+Т+И+Д+В+Е=32 Т+Р+И+Д+Е+С+Е+Т+И+Т+Р+И=38. Намерете Д+В+А+Д+Е+С+Е+Т+И+Т+Р+И=?",
+      "answer": "36, 37, 38 или 39.",
+      "solution": "Пробваме всички подредби на шест различни цифри за Д, В, А, Е, С и Т. В първото равенство остава само една неизвестна цифра. Намираме я от И = 32 − (3Д + 2В + А + 3Е + С + Т). Пропускаме случаите, в които И не е цифра или повтаря друга.\n\nВъв второто равенство остава 2Р = 38 − (Д + 2Е + С + 3Т + 3И). Запазваме само случаите, когато Р е цяла цифра от 0 до 9 и не повтаря използвана цифра. Така се проверяват всички възможности. При 126 допустими замествания за търсения сбор се получават четири стойности.\n\nПо един пример за всяка стойност с цифри в ред Д, В, А, Е, С, Т, И, Р.\n0, 3, 6, 4, 5, 1, 2, 8 → 36.\n0, 2, 7, 3, 6, 1, 5, 4 → 37.\n0, 2, 9, 3, 5, 1, 4, 6 → 38.\n0, 3, 9, 1, 7, 2, 5, 4 → 39.",
+      "images": []
+    },
+    {
+      "id": "MO-2014-4-BG-05",
+      "title": "Сборът за „двадесет и три“ при дадени сборове 30 и 50",
+      "type": "arithmetic",
+      "problemTypes": [
+        "A3",
+        "A1"
+      ],
+      "isWordProblem": false,
+      "topic": "Търсене на различни цифри по два зададени сбора",
+      "responseType": "written",
+      "statement": "На дъската са написани ребусите, където еднаквите букви са еднакви цифри и различните букви са различни цифри. Д+В+А+Д+Е+С+Е+Т+И+Д+В+Е=30, Т+Р+И+Д+Е+С+Е+Т+И+Т+Р+И=50. Намерете Д+В+А+Д+Е+С+Е+Т+И+Т+Р+И=?",
+      "answer": "41, 42, 43 или 44.",
+      "solution": "Пробваме всички подредби на шест различни цифри за Д, В, А, Е, С и Т. В първото равенство остава само една неизвестна цифра. Намираме я от И = 30 − (3Д + 2В + А + 3Е + С + Т). Пропускаме случаите, в които И не е цифра или повтаря друга.\n\nВъв второто равенство остава 2Р = 50 − (Д + 2Е + С + 3Т + 3И). Запазваме само случаите, когато Р е цяла цифра от 0 до 9 и не повтаря използвана цифра. Така се проверяват всички възможности. При 160 допустими замествания за търсения сбор се получават четири стойности.\n\nПо един пример за всяка стойност с цифри в ред Д, В, А, Е, С, Т, И, Р.\n0, 1, 4, 2, 7, 5, 6, 3 → 41.\n0, 1, 6, 2, 4, 5, 7, 3 → 42.\n0, 1, 8, 2, 3, 4, 7, 5 → 43.\n0, 2, 9, 1, 3, 4, 7, 6 → 44.",
+      "images": []
     }
   ],
   "appearances": [
@@ -1569,6 +1601,1279 @@
           "documentId": "7178ae4fab9000cb10ac6d5899187ddfbea2cd71add4fec6cedecfd9b2ddb206"
         }
       ]
+    },
+    {
+      "problemId": "MO-2014-1-01",
+      "paperId": "MO-2014-MAIN-1-BG",
+      "position": "1",
+      "number": "1",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b66d9d66586972e5eadf2de847339f34d26b73e5645664d99a8a7369b7ee95fe"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e857cef709e7c6eec9bc3bad69223e9c09c236f2844656197ef1ad130dbf7734"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Петя има ябълки, Емил има круши. Ако Петя замени една своя ябълка за две круши от Емил, то плодовете им ще станат поравно. С колко броя крушите са повече от ябълките?",
+        "answer": "С 2.",
+        "solution": "При размяната плодовете на Петя се увеличават с един, а плодовете на Емил намаляват с един. Разликата намалява с две и става нула. Значи е била две.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · Фолклорна задача според ключа · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-1-02",
+      "paperId": "MO-2014-MAIN-1-BG",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b66d9d66586972e5eadf2de847339f34d26b73e5645664d99a8a7369b7ee95fe"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e857cef709e7c6eec9bc3bad69223e9c09c236f2844656197ef1ad130dbf7734"
+        },
+        {
+          "label": "Схема на зъбните колела от руския оригинал, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2014_1klass.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ee8d8dc5a52907892733ba11025efabf0889cb666c1e2fbb569bd221a5035d96"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Пет зъбчати колела са се „захапали“ едно за друго. В каква посока ще се движи последното зъбчато колело, ако първото се движи както е показано на чертежа надясно.",
+        "answer": "По часовниковата стрелка.",
+        "solution": "Всяка двойка зацепени колела се върти в противоположни посоки. По веригата от първото до последното има четири смени на посоката. След всеки две смени се връщаме към началната посока.",
+        "images": [
+          {
+            "assetId": "MO-2014-1-02.png",
+            "role": "question",
+            "alt": "Пет зъбни колела в отворена верига. Началното е горе вляво.",
+            "width": 526,
+            "height": 435
+          },
+          {
+            "assetId": "MO-2014-MAIN-1-02-solution-2.png",
+            "role": "solution",
+            "alt": "Стрелки над петте колела показват последователните смени на посоката.",
+            "width": 399,
+            "height": 375
+          }
+        ]
+      },
+      "credit": "Творческа лаборатория „2×2“ · И. Артеменко, Е. Иванова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-1-03",
+      "paperId": "MO-2014-MAIN-1-BG",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b66d9d66586972e5eadf2de847339f34d26b73e5645664d99a8a7369b7ee95fe"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e857cef709e7c6eec9bc3bad69223e9c09c236f2844656197ef1ad130dbf7734"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "В един ден телевизиите излъчили две серии от един филм по различни канали. Първа серия е показана три пъти – в 12.00, в 17.00 и в 18.00 по канал 1, а втора серия също три пъти е показана – в 11.00, в 15.00 и в 17.00 по канал 2. Иван иска да гледа първо първа серия, а след това втора серия. Кога да включва Иван телевизора, ако всяка серия е дълга точно 1 час?",
+        "answer": "По канал 1 в 12 часа и по канал 2 в 15 или 17 часа. Приема се всеки от двата часа за втората серия.",
+        "solution": "Серията от 12 часа свършва в 13. Остават две по-късни излъчвания на втората серия. Ако Иван започне с първата в 17 или 18 часа, ще пропусне и последното начало на втората.",
+        "images": [
+          {
+            "assetId": "MO-2014-MAIN-1-03-solution-1.png",
+            "role": "solution",
+            "alt": "Схема на началните и крайните часове на двете серии.",
+            "width": 855,
+            "height": 132
+          }
+        ]
+      },
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-1-04",
+      "paperId": "MO-2014-MAIN-1-BG",
+      "position": "4",
+      "number": "4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b66d9d66586972e5eadf2de847339f34d26b73e5645664d99a8a7369b7ee95fe"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e857cef709e7c6eec9bc3bad69223e9c09c236f2844656197ef1ad130dbf7734"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Георги сгънал лист хартия по средата, а после още веднъж, както е показано на чертежа. След това отрязал два пъти, по пунктираната линия. Колко парчета е получил?",
+        "answer": "5 парчета.",
+        "solution": "Първо разгледай разреза вдясно. Той отделя мястото, където се срещат прегъвките, и то се разгъва в едно парче. От другата страна остават две двойки, свързани по горната прегъвка. Вторият разрез разделя всяка двойка на две части. Получаваме 1 + 2 + 2 = 5.",
+        "images": [
+          {
+            "assetId": "MO-2014-1-04.png",
+            "role": "question",
+            "alt": "Двата разреза от горния до долния ръб на четири сгънати слоя.",
+            "width": 401,
+            "height": 424
+          },
+          {
+            "assetId": "MO-2014-MAIN-1-04-solution-2.png",
+            "role": "solution",
+            "alt": "Междинните разрези на сгънатия лист.",
+            "width": 318,
+            "height": 231
+          }
+        ]
+      },
+      "credit": "Творческа лаборатория „2×2“ · Н. Михайловский · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-1-05",
+      "paperId": "MO-2014-MAIN-1-BG",
+      "position": "5",
+      "number": "5",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b66d9d66586972e5eadf2de847339f34d26b73e5645664d99a8a7369b7ee95fe"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e857cef709e7c6eec9bc3bad69223e9c09c236f2844656197ef1ad130dbf7734"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Александър, Борис и Васил са първокласници. Вечерта на 15 септември се прибрали в къщи и всеки казал как се казва учителката. Александър „Мария Михайлова“, Борис „Катерина Михайлова“, Васил „Албена Стоянова“. Всеки един от тях казал правилно или първото, или второто име. Как се казва учителката?",
+        "answer": "Албена Михайлова.",
+        "solution": "Ако второто име не е Михайлова, Александър и Борис трябва да са познали първото. Но те са казали различни имена. Значи второто е Михайлова. Васил е познал първото, Албена.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова по фолклорен мотив · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-1-06",
+      "paperId": "MO-2014-MAIN-1-BG",
+      "position": "6",
+      "number": "6",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b66d9d66586972e5eadf2de847339f34d26b73e5645664d99a8a7369b7ee95fe"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e857cef709e7c6eec9bc3bad69223e9c09c236f2844656197ef1ad130dbf7734"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Пътниците в три вагона са взели заедно с багажа си и общо 7 котета. В третия вагон има най-малко котета. Във втория вагон котетата са два пъти повече от колкото котетата в първия вагон. По колко котета има във всеки вагон?",
+        "answer": "В първия 2, във втория 4, в третия 1.",
+        "solution": "Ако в първия е едно, във втория са две и остават четири, а в третия трябва да са най-малко. Ако в първия са две, във втория са четири и остава едно. При три и шест ще са нужни поне девет котенца.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · Н. Стрелкова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-1-07",
+      "paperId": "MO-2014-MAIN-1-BG",
+      "position": "7",
+      "number": "7",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b66d9d66586972e5eadf2de847339f34d26b73e5645664d99a8a7369b7ee95fe"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e857cef709e7c6eec9bc3bad69223e9c09c236f2844656197ef1ad130dbf7734"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Иван пише числа с плочки домино. Например 2–1 е числото „21“, а 2–3 и 5–0 е „2350“. Съставете от тези две плочки възможно най-голямото число.",
+        "answer": "6243.",
+        "solution": "Най-голямата цифра е 6, затова започваме с плочката 6–2. След нея поставяме 4–3, защото 43 е по-голямо от 34. Получава се 6243.",
+        "images": [
+          {
+            "assetId": "MO-2014-1-BG-07.png",
+            "role": "question",
+            "width": 201,
+            "height": 165,
+            "alt": "Две плочки домино с точки 6 и 2, 3 и 4."
+          },
+          {
+            "assetId": "MO-2014-MAIN-1-07-solution-2.png",
+            "role": "solution",
+            "alt": "Плочките са подредени като 6–2 и 4–3.",
+            "width": 216,
+            "height": 69
+          }
+        ]
+      },
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-1-08",
+      "paperId": "MO-2014-MAIN-1-BG",
+      "position": "8",
+      "number": "8",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b66d9d66586972e5eadf2de847339f34d26b73e5645664d99a8a7369b7ee95fe"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/1%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e857cef709e7c6eec9bc3bad69223e9c09c236f2844656197ef1ad130dbf7734"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Маншон, Мъхеста брада и Полуобувка си купили сладолед. Маншон казал - „Най-много сладолед изяде Полуобувка“, „Не, аз изядох по-малко от Мъхеста брада“-казал Полуобувка. „Ние с Полуобувка ядохме поравно сладолед“ – казал Мъхеста брада. Кой изял най-малко сладолед, ако всички са излъгали?",
+        "answer": "Мъхеста брада.",
+        "solution": "Полуобувка не е изял по-малко от Мъхеста брада и не са изяли поравно. Значи Полуобувка е изял повече от Мъхеста брада. Но той не е единствен с най-много, така че Маншон е изял поне колкото него. Най-малко е изял Мъхеста брада.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-2-01",
+      "paperId": "MO-2014-MAIN-2-BG",
+      "position": "1",
+      "number": "1",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a6098d917cb165e74bca08e41c69ba192d05a8ad13e743258816e2ea02255faf"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7708403d2ae6199c06783ac240b51d0308e32b280089f7b75b4fac42a6b51372"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "В израза Т+Ъ+М+Н+О+С+И+В+А=ИИ на еднаквите букви отговарят еднакви цифри, а на различните букви – различни цифри. Заменете буквите с цифри, за да получите вярно равенство.",
+        "answer": "Например 2 + 3 + 5 + 6 + 7 + 8 + 4 + 9 + 0 = 44.",
+        "solution": "Всички цифри от 0 до 9 дават сбор 45. Използваме девет от тях и търсим сбор с две равни цифри между 36 и 45. Това е 44. Пропускаме 1, а за И поставяме 4.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · Н. Михайловский · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-2-02",
+      "paperId": "MO-2014-MAIN-2-BG",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a6098d917cb165e74bca08e41c69ba192d05a8ad13e743258816e2ea02255faf"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7708403d2ae6199c06783ac240b51d0308e32b280089f7b75b4fac42a6b51372"
+        },
+        {
+          "label": "Схема на зъбните колела от руския оригинал, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2014_2klass.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9b884a563bd975a14309adb3b6ecb6ec711ee5ec95148da3b67758d28808969b"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Шест зъбчати колелета се въртят, задвижени от лявото горно колело, което се движи по посока на часовниковата стрелка. В каква посока се движи долното ляво колело?",
+        "answer": "Обратно на часовниковата стрелка.",
+        "solution": "При зацепване посоката се обръща, а при ремък се запазва. От първото колело до последното има три зацепвания и два ремъка. Три смени дават обратната посока.",
+        "images": [
+          {
+            "assetId": "MO-2014-2-02.png",
+            "role": "question",
+            "alt": "Шест колела по верига с два непрекръстосани ремъка.",
+            "width": 618,
+            "height": 505
+          },
+          {
+            "assetId": "MO-2014-MAIN-2-02-solution-2.png",
+            "role": "solution",
+            "alt": "Посоките на въртене на шестте колела при зацепване със зъби и при ремък.",
+            "width": 384,
+            "height": 390
+          }
+        ]
+      },
+      "credit": "Творческа лаборатория „2×2“ · И. Артеменко, Е. Иванова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-2-03",
+      "paperId": "MO-2014-MAIN-2-BG",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a6098d917cb165e74bca08e41c69ba192d05a8ad13e743258816e2ea02255faf"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7708403d2ae6199c06783ac240b51d0308e32b280089f7b75b4fac42a6b51372"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "В един ден телевизиите излъчили две серии от един филм по различни канали. Първа серия е показана три пъти – в 12.30, в 14.00 и в 16.00 по канал 1, а втора серия също три пъти е показана – в 10.30, в 13.00 и в 14.30 по канал 2. Иван иска да гледа първо първа серия, а след това втора серия. Кога да включва Иван телевизора, ако всяка серия е дълга точно 90 минути?",
+        "answer": "Първата от 12 ч. и 30 мин., втората от 14 ч. и 30 мин.",
+        "solution": "Час и половина след 12 ч. и 30 мин. е 14 ч. Втората серия от 13 ч. вече е започнала. Остава тази от 14 ч. и 30 мин. Ако започнем първата в 14 ч., ще завърши твърде късно.",
+        "images": [
+          {
+            "assetId": "MO-2014-MAIN-2-03-solution-1.png",
+            "role": "solution",
+            "alt": "Всяка отсечка на схемата е излъчване на една серия за час и половина.",
+            "width": 852,
+            "height": 129
+          }
+        ]
+      },
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-2-04",
+      "paperId": "MO-2014-MAIN-2-BG",
+      "position": "4",
+      "number": "4",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на български, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a6098d917cb165e74bca08e41c69ba192d05a8ad13e743258816e2ea02255faf"
+        },
+        {
+          "label": "Официален ключ, Руски оригинал, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "7708403d2ae6199c06783ac240b51d0308e32b280089f7b75b4fac42a6b51372"
+        }
+      ],
+      "presentation": {
+        "responseType": "marking",
+        "statement": "Разрежете фигурата на чертежа на три еднакви части.",
+        "answer": "Във всяка част има два цели квадрата и две половинки.",
+        "solution": "Горе вляво вече има половин квадрат, а долу вдясно още един. Начертай диагонали в горния десен и долния среден квадрат. Така се получават още четири половинки. По две половинки заедно с два квадрата образуват всяка от трите еднакви части.",
+        "images": [
+          {
+            "assetId": "MO-2014-2-04.png",
+            "role": "question",
+            "alt": "Мрежа от квадратчета с два скосени ъгъла.",
+            "width": 457,
+            "height": 367
+          },
+          {
+            "assetId": "MO-2014-2-04-solution.png",
+            "role": "answer",
+            "alt": "Средната част е оцветена и обградена с дебела линия.",
+            "width": 457,
+            "height": 367
+          }
+        ]
+      },
+      "credit": "Творческа лаборатория „2×2“ · К. Иванов · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-2-05",
+      "paperId": "MO-2014-MAIN-2-BG",
+      "position": "5",
+      "number": "5",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a6098d917cb165e74bca08e41c69ba192d05a8ad13e743258816e2ea02255faf"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7708403d2ae6199c06783ac240b51d0308e32b280089f7b75b4fac42a6b51372"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Ангел, Борис, Васил и Георги са се записали да тренират джудо. Вечерта вкъщи ги попитали как се казва треньора. Ангел казал „Симеон Иванов Зидаров“. Борис отговорил „Симеон Павлов Веселинов“. Васил го поправил „Александър Павлов Симов“. Георги добавил „Евтим Петров Зидаров“. Оказало се, че всеки един от тях запомнил само едно от трите имена на треньора. Как се казва треньора?",
+        "answer": "Например Симеон Петров Симов. Възможно е и друго собствено име извън споменатите с Павлов Зидаров.",
+        "solution": "Ако Ангел и Борис са познали Симеон, другите им думи са грешни. Васил тогава е познал Симов, а Георги Петров. Проверяваме, че всеки има само едно съвпадение. Друг вариант е Иван Павлов Зидаров. Тогава първият и четвъртият познават фамилията, а другите двама бащиното име.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова по фолклорен мотив · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-2-06",
+      "paperId": "MO-2014-MAIN-2-BG",
+      "position": "6",
+      "number": "6",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a6098d917cb165e74bca08e41c69ba192d05a8ad13e743258816e2ea02255faf"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7708403d2ae6199c06783ac240b51d0308e32b280089f7b75b4fac42a6b51372"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Иван пише числа с плочки домино. Например 2–1 е числото „21“, а 2–3 и 5–0 е „2350“. Съставете от тези три плочки възможно най-голямото число.",
+        "answer": "625143.",
+        "solution": "Първата цифра трябва да е най-голямата, 6, и плочката започва с 62. Следващата най-голяма свободна цифра е 5. Слагаме 51. От последната плочка избираме 43 вместо 34. Получаваме 625143.",
+        "images": [
+          {
+            "assetId": "MO-2014-2-06.png",
+            "role": "question",
+            "alt": "Трите плочки с точките за задачата.",
+            "width": 460,
+            "height": 211
+          },
+          {
+            "assetId": "MO-2014-MAIN-2-06-solution-2.png",
+            "role": "solution",
+            "alt": "Плочките са подредени като 6–2, 5–1 и 4–3.",
+            "width": 321,
+            "height": 66
+          }
+        ]
+      },
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-2-07",
+      "paperId": "MO-2014-MAIN-2-BG",
+      "position": "7",
+      "number": "7",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a6098d917cb165e74bca08e41c69ba192d05a8ad13e743258816e2ea02255faf"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7708403d2ae6199c06783ac240b51d0308e32b280089f7b75b4fac42a6b51372"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "На терасата в разноцветни саксии подредени в един ред цъфтят – червена роза, бяла лилия, червен мак в червена, бяла и жълта саксия. Знаем, че червените цветя са едно до друго. Жълтата саксия не е в края. Розата е до бялата саксия и нито едно от цветята не е в един и същи цвят със саксията си. Как са подредени цветята на терасата?",
+        "answer": "Мак в бяла саксия, роза в жълта и лилия в червена или същият ред в обратна посока.",
+        "solution": "Жълтата саксия е в средата. Там има червено цвете, за да са съседни двете червени. Другото червено е в бялата саксия, защото не може да е в червена. До бялата е розата. Значи там е макът, а лилията е в червената.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-2-08",
+      "paperId": "MO-2014-MAIN-2-BG",
+      "position": "8",
+      "number": "8",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a6098d917cb165e74bca08e41c69ba192d05a8ad13e743258816e2ea02255faf"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7708403d2ae6199c06783ac240b51d0308e32b280089f7b75b4fac42a6b51372"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Втори клас отиват на разходка. Ако се подредят по двама момче с девойка три девойки остават без момчета. Ако всяко момче се залови с две девойки, то две момчета остават сами. Колко момчета и колко девойки има във втори клас?",
+        "answer": "10 момичета и 7 момчета.",
+        "solution": "Започваме от двойките и отделяме две момчета. Към трите свободни момичета се добавят техните две партньорки. Петте свободни момичета стигат за добавяне на по едно към пет двойки. Получаваме пет тройки с десет момичета и пет момчета, а с двете отделени момчета стават седем.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · Н. Стрелкова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-MAIN-3-01",
+      "paperId": "MO-2014-MAIN-3-BG",
+      "position": "1",
+      "number": "1",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "134cdacd97b1eb7df3a5a6713295a3fe991b2fb4898f3c442d8b57bbd4d272b4"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "48604ca4b72cd71fc3beda595e6201bd7bc00b7556f505729bf27c0ae722d13e"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "На опашка за сладолед стоят Петър, Васил, Олга и Мария. Знаем, че момичетата не са едно до друго. Васил е точно след Олга, а Мария е веднага след Петър. В какъв ред е опашката за сладолед?",
+        "answer": "Олга, Васил, Петър, Мария.",
+        "solution": "Трябва да запазим заедно двете двойки Олга–Васил и Петър–Мария. Ако започнем с Петър и Мария, след Мария идва Олга и момичетата са съседки. Остава редът Олга, Васил, Петър, Мария.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · фолклор · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-MAIN-3-02",
+      "paperId": "MO-2014-MAIN-3-BG",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "134cdacd97b1eb7df3a5a6713295a3fe991b2fb4898f3c442d8b57bbd4d272b4"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "48604ca4b72cd71fc3beda595e6201bd7bc00b7556f505729bf27c0ae722d13e"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Шофьор забелязал километричен знак, на който пишело 2-цифрено число от две различни цифри. Пътувал малко и на друг километричен знак забелязал число със същите цифри, но в друг ред. Намерете най-малкото разстояние, което и изминал шофьора.",
+        "answer": "9 км.",
+        "solution": "Когато по-голямата цифра се премести при десетиците, за всяка единица разлика между цифрите печелим 10, но губим 1 от единиците. Значи разстоянието е 9 пъти разликата между цифрите. Тя е поне 1. Например между 12 и 21 има точно 9 км.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-MAIN-3-03",
+      "paperId": "MO-2014-MAIN-3-BG",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "134cdacd97b1eb7df3a5a6713295a3fe991b2fb4898f3c442d8b57bbd4d272b4"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "48604ca4b72cd71fc3beda595e6201bd7bc00b7556f505729bf27c0ae722d13e"
+        },
+        {
+          "label": "Схема на зъбните колела от руския оригинал, с. 1",
+          "url": "https://mathbaby.ru/sites/default/files/olimpiada2014_3klass.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b7fdf3fa1183ee507863816e8a8abe1bfcdf946d1af5254fe732d92e9b97e673"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Осем зъбчати колелета са зацепени едно за друго. Лявото най-долно колело се върти по посоката на часовниковата стрелка. В каква посока се движи най-долното дясно колело?",
+        "answer": "Обратно на часовниковата стрелка.",
+        "solution": "При зацепени колела посоката се обръща. Прав ремък запазва посоката, а кръстосан я обръща. От началното колело първо стигаме до въртене обратно на часовника и правият ремък го запазва. Следващото зацепване дава въртене по часовника.\n\nКръстосаният ремък го обръща, после двете зацепвания вдясно отново разменят посоката два пъти. Последният прав ремък я запазва. Така последното колело се върти обратно на часовника.",
+        "images": [
+          {
+            "assetId": "MO-2014-MAIN-3-03-gears.png",
+            "role": "question",
+            "alt": "Осем зъбни колела с два прави и един кръстосан ремък. Долу вляво има стрелка по часовника.",
+            "width": 434,
+            "height": 452
+          },
+          {
+            "assetId": "MO-2014-MAIN-3-03-gears-solution.png",
+            "role": "solution",
+            "alt": "Стрелки по всички колела, последната е обратно на часовниковата стрелка.",
+            "width": 434,
+            "height": 452
+          }
+        ]
+      },
+      "credit": "Творческа лаборатория „2×2“ · И. Артеменко, Е. Иванова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-MAIN-3-04",
+      "paperId": "MO-2014-MAIN-3-BG",
+      "position": "4",
+      "number": "4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "134cdacd97b1eb7df3a5a6713295a3fe991b2fb4898f3c442d8b57bbd4d272b4"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "48604ca4b72cd71fc3beda595e6201bd7bc00b7556f505729bf27c0ae722d13e"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "За празника дядо Коледа донесъл на 3 клас бонбони. Ако раздаде на всяко момче по 2 бонбона, а на всяко момиче по 3 бонбона, то няма да му стигне 1 бонбон. Ако на всяко момче даде 3 бонбона, а на всяко момиче по 2 бонбона ще му останат две бонбони. Кои в класа са повече момчетата или момичетата и с колко?",
+        "answer": "Момичетата са с 3 повече.",
+        "solution": "Първото раздаване изисква с 1 + 2 = 3 бонбона повече от второто. Събираме момичетата и момчетата по двойки. За всяка двойка винаги трябват 5 бонбона. Разликата е от децата без двойка. При първото раздаване всяко момиче получава с един повече, затова има три момичета без двойка.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · фолклор · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-MAIN-3-05",
+      "paperId": "MO-2014-MAIN-3-BG",
+      "position": "5",
+      "number": "5",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на български, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "134cdacd97b1eb7df3a5a6713295a3fe991b2fb4898f3c442d8b57bbd4d272b4"
+        },
+        {
+          "label": "Официален ключ, Руски оригинал, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "48604ca4b72cd71fc3beda595e6201bd7bc00b7556f505729bf27c0ae722d13e"
+        }
+      ],
+      "presentation": {
+        "responseType": "marking",
+        "statement": "Дребосъчето нарязало една от двете еднакви пирамиди във формата на триъгълник и цветовете на стените са като е показано на чертежа. Карлсон нарязал другата пирамида, която е оцветена по същия начин на успоредник и първият триъгълник е в цвят „звезда“. Намерете цветовете на останалите три триъгълника.",
+        "answer": "След звездата може да следват бяло, назъбен знак, кръст или кръст, бяло, назъбен знак или назъбен знак, кръст, бяло.",
+        "solution": "В първата разгъвка около звездата са трите различни стени. Ако сгънем пирамидата и започнем втората разгъвка със звездата и бялата стена, следват назъбеният знак и кръстът. Можем да изберем и друг от трите ръба на звездата. Така завъртаме подредбата на трите знака без да разменяме реда им.",
+        "images": [
+          {
+            "assetId": "MO-2014-3-BG-05.png",
+            "role": "question",
+            "width": 756,
+            "height": 381,
+            "alt": "В първата разгъвка има звезда в средата, назъбен знак горе, бяла стена вляво и кръст вдясно. Втората започва със звезда."
+          }
+        ]
+      },
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-3-BG-06",
+      "paperId": "MO-2014-MAIN-3-BG",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на български, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "134cdacd97b1eb7df3a5a6713295a3fe991b2fb4898f3c442d8b57bbd4d272b4"
+        }
+      ],
+      "credit": "Български вариант от Klasirane · по задача на В. Попов от Творческа лаборатория „2×2“"
+    },
+    {
+      "problemId": "MO-2014-MAIN-3-07",
+      "paperId": "MO-2014-MAIN-3-BG",
+      "position": "7",
+      "number": "7",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "134cdacd97b1eb7df3a5a6713295a3fe991b2fb4898f3c442d8b57bbd4d272b4"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "48604ca4b72cd71fc3beda595e6201bd7bc00b7556f505729bf27c0ae722d13e"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Морякът Попай яде спанак веднъж в деня или за закуска, или за вечеря, или за обяд. Ако днес е обядвал, утре или обядва или вечеря, но не закусва. Ако днес вечеря, утре задължително няма да закусва и няма да обядва. През последните две седмици Попай вечерял само два пъти. Кога е ял морякът вчера спанак?",
+        "answer": "Вечерта.",
+        "solution": "След вечеря на другия ден отпадат закуската и обядът. Понеже Попай се храни всеки ден, пак трябва да вечеря. След първата вечеря всички следващи хранения са вечери. Щом в края на двете седмици има точно две вечери, те са в последните два дни. Вчера е един от тях.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · В. Попов · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-MAIN-3-08",
+      "paperId": "MO-2014-MAIN-3-BG",
+      "position": "8",
+      "number": "8",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "134cdacd97b1eb7df3a5a6713295a3fe991b2fb4898f3c442d8b57bbd4d272b4"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "48604ca4b72cd71fc3beda595e6201bd7bc00b7556f505729bf27c0ae722d13e"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Братята Ангел и Борис лъжат само на рождения си ден, а през останалите дни говорят само истината. Веднъж Ангел казал „Днес е 1 април, а утре е рождения ти ден“. Борис добавил „Днес е твоят рожден ден, а утре е 1 април“. На кой ден е роден Ангел?",
+        "answer": "На 31 март.",
+        "solution": "Ако Ангел казва истината, Борис ще има рожден ден утре. Тогава днес и Борис казва истината. Но той твърди, че Ангел днес има рожден ден и значи лъже. Това е противоречие.\n\nЗначи Ангел лъже и днес има рожден ден. Първото изречение на Борис е вярно, следователно и второто е вярно. Утре е 1 април, а рожденият ден на Ангел е на 31 март.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-MAIN-4-01",
+      "paperId": "MO-2014-MAIN-4-BG",
+      "position": "1",
+      "number": "1",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9e339a27f08f85321a4e795e985d9f7e1a85dade3f4105129dede6f58a829aa1"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c5dd954e9ccc0e9c4048a89967379d33a087de314276d398b72faea9d9c54602"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Съседът има рожден ден и дойдоха да го поздравят баща му, сина му и внук му. Те се назовали по първо и второ име. Антон Стоянов, Андрей Борисов и Стоян Николов. Как се казва съседа, ако има само един син и няма дъщери?",
+        "answer": "Николай Андреев.",
+        "solution": "Внукът е дете на единствения син. От тримата гости само Антон Стоянов има бащино име, което съответства на името на друг гост – Стоян. Антон е внукът, Стоян Николов е синът, а Андрей Борисов е бащата на съседа. От „Николов“ получаваме името Николай, а от Андрей – бащиното име Андреев.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-MAIN-4-02",
+      "paperId": "MO-2014-MAIN-4-BG",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9e339a27f08f85321a4e795e985d9f7e1a85dade3f4105129dede6f58a829aa1"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c5dd954e9ccc0e9c4048a89967379d33a087de314276d398b72faea9d9c54602"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Двама тръгнали единият от Веселиново за Зимница, а другият от Зимница за Веселиново и се срещнали пред един километричен знак. От едната страна на знака пишело колко километра остават до Зимница, а от другата страна на знака пишело колко километра остават до Веселиново. Двете различни числа били написани с еднакви цифри, но в различен ред. Кое е най-малкото разстояние между Веселиново и Зимница?",
+        "answer": "33 км.",
+        "solution": "Разстоянието е сборът от числата. Те трябва да имат поне две цифри, за да могат да се разместят. Трицифрените числа биха дали по-голям сбор. При двуцифрени числа никоя цифра не може да е нула, защото при размяната би се оказала отпред. Най-малките две различни цифри са 1 и 2. Получаваме 12 + 21 = 33 км.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-MAIN-4-03",
+      "paperId": "MO-2014-MAIN-4-BG",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на български, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9e339a27f08f85321a4e795e985d9f7e1a85dade3f4105129dede6f58a829aa1"
+        },
+        {
+          "label": "Официален ключ, Руски оригинал, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "c5dd954e9ccc0e9c4048a89967379d33a087de314276d398b72faea9d9c54602"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Иван залепил кубчета и направил паралелепипед с размери 2×4×6. Стоян слепил куб със страна 3 см. Баща им направил в картон правоъгълна дупка, през която може да мине паралелепипеда на Иван, но не минава куба на Стоян. Намерете размерите на дупката. Един пример е достатъчен.",
+        "answer": "2 см на 4 см или 2,5 см на 6 см. Достатъчен е един пример.",
+        "solution": "Насочваме към отвора стената с размери 2 см на 4 см и плъзгаме тялото по дългия ръб. Кубът има дебелина поне 3 см при всяко завъртане, защото вътре в него се побира топка с диаметър 3 см. Тя не може да мине през отвор с ширина 2 см. През втория отвор същата стена също минава, а топката с диаметър 3 см е по-широка от 2,5 см.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · Е. Бакаев · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-MAIN-4-04",
+      "paperId": "MO-2014-MAIN-4-BG",
+      "position": "4",
+      "number": "4",
+      "primary": false,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на български, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9e339a27f08f85321a4e795e985d9f7e1a85dade3f4105129dede6f58a829aa1"
+        },
+        {
+          "label": "Официален ключ, Руски оригинал, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "c5dd954e9ccc0e9c4048a89967379d33a087de314276d398b72faea9d9c54602"
+        }
+      ],
+      "presentation": {
+        "responseType": "drawing",
+        "statement": "На рисунката от 18 клечки са направени равностранни триъгълника. Малък, среден и голям. От същите 18 клечки (без остатък) направете фигура, в която да има точно 2 малки, 2 средни и 2 големи триъгълника.",
+        "answer": "Два големи триъгълника с противоположни върхове, разположени като на чертежа.",
+        "solution": "Имаме 3 + 6 + 9 = 18 клечки. Правим от девет голям триъгълник с връх надолу. От другите девет оформяме голям триъгълник с връх нагоре, като поставяме горния му връх на една клечка от десния край на горната основа и на две от левия.\n\nПо горната основа се очертават малък, среден и голям триъгълник. По долната има още по един от всеки размер. Няма други хоризонтални клечки за още основи.",
+        "images": [
+          {
+            "assetId": "MO-2014-MAIN-4-04-sticks.png",
+            "role": "question",
+            "alt": "Три отделни равностранни триъгълника със страни от една, две и три клечки.",
+            "width": 656,
+            "height": 266
+          },
+          {
+            "assetId": "MO-2014-MAIN-4-04-sticks-solution.png",
+            "role": "answer",
+            "alt": "Два застъпващи се големи триъгълника. От всяка основа се получават още малък и среден триъгълник.",
+            "width": 343,
+            "height": 266
+          }
+        ]
+      },
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-4-BG-05",
+      "paperId": "MO-2014-MAIN-4-BG",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие на български, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9e339a27f08f85321a4e795e985d9f7e1a85dade3f4105129dede6f58a829aa1"
+        }
+      ],
+      "credit": "Български вариант от Klasirane · по задача на В. Попов от Творческа лаборатория „2×2“"
+    },
+    {
+      "problemId": "MO-2014-MAIN-4-06",
+      "paperId": "MO-2014-MAIN-4-BG",
+      "position": "6",
+      "number": "6",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9e339a27f08f85321a4e795e985d9f7e1a85dade3f4105129dede6f58a829aa1"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c5dd954e9ccc0e9c4048a89967379d33a087de314276d398b72faea9d9c54602"
+        }
+      ],
+      "presentation": {
+        "responseType": "drawing",
+        "statement": "При разкопки е намерен римски часовник с числа от I до XVIII, който бил счупен на 5 части, но във всяка част сумата от числата в нея била равна на сумата на числата във всяка останала. Как е бил счупен часовника?",
+        "answer": "Пет части със сбор 35 във всяка.",
+        "solution": "Сборът от 1 до 18 е 171, а 171 не се дели на 5. Можем да разделим римските знаци. Вместо IV получаваме I и V, а вместо IX получаваме I и X. Сборът нараства с 2 + 2 = 4 и става 175. За всяка част се падат 175 : 5 = 35.\n\nГоре остават 17 + 18. В средата горе са 15 + 16 + 1 + 2 и I от IV. Вдясно са 3, V от IV, 5, 6, 7, 8 и I от IX. Вляво в средата са 14 + 11 и X от IX. Долу вляво са 10 + 12 + 13. Всеки от петте сбора е 35.\n\nВ схемата на решението всяка точка означава един римски знак от съответния запис.",
+        "images": [
+          {
+            "assetId": "MO-2014-4-BG-06.png",
+            "role": "question",
+            "width": 417,
+            "height": 576,
+            "alt": "Часовник с числата от I до XVIII, разположени по посока на часовниковата стрелка, с XVIII най-отгоре."
+          },
+          {
+            "assetId": "MO-2014-MAIN-4-06-dial-solution.png",
+            "role": "solution",
+            "alt": "Пет области. Една линия разделя знаците в IV, друга разделя знаците в IX.",
+            "width": 620,
+            "height": 620
+          }
+        ]
+      },
+      "credit": "Творческа лаборатория „2×2“ · Н. Михайловский · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-MAIN-4-07",
+      "paperId": "MO-2014-MAIN-4-BG",
+      "position": "7",
+      "number": "7",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9e339a27f08f85321a4e795e985d9f7e1a85dade3f4105129dede6f58a829aa1"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c5dd954e9ccc0e9c4048a89967379d33a087de314276d398b72faea9d9c54602"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Морякът Попай яде спанак веднъж в деня или за закуска, или за вечеря, или за обяд. Ако днес закусва, то утре само обядва. Ако днес обядва, то утре или обядва или вечеря. Ако днес вечеря, утре непременно закусва. Попай на 1 януари обядвал и до 8 февруари се оказало, че колкото пъти е обядвал, толкова пъти е закусвал. Кога е ял Попай на 8 февруари?",
+        "answer": "На закуска.",
+        "solution": "Започваме с обяд. Преди всяка закуска има вечеря, а преди тази вечеря трябва да е имало обяд. След всяка закуска, освен ако е последният ден, пак има обяд. Подреждаме дните на групи от един или повече обеди, после вечеря и закуска.\n\nЗа да има колкото обеди, толкова и закуски, никъде не може да има допълнителен обяд или недовършена група. Значи се повтарят обяд, вечеря, закуска. Дните са 31 + 8 = 39, точно 13 тройки. Последният ден е със закуска.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · В. Попов, Е. Иванова, Н. Стрелкова · български вариант от Klasirane"
+    },
+    {
+      "problemId": "MO-2014-MAIN-3-08",
+      "paperId": "MO-2014-MAIN-4-BG",
+      "position": "8",
+      "number": "8",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие на български, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9e339a27f08f85321a4e795e985d9f7e1a85dade3f4105129dede6f58a829aa1"
+        },
+        {
+          "label": "Решение и оценяване, Руски оригинал, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/MOSM/All/2014/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c5dd954e9ccc0e9c4048a89967379d33a087de314276d398b72faea9d9c54602"
+        }
+      ],
+      "presentation": {
+        "responseType": "written",
+        "statement": "Братята Ангел и Борис лъжат само на рождения си ден, а през останалите дни говорят само истината. Веднъж Ангел казал „Днес е 1 април, а утре е рождения ти ден“. Борис добавил „Днес е твоят рожден ден, а утре е 1 април“. На кой ден е роден Ангел?",
+        "answer": "На 31 март.",
+        "solution": "Ако Ангел казва истината, Борис ще има рожден ден утре. Тогава днес и Борис казва истината. Но той твърди, че Ангел днес има рожден ден и значи лъже. Това е противоречие.\n\nЗначи Ангел лъже и днес има рожден ден. Първото изречение на Борис е вярно, следователно и второто е вярно. Утре е 1 април, а рожденият ден на Ангел е на 31 март.",
+        "images": []
+      },
+      "credit": "Творческа лаборатория „2×2“ · Е. Иванова · български вариант от Klasirane"
     }
   ]
 }
