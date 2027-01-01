@@ -34,7 +34,7 @@ Select the competition for the research brief or the paper count for its registe
 | [SP · Стоян Попратилов](competitions/SP.md) | active | [0](../sources/papers/SP.json) | — | 0 | 0 | 0 | 0 | 33 | 2027-01-05 |
 | [VMS · Великденско](competitions/VMS.md) | active | [240](../sources/papers/VMS.json) | 2004–2019, 2021–2026 | 3,800 | 137 | 0 | 21 | 1 | 2027-04-24 |
 | [ZMT · Зимен математически турнир „Атанас Радев“](competitions/ZMT.md) | active | [325](../sources/papers/ZMT.json) | 1982, 1998, 2000–2001, 2003–2026 | 623 | 16 | 0 | 0 | 162 | 2027-01-10 |
-| [KZ · Ключът към знанието](competitions/KZ.md) | active | [0](../sources/papers/KZ.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [KZ · Ключът към знанието](competitions/KZ.md) | active | [60](../sources/papers/KZ.json) | 2023–2026 | 869 | 24 | 0 | 0 | 9 | — |
 
 ## Collections
 
@@ -44,18 +44,18 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | ---: | --- | ---: |
 | 1 | Първи клас | 2,245 |
 | 2 | Втори клас | 3,775 |
-| 3 | Трети клас | 4,623 |
-| 4 | Четвърти клас | 5,387 |
-| 5 | Пети клас | 4,908 |
-| 6 | Шести клас | 4,846 |
-| 7 | Седми клас | 5,584 |
-| 8 | Осми клас | 4,630 |
-| 9 | Девети клас | 4,255 |
-| 10 | Десети клас | 4,055 |
-| 11 | Единадесети клас | 4,424 |
-| 12 | Дванадесети клас | 4,397 |
+| 3 | Трети клас | 4,775 |
+| 4 | Четвърти клас | 5,538 |
+| 5 | Пети клас | 5,070 |
+| 6 | Шести клас | 5,009 |
+| 7 | Седми клас | 5,744 |
+| 8 | Осми клас | 4,671 |
+| 9 | Девети клас | 4,296 |
+| 10 | Десети клас | 4,097 |
+| 11 | Единадесети клас | 4,466 |
+| 12 | Дванадесети клас | 4,433 |
 | 13 | Балканска олимпиада по математика | 307 |
 | 14 | Международна олимпиада по математика | 581 |
 | 15 | Ключът към знанието · група 11+ | 0 |
 
-54,017 problem and collection pairs across 15 collections.
+55,007 problem and collection pairs across 15 collections.
