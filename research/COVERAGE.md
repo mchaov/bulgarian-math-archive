@@ -12,7 +12,7 @@ Select the competition for the research brief or the paper count for its registe
 | [BK · Българско кенгуру](competitions/BK.md) | active | [35](../sources/papers/BK.json) | 2022, 2025 | 94 | 4 | 147 | 0 | 0 | 2027-01-20 |
 | [BMO · Балканска олимпиада по математика](competitions/BMO.md) | active | [62](../sources/papers/BMO.json) | 1984–2026 | 307 | 1 | 0 | 0 | 11 | 2027-05-10 |
 | [CH · Черноризец Храбър](competitions/CH.md) | active | [139](../sources/papers/CH.json) | 1992–2000, 2002–2024 | 2,752 | 567 | 6 | 0 | 27 | 2027-01-05 |
-| [EK · Европейско кенгуру](competitions/EK.md) | active | [225](../sources/papers/EK.json) | 2007–2008, 2010–2019, 2021–2026 | 3,590 | 620 | 258 | 3 | 8 | 2027-03-18 |
+| [EK · Европейско кенгуру](competitions/EK.md) | active | [231](../sources/papers/EK.json) | 2007–2008, 2010–2019, 2021–2026 | 3,738 | 634 | 258 | 3 | 8 | 2027-03-18 |
 | [EKP · Европейско кенгуру Плюс](competitions/EKP.md) | closed | [51](../sources/papers/EKP.json) | — | 0 | 0 | 119 | 0 | 0 | — |
 | [EMT · Есенен математически турнир](competitions/EMT.md) | active | [112](../sources/papers/EMT.json) | 2007–2019, 2022–2026 | 438 | 7 | 0 | 0 | 0 | 2027-01-05 |
 | [FG · Финансова грамотност](competitions/FG.md) | active | [27](../sources/papers/FG.json) | 2024–2026 | 189 | 0 | 0 | 0 | 34 | 2027-02-08 |
@@ -42,18 +42,18 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | ID | Collection | Distinct problems |
 | ---: | --- | ---: |
 | 1 | Първи клас | 2,227 |
-| 2 | Втори клас | 3,451 |
-| 3 | Трети клас | 4,253 |
-| 4 | Четвърти клас | 5,003 |
-| 5 | Пети клас | 4,498 |
-| 6 | Шести клас | 4,432 |
-| 7 | Седми клас | 5,159 |
-| 8 | Осми клас | 4,222 |
-| 9 | Девети клас | 3,811 |
-| 10 | Десети клас | 3,654 |
-| 11 | Единадесети клас | 4,016 |
-| 12 | Дванадесети клас | 4,009 |
+| 2 | Втори клас | 3,469 |
+| 3 | Трети клас | 4,276 |
+| 4 | Четвърти клас | 5,027 |
+| 5 | Пети клас | 4,528 |
+| 6 | Шести клас | 4,462 |
+| 7 | Седми клас | 5,189 |
+| 8 | Осми клас | 4,252 |
+| 9 | Девети клас | 3,841 |
+| 10 | Десети клас | 3,684 |
+| 11 | Единадесети клас | 4,046 |
+| 12 | Дванадесети клас | 4,039 |
 | 13 | Балканска олимпиада по математика | 307 |
 | 14 | Международна олимпиада по математика | 579 |
 
-49,621 problem and collection pairs across 14 collections.
+49,926 problem and collection pairs across 14 collections.
