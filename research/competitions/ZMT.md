@@ -12,6 +12,14 @@ The [СМБ account, printed p. 57](https://www.math.bas.bg/smb/2001_2003_PK/200
 
 The [1982 edition](../../compiled/ZMT/1982.json) covers grades 4–11. The copies at [Заная](https://zanayamath.com/zadachi-ot-sastezania/zimni-matematicheski-sastezania/) credit школа Sicademy. Seek original grading for grades 4–7, whose answers and explanations were checked independently. The matching solution sheets cover grades 8–11. Grade 8 no. 3 prints ≥ in the statement and proves ≤ in the solution. Both readings are preserved.
 
+## Reading the Klasirane copies
+
+- For grade 5 in 1984, the answers are headed 1985. The division, greatest common divisor and gift problems match the 1984 questions.
+- The 1988 winter links for grades [8](../../raw/ZMT/1988/klasirane-pms-1987-8-probs-71f1a2ddfe70.pdf) and [10](../../raw/ZMT/1988/klasirane-pms-1987-10-probs-d98ce22fc914.pdf) point to the 1987 spring competition. Both winter groups still need original papers and numbering.
+- Use the jury amendment for [1991 grade 10 question 3](../../raw/ZMT/1991/klasirane-main-10-sol-7f423fe2c1b4.pdf). In 1995 grade 8, keep the separately numbered groups. Figure 6 on [page 2 of the solutions](../../raw/ZMT/1995/klasirane-main-8-sol-3c73689db634.pdf#page=2) belongs to the first set.
+- The 2001 junior sheets identify Varna. The senior papers identify Burgas. In 2003 and 2005 the dates printed for grades 9–12 do not establish when the junior groups competed.
+- For [2002 grade 11 question 11.3](../../raw/ZMT/2002/klasirane-main-11-probs-2364ba02e377.pdf) seek a solution about subsets of the first sixteen integers. [The same number on page 2](../../raw/ZMT/2002/klasirane-main-11-sol-3ce724e7af00.pdf#page=2) concerns lattice points on a circle.
+
 ## Where to check
 
 - [СМБ и ИМИ – БАН · сборници със задачи и решения](https://www.math.bas.bg/smb/izmat/izvanredna/index.html)

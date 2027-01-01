@@ -33,7 +33,7 @@ Select the competition for the research brief or the paper count for its registe
 | [SMT · Софийски математически турнир](competitions/SMT.md) | active | [206](../sources/papers/SMT.json) | 1999–2019, 2021–2026 | 2,642 | 148 | 9 | 1 | 7 | 2027-01-28 |
 | [SP · Стоян Попратилов](competitions/SP.md) | active | [0](../sources/papers/SP.json) | — | 0 | 0 | 0 | 0 | 33 | 2027-01-05 |
 | [VMS · Великденско](competitions/VMS.md) | active | [240](../sources/papers/VMS.json) | 2004–2019, 2021–2026 | 3,800 | 137 | 0 | 21 | 1 | 2027-04-24 |
-| [ZMT · Зимен математически турнир „Атанас Радев“](competitions/ZMT.md) | active | [165](../sources/papers/ZMT.json) | 1982, 1998, 2000–2001, 2003–2026 | 623 | 16 | 0 | 0 | 162 | 2027-01-10 |
+| [ZMT · Зимен математически турнир „Атанас Радев“](competitions/ZMT.md) | active | [325](../sources/papers/ZMT.json) | 1982, 1998, 2000–2001, 2003–2026 | 623 | 16 | 0 | 0 | 162 | 2027-01-10 |
 
 ## Collections
 
