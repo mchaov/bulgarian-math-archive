@@ -4,7 +4,7 @@ Shumen has separate individual and team papers. Retain the printed grade of each
 
 ## Evidence to look for
 
-Find official answers for 2005, 2006, 2007 and 2009 and the unresolved team answers from 2010, 2011 and 2015. Recover the 2009 net, the 2010 box diagram and the 2016 drawings before using those positions.
+Find official answers for 2005, 2006, 2007 and 2009 and the unresolved team answers from 2010, 2011 and 2015. The [Klasirane copies](https://klasirane.com/competitions/KPOP) still lack the net in 2009 team grade 6 question 1, the boxes in 2010 individual grade 4 question 9 and the complete drawings in 2016 team grade 6 question 4. Find scans that show those figures. The 2010 grade 4 team paper does restore the third sum in question 3.
 
 ## Where to check
 
