@@ -14,3 +14,13 @@ The [Klasirane listing](https://klasirane.com/competitions/EGMO/All) identifies 
 - [All](https://klasirane.com/competitions/EGMO/All) → FINAL
 
 Provider labels include 9-12. Use the [paper register](../../sources/papers/EGMO.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Reading the editions
+
+Use the exam dates printed on the two sheets. The 2020 sheets specify only April. The full month is recorded as a date window. The first edition in 2012 has eight questions. The following editions have six. Where a file includes different languages, the citations point to the Bulgarian text when available.
+
+The [2025 original](../../raw/VMS/2025/klasirane-egmo-9-12-probs-57640181a5d8.pdf) is identical to the file listed under the Easter competition for grades 9–12. Both addresses point to this copy. The problems are counted under EGMO only.
+
+## Grading still needed
+
+Seek the official marking documents for 2012 and 2014. Both indexed entries supply the exam sheets alone.

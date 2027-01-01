@@ -1,0 +1,305 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EGMO",
+  "year": 2021,
+  "problems": [
+    {
+      "id": "EGMO-2021-FINAL-01",
+      "title": "Фантастични числа",
+      "type": "arithmetic",
+      "topic": "Доказателства и стратегии – фантастични числа",
+      "problemTypes": [
+        "B5",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Числото 2021 ще наричаме фантастично. Ако за някое естествено число m в множеството \\(\\{m,2m+1,3m\\}\\) има фантастично число, то тогава и всяко едно от останалите числа също ще наричаме фантастично. Следва ли, че числото \\(2021^{2021}\\) е фантастично?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да, \\(2021^{2021}\\) е фантастично.",
+      "solution": "В редицата m, 3m, 6m + 1, 12m + 3, 4m + 1, 2m всеки два съседни члена принадлежат на една от дадените тройки. Следователно m е фантастично точно когато 2m е фантастично. По условие същото важи за m и 2m + 1. Всяко цяло число k > 1 е фантастично точно когато \\(\\lfloor k/2\\rfloor\\) е фантастично. След краен брой такива стъпки стигаме до 1. От 2021 следва, че 1 е фантастично, а оттам и всяко естествено число."
+    },
+    {
+      "id": "EGMO-2021-FINAL-02",
+      "title": "Функция върху рационалните числа",
+      "type": "algebra",
+      "topic": "Функции и графики – функция върху рационалните числа",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички функции \\(f:\\mathbb Q\\to\\mathbb Q\\), такива че равенството \\[f(xf(x)+y)=f(y)+x^2\\] е изпълнено за всички рационални числа x и y.\n\nТук с ℚ е означено множеството на рационалните числа.",
+      "responseType": "written",
+      "images": [],
+      "answer": "f(x) = x и f(x) = −x.",
+      "solution": "За всяко цяло n чрез последователно прибавяне или изваждане на \\(xf(x)\\) получаваме \\(f(nxf(x)+y)=f(y)+nx^2\\). Всяко рационално число p/q с q > 0 е от вида \\(nx^2\\) при n = pq и x = 1/q. Следователно f приема всяка рационална стойност, включително 0. Ако \\(f(c)=0\\), то условието за x = c дава \\(c^2=0\\). Значи f(0) = 0 и няма друга нула.\n\nИмаме \\(f(n^2xf(x)+y)=f(y)+(nx)^2=f(nxf(nx)+y)\\). При \\(y=-nxf(nx)\\) от единствеността на нулата следва \\(n^2xf(x)=nxf(nx)\\), откъдето \\(f(nx)=nf(x)\\), включително когато nx = 0. Така \\(qf(p/q)=f(p)=pf(1)\\). Значи \\(f(x)=kx\\) с k = f(1). След заместване \\(k^2x^2+ky=ky+x^2\\), т.е. k = ±1 и двете функции са решения."
+    },
+    {
+      "id": "EGMO-2021-FINAL-03",
+      "title": "Външна ъглополовяща и височини",
+      "type": "geometry",
+      "topic": "Планиметрия – външна ъглополовяща и височини",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABC е триъгълник с тъп ъгъл при върха A. Нека E и F са пресечните точки на външната ъглополовяща при върха A с височините на ABC през върховете B и C съответно. Нека M и N са точки от отсечките EC и FB съответно, такива че ∠EMA = ∠BCA и ∠ANF = ∠ABC. Докажете, че точките E, F, N, M лежат на една окръжност.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EGMO-2021-FINAL-03.png",
+          "role": "solution",
+          "width": 648,
+          "height": 468,
+          "alt": "Равнобедреният триъгълник HEF и пресечните точки M′ и N′ на описаната му окръжност с EC и FB."
+        }
+      ],
+      "answer": "Точките E, F, N и M лежат на описаната около HEF окръжност, където H е ортоцентърът на ABC.",
+      "solution": "Нека H е ортоцентърът на ABC. Понеже HE ⟂ AC, HF ⟂ AB и EF е външна ъглополовяща, ъглите HEF и HFE са равни на половината от ∠BAC. Значи HE = HF.\n\nЩе използваме следното свойство. В остроъгълен равнобедрен триъгълник UVW с VU = VW нека P лежи върху основата UW, а перпендикулярът през P към UV среща лъча VW в T отвъд W. Нека K е втората пресечна точка на UT с описаната окръжност. Ако L е ортоцентърът на UVP, то L лежи на PT и ∠VLP = 180° − ∠VUP = 180° − ∠VWP. Значи V, L, P, W са на една окръжност. От TK · TU = TW · TV = TP · TL следва, че U, L, P, K са на една окръжност. Така ∠UKP = 180° − ∠ULP = ∠UVP.\n\nПрилагаме свойството за (U, V, W, P, T) = (E, H, F, A, C). Втората пресечна точка K върху EC удовлетворява ∠EKA = ∠EHA = ∠BCA, защото HE ⟂ AC и HA ⟂ BC. Този ъгъл определя еднозначно точка от отсечката EC, следователно K = M. При (F, H, E, A, B) аналогично получаваме ∠FNA = ∠FHA = ∠ABC и N е на същата окръжност.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EGMO-2021-FINAL-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EGMO-2021-FINAL-04",
+      "title": "Отражение спрямо права",
+      "type": "geometry",
+      "topic": "Планиметрия – отражение спрямо права",
+      "problemTypes": [
+        "C6",
+        "C3"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABC е триъгълник с център на вписаната окръжност I и нека D е произволна точка от страната му BC. Нека правата през D, перпендикулярна на BI, пресича CI в точката E. Нека правата през D, перпендикулярна на CI, пресича BI в точката F. Докажете, че симетричната точка на A спрямо правата EF лежи на правата BC.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EGMO-2021-FINAL-04.png",
+          "role": "solution",
+          "width": 405,
+          "height": 332,
+          "alt": "Окръжностите през A, B, F и A, C, E и втората им обща точка T върху BC."
+        }
+      ],
+      "answer": "Образът на A при отражение спрямо EF лежи на BC.",
+      "solution": "Нека T е втората обща точка на окръжностите през A, B, F и през A, C, E. Ъглите в триъгълника FDB при B и F са съответно ∠ABC/2 и 90° − ∠BCA/2 − ∠ABC/2 = ∠BAC/2. Значи FDB и AIB са подобни, откъдето BF/BA = BD/BI. Понеже ∠ABF = ∠IBD, триъгълниците ABF и IBD са подобни и ∠BFA = ∠BDI. Аналогично ∠AEC = ∠IDC.\n\nЗа насочени ъгли по модул 180° следва ∠BTC = ∠BTA + ∠ATC = ∠BFA + ∠AEC = ∠BDI + ∠IDC = 0°. Значи T е на BC. Понеже CE е ъглополовяща и A, E, T, C са на една окръжност, равните по големина ъгли при C определят равни хорди EA и ET. Аналогично FA = FT. Така EF е симетралата на AT и T е търсеният образ. При съвпадение на спомагателни точки изводът следва по непрекъснатост при преместване на D по BC.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EGMO-2021-FINAL-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EGMO-2021-FINAL-05",
+      "title": "Дебели триъгълници",
+      "type": "extrema",
+      "topic": "Комбинации и разположения – дебели триъгълници",
+      "problemTypes": [
+        "D2",
+        "C1"
+      ],
+      "isWordProblem": false,
+      "statement": "В равнината е взета специална точка O, която ще наричаме начало. Нека P е множество от 2021 точки в равнината, такова че\n\n(i) никои три точки от P не лежат на една права и\n\n(ii) никои две точки от P не лежат на права, минаваща през началото.\n\nТриъгълник с върхове, които са точки от P, ще наричаме дебел, ако O е във вътрешността на триъгълника. Намерете максималния възможен брой дебели триъгълници.",
+      "responseType": "written",
+      "images": [],
+      "answer": "2021 · 505 · 337 = 343 943 885.",
+      "solution": "За всяка точка A от P правата AO разделя останалите точки на две групи с числености r и s, където r + s = 2020. Ако X и Y са в една и съща група, триъгълникът AXY не е дебел. Всеки недебел триъгълник се брои по този начин точно два пъти. Лъчите от O до върховете му се съдържат в ъгъл под 180° и точно двата крайни лъча оставят останалите два върха от една и съща страна.\n\nЗа всяка точка A получаваме \\(\\binom r2+\\binom s2=2\\binom{1010}2+(r-s)^2/4\\). Значи недебелите триъгълници са поне \\(2021\\binom{1010}2\\), а дебелите са най-много \\(\\binom{2021}3-2021\\binom{1010}2=2021\\cdot505\\cdot337\\). Върховете на правилен 2021-ъгълник с център O изпълняват условията и за всяка точка имаме r = s = 1010. Следователно границата се достига."
+    },
+    {
+      "id": "EGMO-2021-FINAL-06",
+      "title": "Един милион решения с цели части",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – един милион решения с цели части",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Съществува ли неотрицателно цяло число a, за което уравнението \\[\\left\\lfloor\\frac m1\\right\\rfloor+\\left\\lfloor\\frac m2\\right\\rfloor+\\left\\lfloor\\frac m3\\right\\rfloor+\\cdots+\\left\\lfloor\\frac mm\\right\\rfloor=n^2+a\\] има повече от един милион различни решения (m, n), където m и n са естествени числа?\n\nСъс \\(\\lfloor x\\rfloor\\) означаваме цялата част на реалното число x. Например, \\(\\lfloor\\sqrt2\\rfloor=1\\), \\(\\lfloor\\pi\\rfloor=\\lfloor22/7\\rfloor=3\\), \\(\\lfloor42\\rfloor=42\\) и \\(\\lfloor0\\rfloor=0\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да, такова число съществува.",
+      "solution": "Нека L(m) е лявата страна и изберем \\(q=10^7\\). За \\(1\\le m\\le q^3\\) получаваме \\[L(m)\\le q^3\\sum_{k=1}^{q^3}\\frac1k\\le q^4.\\] Наистина, в групата от \\(k=2^j\\) до \\(k=2^{j+1}-1\\) сборът е най-много 1. Първите 70 групи са достатъчни, защото \\(2^{70}>10^{21}=q^3\\), а 70 < q.\n\nЗа всяко такова m вземаме \\(n=\\lfloor\\sqrt{L(m)}\\rfloor\\). Тогава \\(1\\le n\\le q^2\\) и \\(0\\le L(m)-n^2<(n+1)^2-n^2=2n+1\\). За \\(q^3\\) различни стойности на m има най-много \\(2q^2+1\\) възможни цели разлики. Една от тях се среща поне \\(q^3/(2q^2+1)>10^6\\) пъти и може да се вземе за a."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EGMO-2021-FINAL-01",
+      "paperId": "EGMO-2021-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Ден 1, № 1, с. 3",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2021/9-12/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f11dde0dac34e079172680acab94191a7dc8b75a9d14e596728508c00b7f6edb"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2021/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6438dac79804df8837543a02a8583421fdb55b0976c420b44c9cb54f1bd81a5b"
+        }
+      ],
+      "credit": "Angelo Di Pasquale (Australia) · EGMO"
+    },
+    {
+      "problemId": "EGMO-2021-FINAL-02",
+      "paperId": "EGMO-2021-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Ден 1, № 2, с. 3",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2021/9-12/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f11dde0dac34e079172680acab94191a7dc8b75a9d14e596728508c00b7f6edb"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2021/9-12/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6438dac79804df8837543a02a8583421fdb55b0976c420b44c9cb54f1bd81a5b"
+        }
+      ],
+      "credit": "Patrik Bak (Slovakia) · EGMO"
+    },
+    {
+      "problemId": "EGMO-2021-FINAL-03",
+      "paperId": "EGMO-2021-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Ден 1, № 3, с. 3",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2021/9-12/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f11dde0dac34e079172680acab94191a7dc8b75a9d14e596728508c00b7f6edb"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 3–5",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2021/9-12/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6438dac79804df8837543a02a8583421fdb55b0976c420b44c9cb54f1bd81a5b"
+        }
+      ],
+      "credit": "Anton Trygub (Ukraine) · EGMO"
+    },
+    {
+      "problemId": "EGMO-2021-FINAL-04",
+      "paperId": "EGMO-2021-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Ден 2, № 4, с. 4",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2021/9-12/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f11dde0dac34e079172680acab94191a7dc8b75a9d14e596728508c00b7f6edb"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 5–6",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2021/9-12/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6438dac79804df8837543a02a8583421fdb55b0976c420b44c9cb54f1bd81a5b"
+        }
+      ],
+      "credit": "Sampson Wong (Australia) · EGMO"
+    },
+    {
+      "problemId": "EGMO-2021-FINAL-05",
+      "paperId": "EGMO-2021-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Ден 2, № 5, с. 4",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2021/9-12/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f11dde0dac34e079172680acab94191a7dc8b75a9d14e596728508c00b7f6edb"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 6–7",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2021/9-12/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6438dac79804df8837543a02a8583421fdb55b0976c420b44c9cb54f1bd81a5b"
+        }
+      ],
+      "credit": "Veronika Schreitter (Austria) · EGMO"
+    },
+    {
+      "problemId": "EGMO-2021-FINAL-06",
+      "paperId": "EGMO-2021-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Ден 2, № 6, с. 4",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2021/9-12/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f11dde0dac34e079172680acab94191a7dc8b75a9d14e596728508c00b7f6edb"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 7–8",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2021/9-12/sol#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6438dac79804df8837543a02a8583421fdb55b0976c420b44c9cb54f1bd81a5b"
+        }
+      ],
+      "credit": "Veronika Schreitter (Austria) · EGMO"
+    }
+  ]
+}

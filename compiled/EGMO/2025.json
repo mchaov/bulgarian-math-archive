@@ -1,0 +1,327 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EGMO",
+  "year": 2025,
+  "problems": [
+    {
+      "id": "EGMO-2025-FINAL-01",
+      "title": "Съседни числа, взаимно прости с N",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – съседни числа, взаимно прости с N",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "За всяко естествено число N с \\(c_1<c_2<\\cdots<c_m\\) ще означаваме всички естествени числа, по-малки от N и взаимно прости с N. Намерете всички N ≥ 3, за които НОД\\((N,c_i+c_{i+1})\\ne1\\) за всяко \\(1\\le i\\le m-1\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всички четни N ≥ 4 и всички положителни степени на 3.",
+      "solution": "При четно N всички членове са нечетни. При степен на 3 се редуват остатъците 1 и 2 по модул 3. И в двата случая условието е изпълнено. Ако N е нечетно, първите два члена са 1 и 2, откъдето 3 | N. Нека \\(N=3^kM\\), като M е взаимно просто с 6. Ако M > 1, имаме M ≥ 5 и M + 2 < N. При M ≡ 1 (mod 3) числата M − 2 и M + 1 са съседни в редицата, но сборът им 2M − 1 е взаимно прост с N. При M ≡ 2 (mod 3) същото важи за M − 1 и M + 2 със сбор 2M + 1. Затова M = 1."
+    },
+    {
+      "id": "EGMO-2025-FINAL-02",
+      "title": "Съвпадения с централни редици",
+      "type": "logic",
+      "topic": "Редици и закономерности – съвпадения с централни редици",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Безкрайна растяща редица \\(a_1<a_2<a_3<\\cdots\\) от естествени числа ще наричаме централна, ако за всяко естествено n средноаритметичната стойност на първите \\(a_n\\) члена на редицата е равна на \\(a_n\\). Докажете, че съществува безкрайна редица \\(b_1,b_2,b_3,\\ldots\\) от естествени числа, такава че за всяка централна редица \\(a_1,a_2,a_3,\\ldots\\) има безброй много естествени числа n със свойството \\(a_n=b_n\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Може да се избере \\(b_n=2n-1\\).",
+      "solution": "Нека \\(d_i=a_i-(2i-1)\\). Понеже редицата от естествени числа е строго растяща, \\(d_{i+1}\\ge d_i-1\\). За всяко n сборът на първите \\(a_n\\) разлики е нула, защото както първите \\(a_n\\) члена на централната редица, така и първите \\(a_n\\) нечетни числа имат сбор \\(a_n^2\\). Следователно има безброй неотрицателни и безброй неположителни разлики. При преминаване от неотрицателна към неположителна стойност не може да се прескочи нулата. Така \\(d_i=0\\) за безброй индекси."
+    },
+    {
+      "id": "EGMO-2025-FINAL-03",
+      "title": "Ортоцентър и две среди",
+      "type": "geometry",
+      "topic": "Планиметрия – ортоцентър и две среди",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълен триъгълник ABC. Точките B, D, E и C лежат на една права в този ред и удовлетворяват равенствата BD = DE = EC. Нека M и N са съответно средите на AD и AE. Нека H е ортоцентър на остроъгълния триъгълник ADE. Нека точките P и Q са съответно от правите BM и CN, такива че точките D, H, M и P са различни и лежат на една окръжност и точките E, H, N и Q са различни и лежат на една окръжност. Докажете, че P, Q, N и M също лежат на една окръжност.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EGMO-2025-FINAL-03.png",
+          "role": "solution",
+          "width": 1323,
+          "height": 687,
+          "alt": "Отраженията B′ и C′ и окръжността през тях, P, Q и H."
+        }
+      ],
+      "answer": "P, Q, N и M лежат на една окръжност.",
+      "solution": "Отразяваме B и C спрямо M и N в B′ и C′. Точките C′, A, B′ са на една права и DEB′A е успоредник. От EH ⟂ AD ∥ EB′ и HA ⟂ AB′ следва, че H, E, B′ и A са на една окръжност. Използвайки насочени ъгли, получаваме ∠C′QH = ∠NQH = ∠NEH = ∠AEH = ∠AB′H = ∠C′B′H. Следователно C′, B′, Q и H са на една окръжност. По същия начин P е на тази окръжност. Тогава ∠NMB′ = ∠AB′M = ∠C′B′P = ∠C′QP = ∠NQP, което доказва твърдението.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EGMO-2025-FINAL-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EGMO-2025-FINAL-04",
+      "title": "Ъглополовящи и успоредници",
+      "type": "geometry",
+      "topic": "Планиметрия – ъглополовящи и успоредници",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълен триъгълник ABC (AB ≠ AC) с център на вписаната окръжност I. Нека правите BI и CI пресичат описаната окръжност около ABC съответно в точки P ≠ B и Q ≠ C. Нека точките R и S са такива, че AQRB и ACSP са успоредници (AQ ∥ RB, AB ∥ QR, AC ∥ SP, AP ∥ CS). Нека T е пресечната точка на правите RB и SC. Докажете, че точките R, S, T и I лежат на една окръжност.",
+      "responseType": "written",
+      "images": [],
+      "answer": "R, S, T и I лежат на една окръжност.",
+      "solution": "С насочени ъгли между прави имаме (BR, BI) = (AQ, AB) + (BI, BC) = (CQ, BC) + (BI, BC) = (CI, CB) + (BI, BC). Изразът е симетричен спрямо B и C, така че ∠RBI = ∠SCI. От ∠ICB = ∠QCB = ∠APQ и ∠PQA = ∠CBI получаваме △IBC ∼ △AQP. Следователно BR/BI = AQ/BI = AP/CI = CS/CI. Значи △BIR ∼ △CIS и ∠TRI = ∠BRI = ∠CSI = ∠TSI, както се иска."
+    },
+    {
+      "id": "EGMO-2025-FINAL-05",
+      "title": "Охлюв по въртящи се стрелки",
+      "type": "logic",
+      "topic": "Графи и мрежи – охлюв по въртящи се стрелки",
+      "problemTypes": [
+        "D5"
+      ],
+      "isWordProblem": true,
+      "statement": "Дадено е естествено число n, n > 1. Конфигурация на дъска n × n ще наричаме запълване на всяка от n²-те клетки на дъската със стрелка, сочеща нагоре, надолу, наляво или надясно. При дадена начална конфигурация охлювът Турбо стартира в една от клетките на дъската и започва да се мести от клетка в клетка. На всеки свой ход Турбо се мести в съседно квадратче спрямо посоката, индикирана от стрелката в текущата му клетка (възможно е напускане на дъската). След всеки ход стрелките във всички клетки се завъртат на 90° обратно на часовниковата стрелка. Ще наричаме клетка добра, ако стартирайки от нея, Турбо може да посети всяка клетка на таблицата точно по веднъж, без напускане на дъската, и да се върне в началната си позиция. Определете в зависимост от n максималния възможен брой добри клетки измежду всички възможни начални конфигурации.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EGMO-2025-FINAL-05.png",
+          "role": "solution",
+          "width": 420,
+          "height": 400,
+          "alt": "Цикъл на Турбо по редовете на дъската с връщане по първата колона."
+        },
+        {
+          "assetId": "EGMO-2025-FINAL-05-2.png",
+          "role": "solution",
+          "width": 557,
+          "height": 146,
+          "alt": "Двете възможности за стрелките преди първият обход да стигне горния ляв ъгъл."
+        },
+        {
+          "assetId": "EGMO-2025-FINAL-05-3.png",
+          "role": "solution",
+          "width": 599,
+          "height": 143,
+          "alt": "Стрелките преди вторият обход да влезе в ъгъла отдясно."
+        }
+      ],
+      "answer": "0 при нечетно n и n²/4 при четно n.",
+      "solution": "При шахматно оцветяване всеки ход сменя цвета. За нечетно n връщане след n² хода е невъзможно. При четно n обхождаме първия ред надясно, после останалите на зигзаг между последната и втората колона, а от долния ляв ъгъл се връщаме по първата колона. На i-ата клетка от цикъла, броено от 0, завъртаме стрелката за следващия ход предварително с i прави ъгъла по часовниковата стрелка. Така всяка четвърта клетка е добра.\nЗа горната граница сравняваме два обхода през горния ляв ъгъл. При еднакъв изход от ъгъла моментите съвпадат по модул 4 и целите цикли съвпадат до отместване с кратно на 4. При различен изход нека първият обход излиза надясно в момент i, а вторият надолу в момент j. Тогава i ≡ j + 1 (mod 4). В клетката вдясно от ъгъла в момент j − 1 стрелката сочи наляво, а в момент i + 1, три завъртания по-късно по модул 4, тя сочи нагоре и извежда първия обход от дъската. Противоречие.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EGMO-2025-FINAL-05.png",
+            "EGMO-2025-FINAL-05-2.png",
+            "EGMO-2025-FINAL-05-3.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EGMO-2025-FINAL-06",
+      "title": "Отношение на суми от максимуми",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – отношение на суми от максимуми",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Във всяка клетка на дъска 2025 × 2025 е записано неотрицателно реално число по такъв начин, че както сумата от числата във всеки ред е 1, така и сумата на числата във всяка колона е 1. Дефинираме \\(R=r_1+r_2+\\cdots+r_{2025}\\), където \\(r_i\\) е най-голямата стойност, която се среща в ред i. Аналогично, \\(C=c_1+c_2+\\cdots+c_{2025}\\), където \\(c_i\\) е най-голямата стойност, която се среща в колона i. Коя е най-голямата възможна стойност на R/C?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EGMO-2025-FINAL-06.png",
+          "role": "solution",
+          "width": 351,
+          "height": 253,
+          "alt": "Пример на конструкцията за таблица 4 × 4 с първи две колони от нули и половинки."
+        }
+      ],
+      "answer": "2025/89.",
+      "solution": "Поставяме \\(n=2025=45^2\\) и означаваме записите с \\(x_{ij}\\). За \\(T=\\sum_{i,j}x_{ij}\\max(x_{ij},1/n)\\) имаме \\(T\\le\\sum_{i,j}x_{ij}c_j=C\\), понеже \\(c_j\\ge1/n\\). От друга страна приносът на ред i е поне \\(r_i^2+(1-r_i)/n\\ge(2/\\sqrt n-1/n)r_i\\) поради \\((r_i-1/\\sqrt n)^2\\ge0\\). Така \\(R/C\\le2025/89\\). В първите 45 колони записваме 1/45, ако редът и колоната имат еднакъв остатък по модул 45, и 0 иначе. В останалите колони навсякъде записваме 1/2025. Всички редове и колони имат сбор 1, R = 45 и C = 2 − 1/45. Равенството е постигнато.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EGMO-2025-FINAL-06.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EGMO-2025-FINAL-01",
+      "paperId": "EGMO-2025-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Ден 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2025/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "57640181a5d84417d71a27f62f892ea3057cfc5c2a2884f7c9c87c1f5d7f21c6"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2025/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "63456e900d3b3821381de0314c9fa10f1853d66fe09feb7e13b3f1bc9f545aa8"
+        }
+      ]
+    },
+    {
+      "problemId": "EGMO-2025-FINAL-02",
+      "paperId": "EGMO-2025-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Ден 1, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2025/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "57640181a5d84417d71a27f62f892ea3057cfc5c2a2884f7c9c87c1f5d7f21c6"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 3–5",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2025/9-12/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "63456e900d3b3821381de0314c9fa10f1853d66fe09feb7e13b3f1bc9f545aa8"
+        }
+      ]
+    },
+    {
+      "problemId": "EGMO-2025-FINAL-03",
+      "paperId": "EGMO-2025-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Ден 1, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2025/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "57640181a5d84417d71a27f62f892ea3057cfc5c2a2884f7c9c87c1f5d7f21c6"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 6–12",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2025/9-12/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "63456e900d3b3821381de0314c9fa10f1853d66fe09feb7e13b3f1bc9f545aa8"
+        }
+      ]
+    },
+    {
+      "problemId": "EGMO-2025-FINAL-04",
+      "paperId": "EGMO-2025-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Ден 2, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2025/9-12/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "57640181a5d84417d71a27f62f892ea3057cfc5c2a2884f7c9c87c1f5d7f21c6"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 13–18",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2025/9-12/sol#page=13",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "63456e900d3b3821381de0314c9fa10f1853d66fe09feb7e13b3f1bc9f545aa8"
+        }
+      ]
+    },
+    {
+      "problemId": "EGMO-2025-FINAL-05",
+      "paperId": "EGMO-2025-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Ден 2, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2025/9-12/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "57640181a5d84417d71a27f62f892ea3057cfc5c2a2884f7c9c87c1f5d7f21c6"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 19–20",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2025/9-12/sol#page=19",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "63456e900d3b3821381de0314c9fa10f1853d66fe09feb7e13b3f1bc9f545aa8"
+        }
+      ]
+    },
+    {
+      "problemId": "EGMO-2025-FINAL-06",
+      "paperId": "EGMO-2025-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Ден 2, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2025/9-12/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "57640181a5d84417d71a27f62f892ea3057cfc5c2a2884f7c9c87c1f5d7f21c6"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 21–24",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2025/9-12/sol#page=21",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "63456e900d3b3821381de0314c9fa10f1853d66fe09feb7e13b3f1bc9f545aa8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EGMO",
+  "year": 2022,
+  "problems": [
+    {
+      "id": "EGMO-2022-FINAL-01",
+      "title": "Ортоцентър и пресечна точка на две чевиани",
+      "type": "geometry",
+      "topic": "Планиметрия – ортоцентър и пресечна точка на две чевиани",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълен триъгълник ABC, за който BC < AB и BC < CA. Нека точка P е от страната AB и точка Q е от страната AC, такива че P ≠ B, Q ≠ C и BQ = BC = CP. Нека T е центърът на описаната около триъгълник APQ окръжност, H е ортоцентърът на триъгълник ABC, а точка S е пресечната точка на правите BQ и CP. Докажете, че T, H и S лежат на една права.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EGMO-2022-FINAL-01.png",
+          "role": "solution",
+          "width": 826,
+          "height": 777,
+          "alt": "Вписаният четириъгълник PTQS и двете ъглополовящи през S, които лежат на правата TH."
+        }
+      ],
+      "answer": "Точките T, H и S лежат на правата на ъглополовящата на ∠BSC.",
+      "solution": "Тъй като CP = CB, височината CH в ABC разполовява ∠PCB = ∠SCB. Аналогично BH разполовява ∠SBC. Значи H е центърът на вписаната в BSC окръжност и SH е ъглополовяща на ∠BSC.\n\nВ равнобедрените триъгълници BCP и CBQ имаме ∠BCP = 180° − 2∠B и ∠CBQ = 180° − 2∠C. Следователно ∠PSQ = ∠BSC = 180° − 2∠A. От друга страна ∠PTQ = 2∠PAQ = 2∠A, защото T е центърът на описаната около APQ окръжност. Така PTQS е вписан четириъгълник. От PT = TQ получаваме ∠PST = ∠PQT = ∠QPT = ∠QST. Ъглите PSQ и BSC са връхни и ъглополовящите им са на една права.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EGMO-2022-FINAL-01.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EGMO-2022-FINAL-02",
+      "title": "Мултипликативна функция върху естествените числа",
+      "type": "algebra",
+      "topic": "Функции и графики – мултипликативна функция върху естествените числа",
+      "problemTypes": [
+        "E3",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(\\mathbb N=\\{1,2,3,\\ldots\\}\\) е множеството от всички естествени числа. Намерете всички функции \\(f:\\mathbb N\\to\\mathbb N\\), такива че за всеки две естествени числа a и b, следните две условия са изпълнени:\n\n1. f(ab) = f(a)f(b)\n\n2. поне две от числата f(a), f(b) и f(a + b) са равни.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всички функции \\(f(n)=c^{v_p(n)}\\), където p е просто число, c е произволно естествено число, а \\(v_p(n)\\) е най-голямото цяло k ≥ 0, за което \\(p^k\\) дели n.",
+      "solution": "От първото условие f(1) = 1 и стойностите в простите числа определят функцията. Нека p < q са двете най-малки прости числа, при които стойностите са по-големи от 1. Числото q − p е по-малко от q и не се дели на p, затова f(q − p) = 1. От второто условие за p и q − p получаваме f(p) = f(q) = c > 1.\n\nИзбираме най-малкото t, за което \\(p^t>q\\), и записваме \\(p^t=uq+v\\), където 0 < v < q. Понеже \\(p^{t-1}<q\\), имаме 1 ≤ u < p и v не се дели на p. Следователно f(u) = f(v) = 1. Но \\(f(uq)=c,\\ f(v)=1,\\ f(uq+v)=c^t\\) са различни, защото t ≥ 2. Получихме противоречие.\n\nИма най-много едно просто p със стойност над 1 и следва посоченият вид, включително постоянната функция при c = 1. Обратно, \\(v_p(ab)=v_p(a)+v_p(b)\\), а при различни показатели на a и b показателят на a + b е по-малкият от тях. Така двете условия са изпълнени."
+    },
+    {
+      "id": "EGMO-2022-FINAL-03",
+      "title": "Добра редица от естествени числа",
+      "type": "patterns",
+      "topic": "Редици и закономерности – добра редица от естествени числа",
+      "problemTypes": [
+        "B1",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Безкрайна редица от естествени числа \\(a_1,a_2,\\ldots\\) се нарича добра, ако:\n\n1. \\(a_1\\) е точен квадрат, и\n\n2. за всяко естествено число \\(n\\ge2\\), \\(a_n\\) е най-малкото естествено число, такова че \\[na_1+(n-1)a_2+\\ldots+2a_{n-1}+a_n\\] е точен квадрат.\n\nДокажете, че за всяка добра редица \\(a_1,a_2,\\ldots\\) съществува естествено число k, такова че \\(a_n=a_k\\) за всяко естествено число \\(n\\ge k\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "От някой член нататък редицата е постоянна със стойност \\(2d^2\\) за някое естествено число d.",
+      "solution": "Нека \\(c_0=0\\) и \\(c_n=na_1+(n-1)a_2+\\cdots+a_n=m_n^2\\), където \\(m_n\\ge0\\). Тогава \\(c_n-c_{n-1}=a_1+\\cdots+a_n\\), а \\(a_n=c_n-2c_{n-1}+c_{n-2}\\) за n ≥ 2. Значи \\(c_n\\) е най-малкият квадрат, строго по-голям от \\(2c_{n-1}-c_{n-2}\\).\n\nПишем \\(m_{n-1}=x\\), \\(m_{n-2}=x-d\\), където d > 0. Имаме \\(2c_{n-1}-c_{n-2}=2x^2-(x-d)^2=(x+d)^2-2d^2<(x+d)^2\\). Затова \\(m_n\\le x+d\\) и \\(m_n-m_{n-1}\\le m_{n-1}-m_{n-2}\\). Тези разлики са положителни цели числа и от някой индекс нататък са равни на една константа d. Тогава \\(a_n=(x+d)^2-2x^2+(x-d)^2=2d^2\\) за всички достатъчно големи n."
+    },
+    {
+      "id": "EGMO-2022-FINAL-04",
+      "title": "Максимална дължина на редица",
+      "type": "extrema",
+      "topic": "Редици и закономерности – максимална дължина на редица",
+      "problemTypes": [
+        "B1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "За всяко \\(n\\ge2\\) определете най-голямото естествено число N, за което съществуват N + 1 реални числа \\(a_0,a_1,\\ldots,a_N\\), такива че:\n\n1. \\(a_0+a_1=-\\frac1n\\) и\n\n2. \\((a_k+a_{k-1})(a_k+a_{k+1})=a_{k-1}-a_{k+1}\\) за всяко \\(1\\le k\\le N-1\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "N = n.",
+      "solution": "Поставяме \\(b_k=a_k+a_{k+1}\\). Тогава \\(b_0=-1/n\\) и \\(b_{k-1}b_k=b_{k-1}-b_k\\), тоест \\((b_{k-1}+1)b_k=b_{k-1}\\). По индукция \\(b_k=-1/(n-k)\\) за 0 ≤ k < n, защото \\(b_k=b_{k-1}/(1+b_{k-1})\\) до този индекс. При \\(b_{n-1}=-1\\) следващото равенство би било \\(0\\cdot b_n=-1\\), което е невъзможно. От друга страна, избираме произволно \\(a_0\\) и последователно определяме \\(a_{k+1}=b_k-a_k\\) за k от 0 до n − 1. Така получаваме n + 1 числа с исканите свойства."
+    },
+    {
+      "id": "EGMO-2022-FINAL-05",
+      "title": "Нечетен брой покрития с домина",
+      "type": "counting",
+      "topic": "Разрязване, покриване и сгъване – нечетен брой покрития с домина",
+      "problemTypes": [
+        "C4",
+        "C3"
+      ],
+      "isWordProblem": false,
+      "statement": "За всеки две естествени числа n и k нека f(n, 2k) е броят начини, по които дъска с размери n × 2k може да бъде изцяло покрита с nk на брой домина с размери 2 × 1. (Например, f(2, 2) = 2 и f(3, 2) = 3.) Намерете всички естествени числа n, за които за всяко естествено число k числото f(n, 2k) е нечетно.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всички \\(n=2^t-1\\), където t е положително цяло число.",
+      "solution": "Ако n е четно, вземаме 2k = n. Отражението спрямо диагонала на квадрата групира покритията по двойки. Няма неподвижно покритие, защото доминото в ъгъл на диагонала би се отразило в друго домино със същото ъглово поле. Следователно f(n, n) е четно.\n\nПри n = 2m + 1 отразяваме спрямо средния ред. Четността на броя покрития се определя от симетричните. В тях всяко домино, което заема поле от средния ред, е изцяло в него, иначе би застъпило отражението си. Средният ред се покрива еднозначно. Избираме произволно покритие на горните m реда, а долните се определят от симетрията. Затова f(2m + 1, 2k) и f(m, 2k) имат еднаква четност.\n\nПразната дъска има едно покритие. Следователно търсим точно числата, които чрез операцията n ↦ (n − 1)/2 стигат до 0, без да се получи положително четно число. Обратната операция m ↦ 2m + 1, започната от 0, дава 1, 3, 7, …, т.е. точно посочените числа."
+    },
+    {
+      "id": "EGMO-2022-FINAL-06",
+      "title": "Ъглополовящи на вписан четириъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – ъглополовящи на вписан четириъгълник",
+      "problemTypes": [
+        "C6",
+        "C7"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABCD е вписан четириъгълник с център на описаната окръжност O. Нека вътрешните ъглополовящи при върховете A и B се пресичат в точка X, вътрешните ъглополовящи при върховете B и C се пресичат в точка Y, вътрешните ъглополовящи при върховете C и D се пресичат в точка Z и вътрешните ъглополовящи при върховете D и A се пресичат в точка W. Освен това нека AC пресича BD в точка P. Предполагаме, че точките X, Y, Z, W, O и P са различни.\n\nДокажете, че O, X, Y, Z и W лежат на една окръжност тогава и само тогава, когато P, X, Y, Z и W лежат на една и съща окръжност.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EGMO-2022-FINAL-06.png",
+          "role": "solution",
+          "width": 977,
+          "height": 901,
+          "alt": "Ъглите α, β, γ и δ, положителните посоки на разстоянията и кониката Γ през X, Y, Z, W, O и P."
+        }
+      ],
+      "answer": "Двете условия са равносилни. При изпълнението на което и да е от тях и шестте точки лежат на една окръжност.",
+      "solution": "Избираме радиуса за единица. За произволна точка нека a, b, c, d са разстоянията със знак до правите AB, BC, CD, DA, положителни към вътрешността. Поставяме \\(U=ab+cd,\\ V=ac+bd,\\ W_1=ad+bc\\). Във всяка от точките X, Y, Z и W поне три от разстоянията са равни поради ъглополовящите. Затова там \\(U=V=W_1\\).\n\nНека \\(\\alpha=\\angle ACB,\\ \\beta=\\angle BAC,\\ \\gamma=\\angle CAD,\\ \\delta=\\angle DBA\\). Сборът им е 180°. В O четирите разстояния са съответно косинусите на тези ъгли, понеже страните са хорди на единичната окръжност. В P те са \\[\\frac{k}{\\sin\\gamma},\\quad\\frac{k}{\\sin\\delta},\\quad\\frac{k}{\\sin\\alpha},\\quad\\frac{k}{\\sin\\beta}\\] за общо k > 0. Наистина \\(a(P)/b(P)=\\sin\\delta/\\sin\\gamma\\) по перпендикулярите от P към AB и BC, като ∠PBC = γ. Аналогично се получават останалите отношения.\n\nНека \\(s=\\sin\\alpha\\sin\\beta\\sin\\gamma\\sin\\delta/k^2\\). Тогава \\(U(O)-sU(P)=\\cos(\\alpha+\\beta)+\\cos(\\gamma+\\delta)=0\\), а с другите две сдвоявания получаваме същото за V и \\(W_1\\). Избираме u, v, w, не всички нули, така че \\(u+v+w=0\\) и \\(F=uU+vV+wW_1\\) да се анулира в P. Това са две хомогенни линейни уравнения с три неизвестни. Тогава F се анулира и в O, X, Y, Z, W.\n\nРазстоянията със знак са линейни функции на координатите с постоянен член. Значи F е полином от степен най-много 2. Той не е тъждествено нула, понеже \\(F(B)=uc(B)d(B)\\), \\(F(A)=wb(A)c(A)\\) и поне един от u и w е ненулев. Така шестте точки лежат на една коника. Ако пет от тях лежат на окръжност, никои три от тези пет не са колинеарни и те определят единствена коника. Следователно тази коника е самата окръжност и съдържа и шестата точка.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EGMO-2022-FINAL-06.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EGMO-2022-FINAL-01",
+      "paperId": "EGMO-2022-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Ден 1, № 1, с. 3",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2022/9-12/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1c85f6c55dec7394bf1a43fb6867b7741aae3e92ac1c8855999ba418296ea634"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1–4",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2022/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8b31aa6ab9d2265be8b02bb3394e99d3c8682265f2a1d8eea913dea7087bffd6"
+        }
+      ],
+      "credit": "Netherlands · EGMO"
+    },
+    {
+      "problemId": "EGMO-2022-FINAL-02",
+      "paperId": "EGMO-2022-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Ден 1, № 2, с. 3",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2022/9-12/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1c85f6c55dec7394bf1a43fb6867b7741aae3e92ac1c8855999ba418296ea634"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 5–7",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2022/9-12/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8b31aa6ab9d2265be8b02bb3394e99d3c8682265f2a1d8eea913dea7087bffd6"
+        }
+      ],
+      "credit": "Fedir Yudin (Ukraine) · EGMO"
+    },
+    {
+      "problemId": "EGMO-2022-FINAL-03",
+      "paperId": "EGMO-2022-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Ден 1, № 3, с. 3",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2022/9-12/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1c85f6c55dec7394bf1a43fb6867b7741aae3e92ac1c8855999ba418296ea634"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 8–9",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2022/9-12/sol#page=8",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8b31aa6ab9d2265be8b02bb3394e99d3c8682265f2a1d8eea913dea7087bffd6"
+        }
+      ],
+      "credit": "Joe Benton (United Kingdom) / Dominic Yeo (United Kingdom) · EGMO"
+    },
+    {
+      "problemId": "EGMO-2022-FINAL-04",
+      "paperId": "EGMO-2022-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Ден 2, № 4, с. 4",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2022/9-12/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1c85f6c55dec7394bf1a43fb6867b7741aae3e92ac1c8855999ba418296ea634"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 10",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2022/9-12/sol#page=10",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8b31aa6ab9d2265be8b02bb3394e99d3c8682265f2a1d8eea913dea7087bffd6"
+        }
+      ],
+      "credit": "Romania · EGMO"
+    },
+    {
+      "problemId": "EGMO-2022-FINAL-05",
+      "paperId": "EGMO-2022-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Ден 2, № 5, с. 4",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2022/9-12/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1c85f6c55dec7394bf1a43fb6867b7741aae3e92ac1c8855999ba418296ea634"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 11–12",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2022/9-12/sol#page=11",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8b31aa6ab9d2265be8b02bb3394e99d3c8682265f2a1d8eea913dea7087bffd6"
+        }
+      ],
+      "credit": "U.S.A. · EGMO"
+    },
+    {
+      "problemId": "EGMO-2022-FINAL-06",
+      "paperId": "EGMO-2022-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Ден 2, № 6, с. 4",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2022/9-12/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1c85f6c55dec7394bf1a43fb6867b7741aae3e92ac1c8855999ba418296ea634"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 13–16",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2022/9-12/sol#page=13",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8b31aa6ab9d2265be8b02bb3394e99d3c8682265f2a1d8eea913dea7087bffd6"
+        }
+      ],
+      "credit": "Ethan Tan (Australia) · EGMO"
+    }
+  ]
+}

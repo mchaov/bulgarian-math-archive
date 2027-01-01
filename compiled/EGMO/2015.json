@@ -1,0 +1,330 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "EGMO",
+  "year": 2015,
+  "problems": [
+    {
+      "id": "EGMO-2015-FINAL-01",
+      "title": "Допирателна през връх на триъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – допирателна през връх на триъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В остроъгълен △ABC точка D е петата на височината от върха C. Ъглополовящата на ∠ABC пресича CD в точка E и описаната окръжност ω около △ADE за втори път в точка F. Ако ∠ADF = 45°, да се докаже, че CF е допирателна към ω.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EGMO-2015-FINAL-01.png",
+          "role": "solution",
+          "width": 557,
+          "height": 496,
+          "alt": "Триъгълникът ABC, окръжността ω през A, D, E и F и правата CF."
+        }
+      ],
+      "answer": "CF е допирателна към ω в точка F.",
+      "solution": "Правата DF е външна ъглополовяща при D в △BCD, защото CD ⟂ AB и ∠ADF = 45°. Понеже BF е вътрешна ъглополовяща при B, точката F е център на външно вписана окръжност на △BCD. Следователно CF е външна ъглополовяща при C.\n\nАко ∠ABC = 2β, то ∠ECF = 45° + β и ∠CEF = ∠ECB + ∠EBC = 90° − β. Получаваме ∠CFE = 45° = ∠FDE, което доказва допирането по теоремата за ъгъл между допирателна и хорда.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EGMO-2015-FINAL-01.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EGMO-2015-FINAL-02",
+      "title": "Покриване на шахматна дъска с домина",
+      "type": "counting",
+      "topic": "Комбинации и разположения – покриване на шахматна дъска с домина",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Домино е 2 × 1 или 1 × 2 плочка. Да се определи по колко различни начина \\(n^2\\) домина могат да се разположат без припокриване на \\(2n\\times 2n\\) шахматна дъска така, че всеки 2 × 2 квадрат да съдържа поне две непокрити единични квадратчета, които са в един ред или един стълб.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EGMO-2015-FINAL-02.png",
+          "role": "solution",
+          "width": 1276,
+          "height": 129,
+          "alt": "Четирите положения A, B, C и D на домино в блок от четири полета."
+        },
+        {
+          "assetId": "EGMO-2015-FINAL-02-2.png",
+          "role": "solution",
+          "width": 1136,
+          "height": 407,
+          "alt": "Два пътя в мрежа от блокове и съответното разположение на домината."
+        }
+      ],
+      "answer": "\\(\\binom{2n}{n}^2\\).",
+      "solution": "Разделяме дъската на \\(n^2\\) блока 2 × 2. Покрити са \\(2n^2\\) полета, значи във всеки блок са покрити точно две съседни полета. Те принадлежат на едно домино. Наистина, ако домино преминава от един блок в съседен, и в двата блока заетите полета са на един и същ ред или стълб по посока на доминото, защото перпендикулярна заета двойка би дала три покрити полета в квадрат 2 × 2. Другото заето поле във всеки от двата блока трябва да е покрито от домино, пресичащо следващата граница. Така неизбежно излизаме от дъската.\n\nОзначаваме домино долу, вдясно, горе или вляво съответно с A, B, C и D. От условието за квадратите, пресичащи една граница, следва, че вдясно и отдолу от A или B може да има само A или B, а вляво и отдолу от A или D може да има само A или D. Тези правила са и достатъчни по всяка граница. При квадрат около общ връх на четири блока двете срещуположни полета по първия диагонал не могат да са едновременно заети по първото правило, а по втория диагонал – по второто.\n\nЗатова областта A или B се отделя от останалата част с път от долния ляв до горния десен ъгъл, а областта A или D – с път от горния ляв до долния десен. Всеки път има n хоризонтални и n вертикални стъпки. Двата пътя са независими и за всеки блок определят еднозначно буквата му. Следователно броят е \\(\\binom{2n}{n}^2\\).",
+      "solutionSteps": [
+        {
+          "step": 2,
+          "images": [
+            "EGMO-2015-FINAL-02.png"
+          ]
+        },
+        {
+          "step": 3,
+          "images": [
+            "EGMO-2015-FINAL-02-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EGMO-2015-FINAL-03",
+      "title": "Общ делител на избрани суми",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – общ делител на избрани суми",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n, m са цели числа, по-големи от 1, и нека \\(a_1,a_2,\\ldots,a_m\\) са естествени числа не по-големи от \\(n^m\\). Да се докаже, че съществуват естествени числа \\(b_1,b_2,\\ldots,b_m\\) не по-големи от n, за които \\(\\text{НОД}(a_1+b_1,a_2+b_2,\\ldots,a_m+b_m)<n\\), където \\(\\text{НОД}(x_1,x_2,\\ldots,x_m)\\) означава най-големия общ делител на числата \\(x_1,x_2,\\ldots,x_m\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Такива числа винаги съществуват.",
+      "solution": "Нека \\(a_1\\) е най-малко. Ако \\(a_1\\ge n^m-1\\), числата са еднакви или сред тях има две последователни. В първия случай към две еднакви прибавяме 1 и 2, а във втория към две последователни прибавяме по 1. Получаваме две последователни суми и общият делител е 1.\n\nНека \\(a_1\\le n^m-2\\). Ако за всички \\(n^m\\) избора най-големият общ делител d е поне n, то \\(n\\le d\\le a_1+b_1\\le n^m+n-2\\). Има само \\(n^m-1\\) възможни стойности, така че някоя се повтаря. Но за всяко i сред n последователни числа от \\(a_i+1\\) до \\(a_i+n\\) има най-много едно кратно на d. Значи d определя избора еднозначно, което е противоречие."
+    },
+    {
+      "id": "EGMO-2015-FINAL-04",
+      "title": "Редица с квадратен корен",
+      "type": "patterns",
+      "topic": "Редици и закономерности – редица с квадратен корен",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се определи съществува ли безкрайна редица \\(a_1,a_2,a_3,\\ldots\\) от естествени числа, които удовлетворяват равенството \\(a_{n+2}=a_{n+1}+\\sqrt{a_{n+1}+a_n}\\) за всяко естествено число n.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не съществува такава редица.",
+      "solution": "Нека \\(b_n=a_{n+1}-a_n=\\sqrt{a_n+a_{n-1}}\\) за \\(n\\ge2\\). Това са положителни цели числа и от третия член нататък те строго нарастват, защото \\(a_2<a_3<a_4<\\cdots\\). За \\(n\\ge4\\) имаме \\((b_{n+1}-b_n)(b_{n+1}+b_n)=a_{n+1}-a_{n-1}=b_n+b_{n-1}\\). Първият множител е поне 1, а вторият е по-голям от дясната страна. Полученото противоречие доказва твърдението."
+    },
+    {
+      "id": "EGMO-2015-FINAL-05",
+      "title": "Избор на числа от двойки",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – избор на числа от двойки",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Нека m и n са естествени числа, като m > 1. Анастасия разделя числата \\(1,2,\\ldots,2m\\) на m двойки. Борис избира по едно число от всяка двойка и пресмята сбора на избраните числа. Да се докаже, че Анастасия може да направи разделянето така, че Борис да не може да получи сбор, равен на n.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Анастасия винаги може да избере такова разделяне.",
+      "solution": "За двойките \\((2i-1,2i)\\), \\(1\\le i\\le m\\), сборът е между \\(m^2\\) и \\(m^2+m\\). Ако n е извън този интервал, тези двойки са подходящи. При двойките \\((i,m+i)\\) сборът е сравним по модул m със \\(\\sigma=m(m+1)/2\\). Те са подходящи, ако n няма същия остатък.\n\nОстава n в посочения интервал с остатъка на σ. Избираме \\((1,2m)\\) и \\((i,m+i-1)\\) за \\(2\\le i\\le m\\). Ако Борис вземе второто число от d двойки, сборът му е сравним с \\(\\sigma-d\\) по модул m. За да получи n, трябва d да е 0 или m. Но тогава сборът е σ или \\(\\sigma+m^2\\), съответно под или над интервала, защото m > 1."
+    },
+    {
+      "id": "EGMO-2015-FINAL-06",
+      "title": "Ортоцентър и симетрия спрямо страна",
+      "type": "geometry",
+      "topic": "Координати и вектори – ортоцентър и симетрия спрямо страна",
+      "problemTypes": [
+        "C7"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека H е ортоцентъра, а G е медицентъра на остроъгълен триъгълник ABC, за който AB ≠ AC. Правата AG пресича описаната около триъгълник ABC окръжност в точките A и P. Нека P′ е симетричната точка на P спрямо правата BC. Да се докаже, че ∠CAB = 60° тогава и само тогава, когато HG = GP′.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "EGMO-2015-FINAL-06.png",
+          "role": "solution",
+          "width": 774,
+          "height": 726,
+          "alt": "Ортоцентърът H, медицентърът G, отраженията им H′ и G′ и точките P и P′ в триъгълника ABC."
+        }
+      ],
+      "answer": "HG = GP′ точно когато ∠CAB = 60°.",
+      "solution": "Избираме за описана окръжност единичната в комплексната равнина с хоризонтална хорда BC. Означаваме координатите с малки букви. Тогава \\(c=-\\bar b\\), а \\(d=b+c=b-\\bar b\\) е чисто имагинерно. Отражението спрямо BC е \\(z'=d+\\bar z\\). Понеже \\(h=a+b+c\\), получаваме \\(h'=\\bar a=1/a\\), а от \\(g=(a+d)/3\\) следва \\(g'=(\\bar a+2d)/3\\).\n\nОт колинеарността на A, G и P отношението \\((g-a)/(p-a)\\) е реално. Заместваме \\(\\bar p=1/p\\) и получаваме \\(p=(g-a)/(1-a\\bar g)=(d-2a)/(2+ad)\\). Условието HG = GP′ е равносилно на G′H′ = G′P. Понеже H′ и P са различни точки на единичната окръжност при AB ≠ AC, след повдигане на квадрат и съкращаване получаваме \\(g'=\\overline{g'}h'p\\).\n\nЗаместването дава \\((1+2ad)(2+ad)=(a-2d)(d-2a)\\), т.е. \\((1+a^2)(1+d^2)=0\\). Случаят \\(a^2=-1\\) би дал AB = AC. Следователно равенството е еквивалентно на \\(d^2=-1\\), т.е. разстоянието от центъра до BC е \\(\\lvert d\\rvert/2=1/2\\). При остър ъгъл CAB това разстояние е \\(\\cos\\angle CAB\\), откъдето следва търсената равносилност.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "EGMO-2015-FINAL-06.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "EGMO-2015-FINAL-01",
+      "paperId": "EGMO-2015-FINAL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Ден 1, № 1, с. 3",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2015/9-12/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f30410c2fb772294cd1a15c2fab50bb448b5dae46fce6293de50b6ae400ff3fa"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2015/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "79b870fc55785e27c1f4e508370d9bb28d28dde460f4f23f9bdf6a7f11946600"
+        }
+      ],
+      "credit": "Luxembourg · EGMO"
+    },
+    {
+      "problemId": "EGMO-2015-FINAL-02",
+      "paperId": "EGMO-2015-FINAL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Ден 1, № 2, с. 3",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2015/9-12/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f30410c2fb772294cd1a15c2fab50bb448b5dae46fce6293de50b6ae400ff3fa"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2015/9-12/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "79b870fc55785e27c1f4e508370d9bb28d28dde460f4f23f9bdf6a7f11946600"
+        }
+      ],
+      "credit": "Turkey · EGMO"
+    },
+    {
+      "problemId": "EGMO-2015-FINAL-03",
+      "paperId": "EGMO-2015-FINAL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Ден 1, № 3, с. 3",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2015/9-12/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f30410c2fb772294cd1a15c2fab50bb448b5dae46fce6293de50b6ae400ff3fa"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 3",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2015/9-12/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "79b870fc55785e27c1f4e508370d9bb28d28dde460f4f23f9bdf6a7f11946600"
+        }
+      ],
+      "credit": "USA · EGMO"
+    },
+    {
+      "problemId": "EGMO-2015-FINAL-04",
+      "paperId": "EGMO-2015-FINAL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Ден 2, № 4, с. 4",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2015/9-12/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f30410c2fb772294cd1a15c2fab50bb448b5dae46fce6293de50b6ae400ff3fa"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 4–5",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2015/9-12/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "79b870fc55785e27c1f4e508370d9bb28d28dde460f4f23f9bdf6a7f11946600"
+        }
+      ],
+      "credit": "Japan · EGMO"
+    },
+    {
+      "problemId": "EGMO-2015-FINAL-05",
+      "paperId": "EGMO-2015-FINAL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Ден 2, № 5, с. 4",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2015/9-12/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f30410c2fb772294cd1a15c2fab50bb448b5dae46fce6293de50b6ae400ff3fa"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 6–7",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2015/9-12/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "79b870fc55785e27c1f4e508370d9bb28d28dde460f4f23f9bdf6a7f11946600"
+        }
+      ],
+      "credit": "Netherlands · EGMO"
+    },
+    {
+      "problemId": "EGMO-2015-FINAL-06",
+      "paperId": "EGMO-2015-FINAL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Ден 2, № 6, с. 4",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2015/9-12/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f30410c2fb772294cd1a15c2fab50bb448b5dae46fce6293de50b6ae400ff3fa"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 8–10",
+          "url": "https://klasirane.com/api/competitions/EGMO/All/2015/9-12/sol#page=8",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "79b870fc55785e27c1f4e508370d9bb28d28dde460f4f23f9bdf6a7f11946600"
+        }
+      ],
+      "credit": "Ukraine · EGMO"
+    }
+  ]
+}

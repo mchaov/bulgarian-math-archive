@@ -69,34 +69,6 @@ The [review queue](tracking.json) contains 566 papers and 5,462 known positions.
 - FG · 2025 · REG · <https://beronpz.eu/pdf/%D0%A2%D0%B5%D0%BC%D0%B8%20%D0%BF%D0%BE%20%D0%9D%D0%A1%20%D0%B7%D0%B0%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82.pdf>
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
-- EGMO · 2026 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2026/9-12/probs>
-- EGMO · 2026 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2026/9-12/sol>
-- EGMO · 2025 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2025/9-12/probs>
-- EGMO · 2025 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2025/9-12/sol>
-- EGMO · 2024 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2024/9-12/probs>
-- EGMO · 2024 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2024/9-12/sol>
-- EGMO · 2023 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2023/9-12/probs>
-- EGMO · 2023 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2023/9-12/sol>
-- EGMO · 2022 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2022/9-12/probs>
-- EGMO · 2022 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2022/9-12/sol>
-- EGMO · 2021 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2021/9-12/probs>
-- EGMO · 2021 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2021/9-12/sol>
-- EGMO · 2020 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2020/9-12/probs>
-- EGMO · 2020 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2020/9-12/sol>
-- EGMO · 2019 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2019/9-12/probs>
-- EGMO · 2019 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2019/9-12/sol>
-- EGMO · 2018 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2018/9-12/probs>
-- EGMO · 2018 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2018/9-12/sol>
-- EGMO · 2017 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2017/9-12/probs>
-- EGMO · 2017 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2017/9-12/sol>
-- EGMO · 2016 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2016/9-12/probs>
-- EGMO · 2016 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2016/9-12/sol>
-- EGMO · 2015 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2015/9-12/probs>
-- EGMO · 2015 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2015/9-12/sol>
-- EGMO · 2014 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2014/9-12/probs>
-- EGMO · 2013 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2013/9-12/probs>
-- EGMO · 2013 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2013/9-12/sol>
-- EGMO · 2012 · FINAL · <https://klasirane.com/api/competitions/EGMO/All/2012/9-12/probs>
 
 ## Hosts awaiting approval
 
