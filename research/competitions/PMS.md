@@ -6,6 +6,13 @@ Review grade 4, junior and senior papers separately. Preserve the English origin
 
 Check the dates and originals for 76 pending papers, including one without confirmed numbering. Retain distinct printed subgroups such as 8’1–8’3 and 8.1–8.3, the 9a and 9b groups in 2000 and 10a and 10b in 2001.
 
+## Reading the Klasirane copies
+
+- Both 1987 links filed under grade 7 print grade 11. Seek a separate grade 7 sheet before assigning numbers. In 1989 the grade 9 links print grade 8 and differ from the other grade 8 paper. Confirm the intended group.
+- For the early editions, use the page references in the register to distinguish worked problems from sheets with an empty solution heading. Confirm a date or period from an event calendar or report for each edition.
+- The solutions for grade 11 in 1981 leave questions 1 and 2 blank. The same applies to grade 7 question 1 in 1985. The 1996 grade 10 solution for question 1 refers to Figure 11. Seek the illustrated edition.
+- The 2019, 2021 and 2026 senior booklets cover grades 8–12. They supply no grade 4 grading. The [2026 junior author list](../../raw/PMS/2026/klasirane-main-7-sol-4337eecaff72.pdf#page=5) names Невена Събева for all four grade 4 problems. The corresponding answers remain independent.
+
 ## Where to check
 
 - [СМБ и ИМИ – БАН · сборници със задачи и решения](https://www.math.bas.bg/smb/izmat/izvanredna/index.html)

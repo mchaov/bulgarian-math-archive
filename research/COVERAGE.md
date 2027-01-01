@@ -28,7 +28,7 @@ Select the competition for the research brief or the paper count for its registe
 | [NOM · Национална олимпиада](competitions/NOM.md) | active | [566](../sources/papers/NOM.json) | 1985, 1987, 1994–1995, 1997–2026 | 1,851 | 59 | 4 | 5 | 46 | 2027-01-05 |
 | [NSCHP · Състезание по математика за ученици с чуждоезиков профил](competitions/NSCHP.md) | active | [0](../sources/papers/NSCHP.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 | [NSTM · Национално състезание – тест по математика за VII клас](competitions/NSTM.md) | active | [0](../sources/papers/NSTM.json) | — | 0 | 0 | 0 | 0 | 0 | — |
-| [PMS · Пролетни математически състезания](competitions/PMS.md) | active | [186](../sources/papers/PMS.json) | 1999–2019, 2021–2026 | 713 | 21 | 0 | 0 | 76 | 2027-01-05 |
+| [PMS · Пролетни математически състезания](competitions/PMS.md) | active | [261](../sources/papers/PMS.json) | 1999–2019, 2021–2026 | 713 | 21 | 0 | 3 | 76 | 2027-01-05 |
 | [PMT · Пловдивски математически турнир](competitions/PMT.md) | active | [0](../sources/papers/PMT.json) | — | 0 | 0 | 0 | 0 | 12 | 2027-05-01 |
 | [SMT · Софийски математически турнир](competitions/SMT.md) | active | [206](../sources/papers/SMT.json) | 1999–2019, 2021–2026 | 2,642 | 148 | 9 | 1 | 7 | 2027-01-28 |
 | [SP · Стоян Попратилов](competitions/SP.md) | active | [0](../sources/papers/SP.json) | — | 0 | 0 | 0 | 0 | 33 | 2027-01-05 |
