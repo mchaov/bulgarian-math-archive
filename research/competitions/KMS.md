@@ -34,9 +34,19 @@ Use the [Заная copy](../../raw/KMS/2015/KMS-2015-10-klas-zanaya.pdf) for in
 
 [Grade 7 grading, page 3](../../raw/KMS/2014/klasirane-7-sol-4feaa724fde1.pdf#page=3) supplies worked solutions for 23–24 and the diagram for 24. The [grade 8 grading file](../../raw/KMS/2014/klasirane-8-sol-874a1eab3eaa.pdf) also contains a separate vector problem. The diagram is at the foot of page 1. Its statement and the marked answer follow on page 2. Keep the printed label „Допълнителна задача“.
 
+## Older grading sheets
+
+In 2011 the [grade 11 paper](../../raw/KMS/2011/klasirane-11-probs-1830d51a0f92.pdf) and [answer sheet](../../raw/KMS/2011/KMS-2011-11klas-R-933a4875a9.pdf) both give 10 December. Keep В for 8. The [other sheet](../../raw/KMS/2011/klasirane-11-sol-1e462bf3c59c.pdf) gives 10 November and А.
+
+The [2008 grade 6 key](../../raw/KMS/2008/klasirane-6-sol-263577f9dcd8.pdf) confirms all ten answers, including the two counts in 10. For [grade 7](../../raw/KMS/2008/klasirane-7-sol-2db0e5be67a1.pdf), the list gives а for 5 and г for 35. The table gives Б and В. The [earlier copy](../../raw/KMS/2008/kms_2008_7kl_U_otg-878da6d604.pdf#page=5) has the same two pairs. Seek an organizer correction.
+
 ## Senior language variants, 9 December 2006
 
 For question 55 the [Bulgarian paper](../../raw/KMS/2006/KMS06_U_O_11_12_BUL-e419395786.pdf#page=4) gives 2(a + 2b). The [English paper](../../raw/KMS/2006/KMS06_U_O_11_12_ENG-597fa613af.pdf#page=3) prints an equals sign in place of the plus. Both keys give x = y. For question 30 only the English paper adds an undefined slope and its key prints “30?”. Seek an English correction before assigning a label.
+
+## Senior papers, 10 December 2005
+
+The two senior grade links share a [bilingual booklet](../../raw/KMS/2005/klasirane-11-12-probs-7aee2ec61b8c.pdf). Pages 1–5 are Bulgarian and pages 6–9 are English. Both versions use the numbered positions 1–50. The [answer file](../../raw/KMS/2005/klasirane-11-12-sol-743fefe88d7d.pdf) repeats the Cyrillic key on both pages.
 
 ## Ruse copies for December 2026
 
