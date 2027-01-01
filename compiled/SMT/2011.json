@@ -3070,9 +3070,9 @@
         "E2"
       ],
       "isWordProblem": true,
-      "statement": "В 7б клас има 25 ученици. Средното тегло на момичетата е 50 кг, на момчетата 65 кг и на всички ученици 56 кг. Колко са момичетата? Напиши пълното решение. Без калкулатор и таблици. Напиши пълното решение.",
+      "statement": "В 7б клас има 25 ученици. Средното тегло на момичетата е 50 кг, на момчетата 65 кг и на всички ученици 56 кг. Колко са момичетата? Без калкулатор и таблици. Напиши пълното решение.",
       "answer": "15 момичета.",
-      "solution": "Нека момичетата са x, а момчетата 25 − x. Общото тегло е 25 · 56 = 1400 кг. От 50x + 65(25 − x) = 1400 получаваме 1625 − 15x = 1400 и x = 225 : 15 = 15.",
+      "solution": "Ако момичетата са \\(x\\), момчетата са \\(25-x\\). Общото тегло на учениците в килограми е \\(50x+65(25-x)=25\\cdot56\\). Оттук \\(x=15\\).",
       "responseType": "written",
       "images": []
     },
@@ -3086,9 +3086,9 @@
         "A6"
       ],
       "isWordProblem": true,
-      "statement": "В 7б клас има 25 ученици. Ако напусне ученик с тегло 12% над средното за всички ученици, с колко процента ще намалее средното тегло на класа? Напиши пълното решение. Без калкулатор и таблици. Напиши пълното решение.",
+      "statement": "В 7б клас има 25 ученици. Ако напусне ученик с тегло 12% над средното за всички ученици, с колко процента ще намалее средното тегло на класа? Без калкулатор и таблици. Напиши пълното решение.",
       "answer": "С 0,5%.",
-      "solution": "Нека предишното средно тегло е m. Сборът на теглата е 25m. Когато извадим 1,12m, за 24 ученици остават 23,88m. Новото средно е 23,88m : 24 = 0,995m. То е 99,5% от старото и намалението е 0,5%.",
+      "solution": "Нека средното тегло на учениците е \\(x\\). Общото им тегло е \\(25x\\), а теглото на напусналия ученик е \\(1{,}12x\\). Новото средно тегло е \\(\\frac{25x-1{,}12x}{24}=0{,}995x\\), или \\(99{,}5\\%\\) от предишното. Намалението е \\(0{,}5\\%\\).",
       "responseType": "written",
       "images": []
     },
@@ -3507,7 +3507,7 @@
       "isWordProblem": false,
       "statement": "За числата x и y е дадено xy = √2. Намери най-малката стойност на x² + 2y² и обоснови отговора си. Без калкулатор и таблици. Напиши пълното решение.",
       "answer": "4.",
-      "solution": "Квадратът (x − √2 · y)² = x² + 2y² − 2√2 · xy е неотрицателен. Понеже xy = √2, получаваме x² + 2y² ≥ 4. При x = √2 и y = 1 условието е изпълнено и стойността е точно 4.",
+      "solution": "При \\(xy=\\sqrt{2}\\) имаме \\(x^2+2y^2=(x-\\sqrt{2}y)^2+2\\sqrt{2}xy=(x-\\sqrt{2}y)^2+4\\). Квадратът е неотрицателен. Най-малката стойност е \\(4\\) и се достига при \\(x=\\sqrt{2}\\), \\(y=1\\).",
       "responseType": "written",
       "images": []
     },
@@ -3524,9 +3524,799 @@
       "isWordProblem": false,
       "statement": "Дадено е xy = √2. Докажи, че x⁴ + y⁴ ≥ 4(x² − y²). Без калкулатор и таблици. Напиши пълното решение.",
       "answer": "Неравенството е вярно.",
-      "solution": "Имаме x²y² = 2. Затова x⁴ + y⁴ = (x² − y²)² + 2x²y² = (x² − y²)² + 4. Изваждаме 4(x² − y²) и получаваме (x² − y² − 2)² ≥ 0.",
+      "solution": "От \\(xy=\\sqrt{2}\\) следва \\(x^2y^2=2\\). Тогава \\(x^4+y^4-4(x^2-y^2)=(x^2-y^2)^2-4(x^2-y^2)+4\\). Последният израз е точен квадрат и е неотрицателен. Следователно \\(x^4+y^4\\geq4(x^2-y^2)\\).",
       "responseType": "written",
       "images": []
+    },
+    {
+      "id": "SMT-2011-MAIN-11-12-01",
+      "title": "Степени като корени на уравнение",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – степени като корени на уравнение",
+      "problemTypes": [
+        "E2",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Ако \\(2^a\\) и \\(2^b\\) са равни на корените на уравнението x² − 16x + 6 = 0, то a + b е равно на:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "\\(\\log_2 6\\)",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(\\log_2 6\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(\\log_2 3\\)"
+        },
+        {
+          "label": "В",
+          "text": "3"
+        },
+        {
+          "label": "Г",
+          "text": "4"
+        }
+      ],
+      "correctChoice": "А"
+    },
+    {
+      "id": "SMT-2011-MAIN-11-12-02",
+      "title": "Трицифрени членове на прогресия",
+      "type": "patterns",
+      "topic": "Редици и закономерности – трицифрени членове на прогресия",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Колко трицифрени числа има измежду членовете на безкрайната аритметична прогресия 3, 9, 15, 21, …?",
+      "responseType": "choice",
+      "images": [],
+      "answer": "150",
+      "choices": [
+        {
+          "label": "А",
+          "text": "151"
+        },
+        {
+          "label": "Б",
+          "text": "150"
+        },
+        {
+          "label": "В",
+          "text": "149"
+        },
+        {
+          "label": "Г",
+          "text": "148"
+        }
+      ],
+      "correctChoice": "Б"
+    },
+    {
+      "id": "SMT-2011-MAIN-11-12-03",
+      "title": "Коефициент на квадратна функция",
+      "type": "algebra",
+      "topic": "Функции и графики – коефициент на квадратна функция",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "За функцията f(x) = x² + px + q е изпълнено, че \\(f(\\sqrt[3]{9})=f\\left(-\\sqrt[3]{\\frac13}\\right)\\). Коефициентът p е равен на:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "\\(-\\frac2{\\sqrt[3]3}\\)",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(\\frac1{\\sqrt[3]3}\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(-\\frac1{\\sqrt[3]3}\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\(-\\frac2{\\sqrt[3]3}\\)"
+        },
+        {
+          "label": "Г",
+          "text": "\\(\\frac2{\\sqrt[3]3}\\)"
+        }
+      ],
+      "correctChoice": "В"
+    },
+    {
+      "id": "SMT-2011-MAIN-11-12-04",
+      "title": "Параметър в ирационално уравнение",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – параметър в ирационално уравнение",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Броят на целите положителни стойности на параметъра a, за които уравнението \\(\\sqrt{2x+2-a}=x\\) има единствен корен, е:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "2",
+      "choices": [
+        {
+          "label": "А",
+          "text": "1"
+        },
+        {
+          "label": "Б",
+          "text": "2"
+        },
+        {
+          "label": "В",
+          "text": "3"
+        },
+        {
+          "label": "Г",
+          "text": "4"
+        }
+      ],
+      "correctChoice": "Б"
+    },
+    {
+      "id": "SMT-2011-MAIN-11-12-05",
+      "title": "Отрицателна стойност на тричлен",
+      "type": "algebra",
+      "topic": "Функции и графики – отрицателна стойност на тричлен",
+      "problemTypes": [
+        "E3",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадена е функцията f(x) = 8x² − 6x + 1. Коя от дадените стойности на функцията е отрицателно число?",
+      "responseType": "choice",
+      "images": [],
+      "answer": "\\(f(\\sqrt[3]{0{,}1})\\)",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(f(\\sqrt[3]{0{,}01})\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(f(\\sqrt[3]{0{,}1})\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\(f(\\sqrt[3]{0{,}15})\\)"
+        },
+        {
+          "label": "Г",
+          "text": "\\(f(\\sqrt[3]{0{,}2})\\)"
+        }
+      ],
+      "correctChoice": "Б"
+    },
+    {
+      "id": "SMT-2011-MAIN-11-12-06",
+      "title": "Вероятност за общо кратно",
+      "type": "probability-statistics",
+      "topic": "Вероятности и статистика – вероятност за общо кратно",
+      "problemTypes": [
+        "D4",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "От естествените числа, по-малки от 1000 и кратни на 12 или на 18, избрали едно число. Намерете колко процента (с точност до единиците) е вероятността избраното число да е общо кратно на 12 и 18.",
+      "responseType": "choice",
+      "images": [],
+      "answer": "24",
+      "choices": [
+        {
+          "label": "А",
+          "text": "24"
+        },
+        {
+          "label": "Б",
+          "text": "20"
+        },
+        {
+          "label": "В",
+          "text": "17"
+        },
+        {
+          "label": "Г",
+          "text": "10"
+        }
+      ],
+      "correctChoice": "А"
+    },
+    {
+      "id": "SMT-2011-MAIN-11-12-07",
+      "title": "Делимост на сума от прогресия",
+      "type": "patterns",
+      "topic": "Редици и закономерности – делимост на сума от прогресия",
+      "problemTypes": [
+        "B1",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Ако \\(a_1,a_2,\\ldots,a_n,\\ldots\\) е аритметична прогресия с целочислени членове, то кое от твърденията не винаги е вярно?",
+      "responseType": "choice",
+      "images": [],
+      "answer": "\\(a_1+a_{101}\\) е делител на \\(S_{101}\\)",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(a_{16}\\) е делител на \\(S_{31}\\)"
+        },
+        {
+          "label": "Б",
+          "text": "\\(a_{13}+a_{38}\\) е делител на \\(S_{50}\\)"
+        },
+        {
+          "label": "В",
+          "text": "\\(a_1+a_{101}\\) е делител на \\(S_{101}\\)"
+        },
+        {
+          "label": "Г",
+          "text": "\\(a_1+a_{100}\\) е делител на \\(S_{100}\\)"
+        }
+      ],
+      "correctChoice": "В"
+    },
+    {
+      "id": "SMT-2011-MAIN-11-12-08",
+      "title": "Интервал за ъгъл в триъгълник",
+      "type": "algebra",
+      "topic": "Тригонометрия – интервал за ъгъл в триъгълник",
+      "problemTypes": [
+        "E4",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Ако за ъгъл α в триъгълник е изпълнено, че \\(\\frac1{\\sqrt{1+\\tan^2\\alpha}}-\\sqrt{2\\sin\\alpha\\cos\\alpha+1}=\\sin\\alpha\\), то е вярно, че:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "α ∈ [135°; 180°)",
+      "choices": [
+        {
+          "label": "А",
+          "text": "α ∈ (0°; 45°]"
+        },
+        {
+          "label": "Б",
+          "text": "α ∈ [45°; 90°)"
+        },
+        {
+          "label": "В",
+          "text": "α ∈ (90°; 135°]"
+        },
+        {
+          "label": "Г",
+          "text": "α ∈ [135°; 180°)"
+        }
+      ],
+      "correctChoice": "Г"
+    },
+    {
+      "id": "SMT-2011-MAIN-11-12-09",
+      "title": "Интервал без корен",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – интервал без корен",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Кой от дадените интервали не съдържа корен на уравнението \\(\\lvert3x-x^2\\rvert+\\lvert x^2+2x\\rvert=5\\lvert x\\rvert\\)?",
+      "responseType": "choice",
+      "images": [],
+      "answer": "(3; +∞)",
+      "choices": [
+        {
+          "label": "А",
+          "text": "(−∞; −2]"
+        },
+        {
+          "label": "Б",
+          "text": "(−2; 0]"
+        },
+        {
+          "label": "В",
+          "text": "(0; 3]"
+        },
+        {
+          "label": "Г",
+          "text": "(3; +∞)"
+        }
+      ],
+      "correctChoice": "Г"
+    },
+    {
+      "id": "SMT-2011-MAIN-11-12-10",
+      "title": "Графика на пътуване по река",
+      "type": "measurement",
+      "topic": "Функции и графики – графика на пътуване по река",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": true,
+      "statement": "Моторна лодка, движейки се по една река, прави курс от пристанище А до пристанище В и обратно. Графиката на чертежа показва как се променя разстоянието от лодката до пристанище А в течение на времето. Скоростта на течението на реката е равна на:",
+      "responseType": "choice",
+      "images": [
+        {
+          "assetId": "SMT-2011-MAIN-11-12-10.png",
+          "role": "question",
+          "width": 727,
+          "height": 419,
+          "alt": "Графика на разстоянието до А от 11 до 17 часа с хоризонтален участък при 60 км."
+        }
+      ],
+      "answer": "5 км/ч",
+      "choices": [
+        {
+          "label": "А",
+          "text": "2,5 км/ч"
+        },
+        {
+          "label": "Б",
+          "text": "5 км/ч"
+        },
+        {
+          "label": "В",
+          "text": "10 км/ч"
+        },
+        {
+          "label": "Г",
+          "text": "7,5 км/ч"
+        }
+      ],
+      "correctChoice": "Б"
+    },
+    {
+      "id": "SMT-2011-MAIN-11-12-11",
+      "title": "Перпендикулярни медиани",
+      "type": "geometry",
+      "topic": "Планиметрия – перпендикулярни медиани",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Две от страните на триъгълник са равни на 3 и √6, а медианите към тях са взаимно перпендикулярни. Намерете третата страна на триъгълника.",
+      "responseType": "written",
+      "images": [],
+      "answer": "√3"
+    },
+    {
+      "id": "SMT-2011-MAIN-11-12-12",
+      "title": "Уравнение с логаритми в показателите",
+      "type": "algebra",
+      "topic": "Степени и логаритми – уравнение с логаритми в показателите",
+      "problemTypes": [
+        "E5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете стойностите на x, за които е вярно, че \\(3^{\\operatorname{lg} x}\\cdot x^{\\operatorname{lg} 3}=9^{-1}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "0,1"
+    },
+    {
+      "id": "SMT-2011-MAIN-11-12-13",
+      "title": "Радиус и аритметична прогресия",
+      "type": "geometry",
+      "topic": "Планиметрия – радиус и аритметична прогресия",
+      "problemTypes": [
+        "C6",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "В триъгълника ABC е построена височината CH (H ∈ AB). Дължините на отсечките CH, AC, AB и BC в този ред образуват аритметична прогресия с разлика 1. Намерете радиуса на описаната около триъгълника ABC окръжност.",
+      "responseType": "written",
+      "images": [],
+      "answer": "65/8",
+      "solution": "Нека CH = x, AC = x + 1, AB = x + 2 и BC = x + 3. От формулата за лице чрез височината и от Хероновата формула получаваме \\(S=\\frac{(x+2)x}2=\\frac{x+2}4\\sqrt{3x(x+4)}\\). След съкращаване и повдигане на квадрат намираме x = 12. Тогава \\(R=\\frac{13\\cdot14\\cdot15}{2\\cdot12\\cdot14}=\\frac{65}8\\)."
+    },
+    {
+      "id": "SMT-2011-MAIN-9-10-01",
+      "title": "Тъждествено равни изрази",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – тъждествено равни изрази",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "За всяка допустима стойност на b изразът \\(\\frac{b-4\\cdot\\frac{b-1}{b}}{b}\\cdot\\frac{b^2+b}{2+b-b^2}\\) е тъждествен на:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "\\(\\frac{2-b}{b}\\)",
+      "choices": [
+        {
+          "label": "А",
+          "text": "\\(\\frac{2-b}{b}\\)"
+        },
+        {
+          "label": "Б",
+          "text": "−b(b−2)"
+        },
+        {
+          "label": "В",
+          "text": "\\(\\frac{b^2-4b-1}{b-2}\\)"
+        },
+        {
+          "label": "Г",
+          "text": "\\(\\frac{b+4}{2b}\\)"
+        }
+      ],
+      "correctChoice": "А"
+    },
+    {
+      "id": "SMT-2011-MAIN-9-10-02",
+      "title": "Разлика на квадратни корени",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – разлика на квадратни корени",
+      "problemTypes": [
+        "E1",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Стойността на израза \\(\\sqrt{(8+\\sqrt{60})^3}-\\sqrt{(8-\\sqrt{60})^3}\\) е:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "36√3",
+      "choices": [
+        {
+          "label": "А",
+          "text": "36√5"
+        },
+        {
+          "label": "Б",
+          "text": "36√3"
+        },
+        {
+          "label": "В",
+          "text": "8√15"
+        },
+        {
+          "label": "Г",
+          "text": "4√15"
+        }
+      ],
+      "correctChoice": "Б"
+    },
+    {
+      "id": "SMT-2011-MAIN-9-10-03",
+      "title": "Лодка и сал по течението",
+      "type": "measurement",
+      "topic": "Функции и графики – лодка и сал по течението",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": true,
+      "statement": "На чертежа е показана зависимостта на изминатото разстояние (в километри) от времето (в часове) при движение на сал и моторна лодка по течението на река. Скоростта на лодката срещу течението на реката е равна на:",
+      "responseType": "choice",
+      "images": [
+        {
+          "assetId": "SMT-2011-MAIN-9-10-03.png",
+          "role": "question",
+          "width": 542,
+          "height": 505,
+          "alt": "Графики за изминатите километри в зависимост от часовете при движението на лодката и сала."
+        }
+      ],
+      "answer": "20 км/ч",
+      "choices": [
+        {
+          "label": "А",
+          "text": "30 км/ч"
+        },
+        {
+          "label": "Б",
+          "text": "27,5 км/ч"
+        },
+        {
+          "label": "В",
+          "text": "22,5 км/ч"
+        },
+        {
+          "label": "Г",
+          "text": "20 км/ч"
+        }
+      ],
+      "correctChoice": "Г"
+    },
+    {
+      "id": "SMT-2011-MAIN-9-10-04",
+      "title": "Симетричен израз с четири корена",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – симетричен израз с четири корена",
+      "problemTypes": [
+        "E2",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Ако \\(x_1,x_2,x_3,x_4\\) са корените на уравнението \\(x^4-4x^2+2=0\\), стойността на израза \\(x_1^3x_2x_3x_4+x_1x_2^3x_3x_4+x_1x_2x_3^3x_4+x_1x_2x_3x_4^3\\) е равна на:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "16",
+      "choices": [
+        {
+          "label": "А",
+          "text": "16"
+        },
+        {
+          "label": "Б",
+          "text": "−16"
+        },
+        {
+          "label": "В",
+          "text": "32"
+        },
+        {
+          "label": "Г",
+          "text": "−32"
+        }
+      ],
+      "correctChoice": "А"
+    },
+    {
+      "id": "SMT-2011-MAIN-9-10-05",
+      "title": "Единствен реален корен",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – единствен реален корен",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете стойностите на параметъра a, за които уравнението \\(\\frac{x^2-a^2}{x^2+3x-4}=0\\) има един реален корен.",
+      "responseType": "choice",
+      "images": [],
+      "answer": "a = 0, a = ±4 и a = ±1",
+      "choices": [
+        {
+          "label": "А",
+          "text": "a = −4, a = 1 и a = 0"
+        },
+        {
+          "label": "Б",
+          "text": "a = 0, a = ±4 и a = ±1"
+        },
+        {
+          "label": "В",
+          "text": "a = 0"
+        },
+        {
+          "label": "Г",
+          "text": "a ∈ (−∞, +∞)"
+        }
+      ],
+      "correctChoice": "Б"
+    },
+    {
+      "id": "SMT-2011-MAIN-9-10-06",
+      "title": "Допиращи се окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – допиращи се окръжности",
+      "problemTypes": [
+        "C6",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Дължините на страните на петоъгълник са равни последователно на 6, 11, 10, 9 и 7. С центрове върховете на петоъгълника са построени окръжности, всяка от които се допира външно до окръжностите с центрове съседните два върха. Най-големият от радиусите на построените окръжности е равен на:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "6,5",
+      "choices": [
+        {
+          "label": "А",
+          "text": "6"
+        },
+        {
+          "label": "Б",
+          "text": "6,5"
+        },
+        {
+          "label": "В",
+          "text": "7"
+        },
+        {
+          "label": "Г",
+          "text": "7,5"
+        }
+      ],
+      "correctChoice": "Б"
+    },
+    {
+      "id": "SMT-2011-MAIN-9-10-07",
+      "title": "Спирала в правоъгълна мрежа",
+      "type": "logic",
+      "topic": "Маршрути – спирала в правоъгълна мрежа",
+      "problemTypes": [
+        "D1",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Правоъгълник с размери m и n (m и n – цели числа) е разделен на квадратчета със страна 1 и редовете и стълбовете са номерирани, както е показано на чертежа. Квадратчетата започват да се оцветяват едно по едно, като се почва от квадратчето в ред 1 и стълб 1 и се върви по спирала (като се стигне до края на правоъгълника или до вече оцветено квадратче се продължава, като се завива надясно, както е показано на чертежа). Намерете размерите на правоъгълника, ако последно е било оцветено квадратче от ред 17 и стълб 73.",
+      "responseType": "choice",
+      "images": [
+        {
+          "assetId": "SMT-2011-MAIN-9-10-07.png",
+          "role": "question",
+          "width": 435,
+          "height": 277,
+          "alt": "Правоъгълна мрежа с m стълба и n реда със стрелки по спирала от горния ляв ъгъл."
+        }
+      ],
+      "answer": "m = 89, n = 33",
+      "choices": [
+        {
+          "label": "А",
+          "text": "m = 146, n = 34"
+        },
+        {
+          "label": "Б",
+          "text": "m = 89, n = 33"
+        },
+        {
+          "label": "В",
+          "text": "m = 147, n = 33"
+        },
+        {
+          "label": "Г",
+          "text": "m = 90, n = 34"
+        }
+      ],
+      "correctChoice": "Б"
+    },
+    {
+      "id": "SMT-2011-MAIN-9-10-08",
+      "title": "Сбор на квадрати",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – сбор на квадрати",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Ако \\(\\sqrt{x}+\\sqrt{y}=2\\sqrt6\\) и x + y = 14, стойността на израза x² + y² е равна на:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "146",
+      "choices": [
+        {
+          "label": "А",
+          "text": "146"
+        },
+        {
+          "label": "Б",
+          "text": "246"
+        },
+        {
+          "label": "В",
+          "text": "186"
+        },
+        {
+          "label": "Г",
+          "text": "206"
+        }
+      ],
+      "correctChoice": "А"
+    },
+    {
+      "id": "SMT-2011-MAIN-9-10-09",
+      "title": "Недопустими стойности",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – недопустими стойности",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Най-малката недопустима стойност на променливата x в израза \\(\\left(x-\\frac{25}{x}\\right):\\left(3-\\frac{3}{\\lvert x+3\\rvert}\\right)\\) е равна на:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "−4",
+      "choices": [
+        {
+          "label": "А",
+          "text": "−2"
+        },
+        {
+          "label": "Б",
+          "text": "−3"
+        },
+        {
+          "label": "В",
+          "text": "−4"
+        },
+        {
+          "label": "Г",
+          "text": "−5"
+        }
+      ],
+      "correctChoice": "В"
+    },
+    {
+      "id": "SMT-2011-MAIN-9-10-10",
+      "title": "Сборове във върховете на шестоъгълник",
+      "type": "logic",
+      "topic": "Скрити числа и везни – сборове във върховете на шестоъгълник",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": false,
+      "statement": "На всяка от страните на шестоъгълника е било написано по едно число. Сборът на числата на всеки две съседни страни е написан в общия им връх. Числата на страните и в един от върховете са изтрити. Кое число е стояло на мястото на въпросителната?",
+      "responseType": "choice",
+      "images": [
+        {
+          "assetId": "SMT-2011-MAIN-9-10-10.png",
+          "role": "question",
+          "width": 397,
+          "height": 347,
+          "alt": "Шестоъгълник с неизвестен сбор в левия връх и сборове 5, 19, −8, −5 и 20 по часовниковата стрелка."
+        }
+      ],
+      "answer": "3",
+      "choices": [
+        {
+          "label": "А",
+          "text": "−17"
+        },
+        {
+          "label": "Б",
+          "text": "1"
+        },
+        {
+          "label": "В",
+          "text": "3"
+        },
+        {
+          "label": "Г",
+          "text": "8"
+        }
+      ],
+      "correctChoice": "В"
+    },
+    {
+      "id": "SMT-2011-MAIN-9-10-11",
+      "title": "Произведение на стойности на тричлен",
+      "type": "algebra",
+      "topic": "Функции и графики – произведение на стойности на тричлен",
+      "problemTypes": [
+        "E3",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е квадратният тричлен f(x) = ax² + bx + c (a ≠ 0). Намерете стойността на произведението f(1) · f(−1), ако \\(f\\left(\\frac{a-b-c}{2a}\\right)=0\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "0"
+    },
+    {
+      "id": "SMT-2011-MAIN-9-10-12",
+      "title": "Система с безброй решения",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – система с безброй решения",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете стойностите на параметъра a, за които системата уравнения \\(\\begin{cases}x+(a-1)y=a+3\\\\ (a+2)x+2ay=6a+8\\end{cases}\\) има безброй много решения.",
+      "responseType": "written",
+      "images": [],
+      "answer": "−1 и 2"
+    },
+    {
+      "id": "SMT-2011-MAIN-9-10-13",
+      "title": "Три автомобила по магистралата",
+      "type": "measurement",
+      "topic": "Уравнения и неравенства – три автомобила по магистралата",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": true,
+      "statement": "От град А в една посока по магистралата през 30 минути потеглили един след друг три автомобила. Първият се движел със скорост 80 км/ч, а вторият – със 100 км/ч. Третият настигнал първия, а след още половин час настигнал и втория. Намерете скоростта на третия автомобил.",
+      "responseType": "written",
+      "images": [],
+      "answer": "120 км/ч",
+      "solution": "Нека скоростта на третия е x км/ч, а след y часа той настига първия. При първото настигане xy = 80(y + 1), а при второто x(y + 0,5) = 100(y + 1). След елиминиране на y се получава x² − 120x = 0. Скоростта е положителна, следователно x = 120 км/ч."
     }
   ],
   "appearances": [
@@ -5885,8 +6675,8 @@
       "position": "13а",
       "number": "13а",
       "primary": true,
-      "answerBasis": "best-effort",
-      "solutionBasis": "best-effort",
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
       "citations": [
         {
           "label": "Условие, с. 2",
@@ -5895,6 +6685,14 @@
             "question"
           ],
           "documentId": "1ea3fcddaa7fde2c6fe336c12f49dab0f790472c9c0c34940dfb5b24530539af"
+        },
+        {
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/7%20%D0%BA%D0%BB/sol#page=1",
+          "label": "Решение и оценяване, с. 1, 7. клас, № 13а",
+          "documentId": "8acfdb21b4a6db09517013ba25ac76b38a56f4e09f820fdbc00fcb685ec6544c",
+          "roles": [
+            "solution"
+          ]
         }
       ]
     },
@@ -5904,8 +6702,8 @@
       "position": "13б",
       "number": "13б",
       "primary": true,
-      "answerBasis": "best-effort",
-      "solutionBasis": "best-effort",
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
       "citations": [
         {
           "label": "Условие, с. 2",
@@ -5914,6 +6712,14 @@
             "question"
           ],
           "documentId": "1ea3fcddaa7fde2c6fe336c12f49dab0f790472c9c0c34940dfb5b24530539af"
+        },
+        {
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/7%20%D0%BA%D0%BB/sol#page=1",
+          "label": "Решение и оценяване, с. 1, 7. клас, № 13б",
+          "documentId": "8acfdb21b4a6db09517013ba25ac76b38a56f4e09f820fdbc00fcb685ec6544c",
+          "roles": [
+            "solution"
+          ]
         }
       ]
     },
@@ -6247,8 +7053,8 @@
       "position": "13а",
       "number": "13а",
       "primary": true,
-      "answerBasis": "best-effort",
-      "solutionBasis": "best-effort",
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
       "citations": [
         {
           "label": "Условие, с. 2",
@@ -6257,6 +7063,14 @@
             "question"
           ],
           "documentId": "49e391f6095f8d320a72f8e497d6645fa83b64de430d5b808a26f1ecdef8c6b6"
+        },
+        {
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/8%20%D0%BA%D0%BB/sol#page=1",
+          "label": "Решение и оценяване, с. 1, 8. клас, № 13а",
+          "documentId": "8aec1fa84f39dc3b56227cc90466ab3a9a04cd43536748e4dd65d0a1e9f8e546",
+          "roles": [
+            "solution"
+          ]
         }
       ]
     },
@@ -6266,8 +7080,8 @@
       "position": "13б",
       "number": "13б",
       "primary": true,
-      "answerBasis": "best-effort",
-      "solutionBasis": "best-effort",
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
       "citations": [
         {
           "label": "Условие, с. 2",
@@ -6276,6 +7090,716 @@
             "question"
           ],
           "documentId": "49e391f6095f8d320a72f8e497d6645fa83b64de430d5b808a26f1ecdef8c6b6"
+        },
+        {
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/8%20%D0%BA%D0%BB/sol#page=1",
+          "label": "Решение и оценяване, с. 1, 8. клас, № 13б",
+          "documentId": "8aec1fa84f39dc3b56227cc90466ab3a9a04cd43536748e4dd65d0a1e9f8e546",
+          "roles": [
+            "solution"
+          ]
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-11-12-01",
+      "paperId": "SMT-2011-MAIN-11-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6a09cf5fecfcf49a9e99a4f9cdc4ab9a702a433ccee6ef9c612c4cd75ec64615"
+        },
+        {
+          "label": "Официален ключ, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1cfd1a5cf328195a173a22931e435a5b869890a3e8de4bf97ae7fb3480fb4dfc"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-11-12-02",
+      "paperId": "SMT-2011-MAIN-11-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6a09cf5fecfcf49a9e99a4f9cdc4ab9a702a433ccee6ef9c612c4cd75ec64615"
+        },
+        {
+          "label": "Официален ключ, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1cfd1a5cf328195a173a22931e435a5b869890a3e8de4bf97ae7fb3480fb4dfc"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-11-12-03",
+      "paperId": "SMT-2011-MAIN-11-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6a09cf5fecfcf49a9e99a4f9cdc4ab9a702a433ccee6ef9c612c4cd75ec64615"
+        },
+        {
+          "label": "Официален ключ, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1cfd1a5cf328195a173a22931e435a5b869890a3e8de4bf97ae7fb3480fb4dfc"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-11-12-04",
+      "paperId": "SMT-2011-MAIN-11-12",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6a09cf5fecfcf49a9e99a4f9cdc4ab9a702a433ccee6ef9c612c4cd75ec64615"
+        },
+        {
+          "label": "Официален ключ, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1cfd1a5cf328195a173a22931e435a5b869890a3e8de4bf97ae7fb3480fb4dfc"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-11-12-05",
+      "paperId": "SMT-2011-MAIN-11-12",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6a09cf5fecfcf49a9e99a4f9cdc4ab9a702a433ccee6ef9c612c4cd75ec64615"
+        },
+        {
+          "label": "Официален ключ, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1cfd1a5cf328195a173a22931e435a5b869890a3e8de4bf97ae7fb3480fb4dfc"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-11-12-06",
+      "paperId": "SMT-2011-MAIN-11-12",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6a09cf5fecfcf49a9e99a4f9cdc4ab9a702a433ccee6ef9c612c4cd75ec64615"
+        },
+        {
+          "label": "Официален ключ, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1cfd1a5cf328195a173a22931e435a5b869890a3e8de4bf97ae7fb3480fb4dfc"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-11-12-07",
+      "paperId": "SMT-2011-MAIN-11-12",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6a09cf5fecfcf49a9e99a4f9cdc4ab9a702a433ccee6ef9c612c4cd75ec64615"
+        },
+        {
+          "label": "Официален ключ, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1cfd1a5cf328195a173a22931e435a5b869890a3e8de4bf97ae7fb3480fb4dfc"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-11-12-08",
+      "paperId": "SMT-2011-MAIN-11-12",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 2",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6a09cf5fecfcf49a9e99a4f9cdc4ab9a702a433ccee6ef9c612c4cd75ec64615"
+        },
+        {
+          "label": "Официален ключ, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1cfd1a5cf328195a173a22931e435a5b869890a3e8de4bf97ae7fb3480fb4dfc"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-11-12-09",
+      "paperId": "SMT-2011-MAIN-11-12",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 9, с. 2",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6a09cf5fecfcf49a9e99a4f9cdc4ab9a702a433ccee6ef9c612c4cd75ec64615"
+        },
+        {
+          "label": "Официален ключ, № 9, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1cfd1a5cf328195a173a22931e435a5b869890a3e8de4bf97ae7fb3480fb4dfc"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-11-12-10",
+      "paperId": "SMT-2011-MAIN-11-12",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 10, с. 2",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6a09cf5fecfcf49a9e99a4f9cdc4ab9a702a433ccee6ef9c612c4cd75ec64615"
+        },
+        {
+          "label": "Официален ключ, № 10, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1cfd1a5cf328195a173a22931e435a5b869890a3e8de4bf97ae7fb3480fb4dfc"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-11-12-11",
+      "paperId": "SMT-2011-MAIN-11-12",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 11, с. 2",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6a09cf5fecfcf49a9e99a4f9cdc4ab9a702a433ccee6ef9c612c4cd75ec64615"
+        },
+        {
+          "label": "Официален ключ, № 11, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1cfd1a5cf328195a173a22931e435a5b869890a3e8de4bf97ae7fb3480fb4dfc"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-11-12-12",
+      "paperId": "SMT-2011-MAIN-11-12",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 12, с. 2",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6a09cf5fecfcf49a9e99a4f9cdc4ab9a702a433ccee6ef9c612c4cd75ec64615"
+        },
+        {
+          "label": "Официален ключ, № 12, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "1cfd1a5cf328195a173a22931e435a5b869890a3e8de4bf97ae7fb3480fb4dfc"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-11-12-13",
+      "paperId": "SMT-2011-MAIN-11-12",
+      "position": "13",
+      "number": "13",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 13, с. 2",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6a09cf5fecfcf49a9e99a4f9cdc4ab9a702a433ccee6ef9c612c4cd75ec64615"
+        },
+        {
+          "label": "Решение и оценяване, № 13, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/11-12%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1cfd1a5cf328195a173a22931e435a5b869890a3e8de4bf97ae7fb3480fb4dfc"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-9-10-01",
+      "paperId": "SMT-2011-MAIN-9-10",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "09a69784627e416e72a0ef28ad5fc0021a6d90cc3e774be169859b818694f5c1"
+        },
+        {
+          "label": "Официален ключ, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "15bbc8cb4e7d8439c46fd35ccd106505b120e0889a43b5b3c8eee35a7756da82"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-9-10-02",
+      "paperId": "SMT-2011-MAIN-9-10",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "09a69784627e416e72a0ef28ad5fc0021a6d90cc3e774be169859b818694f5c1"
+        },
+        {
+          "label": "Официален ключ, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "15bbc8cb4e7d8439c46fd35ccd106505b120e0889a43b5b3c8eee35a7756da82"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-9-10-03",
+      "paperId": "SMT-2011-MAIN-9-10",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "09a69784627e416e72a0ef28ad5fc0021a6d90cc3e774be169859b818694f5c1"
+        },
+        {
+          "label": "Официален ключ, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "15bbc8cb4e7d8439c46fd35ccd106505b120e0889a43b5b3c8eee35a7756da82"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-9-10-04",
+      "paperId": "SMT-2011-MAIN-9-10",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "09a69784627e416e72a0ef28ad5fc0021a6d90cc3e774be169859b818694f5c1"
+        },
+        {
+          "label": "Официален ключ, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "15bbc8cb4e7d8439c46fd35ccd106505b120e0889a43b5b3c8eee35a7756da82"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-9-10-05",
+      "paperId": "SMT-2011-MAIN-9-10",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "09a69784627e416e72a0ef28ad5fc0021a6d90cc3e774be169859b818694f5c1"
+        },
+        {
+          "label": "Официален ключ, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "15bbc8cb4e7d8439c46fd35ccd106505b120e0889a43b5b3c8eee35a7756da82"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-9-10-06",
+      "paperId": "SMT-2011-MAIN-9-10",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "09a69784627e416e72a0ef28ad5fc0021a6d90cc3e774be169859b818694f5c1"
+        },
+        {
+          "label": "Официален ключ, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "15bbc8cb4e7d8439c46fd35ccd106505b120e0889a43b5b3c8eee35a7756da82"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-9-10-07",
+      "paperId": "SMT-2011-MAIN-9-10",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 2",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "09a69784627e416e72a0ef28ad5fc0021a6d90cc3e774be169859b818694f5c1"
+        },
+        {
+          "label": "Официален ключ, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "15bbc8cb4e7d8439c46fd35ccd106505b120e0889a43b5b3c8eee35a7756da82"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-9-10-08",
+      "paperId": "SMT-2011-MAIN-9-10",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 2",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "09a69784627e416e72a0ef28ad5fc0021a6d90cc3e774be169859b818694f5c1"
+        },
+        {
+          "label": "Официален ключ, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "15bbc8cb4e7d8439c46fd35ccd106505b120e0889a43b5b3c8eee35a7756da82"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-9-10-09",
+      "paperId": "SMT-2011-MAIN-9-10",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 9, с. 2",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "09a69784627e416e72a0ef28ad5fc0021a6d90cc3e774be169859b818694f5c1"
+        },
+        {
+          "label": "Официален ключ, № 9, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "15bbc8cb4e7d8439c46fd35ccd106505b120e0889a43b5b3c8eee35a7756da82"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-9-10-10",
+      "paperId": "SMT-2011-MAIN-9-10",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 10, с. 2",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "09a69784627e416e72a0ef28ad5fc0021a6d90cc3e774be169859b818694f5c1"
+        },
+        {
+          "label": "Официален ключ, № 10, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "15bbc8cb4e7d8439c46fd35ccd106505b120e0889a43b5b3c8eee35a7756da82"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-9-10-11",
+      "paperId": "SMT-2011-MAIN-9-10",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 11, с. 2",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "09a69784627e416e72a0ef28ad5fc0021a6d90cc3e774be169859b818694f5c1"
+        },
+        {
+          "label": "Официален ключ, № 11, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "15bbc8cb4e7d8439c46fd35ccd106505b120e0889a43b5b3c8eee35a7756da82"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-9-10-12",
+      "paperId": "SMT-2011-MAIN-9-10",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 12, с. 2",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "09a69784627e416e72a0ef28ad5fc0021a6d90cc3e774be169859b818694f5c1"
+        },
+        {
+          "label": "Официален ключ, № 12, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "15bbc8cb4e7d8439c46fd35ccd106505b120e0889a43b5b3c8eee35a7756da82"
+        }
+      ]
+    },
+    {
+      "problemId": "SMT-2011-MAIN-9-10-13",
+      "paperId": "SMT-2011-MAIN-9-10",
+      "position": "13",
+      "number": "13",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 13, с. 2",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "09a69784627e416e72a0ef28ad5fc0021a6d90cc3e774be169859b818694f5c1"
+        },
+        {
+          "label": "Решение и оценяване, № 13, с. 1",
+          "url": "https://klasirane.com/api/competitions/SMT/All/2011/9-10%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "15bbc8cb4e7d8439c46fd35ccd106505b120e0889a43b5b3c8eee35a7756da82"
         }
       ]
     }

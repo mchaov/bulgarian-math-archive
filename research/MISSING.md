@@ -2,7 +2,7 @@
 
 [Contribution ledger](LEDGER.md) · [How to contribute](../CONTRIBUTING.md#give-us-a-lead)
 
-**2,465 missing questions or subparts across 184 papers.**
+**2,474 missing questions or subparts across 187 papers.**
 
 Choose a [competition](#competitions) or search for a year or paper ID. A clearer copy of one page may supply a missing diagram or answer choice.
 
@@ -13,7 +13,7 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 3. Select **Share source** beside the paper to open a GitHub issue. Add the printed number, public URL and page, and explain what the source confirms. Leave out personal data and private links.
 
 <details>
-<summary>Start with one question · 11 papers with one missing position (notes in Bulgarian)</summary>
+<summary>Start with one question · 12 papers with one missing position (notes in Bulgarian)</summary>
 
 - [`CH-1994-MAIN-10-12`](#ch) · № 94–23 — И в двата екземпляра на с. 4 липсва началото на № 94–23. Решението на с. 4–5 посочва Д) 147. Условието не се възстановява от решението.
 - [`CH-2007-MAIN-11-12`](#ch) · № 17 — На с. 3 вариант Г прекъсва след втория знак за корен, липсва краят на формулата. Ключът отбелязва А. Търси се пълна тема с всички варианти.
@@ -22,6 +22,7 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 - [`CH-2009-MAIN-5-6`](#ch) · № 4 — На с. 1 са дадени схемата и въпросът, но липсват вариантите за избор. Официалният ключ сочи само А. Няма как да се свери стойността на А.
 - [`CH-2012-MAIN-7-8`](#ch) · № 25 — На с. 4 темата завършва с № 24. В таблицата на ИМИ – БАН за № 25 е даден отговор А. Липсват условието и вариантите за избор.
 - [`MP-2023-MAIN-4`](#mp) · № 14 — В наличния чертеж на с. 1 липсва нужното оцветяване. Поправката посочва 15. Потърсете пълната тема, без да възстановявате условие по отговора.
+- [`SMT-2007-MAIN-3`](#smt) · № 10 — В началото на с. 2 е повторена задача 9. Следва № 11. В ключа има отговор за № 10, но липсва условието.
 - [`KP-2010-IND-4`](#kp) · № 9 — В темата за IV клас липсва разположението на кутийките. Отговорът 8 не определя кои кутийки са съседни.
 - [`KP-2016-TEAM-6`](#kp) · № 4 — В оригинала на СМБ и в копието липсват чертежите за случаи 2 и 4 на с. 3. На с. 4 също е отрязана дясната страна. Не възстановяваме условието по решението.
 - [`IMO-2004-SELECTION-2`](#imo) · № 3 — В темата за № 3 е отпечатан само въпросителен знак.
@@ -41,6 +42,7 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | [Пловдивски математически турнир](#pmt) | 12 | 180 |
 | [Българско кенгуру](#bk) | 21 | 147 |
 | [Хитър Петър](#hp) | 4 | 60 |
+| [Софийски математически турнир](#smt) | 3 | 9 |
 | [Балканска олимпиада по математика](#bmo) | 2 | 6 |
 | [Национална олимпиада](#nom) | 1 | 4 |
 | [Академик Кирил Попов](#kp) | 2 | 2 |
@@ -279,6 +281,16 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | `HP-2003-MAIN-5` | 29.03.2003 | Grade 5 | `1–15` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20HP-2003-MAIN-5) |
 | `HP-2003-MAIN-6` | 29.03.2003 | Grade 6 | `1–15` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20HP-2003-MAIN-6) |
 | `HP-2003-MAIN-7` | 29.03.2003 | Grade 7 | `1–15` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20HP-2003-MAIN-7) |
+
+## SMT
+
+[Софийски математически турнир · research brief](competitions/SMT.md) · [All competitions](#competitions)
+
+| Paper ID | Date or period | Audience | Missing positions | Evidence | Contribute |
+| --- | --- | --- | --- | --- | --- |
+| `SMT-2004-MAIN-11-12` | 23.10.2004 | Grades 11, 12 | `12–15` | Incomplete paper | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20SMT-2004-MAIN-11-12) |
+| `SMT-2007-MAIN-3` | 17.11.2007 | Grade 3 | `10` | Incomplete paper | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20SMT-2007-MAIN-3) |
+| `SMT-2008-MAIN-5` | 25.10.2008 | Grade 5 | `10–13` | Incomplete paper | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20SMT-2008-MAIN-5) |
 
 ## BMO
 
