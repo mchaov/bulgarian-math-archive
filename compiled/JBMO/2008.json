@@ -1,0 +1,379 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "JBMO",
+  "year": 2008,
+  "problems": [
+    {
+      "id": "JBMO-2008-SELECTION-1-01",
+      "title": "Сума от три дроби",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – сума от три дроби",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че ако a, b и c са положителни числа със сума 1, то (a − bc)/(a + bc) + (b − ac)/(b + ac) + (c − ab)/(c + ab) ≤ 3/2.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Сумата е най-много 3/2, с равенство при a = b = c = 1/3.",
+      "solution": "Понеже (a − bc)/(a + bc) = 2a/(a + bc) − 1, достатъчно е сборът на a/(a + bc), b/(b + ac) и c/(c + ab) да не надминава 9/4. Имаме a + bc = a(a + b + c) + bc = (a + b)(a + c). Привеждаме дробите под общ знаменател и получаваме 8(a + b + c)(ab + bc + ac) ≤ 9(a + b)(a + c)(b + c). Дясната страна минус лявата е a(b − c)² + b(c − a)² + c(b − a)² ≥ 0."
+    },
+    {
+      "id": "JBMO-2008-SELECTION-1-02",
+      "title": "Диаметър, успореден на страна",
+      "type": "geometry",
+      "topic": "Планиметрия – диаметър, успореден на страна",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Около триъгълника ABC е описана окръжност с център O, чийто диаметър AA₁ е успореден на страната BC. Нека H е пресечната точка на височините на триъгълника ABC. Да се докаже, че правата BC разполовява отсечката OH, където H е ортоцентърът на △ABC.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2008-SELECTION-1-02.png",
+          "role": "solution",
+          "width": 331,
+          "height": 340,
+          "alt": "Успоредникът CA₁BH, диаметърът AA₁ и отсечката OH в чертежа към първия ден."
+        }
+      ],
+      "answer": "Средата на OH лежи на BC.",
+      "solution": "Имаме CH ⟂ AB и A₁B ⟂ AB, тъй като AA₁ е диаметър. Значи CH ∥ A₁B. Аналогично BH ∥ A₁C, така че CA₁BH е успоредник и диагоналът CB минава през средата на HA₁. В △OA₁H правата BC минава през тази среда и е успоредна на OA₁. Следователно тя минава и през средата на OH.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2008-SELECTION-1-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2008-SELECTION-1-03",
+      "title": "Произведения на последователни числа",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – произведения на последователни числа",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Възможно ли е множество от 10 последователни естествени числа да бъде разделено на две подмножества така, че произведенията на числата в двете подмножества да са равни?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не.",
+      "solution": "Сред десетте числа има най-много едно кратно на 11. Ако го има, само едното произведение ще се дели на 11. Иначе числата дават точно остатъците от 1 до 10 по модул 11. Общото произведение е сравнимо с 10! ≡ −1 (mod 11). При две равни произведения то би било квадрат, но квадратите по модул 11 имат остатъци само 0, 1, 3, 4, 5 и 9."
+    },
+    {
+      "id": "JBMO-2008-SELECTION-1-04",
+      "title": "Монети на кръгла маса",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – монети на кръгла маса",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Десет рицари са седнали около кръгла маса. Един от тях (сър Джон) има една монета, а останалите нямат монети. Нека n е дадено едноцифрено число. На всеки ход се избират n поредни рицари и им се дава по една монета или пък се избират n поредни рицари, всеки от които има монети, и им се взема по една монета. При кои стойности на n е възможно след краен брой ходове да остане само една монета и тя да е у някой съсед на сър Джон?",
+      "responseType": "written",
+      "images": [],
+      "answer": "n = 1, 3, 7 или 9.",
+      "solution": "Номерираме рицарите от 0 до 9, като сър Джон е № 0. От единствената монета у i можем да стигнем до една монета у i + n по модул 10. Даваме по една на следващите n рицари, после вземаме по една от i и следващите n − 1. За n = 1 и 9 получаваме съсед веднага, а за n = 3 и 7 след три такива премествания. При четно n разликата между броя монети на четните и на нечетните места се запазва, а трябва да се смени от 1 на −1. При n = 5, ако aᵢ е броят монети у i, разликата (a₀ + a₅) − (a₁ + a₆) се запазва, защото всеки пет поредни места включват точно едно от всяка двойка. Началната ѝ стойност е 1, а при монета само у 1 или у 9 тя би била −1 или 0."
+    },
+    {
+      "id": "JBMO-2008-SELECTION-2-01",
+      "title": "Ред на три положителни числа",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – ред на три положителни числа",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "За положителните числа a, b и c е известно, че ab² + c³ < bc² + a³ < ca² + b³.\nа) Кои две от числата могат да бъдат равни?\nб) Ако дадените числа са различни, то кое от тях не може да е най-малкото?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Само a и b, при a = b > c. б) Числото b.",
+      "solution": "а) При a = c неравенствата дават ab < a² < b², което е невъзможно. При b = c получаваме b² < a² < ab, отново невъзможно. При a = b остава c² < ac < a², изпълнено точно при c < a.\nб) Ако b < a и b < c, второто неравенство дава a²(a − c) < b(b² − c²) < 0, т.е. a < c. Сравняването на крайните изрази обаче дава b²(a − b) < c(a² − c²), невъзможно по знаците. Числото c е най-малко при (10, 9, 5). За най-малко a проверен пример от архива е (1, 7, 5), при който 174 < 176 < 348."
+    },
+    {
+      "id": "JBMO-2008-SELECTION-2-02",
+      "title": "Дължина на третата ъглополовяща",
+      "type": "geometry",
+      "topic": "Планиметрия – дължина на третата ъглополовяща",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Ъглополовящите BK (K ∈ AC) и CP (P ∈ AB) на триъгълника ABC, в който ∠ACB е тъп, пресичат описаната около триъгълника окръжност съответно в точки B₁ и C₁. Ако CC₁ = AB и BB₁ = AC, да се докаже, че третата ъглополовяща AL (L ∈ BC) е равна на KC₁.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2008-SELECTION-2-02.png",
+          "role": "solution",
+          "width": 487,
+          "height": 454,
+          "alt": "Триъгълник ABC с ъглополовящите AL, BK и CP и пресечните точки B₁ и C₁ с описаната окръжност."
+        }
+      ],
+      "answer": "AL = KC₁",
+      "solution": "Нека ъглите при A, B и C са α, β и γ. Равните хорди AB и CC₁ дават ∠ACB = ∠CBC₁, т.е. γ = β + γ/2. Аналогично от AC = BB₁ получаваме β = α + β/2. Значи β = 2α и γ = 4α. В △ABK ъглите при A и B са равни, затова AK = BK. Понеже и AC₁ = BC₁, правата KC₁ е симетрала на AB. От ∠ABC₁ = γ/2 следва ∠KC₁B = 90° − γ/2 = (α + β)/2. Изваждаме ∠CC₁B = α и намираме ∠KC₁C = α/2. Тогава △ABL и △C₁CK са еднакви по AB = C₁C, ∠ABL = β = γ/2 = ∠C₁CK и ∠BAL = α/2 = ∠KC₁C. Следователно AL = KC₁.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2008-SELECTION-2-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2008-SELECTION-2-03",
+      "title": "Квадрат между последователни квадрати",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – квадрат между последователни квадрати",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши в цели числа уравнението x⁴ + 2x³ + 2 = y².",
+      "responseType": "written",
+      "images": [],
+      "answer": "(x, y) = (−1, 1) или (−1, −1).",
+      "solution": "Проверяваме x = 0, 1 и −1. Само последната стойност дава решения y = ±1. При |x| ≥ 2 имаме y² = (x² + x − 1)² + (x + 1)² = (x² + x)² − (x² − 2). Тогава y² лежи строго между квадратите на последователните положителни цели числа x² + x − 1 и x² + x, което е невъзможно."
+    },
+    {
+      "id": "JBMO-2008-SELECTION-2-04",
+      "title": "Мартеници между колеги",
+      "type": "logic",
+      "topic": "Графи и мрежи – мартеници между колеги",
+      "problemTypes": [
+        "D5"
+      ],
+      "isWordProblem": true,
+      "statement": "В една фирма работят 2008 души. Всеки от тях подарил мартеници на двама свои колеги. От фирмата трябва да се изберат n души, сред които никой да не е подарил мартеница на някой от останалите n − 1. Да се намери най-голямото n, за което е сигурно, че това може да се направи.",
+      "responseType": "written",
+      "images": [],
+      "answer": "402",
+      "solution": "Във всяка останала група броят на подарените вътре мартеници е най-много два пъти броя на хората. Значи има човек, получил най-много две мартеници от групата. Избираме го и отстраняваме него, дарителите му и получилите от него, общо най-много петима. Получаваме поне ⌈2008/5⌉ = 402 души. За горната граница разделяме хората на 401 групи по петима и една група от трима. Във всяка група ги подреждаме в кръг и всеки подарява на следващите двама. От една група може да изберем най-много един човек, значи общо най-много 402."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "JBMO-2008-SELECTION-1-01",
+      "paperId": "JBMO-2008-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Контролно № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2008/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d5ff9fed4b06c86a6fa014778aacb05efb2ded57b4e6f46d5931831cb04702b2"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2008/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a706168e44102a0253cb44e0f523b915f9b50f36d25b5a3a3f778b82864cafed"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2008-SELECTION-1-02",
+      "paperId": "JBMO-2008-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Контролно № 1, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2008/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d5ff9fed4b06c86a6fa014778aacb05efb2ded57b4e6f46d5931831cb04702b2"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2008/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a706168e44102a0253cb44e0f523b915f9b50f36d25b5a3a3f778b82864cafed"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2008-SELECTION-1-03",
+      "paperId": "JBMO-2008-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Контролно № 1, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2008/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d5ff9fed4b06c86a6fa014778aacb05efb2ded57b4e6f46d5931831cb04702b2"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2008/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a706168e44102a0253cb44e0f523b915f9b50f36d25b5a3a3f778b82864cafed"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2008-SELECTION-1-04",
+      "paperId": "JBMO-2008-SELECTION-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Контролно № 1, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2008/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d5ff9fed4b06c86a6fa014778aacb05efb2ded57b4e6f46d5931831cb04702b2"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2008/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a706168e44102a0253cb44e0f523b915f9b50f36d25b5a3a3f778b82864cafed"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2008-SELECTION-2-01",
+      "paperId": "JBMO-2008-SELECTION-2",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Контролно № 2, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2008/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d5ff9fed4b06c86a6fa014778aacb05efb2ded57b4e6f46d5931831cb04702b2"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 4",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2008/7-8%20%D0%BA%D0%BB/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a706168e44102a0253cb44e0f523b915f9b50f36d25b5a3a3f778b82864cafed"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2008-SELECTION-2-02",
+      "paperId": "JBMO-2008-SELECTION-2",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Контролно № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2008/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d5ff9fed4b06c86a6fa014778aacb05efb2ded57b4e6f46d5931831cb04702b2"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 4",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2008/7-8%20%D0%BA%D0%BB/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a706168e44102a0253cb44e0f523b915f9b50f36d25b5a3a3f778b82864cafed"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2008-SELECTION-2-03",
+      "paperId": "JBMO-2008-SELECTION-2",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Контролно № 2, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2008/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d5ff9fed4b06c86a6fa014778aacb05efb2ded57b4e6f46d5931831cb04702b2"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 5",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2008/7-8%20%D0%BA%D0%BB/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a706168e44102a0253cb44e0f523b915f9b50f36d25b5a3a3f778b82864cafed"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2008-SELECTION-2-04",
+      "paperId": "JBMO-2008-SELECTION-2",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Контролно № 2, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2008/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d5ff9fed4b06c86a6fa014778aacb05efb2ded57b4e6f46d5931831cb04702b2"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 5",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2008/7-8%20%D0%BA%D0%BB/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a706168e44102a0253cb44e0f523b915f9b50f36d25b5a3a3f778b82864cafed"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "JBMO",
+  "year": 2007,
+  "problems": [
+    {
+      "id": "JBMO-2007-SELECTION-1-01",
+      "title": "Неравенство с четири положителни числа",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – неравенство с четири положителни числа",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че ако a, b, c, d са положителни числа, то (a²c + b²d)(ac² + bd²) ≥ abcd(a + b)(c + d).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Неравенството е вярно, с равенство точно при ac = bd.",
+      "solution": "След разкриване на скобите разликата между двете страни е a³c³ − a²bc²d − ab²cd² + b³d³ = (a²c² − b²d²)(ac − bd) = (ac + bd)(ac − bd)² ≥ 0."
+    },
+    {
+      "id": "JBMO-2007-SELECTION-1-02",
+      "title": "Сини точки в триъгълна решетка",
+      "type": "counting",
+      "topic": "Доказателства и стратегии – сини точки в триъгълна решетка",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Равностранен триъгълник със страна 2007 см е разделен на равностранни триъгълничета със страни по 1 см чрез прави, успоредни на страните му. Върховете на триъгълничетата са оцветени в синьо или червено. Сините точки са поне 1506 на брой. Докажете, че съществува отсечка със сини краища, успоредна на страна на триъгълника.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Има две сини точки върху една и съща линия на решетката.",
+      "solution": "Ако няма такава отсечка, линиите през различните сини точки са различни. Сумата от дължините на линиите през една точка е 2·2007 см, защото отделните дължини се получават, като от 2007 извадим разстоянието в брой редове до съответната страна, а сборът на трите разстояния е 2007. За s сини точки получаваме 2·2007s ≤ 3(1 + 2 + … + 2007) = 3·2007·1004. Следователно s ≤ 1506. При равенство всяка от 2007-те успоредни линии в едно направление трябва да съдържа синя точка, което е невъзможно при 1506 точки."
+    },
+    {
+      "id": "JBMO-2007-SELECTION-1-03",
+      "title": "Три квадрата и степен на четири",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – три квадрата и степен на четири",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички естествени числа x, y, z, n, за които x² + y² + z² + 4²⁰⁰⁷ = 15·2ⁿ.",
+      "responseType": "written",
+      "images": [],
+      "answer": "До пермутация (x, y, z) = 2ᵗ(a, b, c). Възможните (n, t, a, b, c) са (4016, 2007, 5, 5, 3), (4016, 2007, 7, 3, 1), (4015, 2007, 4, 3, 2), (4013, 2006, 4, 3, 1), (4011, 2005, 3, 2, 1), (4014, 2007, 3, 2, 1) и (4012, 2006, 3, 1, 1).",
+      "solution": "След t деления на 4 имаме a² + b² + c² + 4ᵏ = 15·2ʳ, където k = 2007 − t и r = n − 2t. При r ≥ 3 остатъците на квадратите по модул 8 са 0, 1 и 4, затова четирите събираеми са четни, k ≥ 1 и можем пак да разделим на 4. При r = 2 и k ≥ 1 делим още веднъж, защото по модул 4 и трите квадрата са четни. Остава да проверим при a ≥ b ≥ c ≥ 1 квадратите до 59. При r = 2 и k = 0 сборът на трите квадрата е 59 и дава (5, 5, 3) или (7, 3, 1). При r = 1 и k = 0, 1, 2 сборовете са 29, 26, 14 и дават съответно (4, 3, 2), (4, 3, 1), (3, 2, 1). При r = 0 и k = 0, 1 сборовете 14 и 11 дават (3, 2, 1) и (3, 1, 1). Връщаме множителя 2ᵗ и n = r + 2t."
+    },
+    {
+      "id": "JBMO-2007-SELECTION-1-04",
+      "title": "Ъгъл между две секущи",
+      "type": "geometry",
+      "topic": "Планиметрия – ъгъл между две секущи",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е триъгълник ABC с ъгли ∠B = 20°, ∠C = 60° и център I на вписаната окръжност. Правата CI пресича страната AB в точка L и описаната около △ABC окръжност в точка M. Описаната около △BIM окръжност пресича за втори път правата AM в точка D. Да се намери мярката на ∠ADL.",
+      "responseType": "written",
+      "images": [],
+      "answer": "70°",
+      "solution": "Имаме ∠MBI = 30° + 10° = 40°. От вписания четириъгълник следва ∠MDI = 140°, а ∠DMI = ∠ABC = 20°, значи ∠DIM = 20°. Понеже ∠MAI = ∠MIA = 80°, избираме E на AM с ∠AIE = 20°, така че ∠AEI = 80° и AI = EI. Но ∠LAI = ∠ALI = 50°, значи AI = IL. От ∠EIL = 60° следва, че EIL е равностранен. Още ∠EDI = ∠EID = 40°, откъдето ED = EI = EL. Понеже ∠DEL = 40°, получаваме ∠ADL = ∠EDL = 70°."
+    },
+    {
+      "id": "JBMO-2007-SELECTION-2-05",
+      "title": "Сравнение на суми от степени",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – сравнение на суми от степени",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Положителните числа x, y и z са различни и такива, че x + y + z = x³ + y³ + z³. Да се сравнят по големина числата x⁶ + y⁶ + z⁶ и x⁴ + y⁴ + z⁴.",
+      "responseType": "written",
+      "images": [],
+      "answer": "x⁶ + y⁶ + z⁶ > x⁴ + y⁴ + z⁴",
+      "solution": "За всяко x > 0 е изпълнено x⁶ − x⁴ − x³ + x = x(x² − 1)(x³ − 1) ≥ 0 с равенство само за x = 1. Събираме трите неравенства за x, y, z и използваме даденото равенство. Полученото неравенство е строго, защото числата са различни."
+    },
+    {
+      "id": "JBMO-2007-SELECTION-2-06",
+      "title": "Среда върху симетрала",
+      "type": "geometry",
+      "topic": "Планиметрия – среда върху симетрала",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълен △ABC с височина CD и център O на описаната окръжност. Точки M и N са пети на перпендикулярите от точка D съответно към страните AC и BC. Ако P е средата на отсечката DO, да се докаже, че PM = PN.",
+      "responseType": "written",
+      "images": [],
+      "answer": "PM = PN",
+      "solution": "Средата Q на CD е център на окръжността с диаметър CD през M и N. Следователно Q е на симетралата на MN. Имаме ∠MNC = ∠MDC = 90° − ∠MCD = ∠A. От ∠BOC = 2∠A следва ∠OCN = 90° − ∠A, така че CO ⟂ MN. Понеже QP е средна отсечка в DCO, то QP ∥ CO и QP е симетралата на MN."
+    },
+    {
+      "id": "JBMO-2007-SELECTION-2-07",
+      "title": "Естествени решения на уравнение",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – естествени решения на уравнение",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички естествени числа x, y, за които 2x(xy − 2y − 3) = (x + y)(3x + y).",
+      "responseType": "written",
+      "images": [],
+      "answer": "(x, y) = (8, 60), (8, 4) или (6, 12).",
+      "solution": "Уравнението е y² + (8x − 2x²)y + 3x² + 6x = 0. Съкратената дискриминанта (4x − x²)² − 3x² − 6x = x(x − 6)(x − 1)² трябва да е точен квадрат. При x = 1 се получава y = −3. В останалите случаи x(x − 6) = k² за цяло k ≥ 0, т.е. (x − 3 − k)(x − 3 + k) = 9. Понеже x ≥ 6, двойките множители са (1, 9) и (3, 3). Те дават x = 8, y = 32 ± 28 или x = 6, y = 12."
+    },
+    {
+      "id": "JBMO-2007-SELECTION-2-08",
+      "title": "Избор на шест числа с тегла",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – избор на шест числа с тегла",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че:\nа) сред всеки 5 цели числа има три със сбор, кратен на 3.\nб) сред всеки 8 цели числа има шест със сбор, кратен на 3.\nв) от всеки 10 цели числа могат да се изберат шест (да речем a₁, a₂, …, a₆), така че сборът k₁a₁ + k₂a₂ + k₃a₃ + k₄a₄ + k₅a₅ + k₆a₆ е кратен на 9 при подходящ избор на числата kᵢ ∈ {4, 1}.\nг) Дадени са 9 цели числа. Винаги ли можем да изберем шест от тях (a₁, a₂, …, a₆), така че сборът k₁a₁ + k₂a₂ + k₃a₃ + k₄a₄ + k₅a₅ + k₆a₆ е кратен на 9 при подходящ избор на числата kᵢ ∈ {4, 1}?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2007-SELECTION-2-08.png",
+          "role": "solution",
+          "width": 529,
+          "height": 104,
+          "alt": "Горният ред дава остатъците по модул 9, а долният показва как се променят след умножение по 4."
+        }
+      ],
+      "answer": "а), б), в) Да. г) Не, например 0, 0, 0, 0, 0, 1, 1, 3, 3.",
+      "solution": "а) Избираме три числа с еднакви остатъци по модул 3 или по едно от всеки клас, ако няма три еднакви.\nб) Прилагаме а) два пъти, като отстраняваме първата тройка.\nв) Ако поне осем числа са кратни на 3, делим ги на 3 и прилагаме б). Иначе има поне три некратни на 3. Можем да изберем тройка със сбор, кратен на 3, с поне едно такова число. Вземаме три с еднакъв ненулев остатък или по едно с остатъци 1, 2 и 0. По а) допълваме с още една тройка. В шестицата поне две числа не се делят на 3. Умножението на такова число по 4 променя сбора с +3 или −3 по модул 9. Като умножим едното, другото, и двете или нито едно, можем да постигнем остатък 0.\nг) В дадения пример дори с теглата не можем да вземем единици, защото сборът трябва да е кратен на 3. След деление на 3 по същата причина отпадат и двете тройки. Остават само пет нули.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2007-SELECTION-2-08.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "JBMO-2007-SELECTION-1-01",
+      "paperId": "JBMO-2007-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Контролно № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2007/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "27f738cf76cac828295d5fb9135fd973eccc3638f71a3efc10bc2002ca36ea6c"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2007/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bf4376a2a91858b02a7d5baeaeef4716649fef6cd9bea6ef8a5366d45beed9b4"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2007-SELECTION-1-02",
+      "paperId": "JBMO-2007-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Контролно № 1, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2007/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "27f738cf76cac828295d5fb9135fd973eccc3638f71a3efc10bc2002ca36ea6c"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2007/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bf4376a2a91858b02a7d5baeaeef4716649fef6cd9bea6ef8a5366d45beed9b4"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2007-SELECTION-1-03",
+      "paperId": "JBMO-2007-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Контролно № 1, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2007/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "27f738cf76cac828295d5fb9135fd973eccc3638f71a3efc10bc2002ca36ea6c"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2007/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bf4376a2a91858b02a7d5baeaeef4716649fef6cd9bea6ef8a5366d45beed9b4"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2007-SELECTION-1-04",
+      "paperId": "JBMO-2007-SELECTION-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Контролно № 1, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2007/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "27f738cf76cac828295d5fb9135fd973eccc3638f71a3efc10bc2002ca36ea6c"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2007/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bf4376a2a91858b02a7d5baeaeef4716649fef6cd9bea6ef8a5366d45beed9b4"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2007-SELECTION-2-05",
+      "paperId": "JBMO-2007-SELECTION-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Контролно № 2, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2007/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "27f738cf76cac828295d5fb9135fd973eccc3638f71a3efc10bc2002ca36ea6c"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2007/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bf4376a2a91858b02a7d5baeaeef4716649fef6cd9bea6ef8a5366d45beed9b4"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2007-SELECTION-2-06",
+      "paperId": "JBMO-2007-SELECTION-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Контролно № 2, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2007/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "27f738cf76cac828295d5fb9135fd973eccc3638f71a3efc10bc2002ca36ea6c"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2007/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bf4376a2a91858b02a7d5baeaeef4716649fef6cd9bea6ef8a5366d45beed9b4"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2007-SELECTION-2-07",
+      "paperId": "JBMO-2007-SELECTION-2",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, Контролно № 2, № 7, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2007/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "27f738cf76cac828295d5fb9135fd973eccc3638f71a3efc10bc2002ca36ea6c"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2007/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bf4376a2a91858b02a7d5baeaeef4716649fef6cd9bea6ef8a5366d45beed9b4"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2007-SELECTION-2-08",
+      "paperId": "JBMO-2007-SELECTION-2",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, Контролно № 2, № 8, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2007/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "27f738cf76cac828295d5fb9135fd973eccc3638f71a3efc10bc2002ca36ea6c"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2007/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "bf4376a2a91858b02a7d5baeaeef4716649fef6cd9bea6ef8a5366d45beed9b4"
+        }
+      ]
+    }
+  ]
+}

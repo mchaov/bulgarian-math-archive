@@ -14,3 +14,12 @@ The [Klasirane listing](https://klasirane.com/competitions/KMBOM/All) identifies
 - [All](https://klasirane.com/competitions/KMBOM/All) → SELECTION
 
 Provider labels include 7-8 кл. Use the [paper register](../../sources/papers/JBMO.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Bulgarian team selection tests
+
+The Klasirane KMBOM listing covers selection tests and tie-breaks. The printed date, test number and position distinguish sittings. The 2023 tie-break restarts numbering at 1. Its answers come from the key on page 12. Three extended explanations are recorded separately as independent work.
+
+- The scan indexed as 2001 prints 2011. Both tests differ from the dated Sofia papers of 14 and 15 May 2011. Keep the two scan variants separate until the dates can be confirmed. The 2003 sheet and both 2017 tests also need dates. The 2017 solutions are available.
+- The 2012 question file includes additional solutions on page 5. The proof of problem 1 confirms the parallel lines where the statement has a missing symbol.
+- The 2016 sheets have no paired official grading. Their independent solutions remain identified as such.
+- The second 2024 test uses the geometry question on the printed sheet and page 8 of the solutions. The authors explicitly reject the alternate problem on page 11 because it overlaps the senior Balkan Olympiad. The original booklet preserves that proposal.

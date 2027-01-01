@@ -41,7 +41,7 @@ Select the competition for the research brief or the paper count for its registe
 | [EGMO · Европейска олимпиада за момичета](competitions/EGMO.md) | active | [38](../sources/papers/EGMO.json) | 2012–2026 | 173 | 0 | 0 | 0 | 0 | — |
 | [IGO · Иранска олимпиада по геометрия (IGO)](competitions/IGO.md) | active | [35](../sources/papers/IGO.json) | 2014–2025 | 172 | 3 | 0 | 0 | 0 | — |
 | [MB · Конкурс „Минко Балкански“](competitions/MB.md) | active | [28](../sources/papers/MB.json) | 1998–2025 | 120 | 0 | 0 | 0 | 0 | — |
-| [JBMO · Младежка Балканиада по математика](competitions/JBMO.md) | active | [0](../sources/papers/JBMO.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [JBMO · Младежка Балканиада по математика](competitions/JBMO.md) | active | [47](../sources/papers/JBMO.json) | 2007–2014, 2016, 2018–2026 | 172 | 0 | 0 | 0 | 5 | — |
 
 ## Collections
 
@@ -71,6 +71,6 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 20 | Иранска олимпиада по геометрия · начално ниво (Elementary) | 55 |
 | 21 | Иранска олимпиада по геометрия · средно ниво (Intermediate) | 60 |
 | 22 | Иранска олимпиада по геометрия · напреднало ниво (Advanced) | 60 |
-| 23 | Младежка Балканиада по математика | 0 |
+| 23 | Младежка Балканиада по математика | 172 |
 
-58,352 problem and collection pairs across 23 collections.
+58,524 problem and collection pairs across 23 collections.

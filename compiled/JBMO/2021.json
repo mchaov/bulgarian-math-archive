@@ -1,0 +1,398 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "JBMO",
+  "year": 2021,
+  "problems": [
+    {
+      "id": "JBMO-2021-SELECTION-1-01",
+      "title": "Неравенство с четири числа и цели решения за равенство",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – неравенство с четири числа и цели решения за равенство",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "а) За реалните числа x, y, z, t докажете \\[(x(y+z)+y(z+t)+z(t+x)+t(x+y))^2\\ge8(x+z)(y+t)(xz+yt).\\]\n\nб) Краен или безкраен е броят четворки (x, y, z, t) от различни цели числа, при които се достига равенство?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Неравенството е вярно. б) Безкраен.",
+      "solution": "а) Нека \\(A=xy+yz+zt+tx=(x+z)(y+t)\\) и \\(B=xz+yt\\). Лявата страна е \\((A+2B)^2\\), а дясната е \\(8AB\\). Разликата е \\((A-2B)^2\\ge0\\).\n\nб) При t = 0 и x + z = 1 равенството A = 2B се свежда до y = 2xz. Всички четворки \\((a,2a(1-a),1-a,0)\\) за цели \\(a\\ge2\\) са решения с различни координати, защото \\(2a(1-a)<1-a<0<a\\)."
+    },
+    {
+      "id": "JBMO-2021-SELECTION-1-02",
+      "title": "Квадрати върху страните и пресичане върху височина",
+      "type": "geometry",
+      "topic": "Планиметрия – квадрати върху страните и пресичане върху височина",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "На страните BC и CA на остроъгълен △ABC навън от триъгълника са построени квадрати CBA₁M и ACNB₁. Да се докаже, че правите AA₁ и BB₁ се пресичат върху височината CC₁ на △ABC.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2021-SELECTION-1-02.png",
+          "role": "solution",
+          "width": 535,
+          "height": 485,
+          "alt": "Квадратите CBA₁M, ACNB₁ и ABEF, височините на FEC през H и правите AA₁ и BB₁."
+        }
+      ],
+      "answer": "Пресечната точка лежи на CC₁.",
+      "solution": "Построяваме квадрат ABEF навън от △ABC. Завъртането около A на 90° пренася F в B и C в B₁, следователно CF ⟂ BB₁. Аналогично CE ⟂ AA₁. В △FEC височината от E е успоредна на BB₁, а височината от F е успоредна на AA₁. Третата височина лежи на CC₁, понеже FE ∥ AB. Транслацията с вектор от F към A изпраща F в A и E в B, а правата CC₁ в себе си. Затова образът на ортоцентъра H на FEC лежи едновременно на AA₁, BB₁ и CC₁.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2021-SELECTION-1-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2021-SELECTION-1-03",
+      "title": "Равномерно покриване с г-тримина",
+      "type": "logic",
+      "topic": "Разрязване, покриване и сгъване – равномерно покриване с г-тримина",
+      "problemTypes": [
+        "C4",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Ще наричаме „г-тримино“ квадрат 2 × 2 с отстранено едно поле 1 × 1.\n\nа) От квадрат 5 × 5 изрязали 8 г-тримина и едно поле останало. Кое може да е то?\n\nб) Намерете всички двойки естествени (m, n), m ≤ n, за които е възможно да покрием правоъгълник m × n с няколко слоя от г-тримина, така че никое да не стърчи извън правоъгълника и всяко поле на правоъгълника да е покрито с еднакъв брой г-тримина.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2021-SELECTION-1-03.png",
+          "role": "solution",
+          "width": 1100,
+          "height": 242,
+          "alt": "Трите покривания на квадрат 5 × 5 с осем г-тримина. Звездичката отбелязва свободния ъгъл, среда на страна или център."
+        }
+      ],
+      "answer": "а) Централното поле, всеки от четирите ъгъла и средното поле на всяка страна. б) Точно при m > 1 и поне една четна страна, или при две нечетни страни, всяка по-голяма от 3, със сбор поне 14.",
+      "solution": "а) Маркираме деветте полета с нечетни номера на ред и стълб. Всяко г-тримино покрива най-много едно от тях, така че свободното поле е маркирано. Трите чертежа и завъртанията им дават всички възможности.\n\nб) Необходим е размер поне 2. Квадрат 2 × 2 покриваме трикратно с четирите възможни г-тримина, а правоъгълник 2 × 3 покриваме еднократно с две. Чрез повторения изравняваме кратностите. Понеже всяко цяло число над 1 е сбор от двойки и тройки, това решава случая с поне една четна страна.\n\nНека n = 2k − 1. При m = 3 даваме тегло −2 на полетата в нечетни редове и нечетни стълбове, а на останалите тегло 1. Сборът е 3(2k − 1) − 3 · 2k = −3, но всяко г-тримино има неотрицателно тегло. Така равномерно покриване е невъзможно. При m = 5 по същия начин 5(2k − 1) − 3 · 3k = k − 5 ≥ 0, т.е. n ≥ 9.\n\nЗа 5 × 9 редовете ABBCCDDEE, AABFCGDHE, IIFFGGJHH, KILMMNJJO, KKLLMNNOO показват покриване с по едно г-тримино за всяка буква. С добавяне на ивици с ширина 2 и изравняване на кратностите получаваме всички по-големи нечетни размери с n ≥ 9. За 7 × 7 редовете AABBCCC, AABBCCC, DDBBEEE, DDFFEEE, DDFGGHH, IIIGGHH, IIIGGHH дават разлагане на блокове 2 × 2, 2 × 3 и едно г-тримино F. Това изчерпва случаите.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2021-SELECTION-1-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2021-SELECTION-1-04",
+      "title": "Интервал с три числа и делимост",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – интервал с три числа и делимост",
+      "problemTypes": [
+        "A5",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери най-малкото естествено число d със свойството: за всяко естествено число m съществуват естествени числа \\(a>b>c\\) в интервала \\([m^4+2;m^4+m^2+dm]\\), такива че c дели произведението ab.",
+      "responseType": "written",
+      "images": [],
+      "answer": "4.",
+      "solution": "При m = 1 и d ≤ 3 интервалът е част от [3, 5], а 3 не дели 4 · 5. При d = 4 за m = 1 вземаме c = 3, b = 4, a = 6.\n\nПри \\(m\\ge2\\) означаваме \\(u=m^2-2m+2,\\ v=m^2+2m+2\\). Избираме \\[c=uv=m^4+4,\\quad b=u(v+1)=m^4+m^2-2m+6,\\quad a=(u+1)v=m^4+m^2+2m+6.\\] Тук \\(0<u<v\\), откъдето \\(c<b<a\\), и c дели ab. Имаме \\(a\\le m^4+m^2+4m\\) за m ≥ 3. При m = 2 използваме вместо това c = 18, b = 20, a = 27. И трите числа са в [18, 28] и 18 дели 540."
+    },
+    {
+      "id": "JBMO-2021-SELECTION-2-05",
+      "title": "Две успоредни прави през единичен квадрат",
+      "type": "geometry",
+      "topic": "Планиметрия – две успоредни прави през единичен квадрат",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Успоредните прави a, b са на разстояние 1 една от друга. Квадрат ABCD има страна 1. Правата a пресича страните AB, BC съответно в точки M, P. Правата b пресича страните CD, DA съответно в точки N, Q. Да се намери ъгълът между пресичащите се вътре в квадрата прави MN и PQ.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2021-SELECTION-2-05.png",
+          "role": "solution",
+          "width": 398,
+          "height": 369,
+          "alt": "Квадратът ABCD с успоредните MP и QN и перпендикулярите от Q към правите BC и MP."
+        }
+      ],
+      "answer": "45°.",
+      "solution": "Разстоянието от Q до PC е 1 поради страната на квадрата. Разстоянието от Q до PM също е 1 поради успоредността на a и b. Затова PQ е външна ъглополовяща при P в △MBP. Аналогично MN е външна ъглополовяща при M. Острият ъгъл между двете външни ъглополовящи е 90° − ∠MBP/2 = 45°.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2021-SELECTION-2-05.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2021-SELECTION-2-06",
+      "title": "Минимум на произведение при фиксирана зависимост",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – минимум на произведение при фиксирана зависимост",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Ако a, b, c са положителни реални числа, за които abc(a + b + c) = 3, то намерете (ако съществува) най-малката стойност на израза (a + b)(a + c).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(2\\sqrt{3}\\).",
+      "solution": "От условието и неравенството между средноаритметично и средногеометрично \\[(a+b)(a+c)=a(a+b+c)+bc=\\frac{3}{bc}+bc\\ge2\\sqrt3.\\] Равенство се достига при \\(bc=\\sqrt3\\). Например вземаме \\(b=1,\\ c=\\sqrt3\\) и положителния корен на \\(a^2+(1+\\sqrt3)a-\\sqrt3=0\\). Такъв корен има, тъй като произведението на двата корена е отрицателно."
+    },
+    {
+      "id": "JBMO-2021-SELECTION-2-07",
+      "title": "Общи прости делители на разлика от степени",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – общи прости делители на разлика от степени",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички прости числа p, такива че за всеки две (не непременно различни) естествени числа x и y числото \\((x+y)^{19}-x^{19}-y^{19}\\) се дели на p.",
+      "responseType": "written",
+      "images": [],
+      "answer": "2, 3, 7 и 19.",
+      "solution": "При \\(x=y=1\\) виждаме, че p дели \\(2^{19}-2=2\\cdot3^3\\cdot7\\cdot19\\cdot73\\). При x = 2, y = 1 получаваме \\(3^{19}-2^{19}-1\\), което по модул 73 е \\(70-2-1=67\\). Така 73 отпада.\n\nЗа всяко от останалите прости числа \\(p-1\\) дели 18. По малката теорема на Ферма \\(u^{19}\\equiv u\\pmod p\\) при u, което не се дели на p, а при кратните на p същото сравнение е очевидно. Прилагаме го за x + y, x и y и получаваме исканата делимост."
+    },
+    {
+      "id": "JBMO-2021-SELECTION-2-08",
+      "title": "Изравняване на числа по върховете на многоъгълник",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – изравняване на числа по върховете на многоъгълник",
+      "problemTypes": [
+        "B5",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Числата k, m, n са естествени и по-големи от 2. Във всеки връх на n-ъгълник е записано цяло число от интервала [0, m]. За един ход се избират две съседни числа и се увеличават с по 1. С дадена двойка върхове може да се извършва ход не повече от k пъти. При кои стойности на m, n, k е сигурно, че всички числа могат да се изравнят независимо от началните им стойности?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Точно при \\(n=2j+1\\) и \\(k\\ge mj\\).",
+      "solution": "Номерираме върховете поред от 1 до n. При четно n разликата между сумите на четните и нечетните позиции не се променя. Следователно при различни начални суми изравняването е невъзможно.\n\nНека n = 2j + 1. Изключваме последния връх и изваждаме от сбора на четните позиции сбора на нечетните сред първите 2j върха. Ако четните започват с m, а останалите с 0, разликата е mj. Намалява само при ход по (n, 1) и то с единица, а накрая трябва да е 0. Така k ≥ mj е необходимо.\n\nОбратно, за всяка двойка (i, i + 1) извършваме толкова хода, колкото е сборът на началните числа на позиции i + 2, i + 4, …, i + 2j, с индекси по модул n. Този сбор е най-много mj. Двете двойки през i добавят към числото му веднъж всяко друго начално число. Така във всеки връх получаваме общия първоначален сбор."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "JBMO-2021-SELECTION-1-01",
+      "paperId": "JBMO-2021-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Контролно № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2021/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5f647c69a3082f6b70f1006af28c4f0f8932f7df0931e2a97e4259748975c688"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2021/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ecdeb974bb267e3f42e7b4c7302a2b5e4974aa141a37e4ba8d44567bd0a3e350"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2021-SELECTION-1-02",
+      "paperId": "JBMO-2021-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Контролно № 1, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2021/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5f647c69a3082f6b70f1006af28c4f0f8932f7df0931e2a97e4259748975c688"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2021/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ecdeb974bb267e3f42e7b4c7302a2b5e4974aa141a37e4ba8d44567bd0a3e350"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2021-SELECTION-1-03",
+      "paperId": "JBMO-2021-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Контролно № 1, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2021/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5f647c69a3082f6b70f1006af28c4f0f8932f7df0931e2a97e4259748975c688"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2021/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ecdeb974bb267e3f42e7b4c7302a2b5e4974aa141a37e4ba8d44567bd0a3e350"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2021-SELECTION-1-04",
+      "paperId": "JBMO-2021-SELECTION-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Контролно № 1, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2021/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5f647c69a3082f6b70f1006af28c4f0f8932f7df0931e2a97e4259748975c688"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2021/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ecdeb974bb267e3f42e7b4c7302a2b5e4974aa141a37e4ba8d44567bd0a3e350"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2021-SELECTION-2-05",
+      "paperId": "JBMO-2021-SELECTION-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Контролно № 2, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2021/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5f647c69a3082f6b70f1006af28c4f0f8932f7df0931e2a97e4259748975c688"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2021/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ecdeb974bb267e3f42e7b4c7302a2b5e4974aa141a37e4ba8d44567bd0a3e350"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2021-SELECTION-2-06",
+      "paperId": "JBMO-2021-SELECTION-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Контролно № 2, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2021/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5f647c69a3082f6b70f1006af28c4f0f8932f7df0931e2a97e4259748975c688"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2021/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ecdeb974bb267e3f42e7b4c7302a2b5e4974aa141a37e4ba8d44567bd0a3e350"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2021-SELECTION-2-07",
+      "paperId": "JBMO-2021-SELECTION-2",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, Контролно № 2, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2021/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5f647c69a3082f6b70f1006af28c4f0f8932f7df0931e2a97e4259748975c688"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2021/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ecdeb974bb267e3f42e7b4c7302a2b5e4974aa141a37e4ba8d44567bd0a3e350"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2021-SELECTION-2-08",
+      "paperId": "JBMO-2021-SELECTION-2",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, Контролно № 2, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2021/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5f647c69a3082f6b70f1006af28c4f0f8932f7df0931e2a97e4259748975c688"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2021/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ecdeb974bb267e3f42e7b4c7302a2b5e4974aa141a37e4ba8d44567bd0a3e350"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "JBMO",
+  "year": 2013,
+  "problems": [
+    {
+      "id": "JBMO-2013-SELECTION-1-01",
+      "title": "Система с произведения на разлики",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – система с произведения на разлики",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши в реални числа системата\n\\[(x-y)(y-z)(z-x)=xyz,\\]\n\\[(x^3-y^3)(y^3-z^3)(z^3-x^3)=x^3y^3z^3,\\]\n\\[x+y+z=8.\\]",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всички пермутации на (8, 0, 0) и на (4, 4, 0).",
+      "solution": "Ако \\(xyz\\ne0\\), разделяме второто уравнение на първото и получаваме \\((x^2+xy+y^2)(y^2+yz+z^2)(z^2+zx+x^2)=x^2y^2z^2\\). Имаме \\(x^2+xy+y^2\\ge\\lvert xy\\rvert\\), понеже изразът е по-голям от xy и е поне −xy. Равенство е възможно само при x = −y. Същата оценка за другите два множителя показва, че равенството изисква \\(x=-y=z=-x\\), което е невъзможно при \\(xyz\\ne0\\).\n\nСледователно има поне една нула. От първото уравнение две числа са равни. От сбора 8 остават само посочените тройки и всички те са решения."
+    },
+    {
+      "id": "JBMO-2013-SELECTION-1-02",
+      "title": "Симетрали, пресичащи се върху ъглополовяща",
+      "type": "geometry",
+      "topic": "Планиметрия – симетрали, пресичащи се върху ъглополовяща",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Вътре в триъгълник ABC, върху ъглополовящата l от върха B, е взета точка M такава, че симетралите на отсечките AM и MC се пресичат върху l. Ако \\(s_{AM}\\cap AB=P\\) и \\(s_{CM}\\cap CB=N\\), докажете, че BP : BN = BA : BC.",
+      "responseType": "written",
+      "images": [],
+      "answer": "BP : BN = BA : BC.",
+      "solution": "Нека O е общата точка на симетралите. Тогава OA = OM = OC и O е на ъглополовящата от B и на симетралата на AC, т.е. в средата на дъгата AC срещу B. Симетралите OP и ON са и ъглополовящи на равнобедрените триъгълници AOM и COM. Понеже M е на отсечката BO, те разполовяват и ∠AOB и ∠BOC. По теоремата за ъглополовящата \\(BN/NC=BO/OC=BO/OA=BP/PA\\). Следователно \\(BN/BC=BP/BA\\), откъдето следва търсеното отношение."
+    },
+    {
+      "id": "JBMO-2013-SELECTION-1-03",
+      "title": "Триъгълници в изпъкнал десетоъгълник",
+      "type": "counting",
+      "topic": "Комбинации и разположения – триъгълници в изпъкнал десетоъгълник",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Начертах изпъкнал десетоъгълник и построих всичките му диагонали. Никои три от тях не минаха през една и съща точка. Колко триъгълника има на чертежа ми?",
+      "responseType": "written",
+      "images": [],
+      "answer": "2430 триъгълника.",
+      "solution": "Броим според броя върхове на триъгълника, които са върхове на десетоъгълника. При три такива върха имаме \\(\\binom{10}3=120\\) възможности. При два всяка четворка върхове определя четири триъгълника с третия връх в пресечната точка на двата диагонала, общо \\(4\\binom{10}4=840\\).\n\nПри един общ връх се използват пет върха на десетоъгълника. Във всяка такава петица от всеки връх излизат два диагонала на петоъгълника, които се пресичат от един диагонал между другите четири върха. Това дава \\(5\\binom{10}5=1260\\) триъгълника. За изцяло вътрешен триъгълник трите му страни лежат на три взаимно пресичащи се диагонала с шест различни края, т.е. на диагоналите между срещуположни върхове на избрания шестоъгълник. Те не минават през обща точка, затова дават \\(\\binom{10}6=210\\) триъгълника. Сборът е 2430."
+    },
+    {
+      "id": "JBMO-2013-SELECTION-1-04",
+      "title": "Произведение на три разлики, равно на сбор",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – произведение на три разлики, равно на сбор",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намислих естествено число A < 500 и цели числа k, m, n, за които \\(A=(k-m)(m-n)(n-k)=k+m+n\\). Намерете всички възможни стойности на A.",
+      "responseType": "written",
+      "images": [],
+      "answer": "54, 162, 324 и 432.",
+      "solution": "Ако k, m, n дават три различни остатъка по модул 3, сборът им се дели на 3, а произведението на разликите не се дели. Значи две числа дават еднакъв остатък, произведението се дели на 3 и от сбора следва, че и третото има същия остатък. Понеже A > 0, след циклична смяна можем да приемем \\(k<m<n\\). Нека \\(m-k=3a,\\ n-m=3b\\) за положителни цели a, b. Получаваме \\(A=27ab(a+b)\\), така че \\(ab(a+b)\\le18\\).\n\nДо размяна получаваме само (a, b) = (1, 1), (1, 2), (1, 3), (2, 2). Съответните стойности 54, 162, 324 и 432 се постигат от тройките (k, m, n) = (15, 18, 21), (50, 53, 59), (103, 106, 115), (138, 144, 150)."
+    },
+    {
+      "id": "JBMO-2013-SELECTION-2-05",
+      "title": "Сума от три дроби при сбор на променливите едно",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – сума от три дроби при сбор на променливите едно",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Ако x > 0, y > 0, z > 0 и x + y + z = 1, докажете, че \\(\\frac{x}{x+yz}+\\frac{y}{y+zx}+\\frac{z}{z+xy}\\le\\frac94\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Неравенството е изпълнено и равенство има точно при x = y = z = 1/3.",
+      "solution": "От \\(x+y+z=1\\) следва \\(x+yz=(x+y)(x+z)\\) и аналогично за другите знаменатели. След привеждане под общ знаменател сборът е \\(\\frac{2(x+y+z)(xy+xz+yz)}{(x+y)(y+z)(z+x)}\\). Умножаваме по положителния знаменател и по 4. Разликата \\(9(x+y)(y+z)(z+x)-8(x+y+z)(xy+xz+yz)\\) се разлага на \\(y(x-z)^2+z(y-x)^2+x(z-y)^2\\), което е неотрицателно и се анулира точно при x = y = z."
+    },
+    {
+      "id": "JBMO-2013-SELECTION-2-06",
+      "title": "Еднакви окръжности, допрени до лъчи",
+      "type": "geometry",
+      "topic": "Планиметрия – еднакви окръжности, допрени до лъчи",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Във вътрешността на ∠AOB = 90° е взета точка P. Построени са две еднакви окръжности \\(k(O_2)\\) и \\(k_1(O_1)\\) такива, че k се допира до лъчите OA и OP съответно в точките K и M, а \\(k_1\\) се допира до лъчите OB и OP съответно в точките N и Q. Правата \\(O_1M\\) пресича OA в T. Ако \\(O_2\\in KQ\\) и \\(QM:MO_1=q\\), намерете \\(QT:O_2O_1\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(\\sqrt{\\frac{2-2q^2+2q\\sqrt{1-q^2}+2\\sqrt{1-q^2}}{2-q^2+2q-2\\sqrt{1-q^2}}}\\).",
+      "solution": "Нека \\(MO_2=QO_1=r\\). Тези радиуси са успоредни и \\(MO_2QO_1\\) е успоредник. Така \\(MO_1\\parallel O_2Q\\perp OA\\), а \\(OTO_1N\\) е правоъгълник. Полагаме \\(MO_1=O_2Q=a\\), тогава MQ = aq. Понеже \\(OO_1\\) разполовява ∠BOP и \\(MO_1\\parallel OB\\), имаме \\(\\angle MOO_1=\\angle MO_1O\\), откъдето \\(OM=a=OK\\). Получаваме \\(O_1T=ON=OQ=a+aq\\), следователно MT = aq. От правоъгълния триъгълник \\(MO_2Q\\) намираме \\(r=a\\sqrt{1-q^2}\\).\n\nНека \\(s=r/a=\\sqrt{1-q^2}\\). В координати с начало O и оси OA и OB, измерени в единици a, точките са \\(T=(s,0),\\ M=(s,q),\\ O_1=(s,1+q),\\ O_2=(1,s),\\ Q=(1,1+s)\\). От колинеарността на O, M, Q и дължините OM и OQ следва \\(s(1+q)=1\\). Прилагаме Питагоровата теорема и получаваме \\(QT^2/a^2=(1-s)^2+(1+s)^2=2-2q^2+2qs+2s\\) и \\(O_1O_2^2/a^2=(1-s)^2+(1+q-s)^2=2-q^2+2q-2s\\). Делим и извличаме положителен корен."
+    },
+    {
+      "id": "JBMO-2013-SELECTION-2-07",
+      "title": "Между два последователни квадрата",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – между два последователни квадрата",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "За естествените числа k, m, n е в сила \\(n^4+2n^3+kn^2=m^2-1\\). Да се намерят най-малката възможна стойност на k и всички m, n при тази стойност на k.",
+      "responseType": "written",
+      "images": [],
+      "answer": "k = 4, m = 7, n = 2.",
+      "solution": "За k = 1, 2 или 3 имаме \\((n^2+n)^2<n^4+2n^3+kn^2+1<(n^2+n+1)^2\\), затова средният израз не е квадрат. За k = 4 той е строго между \\((n^2+n)^2\\) и \\((n^2+n+2)^2\\). Следователно е възможно само \\(m=n^2+n+1\\). След заместване получаваме \\(4n^2=3n^2+2n\\), т.е. n = 2, откъдето m = 7. Тези числа изпълняват равенството."
+    },
+    {
+      "id": "JBMO-2013-SELECTION-2-08",
+      "title": "Едноцветни хорди за жълтици",
+      "type": "logic",
+      "topic": "Комбинации и разположения – едноцветни хорди за жълтици",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Дадена е окръжност. Един разбойник отбелязва на нея 2013 различни точки, като може да използва 11 разноцветни молива. После Пипи свързва двойки отбелязани едноцветни точки чрез отсечки, които нямат общи точки (дори крайни) помежду си. Накрая разбойникът плаща на Пипи по една жълтица за всяка построена отсечка. Колко жълтици гарантирано ще спечели Пипи, ако и двамата играят оптимално?",
+      "responseType": "written",
+      "images": [],
+      "answer": "182 жълтици.",
+      "solution": "Двата най-често срещани цвята дават общо поне \\(2\\cdot2013/11=366\\) точки. Избираме 365 от тях. Сред нечетен брой точки по окръжност в два цвята винаги има две съседни едноцветни, защото цветовете не могат да се редуват циклично. Свързваме ги и ги отделяме. Отсечката не пресича хорди между оставащите точки. Повтаряме до една точка и получаваме 182 хорди.\n\nРазбойникът може да повтаря циклично 11-те цвята. За \\(11n\\) такива точки ще докажем по индукция, че хордите са най-много n − 1. При n = 1 няма хорда. Ако има хорди, избираме между всички дъги, отрязани от тях, такава с най-малко вътрешни точки. Нито една вътрешна точка не е използвана, иначе има по-къса дъга или пресичане. Изтриваме тези точки и единия край на хордата. Премахнатите точки са положителен брой цели блокове от по 11 и остава същата циклична подредба. По индукция има най-много n − 2 останали хорди, т.е. общо най-много n − 1. При n = 183 получаваме търсената граница."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "JBMO-2013-SELECTION-1-01",
+      "paperId": "JBMO-2013-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Контролно № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2013/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90c2bd6d44830cd4ea1bdceca66fc78ae484bd92d1c89d18b7e1272461a52afa"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2013/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "641dfd16c61ca4ea4e07a9a836a72e175903a676011e53e6760f61655b55789e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2013-SELECTION-1-02",
+      "paperId": "JBMO-2013-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Контролно № 1, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2013/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90c2bd6d44830cd4ea1bdceca66fc78ae484bd92d1c89d18b7e1272461a52afa"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2013/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "641dfd16c61ca4ea4e07a9a836a72e175903a676011e53e6760f61655b55789e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2013-SELECTION-1-03",
+      "paperId": "JBMO-2013-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Контролно № 1, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2013/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90c2bd6d44830cd4ea1bdceca66fc78ae484bd92d1c89d18b7e1272461a52afa"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2013/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "641dfd16c61ca4ea4e07a9a836a72e175903a676011e53e6760f61655b55789e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2013-SELECTION-1-04",
+      "paperId": "JBMO-2013-SELECTION-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Контролно № 1, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2013/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90c2bd6d44830cd4ea1bdceca66fc78ae484bd92d1c89d18b7e1272461a52afa"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2013/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "641dfd16c61ca4ea4e07a9a836a72e175903a676011e53e6760f61655b55789e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2013-SELECTION-2-05",
+      "paperId": "JBMO-2013-SELECTION-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Контролно № 2, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2013/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90c2bd6d44830cd4ea1bdceca66fc78ae484bd92d1c89d18b7e1272461a52afa"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2013/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "641dfd16c61ca4ea4e07a9a836a72e175903a676011e53e6760f61655b55789e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2013-SELECTION-2-06",
+      "paperId": "JBMO-2013-SELECTION-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Контролно № 2, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2013/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90c2bd6d44830cd4ea1bdceca66fc78ae484bd92d1c89d18b7e1272461a52afa"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2013/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "641dfd16c61ca4ea4e07a9a836a72e175903a676011e53e6760f61655b55789e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2013-SELECTION-2-07",
+      "paperId": "JBMO-2013-SELECTION-2",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, Контролно № 2, № 7, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2013/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90c2bd6d44830cd4ea1bdceca66fc78ae484bd92d1c89d18b7e1272461a52afa"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2013/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "641dfd16c61ca4ea4e07a9a836a72e175903a676011e53e6760f61655b55789e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2013-SELECTION-2-08",
+      "paperId": "JBMO-2013-SELECTION-2",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, Контролно № 2, № 8, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2013/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90c2bd6d44830cd4ea1bdceca66fc78ae484bd92d1c89d18b7e1272461a52afa"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2013/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "641dfd16c61ca4ea4e07a9a836a72e175903a676011e53e6760f61655b55789e"
+        }
+      ]
+    }
+  ]
+}

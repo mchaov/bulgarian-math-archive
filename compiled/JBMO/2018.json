@@ -1,0 +1,353 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "JBMO",
+  "year": 2018,
+  "problems": [
+    {
+      "id": "JBMO-2018-SELECTION-1-01",
+      "title": "Диагонал на четириъгълник по два ъгъла",
+      "type": "geometry",
+      "topic": "Планиметрия – диагонал на четириъгълник по два ъгъла",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В четириъгълник ABCD имаме ∠BAD = 100°, ∠BCD = 130° и AB = AD = 1 см. Намерете дължината на диагонала AC на четириъгълника.",
+      "responseType": "written",
+      "images": [],
+      "answer": "AC = 1 см.",
+      "solution": "От страната на A спрямо BD построяваме равнобедрен триъгълник A₁BD с основа BD и ∠BA₁D = 50°. Точките A₁, B, C, D лежат на окръжност, защото срещуположните ъгли при A₁ и C имат сбор 180°. Центърът е A, понеже AB = AD и ∠BAD = 100° е два пъти вписания ъгъл срещу същата дъга. Следователно AC е радиус и е 1 см."
+    },
+    {
+      "id": "JBMO-2018-SELECTION-1-02",
+      "title": "Строга оценка чрез средноаритметично",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – строга оценка чрез средноаритметично",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Докажете, че ако \\(a,b>0\\), то \\[\\frac{a^2+b^2}{2a^5b^5}+\\frac{81a^2b^2}{4}+9ab>18.\\]",
+      "responseType": "written",
+      "images": [],
+      "answer": "Неравенството е строго за всички положителни a и b.",
+      "solution": "От \\(a^2+b^2\\ge2ab\\) първата дроб е поне \\(1/(a^4b^4)\\). Прилагаме двукратно неравенството между средноаритметично и средногеометрично \\[\\frac1{a^4b^4}+\\frac{81a^2b^2}4\\ge\\frac9{ab},\\qquad \\frac9{ab}+9ab\\ge18.\\] В първата оценка тук равенство изисква \\((ab)^3=2/9\\), а във втората \\(ab=1\\). Те не са съвместими и затова общото неравенство е строго."
+    },
+    {
+      "id": "JBMO-2018-SELECTION-1-03",
+      "title": "Многочлен и произведение на последователни числа",
+      "type": "arithmetic",
+      "topic": "Алгебрични изрази – многочлен и произведение на последователни числа",
+      "problemTypes": [
+        "E1",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички естествени числа n, за които числото \\(n^6+5n^3+4n+116\\) е произведение на две или повече последователни естествени числа.",
+      "responseType": "written",
+      "images": [],
+      "answer": "n = 3.",
+      "solution": "Нека \\(P=n^6+5n^3+4n+116\\). По модул 5 имаме \\(P\\equiv n^2+4n+6\\equiv(n+2)^2+2\\), което никога не е 0. Така множителите са най-много четири.\n\nПри четири множителя \\(P=a(a+1)(a+2)(a+3)\\) получаваме \\(P+1=(a^2+3a+1)^2\\). Но при \\(n\\ge6\\) чрез разкриване на скоби намираме \\((n^3+2)^2<P+1<(n^3+3)^2\\). При n от 1 до 5 пряка проверка също не дава квадрат.\n\nЗа три множителя трябва \\(P=a^3-a\\). При \\(n\\ge4\\) обаче \\((n^2)^3-n^2<P<(n^2+1)^3-(n^2+1)\\), а при n = 1, 2, 3 проверката отново изключва такава възможност.\n\nПри два множителя \\(P=a(a+1)\\) трябва \\(4P+1=(2a+1)^2\\). За \\(n\\ge6\\) имаме \\((2n^3+5)^2<4P+1<(2n^3+6)^2\\). От по-малките n само n = 3 дава квадрат \\(63^2\\) и действително P = 992 = 31 · 32."
+    },
+    {
+      "id": "JBMO-2018-SELECTION-1-04",
+      "title": "Оцветяване на безкрайна квадратна таблица",
+      "type": "logic",
+      "topic": "Комбинации и разположения – оцветяване на безкрайна квадратна таблица",
+      "problemTypes": [
+        "D2",
+        "C4"
+      ],
+      "isWordProblem": false,
+      "statement": "Всяко поле на безкрайна (във всички посоки) квадратна таблица е оцветено в един от n дадени цвята. Полетата във всеки правоъгълник 2 × 3 (и 3 × 2) са в 6 различни цвята. Намерете най-малката възможна стойност на n.",
+      "responseType": "written",
+      "images": [],
+      "answer": "8.",
+      "solution": "Означаваме координатите като (2i + u, 2j + v), където u и v са 0 или 1. За цвят вземаме тройката от u, v и четността на i + j. Така използваме осем цвята. Във всеки правоъгълник 2 × 3 или 3 × 2 две различни полета с еднакви u и v се различават с 2 в едната координата, затова четността на i + j ги разделя.\n\nДа допуснем, че седем цвята стигат. Шестте полета на правоъгълник 2 × 3 заедно с полето над средата му са по двойки в някой от двата типа правоъгълници. Всичките седем цвята са нужни. Същото е вярно, ако допълнителното поле е под средата му. Значи полетата над и под средата са едноцветни. Така оцветяването има период 3 по височина и аналогично по ширина. За всеки две различни двойки остатъци по модул 3 има представители със съответни координати, различаващи се най-много с 1. Тези представители са разноцветни, следователно биха трябвали поне 9 цвята. Получихме противоречие."
+    },
+    {
+      "id": "JBMO-2018-SELECTION-2-05",
+      "title": "Минимален сбор на четири разстояния",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – минимален сбор на четири разстояния",
+      "problemTypes": [
+        "E2",
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "За всеки две реални числа a, b означаваме \\(f(a,b)=\\sqrt{a^2+b^2+26a+86b+2018}\\). Намерете най-малката стойност на израза \\(f(a,b)+f(a,-b)+f(-a,b)+f(-a,-b)\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(4\\sqrt{2018}\\), при a = b = 0.",
+      "solution": "Имаме \\(f(a,b)=\\sqrt{(13+a)^2+(43+b)^2}\\). Това е дължината на вектора \\((13+a,43+b)\\). Векторът за \\(f(-a,-b)\\) го допълва до \\((26,86)\\). По неравенството на триъгълника сумата на дължините им е поне \\(2\\sqrt{2018}\\). Другите два вектора дават същата оценка. Така сборът е поне \\(4\\sqrt{2018}\\). Равенството изисква колинеарност и при двете двойки, т.е. \\(43a=13b\\) и \\(43a=-13b\\). Следователно a = b = 0, когато минимумът действително се достига."
+    },
+    {
+      "id": "JBMO-2018-SELECTION-2-06",
+      "title": "Ъглополовяща и симетрия спрямо среда на страна",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – ъглополовяща и симетрия спрямо среда на страна",
+      "problemTypes": [
+        "C2",
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е △ABC с ъглополовяща AA₁. Точка P лежи на отсечката AA₁. Точка M е среда на страната BC. Точка Q е върху правата PM, като M е среда и на отсечката PQ. Правата BQ пресича правата AC в точка D. Правата CQ пресича правата AB в точка E. Докажете, че CD = BE.",
+      "responseType": "written",
+      "images": [],
+      "answer": "CD = BE.",
+      "solution": "Пишем \\(S_{XYZ}\\) за лицето на триъгълника XYZ. Понеже M е среда на PQ, имаме \\(S_{BEP}+S_{BEQ}=2S_{BEM}\\), а от това, че M е среда и на BC, получаваме \\(2S_{BEM}=S_{BEC}\\). Следователно \\(S_{BEP}=S_{BEC}-S_{BEQ}=S_{BCQ}\\). Аналогично \\(S_{CDP}=S_{BCD}-S_{QCD}=S_{BCQ}\\). Двете равни лица имат равни височини от P към AB и AC, защото P е на ъглополовящата. Затова BE = CD."
+    },
+    {
+      "id": "JBMO-2018-SELECTION-2-07",
+      "title": "Разлагане на произведение от три цели числа",
+      "type": "arithmetic",
+      "topic": "Алгебрични изрази – разлагане на произведение от три цели числа",
+      "problemTypes": [
+        "E1",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички двойки цели числа x, y, за които \\(x^2(y-1)+x=y^2(x-1)+y+30\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "(7, 2), (7, 6), (0, −5), (0, 6), (−4, −5), (−4, 2), (6, 3), (6, 4), (−2, 3), (−2, −4), (−1, −4) и (−1, 4).",
+      "solution": "След прехвърляне и разлагане получаваме (x − 1)(y − 1)(x − y) = 30. Нека u = y − 1, v = x − y. Тогава uv(u + v) = 30. Като проверим разлаганията на 30 на три положителни множителя, само при 1, 5, 6 и 2, 3, 5 най-големият е сума на другите два. За u и v получаваме двойките (1, 5), (−6, 5), (−6, 1), (2, 3), (2, −5), (−5, 3) и техните размени. Заместването x = 1 + u + v и y = 1 + u дава посочените дванадесет решения."
+    },
+    {
+      "id": "JBMO-2018-SELECTION-2-08",
+      "title": "Цели сборове от избрани реални числа",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – цели сборове от избрани реални числа",
+      "problemTypes": [
+        "E2",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са реални числа \\(a_1\\le a_2\\le a_3\\le\\ldots\\le a_{672}\\), такива че \\(a_1+a_2+a_3+\\ldots+a_{672}=2018\\). За всяко естествено \\(n\\le672\\) съществуват n от тези числа, чийто сбор е цяло число. Коя е най-малката възможна стойност на \\(a_{672}\\)?",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(3+\\frac{1}{224}\\).",
+      "solution": "Избираме 224 числа, равни на 3, и 448 числа, равни на \\(3+1/224\\). Сборът е 2018. Представяме \\(n=224q+r\\) с \\(0\\le q\\le2\\) и \\(1\\le r\\le224\\). Избираме r тройки и 224q числа от втория вид, с което получаваме цял сбор.\n\nАко \\(a_{672}<3+1/224\\), по условие има 224 числа с цял сбор, по-малък от \\(224(3+1/224)=673\\), т.е. най-много 672. Сборът на останалите е под \\(448(3+1/224)=1346\\). Така общият сбор би бил под 2018, което е невъзможно."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "JBMO-2018-SELECTION-1-01",
+      "paperId": "JBMO-2018-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Контролно № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2018/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "943b21acdac1a1636da6c6e4aff810e8c3210ed91b39d52be67c7cff4986b26d"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2018/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2ba78907c349fce123f1005e3b0ae5b1d0195610fc0d4030b150c73f2c319e2e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2018-SELECTION-1-02",
+      "paperId": "JBMO-2018-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Контролно № 1, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2018/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "943b21acdac1a1636da6c6e4aff810e8c3210ed91b39d52be67c7cff4986b26d"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2018/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2ba78907c349fce123f1005e3b0ae5b1d0195610fc0d4030b150c73f2c319e2e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2018-SELECTION-1-03",
+      "paperId": "JBMO-2018-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Контролно № 1, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2018/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "943b21acdac1a1636da6c6e4aff810e8c3210ed91b39d52be67c7cff4986b26d"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2018/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2ba78907c349fce123f1005e3b0ae5b1d0195610fc0d4030b150c73f2c319e2e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2018-SELECTION-1-04",
+      "paperId": "JBMO-2018-SELECTION-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Контролно № 1, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2018/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "943b21acdac1a1636da6c6e4aff810e8c3210ed91b39d52be67c7cff4986b26d"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2018/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2ba78907c349fce123f1005e3b0ae5b1d0195610fc0d4030b150c73f2c319e2e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2018-SELECTION-2-05",
+      "paperId": "JBMO-2018-SELECTION-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Контролно № 2, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2018/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "943b21acdac1a1636da6c6e4aff810e8c3210ed91b39d52be67c7cff4986b26d"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2018/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2ba78907c349fce123f1005e3b0ae5b1d0195610fc0d4030b150c73f2c319e2e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2018-SELECTION-2-06",
+      "paperId": "JBMO-2018-SELECTION-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Контролно № 2, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2018/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "943b21acdac1a1636da6c6e4aff810e8c3210ed91b39d52be67c7cff4986b26d"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2018/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2ba78907c349fce123f1005e3b0ae5b1d0195610fc0d4030b150c73f2c319e2e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2018-SELECTION-2-07",
+      "paperId": "JBMO-2018-SELECTION-2",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, Контролно № 2, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2018/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "943b21acdac1a1636da6c6e4aff810e8c3210ed91b39d52be67c7cff4986b26d"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2018/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2ba78907c349fce123f1005e3b0ae5b1d0195610fc0d4030b150c73f2c319e2e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2018-SELECTION-2-08",
+      "paperId": "JBMO-2018-SELECTION-2",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, Контролно № 2, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2018/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "943b21acdac1a1636da6c6e4aff810e8c3210ed91b39d52be67c7cff4986b26d"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2018/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2ba78907c349fce123f1005e3b0ae5b1d0195610fc0d4030b150c73f2c319e2e"
+        }
+      ]
+    }
+  ]
+}

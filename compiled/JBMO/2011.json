@@ -1,0 +1,363 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "JBMO",
+  "year": 2011,
+  "problems": [
+    {
+      "id": "JBMO-2011-SELECTION-1-01",
+      "title": "Строга оценка на произведение",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – строга оценка на произведение",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че ако a, b са реални числа, за които \\(a^2+b^2=2011\\), то\n\\[\\left(\\frac a{\\sqrt{2011}}+\\frac b{\\sqrt{2012}}\\right)\\left(\\frac a{\\sqrt{2012}}+\\frac b{\\sqrt{2011}}\\right)<\\frac{4023}{2012}.\\]",
+      "responseType": "written",
+      "images": [],
+      "answer": "Неравенството е строго за всяка допустима двойка.",
+      "solution": "По неравенството на Коши–Шварц квадратът на всеки множител е най-много \\((a^2+b^2)(1/2011+1/2012)=4023/2012\\). За равенство в първата оценка трябва \\(2011a^2=2012b^2\\), а във втората \\(2012a^2=2011b^2\\). Двете условия са несъвместими, защото a и b не са едновременно нула. Следователно дори абсолютната стойност на произведението е по-малка от дадената граница."
+    },
+    {
+      "id": "JBMO-2011-SELECTION-1-02",
+      "title": "Симетрали на отсечки между две окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – симетрали на отсечки между две окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е △ADC със страна AC = 1 и окръжности \\(k_1(A)\\) и \\(k_2(C)\\), които се пресичат в точка D. Произволна права през D пресича за втори път окръжностите съответно в точките M и N.\nа) Докажете, че симетралите на отсечките MN имат обща точка.\nб) Определете най-голямата възможна дължина на отсечката MN.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Общата точка е средата на отсечката между диаметрално противоположните на D точки в двете окръжности. б) 2.",
+      "solution": "Нека \\(DA_1\\) и \\(DC_1\\) са диаметри на двете окръжности. Тъй като вписаните ъгли над диаметър са прави, M и N са ортогоналните проекции на \\(A_1\\) и \\(C_1\\) върху избраната права. Тогава средата на \\(A_1C_1\\) се проектира в средата на MN, следователно лежи на симетралата ѝ. Тази точка е постоянна.\n\nХомотетията с център D и коефициент 2 преобразува AC в \\(A_1C_1\\), така че \\(MN\\le A_1C_1=2AC=2\\). Равенство се получава при MN ∥ AC."
+    },
+    {
+      "id": "JBMO-2011-SELECTION-1-03",
+      "title": "Сума на дроби със степени на две",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – сума на дроби със степени на две",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички тройки от цели положителни числа \\((x,y,z)\\), за които е вярно равенството \\(\\frac{x}{2^x}+\\frac{y}{2^y}=\\frac{z}{2^z}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "(5, 6, 4), (6, 5, 4), (4, 4, 1) и (4, 4, 2).",
+      "solution": "Нека \\(f(n)=n/2^n\\). Имаме \\(f(1)=f(2)=1/2\\) и f строго намалява за \\(n\\ge2\\), понеже \\(f(n)-f(n+1)=(n-1)/2^{n+1}\\). Следователно x и y са по-големи от z. За \\(z\\ge4\\) имаме \\(2f(z+1)>f(z)\\) и \\(f(z)-f(z+1)-f(z+2)=(z-4)/2^{z+2}\\). Ако x и y не са и двете \\(z+1\\), сборът им по f е най-много \\(f(z+1)+f(z+2)\\). Така остава само z = 4 с x и y равни на 5 и 6 в някакъв ред.\n\nПри \\(z\\le3\\) нека \\(x\\ge y\\). Тогава \\(f(y)\\ge f(z)/2\\ge3/16\\), откъдето \\(3\\le y\\le4\\). За y = 3 би трябвало \\(f(x)=1/8\\), което е между \\(f(5)\\) и \\(f(6)\\). За y = 4 получаваме \\(f(x)=1/8\\) или \\(1/4\\), така че x = 4 и z = 1 или 2."
+    },
+    {
+      "id": "JBMO-2011-SELECTION-1-04",
+      "title": "Стратегия за достигане на оцветено поле",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – стратегия за достигане на оцветено поле",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "В квадратна таблица 5 × 5 отначало всички полета са празни, като едно от тях е оцветено. Двама играчи, X и O, правят ходове, редувайки се. Който е на ход, поставя името си в незаето поле на таблицата, съседно (по страна или връх) на последното заето поле. Пръв е X, като при първия си ход може да играе в произволно неоцветено поле. Ако някой не може да играе, играта приключва с победа на другия. Ако някой постави знака си в оцветеното поле, той печели и играта приключва. Кой ще спечели при правилна игра? (Отговорът може да зависи от позицията на оцветеното поле.)",
+      "responseType": "written",
+      "images": [],
+      "answer": "Ако оцветеното поле е на края на таблицата, печели X. Ако е вътрешно, печели O.",
+      "solution": "Опасни са оцветеното поле и съседите му. При ход в неоцветено опасно поле противникът печели веднага. Ако оцветеното поле е на горния край, опасният блок заема две редици. Останалите полета в тези редици се сдвояват по вертикала. В трите долни редици сдвояваме две цели редици по вертикала, а в последната образуваме две хоризонтални двойки и оставяме едно поле. X започва от него и на всеки безопасен ход на O отговаря с другото поле на същата двойка. Така винаги има ход и печели. Другите краища са симетрични.\n\nПри вътрешно оцветено поле остават 16 безопасни полета. Ако опасният блок 3 × 3 е в ъгъла, остатъкът е от правоъгълници 3 × 2 и 2 × 5, а ако е в центъра, получаваме пръстен. И в двата случая сдвояваме съседни полета. При блок в първите три редици и средните три стълба сдвояваме по вертикала първите четири полета в крайните стълбове. Остават 3 полета в четвъртата и 5 в петата редица. В петата сдвояваме полетата отляво и отдясно на средното, а средното с полето в стълб 4 на четвъртата редица по диагонал. Последните две полета са съседни. Сега O печели, като отговаря с другото поле на двойката."
+    },
+    {
+      "id": "JBMO-2011-SELECTION-2-05",
+      "title": "Граници на сума от три дроби",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – граници на сума от три дроби",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека x, y, z са неотрицателни числа със сбор 3. Да се намерят най-малката и най-голямата стойности на израза \\(A=\\frac1{(x+3)(y+3)}+\\frac1{(y+3)(z+3)}+\\frac1{(z+3)(x+3)}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Минимум 3/16 при x = y = z = 1 и максимум 2/9 при (3, 0, 0) и пермутациите му.",
+      "solution": "Нека \\(u=x+3,\\ v=y+3,\\ w=z+3\\). Тогава \\(u+v+w=12\\) и \\(A=12/(uvw)\\). По неравенството между средното аритметично и средното геометрично \\(uvw\\le4^3=64\\), с равенство при \\(u=v=w=4\\). От друга страна, \\(uvw=27+9(x+y+z)+3(xy+yz+zx)+xyz\\ge54\\), с равенство, когато две от числата x, y, z са нула. Така \\(3/16\\le A\\le2/9\\)."
+    },
+    {
+      "id": "JBMO-2011-SELECTION-2-06",
+      "title": "Отсечка и лице в квадрат",
+      "type": "geometry",
+      "topic": "Планиметрия – отсечка и лице в квадрат",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Върху страните AB и CD на квадрат ABCD със страна 6 см са взети съответно точки M и N. Отсечките AN и DM се пресичат в точка P, а отсечките BN и CM в точка Q. Намерете най-малката възможна дължина на PQ и най-голямото възможно лице на NPMQ.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2011-SELECTION-2-06.png",
+          "role": "solution",
+          "width": 441,
+          "height": 452,
+          "alt": "Квадратът ABCD с отсечките през M и N, пресечните точки P и Q и проекциите им."
+        }
+      ],
+      "answer": "Най-малката дължина е 3 см, а най-голямото лице е 9 см². Достигат се при AM = DN.",
+      "solution": "Нека S е лицето на NPMQ. От AB ∥ CD следва \\(S_{MPN}=S_{APD}\\), тъй като триъгълниците AMD и AMN имат равни лица и обща част AMP. Аналогично \\(S_{MNQ}=S_{BCQ}\\). От отношенията на лицата при общи височини получаваме \\(S_{AMP}/S_{MNP}=MP/PD=S_{MNP}/S_{PND}\\). Следователно \\(S_{AMP}+S_{PDN}\\ge2S_{MPN}\\). Аналогично \\(S_{BQM}+S_{QCN}\\ge2S_{QMN}\\).\n\nЧетирите крайни триъгълника имат сбор на лицата поне 2S, а останалите части на квадрата имат общо лице 2S. Значи \\(4S\\le36\\). Лицата на APD и BCQ са равни на 3 по съответните разстояния от P до AD и от Q до BC. Сборът на тези разстояния е \\(S/3\\le3\\), затова проекцията на PQ върху AB е поне 6 − 3 = 3 см. При AM = DN точките P и Q са средите на съответните диагонали в двата правоъгълника AMND и MBCN, така че PQ = 3 см и S = 9 см².",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2011-SELECTION-2-06.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2011-SELECTION-2-07",
+      "title": "Най-малка положителна добавка в уравнение",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – най-малка положителна добавка в уравнение",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери най-малкото цяло положително число k, за което уравнението \\(\\frac{x^2}{y}+\\frac{y^2}{x}=x+y+k\\) има решение в естествени числа. За намереното k да се реши даденото уравнение в естествени числа.",
+      "responseType": "written",
+      "images": [],
+      "answer": "k = 3 с решения (4, 2) и (2, 4).",
+      "solution": "Умножаваме с xy и разлагаме до \\((x+y)(x-y)^2=kxy\\), така че \\(x\\ne y\\). Пишем \\(x=du,\\ y=dv\\), където u и v са взаимно прости. Тогава \\(d(u+v)(u-v)^2=kuv\\). Понеже и u, и v са взаимно прости с \\(u+v\\) и \\(u-v\\), произведението uv дели d. Значи \\(k=\\frac d{uv}(u+v)(u-v)^2\\ge3\\), тъй като u и v са различни положителни числа. За равенство трябва d = uv и u, v да са 1 и 2 в произволен ред. Получаваме двете решения, които изпълняват уравнението."
+    },
+    {
+      "id": "JBMO-2011-SELECTION-2-08",
+      "title": "Летища с три преки връзки",
+      "type": "logic",
+      "topic": "Графи и мрежи – летища с три преки връзки",
+      "problemTypes": [
+        "D5"
+      ],
+      "isWordProblem": true,
+      "statement": "В една държава има n летища. От всяко летище има (двупосочни) авиолинии към точно три други летища. От всяко летище може да се отиде до всяко друго с не повече от едно прекачване. Да се намерят всички възможни стойности на n.",
+      "responseType": "written",
+      "images": [],
+      "answer": "4, 6, 8 и 10.",
+      "solution": "От дадено летище са достъпни три летища директно и най-много още по две през всяко от тях. Значи \\(4\\le n\\le1+3+6=10\\). Всяка линия се брои от двата си края, така че 3n е четно. За \\(n=2k\\) при k = 2, 3 или 4 подреждаме летищата в кръг и свързваме всяко със съседите му и с диаметрално срещуположното. От i достигаме с най-много два полета номерата \\(i\\pm1,i\\pm2,i+k,i+k\\pm1\\) по модул n, т.е. всички останали.\n\nЗа 10 летища избираме \\(A_i,B_i\\) с индекси по модул 5. Свързваме всяко \\(A_i\\) с \\(A_{i\\pm1}\\) и \\(B_i\\), а всяко \\(B_i\\) с \\(B_{i\\pm2}\\) и \\(A_i\\). Всяка група образува петцикъл. Между групите при разлика на индексите ±1 използваме ребро от първия цикъл, при ±2 – от втория, и една връзка между групите. Така и този пример изпълнява условията."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "JBMO-2011-SELECTION-1-01",
+      "paperId": "JBMO-2011-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Контролно № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2011/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "38680a1f5d3d3ccafb7918a1e82d7684c7642733522a139ecbc43bdd3f985a8a"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2011/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f88653df6ac00f5b7a2ff6bbe706a00903525928d2bfa65cac9846be32bf68f8"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2011-SELECTION-1-02",
+      "paperId": "JBMO-2011-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Контролно № 1, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2011/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "38680a1f5d3d3ccafb7918a1e82d7684c7642733522a139ecbc43bdd3f985a8a"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2011/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f88653df6ac00f5b7a2ff6bbe706a00903525928d2bfa65cac9846be32bf68f8"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2011-SELECTION-1-03",
+      "paperId": "JBMO-2011-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Контролно № 1, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2011/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "38680a1f5d3d3ccafb7918a1e82d7684c7642733522a139ecbc43bdd3f985a8a"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2011/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f88653df6ac00f5b7a2ff6bbe706a00903525928d2bfa65cac9846be32bf68f8"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2011-SELECTION-1-04",
+      "paperId": "JBMO-2011-SELECTION-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Контролно № 1, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2011/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "38680a1f5d3d3ccafb7918a1e82d7684c7642733522a139ecbc43bdd3f985a8a"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2011/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f88653df6ac00f5b7a2ff6bbe706a00903525928d2bfa65cac9846be32bf68f8"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2011-SELECTION-2-05",
+      "paperId": "JBMO-2011-SELECTION-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Контролно № 2, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2011/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "38680a1f5d3d3ccafb7918a1e82d7684c7642733522a139ecbc43bdd3f985a8a"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2011/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f88653df6ac00f5b7a2ff6bbe706a00903525928d2bfa65cac9846be32bf68f8"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2011-SELECTION-2-06",
+      "paperId": "JBMO-2011-SELECTION-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Контролно № 2, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2011/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "38680a1f5d3d3ccafb7918a1e82d7684c7642733522a139ecbc43bdd3f985a8a"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2011/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f88653df6ac00f5b7a2ff6bbe706a00903525928d2bfa65cac9846be32bf68f8"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2011-SELECTION-2-07",
+      "paperId": "JBMO-2011-SELECTION-2",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, Контролно № 2, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2011/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "38680a1f5d3d3ccafb7918a1e82d7684c7642733522a139ecbc43bdd3f985a8a"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2011/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f88653df6ac00f5b7a2ff6bbe706a00903525928d2bfa65cac9846be32bf68f8"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2011-SELECTION-2-08",
+      "paperId": "JBMO-2011-SELECTION-2",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, Контролно № 2, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2011/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "38680a1f5d3d3ccafb7918a1e82d7684c7642733522a139ecbc43bdd3f985a8a"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2011/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f88653df6ac00f5b7a2ff6bbe706a00903525928d2bfa65cac9846be32bf68f8"
+        }
+      ]
+    }
+  ]
+}

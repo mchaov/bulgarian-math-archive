@@ -1,0 +1,347 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "JBMO",
+  "year": 2009,
+  "problems": [
+    {
+      "id": "JBMO-2009-SELECTION-1-01",
+      "title": "Цяла част на частно",
+      "type": "algebra",
+      "topic": "Функции и графики – цяла част на частно",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "За всяко реално число x бележим с ⌊x⌋ най-голямото цяло число, което не надхвърля x. Ако x ≠ 0, ще бележим @x = ⌊x⌋/x.\nа) Да се определят всички възможни стойности на ⌊@x⌋.\nб) Да се докаже, че ако x ≥ 1, то 2 ≤ @x + 1/(@x) < 2,5.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Всички неотрицателни цели числа. б) За x ≥ 1 е изпълнено 2 ≤ @x + 1/(@x) < 2,5.",
+      "solution": "а) При x > 0 е изпълнено ⌊x⌋ ≥ 0, а при x < 0 имаме ⌊x⌋ < 0. Значи ⌊@x⌋ е неотрицателно цяло число. Стойност 0 се получава за x = 1/2, а всяко цяло n ≥ 1 се получава за x = −1/n.\nб) Нека y = @x. При x ≥ 1 от ⌊x⌋ ≤ x < ⌊x⌋ + 1 ≤ 2⌊x⌋ следва 1/2 < y ≤ 1. Двете неравенства след умножение по y са равносилни съответно на (y − 1)² ≥ 0 и (2y − 1)(y − 2) < 0. И двете са изпълнени."
+    },
+    {
+      "id": "JBMO-2009-SELECTION-1-02",
+      "title": "Проекция на точка от външната ъглополовяща",
+      "type": "geometry",
+      "topic": "Планиметрия – проекция на точка от външната ъглополовяща",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е триъгълникът ABC, в който AB > AC. Ъглополовящата на външния ъгъл при върха A пресича описаната около △ABC окръжност в точката E. Нека EF ⟂ AB, F ∈ AB. Да се докаже, че AF = (AB − AC)/2.",
+      "responseType": "written",
+      "images": [],
+      "answer": "AF = (AB − AC)/2",
+      "solution": "Нека D е симетричната на A точка спрямо F. Тогава AE = ED. Означаваме с G втората пресечна точка на DE с окръжността и с P точка от CA отвъд A. Имаме ∠BGE = ∠BAE = ∠ADE = ∠BDG, откъдето BG = BD. От друга страна ∠GEA = 180° − 2∠EAD = 180° − ∠PAD = ∠BAC. Следователно дъгите GA и BC са равни, а оттук и хордите BG и CA са равни. Така AB − AC = AB − BG = AB − BD = AD = 2AF."
+    },
+    {
+      "id": "JBMO-2009-SELECTION-1-03",
+      "title": "Произведение на цифрите",
+      "type": "arithmetic",
+      "topic": "Цифри и разряди – произведение на цифрите",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Произведението от цифрите на естественото число n е равно на n² − 42n + 440. Да се намери n.",
+      "responseType": "written",
+      "images": [],
+      "answer": "18 и 24",
+      "solution": "Нека p(n) е произведението на цифрите. Тогава p(n) ≤ n. За едноцифрено число има равенство, а при дописване на цифра d към положително m получаваме p(10m + d) = d·p(m) ≤ 9m < 10m + d. Следователно (n − 22)(n − 20) ≤ n и е достатъчно да се проверят числата от 16 до 26. Посочените в официалното решение числа дават съответно 1·8 = (18 − 22)(18 − 20) = 8 и 2·4 = (24 − 22)(24 − 20) = 8."
+    },
+    {
+      "id": "JBMO-2009-SELECTION-1-04",
+      "title": "Орехи в синята кутия",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – орехи в синята кутия",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "В редица са поставени празни кутии, последователно номерирани с 1, 2, …, 2009. Една от кутиите е синя, а останалите – бели. Всеки ден била избирана една кутия и бил добавян по орех в нея и в съседните ѝ кутии. След време в белите кутии имало по 9 ореха, а в синята броят им бил друг. Кои са възможните позиции на синята кутия и какъв може да е бил броят на орехите в нея?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всяка позиция 3k за 1 ≤ k ≤ 669 и всеки цял брой орехи от 0 до 18 без 9.",
+      "solution": "На всеки ход в класовете позиции 1 и 2 по модул 3 се добавя по един орех, а в клас 0 най-много един. Първите два класа са с по 670 кутии и еднакви сборове, затова синята е на позиция 3k. В третия клас кутиите са 669, значи броят b на орехите в синята кутия е най-много 2·9 = 18.\nЕдна серия от избори 1, 4, 7, …, 2008 добавя по един орех навсякъде. Серията 1, 4, …, 3k − 2 и 3k + 2, 3k + 5, …, 2009 добавя по един навсякъде освен в синята. Серията 2, 5, …, 3k − 1 и 3k + 1, 3k + 4, …, 2008 добавя два в синята и по един другаде. Ако b < 9, прилагаме първата серия b пъти и втората 9 − b пъти. Ако b > 9, прилагаме първата 18 − b пъти и третата b − 9 пъти."
+    },
+    {
+      "id": "JBMO-2009-SELECTION-2-01",
+      "title": "Външна ъглополовяща и вписан четириъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – външна ъглополовяща и вписан четириъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Точка N лежи на външната ъглополовяща при върха C на триъгълник ABC. Окръжност k с център N пресича страните AC и BC съответно в точки D и E. Да се докаже, че четириъгълникът DECN може да се впише в окръжност.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Точките D, E, C и N лежат на една окръжност.",
+      "solution": "Нека F и G са вторите пресечни точки на k с правите AC и BC. Симетрията спрямо CN разменя лъча CA с противоположния на CB и запазва k. Затова D и G са симетрични, както и E и F. Така дъгите DE и GF са равни. Ъгълът DCE при пресичането на хордите е равен на полусбора от мерките им, т.е. на централния ъгъл DNE. Следователно C и N виждат DE под равни ъгли и четириъгълникът е вписан."
+    },
+    {
+      "id": "JBMO-2009-SELECTION-2-02",
+      "title": "Сума от шест последователни степени",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – сума от шест последователни степени",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши в цели числа уравнението x⁵ + x⁴ + x³ + x² + x + 1 = y².",
+      "responseType": "written",
+      "images": [],
+      "answer": "(x, y) = (−1, 0), (0, −1) или (0, 1).",
+      "solution": "Разлагаме лявата страна като (x³ + 1)(x² + x + 1). Вторият множител е положителен, така че x ≤ −2 е невъзможно. При x = −1 и x = 0 получаваме изброените решения. При x > 0 равенството x³ + 1 = (x − 1)(x² + x + 1) + 2 показва, че общият делител на двата множителя дели 2. Но x² + x + 1 е нечетно, затова множителите са взаимно прости. И двата трябва да са квадрати, което противоречи на x² < x² + x + 1 < (x + 1)²."
+    },
+    {
+      "id": "JBMO-2009-SELECTION-2-03",
+      "title": "Квадрати и кубове на три числа",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – квадрати и кубове на три числа",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че за всеки три положителни числа a, b, c, за които a + b + c = 1, е вярно неравенството 5(a² + b² + c²) ≤ 6(a³ + b³ + c³) + 1.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Неравенството е вярно, с равенство при a = b = c = 1/3.",
+      "solution": "Нека a ≥ b ≥ c. Тогава c ≤ 1/3. Полагаме p = a + b и q = ab, откъдето 2/3 ≤ p < 1 и q ≤ p²/4. Заместваме c = 1 − p и разкриваме скобите. Разликата между дясната и лявата страна, разделена на 2, е (2p − 1)² + q(5 − 9p). Понеже 5 − 9p < 0, този израз е поне (2p − 1)² + p²(5 − 9p)/4 = (1 − p)(3p − 2)²/4 ≥ 0."
+    },
+    {
+      "id": "JBMO-2009-SELECTION-2-04",
+      "title": "Босненски числа",
+      "type": "patterns",
+      "topic": "Редици и закономерности – босненски числа",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Едно естествено число ще наричаме босненско, ако се записва само с цифрите 1, 2 и/или 3 и сборът от цифрите му е 2009. Какъв е остатъкът при деление с 3 на броя на босненските числа?",
+      "responseType": "written",
+      "images": [],
+      "answer": "2",
+      "solution": "Нека aₙ е броят на числата с цифри от {1, 2, 3} и сбор на цифрите n. Имаме a₁ = 1, a₂ = 2, a₃ = 4. Според последната цифра за n > 3 получаваме aₙ = aₙ₋₁ + aₙ₋₂ + aₙ₋₃. Остатъците по модул 3 са 1, 2, 1, 1, 1, 0, 2, 0, 2, 1, 0, 0, 1, 1, 2, 1, … След първите 13 члена се повтарят първите три остатъка и редицата продължава периодично. Понеже 2009 = 13·154 + 7, търсим седмия остатък, който е 2."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "JBMO-2009-SELECTION-1-01",
+      "paperId": "JBMO-2009-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Контролно № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2009/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0054cf752a211215a69741c5c1b701b2b443f34de98896934fd2f7c7700d49c7"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2009/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "43b4b840181ba5d52866a74e76cab12c1338a51bdbb2fea591031c153424e535"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2009-SELECTION-1-02",
+      "paperId": "JBMO-2009-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Контролно № 1, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2009/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0054cf752a211215a69741c5c1b701b2b443f34de98896934fd2f7c7700d49c7"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2009/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "43b4b840181ba5d52866a74e76cab12c1338a51bdbb2fea591031c153424e535"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2009-SELECTION-1-03",
+      "paperId": "JBMO-2009-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Контролно № 1, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2009/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0054cf752a211215a69741c5c1b701b2b443f34de98896934fd2f7c7700d49c7"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2009/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "43b4b840181ba5d52866a74e76cab12c1338a51bdbb2fea591031c153424e535"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2009-SELECTION-1-04",
+      "paperId": "JBMO-2009-SELECTION-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Контролно № 1, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2009/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0054cf752a211215a69741c5c1b701b2b443f34de98896934fd2f7c7700d49c7"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2009/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "43b4b840181ba5d52866a74e76cab12c1338a51bdbb2fea591031c153424e535"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2009-SELECTION-2-01",
+      "paperId": "JBMO-2009-SELECTION-2",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Контролно № 2, № 1, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2009/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0054cf752a211215a69741c5c1b701b2b443f34de98896934fd2f7c7700d49c7"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2009/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "43b4b840181ba5d52866a74e76cab12c1338a51bdbb2fea591031c153424e535"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2009-SELECTION-2-02",
+      "paperId": "JBMO-2009-SELECTION-2",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Контролно № 2, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2009/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0054cf752a211215a69741c5c1b701b2b443f34de98896934fd2f7c7700d49c7"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2009/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "43b4b840181ba5d52866a74e76cab12c1338a51bdbb2fea591031c153424e535"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2009-SELECTION-2-03",
+      "paperId": "JBMO-2009-SELECTION-2",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Контролно № 2, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2009/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0054cf752a211215a69741c5c1b701b2b443f34de98896934fd2f7c7700d49c7"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2009/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "43b4b840181ba5d52866a74e76cab12c1338a51bdbb2fea591031c153424e535"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2009-SELECTION-2-04",
+      "paperId": "JBMO-2009-SELECTION-2",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Контролно № 2, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2009/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0054cf752a211215a69741c5c1b701b2b443f34de98896934fd2f7c7700d49c7"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 4",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2009/7-8%20%D0%BA%D0%BB/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "43b4b840181ba5d52866a74e76cab12c1338a51bdbb2fea591031c153424e535"
+        }
+      ]
+    }
+  ]
+}

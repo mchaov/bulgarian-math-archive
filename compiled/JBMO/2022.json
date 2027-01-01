@@ -1,0 +1,521 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "JBMO",
+  "year": 2022,
+  "problems": [
+    {
+      "id": "JBMO-2022-SELECTION-1-01",
+      "title": "Две равенства с високи степени",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – две равенства с високи степени",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Съществуват ли естествени числа a, b, c и d, такива че а) \\(a^{2021}+b^{2023}=11(c^{2022}+d^{2024})\\), б) \\(a^{2022}+b^{2022}=11(c^{2022}+d^{2022})\\)?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Да. б) Не.",
+      "solution": "а) Вземаме \\(a=11^{2021}, b=11^{2023}, c=11^{2020}, d=11^{2022}\\). Равенството е изпълнено почленно поради \\(s^2=(s-1)(s+1)+1\\). б) Квадратичните остатъци по модул 11 са 0, 1, 3, 4, 5 и 9. Сборът на два квадрата се дели на 11 само когато и двете основи се делят на 11. Следователно 11 дели a и b, а тогава и c и d. Съкращаваме на \\(11^{2022}\\) и получаваме същото равенство с по-малки положителни числа. Безкрайното спускане е невъзможно."
+    },
+    {
+      "id": "JBMO-2022-SELECTION-1-02",
+      "title": "Минимум на произведение на два циклични сбора",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – минимум на произведение на два циклични сбора",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Положителните числа a, b, c са с произведение 1. Да се намерят най-малката възможна стойност на израза \\[\\left(\\frac ab+\\frac bc+\\frac ca\\right)\\left(\\frac{ab}{a+b}+\\frac{bc}{b+c}+\\frac{ca}{c+a}\\right)\\] и всички тройки (a, b, c), при които тя се достига.",
+      "responseType": "written",
+      "images": [],
+      "answer": "9/2, само при (a, b, c) = (1, 1, 1).",
+      "solution": "Вторият множител е \\(\\frac1{ac+bc}+\\frac1{ab+ac}+\\frac1{ab+bc}\\), който по Коши–Буняковски–Шварц е поне \\(9/(2(ab+bc+ca))\\). Първият е \\(a^2c+b^2a+c^2b\\). От \\(a^2c+a^2c+c^2b\\ge3ac\\) по неравенството между средното аритметично и средното геометрично и още две циклични оценки следва \\(a^2c+b^2a+c^2b\\ge ab+bc+ca\\). Умножаваме оценките. Равенството в първата изисква a = b = c, т.е. трите са единици, което дава минимума."
+    },
+    {
+      "id": "JBMO-2022-SELECTION-1-03",
+      "title": "Ненаредени тройки непресичащи се подмножества",
+      "type": "counting",
+      "topic": "Комбинации и разположения – ненаредени тройки непресичащи се подмножества",
+      "problemTypes": [
+        "D2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека означим с \\(t_n\\) броя на различните ненаредени тройки непразни непресичащи се подмножества на n-елементно множество. Например \\(t_3=1\\). Намерете затворена формула, изразяваща \\(t_n\\) чрез n, и пресметнете последната цифра на \\(t_{2022}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(t_n=(4^n-3\\cdot3^n+3\\cdot2^n-1)/6\\). Последната цифра е 0.",
+      "solution": "При наредени тройки всеки елемент избира едно от трите подмножества или остава извън тях. С включване и изключване премахваме случаите с празни множества, което дава 4ⁿ − 3·3ⁿ + 3·2ⁿ − 1. Делим на 3! = 6. При n = 2022 числителят е кратен на 4 и на 5 по периодичността на степените. След делението на 6 остава кратно на 10."
+    },
+    {
+      "id": "JBMO-2022-SELECTION-1-04",
+      "title": "Шест точки на окръжност с диаметър CH",
+      "type": "geometry",
+      "topic": "Планиметрия – шест точки на окръжност с диаметър CH",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В остроъгълен триъгълник ABC (AC < BC) с описана окръжност k и среда P на страната AB височините AM (M ∈ BC) и BN (N ∈ AC) се пресичат в точка H. Точката E от k е такава, че отсечките CE и AB са перпендикулярни. Правата EP пресича k за втори път в точка K, а точка Q ∈ k е такава, че отсечките KQ и AB са успоредни. Описаната около триъгълника AHB окръжност пресича отсечката CP във вътрешна точка R. Да се докаже, че точките C, M, R, H, N и Q лежат на една окръжност.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Точките лежат на окръжността с диаметър CH.",
+      "solution": "От правите ъгли при M и N следва, че те лежат на окръжността с диаметър CH. Нека S е петата на перпендикуляра от H към CP. Понеже ∠MSC = ∠MHC = ∠ABC = ∠PBM, четириъгълникът BPSM е вписан. Получаваме ∠BSP = ∠BMP = ∠ABC и ∠BAH + ∠BSH = 180°, т.е. AHSB е вписан и S = R. Нека X е симетричната на H спрямо P. AXBH е успоредник, от който X е диаметрално противоположна на C върху k. Нека T е втората пресечна точка на HX с k. В правоъгълния △HEX медианата EP към хипотенузата е равна на PX. Затова дъгите XK и TE са равни и EX ∥ KT. Понеже EX ∥ AB ∥ KQ, имаме T = Q. От ∠CQX = 90° следва, че Q също е на окръжността с диаметър CH."
+    },
+    {
+      "id": "JBMO-2022-SELECTION-2-05",
+      "title": "Циклична система за три реални числа",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – циклична система за три реални числа",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички тройки реални числа (a, b, c), такива че \\[(2a+1)^2-4b=(2b+1)^2-4c=(2c+1)^2-4a=5.\\]",
+      "responseType": "written",
+      "images": [],
+      "answer": "(1, 1, 1) и (−1, −1, −1).",
+      "solution": "Системата е равносилна на a² + a − b = b² + b − c = c² + c − a = 1. Събираме и получаваме a² + b² + c² = 3. Ако a = −1, то и b = c = −1, аналогично при другите променливи. Иначе умножаваме равенствата a(a + 1) = b + 1 и двете циклични равенства и съкращаваме, откъдето abc = 1. Неравенството между средното аритметично и средното геометрично на a², b², c² е равенство. Затова |a| = |b| = |c| = 1 и остава само положителната тройка. Проверяваме и двете."
+    },
+    {
+      "id": "JBMO-2022-SELECTION-2-06",
+      "title": "Перпендикулярност при две допирателни",
+      "type": "geometry",
+      "topic": "Планиметрия – перпендикулярност при две допирателни",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е триъгълник ABC с AB < AC и описана окръжност k. Допирателната към k в точка A пресича правата BC в точка D, а точката E ≠ A от k е такава, че DE допира k. Точката X върху правата BE е такава, че B е между E и X и DX = DA, а точката Y върху правата CX е такава, че Y е между C и X и DY = DA. Да се докаже, че правите BC и YE са перпендикулярни.",
+      "responseType": "written",
+      "images": [],
+      "answer": "BC ⟂ YE.",
+      "solution": "Понеже ∠ECD = ∠BED = ∠XED = ∠EXD, четириъгълникът CEDX е вписан. Точките A, E, X и Y лежат на окръжност с център D. Затова ∠YDE = 2∠YXE = 2∠CXE = 2∠CDE. Следователно ∠YDC = ∠CDE. Триъгълниците YCD и ECD са еднакви по първи признак и CD е симетрала на YE."
+    },
+    {
+      "id": "JBMO-2022-SELECTION-2-07",
+      "title": "Максимум при две целочислени зависимости",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – максимум при две целочислени зависимости",
+      "problemTypes": [
+        "A5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Целите числа a, b, c, d са такива, че d ≤ 2022, числата a и b са взаимнопрости и a + b + c + d = ac + bd = 0. Намерете най-голямата възможна стойност на d.",
+      "responseType": "written",
+      "images": [],
+      "answer": "2016",
+      "solution": "След заместване на d имаме (a − b)c = b(a + b). Равенството a = b би дало a = b = 0. Понеже a − b е взаимнопросто с b, то дели a + b, оттам дели и 2. За a − b = 1, −1, 2, −2 получаваме съответно d = −2b² − 3b − 1, 2b² − 3b + 1, −b² − 3b − 2, b² − 3b + 2. При разлика ±2 числото b е нечетно. Първият и третият израз са неположителни за цели b. За втория максимумът до 2022 е 2016 при b = −31, защото при −32 и 33 границата вече е надхвърлена, а при 32 стойността е 1953. Четвъртият дава най-много 1980. Стойността 2016 се достига при (a, b, c, d) = (−32, −31, −1953, 2016)."
+    },
+    {
+      "id": "JBMO-2022-SELECTION-2-08",
+      "title": "Честни хора и лъжци около кръгла маса",
+      "type": "logic",
+      "topic": "Редици и закономерности – честни хора и лъжци около кръгла маса",
+      "problemTypes": [
+        "B1",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Около кръгла маса има n ≤ 99 души. Отначало някои от тях са честни, а останалите – лъжци. Всяка минута всеки едновременно ще отговаря на въпроса „Какъв е левият ти съсед – честен или лъжец?“ и веднага след това ще става такъв, какъвто е даденият от него отговор. Намерете най-голямото възможно n, за което е сигурно, че без значение кои са честни отначало, след известно време всички ще станат честни завинаги.",
+      "responseType": "written",
+      "images": [],
+      "answer": "64",
+      "solution": "Заменяме честните с 1, а лъжците с −1. При всяка стъпка всяко число се умножава по лявото си съседно число. Ако от смесена конфигурация за първи път се стига до само единици, една стъпка по-рано всички числа са били −1, а две стъпки преди края са се редували знаците. Значи при нечетна дължина над 1 смесено начало не стига до само единици. При n = 2k след две стъпки всеки член е умножен по втория си съсед наляво. Получаваме по една стъпка в две независими редици с дължина k върху четните и нечетните места. С повтаряне виждаме, че работят точно степените на 2. Най-голямата до 99 е 64."
+    },
+    {
+      "id": "JBMO-2022-SELECTION-3-09",
+      "title": "Наредени тройки и три факториела",
+      "type": "counting",
+      "topic": "Делимост и остатъци – наредени тройки и три факториела",
+      "problemTypes": [
+        "A5",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете броя на наредените тройки (a, b, c) от естествени числа, по-малки или равни на 2022, за които съществуват естествени числа (x, y, z), такива че ab + 1 = x!, bc + 1 = y! и ac + 1 = z!.",
+      "responseType": "written",
+      "images": [],
+      "answer": "13",
+      "solution": "След пренареждане нека a ≥ b ≥ c. От ac + 1 ≤ ab + 1 получаваме z ≤ x, т.е. ac + 1 дели ab + 1, а оттам и a(b − c). Понеже ac + 1 е взаимнопросто с a и надвишава b − c, следва b = c. Числото b² + 1 не се дели на 3, така че y = 2 и b = c = 1. Следователно a = x! − 1 за 2 ≤ x ≤ 6. Тройката (1, 1, 1) има една наредба, а другите четири имат по три. Получаваме 13."
+    },
+    {
+      "id": "JBMO-2022-SELECTION-3-10",
+      "title": "Две граници на квадратичен израз",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – две граници на квадратичен израз",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Реалните числа x, y и z са такива, че x² + y² + z² = 1. Да се намерят най-малката и най-голямата възможна стойности на xy + yz − zx.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Минимум −1 и максимум 1/2.",
+      "solution": "От \\((x+y)^2+(y+z)^2+(x-z)^2\\ge0\\) следва долната граница −1. Достига се за \\(x=-y=z=1/\\sqrt3\\). От \\((x+z-y)^2\\ge0\\) следва горната граница 1/2, която се достига при \\(x=0,\\ y=z=1/\\sqrt2\\)."
+    },
+    {
+      "id": "JBMO-2022-SELECTION-3-11",
+      "title": "Изрязване на тесни правоъгълници",
+      "type": "geometry",
+      "topic": "Разрязване, покриване и сгъване – изрязване на тесни правоъгълници",
+      "problemTypes": [
+        "C4",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са естествени числа m, n и таблица m × 2n. Какъв най-голям брой правоъгълници 1 × (n + 1) (може и завъртени) можем да изрежем от нея, ако а) m = 2022 и n = 3, б) m = 2n?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 3032. б) За n = 1, 2, 3 съответно 2, 5, 8, а за n ≥ 4 отговорът е 4n − 4.",
+      "solution": "а) По лице горната граница е 3033. Оцветяваме в черно полетата в четните колони на четните редове. Те са 3033, а всеки правоъгълник покрива 0 или 2 от тях. Значи пълно покритие е невъзможно. От 2022 × 4 изрязваме 2022 хоризонтални правоъгълника и от останалите две колони по 505 вертикални.\nб) За n ≥ 4 цялата част на 4n²/(n + 1) е 4n − 4. Оставяме в центъра 2 × 2 и обграждаме с четири завъртени последователно правоъгълника (n + 1) × (n − 1). От всеки изрязваме n − 1 търсени правоъгълника. За n = 3 същото дава 8, а пълно покритие е невъзможно по оцветяването от а). При n = 1 разрязваме квадрата на две. При n = 2 от 4 × 3 получаваме четири ленти, а от оставащата колона – още една. Това достига границата по лице."
+    },
+    {
+      "id": "JBMO-2022-SELECTION-3-12",
+      "title": "Височина, допирателна и перпендикуляр през вътрешна точка",
+      "type": "geometry",
+      "topic": "Планиметрия – височина, допирателна и перпендикуляр през вътрешна точка",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Остроъгълният триъгълник ABC (AC < BC) е вписан в окръжност k с център O. Височината CD (D ∈ AB) пресича k за втори път в точка E, а точката F от отсечката CD е такава, че CE = 2FD. Да се докаже, че правата през F, перпендикулярна на OF, правата AB и допирателната към k в точката E се пресичат в една точка.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Трите прави се пресичат в една точка.",
+      "solution": "Нека H е ортоцентърът и M е средата на AB. От HD = DE, CH = 2OM, CE = 2FD и CD ∥ OM следва, че F е средата на CH и FHMO е успоредник. Триъгълникът MHE е равнобедрен, така че ∠OFE = ∠MHE = ∠MEF. Значи FOME е равнобедрен трапец и е вписан. Ако допирателната в E пресича AB в S, то ∠SEO = ∠SMO = 90°. Следователно S, E, M, O и F са на окръжността с диаметър OS и ∠SFO = 90°."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "JBMO-2022-SELECTION-1-01",
+      "paperId": "JBMO-2022-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "985434b758407dd385feaf1f070aea7d0b835541bfc16649594101b6c8cc4d0c"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a1778756a230092fe5bcce3133b31299ed48a281cfe5c1b9780485b8b6544e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2022-SELECTION-1-02",
+      "paperId": "JBMO-2022-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "985434b758407dd385feaf1f070aea7d0b835541bfc16649594101b6c8cc4d0c"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a1778756a230092fe5bcce3133b31299ed48a281cfe5c1b9780485b8b6544e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2022-SELECTION-1-03",
+      "paperId": "JBMO-2022-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "985434b758407dd385feaf1f070aea7d0b835541bfc16649594101b6c8cc4d0c"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a1778756a230092fe5bcce3133b31299ed48a281cfe5c1b9780485b8b6544e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2022-SELECTION-1-04",
+      "paperId": "JBMO-2022-SELECTION-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "985434b758407dd385feaf1f070aea7d0b835541bfc16649594101b6c8cc4d0c"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a1778756a230092fe5bcce3133b31299ed48a281cfe5c1b9780485b8b6544e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2022-SELECTION-2-05",
+      "paperId": "JBMO-2022-SELECTION-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "985434b758407dd385feaf1f070aea7d0b835541bfc16649594101b6c8cc4d0c"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a1778756a230092fe5bcce3133b31299ed48a281cfe5c1b9780485b8b6544e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2022-SELECTION-2-06",
+      "paperId": "JBMO-2022-SELECTION-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "985434b758407dd385feaf1f070aea7d0b835541bfc16649594101b6c8cc4d0c"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a1778756a230092fe5bcce3133b31299ed48a281cfe5c1b9780485b8b6544e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2022-SELECTION-2-07",
+      "paperId": "JBMO-2022-SELECTION-2",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "985434b758407dd385feaf1f070aea7d0b835541bfc16649594101b6c8cc4d0c"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a1778756a230092fe5bcce3133b31299ed48a281cfe5c1b9780485b8b6544e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2022-SELECTION-2-08",
+      "paperId": "JBMO-2022-SELECTION-2",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "985434b758407dd385feaf1f070aea7d0b835541bfc16649594101b6c8cc4d0c"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 4",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a1778756a230092fe5bcce3133b31299ed48a281cfe5c1b9780485b8b6544e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2022-SELECTION-3-09",
+      "paperId": "JBMO-2022-SELECTION-3",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 9, № 9, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "985434b758407dd385feaf1f070aea7d0b835541bfc16649594101b6c8cc4d0c"
+        },
+        {
+          "label": "Решение и оценяване, № 9, с. 5",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a1778756a230092fe5bcce3133b31299ed48a281cfe5c1b9780485b8b6544e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2022-SELECTION-3-10",
+      "paperId": "JBMO-2022-SELECTION-3",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 10, № 10, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "985434b758407dd385feaf1f070aea7d0b835541bfc16649594101b6c8cc4d0c"
+        },
+        {
+          "label": "Решение и оценяване, № 10, с. 5",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a1778756a230092fe5bcce3133b31299ed48a281cfe5c1b9780485b8b6544e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2022-SELECTION-3-11",
+      "paperId": "JBMO-2022-SELECTION-3",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 11, № 11, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "985434b758407dd385feaf1f070aea7d0b835541bfc16649594101b6c8cc4d0c"
+        },
+        {
+          "label": "Решение и оценяване, № 11, с. 5",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a1778756a230092fe5bcce3133b31299ed48a281cfe5c1b9780485b8b6544e"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2022-SELECTION-3-12",
+      "paperId": "JBMO-2022-SELECTION-3",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 12, № 12, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "985434b758407dd385feaf1f070aea7d0b835541bfc16649594101b6c8cc4d0c"
+        },
+        {
+          "label": "Решение и оценяване, № 12, с. 5",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2022/7-8%20%D0%BA%D0%BB/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a1778756a230092fe5bcce3133b31299ed48a281cfe5c1b9780485b8b6544e"
+        }
+      ]
+    }
+  ]
+}

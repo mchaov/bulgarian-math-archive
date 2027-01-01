@@ -1,0 +1,408 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "JBMO",
+  "year": 2019,
+  "problems": [
+    {
+      "id": "JBMO-2019-SELECTION-1-01",
+      "title": "Куб и степен на двойката",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – куб и степен на двойката",
+      "problemTypes": [
+        "A5",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички двойки естествени числа (m, n), такива че \\(m^3-2^n=3311\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "(m, n) = (15, 6).",
+      "solution": "По модул 7 кубовете дават 0, 1 или 6, а степените на 2 дават 1, 2 или 4. Понеже 7 дели 3311, остатъкът е 1 и \\(n=3k\\). Слагаме \\(b=2^k\\). Тогава \\((m-b)(m^2+mb+b^2)=7\\cdot11\\cdot43\\).\n\nЗа \\(d=m-b>0\\) вторият множител е \\(d^2+3mb>d^2\\), затова \\(d^3<3311\\) и d е 1, 7 или 11. Тогава \\(3mb=3311/d-d^2\\) е съответно 3310, 424 или 180. Само последното се дели на 3. От m − b = 11 и mb = 60 следва b = 4, m = 15, n = 6."
+    },
+    {
+      "id": "JBMO-2019-SELECTION-1-02",
+      "title": "Равни сборове на ръбовете през всеки връх",
+      "type": "logic",
+      "topic": "Стереометрия – равни сборове на ръбовете през всеки връх",
+      "problemTypes": [
+        "C8",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "На ръбовете на куб (по едно на ръб) са записани 12 различни естествени числа, най-голямото от които е g, а най-малкото е m. Сборът от числата на трите ръба през всеки връх е един и същ. Намерете най-малката възможна стойност на g − m.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2019-SELECTION-1-02.png",
+          "role": "solution",
+          "width": 193,
+          "height": 214,
+          "alt": "Разпределение по ръбовете на куба с еднакъв сбор 21 през всеки връх и крайни числа 1 и 13."
+        }
+      ],
+      "answer": "12.",
+      "solution": "Дванадесетте различни числа изискват g − m ≥ 11. При равенство те са последователни и удвоеният им сбор е 24m + 132. Той е равен и на сбора на осемте еднакви сбора през върховете, но 8 не дели 132. Следователно g − m ≥ 12. На чертежа са използвани числата от 1 до 13 без 7, като през всеки връх сборът е 21. Така разлика 12 се достига.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2019-SELECTION-1-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2019-SELECTION-1-03",
+      "title": "Максимум на цикличен сбор с квадратни корени",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – максимум на цикличен сбор с квадратни корени",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете най-голямата стойност на израза \\[\\frac{\\sqrt{a-1}}{a+b}+\\frac{\\sqrt{b-1}}{b+c}+\\frac{\\sqrt{c-1}}{c+a},\\] ако реалните числа a, b, c са не по-малки от 1.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(3/4\\), при a = b = c = 2.",
+      "solution": "Два пъти използваме неравенството между средноаритметично и средногеометрично \\[\\frac{\\sqrt{a-1}}{a+b}\\le\\frac{\\sqrt{a-1}}{2\\sqrt{ab}}=\\frac12\\sqrt{\\left(1-\\frac1a\\right)\\frac1b}\\le\\frac14\\left(1-\\frac1a+\\frac1b\\right).\\] След циклично събиране дробите в скобите се унищожават. Остава горна граница \\(3/4\\), достигната при a = b = c = 2."
+    },
+    {
+      "id": "JBMO-2019-SELECTION-1-04",
+      "title": "Две окръжности през ортоцентъра на триъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – две окръжности през ортоцентъра на триъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Страните AB и AC на остроъгълния триъгълник ABC са хорди съответно в окръжностите k₁ и k₂. Окръжността k₁ пресича страната AC във вътрешна точка M, а k₂ пресича страната BC във вътрешна точка N, като AB = AN, BC = BM. Ако k₁ и k₂ се пресичат за втори път в точка K и ∠ACK = 50°, да се пресметне големината на ∠BAC.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2019-SELECTION-1-04.png",
+          "role": "solution",
+          "width": 401,
+          "height": 605,
+          "alt": "Триъгълникът ABC и окръжностите k₁ и k₂ с общи точки A и K и хорди AB и AC."
+        },
+        {
+          "assetId": "JBMO-2019-SELECTION-1-04-2.png",
+          "role": "solution",
+          "width": 487,
+          "height": 524,
+          "alt": "Височините през A и C се пресичат в H. Точката T от чертежа на решението съвпада с H."
+        }
+      ],
+      "answer": "∠BAC = 40°.",
+      "solution": "Нека α, β, γ са ъглите на триъгълника и H е ортоцентърът му. Понеже AB = AN, имаме ∠ANB = β, откъдето ∠ANC = 180° − β. Височините през A и C дават ∠AHC = 180° − β. Така A, H, N и C лежат на k₂.\n\nАналогично от BC = BM получаваме ∠BMC = γ и ∠AMB = 180° − γ = ∠AHB, следователно H лежи и на k₁. Значи K = H и CK е височина. От ∠ACK = 90° − α = 50° следва α = 40°.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2019-SELECTION-1-04.png",
+            "JBMO-2019-SELECTION-1-04-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2019-SELECTION-2-05",
+      "title": "Многоъгълник без успоредни страни",
+      "type": "geometry",
+      "topic": "Планиметрия – многоъгълник без успоредни страни",
+      "problemTypes": [
+        "C6",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Окръжност е разделена на равни дъги чрез 24 точки. За кое най-голямо k съществува изпъкнал k-ъгълник с върхове сред тези точки, никои две страни на който не са успоредни?",
+      "responseType": "written",
+      "images": [],
+      "answer": "18.",
+      "solution": "Номерираме точките поред от 0 до 23. Разпределяме ги в шест четворки (2i, 2i + 1, 2i + 12, 2i + 13) за i от 0 до 5. От всяка четворка могат да се изберат най-много три върха, понеже иначе двете срещуположни двойки съседни точки дават успоредни страни. Значи k ≤ 18.\n\nИзбираме всички върхове от 0 до 12 и още 14, 16, 18, 20 и 22. Посоката на хорда се определя от радиуса през средата на дъгата ѝ. В първата полуокръжност тези среди са при полуцели номера, а във втората при цели. Няма две диаметрално противоположни среди и следователно никои две страни не са успоредни."
+    },
+    {
+      "id": "JBMO-2019-SELECTION-2-06",
+      "title": "Сбор на три квадрата и сравнения",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – сбор на три квадрата и сравнения",
+      "problemTypes": [
+        "A5",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички двойки цели числа (x, y), такива че \\[2x^4+4y^4+(10y+1)x^2+(4x+25)y^2=2019.\\]",
+      "responseType": "written",
+      "images": [],
+      "answer": "(5, 2) и (5, −4).",
+      "solution": "Преобразуваме уравнението до \\[x^4+(x^2+5y)^2+(x+2y^2)^2=2019.\\] Следователно \\(|x|\\le6\\). По модул 4 сборът е 3, т.е. трите квадрата са нечетни. По модул 5 първите два са равни на \\(x^4\\), което е 0 или 1. Във втория случай последният квадрат би дал остатък 2, което е невъзможно. Следователно x е ±5.\n\nОстава \\((25+5y)^2+(x+2y^2)^2=1394\\). Числото 25 + 5y е нечетно, кратно на 5 и с абсолютна стойност под 38. Затова е сред ±5, ±15, ±25, ±35. Заместваме получените осем стойности на y при x = ±5 и остават само (5, 2) и (5, −4)."
+    },
+    {
+      "id": "JBMO-2019-SELECTION-2-07",
+      "title": "Перпендикуляри през среди при равностранни триъгълници",
+      "type": "geometry",
+      "topic": "Планиметрия – перпендикуляри през среди при равностранни триъгълници",
+      "problemTypes": [
+        "C6",
+        "C7"
+      ],
+      "isWordProblem": false,
+      "statement": "На страните BC, CA и AB на △ABC извън △ABC са построени равностранните △BCA₁, △CAB₁ и △ABC₁. Права m през средата M на отсечката A₁B₁ е перпендикулярна на правата AB. Права n през средата N на B₁C₁ е перпендикулярна на BC. Права p през средата P на C₁A₁ е перпендикулярна на CA. Докажете, че m, n и p минават през една точка.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2019-SELECTION-2-07.png",
+          "role": "solution",
+          "width": 808,
+          "height": 524,
+          "alt": "Точките A₁ и B₁, средата M и помощните точки K, T, A₀, B₀ и C₀ при доказателството за обща точка."
+        }
+      ],
+      "answer": "Общата точка е центърът на описаната окръжност на триъгълника, образуван от средите на BC, CA и AB.",
+      "solution": "Както на чертежа, означаваме средите на CA, CB и AB съответно с A₀, B₀ и C₀, а средите на CA₁ и CB₁ с K и T. Триъгълниците CA₀T и CB₀K са равностранни. Освен това TM и KM са средни отсечки в CA₁B₁, т.е. TM ∥ CK и KM ∥ CT. Следователно TA₀ = CA₀, TM = CB₀ и ∠A₀TM = ∠A₀CB₀, понеже посоките на CA₀ и CB₀ се завъртат на един и същи ъгъл от 60° до TA₀ и TM. По първи признак △A₀TM и △A₀CB₀ са еднакви. Аналогично △MKB₀ е еднакъв с тях. Получаваме MA₀ = A₀B₀ = MB₀, а A₀B₀ ∥ AB. Затова m е симетрала на A₀B₀. По същия начин n и p са другите две симетрали в A₀B₀C₀, следователно трите прави се пресичат в центъра на описаната му окръжност.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2019-SELECTION-2-07.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2019-SELECTION-2-08",
+      "title": "Полиномни тъждества със зададени квадратни множители",
+      "type": "extrema",
+      "topic": "Алгебрични изрази – полиномни тъждества със зададени квадратни множители",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "а) Съществуват ли реални многочлени P, Q, R на променливите x, y, z такива, че за всички реални стойности на променливите е изпълнено \\[(x+2018y+2019z)^2P+(x+2019y+2018z)^2Q+(x+y+z+2019)^2R=2019^2?\\]\n\nб) Съществуват ли реални многочлени A, B и C на променливите x, y такива, че за всички реални стойности на променливите е изпълнено \\[(x+y+2019)^2A+x^2B+y^2C=2019^2?\\]\n\nПрипомняме, че реален едночлен на променливите x, y, z е израз от вида \\(Kx^my^nz^p\\), където K е реално число, а m, n, p са цели неотрицателни числа, а реален многочлен на тези променливи е сума на краен брой (възможно един) реални едночлени.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Не. б) Да.",
+      "solution": "а) При \\(y=z=2019/4035,\\ x=-2y-2019\\) и трите квадратни множителя стават нули. Полученото \\(0=2019^2\\) е невъзможно.\n\nб) Слагаме \\(u=x/2019,\\ v=y/2019\\). Достатъчно е да изразим 1 като сбор на полиномни кратни на \\((1+u+v)^2,u^2,v^2\\). В произведението \\((1+u+v)^2(1-2uv-2u-2v)\\), ако пропуснем всички членове, кратни на \\(u^2\\) или \\(v^2\\), остава \\(1-8uv\\). Умножаваме още по \\(1+8uv\\), за да остане само 1. Така вземаме \\(A=(1-2uv-2u-2v)(1+8uv)\\), а членовете на \\(1-(1+u+v)^2A\\) разпределяме между \\(u^2B\\) и \\(v^2C\\) според делимостта им. След връщане на x, y и умножение по \\(2019^2\\) получаваме търсеното тъждество."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "JBMO-2019-SELECTION-1-01",
+      "paperId": "JBMO-2019-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Контролно № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2019/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3450d53ff0a250ad36e0ee388ed8c96f9cca910858839c80c6adab474b56a867"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2019/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fd5d1560661d2a8b6bb422d3e35b726d5c16650a38832d804f58a584da003f8a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2019-SELECTION-1-02",
+      "paperId": "JBMO-2019-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Контролно № 1, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2019/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3450d53ff0a250ad36e0ee388ed8c96f9cca910858839c80c6adab474b56a867"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2019/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fd5d1560661d2a8b6bb422d3e35b726d5c16650a38832d804f58a584da003f8a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2019-SELECTION-1-03",
+      "paperId": "JBMO-2019-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Контролно № 1, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2019/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3450d53ff0a250ad36e0ee388ed8c96f9cca910858839c80c6adab474b56a867"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2019/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fd5d1560661d2a8b6bb422d3e35b726d5c16650a38832d804f58a584da003f8a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2019-SELECTION-1-04",
+      "paperId": "JBMO-2019-SELECTION-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Контролно № 1, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2019/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3450d53ff0a250ad36e0ee388ed8c96f9cca910858839c80c6adab474b56a867"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2019/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fd5d1560661d2a8b6bb422d3e35b726d5c16650a38832d804f58a584da003f8a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2019-SELECTION-2-05",
+      "paperId": "JBMO-2019-SELECTION-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Контролно № 2, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2019/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3450d53ff0a250ad36e0ee388ed8c96f9cca910858839c80c6adab474b56a867"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2019/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fd5d1560661d2a8b6bb422d3e35b726d5c16650a38832d804f58a584da003f8a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2019-SELECTION-2-06",
+      "paperId": "JBMO-2019-SELECTION-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Контролно № 2, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2019/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3450d53ff0a250ad36e0ee388ed8c96f9cca910858839c80c6adab474b56a867"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2019/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fd5d1560661d2a8b6bb422d3e35b726d5c16650a38832d804f58a584da003f8a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2019-SELECTION-2-07",
+      "paperId": "JBMO-2019-SELECTION-2",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, Контролно № 2, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2019/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3450d53ff0a250ad36e0ee388ed8c96f9cca910858839c80c6adab474b56a867"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2019/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fd5d1560661d2a8b6bb422d3e35b726d5c16650a38832d804f58a584da003f8a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2019-SELECTION-2-08",
+      "paperId": "JBMO-2019-SELECTION-2",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, Контролно № 2, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2019/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3450d53ff0a250ad36e0ee388ed8c96f9cca910858839c80c6adab474b56a867"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2019/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fd5d1560661d2a8b6bb422d3e35b726d5c16650a38832d804f58a584da003f8a"
+        }
+      ]
+    }
+  ]
+}

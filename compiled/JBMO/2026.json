@@ -1,0 +1,640 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "JBMO",
+  "year": 2026,
+  "problems": [
+    {
+      "id": "JBMO-2026-SELECTION-1-01",
+      "title": "Две допирания и успоредни прави",
+      "type": "geometry",
+      "topic": "Планиметрия – две допирания и успоредни прави",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълен триъгълник ABC (AB > AC > BC). Точката P от страната AC е такава, че BC допира описаната около триъгълника ABP окръжност. Точката Q от описаната около триъгълника BCP окръжност е такава, че BQ допира описаната около триъгълника ABC окръжност и P и Q са в различни полуравнини спрямо правата BC. Правата през B, успоредна на CQ, пресича отсечката PQ в точка S. Да се изрази дължината на отсечката AS чрез дължините на страните на триъгълника ABC.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2026-SELECTION-1-01.png",
+          "role": "solution",
+          "width": 643,
+          "height": 883,
+          "alt": "Триъгълник ABC, окръжността през B, C, P и Q и точката S от PQ, през която минава успоредната на CQ права през B."
+        }
+      ],
+      "answer": "AS = AB·BC/AC",
+      "solution": "Нека ∠BAC = α и ∠ACB = γ. От допиранията ∠CBP = ∠QBC = α, следователно ∠ABP = 180° − 2α − γ. От вписания четириъгълник BQCP получаваме ∠BQP = γ и ∠CQP = α. Затова ∠BPQ = ∠BCQ = 180° − 2α − γ. Значи AB ∥ PS, а от BS ∥ CQ следва ∠CBS = ∠BCQ = ∠ABP. Така ∠ABS = ∠CBP = ∠BAP и ABSP е равнобедрен трапец с AS = BP. От △BPC ∼ △ABC намираме BP/AB = BC/AC, откъдето AS = AB·BC/AC.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2026-SELECTION-1-01.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2026-SELECTION-1-02",
+      "title": "Игра с кратни на 1111",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – игра с кратни на 1111",
+      "problemTypes": [
+        "B5",
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Александра и Борис играят следната игра. Първо Александра избира число a от 1 до 8 включително, след което Борис избира число b от 1 до 8 включително, но различно от a. Първоначално на дъската е записано 0. Редувайки се, като Александра започва първа, играчът на ход избира дали да увеличи числото на дъската с a, или да го увеличи с b. Ако след ход на играч полученото число на дъската се дели на 1111, то съответният играч печели. Да се намерят всички стойности на a, при които Александра има печеливша стратегия, без значение избраното число b от Борис и ходовете му по време на играта.",
+      "responseType": "written",
+      "images": [],
+      "answer": "a = 1 или a = 2.",
+      "solution": "Огледален отговор означава да се прибави другото число, така че двата хода общо дават m = a + b. За a ≥ 3 Борис избира b = 11 − a и отговаря огледално. След i негови хода числото е 11i и при i = 101 той пръв достига 1111.\nЗа a = 1 или 2 Александра започва с r и след това отговаря огледално. След нейните ходове числата са r, r + m, r + 2m, …, а Борис получава само остатъци 0 или 2r по модул m. Даваме за всяко b първия ход r и кое кратно на 1111 достига тя, означено с t.\nПри a = 1 за b = 2, 3, 4, 5, 6, 7, 8 съответните двойки (r, t) са (1, 1), (3, 1), (1, 1), (1, 1), (1, 3), (7, 1), (8, 2).\nПри a = 2 за b = 1, 3, 4, 5, 6, 7, 8 двойките са (1, 1), (2, 2), (2, 2), (5, 1), (6, 2), (7, 4), (2, 2).\nВъв всеки случай 1111t ≡ r по модул m, а за 1 ≤ j < t числото 1111j не е сравнимо нито с 0, нито с 2r. Следователно Борис не може да спечели по-рано."
+    },
+    {
+      "id": "JBMO-2026-SELECTION-1-03",
+      "title": "Сума на три степени на просто число",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – сума на три степени на просто число",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека p > 100 е просто число. Да се докаже, че не съществуват естествени числа a, b, c, такива че (a + b + c)ᵖ = pᵃ + pᵇ + pᶜ.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не съществуват такива естествени числа.",
+      "solution": "Нека a ≥ b ≥ c. Дясната страна се дели на p, следователно a + b + c = kp. След изнасяне на pᶜ остава множител p^(a − c) + p^(b − c) + 1 с остатък 1, 2 или 3 по модул p. Значи pᶜ е точната степен на p в лявата страна и c ≥ p. Получаваме k ≥ 3. При k = 3 имаме a = b = c = p, откъдето 3ᵖ = 3, невъзможно. При k ≥ 4 от (kp)ᵖ > pᵃ и 3a ≥ kp следва (kp)^(3p) > p^(kp), т.е. k³ > p^(k − 3) > 100^(k − 3). Но 100 > 4³ и при увеличаване на k с 1 степента на 100 нараства 100 пъти, докато k³ нараства най-много (5/4)³ пъти. Полученото противоречие завършва доказателството."
+    },
+    {
+      "id": "JBMO-2026-SELECTION-1-04",
+      "title": "Балансирани и гъсти тройки",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – балансирани и гъсти тройки",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека k е положително реално число. Ще наричаме тройката (x, y, z), x ≥ y ≥ z, от положителни реални числа балансирана, ако x² + y² + z² = x + y + z = k и гъста, ако y + z > x. Да се намерят всички стойности на k, за които:\nа) има поне една балансирана тройка.\nб) има поне една балансирана гъста тройка.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 1 < k ≤ 3. б) 2 < k ≤ 3.",
+      "solution": "Понеже k² = (x + y + z)² > x² + y² + z² = k и k² ≤ 3(x² + y² + z²) = 3k, необходимо е 1 < k ≤ 3. Ако тройката е гъста и k ≤ 2, то 2x < k ≤ 2 и всяко число е под 1. Тогава сумата на квадратите е по-малка от сумата на числата, което е невъзможно.\nЗа построение търсим едно число u и две равни числа v = (k − u)/2. Уравнението u² + 2v² = k дава 3u² − 2ku + k² − 2k = 0. Нека d = √(2k(3 − k)). При 1 < k ≤ 3 вземаме u = (k + d)/3 и v = (2k − d)/6. От 2k > d следва u ≥ v > 0, така че (u, v, v) е балансирана. При 2 < k ≤ 3 имаме k > d и другият корен u = (k − d)/3 дава v = (2k + d)/6 ≥ u > 0. Тогава (v, v, u) е и гъста."
+    },
+    {
+      "id": "JBMO-2026-SELECTION-2-05",
+      "title": "Максимум на произведение на два сбора",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – максимум на произведение на два сбора",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека x, y, z са неотрицателни реални числа, такива че xy + yz + zx = 1. Да се намери най-голямата възможна стойност на израза\n(1/(x + 1) + 1/(y + 1) + 1/(z + 1))·((xyz + yz + 1)/(x + 1) + (xyz + zx + 1)/(y + 1) + (xyz + xy + 1)/(z + 1)),\nкакто и всички тройки (x, y, z), при които тя се достига.",
+      "responseType": "written",
+      "images": [],
+      "answer": "6, при всички пермутации на (t, 1/t, 0) за t > 0.",
+      "solution": "Нека A = 1/(x + 1) + 1/(y + 1) + 1/(z + 1). Понеже (xyz + yz + 1)/(x + 1) = yz + 1/(x + 1) и аналогично за другите две дроби, изразът е A(A + 1). След привеждане под общ знаменател и използване на xy + yz + zx = 1 получаваме 2 − A = 2xyz/((x + 1)(y + 1)(z + 1)) ≥ 0. Затова 0 < A ≤ 2 и максимумът е 6. Равенство има точно когато xyz = 0, т.е. едно от числата е нула, а останалите са положителни с произведение 1."
+    },
+    {
+      "id": "JBMO-2026-SELECTION-2-06",
+      "title": "Два ортоцентъра и средата на страна",
+      "type": "geometry",
+      "topic": "Планиметрия – два ортоцентъра и средата на страна",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълен триъгълник ABC с ортоцентър H и описана окръжност ω. Точките K и L от окръжността с диаметър AH са в различни полуравнини спрямо AH, като триъгълникът AKL е остроъгълен и ортоцентърът му лежи на ω. Да се докаже, че правата KL разполовява отсечката BC.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2026-SELECTION-2-06.png",
+          "role": "solution",
+          "width": 748,
+          "height": 685,
+          "alt": "Чертеж с ортоцентровете H и P, симетричните им точки T и Q и общата среда M на BC и HT."
+        }
+      ],
+      "answer": "Правата KL минава през средата на BC.",
+      "solution": "Нека T е симетричната на H точка спрямо средата M на BC, P е ортоцентърът на AKL и Q е симетричната на P точка спрямо KL. От известните свойства на ортоцентъра T е диаметрално противоположна на A в ω, а Q лежи на описаната около AKL окръжност с диаметър AH. Тогава ∠APT = ∠AQH = 90°. Точките A, P, Q лежат на височината към KL в AKL, така че PT ∥ QH и двете са перпендикулярни на PQ. Симетралата KL на PQ съдържа средната отсечка на правоъгълния трапец PQHT и минава през средата M на HT. Тя е и среда на BC.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2026-SELECTION-2-06.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2026-SELECTION-2-07",
+      "title": "Съседни числа с обща цифра",
+      "type": "logic",
+      "topic": "Комбинации и разположения – съседни числа с обща цифра",
+      "problemTypes": [
+        "D2",
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "В клетките на дъска 3 × 13 са записани числата от 0 до 38, всяко по веднъж. Възможно ли е числата във всеки две съседни по страна клетки да имат поне една обща цифра?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2026-SELECTION-2-07.png",
+          "role": "solution",
+          "width": 652,
+          "height": 244,
+          "alt": "Две разположения в съседни колони на едноцифрени числа a и b и техните съседи, водещи до противоречие."
+        },
+        {
+          "assetId": "JBMO-2026-SELECTION-2-07-2.png",
+          "role": "solution",
+          "width": 650,
+          "height": 200,
+          "alt": "Принудените места на 9 и на цифрите a, b, c, d, e, f в нечетните колони на дъската."
+        },
+        {
+          "assetId": "JBMO-2026-SELECTION-2-07-3.png",
+          "role": "solution",
+          "width": 637,
+          "height": 301,
+          "alt": "Две схеми с диагонално допиращи се съседи на a и b. Точките означават клетки с изисквания към цифрите им."
+        },
+        {
+          "assetId": "JBMO-2026-SELECTION-2-07-4.png",
+          "role": "solution",
+          "width": 910,
+          "height": 260,
+          "alt": "Схема на дъската с подчертаните числа с цифра x и трите допълнителни места X₁, X₂ и X₃."
+        },
+        {
+          "assetId": "JBMO-2026-SELECTION-2-07-5.png",
+          "role": "solution",
+          "width": 902,
+          "height": 231,
+          "alt": "Допълнителният пример от коментара към решението е за по-голяма дъска 3 × 14 с числата от 0 до 41."
+        }
+      ],
+      "answer": "Не е възможно.",
+      "solution": "Ще записваме с xa двуцифреното число с десетици x и единици a. За a от множеството {0, 4, 5, 6, 7, 8, 9} възможните съседи са 1a, 2a, 3a, а за 9 само 19 и 29. Значи седемте цифри са по границата и 9 е в ъгъл. Две от тях не могат да са съседни или да имат общ съсед. Не могат и да са в съседни колони на противоположни редове, защото тогава един съсед на едната трябва да има еднакви десетици с два различни съседа на другата. Следователно заемат нечетните колони, редувайки горния и долния ред. Нека са 9, a, b, c, d, e, f, с 9 горе вляво.\nЗа всяка поредна двойка, например a и b, разглеждаме четирите им съседа по пътя един към друг. Общата централна клетка между тях трябва да съдържа и двете различни десетици x, y от съседите на a, или самото a. Същото важи за b. Понеже нито a, нито b може да е десетица, централната клетка е xy или yx и двете двойки десетици съвпадат като множества. В диагонално допиращите се двойки трябва дори да съвпадат по места. Ако са разменени, трите отбелязани с точки клетки на чертежа ще изискват три различни числа от вида xy или yx, а такива са само две.\nНека под 9 е x9 и вдясно е y9. Обозначаваме с z третата цифра от {1, 2, 3}. Последователното прилагане на правилото дава показаната схема. В средния ред на колони 2, 6, 8 и 12 се разполагат xy, yx, xz, zx в някакъв ред. Всяка от клетките X₁, X₂, X₃ също трябва да съдържа x, защото съседите ѝ имат обща само тази цифра и другите им цифри не могат да образуват двуцифрено число от дъската. Заедно със седемте числа x9, xa, xb, xc, xd, xe, xf получаваме 14 числа с цифрата x. Между 0 и 38 тя се среща в най-много 13 числа. Получихме противоречие.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2026-SELECTION-2-07.png",
+            "JBMO-2026-SELECTION-2-07-2.png",
+            "JBMO-2026-SELECTION-2-07-3.png",
+            "JBMO-2026-SELECTION-2-07-4.png",
+            "JBMO-2026-SELECTION-2-07-5.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2026-SELECTION-2-08",
+      "title": "Сума на число и най-големия му собствен делител",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – сума на число и най-големия му собствен делител",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Естественото число m е такова, че съществуват поне 1000 различни естествени числа n със следното свойство: сборът на n и най-големият делител на n, различен от самото n, е равен на m. Да се докаже, че m > 3^(2⁹⁹⁸).",
+      "responseType": "written",
+      "images": [],
+      "answer": "m > 3^(2⁹⁹⁸).",
+      "solution": "Записваме n = sp, където p е най-малкият му прост делител. Тогава s е най-големият собствен делител и s(p + 1) = m. Различните n дават различни p, тъй като p определя s. Подреждаме 1000 такива двойки така, че p₁ < … < p₁₀₀₀. Никой прост делител на sᵢ не е по-малък от pᵢ.\nЗа 2 ≤ i ≤ 999 простите числа pᵢ и pᵢ₊₁ са нечетни. Значи pᵢ + 1 < pᵢ₊₁ и pᵢ + 1 е взаимно просто със sᵢ₊₁. От sᵢ(pᵢ + 1) = sᵢ₊₁(pᵢ₊₁ + 1) следва, че (pᵢ₊₁ + 1)/(pᵢ + 1) = sᵢ/sᵢ₊₁ е цяло число, по-голямо от 1. То дели sᵢ и затова е поне pᵢ. Получаваме pᵢ₊₁ > pᵢ². Прилагаме това 998 пъти и намираме m > p₁₀₀₀ > p₂^(2⁹⁹⁸) ≥ 3^(2⁹⁹⁸)."
+    },
+    {
+      "id": "JBMO-2026-SELECTION-3-09",
+      "title": "Възможни стойности на частно",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – възможни стойности на частно",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Естествените числа a, b, c, d са две по две взаимнопрости и M = (a + b + c + d)(a²b²c² + a²b²d² + a²c²d² + b²c²d²)/(abcd) е естествено число. Да се намерят всички възможни стойности на M.",
+      "responseType": "written",
+      "images": [],
+      "answer": "16 и 56.",
+      "solution": "Нека a ≥ b ≥ c ≥ d. Вторият множител в числителя е сравним с b²c²d² по модул a, затова е взаимно прост с a. Същото важи за b, c и d. Следователно abcd дели a + b + c + d. Ако четирите числа са равни, те са единици и M = 16. Иначе abcd ≤ a + b + c + d < 4a, т.е. bcd ≤ 3.\nПри bcd = 3 имаме b = 3, c = d = 1 и 3a дели a + 5. От a ≥ 3 и a ∣ 5 следва a = 5, но 15 не дели 10. При bcd = 2 имаме b = 2, c = d = 1 и 2a дели a + 4. Тогава a ≥ 2 дели 4, противоречие с взаимната простота на a и 2. При bcd = 1 имаме b = c = d = 1 и a > 1 дели 3. Получаваме a = 3 и M = 56."
+    },
+    {
+      "id": "JBMO-2026-SELECTION-3-10",
+      "title": "Минимална сума на целочислени коефициенти",
+      "type": "extrema",
+      "topic": "Доказателства и стратегии – минимална сума на целочислени коефициенти",
+      "problemTypes": [
+        "B5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a₀, a₁, …, a₁₀₀ са цели числа, по-големи или равни на (−1) и не всички равни на 0. Известно е, че a₀ + 2a₁ + 2²a₂ + ··· + 2⁹⁹a₉₉ + 2¹⁰⁰a₁₀₀ = 0. Да се намери най-малката възможна стойност на a₀ + a₁ + ··· + a₁₀₀.",
+      "responseType": "written",
+      "images": [],
+      "answer": "1",
+      "solution": "Пример са a₀ = 2, a₁ = −1 и останалите числа нули. Доказваме долната граница 1 с индукция за произволен последен индекс n ≥ 1. При n = 1 от a₀ + 2a₁ = 0 и ограниченията следва a₀ = 2, a₁ = −1. При n ≥ 2 първият коефициент е четен, т.е. a₀ = 2k с k ≥ 0. Ако от a₂ нататък всички са нули, прилагаме началния случай. Иначе делим равенството на 2 и получаваме същото условие за k + a₁, a₂, …, aₙ. Тези числа са поне −1 и не всички са нули. По индукция сборът им е поне 1, а първоначалният сбор е с k по-голям. Следователно и той е поне 1."
+    },
+    {
+      "id": "JBMO-2026-SELECTION-3-11",
+      "title": "Четири точки на една окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – четири точки на една окръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е триъгълник ABC (AB < AC) с описана окръжност k. Ъглополовящата на ∠BAC пресича BC в L и окръжността k за втори път в R. Симетралата на BC пресича описаната около триъгълника CLR окръжност за втори път в точката P. Допирателната към k в точка A пресича правата BC в точка T. Върху правата BR е избрана точка Q, такава че TB = TQ. Да се докаже, че точките A, P, Q, R лежат на една окръжност.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2026-SELECTION-3-11.png",
+          "role": "solution",
+          "width": 1057,
+          "height": 925,
+          "alt": "Точките A, P, Q и R в чертежа с помощната точка S на пресичане на правите AB и QT и спомагателните окръжности."
+        }
+      ],
+      "answer": "Точките A, P, Q, R лежат на една окръжност.",
+      "solution": "Нека ъглите на ABC са α, β, γ. Тогава ∠TQB = ∠TBQ = ∠RBC = ∠RCB = α/2. От окръжността през C, L, R, P имаме ∠PCB = ∠PRL = ∠ARC − ∠PRC = β − (90° − α/2) = (β − γ)/2. Понеже PB = PC, получаваме ∠BPC = 180° − β + γ.\nНека S = AB ∩ QT. От ∠BQS = ∠RAS = α/2 следва, че AQSR е вписан. Освен това ∠CTS = 2∠BQT = α = ∠CAS, значи ACST е вписан. По свойството на допирателната ∠BSC = ∠ATC = β − γ, което заедно с ∠BPC дава, че BPCS е вписан.\nПолучаваме ∠BPS = ∠BCS = ∠BAT = γ. Също ∠BPL = ∠BPC − ∠CPL = 180° − β + γ − (180° − ∠LRC) = γ. Значи P, L, S са колинеарни. Накрая ∠SPR = ∠LPR = ∠LCR = α/2 = ∠SAR, откъдето P е на окръжността през A, R, S, а на нея лежи и Q.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2026-SELECTION-3-11.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2026-SELECTION-3-12",
+      "title": "Заключени двойки Г-тетрамино",
+      "type": "geometry",
+      "topic": "Разрязване, покриване и сгъване – заключени двойки Г-тетрамино",
+      "problemTypes": [
+        "C4",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "От правоъгълна дъска 5 × 2026, разделена на единични квадратни клетки, са премахнати горната лява и долната дясна клетки. Получената дъска е покрита изцяло с плочки Г-тетрамино (вж. фигурата), които не се припокриват и не излизат от дъската, но могат да бъдат завъртани и обръщани. При показаното номериране, вътрешен връх на плочката е общият връх на клетки 2 и 4, а външен връх е върхът на клетка 3, който не е връх на никоя друга клетка в плочката. Двойка плочки ще наричаме заключена, ако външният връх на едната съвпада с вътрешния на другата. Колко най-много заключени двойки, без общи плочки помежду си, може да има в такова покритие?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2026-SELECTION-3-12.png",
+          "role": "question",
+          "width": 232,
+          "height": 172,
+          "alt": "Плочка Г-тетрамино с клетки 1, 2, 3 в долния ред и клетка 4 над клетка 3."
+        },
+        {
+          "assetId": "JBMO-2026-SELECTION-3-12-2.png",
+          "role": "solution",
+          "width": 1093,
+          "height": 238,
+          "alt": "Покритие с два крайни квадрата без ъгъл и повтарящи се блокове с размери 5 × 8, всеки с три заключени двойки."
+        }
+      ],
+      "answer": "760",
+      "solution": "Оцветяваме нечетните редове в черно, а четните в бяло. Остават 3·2026 − 2 = 6076 черни и 2·2026 = 4052 бели клетки. Всяка плочка покрива три клетки от единия цвят и една от другия. В заключена двойка двете клетки с номер 3 са диагонално съседни и в различни редове, така че двойката покрива по четири клетки от всеки цвят. Ако отделим n заключени двойки без общи плочки, останалите плочки покриват най-много три пъти повече черни, отколкото бели клетки. Значи 6076 − 4n ≤ 3(4052 − 4n), откъдето n ≤ 760.\nРазделяме дъската на два крайни квадрата 5 × 5 с по един премахнат ъгъл и (2026 − 10)/8 = 252 правоъгълника 5 × 8. При показаното покритие във всеки краен квадрат има по две, а във всеки правоъгълник по три заключени двойки. Получаваме 2·2 + 3·252 = 760.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2026-SELECTION-3-12-2.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "JBMO-2026-SELECTION-1-01",
+      "paperId": "JBMO-2026-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Контролно № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94bc14539e6666ca69eebb932283595dca264e16d937427039d6435a9ef223f2"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2042aa8a1e57aaf86fdf659ee4e0b048e51be16729fa6262aa2705ba6ecf8036"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2026-SELECTION-1-02",
+      "paperId": "JBMO-2026-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Контролно № 1, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94bc14539e6666ca69eebb932283595dca264e16d937427039d6435a9ef223f2"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2042aa8a1e57aaf86fdf659ee4e0b048e51be16729fa6262aa2705ba6ecf8036"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2026-SELECTION-1-03",
+      "paperId": "JBMO-2026-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Контролно № 1, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94bc14539e6666ca69eebb932283595dca264e16d937427039d6435a9ef223f2"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2042aa8a1e57aaf86fdf659ee4e0b048e51be16729fa6262aa2705ba6ecf8036"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2026-SELECTION-1-04",
+      "paperId": "JBMO-2026-SELECTION-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Контролно № 1, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94bc14539e6666ca69eebb932283595dca264e16d937427039d6435a9ef223f2"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 4–5",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2042aa8a1e57aaf86fdf659ee4e0b048e51be16729fa6262aa2705ba6ecf8036"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2026-SELECTION-2-05",
+      "paperId": "JBMO-2026-SELECTION-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Контролно № 2, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94bc14539e6666ca69eebb932283595dca264e16d937427039d6435a9ef223f2"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 6–7",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2042aa8a1e57aaf86fdf659ee4e0b048e51be16729fa6262aa2705ba6ecf8036"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2026-SELECTION-2-06",
+      "paperId": "JBMO-2026-SELECTION-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Контролно № 2, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94bc14539e6666ca69eebb932283595dca264e16d937427039d6435a9ef223f2"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 7–8",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/sol#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2042aa8a1e57aaf86fdf659ee4e0b048e51be16729fa6262aa2705ba6ecf8036"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2026-SELECTION-2-07",
+      "paperId": "JBMO-2026-SELECTION-2",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, Контролно № 2, № 7, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94bc14539e6666ca69eebb932283595dca264e16d937427039d6435a9ef223f2"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 8–10",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/sol#page=8",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2042aa8a1e57aaf86fdf659ee4e0b048e51be16729fa6262aa2705ba6ecf8036"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2026-SELECTION-2-08",
+      "paperId": "JBMO-2026-SELECTION-2",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, Контролно № 2, № 8, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94bc14539e6666ca69eebb932283595dca264e16d937427039d6435a9ef223f2"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 10",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/sol#page=10",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2042aa8a1e57aaf86fdf659ee4e0b048e51be16729fa6262aa2705ba6ecf8036"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2026-SELECTION-3-09",
+      "paperId": "JBMO-2026-SELECTION-3",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 9, Контролно № 3, № 9, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94bc14539e6666ca69eebb932283595dca264e16d937427039d6435a9ef223f2"
+        },
+        {
+          "label": "Решение и оценяване, № 9, с. 11",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/sol#page=11",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2042aa8a1e57aaf86fdf659ee4e0b048e51be16729fa6262aa2705ba6ecf8036"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2026-SELECTION-3-10",
+      "paperId": "JBMO-2026-SELECTION-3",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 10, Контролно № 3, № 10, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94bc14539e6666ca69eebb932283595dca264e16d937427039d6435a9ef223f2"
+        },
+        {
+          "label": "Решение и оценяване, № 10, с. 11–13",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/sol#page=11",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2042aa8a1e57aaf86fdf659ee4e0b048e51be16729fa6262aa2705ba6ecf8036"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2026-SELECTION-3-11",
+      "paperId": "JBMO-2026-SELECTION-3",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 11, Контролно № 3, № 11, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94bc14539e6666ca69eebb932283595dca264e16d937427039d6435a9ef223f2"
+        },
+        {
+          "label": "Решение и оценяване, № 11, с. 13–14",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/sol#page=13",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2042aa8a1e57aaf86fdf659ee4e0b048e51be16729fa6262aa2705ba6ecf8036"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2026-SELECTION-3-12",
+      "paperId": "JBMO-2026-SELECTION-3",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 12, Контролно № 3, № 12, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94bc14539e6666ca69eebb932283595dca264e16d937427039d6435a9ef223f2"
+        },
+        {
+          "label": "Решение и оценяване, № 12, с. 14–15",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2026/7-8%20%D0%BA%D0%BB/sol#page=14",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2042aa8a1e57aaf86fdf659ee4e0b048e51be16729fa6262aa2705ba6ecf8036"
+        }
+      ]
+    }
+  ]
+}

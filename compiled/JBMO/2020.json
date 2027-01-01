@@ -1,0 +1,349 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "JBMO",
+  "year": 2020,
+  "problems": [
+    {
+      "id": "JBMO-2020-SELECTION-1-01",
+      "title": "Линейна оценка на дроби с кубове",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – линейна оценка на дроби с кубове",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Ако a, b, c са неотрицателни реални числа, докажете, че \\[\\frac{a^3}{a^2+ab+b^2}+\\frac{b^3}{b^2+bc+c^2}+\\frac{c^3}{c^2+ca+a^2}\\ge\\frac{a+b+c}{3}.\\]",
+      "responseType": "written",
+      "images": [],
+      "answer": "Неравенството е изпълнено за всички допустими стойности. Равенство има при a = b = c > 0.",
+      "solution": "За всяка от трите дроби използваме тъждеството \\[\\frac{a^3}{a^2+ab+b^2}-\\frac{2a-b}{3}=\\frac{(a-b)^2(a+b)}{3(a^2+ab+b^2)}\\ge0.\\] Като съберем с аналогичните оценки за (b, c) и (c, a), получаваме исканото неравенство. При ненулеви знаменатели трите разлики се зануляват едновременно точно при a = b = c."
+    },
+    {
+      "id": "JBMO-2020-SELECTION-1-02",
+      "title": "Пресечна точка върху външновписана окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – пресечна точка върху външновписана окръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Окръжността k с център O е външновписана за триъгълника ABC и се допира до продълженията на страните му AB и AC съответно в точки M и N. Точките P и Q са пресечните на отсечката MN съответно с правите BO и CO. Окръжностите k₁ и k₂, описани съответно около триъгълниците OMQ и ONP, се пресичат в точки O и D.\n\nа) Докажете, че D лежи на k.\n\nб) Ако точка E е пресечната на правите CP и BQ, то докажете, че отсечката DE е равна на радиуса на вътрешно вписаната в триъгълника ABC окръжност.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) D е допирната точка на k с BC. б) DE = r, където r е радиусът на вписаната окръжност.",
+      "solution": "а) Нека F е допирната точка на k с BC и α, β, γ са ъглите на ABC. От ∠OCN = 90° − γ/2 и ∠ANM = 90° − α/2 следва ∠MQO = ∠NQC = 90° − β/2. От BF = BM и ∠FBM = 180° − β получаваме ∠BFM = β/2, а от OF ⟂ BC следва ∠MFO = 90° − β/2. Значи M, F, O и Q са на една окръжност. Аналогично F лежи и на k₂, следователно F = D.\n\nб) Понеже OM ⟂ BM и OF ⟂ BF, окръжността k₁ през M, F и O има диаметър BO. От Q ∈ k₁ следва BQ ⟂ CO. Аналогично CP ⟂ BO. Така E е ортоцентърът на BOC и лежи на OD. Нека I е центърът на вписаната окръжност. Имаме ∠CBE = 90° − ∠BCO = γ/2 = ∠BCI и ∠BCE = β/2 = ∠CBI. Триъгълниците BCE и CBI са еднакви и височините им към BC са равни, т.е. DE = r."
+    },
+    {
+      "id": "JBMO-2020-SELECTION-1-03",
+      "title": "Игра с нарастващи числа и изтриване",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – игра с нарастващи числа и изтриване",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n < 50 е естествено число. На дъската са записани първите n и последните n сред числата 1, 2, 3, …, 99. Ани и Боян играят, редувайки се, като започва Ани. Който е на ход, трябва да увеличи някое от числата с 1 или да изтрие някое от числата. Не е разрешено в никакъв момент на дъската да има две равни числа, нито да се записва трицифрено число. Който не може да играе, губи, а другият печели. Кой ще победи при правилна игра?",
+      "responseType": "written",
+      "images": [],
+      "answer": "При четно n печели Боян, а при нечетно n печели Ани.",
+      "solution": "Печели този, който след всеки свой ход оставя равен брой четни и нечетни числа. При четно n началната позиция вече е такава. При нечетно n нечетните са с две повече и Ани може да увеличи n с 1, защото n + 1 < 100 − n.\n\nАко противникът изтрие число, изтриваме едно от другата четност. Ако увеличи число, една от четностите получава превес с две. Поне едно от тези числа може да бъде увеличено, защото забранените са най-много колкото числата с обратна четност плюс евентуално 99. Така възстановяваме равенството. Сумата от разликите 100 − x за всички оставащи числа x намалява при всеки ход. Играта приключва и пръв остава без ход противникът."
+    },
+    {
+      "id": "JBMO-2020-SELECTION-1-04",
+      "title": "Симетрия на двуцветна числова ос",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – симетрия на двуцветна числова ос",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да оцветим на числовата ос в жълто точките от вида 89x + 98y за естествени x, y, а останалите цели точки – в синьо. Има ли точка на оста, за която симетричните относно нея цели точки са разноцветни?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да, точката 4454,5.",
+      "solution": "Нека a = 89, b = 98 и S = ab + a + b = 8909. За всяко цяло c, тъй като a и b са взаимно прости, избираме x от 1 до b, за което ax ≡ c (mod b). Тогава c = ax + by за някое цяло y. Ако y > 0, точката c е жълта. Ако y ≤ 0, то S − c = a(b + 1 − x) + b(1 − y) е жълта.\n\nНе могат и двете да са жълти. Тогава S = au + bv с u, v ≥ 2. Но a(u − 1) + b(v − 1) = ab налага b да дели u − 1, а a да дели v − 1. Двата положителни събираеми са поне по ab, което е невъзможно. Следователно c и S − c, симетрични спрямо S/2, са разноцветни."
+    },
+    {
+      "id": "JBMO-2020-SELECTION-2-05",
+      "title": "Екстремуми на сбор от три корена",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – екстремуми на сбор от три корена",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Ако a, b, c са неотрицателни реални числа, от които поне две положителни, то намерете (ако съществуват) най-малката и най-голямата стойности на израза \\[\\sqrt{\\frac{a(b+c)}{b^2+c^2}}+\\sqrt{\\frac{b(c+a)}{c^2+a^2}}+\\sqrt{\\frac{c(a+b)}{a^2+b^2}}.\\]",
+      "responseType": "written",
+      "images": [],
+      "answer": "Най-малката стойност е 2. Най-голяма стойност няма.",
+      "solution": "След циклична замяна можем да приемем, че c е най-малкото число. От \\(c^2\\le bc\\) и \\(c^2\\le ac\\) следва, че първите две събираеми са поне \\(\\sqrt{a/b}\\) и \\(\\sqrt{b/a}\\). Сборът им е поне 2, а третото е неотрицателно. При a = b > 0 и c = 0 получаваме 2. При \\(a=x^2,b=1,c=0\\) за произволно голямо x > 0 изразът е \\(x+1/x>x\\), следователно няма максимум."
+    },
+    {
+      "id": "JBMO-2020-SELECTION-2-06",
+      "title": "Ъглополовящи и среди на отсечки при ортоцентър",
+      "type": "geometry",
+      "topic": "Планиметрия – ъглополовящи и среди на отсечки при ортоцентър",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълен △ABC с ортоцентър H. Ъглополовящите на ъглите CAH и CBH се пресичат в точка Q. Средите на AB и CH са съответно M и N.\n\nа) Докажете, че точка Q лежи на правата MN.\n\nб) Ако Q е средата на MN, намерете градусната мярка на ∠ACB.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) M, Q и N са колинеарни. б) ∠ACB = 30°.",
+      "solution": "а) Нека AE и CD са височини към BC и AB, а α, β, γ са ъглите при A, B и C. Имаме ∠QAB = 90° − β + (90° − γ)/2 и ∠QBA = 90° − α + (90° − γ)/2. Сборът им е 90°, следователно ∠AQB = 90° и ∠QMB = 2∠QAB = 90° + α − β.\n\nТочките A, D, E, C лежат на окръжност, откъдето ∠CDE = 90° − γ. Също ∠MEN = 90°, понеже ME = MA и NE = NH дават ∠MEH = 90° − β и ∠HEN = β. Заедно с ∠MDN = 90° това поставя M, D, E и N на окръжността с диаметър MN. Затова ∠NME = 90° − γ и заедно с ∠BME = 180° − 2β получаваме ∠NMB = 90° + α − β = ∠QMB. При M = D равенството α = β дава извода направо от симетрията.\n\nб) Ако Q е средата на MN, то QM = QE като радиуси, а ME = MQ = AB/2. Тогава MEQ е равностранен и 60° = ∠NME = 90° − γ. Следователно γ = 30°."
+    },
+    {
+      "id": "JBMO-2020-SELECTION-2-07",
+      "title": "Целочислени корени на симетрично уравнение",
+      "type": "arithmetic",
+      "topic": "Алгебрични изрази – целочислени корени на симетрично уравнение",
+      "problemTypes": [
+        "E1",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Решете в цели числа уравнението \\(x^3(y+1)+y^3(x+1)=43\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "(−1, −44), (−44, −1), (−2, −3) и (−3, −2).",
+      "solution": "Слагаме \\(s=x+y,\\ p=xy\\). Получаваме \\(2p^2-(s^2-3s)p+43-s^3=0\\), чиято дискриминанта \\(D=s^4+2s^3+9s^2-344\\) трябва да е точен квадрат.\n\nВинаги \\(D<(s^2+s+5)^2\\). При \\(s\\ge15\\) или \\(s\\le-12\\) е изпълнено и \\(D>(s^2+s+3)^2\\), понеже \\(2s(s-3)>353\\). Единствената възможност е \\(D=(s^2+s+4)^2\\), т.е. s = −45. Получаваме p = 1036 или p = 44. Само второто дава цели корени на \\(t^2-st+p=0\\), а именно −1 и −44.\n\nПроверката на целите s от −11 до 14 дава точен квадрат само при s = −5. Тогава p = 14 или p = 6 и само последната стойност дава цели корени −2 и −3. Всяка двойка се взема и в двата реда."
+    },
+    {
+      "id": "JBMO-2020-SELECTION-2-08",
+      "title": "Остатъци при върховете на многоъгълник",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – остатъци при върховете на многоъгълник",
+      "problemTypes": [
+        "A5",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е n-ъгълник с обиколка 2020 и целочислени страни. Във всеки връх пишем остатъка от делението на дължините на прилежащите му страни (по-дългата на по-късата, при равенство пишем 0). Намерете най-голямото n, при което сборът на всички записани числа може да е 1320.",
+      "responseType": "written",
+      "images": [],
+      "answer": "40.",
+      "solution": "Нека a ≥ b са дължините на две съседни страни и a = bq + r, където 0 ≤ r < b. Тогава a + b = (q + 1)b + r ≥ 2(r + 1) + r = 3r + 2. След сумиране по всички върхове получаваме 4040 ≥ 3 · 1320 + 2n и n ≤ 40. Равенство се достига с редуващи се страни 67 и 34. Например поставяме ги последователно по 40-те посоки на страните на правилен 40-ъгълник. Противоположните вектори се компенсират и във всеки връх остатъкът е 33."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "JBMO-2020-SELECTION-1-01",
+      "paperId": "JBMO-2020-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Контролно № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2020/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94469bdcd07e6276b2119d715631ddd978fecfa2b8f02c5ea6e42cc4679526d6"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2020/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "feeed85c8551d127484afcb7e643746ba8500e0767efae923b05c18aaa346d54"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2020-SELECTION-1-02",
+      "paperId": "JBMO-2020-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Контролно № 1, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2020/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94469bdcd07e6276b2119d715631ddd978fecfa2b8f02c5ea6e42cc4679526d6"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2020/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "feeed85c8551d127484afcb7e643746ba8500e0767efae923b05c18aaa346d54"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2020-SELECTION-1-03",
+      "paperId": "JBMO-2020-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Контролно № 1, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2020/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94469bdcd07e6276b2119d715631ddd978fecfa2b8f02c5ea6e42cc4679526d6"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2020/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "feeed85c8551d127484afcb7e643746ba8500e0767efae923b05c18aaa346d54"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2020-SELECTION-1-04",
+      "paperId": "JBMO-2020-SELECTION-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Контролно № 1, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2020/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94469bdcd07e6276b2119d715631ddd978fecfa2b8f02c5ea6e42cc4679526d6"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2020/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "feeed85c8551d127484afcb7e643746ba8500e0767efae923b05c18aaa346d54"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2020-SELECTION-2-05",
+      "paperId": "JBMO-2020-SELECTION-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Контролно № 2, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2020/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94469bdcd07e6276b2119d715631ddd978fecfa2b8f02c5ea6e42cc4679526d6"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2020/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "feeed85c8551d127484afcb7e643746ba8500e0767efae923b05c18aaa346d54"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2020-SELECTION-2-06",
+      "paperId": "JBMO-2020-SELECTION-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Контролно № 2, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2020/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94469bdcd07e6276b2119d715631ddd978fecfa2b8f02c5ea6e42cc4679526d6"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2020/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "feeed85c8551d127484afcb7e643746ba8500e0767efae923b05c18aaa346d54"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2020-SELECTION-2-07",
+      "paperId": "JBMO-2020-SELECTION-2",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, Контролно № 2, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2020/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94469bdcd07e6276b2119d715631ddd978fecfa2b8f02c5ea6e42cc4679526d6"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2020/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "feeed85c8551d127484afcb7e643746ba8500e0767efae923b05c18aaa346d54"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2020-SELECTION-2-08",
+      "paperId": "JBMO-2020-SELECTION-2",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, Контролно № 2, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2020/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "94469bdcd07e6276b2119d715631ddd978fecfa2b8f02c5ea6e42cc4679526d6"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2020/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "feeed85c8551d127484afcb7e643746ba8500e0767efae923b05c18aaa346d54"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "JBMO",
+  "year": 2010,
+  "problems": [
+    {
+      "id": "JBMO-2010-SELECTION-1-01",
+      "title": "Граници на линеен израз",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – граници на линеен израз",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "За реалните числа a, b и c е изпълнено равенството \\(3a(3a+3b+2c)+(2b+c)^2-bc=3a+2b+c\\). Намерете най-голямата и най-малката стойности на израза \\(3a+2b+c\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Най-голямата стойност е 8/7, а най-малката е 0.",
+      "solution": "Нека \\(x=3a+2b+c\\). Заместваме \\(3a=x-2b-c\\) и получаваме \\((x-2b-c)(x+b+c)+(2b+c)^2-bc=x\\), т.е. \\(2b^2-bx+x^2-x=0\\). Следователно \\((b-x/4)^2=x/2-7x^2/16\\ge0\\), откъдето \\(0\\le x\\le8/7\\). Стойността 0 се достига при \\(a=b=c=0\\), а 8/7 при \\(a=c=1/7,\\ b=2/7\\)."
+    },
+    {
+      "id": "JBMO-2010-SELECTION-1-02",
+      "title": "Ъгъл в изпъкнал четириъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – ъгъл в изпъкнал четириъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е изпъкналият четириъгълник ABCD, в който ∠ABC = 90° и ∠BAD = ∠ADC = 80°. Върху страните BC и AD на четириъгълника са взети съответно точките N и M така, че ∠CDN = ∠ABM = 20°. Намерете ∠MNB, ако е известно, че MD = AB.",
+      "responseType": "written",
+      "images": [],
+      "answer": "∠MNB = 70°.",
+      "solution": "В триъгълника AMB ъглите при A и M са по 80°, следователно MB = AB = MD. В MBD имаме ∠BMD = 100° и ∠MBD = ∠MDB = 40°. Оттук ∠BDN = 20° и ∠DBC = 30°. Построяваме равностранен BDP с P и A от различни страни на BD. Тогава BC е симетрала на DP и DN = PN. Понеже ∠NDP = 40°, триъгълниците BDM и PDN са еднакви по страна и двата прилежащи ъгъла. Получаваме ND = MD, а ∠MDN = 60°, така че MND е равностранен. Следователно MN = MD = MB. В равнобедрения BNM имаме ∠MNB = ∠MBN = 90° − 20° = 70°."
+    },
+    {
+      "id": "JBMO-2010-SELECTION-1-03",
+      "title": "Прост делител на степен на две плюс единица",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – прост делител на степен на две плюс единица",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички прости числа p, за които съществува естествено число n такова, че p дели \\(2^n+1\\) и p е по-малко от всички прости делители на n.",
+      "responseType": "written",
+      "images": [],
+      "answer": "p = 3.",
+      "solution": "Числото p е нечетно. Нека d е най-малкото положително число с \\(2^d\\equiv1\\pmod p\\). По малката теорема на Ферма \\(1<d\\le p-1\\). Всички прости делители на d са по-малки от p, а тези на n са по-големи, така че \\(\\gcd(d,n)=1\\). От \\(2^n\\equiv-1\\pmod p\\) получаваме \\(2^{2n}\\equiv1\\pmod p\\). Делението на \\(2n\\) на d с остатък показва, че остатъкът е нула по минималността на d. Значи d дели 2 и d = 2. Тогава p дели \\(2^2-1=3\\). За p = 3 можем да вземем n = 5."
+    },
+    {
+      "id": "JBMO-2010-SELECTION-1-04",
+      "title": "Пътища през цифрите на плавно число",
+      "type": "counting",
+      "topic": "Маршрути – пътища през цифрите на плавно число",
+      "problemTypes": [
+        "D1",
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Едно осемцифрено число ще наричаме плавно, ако има 1 в първата си позиция и всеки две съседни негови цифри се различават с не повече от 1. Плавните числа, в които цифрата n се среща в k-тата позиция, са точно 225. Определете всички възможни стойности на n и k. (Забележка. Позициите винаги се броят отляво надясно.)",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2010-SELECTION-1-04.png",
+          "role": "solution",
+          "width": 485,
+          "height": 447,
+          "alt": "Достъпните цифри на всяка от осемте позиции на плавното число."
+        },
+        {
+          "assetId": "JBMO-2010-SELECTION-1-04-2.png",
+          "role": "solution",
+          "width": 537,
+          "height": 356,
+          "alt": "Брой пътища до отделните клетки. Подчертани са делителите на 225."
+        },
+        {
+          "assetId": "JBMO-2010-SELECTION-1-04-3.png",
+          "role": "solution",
+          "width": 591,
+          "height": 388,
+          "alt": "Брой пътища от всяка клетка до осмия стълб."
+        }
+      ],
+      "answer": "Няма такава двойка n и k.",
+      "solution": "Представяме числото като път през осем стълба. В първия започваме от 1, а във всеки следващ преминаваме към същата цифра или към съседна цифра. Нека \\(L(k,n)\\) е броят на пътищата от началото до клетката за n в стълб k, а \\(R(k,n)\\) – броят на продълженията оттам до края. Търсеният брой е \\(L(k,n)R(k,n)\\).\n\nЗапочваме от \\(L(1,1)=1\\), като за другите цифри в първия стълб записваме 0. Всяка следваща клетка получава сбора на стойностите в предходния стълб за \\(n-1,n,n+1\\), като недопустимите цифри дават 0. За R започваме с единици в последния стълб и сумираме по същия начин отдясно наляво. В таблицата за L са подчертани делителите на 225. Нито един от тях, умножен по числото в съответната клетка на R, не дава 225.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2010-SELECTION-1-04.png"
+          ]
+        },
+        {
+          "step": 2,
+          "images": [
+            "JBMO-2010-SELECTION-1-04-2.png",
+            "JBMO-2010-SELECTION-1-04-3.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2010-SELECTION-2-05",
+      "title": "Целочислени двойки чрез разлагане на множители",
+      "type": "arithmetic",
+      "topic": "Уравнения и неравенства – целочислени двойки чрез разлагане на множители",
+      "problemTypes": [
+        "E2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички двойки цели числа x, y, за които \\(x^2(y+1)+y^2(x+1)=11\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "(1, 2), (2, 1), (10, −1), (−1, 10).",
+      "solution": "Уравнението се преобразува до \\(xy(x+y-2)+(x+y)^2-4=7\\), т.е. \\((x+y-2)(xy+x+y+2)=7\\). Първият множител е −7, −1, 1 или 7. За двойката \\((x+y,xy)\\) съответно получаваме \\((-5,2),(1,-10),(3,2),(9,-10)\\). В първите два случая квадратното уравнение за x и y има дискриминанта 17 или 41, която не е точен квадрат. Последните два дават корените 1 и 2 или 10 и −1 в произволен ред."
+    },
+    {
+      "id": "JBMO-2010-SELECTION-2-06",
+      "title": "Раздаване на моливи",
+      "type": "extrema",
+      "topic": "Делимост и остатъци – раздаване на моливи",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Група от 60 деца на различна възраст разполагат с общо 2010 молива. Всяко дете (освен най-малкото) има един молив повече от следващото по-малко по възраст. Всеки ден някое дете раздава по един молив на всяко от останалите деца. Намерете максималния брой моливи, с който може да се окаже някое дете след краен брой дни.",
+      "responseType": "written",
+      "images": [],
+      "answer": "299 молива.",
+      "solution": "Най-малкото и най-голямото дете имат общо \\(2010/30=67\\) молива, като разликата е 59. Следователно първоначалните бройки са 4, 5, …, 63. Те дават всички остатъци по модул 60. Всеки ден бройките се променят с 1 или −59, т.е. всички остатъци се увеличават с 1 по модул 60 и остават различни. Затова всеки 59 деца имат общо поне \\(0+1+\\cdots+58=1711\\) молива, а останалото дете има най-много 299.\n\nВсеки ден нека раздава детето с втория по големина брой моливи, докато има поне 59. Детето с най-много моливи получава по един всеки ден, така че след краен брой дни трябва да спрем. Тогава другите 59 деца имат различни бройки под 59, т.е. точно от 0 до 58, а първото има 299."
+    },
+    {
+      "id": "JBMO-2010-SELECTION-2-07",
+      "title": "Успоредник от пресичането на две окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – успоредник от пресичането на две окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Точката O е центърът на описаната около триъгълник ABC окръжност, като ∠BAC ≠ 90°. Около триъгълника BOC е описана окръжност k, която пресича отсечките AB и AC съответно в точките P ≠ B и Q ≠ C. Отсечката ON е диаметър на окръжността k. Докажете, че четириъгълникът APNQ е успоредник.",
+      "responseType": "written",
+      "images": [],
+      "answer": "AP ∥ QN и AQ ∥ PN, следователно APNQ е успоредник.",
+      "solution": "В окръжността k имаме ∠NQC = ∠NOC като вписани ъгли над една и съща хорда. Правоъгълните триъгълници OBN и OCN имат обща хипотенуза ON и OB = OC, затова са еднакви. Така ∠NOC е половината от централния ъгъл BOC над дъгата BC, която не съдържа A. Следователно ∠NQC = ∠BAC и AP ∥ QN. Аналогично AQ ∥ PN, което доказва твърдението."
+    },
+    {
+      "id": "JBMO-2010-SELECTION-2-08",
+      "title": "Сума от четири квадратни корена",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – сума от четири квадратни корена",
+      "problemTypes": [
+        "E2",
+        "C7"
+      ],
+      "isWordProblem": false,
+      "statement": "Докажете, че за произволни реални числа a, b е вярно неравенството\n\\[\\sqrt{a^2+4a+b^2+6b+13}+\\sqrt{a^2-4a+b^2+6b+13}+\\sqrt{a^2+4a+b^2-6b+13}+\\sqrt{a^2-4a+b^2-6b+13}\\ge4\\sqrt{13}.\\]\nКога се достига равенство?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Равенство се достига точно при a = b = 0.",
+      "solution": "Първият и четвъртият корен са дължините на векторите \\((2+a,3+b)\\) и \\((2-a,3-b)\\). Сборът на дължините е поне дължината на сбора \\((4,6)\\), т.е. \\(2\\sqrt{13}\\). Вторият и третият корен съответстват на \\((2-a,3+b)\\) и \\((2+a,3-b)\\) и имат същата долна граница. Събираме двете оценки. За равенство векторите във всяка двойка трябва да са колинеарни, което дава \\(6a=4b\\) и \\(-6a=4b\\). Следователно \\(a=b=0\\), а при тези стойности равенството действително е изпълнено."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "JBMO-2010-SELECTION-1-01",
+      "paperId": "JBMO-2010-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Контролно № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2010/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "30f6b52d13a755a445321a7f7d78341afb5899760a2a8a9e445decb6ae9f0cf0"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2010/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2d8d9566931b5d32c00e8cb303b73ba9150b045e8ae44d1c43cd8c82172acd9a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2010-SELECTION-1-02",
+      "paperId": "JBMO-2010-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Контролно № 1, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2010/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "30f6b52d13a755a445321a7f7d78341afb5899760a2a8a9e445decb6ae9f0cf0"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2010/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2d8d9566931b5d32c00e8cb303b73ba9150b045e8ae44d1c43cd8c82172acd9a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2010-SELECTION-1-03",
+      "paperId": "JBMO-2010-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Контролно № 1, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2010/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "30f6b52d13a755a445321a7f7d78341afb5899760a2a8a9e445decb6ae9f0cf0"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2010/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2d8d9566931b5d32c00e8cb303b73ba9150b045e8ae44d1c43cd8c82172acd9a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2010-SELECTION-1-04",
+      "paperId": "JBMO-2010-SELECTION-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Контролно № 1, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2010/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "30f6b52d13a755a445321a7f7d78341afb5899760a2a8a9e445decb6ae9f0cf0"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2010/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2d8d9566931b5d32c00e8cb303b73ba9150b045e8ae44d1c43cd8c82172acd9a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2010-SELECTION-2-05",
+      "paperId": "JBMO-2010-SELECTION-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Контролно № 2, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2010/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "30f6b52d13a755a445321a7f7d78341afb5899760a2a8a9e445decb6ae9f0cf0"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2010/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2d8d9566931b5d32c00e8cb303b73ba9150b045e8ae44d1c43cd8c82172acd9a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2010-SELECTION-2-06",
+      "paperId": "JBMO-2010-SELECTION-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Контролно № 2, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2010/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "30f6b52d13a755a445321a7f7d78341afb5899760a2a8a9e445decb6ae9f0cf0"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2010/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2d8d9566931b5d32c00e8cb303b73ba9150b045e8ae44d1c43cd8c82172acd9a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2010-SELECTION-2-07",
+      "paperId": "JBMO-2010-SELECTION-2",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, Контролно № 2, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2010/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "30f6b52d13a755a445321a7f7d78341afb5899760a2a8a9e445decb6ae9f0cf0"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2010/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2d8d9566931b5d32c00e8cb303b73ba9150b045e8ae44d1c43cd8c82172acd9a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2010-SELECTION-2-08",
+      "paperId": "JBMO-2010-SELECTION-2",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, Контролно № 2, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2010/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "30f6b52d13a755a445321a7f7d78341afb5899760a2a8a9e445decb6ae9f0cf0"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2010/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2d8d9566931b5d32c00e8cb303b73ba9150b045e8ae44d1c43cd8c82172acd9a"
+        }
+      ]
+    }
+  ]
+}

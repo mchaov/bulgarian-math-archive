@@ -1,0 +1,865 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "JBMO",
+  "year": 2023,
+  "problems": [
+    {
+      "id": "JBMO-2023-SELECTION-1-01",
+      "title": "Вписан петоъгълник и допираща се окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – вписан петоъгълник и допираща се окръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Изпъкналият петоъгълник ABCDE е такъв че BC = DE, BE ∥ CD и AB ∥ DE. Ако окръжността през средите на отсечките BD, CE и AE се допира до AE, то да се докаже, че ABCDE е вписан в окръжност.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Петоъгълникът ABCDE е вписан в окръжност.",
+      "solution": "Четириъгълникът BCDE е равнобедрен трапец, следователно е вписан. Нека M, N и P са средите на BD, CE и AE. От допирането и NP ∥ AC имаме ∠NMP = ∠NPE = ∠CAE. Освен това MP ∥ AB от успоредността на AB и DE, а MN ∥ BE от успоредността на BE и CD. Така ∠NMP = ∠ABE = ∠DEB = ∠CBE. От ∠CAE = ∠CBE следва, че ABCE е вписан и петте върха лежат на една окръжност."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-1-02",
+      "title": "Максимум на израз с три квадратни корена",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – максимум на израз с три квадратни корена",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Неотрицателните реални числа a, b и c са такива, че ab + bc + ca = 3. Да се намери най-голямата възможна стойност на израза \\[\\frac{27(\\sqrt a+\\sqrt b+\\sqrt c)^2}{(a+b+c)^3}-\\frac{a+3}{b+c}-\\frac{b+3}{a+c}-\\frac{c+3}{a+b}\\] както и всички тройки (a, b, c), при които тя се достига.",
+      "responseType": "written",
+      "images": [],
+      "answer": "3 само при (a, b, c) = (1, 1, 1).",
+      "solution": "Нека S = a + b + c. Сборът на трите изваждани дроби плюс 3 е \\((S+3)(1/(b+c)+1/(a+c)+1/(a+b))\\), което е поне \\(9(S+3)/(2S)\\) по Коши–Буняковски–Шварц. Първата дроб е най-много \\(81/S^2\\), понеже квадратът на сбора на корените е най-много 3S. Тъй като S² ≥ 3(ab + bc + ca) = 9, имаме S ≥ 3 и S(S + 3) ≥ 18. Следва исканата горна граница. Равенството изисква a = b = c и се получава при трите единици."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-1-03",
+      "title": "Прости основи и степен на сбор",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – прости основи и степен на сбор",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички естествени числа a, b, c и прости числа p и q, такива че c не се дели на 4 и p не дава остатък 11 при деление на 16 и е изпълнено равенството \\(p^aq^b-1=(p+4)^c\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "a = b = c = 1, p = 5, q = 2.",
+      "solution": "По четност p е нечетно, а q = 2. При нечетно c числото p + 5 дели \\(2^bp^a\\). Ако p ≠ 5, то p + 5 е степен на 2. По условието за остатъка на p остава само p = 3, невъзможно по модул 3. За p = 5 имаме \\(2^b5^a=9^c+1\\), откъдето b = 1 по модул 4. При a ≥ 2 степените на 9 по модул 25 дават 5 | c, така че \\(9^5+1\\) дели дясната страна, а този делител има множител 1181, взаимнопрост с 10. Значи a = 1, c = 1. При четно c числото c/2 е нечетно. Тогава \\((p+4)^2+1\\) дели \\(2^bp^a\\), но е 2 по модул 4 и надхвърля 2. Следователно се дели на p, т.е. p = 17. Тогава делителят 442 се дели и на 13, което е невъзможно."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-1-04",
+      "title": "Комисии без точно един общ участник",
+      "type": "logic",
+      "topic": "Комбинации и разположения – комисии без точно един общ участник",
+      "problemTypes": [
+        "D2",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Дадено е множество от n ≥ 5 души и m различни тричленни комисии сред тези хора. Няма две комисии с точно един общ участник. Намерете най-голямото възможно m (в зависимост само от n).",
+      "responseType": "written",
+      "images": [],
+      "answer": "При n = 4k, 4k + 1 или 4k + 2 максимумът е 4k. При n = 4k + 3 той е 4k + 1.",
+      "solution": "От всяка четворка в разделяне на хората на групи по четирима вземаме и четирите тройки, а ако останат трима, добавяме и тяхната комисия. За оценката разглеждаме свързаните групи по общо участие. Ако двама души участват заедно в поне три комисии, всяка комисия в групата съдържа и двамата. Действително тройка с единия и двама други би пресекла някоя от първите тройки само в него. Тогава група с s души дава s − 2 комисии. Ако двойка участва в точно две комисии и никоя двойка в повече, останалите комисии в групата могат да са само другите две тройки на същите четирима. Изолирана тройка дава една комисия. Така извън пълните четворки всяка група от поне трима дава най-много s − 2 комисии, ако четворките с три комисии също допълним до четири. Максималната обща бройка е n при остатък 0, n − 1 при остатък 1 и n − 2 при остатък 2 или 3."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-2-05",
+      "title": "Циклична система от четвърта степен",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – циклична система от четвърта степен",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички реални числа x, y и z, такива че x⁴ + y³z = zx, y⁴ + z³x = xy и z⁴ + x³y = yz.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(x=y=z\\in\\{0,\\sqrt2/2,-\\sqrt2/2\\}\\).",
+      "solution": "Ако някое число е нула, от системата и другите две са нули. Иначе от z(x − y³) = x⁴ и y(x − y³) = z³x след деление получаваме z⁴ = x³y. Аналогично x⁴ = y³z. Заместваме \\(z=x^4/y^3\\) и получаваме \\(y^{13}=x^{13}\\). Така x = y = z и остава 2x⁴ = x², което дава посочените решения."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-2-06",
+      "title": "Минимална основа при делимост на сума от степени",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – минимална основа при делимост на сума от степени",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери най-малкото естествено число n ≥ 2, за което mn дели \\(m^{2023}+n^{2023}+n\\) за поне едно естествено число m.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(2^{2023}\\)",
+      "solution": "Нека d = НОД(m, n), m = da и n = db. След съкращаване получаваме \\(dab\\mid d^{2022}(a^{2023}+b^{2023})+b\\). Понеже a и b са взаимнопрости, \\(b\\mid d^{2022}\\). От друга страна d дели b и ако \\(d^k\\mid b\\) при k ≤ 2021, делимото е кратно на \\(d^{k+1}\\), откъдето и \\(d^{k+1}\\mid b\\). Така \\(b=d^{2022}\\) и \\(n=d^{2023}\\ge2^{2023}\\). За d = 2 избираме \\(a=2^{2022\\cdot2023}+1\\). Тогава \\(a^{2023}+2^{2022\\cdot2023}+1\\) се дели и на a, и на 2, което е достатъчно."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-2-07",
+      "title": "Топчета и произведения след пресипване",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – топчета и произведения след пресипване",
+      "problemTypes": [
+        "B5",
+        "A1"
+      ],
+      "isWordProblem": true,
+      "statement": "Има много кутии. В една от тях има n топчета, а останалите са празни. Има и бял лист. На всеки ход се пресипват част от топчетата от някоя непразна кутия в някоя празна и на листа се записва произведението на бройките топчета в тези две кутии след пресипването. След няколко хода сборът от числата на листа станал 2023. Намерете най-малкото възможно n.",
+      "responseType": "written",
+      "images": [],
+      "answer": "65",
+      "solution": "Удвоеният сбор на записаните произведения плюс сборът от квадратите на бройките в кутиите е постоянен, защото 2ab + a² + b² = (a + b)². Затова n² ≥ 4046 + n и n ≥ 65. При 65 можем да оставим 11 топчета в една кутия, по две в две кутии и по едно в 50 кутии. Сборът на квадратите е 179, а (65² − 179)/2 = 2023."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-2-08",
+      "title": "Равни хорди в окръжност през ортоцентъра",
+      "type": "geometry",
+      "topic": "Планиметрия – равни хорди в окръжност през ортоцентъра",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълен неравнобедрен триъгълник ABC с ортоцентър H, височина CD (D ∈ AB) и описана окръжност k. Окръжността ω с диаметър CH пресича k за втори път в точката P. Правите AP и BP пресичат ω за втори път в точките K и L, а правите DK и DL пресичат ω за втори път в точките S и T. Да се докаже, че KL = ST.",
+      "responseType": "written",
+      "images": [],
+      "answer": "KL = ST.",
+      "solution": "Нека M е средата на AB, а Q е симетричната на H спрямо M. Точката Q е диаметрално противоположна на C върху k, така че ∠CPH = ∠CPQ = 90° и P, H, M, Q са колинеарни. Нека A₁ и B₁ са петите на височините от A и B. Те лежат на ω. При AC < BC имаме ∠AB₁D = ∠AHD = ∠ABC и ∠KB₁C = ∠KHC = 90° − ∠KPH = 90° − ∠ABQ = ∠ABC. Значи D, B₁ и K са колинеарни, т.е. S = B₁. Аналогично T = A₁. От ∠A₁CH = 90° − ∠ABC = ∠KPH следва равенството на дъгите HA₁ и HK. Аналогично равни са дъгите HB₁ и HL. Така A₁B₁ = KL и ST = KL."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-3-09",
+      "title": "Делимост на произведение от суми на прости числа",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – делимост на произведение от суми на прости числа",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "На дъската са записани в червено всички прости числа, по-малки или равни на n, а в синьо са записани всички възможни суми на две различни червени числа. За кои естествени n ≥ 3 произведението на всички сини числа се дели на произведението на естествените числа от 1 до n включително?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Само n = 7.",
+      "solution": "За n ≥ 11 нека r е най-голямото просто число до n. То трябва да дели някоя синя сума. Тази сума е под 2r, следователно е r и едното събираемо е 2. Така r − 2 е просто и също дели някоя сума. Понеже сумата е най-много 2r − 2, възможностите са r − 2 и 2r − 4. В първия случай отново едното събираемо е 2. Във втория по-голямото трябва да е r, защото две различни прости до r − 2 не стигат за сбора. И в двата случая r − 4 е просто. Това е невъзможно, понеже едно от r, r − 2 и r − 4 се дели на 3 и всички са над 3. За n от 3 до 6 пряката проверка не дава решения. За n от 7 до 10 произведението е 5·7·9·8·10·12, дели се на 7!, но не и на 8!."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-3-10",
+      "title": "Пет непресичащи се шосета на остров",
+      "type": "counting",
+      "topic": "Графи и мрежи – пет непресичащи се шосета на остров",
+      "problemTypes": [
+        "D5",
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "По брега на кръгъл остров без шосета има осем различни града. Трябва да се построят пет прави двупосочни шосета, които да не се пресичат, така че от всеки град да тръгват едно или две шосета. По колко начина може да стане това?",
+      "responseType": "written",
+      "images": [],
+      "answer": "476",
+      "solution": "Степените дават шест града с едно шосе и два града с две. Получават се три непресичащи се пътя с размери 3, 3, 2 или 4, 2, 2. Между избрани три града има 3 пътя, а между четири – 8. Два пътя наричаме съседни, ако имат съседни по брега градове. Когато всеки два са съседни, избираме началото на отличаващата се група последователни градове по 8 начина и получаваме 8·9 + 8·8 = 136. Иначе единият път разделя другите два. При размери 3, 3, 2 разделящият път може да е двойката (4 избора) или тройка (8 избора за двойката и 2 за разполагането на разделящата тройка). При 4, 2, 2 разделяща може да е четворката (4 + 8 избора за състава ѝ) или двойка (8 избора за четворката). Това дава 4·9 + 8·2·9 + 12·8 + 8·8 = 340. Общо 476."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-3-11",
+      "title": "Центрове на вписана и външновписана окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – центрове на вписана и външновписана окръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е неравнобедрен триъгълник ABC с описана окръжност k, център I на вписаната окръжност и център I꜀ на външновписаната окръжност срещу върха C. Точката M е средата на страната AB, а точката N е средата на дъгата AB от k, която съдържа C. Да се докаже, че ∠IMI꜀ + ∠INI꜀ = 180°.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Сборът на двата ъгъла е 180°.",
+      "solution": "Нека L е средата на дъгата AB, несъдържаща C. Тогава L, M и N са върху диаметър. Имаме ∠LIB = ∠LBI от ъглополовящите и LI = LB = LA. Понеже BI и BI꜀ са перпендикулярни и I, L, I꜀ са колинеарни, също LI꜀ = LB. От подобието на △LBM и △LNB следва LB² = LM·LN. Така △LIM и △LNI са подобни, както и △LI꜀M и △LNI꜀. Оттук ∠IMI꜀ = 180° − ∠LIM − ∠LI꜀M = 180° − ∠LNI − ∠LNI꜀ = 180° − ∠INI꜀."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-3-12",
+      "title": "Замяна на числа с корен от полусума",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – замяна на числа с корен от полусума",
+      "problemTypes": [
+        "B5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n е естествено число. Първоначално на дъската е записано n пъти числото 2. За един ход избираме две числа a и b на дъската, изтриваме ги и на тяхно място записваме числото \\(\\sqrt{(ab+1)/2}\\). След n − 1 хода на дъската остава едно число. а) Да се докаже, че без значение какви са били ходовете, оставащото число ще е винаги по-голямо или равно на \\(\\sqrt{(n+3)/n}\\). б) Да се докаже, че съществуват безбройно много n, за които равенство в а) не се достига без значение какви са ходовете, както и че съществуват безбройно много n, за които равенство в а) се достига при подходящ избор на ходовете.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Оценката е вярна. Равенство е невъзможно за нечетни n > 1 и е достижимо за всички степени на 2.",
+      "solution": "При n = 1 има равенство. Нека преди последния ход числата са получени от t и n − t първоначални двойки. По индукция произведението им е поне \\(\\sqrt{(1+3/t)(1+3/(n-t))}\\). За да получим а), достатъчно е този корен да е поне \\(1+6/n\\). Повдигане на квадрат и опростяване дават \\((n-2t)^2\\ge0\\). Така равенството за n > 1 изисква n = 2t, което изключва нечетните n. За степен на 2 разделяме числата на две равни групи, постигаме равенство във всяка по индукция и обединяваме двете равни стойности."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-4-01",
+      "title": "Сума от произведения на съседни числа",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – сума от произведения на съседни числа",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "На колко е равна най-голямата възможна стойност на израза \\(10^6(x_1x_2+x_2x_3+\\cdots+x_{49}x_{50}+x_{50}x_1)\\), където \\(x_1,x_2,\\ldots,x_{50}\\) са неотрицателни реални числа със сбор 1?",
+      "responseType": "written",
+      "images": [],
+      "answer": "250000",
+      "solution": "Нека S е сборът на членовете с нечетни индекси. Сборът в скобите е най-много S(1 − S) ≤ 1/4, защото всяко произведение има четен и нечетен индекс. Равенство се достига при две съседни стойности по 1/2 и останалите нули."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-4-02",
+      "title": "Степен с показател цяла част",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – степен с показател цяла част",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Положителното реално число x е такова, че \\(x^{\\lfloor x\\rfloor}=9/2\\). На колко е равна стойността на 20x²? С ⌊x⌋ се означава най-голямото цяло число, по-малко или равно на x.",
+      "responseType": "written",
+      "images": [],
+      "answer": "90",
+      "solution": "За цяла част 0 или 1 получената степен е под 2, а за цяла част поне 3 е поне 27. Остава ⌊x⌋ = 2, при което x = 3√2/2 е между 2 и 3. Следователно 20x² = 90."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-4-03",
+      "title": "Разстояние между два центъра на окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – разстояние между два центъра на окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е триъгълник ABC със страни AB = 34, BC = 52, AC = 59 и ортоцентър H. На колко е равно разстоянието между центровете на описаните окръжности около триъгълниците AHB и AHC?",
+      "responseType": "written",
+      "images": [],
+      "answer": "52",
+      "solution": "Центровете на описаните окръжности около AHB и AHC заедно с B и C са върхове на успоредник, в който отсечката между центровете е срещуположна на BC. Търсеното разстояние е BC = 52."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-4-04",
+      "title": "Ъгъл в изпъкнал четириъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – ъгъл в изпъкнал четириъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е изпъкнал четириъгълник ABCD с ∠BAC = ∠ADB = 30°, ∠ABD = 79° и BC = CD. На колко е равен ∠BCD?",
+      "responseType": "written",
+      "images": [],
+      "answer": "76",
+      "solution": "Нека O е центърът на описаната около ABD окръжност. Понеже ∠ADB = 30°, имаме AO = BO = AB и ∠BAO = 60°. Тогава AC е симетрала на BO, затова CB = CO = CD. Така C е центърът на описаната около BDO окръжност. От ∠BAD = 71° намираме ∠BOD = 142° и ∠BCD = 360° − 2·142° = 76°."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-4-05",
+      "title": "Най-голям прост делител на сбор от степени",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – най-голям прост делител на сбор от степени",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Кое е най-голямото просто число p, за което p дели \\((p^2+p+20)^{p^2+p+2}+4(p^2+p+22)^{p^2-p+4}\\)?",
+      "responseType": "written",
+      "images": [],
+      "answer": "281",
+      "solution": "По малката теорема на Ферма изразът е сравним по модул p с \\(20^4+4\\cdot22^4=2^6(11^4+4\\cdot5^4)\\). Разлагаме \\(A^4+4B^4=(A^2-2AB+2B^2)(A^2+2AB+2B^2)\\). За A = 11 и B = 5 множителите са 61 и 281, и двете прости."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-4-06",
+      "title": "Осем последователни куба",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – осем последователни куба",
+      "problemTypes": [
+        "A5",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "На колко е равна абсолютната стойност на сумата на всички цели числа x, за които \\(x^3+(x+1)^3+(x+2)^3+(x+3)^3+(x+4)^3+(x+5)^3+(x+6)^3+(x+7)^3\\) е точен куб на естествено число?",
+      "responseType": "written",
+      "images": [],
+      "answer": "5",
+      "solution": "Полагаме t = 2x + 7. След разкриване сборът е t³ + 63t, така че t е положително нечетно. За t ≥ 21 имаме t³ < t³ + 63t < (t + 1)³. При заместване на нечетните числа от 1 до 19 само t = 1 и t = 3 дават кубове, съответно 64 и 216. Така x е −3 или −2 и търсената стойност е 5."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-4-07",
+      "title": "Множества от цветове на сгради",
+      "type": "counting",
+      "topic": "Комбинации и разположения – множества от цветове на сгради",
+      "problemTypes": [
+        "D2",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Всяка от n сгради е оцветена в няколко (поне 5) от 12 възможни цвята, като няма две сгради с едно и също множество от цветове и всеки цвят се среща в най-много 20 сгради. Колко най-много може да е n?",
+      "responseType": "written",
+      "images": [],
+      "answer": "48",
+      "solution": "Броят на двойките сграда и използван за нея цвят е поне 5n и най-много 12·20 = 240. За пример номерираме цветовете по модул 12. Петиместните множества се разделят по циклично преместване на групи от 12, понеже 5 и 12 са взаимнопрости и никое такова множество няма по-малък период. Избираме четири от групите. Получаваме 48 различни множества, в които всеки цвят се среща 4·5 = 20 пъти."
+    },
+    {
+      "id": "JBMO-2023-SELECTION-4-08",
+      "title": "Пермутации с ограничено намаляване",
+      "type": "counting",
+      "topic": "Комбинации и разположения – пермутации с ограничено намаляване",
+      "problemTypes": [
+        "D2",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Колко са пермутациите \\((a_1,a_2,\\ldots,a_7)\\) на множеството {1, 2, 3, 4, 5, 6, 7}, при които \\(a_k\\le a_{k+1}+2\\) за всяко k = 1, 2, …, 6?",
+      "responseType": "written",
+      "images": [],
+      "answer": "486",
+      "solution": "В допустима пермутация на числата до n − 1 поставяме n накрая, непосредствено пред n − 1 или непосредствено пред n − 2. Това са всички възможности, а при изтриване на n получаваме отново допустима пермутация. Започваме от двете пермутации на 1 и 2. След пет увеличения броят е 2·3⁵ = 486."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "JBMO-2023-SELECTION-1-01",
+      "paperId": "JBMO-2023-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-1-02",
+      "paperId": "JBMO-2023-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-1-03",
+      "paperId": "JBMO-2023-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-1-04",
+      "paperId": "JBMO-2023-SELECTION-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-2-05",
+      "paperId": "JBMO-2023-SELECTION-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 5",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-2-06",
+      "paperId": "JBMO-2023-SELECTION-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 5–6",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-2-07",
+      "paperId": "JBMO-2023-SELECTION-2",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, № 7, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 6",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-2-08",
+      "paperId": "JBMO-2023-SELECTION-2",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, № 8, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 6–7",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-3-09",
+      "paperId": "JBMO-2023-SELECTION-3",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 9, № 9, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Решение и оценяване, № 9, с. 8",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=8",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-3-10",
+      "paperId": "JBMO-2023-SELECTION-3",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 10, № 10, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Решение и оценяване, № 10, с. 9–10",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=9",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-3-11",
+      "paperId": "JBMO-2023-SELECTION-3",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 11, № 11, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Решение и оценяване, № 11, с. 10",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=10",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-3-12",
+      "paperId": "JBMO-2023-SELECTION-3",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 12, № 12, с. 3",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Решение и оценяване, № 12, с. 10–11",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=10",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-4-01",
+      "paperId": "JBMO-2023-SELECTION-4",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 4",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Официален ключ, Бараж, № 1, отговори и уточнения, с. 12",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=12",
+          "roles": [
+            "key"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-4-02",
+      "paperId": "JBMO-2023-SELECTION-4",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 4",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Решение и оценяване, Бараж, № 2, отговори и уточнения, с. 12",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=12",
+          "roles": [
+            "key",
+            "solution"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-4-03",
+      "paperId": "JBMO-2023-SELECTION-4",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 4",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Решение и оценяване, Бараж, № 3, отговори и уточнения, с. 12",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=12",
+          "roles": [
+            "key",
+            "solution"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-4-04",
+      "paperId": "JBMO-2023-SELECTION-4",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 4",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Решение и оценяване, Бараж, № 4, отговори и уточнения, с. 12",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=12",
+          "roles": [
+            "key",
+            "solution"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-4-05",
+      "paperId": "JBMO-2023-SELECTION-4",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 4",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Решение и оценяване, Бараж, № 5, отговори и уточнения, с. 12",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=12",
+          "roles": [
+            "key",
+            "solution"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-4-06",
+      "paperId": "JBMO-2023-SELECTION-4",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 6, № 6, с. 4",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Официален ключ, Бараж, № 6, отговори и уточнения, с. 12",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=12",
+          "roles": [
+            "key"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-4-07",
+      "paperId": "JBMO-2023-SELECTION-4",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 7, № 7, с. 4",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Официален ключ, Бараж, № 7, отговори и уточнения, с. 12",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=12",
+          "roles": [
+            "key"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2023-SELECTION-4-08",
+      "paperId": "JBMO-2023-SELECTION-4",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, № 8, с. 4",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9fc3a24643f5e191f6d135f1dcc9e9bc5221b79784b3a872fd70849ca15f40ad"
+        },
+        {
+          "label": "Решение и оценяване, Бараж, № 8, отговори и уточнения, с. 12",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2023/7-8%20%D0%BA%D0%BB/sol#page=12",
+          "roles": [
+            "key",
+            "solution"
+          ],
+          "documentId": "4966d9045e301f6476c644b8f9f4d9e4c6f99e5824fbbe9b5a35b94f090ae83a"
+        }
+      ]
+    }
+  ]
+}

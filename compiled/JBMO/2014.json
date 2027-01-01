@@ -1,0 +1,363 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "JBMO",
+  "year": 2014,
+  "problems": [
+    {
+      "id": "JBMO-2014-SELECTION-1-01",
+      "title": "Успоредни хорди и отсечки в квадрат",
+      "type": "geometry",
+      "topic": "Планиметрия – успоредни хорди и отсечки в квадрат",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Точките M и N лежат съответно на страните BC и CD на квадрата ABCD и ∠MAN = 45°. Окръжността, описана около ABCD, пресича AM и AN повторно съответно в точки P и Q. Да се докаже, че MN ∥ PQ.",
+      "responseType": "written",
+      "images": [],
+      "answer": "MN ∥ PQ.",
+      "solution": "Нека H и T са пресечните точки на AM и AN с BD. Понеже ∠TAM = ∠TBM = 45°, точките A, B, M, T лежат на една окръжност и ∠ATM = ∠ABM = 90°. Значи ∠MTN = ∠MCN = 90° и T, M, C, N са на една окръжност. Аналогично ∠HAN = ∠HDN = 45°, така че A, H, N, D са на една окръжност и ∠AHN = ∠ADN = 90°. Следователно и H лежи на окръжността с диаметър MN.\n\nТака ∠ANM = ∠THA. При пресичането в H на хордите BD и AP получаваме ∠THA като половината от сбора на дъгите AD и BP. Понеже дъгите AD и AB са равни, това е половината от дъгата ABP, т.е. ∠AQP. Следователно MN ∥ PQ. При крайни положения с M = B или N = D успоредността следва непосредствено от квадрата."
+    },
+    {
+      "id": "JBMO-2014-SELECTION-1-02",
+      "title": "Максимален сбор при равни суми на квадрати и кубове",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – максимален сбор при равни суми на квадрати и кубове",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете най-голямата стойност на \\(a+b+c\\), ако числата a, b, c са положителни и \\(a^2+b^2+c^2=a^3+b^3+c^3\\). Как се променя отговорът, ако премахнем изискването за положителност?",
+      "responseType": "written",
+      "images": [],
+      "answer": "При положителни числа максимумът е 3. Без условието за положителност няма горна граница.",
+      "solution": "Нека \\(S=a+b+c\\), \\(T=a^2+b^2+c^2\\). От неравенството на Коши–Шварц \\(T^2\\le(a^3+b^3+c^3)S=TS\\), значи \\(T\\le S\\). Освен това \\(S^2\\le3T\\le3S\\), т.е. \\(S\\le3\\), с равенство при a = b = c = 1.\n\nБез изискването за положителност полагаме \\(c=2x^2+1,\\ a=xc,\\ b=-xc\\) за произволно реално x. Тогава сумата от квадратите е \\((2x^2+1)c^2=c^3\\), равна на сумата от кубовете. Сборът е c и може да бъде произволно голям."
+    },
+    {
+      "id": "JBMO-2014-SELECTION-1-03",
+      "title": "Последни четири цифри на точен квадрат",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – последни четири цифри на точен квадрат",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Определете последните четири цифри на точен квадрат на естествено число, ако знаете, че последните три от тях са еднакви.",
+      "responseType": "written",
+      "images": [],
+      "answer": "0000, 1444, 3444, 5444, 7444 и 9444.",
+      "solution": "Записваме числото като \\(10A+b\\) с цифра b. В квадрата \\(100A^2+20Ab+b^2\\) членът 20Ab не променя четността на цифрата на десетиците. От квадратите на цифрите 0, 1, 4, 9, 16, 25, 36, 49, 64, 81 се вижда, че последните две цифри могат да съвпадат само ако са 00 или 44. Ако квадратът завършва на 000, коренът се дели на 100, т.е. последните четири цифри са 0000.\n\nПри завършек 444 и четна цифра на хилядите остатъкът по модул 16 е 12, понеже 2000 се дели на 16. Квадратите обаче дават само 0, 1, 4 или 9. Всяка нечетна цифра на хилядите е възможна, както показват квадратите на 38, 2038, 1538, 1038 и 538, които завършват съответно на 1444, 3444, 5444, 7444 и 9444."
+    },
+    {
+      "id": "JBMO-2014-SELECTION-1-04",
+      "title": "Разрязване на квадрат на г-тримина",
+      "type": "counting",
+      "topic": "Числови пирамиди и таблици – разрязване на квадрат на г-тримина",
+      "problemTypes": [
+        "B2"
+      ],
+      "isWordProblem": false,
+      "statement": "Квадрат 2 × 2, от който е махнато едното поле, ще наричаме г-тримино. От четвъртия ред на квадрат 7 × 7 са махнати част от полетата. Остатъкът от квадрата е разрязан на г-тримина. Определете броя и мястото на махнатите полета.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Махнато е точно едно поле. То може да бъде всяко от седемте полета на четвъртия ред.",
+      "solution": "Оцветяваме полетата, чиито номера на ред и стълб са нечетни. Те са 16 и нито едно не е махнато. Всяко г-тримино покрива най-много едно оцветено поле, затова трябват поне 16 фигури, които покриват поне 48 полета. От 49-те полета е махнато точно едно.\n\nЕто разрязвания за първите четири възможни места. Във всеки запис наклонена черта разделя редовете, еднаквите букви образуват г-тримино, а тирето е махнатото поле. За останалите три места отразяваме огледално първите три примера.\n\n1. ABBCCDD/AABECFD/GGEEFFH/-GIJJHH/KKIIJLL/MKNOOPL/MMNNOPP\n\n2. ABBCCDD/AABECFD/GGEEFFH/G-IJJHH/KKIIJLL/MKNOOPL/MMNNOPP\n\n3. ABBCCDD/AABECFD/GGEEFFH/IG-JJHH/IIKKJLL/MNNKOPL/MMNOOPP\n\n4. ABBCCDD/AABECFD/GGEEFFH/GII-JHH/KKIJJLL/MKNOOPL/MMNNOPP"
+    },
+    {
+      "id": "JBMO-2014-SELECTION-2-05",
+      "title": "Ортоцентър и среда на височина",
+      "type": "geometry",
+      "topic": "Планиметрия – ортоцентър и среда на височина",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "От петата D на височината CD в триъгълник ABC са спуснати перпендикуляри към BC и AC, които ги пресичат съответно в точки M и N. Нека ∠CAB = 60°, ∠CBA = 45°, а H е ортоцентърът на △MNC. Ако O е средата на CD, да се намери ∠COH.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "JBMO-2014-SELECTION-2-05.png",
+          "role": "solution",
+          "width": 364,
+          "height": 259,
+          "alt": "Триъгълникът ABC, точките M и N, ортоцентърът H и допълнителните построения."
+        }
+      ],
+      "answer": "∠COH = 15°.",
+      "solution": "Точките C, M, D, N лежат на окръжност с диаметър CD и център O. Понеже ∠ACD = 30° и ∠BCD = 45°, получаваме ∠NOD = 60° и ∠DOM = 90°. Следователно ∠MON = 150° и ∠NMO = 15°. От ∠OMC = 45° следва ∠NMC = 60°. Понеже ∠MCN = 75° и H е ортоцентър, ∠CMH = 15°, ∠MCH = 30° и ∠OCH = 15°.\n\nНека L е средата на CM и \\(U=CH\\cap OL\\). Правата OL е симетрала на CM, така че MU = CU, ∠UMO = ∠UCO = 15° и ∠MUC = 120°. Нека ъглополовящата на ∠MCH пресича MU във V. Триъгълниците CVM и MHC са еднакви по CM, ∠CMV = ∠MCH = 30° и ∠MCV = ∠CMH = 15°. Значи CV = MH и MV = CH. Следователно \\(UH=CU-CH=MU-MV=UV\\). От ∠OUH = ∠OUV = 120° получаваме еднакви триъгълници OHU и OVU, т.е. OH = OV.\n\nТриъгълниците CUV и MUO са еднакви по CU = MU, ∠CUV = ∠MUO = 120° и ∠UCV = ∠UMO = 15°. Следователно CV = MO = CO. От ∠OCH = ∠VCH = 15° и общата страна CH получаваме еднакви триъгълници OCH и VCH. Значи VH = OH = OV и ∠VOH = 60°. Накрая триъгълниците OCH и OMV са еднакви по трите си страни, затова \\(2\\angle COH=\\angle COM-\\angle VOH=90^\\circ-60^\\circ=30^\\circ\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "JBMO-2014-SELECTION-2-05.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JBMO-2014-SELECTION-2-06",
+      "title": "Сбор на корени на кубични уравнения",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – сбор на корени на кубични уравнения",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Ако \\(a^3+12a^2+49a+69=0\\) и \\(b^3-9b^2+28b-31=0\\), намерете \\(a+b\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "a + b = −1.",
+      "solution": "Полагаме \\(x=a+4,\\ y=b-3\\). Тогава \\(x^3+x+1=0\\) и \\(y^3+y-1=0\\). Събираме и получаваме \\((x+y)(x^2-xy+y^2+1)=0\\). Вторият множител е \\((x-y/2)^2+3y^2/4+1>0\\). Следователно x + y = 0 и a + b = −1."
+    },
+    {
+      "id": "JBMO-2014-SELECTION-2-07",
+      "title": "Начупена линия през върховете на девет квадратчета",
+      "type": "counting",
+      "topic": "Комбинации и разположения – начупена линия през върховете на девет квадратчета",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Правоъгълник 9 × 1 е разрязан на единични квадратчета. В него трябва да се начертае несамопресичаща се начупена линия от долния ляв до горния десен ъгъл, която минава през всичките 20 върхове на квадратчетата и се разделя от тях на 19 отсечки. Колко такива линии има?",
+      "responseType": "written",
+      "images": [],
+      "answer": "48620.",
+      "solution": "Във всеки от двата реда върховете трябва да се посещават отляво надясно. Наистина, при преминаване от единия ред към другия отсечката разделя правоъгълника и всички непосетени върхове трябва да останат от страната на крайния връх. По един ред може да се премине само до съседен връх, без да се пропуска междинен. Обратно, всяко подреждане, запазващо реда отляво надясно във всяка от двете редици дава несамопресичаща се линия, защото пресичащи се отсечки между редовете биха изисквали обратен ред на краищата си.\n\nБез началния и крайния връх остават девет върха от долния ред и девет от горния. Избираме девет от 18 места за долния ред и получаваме \\(\\binom{18}9=48620\\)."
+    },
+    {
+      "id": "JBMO-2014-SELECTION-2-08",
+      "title": "Степенна сума, която е квадрат, но не е куб",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – степенна сума, която е квадрат, но не е куб",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете най-малкото естествено число n, такова че \\(3^k+n^k+(3n)^k+2014^k\\) е точен квадрат за някое естествено k, но не е точен куб за никое естествено k.",
+      "responseType": "written",
+      "images": [],
+      "answer": "n = 2.",
+      "solution": "За n = 1 и k = 1 получаваме 2021, което не е квадрат. За \\(k\\ge2\\) сумата \\(2\\cdot3^k+1+2014^k\\) дава остатък 3 по модул 4 и също не е квадрат. При n = 2 и k = 1 сумата е \\(2025=45^2\\). По модул 7 степените на 3, 2, 6 и 2014 се повтарят с период, делящ 6. За k от 1 до 6 сборовете им дават съответно остатъци 2, 4, 5, 2, 4, 4. Кубовете дават само 0, 1 или 6, затова никоя такава сума не е куб."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "JBMO-2014-SELECTION-1-01",
+      "paperId": "JBMO-2014-SELECTION-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Контролно № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2014/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "068fa267bb59f37df670e2e9166dc753ee1750661abb7d535e5769e269e3185a"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2014/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2db2fbbbd9b90a1d8fee646f46e376acea64016a73fcf72d71fb4faeb4ca145a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2014-SELECTION-1-02",
+      "paperId": "JBMO-2014-SELECTION-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Контролно № 1, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2014/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "068fa267bb59f37df670e2e9166dc753ee1750661abb7d535e5769e269e3185a"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2014/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2db2fbbbd9b90a1d8fee646f46e376acea64016a73fcf72d71fb4faeb4ca145a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2014-SELECTION-1-03",
+      "paperId": "JBMO-2014-SELECTION-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Контролно № 1, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2014/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "068fa267bb59f37df670e2e9166dc753ee1750661abb7d535e5769e269e3185a"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2014/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2db2fbbbd9b90a1d8fee646f46e376acea64016a73fcf72d71fb4faeb4ca145a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2014-SELECTION-1-04",
+      "paperId": "JBMO-2014-SELECTION-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Контролно № 1, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2014/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "068fa267bb59f37df670e2e9166dc753ee1750661abb7d535e5769e269e3185a"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2014/7-8%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2db2fbbbd9b90a1d8fee646f46e376acea64016a73fcf72d71fb4faeb4ca145a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2014-SELECTION-2-05",
+      "paperId": "JBMO-2014-SELECTION-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Контролно № 2, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2014/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "068fa267bb59f37df670e2e9166dc753ee1750661abb7d535e5769e269e3185a"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2014/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2db2fbbbd9b90a1d8fee646f46e376acea64016a73fcf72d71fb4faeb4ca145a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2014-SELECTION-2-06",
+      "paperId": "JBMO-2014-SELECTION-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Контролно № 2, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2014/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "068fa267bb59f37df670e2e9166dc753ee1750661abb7d535e5769e269e3185a"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2014/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2db2fbbbd9b90a1d8fee646f46e376acea64016a73fcf72d71fb4faeb4ca145a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2014-SELECTION-2-07",
+      "paperId": "JBMO-2014-SELECTION-2",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, Контролно № 2, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2014/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "068fa267bb59f37df670e2e9166dc753ee1750661abb7d535e5769e269e3185a"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2014/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2db2fbbbd9b90a1d8fee646f46e376acea64016a73fcf72d71fb4faeb4ca145a"
+        }
+      ]
+    },
+    {
+      "problemId": "JBMO-2014-SELECTION-2-08",
+      "paperId": "JBMO-2014-SELECTION-2",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, Контролно № 2, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2014/7-8%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "068fa267bb59f37df670e2e9166dc753ee1750661abb7d535e5769e269e3185a"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 2",
+          "url": "https://klasirane.com/api/competitions/KMBOM/All/2014/7-8%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2db2fbbbd9b90a1d8fee646f46e376acea64016a73fcf72d71fb4faeb4ca145a"
+        }
+      ]
+    }
+  ]
+}
