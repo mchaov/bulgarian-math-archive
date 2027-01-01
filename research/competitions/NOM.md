@@ -13,6 +13,14 @@ Distinguish municipal variants by locality and date. Verify the Vratsa, Ruse and
 - The [2013 grade 7 solution](../../raw/NOM/2013/2013o_math4_8_reshenia_1-c6dd3e1635.pdf#page=5) restores the full angle equation in 7.2. The [grade 11 paper](../../raw/NOM/2013/2013o_math11-6f6619ad3d.pdf#page=1) and [solution](../../raw/NOM/2013/2013o_math9_12_reshenia_2-62656f0656.pdf#page=7) identify the given arithmetic progression and its consequence p + r = −q.
 - In the [2014 grade 12 proof](../../raw/NOM/2014/reshenia_math_oblasten_2013_2014-10f39a7064.pdf#page=17) use the coordinates in the tangent formulas to identify each line. Keep the repeated printed label in the register.
 
+## Matching Klasirane papers
+
+- The 2007 and 2008 municipal sets cover Sofia. [Grade 4 in 2007](../../raw/NOM/2007/klasirane-mun-4-sofia-sol-1c404a9ca4ce.pdf) has marking instructions only. Look for the Sofia questions from 18 March.
+- For municipal grade 12, the 2019 grading link prints 15 December 2018. It belongs with the earlier Sofia paper. The 2019 questions and video stay together. Seek the actual 2019 key.
+- Eight municipal grades filed under 2020 match 16 January 2021. Confirm the date of [grade 5](../../raw/NOM/2020/klasirane-mun-5-probs-ac2b1c6e126d.pdf) separately. The [Varna grade 6 sheet](../../raw/NOM/2024/klasirane-mun-6-probs-0afb8034b167.pdf) gives the 2024/25 school year only. Both indexed videos are preserved for later matching.
+- For the May 1997 final use [the single sheet](../../raw/NOM/1997/klasirane-final-9-12-sol-320d03d15928.pdf) for the six statements and [the five-page scan](../../raw/NOM/1997/klasirane-final-9-12-probs-adc85e4d7ca4.pdf) for the proofs. The listing reverses the two links.
+- In 1998 both [the final paper](../../raw/NOM/1998/klasirane-final-9-12-probs-264ce2aa5f00.pdf) and [the solution](../../raw/NOM/1998/klasirane-final-9-12-sol-a8e4906363b8.pdf#page=3) omit the beginning of condition (i) of question 6. Seek a complete copy of that condition.
+
 ## Evidence to look for
 
 Seek dates and readable originals for the local variants. Check the remaining unclear positions alongside the numbered and unnumbered leads. Prefer the ministry's corresponding original when it becomes available and compare each page before substituting a source.
