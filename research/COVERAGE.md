@@ -36,6 +36,7 @@ Select the competition for the research brief or the paper count for its registe
 | [ZMT · Зимен математически турнир „Атанас Радев“](competitions/ZMT.md) | active | [325](../sources/papers/ZMT.json) | 1982, 1998, 2000–2001, 2003–2026 | 623 | 16 | 0 | 0 | 162 | 2027-01-10 |
 | [KZ · Ключът към знанието](competitions/KZ.md) | active | [60](../sources/papers/KZ.json) | 2023–2026 | 869 | 24 | 0 | 0 | 9 | — |
 | [AK · Австралийско кенгуру](competitions/AK.md) | active | [103](../sources/papers/AK.json) | 2006–2009, 2012 | 544 | 146 | 42 | 0 | 80 | — |
+| [DDMS · Димитровденско математическо състезание](competitions/DDMS.md) | active | [0](../sources/papers/DDMS.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
@@ -58,5 +59,6 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 13 | Балканска олимпиада по математика | 307 |
 | 14 | Международна олимпиада по математика | 581 |
 | 15 | Ключът към знанието · група 11+ | 0 |
+| 16 | Димитровденско математическо състезание · възрастни | 0 |
 
-56,386 problem and collection pairs across 15 collections.
+56,386 problem and collection pairs across 16 collections.
