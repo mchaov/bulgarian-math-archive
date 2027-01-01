@@ -6,6 +6,16 @@ Collection 14 covers international finals and Bulgarian selection papers. The of
 
 Establish the dates for 18 positions from 1994 and 2016. Retry the supplementary 1985 copy separately from the verified final and continue looking for organizer solutions.
 
+## Reading the 2006–2022 finals
+
+Use the two contest days to identify the six problems. The bilingual copies give the English and Bulgarian papers in separate sections. The [2007 copy](../../raw/IMO/2007/klasirane-final-9-12-probs-07c401e5e214.pdf) gives 25 and 26 July. The whole event ran from 19 to 31 July.
+
+Most grading links point to entire shortlists. The document notes map each final position to its proposal and PDF page. Where the jury changed the question, follow the final paper.
+
+- For [2009 № 6](../../raw/IMO/2009/klasirane-final-9-12-sol-d75ab3430fe8.pdf#page=41), use the second variant of C7 and its proof on pages 41–42.
+- For [2014 № 6](../../raw/IMO/2014/IMO2014SL-74c5406040.pdf#page=35), the stronger argument on pages 35–36 proves the final bound of √n.
+- For [2017 № 3](../../raw/IMO/2017/klasirane-final-sol-bc18255d5738.pdf#page=42), the final asks for a distance of at most 100. The proof gives a distance strictly greater than 100.
+
 ## Bulgarian selection in 2026
 
 The [May report](https://dgrozev.wordpress.com/2026/05/18/bulgarian-tst-for-imo-2026/) gives the dates, 16–17 May, and questions 1, 5 and 6. The [13 July volume](../../raw/shared/2026_bgr_competitions.pdf#page=82) on [Dragomir Grozev’s site](https://dgrozev.wordpress.com/wp-content/uploads/2026/07/2026_bgr_competitions.pdf#page=82) prints all six questions and solutions. Questions 2–4 start on pages 84, 86 and 87. The [Bulgarian test sheets](../../raw/IMO/2026/klasirane-selection-9-12-probs-bdc0e7fedb2b.pdf) confirm both dates. The [worked solutions and marking rules](../../raw/IMO/2026/klasirane-selection-9-12-sol-54413477f5a7.pdf) give the points for questions 1–6 on pages 3, 5, 6, 8, 10 and 12 respectively.
