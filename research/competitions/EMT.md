@@ -16,6 +16,12 @@ For [2023 grade 12, problem 4](../../raw/EMT/2023/esenen-matematicheski-turnir-2
 
 Look for an official solution to the printed +1 version from 2009 and complete official copies of 2010 problem 11.4 and 2023 problem 12.4. Compare subsequent corrections with the original published paper.
 
+## Klasirane copies
+
+The [Klasirane listing](https://klasirane.com/competitions/EMT/All) covers 2007–2019 and 2022–2025. The register links 103 question sheets, 103 solution files and 15 shared booklets. The separate 2018 grade 9 solution starts partway through the proof of 9.1. The grades 8–12 booklet gives the beginning on page 5. The 2009 variants and the incomplete 2010 and 2023 proofs are unchanged.
+
+The 2012 question sheets use 1–4. The solutions and register prefix those same numbers with the grade. The supplied group videos cover grades 5–10 in 2022 and grades 5–7 in 2023 and 2024.
+
 ## Where to check
 
 - [Есенен математически турнир „Академик Стефан Додунеков“ · организатори](https://www.esenenmt.info/)
