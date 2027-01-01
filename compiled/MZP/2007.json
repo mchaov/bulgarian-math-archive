@@ -1,0 +1,666 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "MZP",
+  "year": 2007,
+  "problems": [
+    {
+      "id": "MZP-2007-MAIN-2-01",
+      "title": "Годините на Иван, Петър и Емил",
+      "type": "arithmetic",
+      "topic": "Скрити числа и везни – годините на Иван, Петър и Емил",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Пред три години сборът на годините на Иван и Петър бил 12. Преди пет години Емил е бил на 7 години. Догодина сборът от годините на Иван и Емил ще е 17. На колко години е всеки от тримата сега?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Иван е на 3, Петър на 15, а Емил на 12 години.",
+      "solution": "Сега Иван и Петър са общо на 12 + 3 + 3 = 18 години, а Емил е на 7 + 5 = 12 години. Иван и Емил сега са общо на 17 − 1 − 1 = 15 години. Затова Иван е на 15 − 12 = 3 години, а Петър на 18 − 3 = 15 години."
+    },
+    {
+      "id": "MZP-2007-MAIN-2-02",
+      "title": "Диаманти в заключени кутии",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – диаманти в заключени кутии",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "В две заключени кутии има по три диаманта, а в други три заключени кутии има по пет диаманта. Седемте кутии са еднакви на вид и са поставени в заключена каса. Колко ключалки най-малко трябва да отключим, за да сме сигурни, че ще се сдобием с поне десет диаманта?",
+      "responseType": "written",
+      "images": [],
+      "answer": "4 ключалки",
+      "solution": "При отваряне на две кутии може да получим само 3 + 3 = 6 диаманта. Според решението трябва да отключим три кутии и самата каса, т.е. общо четири ключалки."
+    },
+    {
+      "id": "MZP-2007-MAIN-2-03",
+      "title": "Правоъгълници от шест квадратчета",
+      "type": "geometry",
+      "topic": "Броене на фигури – правоъгълници от шест квадратчета",
+      "problemTypes": [
+        "C1"
+      ],
+      "isWordProblem": false,
+      "statement": "Определете броя на тези правоъгълници (на фигурата), които се състоят от точно шест малки квадратчета.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MZP-2007-MAIN-2-03.png",
+          "role": "question",
+          "width": 255,
+          "height": 153,
+          "alt": "Мрежа от три реда и шест колони квадратчета."
+        }
+      ],
+      "answer": "16",
+      "solution": "Има 3 правоъгълника с размери 6 × 1, още 4·2 = 8 с размери 3 × 2 и 5 с размери 2 × 3. Общо са 3 + 8 + 5 = 16."
+    },
+    {
+      "id": "MZP-2007-MAIN-3-01",
+      "title": "Кутии със златни, сребърни и бронзови медали",
+      "type": "counting",
+      "topic": "Доказателства и стратегии – кутии със златни, сребърни и бронзови медали",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Седем златни, 14 сребърни и 21 бронзови медала са поставени в еднакви на вид кутии (по един в кутия). Колко най-малко кутии трябва да отворим, за е сигурно, че ще набавим:\nа) поне пет еднакви медала?\nб) медали от трите вида?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 13 кутии. б) 36 кутии.",
+      "solution": "а) При 12 кутии може да се паднат по 4 медала от вид. При 13 поне от един вид има 5 медала.\nб) Може първите 35 медала да са само сребърни и бронзови. При 36 отворени кутии вече непременно има и от трите вида."
+    },
+    {
+      "id": "MZP-2007-MAIN-3-02",
+      "title": "Метални номера с цифрите 1 и 6",
+      "type": "counting",
+      "topic": "Цифри и разряди – метални номера с цифрите 1 и 6",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": true,
+      "statement": "На една улица къщите са номерирани 1, 3, 5, ... от едната страна и 2,4,6, ... от другата. Използвани са общо 44 четни и 65 нечетни номера, които са написани с блажна боя.\nа) Колко цифри са използвани за номерирането им?\nб) Собствениците на къщите искат да сложат метални цифри, защото намират надписите с боя за не много красиви. В магазина обаче има само цифри 1 и 6 (в достатъчно количество). Колко от собствениците ще успеят да надпишат къщите си с метални цифри?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 224 цифри. б) 13 къщи.",
+      "solution": "а) Едноцифрените номера са 9. Двуцифрените са 40 четни и 45 нечетни, а трицифрените са 65 − 45 − 5 = 15. Използвани са 9 + 2·85 + 3·15 = 224 цифри.\nб) С обръщане на 6 получаваме и 9. До последния четен номер 88 и последния нечетен 129 можем да изпишем 1, 6, 9, 11, 16, 19, 61, 66, 69, 91, 99, 111 и 119, общо 13 номера."
+    },
+    {
+      "id": "MZP-2007-MAIN-3-03",
+      "title": "Възраст на Емил по сборове за три години",
+      "type": "arithmetic",
+      "topic": "Скрити числа и везни – възраст на Емил по сборове за три години",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Пред три години сборът на годините на Иван и Петър бил 13. Преди една година сборът годините на Емил и Петър бил 14. Догодина сборът от годините на Иван и Емил ще е 15.\nа) Какъв е сборът от годините на Иван и Петър сега?\nб) На колко години е Емил сега?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 19 години. б) 5 години.",
+      "solution": "а) Иван и Петър сега са общо на 13 + 3 + 3 = 19 години.\nб) Емил и Петър са общо на 14 + 2 = 16 години, а Иван и Емил на 15 − 2 = 13 години. В сбора 19 + 16 + 13 = 48 всеки е броен два пъти, затова общо са на 24 години. Емил е на 24 − 19 = 5 години."
+    },
+    {
+      "id": "MZP-2007-MAIN-4-01",
+      "title": "Най-голямото число ПРАСЕ при две събираеми",
+      "type": "extrema",
+      "topic": "Цифри и разряди – най-голямото число ПРАСЕ при две събираеми",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "В ребуса ПРАСЕ + ПРАСЕ = СВИНЕ на еднаквите букви съответстват еднакви цифри, а на различните букви съответстват различни цифри. Да се определи най-голямото възможно ПРАСЕ.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MZP-2007-MAIN-4-01.png",
+          "role": "question",
+          "width": 270,
+          "height": 143,
+          "alt": "Вертикално събиране ПРАСЕ + ПРАСЕ със сбор СВИНЕ."
+        }
+      ],
+      "answer": "ПРАСЕ = 47690, СВИНЕ = 95380.",
+      "solution": "От единиците следва Е = 0, а от броя на цифрите П ≤ 4. При П = 4 за най-голямо число търсим пренос от хилядите, т.е. С = 9. Тогава Н = 8, а най-големите останали възможности за Р и А са съответно 7 и 6. Проверката 47690 + 47690 = 95380 дава различни цифри за различните букви."
+    },
+    {
+      "id": "MZP-2007-MAIN-4-02",
+      "title": "Пътуване по река с променлива скорост на течението",
+      "type": "measurement",
+      "topic": "Скрити числа и везни – пътуване по река с променлива скорост на течението",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "На река, имаща скорост на течението 3 км/ч, се намират две пристанища А и Б. Кораб изминава разстоянието от А до Б за 5 часа, а от Б за А за 4 часа.\nа) Определете скоростта на кораба в спокойна вода и разстоянието от А до Б.\nб) Ще се промени ли времето за цялото пътуване, ако поради дъждовете скоростта на течението стане 9 км/ч?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 27 км/ч и 120 км. б) Да, времето ще се увеличи с 1 час и ще стане 10 часа.",
+      "solution": "а) Течението е от Б към А. Ако скоростта на кораба в спокойна вода е x км/ч, то 5(x − 3) = 4(x + 3), откъдето x = 27. Разстоянието е 4·30 = 120 км.\nб) Новите скорости са 18 и 36 км/ч. На отиване корабът пътува 120 : 18 = 6 часа и 40 минути, а на връщане 3 часа и 20 минути. Общо са 10 часа вместо 9."
+    },
+    {
+      "id": "MZP-2007-MAIN-4-03",
+      "title": "Метални номера с цифрите 2 и 6",
+      "type": "counting",
+      "topic": "Цифри и разряди – метални номера с цифрите 2 и 6",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": true,
+      "statement": "На една улица къщите са номерирани 1, 3, 5, ... от едната страна и 2,4,6, ... от другата. Използвани са общо 38 четни и 116 нечетни номера, които са написани с блажна боя.\nа) Колко цифри са използвани за номерирането им?\nб) Собствениците на къщите искат да сложат метални цифри, защото намират надписите с боя за не много красиви. В магазина обаче има само цифри 2 и 6 (в достатъчно количество). Колко от собствениците ще успеят да надпишат къщите си с метални цифри?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 365 цифри. б) 11 къщи.",
+      "solution": "а) Едноцифрените номера са 9. Двуцифрените са 34 четни и 45 нечетни. Трицифрените са 116 − 45 − 5 = 66. Общо цифрите са 9 + 68 + 90 + 198 = 365.\nб) С обръщане на 6 получаваме и 9. Могат да се изпишат 2, 6, 9, 22, 26, 29, 62, 66, 69, 99 и 229, т.е. 11 номера."
+    },
+    {
+      "id": "MZP-2007-MAIN-5-01",
+      "title": "Срещи на писта при движение в една посока",
+      "type": "time",
+      "topic": "Делимост и остатъци – срещи на писта при движение в една посока",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Пипи, Томи и Аника обикалят кръгова писта в еднаква посока и с постоянни скорости. Пипи прави всяка обиколка за 6 минути, Томи за 10 минути, а Аника – за 15 минути. Ако тримата тръгнат едновременно от старта, след колко минути за първи път:\nа) тримата ще минат през старта?\nб) Пипи ще задмине Томи?\nв) Пипи ще задмине Аника?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 30 минути. б) 15 минути. в) 10 минути.",
+      "solution": "а) НОК(6, 10, 15) = 30.\nб) За 30 минути Пипи прави 5 обиколки, Томи 3, а Аника 2. Пипи изпреварва Томи с 2 обиколки и ще го задмине за първи път след 30 : 2 = 15 минути.\nв) Пипи изпреварва Аника с 3 обиколки и ще я задмине за първи път след 30 : 3 = 10 минути."
+    },
+    {
+      "id": "MZP-2007-MAIN-5-02",
+      "title": "Нечетен брой делители",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – нечетен брой делители",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "а) Да се определи колко от първите 1000 естествени числа имат по нечетен брой естествени делители.\nб) Да се намери най-малкото естествено n, за което числото 2007n има нечетен брой естествени делители.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 31. б) n = 223.",
+      "solution": "а) Делителите на числото m се групират по двойки с произведение m. Броят им е нечетен точно когато един от тях се сдвоява със себе си, т.е. m е точен квадрат. До 1000 това са 1², 2², …, 31², общо 31.\nб) Понеже 2007 = 3²·223 и 223 е просто, най-малкото n, за което 2007n е точен квадрат, е 223."
+    },
+    {
+      "id": "MZP-2007-MAIN-5-03",
+      "title": "Най-малкото число ПРАСЕ при четири събираеми",
+      "type": "extrema",
+      "topic": "Цифри и разряди – най-малкото число ПРАСЕ при четири събираеми",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "В ребуса ПРАСЕ + ПРАСЕ + ПРАСЕ + ПРАСЕ = СВИНЕ на еднаквите букви съответстват еднакви цифри, а на различните букви съответстват различни цифри. Да се определи най-малкото възможно ПРАСЕ.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MZP-2007-MAIN-5-03.png",
+          "role": "question",
+          "width": 276,
+          "height": 230,
+          "alt": "Вертикално събиране на четири еднакви числа ПРАСЕ със сбор СВИНЕ."
+        }
+      ],
+      "answer": "ПРАСЕ = 15960, СВИНЕ = 63840.",
+      "solution": "От единиците Е = 0. Пробваме П = 1. При С = 4 е нужно Р = 2, а Н = 6. Тогава А ≥ 3, има пренос и В = 9, затова А = 3. Но и И ще е 3. При С = 5 излиза Н = 0 = Е. Остава С = 6 с Н = 4, като най-малката възможност за Р е 5. При В = 2 е нужен пренос 2 от стотиците, невъзможен за останалите цифри на А. При В = 3 е нужно А ≥ 7. За А = 7 или 8 излиза И = 0 или И = 4. При А = 9 получаваме 4·15960 = 63840, което изпълнява условията."
+    },
+    {
+      "id": "MZP-2007-MAIN-6-01",
+      "title": "Лице и равнолицеви триъгълници",
+      "type": "geometry",
+      "topic": "Координати и вектори – лице и равнолицеви триъгълници",
+      "problemTypes": [
+        "C7",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "В правоъгълна координатна система са дадени точките A(0; 1), B(3; 0), C(4; 5) и D(−1; 4).\nа) Да се намери лицето на четириъгълника ABCD (в кв.ед.).\nб) Намерете координатите на точка X, за която триъгълниците ABX, BCX , CDX и DAX има равни лица.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 16 кв. ед. б) X(2; 2).",
+      "solution": "а) Ограждаме четириъгълника с квадрат със страна 5. Извън четириъгълника остават два триъгълника с лица по 2,5, два с лица по 1,5 и единичен квадрат. Лицето на ABCD е 25 − 5 − 3 − 1 = 16 кв. ед.\nб) Официалното решение използва равните лица на △ABC и △ADC. Средата на AC разделя всеки от тези два триъгълника на два равнолицеви триъгълника. Отпечатаният отговор е X(2; 2)."
+    },
+    {
+      "id": "MZP-2007-MAIN-6-02",
+      "title": "Срещи на писта при движение в различни посоки",
+      "type": "time",
+      "topic": "Делимост и остатъци – срещи на писта при движение в различни посоки",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Пипи, Томи и Аника обикалят кръгова писта с постоянни скорости. Томи и Аника обикалят по часовниковата стрелка, а Пипи обикаля обратно. Пипи прави всяка обиколка за 10 минути, Томи за 15 минути, а Аника – за 30 минути. Ако тримата тръгнат едновременно от старта, след колко минути за първи път:\nа) тримата ще минат през старта?\nб) Пипи ще се размине с Томи?\nв) Томи ще задмине Аника?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 30 минути. б) 6 минути. в) 30 минути.",
+      "solution": "а) НОК(10, 15, 30) = 30.\nб) За 30 минути Пипи прави 3 обиколки, Томи 2 и Аника 1. Пипи и Томи се движат в противоположни посоки и ще се разминат 3 + 2 = 5 пъти. Първото разминаване е след 30 : 5 = 6 минути.\nв) За 30 минути Томи изпреварва Аника с една обиколка и тогава я задминава за първи път."
+    },
+    {
+      "id": "MZP-2007-MAIN-6-03",
+      "title": "Ръбове и върхове на тяло с 92 стени",
+      "type": "geometry",
+      "topic": "Стереометрия – ръбове и върхове на тяло с 92 стени",
+      "problemTypes": [
+        "C8"
+      ],
+      "isWordProblem": false,
+      "statement": "Тяло (без дупки) има 92 стени, от които 60 триъгълника, 20 дванадесетоъгълника и 12 десетоъгълника, като във всеки връх се събират по три ръба.\nа) колко ръба има това тяло?\nб) колко върха има това тяло?\nв) решете (б) без да използвате условието, че във всеки връх се събират по три ръба.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 270 ръба. б) 180 върха. в) 180 върха по формулата на Ойлер.",
+      "solution": "а) Броим 60·3 + 20·12 + 12·10 = 540 страни на стените. Всеки ръб е преброен два пъти и ръбовете са 540 : 2 = 270.\nб) Върховете на стените също са общо 540 с повторенията. Всеки връх участва три пъти, значи върховете са 540 : 3 = 180.\nв) От формулата на Ойлер броят на върховете е 2 + 270 − 92 = 180."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "MZP-2007-MAIN-2-01",
+      "paperId": "MZP-2007-MAIN-2",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f3802175b2f9156a3a5ff14f1cf8d75ec1523aa98805d9f5a7bb97cf6fd2f899"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b96d3b3872802e92ae57a7bfb6055c690c3c835eff7c8ace13461e9d6f0847a8"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2007-MAIN-2-02",
+      "paperId": "MZP-2007-MAIN-2",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f3802175b2f9156a3a5ff14f1cf8d75ec1523aa98805d9f5a7bb97cf6fd2f899"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b96d3b3872802e92ae57a7bfb6055c690c3c835eff7c8ace13461e9d6f0847a8"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2007-MAIN-2-03",
+      "paperId": "MZP-2007-MAIN-2",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f3802175b2f9156a3a5ff14f1cf8d75ec1523aa98805d9f5a7bb97cf6fd2f899"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b96d3b3872802e92ae57a7bfb6055c690c3c835eff7c8ace13461e9d6f0847a8"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2007-MAIN-3-01",
+      "paperId": "MZP-2007-MAIN-3",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "da6a0595aede1228fd8c24c908da3b313f0902a9ee1815b268526141fb953cea"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b70d5109471fffe29fccae0ef30ab1f18f259bb104ffdd173be29b6ce9eff70f"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2007-MAIN-3-02",
+      "paperId": "MZP-2007-MAIN-3",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "da6a0595aede1228fd8c24c908da3b313f0902a9ee1815b268526141fb953cea"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b70d5109471fffe29fccae0ef30ab1f18f259bb104ffdd173be29b6ce9eff70f"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2007-MAIN-3-03",
+      "paperId": "MZP-2007-MAIN-3",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "da6a0595aede1228fd8c24c908da3b313f0902a9ee1815b268526141fb953cea"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b70d5109471fffe29fccae0ef30ab1f18f259bb104ffdd173be29b6ce9eff70f"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2007-MAIN-4-01",
+      "paperId": "MZP-2007-MAIN-4",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7a961884d2f6dd9568f618e000c78bde6a31fc64bda93511c9618ff8cacd1c11"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "18b386621005e30caeaf213de9a4dc9ba75898dafa22c988c7b8f07e039e0189"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2007-MAIN-4-02",
+      "paperId": "MZP-2007-MAIN-4",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7a961884d2f6dd9568f618e000c78bde6a31fc64bda93511c9618ff8cacd1c11"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "18b386621005e30caeaf213de9a4dc9ba75898dafa22c988c7b8f07e039e0189"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2007-MAIN-4-03",
+      "paperId": "MZP-2007-MAIN-4",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7a961884d2f6dd9568f618e000c78bde6a31fc64bda93511c9618ff8cacd1c11"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "18b386621005e30caeaf213de9a4dc9ba75898dafa22c988c7b8f07e039e0189"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2007-MAIN-5-01",
+      "paperId": "MZP-2007-MAIN-5",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a8dc0549d267b105bf8a58e96f27546db14370d0068537f26d4935e773fa204b"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cfd137d0a9004d40fceda446ff9a65b451d2b0d66a32af60fe0c14104026b623"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2007-MAIN-5-02",
+      "paperId": "MZP-2007-MAIN-5",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a8dc0549d267b105bf8a58e96f27546db14370d0068537f26d4935e773fa204b"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cfd137d0a9004d40fceda446ff9a65b451d2b0d66a32af60fe0c14104026b623"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2007-MAIN-5-03",
+      "paperId": "MZP-2007-MAIN-5",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a8dc0549d267b105bf8a58e96f27546db14370d0068537f26d4935e773fa204b"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cfd137d0a9004d40fceda446ff9a65b451d2b0d66a32af60fe0c14104026b623"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2007-MAIN-6-01",
+      "paperId": "MZP-2007-MAIN-6",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "66e633a3cc3a771e1c13c438a3a946691fc2c408a7b5582f56cd4293788279a2"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "852530b09cd7615f586bea9f6cff62c6572f655a72600aca722e17c79c1938b5"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2007-MAIN-6-02",
+      "paperId": "MZP-2007-MAIN-6",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "66e633a3cc3a771e1c13c438a3a946691fc2c408a7b5582f56cd4293788279a2"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "852530b09cd7615f586bea9f6cff62c6572f655a72600aca722e17c79c1938b5"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2007-MAIN-6-03",
+      "paperId": "MZP-2007-MAIN-6",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "66e633a3cc3a771e1c13c438a3a946691fc2c408a7b5582f56cd4293788279a2"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2007/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "852530b09cd7615f586bea9f6cff62c6572f655a72600aca722e17c79c1938b5"
+        }
+      ]
+    }
+  ]
+}

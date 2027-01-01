@@ -1,0 +1,652 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "MZP",
+  "year": 2005,
+  "problems": [
+    {
+      "id": "MZP-2005-MAIN-2-01",
+      "title": "Теглото на куче, котка и коза",
+      "type": "arithmetic",
+      "topic": "Скрити числа и везни – теглото на куче, котка и коза",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Куче, котка и коза тежат общо 32 кг. Кучето и котката тежат общо 14 кг. Котката и козата тежат общо 23 кг. Колко кг тежат общо козата и кучето? А колко кг тежи котката?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Козата и кучето тежат общо 27 кг, а котката тежи 5 кг.",
+      "solution": "Козата тежи 32 − 14 = 18 кг, а кучето 32 − 23 = 9 кг. Общо тежат 18 + 9 = 27 кг. Тогава котката тежи 32 − 27 = 5 кг."
+    },
+    {
+      "id": "MZP-2005-MAIN-2-02",
+      "title": "Парите на Ели и Емо",
+      "type": "arithmetic",
+      "topic": "Скрити числа и везни – парите на Ели и Емо",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Ако Ели даде на Емо 7 лева, тя ще има с 8 лева повече от него. Ако вместо това Емо даде 7 лева на Ели, колко лева повече от него ще има тя?",
+      "responseType": "written",
+      "images": [],
+      "answer": "36 лева",
+      "solution": "Сега Ели има 8 + 7 + 7 = 22 лева повече от Емо. Ако той ѝ даде 7 лева, тя ще има 22 + 7 + 7 = 36 лева повече от него."
+    },
+    {
+      "id": "MZP-2005-MAIN-2-03",
+      "title": "Квадрати и правоъгълници от 16 плочки",
+      "type": "geometry",
+      "topic": "Броене на фигури – квадрати и правоъгълници от 16 плочки",
+      "problemTypes": [
+        "C1"
+      ],
+      "isWordProblem": true,
+      "statement": "16 квадратни плочки са подредени една до друга във формата на квадрат.\nа) По колко плочки има на всеки ред?\nб) Колко са квадратите, съставени от една или няколко плочки?\nв) Колко са правоъгълниците, които не са квадрати и са съставени от няколко плочки?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 4 плочки. б) 30 квадрата. в) 70 правоъгълника.",
+      "solution": "а) Понеже 4·4 = 16, на ред има по 4 плочки.\nб) За страни от 1, 2, 3 и 4 плочки получаваме 16 + 9 + 4 + 1 = 30 квадрата.\nв) Като броим и двете положения, имаме 24 правоъгълника 2 × 1, 16 с размери 3 × 1, 8 с размери 4 × 1, 12 с размери 3 × 2, 6 с размери 4 × 2 и 4 с размери 4 × 3. Общо са 24 + 16 + 8 + 12 + 6 + 4 = 70."
+    },
+    {
+      "id": "MZP-2005-MAIN-3-01",
+      "title": "Колко тежи всяко от четири животни",
+      "type": "arithmetic",
+      "topic": "Скрити числа и везни – колко тежи всяко от четири животни",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Куче, котка и коза тежат общо 32 кг. Куче, котка и кон тежат общо 93 кг. Куче, коза и кон тежат общо 107 кг. Коза, котка и кон тежат общо 98 кг. Колко кг тежи всяко от животните?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Кучето тежи 12 кг, котката 3 кг, козата 17 кг, а конят 78 кг.",
+      "solution": "В сбора 32 + 93 + 107 + 98 = 330 кг всяко животно е броено три пъти. Четирите тежат 330 : 3 = 110 кг. Тогава конят тежи 110 − 32 = 78 кг, козата 110 − 93 = 17 кг, котката 110 − 107 = 3 кг и кучето 110 − 98 = 12 кг."
+    },
+    {
+      "id": "MZP-2005-MAIN-3-02",
+      "title": "Квадрати от 25 плочки",
+      "type": "geometry",
+      "topic": "Броене на фигури – квадрати от 25 плочки",
+      "problemTypes": [
+        "C1"
+      ],
+      "isWordProblem": true,
+      "statement": "25 квадратни плочки са подредени една до друга във формата на квадрат.\nа) По колко плочки има на всеки ред?\nб) Колко са квадратите, съставени от една или няколко плочки?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 5 плочки. б) 55 квадрата.",
+      "solution": "а) Понеже 5·5 = 25, на всеки ред има по 5 плочки.\nб) За страна от една до пет плочки получаваме съответно 25, 16, 9, 4 и 1 квадрата, или общо 55."
+    },
+    {
+      "id": "MZP-2005-MAIN-3-03",
+      "title": "Села по шосе от 100 км",
+      "type": "extrema",
+      "topic": "Делимост и остатъци – села по шосе от 100 км",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Шосе с дължина 100 км свързва започва от село А и свършва в село Б. По него има още села, като разстоянието между съседните села е или 3 км, или 7 км.\nа) Какъв е най-малкият възможен брой села по това шосе (включително А и Б)?\nб) Какъв е най-големият възможен брой села по това шосе (включително А и Б)?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 17 села. б) 33 села.",
+      "solution": "а) Можем да имаме най-много 13 участъка по 7 км, понеже при 14 биха останали 2 км. Добавяме 3 участъка по 3 км и получаваме 13 + 3 + 1 = 17 села.\nб) Трябва поне един участък по 7 км, понеже 100 не се дели на 3. Останалите 93 км дават 31 участъка по 3 км, или общо 1 + 31 + 1 = 33 села."
+    },
+    {
+      "id": "MZP-2005-MAIN-4-01",
+      "title": "Правоъгълно парче плат",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – правоъгълно парче плат",
+      "problemTypes": [
+        "C2",
+        "C4"
+      ],
+      "isWordProblem": true,
+      "statement": "Рада има правоъгълно парче плат с обиколка 46 м и размери в цели числа метри.\nа) Намерете при какви размери лицето на плата е възможно най-голямо.\nб) Нека размерите на плата са като намерените в (а). Колко най-много правоъгълни парчета с размери 3 м на 4 м могат да се изрежат от него? Покажете как може да стане това.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 11 м на 12 м. б) 11 парчета.",
+      "solution": "а) Дължината и ширината имат сбор 46 : 2 = 23 м. От двойките цели числа с този сбор най-голямо произведение имат 11 и 12.\nб) Площта е 11·12 = 132 м² и позволява най-много 132 : 12 = 11 парчета. Режем две ивици 12 м на 4 м и една 12 м на 3 м. Първите две разделяме на по четири равни части, а третата на три."
+    },
+    {
+      "id": "MZP-2005-MAIN-4-02",
+      "title": "Среща на две коли",
+      "type": "measurement",
+      "topic": "Скрити числа и везни – среща на две коли",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "От два града А и Б, намиращи се на разстояние 720 км, едновременно тръгнали една срещу друга две коли, като едната се движела с 24 км/ч по-бързо от другата.\nа) Колите се срещнали след шест часа. Намерете скоростите им, както и на какво разстояние от А е станала срещата.\nб) Ако всяка от колите се движеше с 30 км/ч по-бързо, отколкото в (а), на какво разстояние от А щеше да стане срещата?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 48 км/ч и 72 км/ч. На 288 км или 432 км от А. б) На 312 км или 408 км от А.",
+      "solution": "а) Нека по-бавната кола се движи с x км/ч. От 6x + 6(x + 24) = 720 получаваме x = 48. Другата се движи със 72 км/ч. Ако от А е тръгнала по-бавната кола, до срещата са 6·48 = 288 км, а ако е по-бързата, 6·72 = 432 км.\nб) Новите скорости са 78 и 102 км/ч. Колите се срещат след 720 : (78 + 102) = 4 часа. Разстоянието от А е съответно 4·78 = 312 км или 4·102 = 408 км."
+    },
+    {
+      "id": "MZP-2005-MAIN-4-03",
+      "title": "Буквен ребус с ПЛОВДИВ",
+      "type": "arithmetic",
+      "topic": "Цифри и разряди – буквен ребус с ПЛОВДИВ",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Решете ребуса, в който на еднаквите букви съответстват еднакви цифри, а на различните букви – различни цифри. (Забележете, че буквата О не представлява цифрата 0!)\nПЛОВДИВ + ЛОВДИВ + ОВДИВ + ВДИВ + ДИВ + ИВ + В = 6043856.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MZP-2005-MAIN-4-03.png",
+          "role": "question",
+          "width": 336,
+          "height": 352,
+          "alt": "Вертикално събиране на ПЛОВДИВ и последователно скъсените му отляво записи до В със сбор 6043856."
+        }
+      ],
+      "answer": "ПЛОВДИВ = 4978358.",
+      "solution": "От единиците 7·В завършва на 6, затова В = 8. От десетиците 6·И + 5 завършва на 5, т.е. И = 5, тъй като И е начална цифра и не може да е нула. Стотиците 5·Д + 3 завършват на 8. Следващата колона дава 4·8 плюс пренос с последна цифра 3, т.е. преносът е 1 и Д = 3. После 3·О + 3 завършва на 4, значи О = 7. От 2·Л + 2 с последна цифра 0 следва Л = 4 или 9. При Л = 4 получаваме П = 5, което съвпада с И. Остава Л = 9 и П = 4."
+    },
+    {
+      "id": "MZP-2005-MAIN-5-01",
+      "title": "Боя за стените и тавана",
+      "type": "measurement",
+      "topic": "Обиколка, лице и измерване – боя за стените и тавана",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": true,
+      "statement": "Правоъгълна стая с размери 5 м на 4 м и височина 2,5 м има стъклена врата с размери 1 м на 2 м и прозорец с размери 2 м на 1,5 м. За боядисване на стените и тавана на стаята са необходими 20 л боя. Колко литра боя щяха да са необходими за стените и тавана, ако височината на стаята беше 3 м, а останалите данни се запазят?",
+      "responseType": "written",
+      "images": [],
+      "answer": "23 литра",
+      "solution": "Първоначалната площ за боядисване е 5·4 + 18·2,5 − 1·2 − 2·1,5 = 60 м². С литър боя се покриват 60 : 20 = 3 м². При височина 3 м площта става 5·4 + 18·3 − 1·2 − 2·1,5 = 69 м² и са нужни 69 : 3 = 23 литра."
+    },
+    {
+      "id": "MZP-2005-MAIN-5-02",
+      "title": "Орехи в четири кутии",
+      "type": "algebra",
+      "topic": "Скрити числа и везни – орехи в четири кутии",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Разделих 550 ореха в 4 кутии, така че броят на орехите в първата кутия плюс 4 е равен на броя на орехите във втората кутия минус 4, както и на броя на орехите в третата кутия, умножен по 4 и на броя на орехите в четвъртата кутия, разделен на 4. Колко ореха има в първата кутия?",
+      "responseType": "written",
+      "images": [],
+      "answer": "84 ореха",
+      "solution": "Нека x е броят на орехите в първата кутия плюс 4. В кутиите има съответно x − 4, x + 4, x : 4 и 4x ореха. От x − 4 + x + 4 + x : 4 + 4x = 550 следва x = 88. В първата има 88 − 4 = 84 ореха."
+    },
+    {
+      "id": "MZP-2005-MAIN-5-03",
+      "title": "Телефонен номер със заличени цифри",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – телефонен номер със заличени цифри",
+      "problemTypes": [
+        "A5",
+        "A2"
+      ],
+      "isWordProblem": true,
+      "statement": "Иван бил записал на едно листче шестцифрения телефонен номер на Ели, но намокрил листчето и две от цифрите – третата и шестата – се размазали, така че се виждало само 38x75y (размазаните цифри са отбелязани с x и y). Иван обаче помнел, че номерът на Ели се дели на 36. Намерете всички възможни стойности на номера на Ели.",
+      "responseType": "written",
+      "images": [],
+      "answer": "382752 или 387756.",
+      "solution": "Номерът трябва да се дели на 4, затова y = 2 или y = 6. За да се дели и на 9, сборът 23 + x + y трябва да се дели на 9. При y = 2 получаваме x = 2, а при y = 6 получаваме x = 7."
+    },
+    {
+      "id": "MZP-2005-MAIN-6-01",
+      "title": "Нови плочки за пода",
+      "type": "measurement",
+      "topic": "Обиколка, лице и измерване – нови плочки за пода",
+      "problemTypes": [
+        "C2",
+        "A6"
+      ],
+      "isWordProblem": true,
+      "statement": "Подът на една зала е покрит с 4200 правоъгълни фаянсови плочки с размери 24 см на 20 см всяка. Колко правоъгълни плочки с размери 35 см на 32 см ще са необходими за покриване на същия под? Ако новите плочки трябва да са бели, сини и розови в съотношение 6:3:1, по колко плочки от всеки вид са нужни?",
+      "responseType": "written",
+      "images": [],
+      "answer": "1800 плочки, от които 1080 бели, 540 сини и 180 розови.",
+      "solution": "За броя n на новите плочки от равенството на площите имаме 4200·24·20 = n·35·32, откъдето n = 1800. При 6x + 3x + x = 1800 една част е x = 180. Трябва да има 6·180 = 1080 бели, 3·180 = 540 сини и 180 розови плочки."
+    },
+    {
+      "id": "MZP-2005-MAIN-6-02",
+      "title": "Среща между Пловдив и Варна",
+      "type": "measurement",
+      "topic": "Скрити числа и везни – среща между Пловдив и Варна",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Разстоянието между Пловдив и Варна е 385 км. От Пловдив за Варна тръгнал автобус, а същевременно от Варна за Пловдив тръгнала кола, която се движела с 12 км/ч по-бавно от автобуса.\nа) Те се срещнали след 2 часа и 45 минути. Намерете скоростите им, както и на какво разстояние от Пловдив е станала срещата.\nб) Ако превозните средства се движеха с 7 км/ч по-бързо, отколкото в (а), на какво разстояние от Пловдив щеше да стане срещата?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Автобусът се движи със 76 км/ч, колата с 64 км/ч. Срещата е на 209 км от Пловдив. б) На 207,5 км от Пловдив.",
+      "solution": "а) Времето е 11/4 часа. Нека x км/ч е скоростта на колата. От (11/4)x + (11/4)(x + 12) = 385 получаваме x = 64. Автобусът се движи със 76 км/ч и изминава (11/4)·76 = 209 км.\nб) Новите скорости са 71 и 83 км/ч. Срещата е след 385 : (71 + 83) = 2,5 часа на 2,5·83 = 207,5 км от Пловдив."
+    },
+    {
+      "id": "MZP-2005-MAIN-6-03",
+      "title": "Жираф в триъгълна кошара",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – жираф в триъгълна кошара",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": true,
+      "statement": "Жираф с двуметров врат е затворен в кошара с формата на правоъгълен триъгълник със страни 10 м, 24 м и 26 м. В кошарата и около нея расте трева. Намерете колко кв.м трева може да опасе жирафът (закръглете отговора до най-близкото цяло число).",
+      "responseType": "written",
+      "images": [],
+      "answer": "253 м²",
+      "solution": "Вътре площта е 24·10 : 2 = 120 м². Край страните жирафът достига три правоъгълника с площи 10·2 = 20 м², 24·2 = 48 м² и 26·2 = 52 м². Секторите при върховете заедно образуват кръг с радиус 2 м и площ 4π м². Общата площ е 120 + 120 + 4π ≈ 253 м²."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "MZP-2005-MAIN-2-01",
+      "paperId": "MZP-2005-MAIN-2",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ca547cfe25866466cc3d84961262359b46b1550a3b915fc0d3f465f4058769c6"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a427131b0a5ea91d450d4fd57d2482ff12963bd576b3e2cd8aad0ebf8d9aa400"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2005-MAIN-2-02",
+      "paperId": "MZP-2005-MAIN-2",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ca547cfe25866466cc3d84961262359b46b1550a3b915fc0d3f465f4058769c6"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a427131b0a5ea91d450d4fd57d2482ff12963bd576b3e2cd8aad0ebf8d9aa400"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2005-MAIN-2-03",
+      "paperId": "MZP-2005-MAIN-2",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ca547cfe25866466cc3d84961262359b46b1550a3b915fc0d3f465f4058769c6"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a427131b0a5ea91d450d4fd57d2482ff12963bd576b3e2cd8aad0ebf8d9aa400"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2005-MAIN-3-01",
+      "paperId": "MZP-2005-MAIN-3",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "27d579e9ba7e198c1931cfdaca0506526dd812dfe3d901f184bbdeb9061d38bd"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3a74e2e091ec99fba6ae420c353ec9c5c2b67ea04d00bb0d737d9fbffd5dc5f7"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2005-MAIN-3-02",
+      "paperId": "MZP-2005-MAIN-3",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "27d579e9ba7e198c1931cfdaca0506526dd812dfe3d901f184bbdeb9061d38bd"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3a74e2e091ec99fba6ae420c353ec9c5c2b67ea04d00bb0d737d9fbffd5dc5f7"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2005-MAIN-3-03",
+      "paperId": "MZP-2005-MAIN-3",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "27d579e9ba7e198c1931cfdaca0506526dd812dfe3d901f184bbdeb9061d38bd"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3a74e2e091ec99fba6ae420c353ec9c5c2b67ea04d00bb0d737d9fbffd5dc5f7"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2005-MAIN-4-01",
+      "paperId": "MZP-2005-MAIN-4",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "54d9ce1abcbe91d54d3d50efd034e3811ed55bbc3c04de77fc256ee6511fa45a"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "02dd5618173cc1fda4e355107696f2c7feebf83b5bc0ba598e5dc353d5d5c293"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2005-MAIN-4-02",
+      "paperId": "MZP-2005-MAIN-4",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "54d9ce1abcbe91d54d3d50efd034e3811ed55bbc3c04de77fc256ee6511fa45a"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "02dd5618173cc1fda4e355107696f2c7feebf83b5bc0ba598e5dc353d5d5c293"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2005-MAIN-4-03",
+      "paperId": "MZP-2005-MAIN-4",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "54d9ce1abcbe91d54d3d50efd034e3811ed55bbc3c04de77fc256ee6511fa45a"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "02dd5618173cc1fda4e355107696f2c7feebf83b5bc0ba598e5dc353d5d5c293"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2005-MAIN-5-01",
+      "paperId": "MZP-2005-MAIN-5",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "37d6d1ddba37bcc25cfef889c829f9aa167c1708bbe582e1c5b23707c13f15b6"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fc52f667135a25e522f05659674e956df7da1346b19d33ae0323ad8eac510b12"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2005-MAIN-5-02",
+      "paperId": "MZP-2005-MAIN-5",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "37d6d1ddba37bcc25cfef889c829f9aa167c1708bbe582e1c5b23707c13f15b6"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fc52f667135a25e522f05659674e956df7da1346b19d33ae0323ad8eac510b12"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2005-MAIN-5-03",
+      "paperId": "MZP-2005-MAIN-5",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "37d6d1ddba37bcc25cfef889c829f9aa167c1708bbe582e1c5b23707c13f15b6"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fc52f667135a25e522f05659674e956df7da1346b19d33ae0323ad8eac510b12"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2005-MAIN-6-01",
+      "paperId": "MZP-2005-MAIN-6",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b5557263141aa6ef97739d2e107cdd1284cc99bad47ca75eadd5bdbd4ce89f65"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7b6fda3d003306e323e650ea25cc0718b1ea8648db950b73d55f4632ac7fb40b"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2005-MAIN-6-02",
+      "paperId": "MZP-2005-MAIN-6",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b5557263141aa6ef97739d2e107cdd1284cc99bad47ca75eadd5bdbd4ce89f65"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7b6fda3d003306e323e650ea25cc0718b1ea8648db950b73d55f4632ac7fb40b"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2005-MAIN-6-03",
+      "paperId": "MZP-2005-MAIN-6",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b5557263141aa6ef97739d2e107cdd1284cc99bad47ca75eadd5bdbd4ce89f65"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2005/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7b6fda3d003306e323e650ea25cc0718b1ea8648db950b73d55f4632ac7fb40b"
+        }
+      ]
+    }
+  ]
+}

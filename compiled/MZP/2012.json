@@ -1,0 +1,1161 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "MZP",
+  "year": 2012,
+  "problems": [
+    {
+      "id": "MZP-2012-MAIN-2-01",
+      "title": "Ластичетата на Ева",
+      "type": "arithmetic",
+      "topic": "Скрити числа и везни – ластичетата на Ева",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Ани имаше седем кутии с осем ластичета във всяка и три пликчета с по шест ластичета във всяко. Тя получи от Ева още 9 ластичета и сега двете имат по равен брой ластичета. Колко ластичета е имала Ева отначало?",
+      "responseType": "written",
+      "images": [],
+      "answer": "92 ластичета.",
+      "solution": "Ани имала 56 + 18 = 74 ластичета. След като получила 9, станали 83. Ева отначало е имала 83 + 9 = 92 ластичета."
+    },
+    {
+      "id": "MZP-2012-MAIN-2-02",
+      "title": "Вафли в започнат пакет",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – вафли в започнат пакет",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Купих повече от два еднакви пакета вафли. Изядох девет вафли от единия пакет. Останаха ми 39 вафли. Колко вафли може да са останали в започнатия пакет?",
+      "responseType": "written",
+      "images": [],
+      "answer": "7 или 3 вафли.",
+      "solution": "Общо вафлите са 39 + 9 = 48. Пакетите са поне три с поне девет вафли във всеки. Възможни са 3 пакета по 16 или 4 по 12 вафли. Остават 16 − 9 = 7 или 12 − 9 = 3 вафли."
+    },
+    {
+      "id": "MZP-2012-MAIN-2-03",
+      "title": "Рождени дни на две момичета",
+      "type": "counting",
+      "topic": "Комбинации и разположения – рождени дни на две момичета",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Ели и Ива са родени в някои от дните от вторник до неделя в една и съща седмица, но се различават по възраст поне с три дни. По колко начина е възможно да стане това? (Имат значение и дните, и момичетата!)",
+      "responseType": "written",
+      "images": [],
+      "answer": "12 начина.",
+      "solution": "Възможни са вторник с петък, събота или неделя, сряда със събота или неделя и четвъртък с неделя. За всяка от шестте двойки разпределяме момичетата по два начина. Общо 6 · 2 = 12."
+    },
+    {
+      "id": "MZP-2012-MAIN-2-04",
+      "title": "Лисица, бухал и мечка",
+      "type": "logic",
+      "topic": "Логически изводи – лисица, бухал и мечка",
+      "problemTypes": [
+        "B4"
+      ],
+      "isWordProblem": true,
+      "statement": "Мечо Пух срещнал бухал, мечка и лисица. Всеки му казал по две твърдения:\nА: „Муслонът изяде Прасчо. Но поне колибката на Ийори остана здрава.“\nВ: „Муслонът не е бутал колибката на Ийори. Не е ял и Прасчо.“\nС: „Муслонът бутна колибката на Ийори. Но не е ял Прасчо.“\nЛисиците винаги лъжат, мечките са честни, а бухалът редува грешни и верни твърдения, започвайки с лъжа. Определете кое от животните А, В, С от какъв вид е.",
+      "responseType": "written",
+      "images": [],
+      "answer": "А е лисица, В е бухал, С е мечка.",
+      "solution": "А и С си противоречат и в двете твърдения, затова са лисица и мечка. В е бухал и първото му твърдение е лъжа, а второто е истина. Колибката е бутната и Прасчо е цял. Следователно С е мечка, а А е лисица."
+    },
+    {
+      "id": "MZP-2012-MAIN-2-05",
+      "title": "Дължина на телена квадратна мрежа",
+      "type": "measurement",
+      "topic": "Обиколка, лице и измерване – дължина на телена квадратна мрежа",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": true,
+      "statement": "Квадратна телена мрежа е съставена от 16 еднакви малки квадрата, както е показано на чертежа. Всеки малък квадрат има страна 2 см. Намерете общата дължина на телта.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MZP-2012-MAIN-2-05.png",
+          "role": "question",
+          "width": 196,
+          "height": 189,
+          "alt": "Телена мрежа с четири реда и четири стълба от квадрати."
+        }
+      ],
+      "answer": "80 см.",
+      "solution": "Петте хоризонтални линии са по 8 см и дават 40 см. Петте вертикални също дават 40 см. Общо са 80 см."
+    },
+    {
+      "id": "MZP-2012-MAIN-3-01",
+      "title": "Рождени дни на три момичета",
+      "type": "counting",
+      "topic": "Комбинации и разположения – рождени дни на три момичета",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Ани, Ели и Ива са родени в някои от дните от вторник до неделя в една и съща седмица, но всеки две се различават по възраст поне с два дни. По колко начина е възможно да стане това? (Имат значение и дните, и момичетата!)",
+      "responseType": "written",
+      "images": [],
+      "answer": "24 начина.",
+      "solution": "Дните са вторник, четвъртък и събота или неделя, вторник, петък и неделя, или сряда, петък и неделя. При всяка от четирите тройки разпределяме момичетата по 3 · 2 · 1 = 6 начина. Общо 4 · 6 = 24."
+    },
+    {
+      "id": "MZP-2012-MAIN-3-02",
+      "title": "Редица от мечки и лисици",
+      "type": "logic",
+      "topic": "Логически изводи – редица от мечки и лисици",
+      "problemTypes": [
+        "B4"
+      ],
+      "isWordProblem": true,
+      "statement": "Една зад друга са наредени общо 99 мечки и лисици. Лисиците винаги лъжат, а мечките са честни. Всяко животно без най-предното казало, че точно пред него стои лисица. Колко може да са мечките?",
+      "responseType": "written",
+      "images": [],
+      "answer": "49 или 50 мечки.",
+      "solution": "Зад лисица стои мечка, а зад мечка – лисица. Ако редицата започва с мечка, мечките са 100 : 2 = 50, а ако започва с лисица, те са 98 : 2 = 49."
+    },
+    {
+      "id": "MZP-2012-MAIN-3-03",
+      "title": "Участници с всички решени задачи",
+      "type": "logic",
+      "topic": "Скрити числа и везни – участници с всички решени задачи",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "На състезанието „Математически звезди“, в което има 5 задачи, се явили 9 ученици. Едно от момчетата решило два пъти повече задачи от друго. Едно от момичетата решило три пъти повече задачи от друго. Общо били решени 34 задачи. Колко от състезателите са решили всички задачи?",
+      "responseType": "written",
+      "images": [],
+      "answer": "4 състезатели.",
+      "solution": "Двете момичета са решили 3 и 1 задачи. Ако момчетата са решили 2 и 1, останалите петима трябва да са решили 34 − 7 = 27 задачи, което е невъзможно. Следователно момчетата са решили 4 и 2, а петимата общо 34 − 10 = 24. Значи един има 4 решени задачи и четирима имат по 5."
+    },
+    {
+      "id": "MZP-2012-MAIN-3-04",
+      "title": "Залепени стени на осем кубчета",
+      "type": "geometry",
+      "topic": "Кубчета и изгледи – залепени стени на осем кубчета",
+      "problemTypes": [
+        "C5"
+      ],
+      "isWordProblem": false,
+      "statement": "Кубче с размери 2 × 2 × 2 е съставено от залепяне на 8 кубчета 1 × 1 × 1. По колко от стените на малките кубчета има лепило?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MZP-2012-MAIN-3-04.png",
+          "role": "question",
+          "width": 157,
+          "height": 159,
+          "alt": "Куб с по две червени кубчета по всеки ръб."
+        }
+      ],
+      "answer": "24 стени.",
+      "solution": "Осемте кубчета имат общо 8 · 6 = 48 стени. Без лепило са външните 6 · 4 = 24 стени. С лепило са 48 − 24 = 24 стени."
+    },
+    {
+      "id": "MZP-2012-MAIN-3-05",
+      "title": "Дължина на правоъгълна телена мрежа",
+      "type": "measurement",
+      "topic": "Обиколка, лице и измерване – дължина на правоъгълна телена мрежа",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": true,
+      "statement": "Правоъгълна телена мрежа е съставена от 20 еднакви квадрата, както е показано на чертежа. Една от страните на правоъгълника е дълга 40 см. Намерете общата дължина на телта.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MZP-2012-MAIN-3-05.png",
+          "role": "question",
+          "width": 198,
+          "height": 228,
+          "alt": "Правоъгълна телена мрежа от пет реда и четири стълба квадрати."
+        }
+      ],
+      "answer": "490 см или 392 см.",
+      "solution": "Ако по-късата страна е 40 см, квадратчетата имат страна 10 см. Шестте хоризонтални линии са по 40 см, петте вертикални по 50 см. Общо са 240 + 250 = 490 см. Ако дългата страна е 40 см, квадратчетата имат страна 8 см. Вертикалните линии са по 40 см, а хоризонталните по 32 см. Общо са 200 + 192 = 392 см."
+    },
+    {
+      "id": "MZP-2012-MAIN-4-01",
+      "title": "Четирицифрено число със сбор под произведението",
+      "type": "extrema",
+      "topic": "Цифри и разряди – четирицифрено число със сбор под произведението",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете най-малкото четирицифрено число, при което сборът на цифрите е по-малък от произведението на цифрите.",
+      "responseType": "written",
+      "images": [],
+      "answer": "1125.",
+      "solution": "Нулева цифра е невъзможна, както и повече от две единици. Най-малкото възможно начало е 112. При последна цифра 2 или 3 сборът е по-голям от произведението, при 4 са равни, а при 5 имаме 1 + 1 + 2 + 5 < 1 · 1 · 2 · 5. Отговорът е 1125."
+    },
+    {
+      "id": "MZP-2012-MAIN-4-02",
+      "title": "Залепени стени на 27 кубчета",
+      "type": "geometry",
+      "topic": "Кубчета и изгледи – залепени стени на 27 кубчета",
+      "problemTypes": [
+        "C5"
+      ],
+      "isWordProblem": false,
+      "statement": "Кубче с размери 3 × 3 × 3 е съставено от залепяне на 27 кубчета 1 × 1 × 1. По колко от стените на малките кубчета има лепило?",
+      "responseType": "written",
+      "images": [],
+      "answer": "108 стени.",
+      "solution": "Има 27 · 6 = 162 стени. Без лепило са външните 6 · 9 = 54. Лепило има по 162 − 54 = 108 стени."
+    },
+    {
+      "id": "MZP-2012-MAIN-4-03",
+      "title": "Започнат пакет от общо 72 вафли",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – започнат пакет от общо 72 вафли",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Купих повече от три еднакви пакета вафли. Изядох седем вафли от единия пакет. Останаха ми 65 вафли. Колко вафли може да са останали в започнатия пакет?",
+      "responseType": "written",
+      "images": [],
+      "answer": "В отговора са отпечатани 11, 5, 5 и 5 вафли.",
+      "solution": "Първоначално вафлите са 65 + 7 = 72. В пакет има поне седем, а пакетите са поне четири. Решението изброява четири разпределения – 4 пакета по 18, 6 по 12, 8 по 9 или 9 по 8 вафли. За започнатия пакет се изваждат седем вафли."
+    },
+    {
+      "id": "MZP-2012-MAIN-4-04",
+      "title": "Нули в края на произведение",
+      "type": "extrema",
+      "topic": "Делимост и остатъци – нули в края на произведение",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "На колко най-много нули може да завършва произведението на пет двуцифрени числа МА · ТЕ · МА · ТИ · КА, където еднаквите букви представят еднакви цифри, а различните букви – различни цифри?",
+      "responseType": "written",
+      "images": [],
+      "answer": "7 нули.",
+      "solution": "Едно двуцифрено число съдържа най-много два множителя 5, като кратните на 25 са 25, 50 и 75. Ако А = 5, трите числа, завършващи на А, дават най-много шест петици. От ТЕ и ТИ най-много едно завършва на 0 и не може да е 50, защото Т ≠ А. Ако А = 0, само едно от МА и КА може да е 50 и от ТЕ, ТИ само едно може да завършва на 5. При друга А остават само ТЕ и ТИ. Така петиците са най-много седем. Примерът 25 · 60 · 25 · 64 · 75 има седем петици и достатъчно двойки."
+    },
+    {
+      "id": "MZP-2012-MAIN-4-05",
+      "title": "Остатъци при разделяне на топчета",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – остатъци при разделяне на топчета",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "В торбичка има по-малко от 99 топчета. Ако ги разделя поравно между 3 деца, остава едно. Ако ги разделя поравно между 4 деца, остават 2. Ако ги разделя поравно между 6 деца, остават 4. Колко топчета може да има в торбичката?",
+      "responseType": "written",
+      "images": [],
+      "answer": "10, 22, 34, 46, 58, 70, 82 или 94 топчета.",
+      "solution": "Ако прибавим още две топчета, броят се дели на 3, 4 и 6, следователно на 12. Най-малкият брой е 12 − 2 = 10. Прибавяме по 12 до достигане на границата 99."
+    },
+    {
+      "id": "MZP-2012-MAIN-5-01",
+      "title": "Залепени стени на 64 кубчета",
+      "type": "geometry",
+      "topic": "Кубчета и изгледи – залепени стени на 64 кубчета",
+      "problemTypes": [
+        "C5"
+      ],
+      "isWordProblem": false,
+      "statement": "Кубче с размери 4 × 4 × 4 е съставено от залепяне на 64 кубчета 1 × 1 × 1. По колко от стените на малките кубчета има лепило?",
+      "responseType": "written",
+      "images": [],
+      "answer": "288 стени.",
+      "solution": "Кубчетата имат общо 64 · 6 стени. Външните 6 · 16 са без лепило. Лепило има по 6 · (64 − 16) = 288 стени."
+    },
+    {
+      "id": "MZP-2012-MAIN-5-02",
+      "title": "Съседни животни в редица",
+      "type": "logic",
+      "topic": "Логически изводи – съседни животни в редица",
+      "problemTypes": [
+        "B4"
+      ],
+      "isWordProblem": true,
+      "statement": "В редица са наредени общо 29 животни. Всяко от тях може да е мечка или лисица. Лисиците винаги лъжат, а мечките са честни. Всяко животно без двете крайни казало, че двете му съседни животни са еднакви. Колко може да са мечките?",
+      "responseType": "written",
+      "images": [],
+      "answer": "9, 10 или 29 мечки.",
+      "solution": "Ако има лисица, съседите на всяка вътрешна лисица са различни, а на мечка са еднакви. Редицата следва повтарящия се образец лисица, лисица, мечка, като началото може да е на всяка позиция в него. За 29 животни мечките са 9 или 10. Ако няма лисица, мечките са 29."
+    },
+    {
+      "id": "MZP-2012-MAIN-5-03",
+      "title": "Рождени дати на пет момичета през юни",
+      "type": "counting",
+      "topic": "Комбинации и разположения – рождени дати на пет момичета през юни",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Ани, Ели, Ива, Ния и Рая са родени през юни 1999, но всеки две се различават по възраст с повече от 6 дни. По колко начина е възможно да стане това? (Има значение и кое е момичето за всяка дата, не само номерата на датите!)",
+      "responseType": "written",
+      "images": [],
+      "answer": "720 начина.",
+      "solution": "Между съседни дати трябват поне седем дни. Възможните петици са 1–8–15–22–29, 1–8–15–22–30, 1–8–15–23–30, 1–8–16–23–30, 1–9–16–23–30 и 2–9–16–23–30. Момичетата се разпределят по 5 · 4 · 3 · 2 · 1 = 120 начина. Общо 6 · 120 = 720."
+    },
+    {
+      "id": "MZP-2012-MAIN-5-04",
+      "title": "Най-малък сбор в ребуса БЪЛГАРКИТЕ",
+      "type": "extrema",
+      "topic": "Цифри и разряди – най-малък сбор в ребуса БЪЛГАРКИТЕ",
+      "problemTypes": [
+        "A2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "В цифровия ребус БЪЛ + ГА + Р + КИТЕ = x главните букви съответстват на различни цифри, а x ≥ 2012 е число. Намерете най-малката възможна стойност на x.",
+      "responseType": "written",
+      "images": [],
+      "answer": "2016.",
+      "solution": "Десетте букви са десетте цифри със сбор 45. Всяко число дава същия остатък при деление на 9 като сбора на цифрите си. Затова x се дели на 9. Най-малкото кратно на 9, не по-малко от 2012, е 2016. Пример е 926 + 37 + 8 + 1045 = 2016."
+    },
+    {
+      "id": "MZP-2012-MAIN-5-05",
+      "title": "Разделяне на до 300 топчета",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – разделяне на до 300 топчета",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "В торбичка има не повече от 300 топчета. Ако ги разделя поравно между 4 деца, остава едно. Ако ги разделя поравно между 5 деца, остават 4. Ако ги разделя поравно между 6 деца, остават 5. Колко топчета може да има в торбичката?",
+      "responseType": "written",
+      "images": [],
+      "answer": "29, 89, 149, 209 или 269 топчета.",
+      "solution": "При добавяне на едно топче броят се дели на 5 и 6, следователно на 30. Най-малката възможност е 29, която дава остатък 1 при деление на 4. Общият период на трите условия е НОК(4, 5, 6) = 60. Прибавяме по 60, докато броят не надхвърли 300."
+    },
+    {
+      "id": "MZP-2012-MAIN-6-01",
+      "title": "Залепени стени на 125 кубчета",
+      "type": "geometry",
+      "topic": "Кубчета и изгледи – залепени стени на 125 кубчета",
+      "problemTypes": [
+        "C5"
+      ],
+      "isWordProblem": false,
+      "statement": "Кубче с размери 5 × 5 × 5 е съставено от залепяне на 125 кубчета 1 × 1 × 1. По колко от стените на малките кубчета има лепило?",
+      "responseType": "written",
+      "images": [],
+      "answer": "600 стени.",
+      "solution": "Има общо 125 · 6 стени, от които 6 · 25 са външни и без лепило. Лепило има по 6 · (125 − 25) = 600 стени."
+    },
+    {
+      "id": "MZP-2012-MAIN-6-02",
+      "title": "Кораби около кръгъл остров",
+      "type": "extrema",
+      "topic": "Делимост и остатъци – кораби около кръгъл остров",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Около кръгъл остров са разположени n пристанища. Между всеки две съседни пристанища има светлинно табло, указващо общия брой кораби на тези две пристанища. Има табла с числата 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. Намерете най-малката възможна стойност на n.",
+      "responseType": "written",
+      "images": [],
+      "answer": "11.",
+      "solution": "Има поне десет табла. Сборът на числата на таблата е четен, понеже всеки кораб се брои два пъти. При десет табла сборът би бил 0 + 1 + … + 9 = 45. Единадесет са достатъчни, например при брой кораби по ред 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5."
+    },
+    {
+      "id": "MZP-2012-MAIN-6-03",
+      "title": "Сбор на цифри в ребуса МАЦ и ПИС",
+      "type": "arithmetic",
+      "topic": "Цифри и разряди – сбор на цифри в ребуса МАЦ и ПИС",
+      "problemTypes": [
+        "A2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "В цифровия ребус МАЦ + ПИС = КОТЕ всяка буква съответства на различна цифра. Намерете сбора Е + Т + О.",
+      "responseType": "written",
+      "images": [],
+      "answer": "8 или 17.",
+      "solution": "Нека s = К + О + Т + Е. По модул 9 сборът на цифрите на двете събираеми дава същия остатък като s. Сборът на всички цифри е 45, следователно 2s се дели на 9, значи и s се дели на 9. К = 1 и Е + Т + О < 25, така че Е + Т + О е 8 или 17. Примерите 246 + 789 = 1035 и 432 + 657 = 1089 дават двете стойности."
+    },
+    {
+      "id": "MZP-2012-MAIN-6-04",
+      "title": "Облицоване на стена с еднакви плоскости",
+      "type": "counting",
+      "topic": "Разрязване, покриване и сгъване – облицоване на стена с еднакви плоскости",
+      "problemTypes": [
+        "C4"
+      ],
+      "isWordProblem": false,
+      "statement": "По колко различни начина можем да облицоваме стена, дълга 6 м и висока 3 м, с еднакви плоскости с размери 2 м на 1 м?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MZP-2012-MAIN-6-04.png",
+          "role": "solution",
+          "width": 438,
+          "height": 157,
+          "alt": "Трите начина за покриване на участък 3 × 2."
+        },
+        {
+          "assetId": "MZP-2012-MAIN-6-04-2.png",
+          "role": "solution",
+          "width": 482,
+          "height": 148,
+          "alt": "Двата начина за покриване на участък 3 × 4 без разрез по средата."
+        },
+        {
+          "assetId": "MZP-2012-MAIN-6-04-3.png",
+          "role": "solution",
+          "width": 302,
+          "height": 75,
+          "alt": "Горната част на първата подредба без отделен участък 3 × 2. Продължава на следващата страница."
+        },
+        {
+          "assetId": "MZP-2012-MAIN-6-04-4.png",
+          "role": "solution",
+          "width": 302,
+          "height": 113,
+          "alt": "Долната част на първата подредба, продължение от предходната страница."
+        },
+        {
+          "assetId": "MZP-2012-MAIN-6-04-5.png",
+          "role": "solution",
+          "width": 287,
+          "height": 146,
+          "alt": "Втората подредба без отделен участък 3 × 2."
+        }
+      ],
+      "answer": "41 начина.",
+      "solution": "Участък 3 × 2 се покрива по 3 начина. При разделяне на три такива участъка получаваме 3 · 3 · 3 = 27. Когато само вляво има отделен участък 3 × 2, вдясно остава 3 × 4 без разрез по средата. За него има два начина, значи общо 3 · 2 = 6. При отделен участък само вдясно получаваме още 6. Без нито един такъв разрез остават два начина. Общо 27 + 6 + 6 + 2 = 41.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MZP-2012-MAIN-6-04.png",
+            "MZP-2012-MAIN-6-04-2.png",
+            "MZP-2012-MAIN-6-04-3.png",
+            "MZP-2012-MAIN-6-04-4.png",
+            "MZP-2012-MAIN-6-04-5.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MZP-2012-MAIN-6-05",
+      "title": "Квадрат от число и число с обърнати цифри",
+      "type": "arithmetic",
+      "topic": "Цифри и разряди – квадрат от число и число с обърнати цифри",
+      "problemTypes": [
+        "A2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Вземам двуцифрено естествено число n и прибавям към него числото, получено чрез разместване на двете му цифри. Сборът е точен квадрат. Намерете всички възможни стойности на n.",
+      "responseType": "written",
+      "images": [],
+      "answer": "29, 38, 47, 56, 65, 74, 83, 92.",
+      "solution": "При цифри a и b сборът е 10a + b + 10b + a = 11(a + b). Като квадрат, делящ се на 11, той се дели и на 121. Понеже е под 200, той е 121. Необходимо и достатъчно е a + b = 11, откъдето следват осемте числа."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "MZP-2012-MAIN-2-01",
+      "paperId": "MZP-2012-MAIN-2",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "702339d5ba7b2891747707c9b2d024da567ca33843efaba3798557602218fab7"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0ee21d41c3a7d5da284b5ce8e9f6ec24f13ed42ca243cf845485cf59fedd7590"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-2-02",
+      "paperId": "MZP-2012-MAIN-2",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "702339d5ba7b2891747707c9b2d024da567ca33843efaba3798557602218fab7"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0ee21d41c3a7d5da284b5ce8e9f6ec24f13ed42ca243cf845485cf59fedd7590"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-2-03",
+      "paperId": "MZP-2012-MAIN-2",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "702339d5ba7b2891747707c9b2d024da567ca33843efaba3798557602218fab7"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0ee21d41c3a7d5da284b5ce8e9f6ec24f13ed42ca243cf845485cf59fedd7590"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-2-04",
+      "paperId": "MZP-2012-MAIN-2",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "702339d5ba7b2891747707c9b2d024da567ca33843efaba3798557602218fab7"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0ee21d41c3a7d5da284b5ce8e9f6ec24f13ed42ca243cf845485cf59fedd7590"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-2-05",
+      "paperId": "MZP-2012-MAIN-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "702339d5ba7b2891747707c9b2d024da567ca33843efaba3798557602218fab7"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0ee21d41c3a7d5da284b5ce8e9f6ec24f13ed42ca243cf845485cf59fedd7590"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Превод от английски за Българския математически архив · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-3-01",
+      "paperId": "MZP-2012-MAIN-3",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "51b1c62093cd219e074ca6da7bd4d83eb81305d072bed03067b85022a707b77b"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ae02729ef31e1546e3353945c27df4d34973e768050f5f88ae23abe7cf2f3ed6"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-3-02",
+      "paperId": "MZP-2012-MAIN-3",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "51b1c62093cd219e074ca6da7bd4d83eb81305d072bed03067b85022a707b77b"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ae02729ef31e1546e3353945c27df4d34973e768050f5f88ae23abe7cf2f3ed6"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-3-03",
+      "paperId": "MZP-2012-MAIN-3",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "51b1c62093cd219e074ca6da7bd4d83eb81305d072bed03067b85022a707b77b"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ae02729ef31e1546e3353945c27df4d34973e768050f5f88ae23abe7cf2f3ed6"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-3-04",
+      "paperId": "MZP-2012-MAIN-3",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "51b1c62093cd219e074ca6da7bd4d83eb81305d072bed03067b85022a707b77b"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ae02729ef31e1546e3353945c27df4d34973e768050f5f88ae23abe7cf2f3ed6"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-3-05",
+      "paperId": "MZP-2012-MAIN-3",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "51b1c62093cd219e074ca6da7bd4d83eb81305d072bed03067b85022a707b77b"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ae02729ef31e1546e3353945c27df4d34973e768050f5f88ae23abe7cf2f3ed6"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Превод от английски за Българския математически архив · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-4-01",
+      "paperId": "MZP-2012-MAIN-4",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1890ee3c095d405289c27dbfd5e3105d1a54211cccd94341194e5b1f7b2272e8"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa6c5634dde1840cfcd1c0f6389c5995459ba92360d9c0aade9d009c51a2e62d"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-4-02",
+      "paperId": "MZP-2012-MAIN-4",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1890ee3c095d405289c27dbfd5e3105d1a54211cccd94341194e5b1f7b2272e8"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa6c5634dde1840cfcd1c0f6389c5995459ba92360d9c0aade9d009c51a2e62d"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-4-03",
+      "paperId": "MZP-2012-MAIN-4",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1890ee3c095d405289c27dbfd5e3105d1a54211cccd94341194e5b1f7b2272e8"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa6c5634dde1840cfcd1c0f6389c5995459ba92360d9c0aade9d009c51a2e62d"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-4-04",
+      "paperId": "MZP-2012-MAIN-4",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1890ee3c095d405289c27dbfd5e3105d1a54211cccd94341194e5b1f7b2272e8"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa6c5634dde1840cfcd1c0f6389c5995459ba92360d9c0aade9d009c51a2e62d"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-4-05",
+      "paperId": "MZP-2012-MAIN-4",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1890ee3c095d405289c27dbfd5e3105d1a54211cccd94341194e5b1f7b2272e8"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa6c5634dde1840cfcd1c0f6389c5995459ba92360d9c0aade9d009c51a2e62d"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Превод от английски за Българския математически архив · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-5-01",
+      "paperId": "MZP-2012-MAIN-5",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7ac3335c8defc6ce479730e191791ea0f26201e109de120c8d22718eb75154c6"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d812c71b02b959c469e7d45a4a3001d4f29854c8020543e4b2e8531b29ebb043"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-5-02",
+      "paperId": "MZP-2012-MAIN-5",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7ac3335c8defc6ce479730e191791ea0f26201e109de120c8d22718eb75154c6"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d812c71b02b959c469e7d45a4a3001d4f29854c8020543e4b2e8531b29ebb043"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-5-03",
+      "paperId": "MZP-2012-MAIN-5",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7ac3335c8defc6ce479730e191791ea0f26201e109de120c8d22718eb75154c6"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d812c71b02b959c469e7d45a4a3001d4f29854c8020543e4b2e8531b29ebb043"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-5-04",
+      "paperId": "MZP-2012-MAIN-5",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7ac3335c8defc6ce479730e191791ea0f26201e109de120c8d22718eb75154c6"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d812c71b02b959c469e7d45a4a3001d4f29854c8020543e4b2e8531b29ebb043"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-5-05",
+      "paperId": "MZP-2012-MAIN-5",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7ac3335c8defc6ce479730e191791ea0f26201e109de120c8d22718eb75154c6"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d812c71b02b959c469e7d45a4a3001d4f29854c8020543e4b2e8531b29ebb043"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Превод от английски за Българския математически архив · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-6-01",
+      "paperId": "MZP-2012-MAIN-6",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "de0047a024cf3f9a43de362c52343b4c15fb543df95c6916de4518119c0512f1"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "23975160a207af8eb91d8d19c849a8773356b33f31487f2d3ef3d73262391c96"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-6-02",
+      "paperId": "MZP-2012-MAIN-6",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "de0047a024cf3f9a43de362c52343b4c15fb543df95c6916de4518119c0512f1"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "23975160a207af8eb91d8d19c849a8773356b33f31487f2d3ef3d73262391c96"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-6-03",
+      "paperId": "MZP-2012-MAIN-6",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "de0047a024cf3f9a43de362c52343b4c15fb543df95c6916de4518119c0512f1"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "23975160a207af8eb91d8d19c849a8773356b33f31487f2d3ef3d73262391c96"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-6-04",
+      "paperId": "MZP-2012-MAIN-6",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "de0047a024cf3f9a43de362c52343b4c15fb543df95c6916de4518119c0512f1"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "23975160a207af8eb91d8d19c849a8773356b33f31487f2d3ef3d73262391c96"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    },
+    {
+      "problemId": "MZP-2012-MAIN-6-05",
+      "paperId": "MZP-2012-MAIN-6",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "de0047a024cf3f9a43de362c52343b4c15fb543df95c6916de4518119c0512f1"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2012/6%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "23975160a207af8eb91d8d19c849a8773356b33f31487f2d3ef3d73262391c96"
+        }
+      ],
+      "credit": "ст. н. с. II ст. Ивайло Кортезов · Превод от английски за Българския математически архив · Академия 21 век · НИДЕ · ст. н. с. II ст. Ивайло Кортезов"
+    }
+  ]
+}

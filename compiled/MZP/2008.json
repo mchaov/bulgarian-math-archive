@@ -1,0 +1,688 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "MZP",
+  "year": 2008,
+  "problems": [
+    {
+      "id": "MZP-2008-MAIN-2-01",
+      "title": "Последната прочетена страница",
+      "type": "arithmetic",
+      "topic": "Скрити числа и везни – последната прочетена страница",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Мария чела книга в продължение на осем дни. Сборът от номерата на първата и втората прочетени страници бил 13. Ако всеки ден Мария е чела по шест страници, коя е последната прочетена страница?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Страница 53.",
+      "solution": "Понеже 13 − 1 = 12 и 12 : 2 = 6, първите страници са 6 и 7. За осем дни Мария е прочела 8·6 = 48 страници, затова последната е с номер 6 + 48 − 1 = 53."
+    },
+    {
+      "id": "MZP-2008-MAIN-2-02",
+      "title": "Най-кратки маршрути през една контрола",
+      "type": "counting",
+      "topic": "Маршрути – най-кратки маршрути през една контрола",
+      "problemTypes": [
+        "D1"
+      ],
+      "isWordProblem": true,
+      "statement": "В Деня на предизвикателството участниците в един пробег трябва да преминат по улиците (на долната схема улиците са черните линии), като започнат от старта (кръстовище С), преминат през междинната контрола (кръстовище М) и завършат на финала (кръстовище Ф). Колко са различните най-кратки улични маршрути, които могат да ползват състезателите?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MZP-2008-MAIN-2-02.png",
+          "role": "question",
+          "width": 765,
+          "height": 211,
+          "alt": "Улична мрежа с 4 колони и 2 реда. С е долу вляво, М е в средата на горния край, Ф е долу вдясно."
+        }
+      ],
+      "answer": "36 маршрута",
+      "solution": "От С до М се движим само нагоре или надясно. Броят на пътищата до всяко кръстовище е сборът на броевете за тези под и вляво от него. Започваме с единици по долния и левия край. За средния ред получаваме 1, 2, 3, а за горния 1, 3, 6. Значи до М има 6 най-кратки пътя. От М до Ф също са 6, общо 6·6 = 36."
+    },
+    {
+      "id": "MZP-2008-MAIN-2-03",
+      "title": "Алиса с баничка и сокче",
+      "type": "arithmetic",
+      "topic": "Числови вериги – алиса с баничка и сокче",
+      "problemTypes": [
+        "A4"
+      ],
+      "isWordProblem": true,
+      "statement": "Всеки път, когато Алиса изяждала една баничка, ставала два пъти по-висока, а когато изпивала сокче, се смалявала с 2 дециметра. Един ден тя изяла една баничка, после изпила едно сокче и височината ѝ станала 16 дециметра. Колко дециметра щеше да бъде височината на Алиса, ако беше изпила сокчето преди да хапне баничката?",
+      "responseType": "written",
+      "images": [],
+      "answer": "14 дм",
+      "solution": "Преди сокчето Алиса е била висока 16 + 2 = 18 дм, а преди баничката 18 : 2 = 9 дм. При обратния ред след сокчето тя ще бъде 9 − 2 = 7 дм, а след баничката 2·7 = 14 дм."
+    },
+    {
+      "id": "MZP-2008-MAIN-3-01",
+      "title": "Поредни страници от книга",
+      "type": "arithmetic",
+      "topic": "Скрити числа и везни – поредни страници от книга",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Мария прочела няколко поредни страници от една книга. Сборът от номерата на първата и втората от тези страници бил 35, а сборът от номерата на последните две прочетени страници бил 83. Колко страници е прочела Мария?",
+      "responseType": "written",
+      "images": [],
+      "answer": "26 страници",
+      "solution": "Първата страница е (35 − 1) : 2 = 17, а втората е 18. Предпоследната е (83 − 1) : 2 = 41 и последната е 42. Прочетените страници са 42 − 17 + 1 = 26."
+    },
+    {
+      "id": "MZP-2008-MAIN-3-02",
+      "title": "Алиса с две банички и две сокчета",
+      "type": "arithmetic",
+      "topic": "Числови вериги – алиса с две банички и две сокчета",
+      "problemTypes": [
+        "A4"
+      ],
+      "isWordProblem": true,
+      "statement": "Всеки път, когато Алиса изяждала една баничка, ставала два пъти по-висока, а когато изпивала сокче, се смалявала с 6 сантиметра. Един ден тя изяла две банички, после изпила две сокчета и височината ѝ станала 3 метра. Колко см щеше да бъде височината на Алиса, ако беше изпила първото сокче преди втората баничка?",
+      "responseType": "written",
+      "images": [],
+      "answer": "294 см",
+      "solution": "Преди двете сокчета Алиса е била висока 300 + 2·6 = 312 см, а преди втората баничка 312 : 2 = 156 см. Ако тогава изпие сокче, ще стане 150 см, след втората баничка 300 см, а след второто сокче 294 см."
+    },
+    {
+      "id": "MZP-2008-MAIN-3-03",
+      "title": "Най-кратки маршрути през две контроли",
+      "type": "counting",
+      "topic": "Маршрути – най-кратки маршрути през две контроли",
+      "problemTypes": [
+        "D1"
+      ],
+      "isWordProblem": true,
+      "statement": "В Деня на предизвикателството участниците в един пробег трябва да преминат по улиците (на долната схема улиците са черните линии), като започнат от старта (кръстовище С), преминат през първата междинна контрола (кръстовище М1), после през втората междинна контрола (кръстовище М2) и завършат на финала (кръстовище Ф). Колко са различните най-кратки улични маршрути, които могат да ползват състезателите?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MZP-2008-MAIN-3-03.png",
+          "role": "question",
+          "width": 1083,
+          "height": 189,
+          "alt": "Улична мрежа с 6 колони и 2 реда. От С долу вляво се минава през М1 горе след втората колона и М2 долу след четвъртата до Ф горе вдясно."
+        }
+      ],
+      "answer": "216 маршрута",
+      "solution": "От С до М1 се движим само нагоре или надясно. Броят на пътищата до всяко кръстовище е сборът на броевете за тези под и вляво от него. От единиците по долния и левия край получаваме 1, 2, 3 на средния ред и 1, 3, 6 на горния. Значи до М1 има 6 най-кратки маршрута. От М1 до М2 и от М2 до Ф ситуацията е същата. Общо маршрутите са 6·6·6 = 216."
+    },
+    {
+      "id": "MZP-2008-MAIN-4-01",
+      "title": "Седем залепени зара",
+      "type": "geometry",
+      "topic": "Кубчета и изгледи – седем залепени зара",
+      "problemTypes": [
+        "C5"
+      ],
+      "isWordProblem": true,
+      "statement": "Сборът от точките на срещуположните стени на правилен зар е 7.\nа) Ако залепя един над друг 7 правилни зара, какъв е най-големият възможен брой точки по повърхността на полученото тяло (включително на дъното)?\nб) Какъв ще бъде отговорът на горния въпрос, ако имаме право да залепяме една за друга само стени с еднакви числа на тях?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 110 точки. б) 105 точки.",
+      "solution": "Всяка двойка срещуположни стени има сбор 7. Страничните стени дават общо 7·7·2 = 98 точки.\nа) Избираме горната и долната открита стена с по 6 точки. Получаваме 98 + 6 + 6 = 110.\nб) При залепване на еднакви числа горните и долните стойности се редуват. Понеже заровете са нечетен брой, откритите крайни стени имат сбор 7. Общо са 98 + 7 = 105 точки."
+    },
+    {
+      "id": "MZP-2008-MAIN-4-02",
+      "title": "Щастливи трицифрени числа",
+      "type": "counting",
+      "topic": "Цифри и разряди – щастливи трицифрени числа",
+      "problemTypes": [
+        "A2",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Ще наричаме едно трицифрено число „щастливо“, ако произведението на цифрите му е 252 (което е максималният възможен сбор от точки на един отбор на Международната олимпиада по математика). Колко са всички щастливи трицифрени числа?",
+      "responseType": "written",
+      "images": [],
+      "answer": "9",
+      "solution": "Една от цифрите трябва да е 7. Произведението на другите две е 252 : 7 = 36, значи са или 9 и 4, или 6 и 6. Цифрите 7, 9 и 4 дават 6 различни числа, а 7, 6 и 6 дават 3 числа. Общо са 9."
+    },
+    {
+      "id": "MZP-2008-MAIN-4-03",
+      "title": "Топки от три цвята",
+      "type": "counting",
+      "topic": "Доказателства и стратегии – топки от три цвята",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Торба съдържа сини, червени и зелени топки. Сборът на сините и червените топки е 13. Сборът на червените и зелените топки е 19. Сборът на зелените и сините топки е 28. Колко най-малко топки трябва да извадя от торбата, без да гледам, за да съм сигурен, че сред извадените топки има:\nа) поне две едноцветни?\nб) поне три едноцветни?\nв) поне две разноцветни?\nг) топки от трите цвята?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 4. б) 7. в) 18. г) 29.",
+      "solution": "Зелените са с 19 − 13 = 6 повече от сините. Сините са (28 − 6) : 2 = 11, зелените са 17, а червените са 2.\nа) При 3 топки може да има по една от цвят. При 4 поне две са едноцветни.\nб) При 6 може да има по две от цвят. При 7 има поне три от един цвят.\nв) При 17 може всички да са зелени. При 18 има поне два цвята.\nг) При 28 може да няма червени. При 29 има и от трите цвята."
+    },
+    {
+      "id": "MZP-2008-MAIN-5-01",
+      "title": "Кайсии, ябълки и тикви",
+      "type": "algebra",
+      "topic": "Скрити числа и везни – кайсии, ябълки и тикви",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Една кайсия струва 10 стотинки, една ябълка струва един лев, а една тиква струва 10 лева. Купих 40 плода за 40 лева, като купих не само ябълки. По колко плода съм купил от всеки вид? (Намерете всички възможни решения!)",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MZP-2008-MAIN-5-01.png",
+          "role": "solution",
+          "width": 870,
+          "height": 182,
+          "alt": "Таблица с броя тикви, ябълки и кайсии във всяко от трите решения."
+        }
+      ],
+      "answer": "В реда кайсии, ябълки, тикви възможностите са (10, 29, 1), (20, 18, 2) и (30, 7, 3).",
+      "solution": "Нека плодовете са К кайсии, Я ябълки и Т тикви. Тогава К + Я + Т = 40 и К + 10Я + 100Т = 400. Изваждаме и делим на 9, за да получим Я + 11Т = 40. Тогава К = 10Т. При Т = 0 бихме купили само ябълки. Остават Т = 1, 2 или 3 и те дават трите възможности.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MZP-2008-MAIN-5-01.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MZP-2008-MAIN-5-02",
+      "title": "Щастливи номера сред 630 деца",
+      "type": "counting",
+      "topic": "Делимост и остатъци – щастливи номера сред 630 деца",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "В състезание участвали 630 деца, които получили номера от 1 до 630. Един номер се счита за щастлив, ако се дели на точно две от числата 3, 5 и 7. Колко от децата са получили щастливи номера?",
+      "responseType": "written",
+      "images": [],
+      "answer": "66"
+    },
+    {
+      "id": "MZP-2008-MAIN-5-03",
+      "title": "Най-малкият БУКЕТ от пет ЦВЕТЕ",
+      "type": "extrema",
+      "topic": "Цифри и разряди – най-малкият БУКЕТ от пет ЦВЕТЕ",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "В цифровия ребус ЦВЕТЕ + ЦВЕТЕ + ЦВЕТЕ + ЦВЕТЕ + ЦВЕТЕ = БУКЕТ на еднаквите букви съответстват еднакви цифри, а на различните букви – различни цифри. Намерете най-малкия възможен БУКЕТ.",
+      "responseType": "written",
+      "images": [],
+      "answer": "БУКЕТ = 64795.",
+      "solution": "Понеже 5·ЦВЕТЕ е петцифрено, Ц = 1. Последната цифра Т е 0 или 5. Проверяваме кога произведението на 5 с двуцифреното число ТЕ завършва на ЕТ при различни Е и Т. Получаваме Е = 9 и Т = 5, откъдето К = 7. Ребусът става 5·1В959 = БУ795. При В = 0 или 1 получаваме Б = 5, което съвпада с Т. Най-малката подходяща цифра е В = 2 и тогава 5·12959 = 64795."
+    },
+    {
+      "id": "MZP-2008-MAIN-6-01",
+      "title": "Двуцифрени числа с шест делителя",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – двуцифрени числа с шест делителя",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички двуцифрени числа, които имат точно по шест различни естествени делителя.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MZP-2008-MAIN-6-01.png",
+          "role": "solution",
+          "width": 1402,
+          "height": 221,
+          "alt": "Редовете съдържат стойностите 4, 9, 25 и 49 на p², а колоните съответстват на простите множители q. Показани са 15 двуцифрени произведения."
+        }
+      ],
+      "answer": "12, 18, 20, 28, 32, 44, 45, 50, 52, 63, 68, 75, 76, 92, 98 и 99.",
+      "solution": "За да има шест различни делителя, числото трябва да е от вида p⁵ или p²q за различни прости числа p и q. Единствената двуцифрена пета степен на просто число е 2⁵ = 32. Във втория случай p² може да е 4, 9, 25 или 49. При умножение по подходящите прости числа q ≤ 23, различни от p, таблицата дава още 15 числа. Общо са 16.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MZP-2008-MAIN-6-01.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MZP-2008-MAIN-6-02",
+      "title": "Щастливи номера сред 840 деца",
+      "type": "counting",
+      "topic": "Делимост и остатъци – щастливи номера сред 840 деца",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "В състезание участвали 840 деца, които получили номера от 1 до 840. Един номер се счита за щастлив, ако се дели на точно едно от числата 3, 5 или 7. Колко от децата са получили щастливи номера?",
+      "responseType": "written",
+      "images": [],
+      "answer": "336"
+    },
+    {
+      "id": "MZP-2008-MAIN-6-03",
+      "title": "Най-големият БУКЕТ от пет ЦВЕТЕ",
+      "type": "extrema",
+      "topic": "Цифри и разряди – най-големият БУКЕТ от пет ЦВЕТЕ",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "В цифровия ребус ЦВЕТЕ + ЦВЕТЕ + ЦВЕТЕ + ЦВЕТЕ + ЦВЕТЕ = БУКЕТ на еднаквите букви съответстват еднакви цифри, а на различните букви – различни цифри. Намерете най-големия възможен БУКЕТ.",
+      "responseType": "written",
+      "images": [],
+      "answer": "БУКЕТ = 84795.",
+      "solution": "Понеже 5·ЦВЕТЕ е петцифрено, Ц = 1. Последната цифра Т е 0 или 5. Проверяваме кога произведението на 5 с двуцифреното число ТЕ завършва на ЕТ при различни Е и Т. Получаваме Е = 9 и Т = 5, откъдето К = 7. Ребусът става 5·1В959 = БУ795. При В = 9 или 8 ще получим Б = 9, което съвпада с Е. Цифрата 7 вече съответства на К. Най-голямата възможност е В = 6 и тогава 5·16959 = 84795."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "MZP-2008-MAIN-2-01",
+      "paperId": "MZP-2008-MAIN-2",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ded58400a152d380c8348e7aa19ff0bc33398d45c70c145fcb92b6cfbcdfc95b"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "29a5e47b9b00b1569a8fba54f6965b24d5aaf11b7db8922c91b3c32379217b2d"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2008-MAIN-2-02",
+      "paperId": "MZP-2008-MAIN-2",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ded58400a152d380c8348e7aa19ff0bc33398d45c70c145fcb92b6cfbcdfc95b"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "29a5e47b9b00b1569a8fba54f6965b24d5aaf11b7db8922c91b3c32379217b2d"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2008-MAIN-2-03",
+      "paperId": "MZP-2008-MAIN-2",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ded58400a152d380c8348e7aa19ff0bc33398d45c70c145fcb92b6cfbcdfc95b"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "29a5e47b9b00b1569a8fba54f6965b24d5aaf11b7db8922c91b3c32379217b2d"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2008-MAIN-3-01",
+      "paperId": "MZP-2008-MAIN-3",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b7012264fc1bb9a033e5e0c337314406d0f04372cecf3a08e586d084903ee6c6"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "514b256fb46b67e4e71d84d4ae955044ae60ba6c6c6bff8674dffe33ac925311"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2008-MAIN-3-02",
+      "paperId": "MZP-2008-MAIN-3",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b7012264fc1bb9a033e5e0c337314406d0f04372cecf3a08e586d084903ee6c6"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "514b256fb46b67e4e71d84d4ae955044ae60ba6c6c6bff8674dffe33ac925311"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2008-MAIN-3-03",
+      "paperId": "MZP-2008-MAIN-3",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b7012264fc1bb9a033e5e0c337314406d0f04372cecf3a08e586d084903ee6c6"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "514b256fb46b67e4e71d84d4ae955044ae60ba6c6c6bff8674dffe33ac925311"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2008-MAIN-4-01",
+      "paperId": "MZP-2008-MAIN-4",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fb8c4ec18e7c465c335de27ea71bfd503a3c43b1cfe9058af79aa54402e990cc"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "336e07f233cb821969fd3e64bc9ddba19f765dbcd50296ccd20fc6f8a25801e8"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2008-MAIN-4-02",
+      "paperId": "MZP-2008-MAIN-4",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fb8c4ec18e7c465c335de27ea71bfd503a3c43b1cfe9058af79aa54402e990cc"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "336e07f233cb821969fd3e64bc9ddba19f765dbcd50296ccd20fc6f8a25801e8"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2008-MAIN-4-03",
+      "paperId": "MZP-2008-MAIN-4",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fb8c4ec18e7c465c335de27ea71bfd503a3c43b1cfe9058af79aa54402e990cc"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "336e07f233cb821969fd3e64bc9ddba19f765dbcd50296ccd20fc6f8a25801e8"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2008-MAIN-5-01",
+      "paperId": "MZP-2008-MAIN-5",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5e124b3461520b151948cb5cfd3d05ea6a03d8d1d28c4e21e478b9f0bc805504"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e76a3f019bbd51315e59a919aaed77e56812e90e0a1dbe1b4d8592165908b9e6"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2008-MAIN-5-02",
+      "paperId": "MZP-2008-MAIN-5",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5e124b3461520b151948cb5cfd3d05ea6a03d8d1d28c4e21e478b9f0bc805504"
+        },
+        {
+          "label": "Официален ключ, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "e76a3f019bbd51315e59a919aaed77e56812e90e0a1dbe1b4d8592165908b9e6"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2008-MAIN-5-03",
+      "paperId": "MZP-2008-MAIN-5",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5e124b3461520b151948cb5cfd3d05ea6a03d8d1d28c4e21e478b9f0bc805504"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e76a3f019bbd51315e59a919aaed77e56812e90e0a1dbe1b4d8592165908b9e6"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2008-MAIN-6-01",
+      "paperId": "MZP-2008-MAIN-6",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "447ff5e9b5a6199438c06be050bdafa91addb6ede7a9ffe6b5b404b75ee1b782"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6e98cd401f0742718dabca0fae1cfb7a17010cdc234f89dbe47f618f8bcb78a3"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2008-MAIN-6-02",
+      "paperId": "MZP-2008-MAIN-6",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "447ff5e9b5a6199438c06be050bdafa91addb6ede7a9ffe6b5b404b75ee1b782"
+        },
+        {
+          "label": "Официален ключ, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "6e98cd401f0742718dabca0fae1cfb7a17010cdc234f89dbe47f618f8bcb78a3"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2008-MAIN-6-03",
+      "paperId": "MZP-2008-MAIN-6",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "447ff5e9b5a6199438c06be050bdafa91addb6ede7a9ffe6b5b404b75ee1b782"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2008/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6e98cd401f0742718dabca0fae1cfb7a17010cdc234f89dbe47f618f8bcb78a3"
+        }
+      ]
+    }
+  ]
+}

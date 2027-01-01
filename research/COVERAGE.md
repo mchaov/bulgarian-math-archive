@@ -42,7 +42,7 @@ Select the competition for the research brief or the paper count for its registe
 | [IGO · Иранска олимпиада по геометрия (IGO)](competitions/IGO.md) | active | [35](../sources/papers/IGO.json) | 2014–2025 | 172 | 3 | 0 | 0 | 0 | — |
 | [MB · Конкурс „Минко Балкански“](competitions/MB.md) | active | [28](../sources/papers/MB.json) | 1998–2025 | 120 | 0 | 0 | 0 | 0 | — |
 | [JBMO · Младежка Балканиада по математика](competitions/JBMO.md) | active | [47](../sources/papers/JBMO.json) | 2007–2014, 2016, 2018–2026 | 172 | 0 | 0 | 0 | 5 | — |
-| [MZP · Математически звезди](competitions/MZP.md) | active | [0](../sources/papers/MZP.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [MZP · Математически звезди](competitions/MZP.md) | active | [135](../sources/papers/MZP.json) | 2005–2008, 2010–2013, 2017–2021 | 674 | 18 | 2 | 0 | 43 | — |
 
 ## Collections
 
@@ -51,12 +51,12 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | ID | Collection | Distinct problems |
 | ---: | --- | ---: |
 | 1 | Първи клас | 2,245 |
-| 2 | Втори клас | 3,775 |
-| 3 | Трети клас | 4,982 |
-| 4 | Четвърти клас | 5,792 |
-| 5 | Пети клас | 5,337 |
-| 6 | Шести клас | 5,255 |
-| 7 | Седми клас | 6,012 |
+| 2 | Втори клас | 3,812 |
+| 3 | Трети клас | 5,118 |
+| 4 | Четвърти клас | 5,917 |
+| 5 | Пети клас | 5,484 |
+| 6 | Шести клас | 5,403 |
+| 7 | Седми клас | 6,111 |
 | 8 | Осми клас | 4,895 |
 | 9 | Девети клас | 4,636 |
 | 10 | Десети клас | 4,442 |
@@ -74,4 +74,4 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 22 | Иранска олимпиада по геометрия · напреднало ниво (Advanced) | 60 |
 | 23 | Младежка Балканиада по математика | 172 |
 
-58,524 problem and collection pairs across 23 collections.
+59,216 problem and collection pairs across 23 collections.

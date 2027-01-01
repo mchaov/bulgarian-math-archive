@@ -1,0 +1,766 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "MZP",
+  "year": 2006,
+  "problems": [
+    {
+      "id": "MZP-2006-MAIN-2-01",
+      "title": "Годините на три момичета и Гошо",
+      "type": "arithmetic",
+      "topic": "Скрити числа и везни – годините на три момичета и Гошо",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Сборът на годините на Ани, Деси и Силвия е 38 години.\nа) Какъв ще е сборът от годините им след 5 години?\nб) Когато се родил Гошо, Ани била на седем години, Деси на 10 години, а Силвия на 12 години. На колко години е Гошо сега? А Ани?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 53 години. б) Гошо е на 3 години, а Ани на 10.",
+      "solution": "а) След пет години сборът ще е 38 + 5 + 5 + 5 = 53.\nб) При раждането на Гошо сборът е бил 7 + 10 + 12 = 29, с 9 по-малко от сега. Всяка година той се увеличава с 3. Изминали са 9 : 3 = 3 години, значи Гошо е на 3 години, а Ани на 7 + 3 = 10."
+    },
+    {
+      "id": "MZP-2006-MAIN-2-02",
+      "title": "Два бонбона от торба с три вкуса",
+      "type": "counting",
+      "topic": "Доказателства и стратегии – два бонбона от торба с три вкуса",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "В торба има 5 шоколадови, 6 ментови и 7 ягодови бонбона. Колко най-малко бонбони трябва да се извадят, за да е сигурно, че сред тях има:\nа) поне два еднакви?\nб) поне два различни?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 4 бонбона. б) 8 бонбона.",
+      "solution": "а) При три може да има по един от всеки вид, но при четири поне два са еднакви.\nб) Седем бонбона може да са само ягодови, докато при осем непременно има поне два различни."
+    },
+    {
+      "id": "MZP-2006-MAIN-2-03",
+      "title": "Седем футболни мача",
+      "type": "logic",
+      "topic": "Логически изводи – седем футболни мача",
+      "problemTypes": [
+        "B4"
+      ],
+      "isWordProblem": true,
+      "statement": "Футболен отбор спечелил 14 точки в седем мача (за победа се дават по три точки, за равенство по една, а за загуба – нула точки.)\nа) Колко са били победите, равенствата и загубите на този отбор?\nб) Определете резултатите от всички мачове на този отбор, ако той е вкарал общо 4 гола и е получил три гола в своята врата. Обяснете защо получените от вас резултати са единствените възможни.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 4 победи, 2 равенства и 1 загуба. б) Четири пъти 1:0, два пъти 0:0 и веднъж 0:3.",
+      "solution": "а) С най-много 3 победи отборът би получил най-много 9 + 4 = 13 точки, а с 5 или повече би имал поне 15 точки. Значи победите са 4, равенствата са 14 − 4·3 = 2 и остава 1 загуба.\nб) Всяка победа изисква поне един отбелязан гол. Четирите гола стигат точно за четири победи с 1:0. Равенствата са 0:0, а трите получени гола са в мача, загубен с 0:3."
+    },
+    {
+      "id": "MZP-2006-MAIN-3-01",
+      "title": "Три бонбона от торба с три вкуса",
+      "type": "counting",
+      "topic": "Доказателства и стратегии – три бонбона от торба с три вкуса",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "В торба има 7 шоколадови, 8 ментови и 9 ягодови бонбона. Колко най-малко бонбони трябва да се извадят, за да е сигурно, че сред тях има:\nа) поне три еднакви?\nб) поне три различни?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 7 бонбона. б) 18 бонбона.",
+      "solution": "а) При шест може да има по два от всеки вид. При седем поне три са от един вид.\nб) Може първите 17 да са само ягодови и ментови. При 18 непременно има и от трите вида."
+    },
+    {
+      "id": "MZP-2006-MAIN-3-02",
+      "title": "Ръкостискания на гости",
+      "type": "logic",
+      "topic": "Графи и мрежи – ръкостискания на гости",
+      "problemTypes": [
+        "D5"
+      ],
+      "isWordProblem": true,
+      "statement": "Отидох с жена ми на гости, където освен нас имаше още две съпружески двойки. Някои от нас се ръкуваха, но никой не се ръкува със себе си, нито със жена си. Никои двама не се ръкуваха помежду си повече от веднъж. Попитах всеки от присъстващите колко ръце е стиснал и получих 5 различни отговора. (Никой не е излъгал.)\nа) Колко ръце е стиснала жена ми?\nб) Колко ръце стиснах аз?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 2 ръце. б) 2 ръце.",
+      "solution": "Възможните отговори са 0, 1, 2, 3 и 4. Човекът с 4 се е ръкувал с всички освен със съпруга или съпругата си, следователно 4 и 0 са семейство. Далият отговор 1 се е ръкувал само с 4. Този с отговор 3 няма как да е стиснал ръка на 1, затова 3 и 1 са другото семейство. Остава отговорът 2 за жена ми. Аз съм се ръкувал с далите отговори 4 и 3, т.е. също с двама."
+    },
+    {
+      "id": "MZP-2006-MAIN-3-03",
+      "title": "Таблица с равни сборове",
+      "type": "logic",
+      "topic": "Логически таблици и подреждане – таблица с равни сборове",
+      "problemTypes": [
+        "B3"
+      ],
+      "isWordProblem": false,
+      "statement": "В празните полета на долната таблица да се поставят шест числа, така че сборът по всеки ред, всеки стълб и по двата диагонала да е едно и също число.\nРедове на таблицата (□, □, □), (□, 21, 13), (25, □, □).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MZP-2006-MAIN-3-03.png",
+          "role": "question",
+          "width": 239,
+          "height": 149,
+          "alt": "Таблица 3 × 3 с 21 в центъра, 13 вдясно от него и 25 долу вляво."
+        },
+        {
+          "assetId": "MZP-2006-MAIN-3-03-2.png",
+          "role": "solution",
+          "width": 227,
+          "height": 144,
+          "alt": "Празните полета са означени с буквите a, b, c, d, e и f."
+        },
+        {
+          "assetId": "MZP-2006-MAIN-3-03-3.png",
+          "role": "solution",
+          "width": 228,
+          "height": 145,
+          "alt": "Попълнената таблица с равни сборове 63 по редове, стълбове и диагонали."
+        }
+      ],
+      "answer": "По редове (9, 37, 17), (29, 21, 13), (25, 5, 33).",
+      "solution": "Нека горе вляво е a, а долу вдясно f. От равните сборове в първия стълб и втория ред получаваме a + 25 = 21 + 13, т.е. a = 9. Сравняваме третия стълб с другия диагонал и получаваме 13 + f = 25 + 21, т.е. f = 33. Общият сбор е 9 + 21 + 33 = 63. Допълваме празните полета до 63.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MZP-2006-MAIN-3-03-2.png",
+            "MZP-2006-MAIN-3-03-3.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MZP-2006-MAIN-4-01",
+      "title": "Бели стени на кубчета",
+      "type": "geometry",
+      "topic": "Кубчета и изгледи – бели стени на кубчета",
+      "problemTypes": [
+        "C5"
+      ],
+      "isWordProblem": false,
+      "statement": "Куб е съставен от 1000 еднакви бели кубчета. После шестте стени на големия куб са оцветени в синьо. Колко от малките кубчета имат точно:\nа) 3 бели стени?\nб) 4 бели стени?\nв) 5 бели стени?\nг) 6 бели стени?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 8. б) 96. в) 384. г) 512.",
+      "solution": "Кубът има 10 × 10 × 10 малки кубчета.\nа) Три бели стени имат осемте ъглови кубчета.\nб) По всеки от 12-те ръба между върховете са 8 кубчета с четири бели стени, общо 8·12 = 96.\nв) За всяка от шестте стени остават по 8·8 кубчета с пет бели стени, общо 64·6 = 384.\nг) Вътрешните 8·8·8 = 512 кубчета имат шест бели стени."
+    },
+    {
+      "id": "MZP-2006-MAIN-4-02",
+      "title": "Два кораба между пристанища",
+      "type": "measurement",
+      "topic": "Скрити числа и везни – два кораба между пристанища",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "От две пристанища А и Б, намиращи се на разстояние 180 км едно от друго, едновременно тръгнали един срещу друг два кораба. Корабът от А се движел с 12 км/ч по-бързо от кораба от Б.\nа) Корабите се разминали след три часа. Намерете скоростите им, както и на какво разстояние от А е станала срещата.\nб) Ако всеки от корабите се движеше с 15 км/ч по-бързо, отколкото в (а), на какво разстояние от А щеше да стане срещата?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 36 км/ч от А и 24 км/ч от Б. Срещата е на 108 км от А. б) На 102 км от А.",
+      "solution": "а) Нека x км/ч е скоростта на по-бавния кораб. От 3x + 3(x + 12) = 180 намираме x = 24. Скоростта на другия кораб е 36 км/ч, затова разстоянието от А е 3·36 = 108 км.\nб) При скорости 39 и 51 км/ч двата кораба се срещат след 180 : (39 + 51) = 2 часа. Разстоянието от А е 2·51 = 102 км."
+    },
+    {
+      "id": "MZP-2006-MAIN-4-03",
+      "title": "Произведения от буквите на ЗВЕЗДИ и ПЛОВДИВ",
+      "type": "arithmetic",
+      "topic": "Цифри и разряди – произведения от буквите на ЗВЕЗДИ и ПЛОВДИВ",
+      "problemTypes": [
+        "A2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "В ребуса З·В·Е·З·Д·И = П·Л·О·В·Д·И·В на еднаквите букви съответстват еднакви цифри, а на различните букви съответстват различни цифри, като никоя не съответства на цифрата 0, нито на 2. (Внимание: буквата З може и да не съответства на цифрата 3!) Точките са знаци за умножение. Да се определи сбора Д+И+Е+З.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Д + И + Е + З = 25.",
+      "solution": "Съкращаваме Д, И и по едно В. Остава З·Е·З = П·Л·О·В. Цифрите 5 и 7 не могат да участват в него, защото съответният прост делител няма да се среща от двете страни. Значи Д и И са 5 и 7. Произведението на останалите шест цифри е 1·3·4·6·8·9 = 72². С допълнителния множител З трябва отново да получим квадрат, затова З е 1, 4 или 9. При З = 1 лявата страна е твърде малка, а при З = 9 в нея има повече множители 3. При З = 4 за равенство трябва Е = 9. Например 4·1·9·4·5·7 = 3·6·8·1·5·7·1. Сборът е 5 + 7 + 9 + 4 = 25."
+    },
+    {
+      "id": "MZP-2006-MAIN-5-01",
+      "title": "Теглилки върху едно или две блюда",
+      "type": "measurement",
+      "topic": "Доказателства и стратегии – теглилки върху едно или две блюда",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "а) Ако разполагате с теглилки от 8, 4, 2 и 1 кг (по една от вид), покажете как можете да претеглите всевъзможните товари от 1 до 15 кг. В това подусловие товарът трябва да се слага на едното блюдо, а теглилките на другото. Например за товар от 11 кг запишете 11 = 8 + 2 + 1, за товар от 4 кг запишете 4 = 4 и по подобен начин запишете представяне за всеки товар от 1 кг до 15 кг.\nб) Ако разполагате с теглилки по 27, 9, 3 и 1 кг (по една от вид), покажете как можете да претеглите всевъзможните товари от 1 до 40 кг. В това подусловие имате пълна свобода.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Всички товари от 1 до 15 кг. б) Всички товари от 1 до 40 кг, като теглилките може да се разпределят между двете блюда.",
+      "solution": "а) 1 = 1, 2 = 2, 3 = 2 + 1, 4 = 4, 5 = 4 + 1, 6 = 4 + 2, 7 = 4 + 2 + 1, 8 = 8, 9 = 8 + 1, 10 = 8 + 2, 11 = 8 + 2 + 1, 12 = 8 + 4, 13 = 8 + 4 + 1, 14 = 8 + 4 + 2, 15 = 8 + 4 + 2 + 1.\nб) С минус означаваме теглилка на блюдото с товара. Имаме 1 = 1, 2 = 3 − 1, 3 = 3, 4 = 3 + 1, 5 = 9 − 3 − 1, 6 = 9 − 3, 7 = 9 − 3 + 1, 8 = 9 − 1, 9 = 9, 10 = 9 + 1, 11 = 9 + 3 − 1, 12 = 9 + 3, 13 = 9 + 3 + 1. За всеки товар от 14 до 40 кг използваме 27 кг плюс или минус разликата до него. Тя не надхвърля 13 кг и вече можем да я представим. При товар 27 кг използваме само тази теглилка."
+    },
+    {
+      "id": "MZP-2006-MAIN-5-02",
+      "title": "Игра със знаци и делимост на пет",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – игра със знаци и делимост на пет",
+      "problemTypes": [
+        "B5",
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "На дъската е написано: 50*4*3*2*1. Ани и Боби играят следната игра, като първа на ход е Ани, после Боби, после пак Ани, пак Боби и т.н. Този, който е на ход, изтрива една от звездичките и я заменя с + (плюс) или − (минус). Ако полученият накрая (след четири хода) резултат се дели на 5, печели Боби; в противен случай печели Ани. Кой от двамата ще спечели при разумна игра и как?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Боби печели.",
+      "solution": "Групираме 4 и 1, както и 3 и 2. Когато Ани постави знак пред число, Боби слага същия знак пред другото число в двойката. Всяка двойка променя 50 с +5 или −5, затова крайният резултат се дели на 5."
+    },
+    {
+      "id": "MZP-2006-MAIN-5-03",
+      "title": "Девет квадрата с равни сборове",
+      "type": "logic",
+      "topic": "Логически таблици и подреждане – девет квадрата с равни сборове",
+      "problemTypes": [
+        "B3"
+      ],
+      "isWordProblem": false,
+      "statement": "Квадрат е съставен от 16 малки квадратчета.\nа) Запишете цифрите 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3 в малките квадратчета, така че във всеки от деветте квадрата с размери 2 × 2 сборът от числата да е еднакъв.\nб) Запишете цифрите 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7 в малките квадратчета, така че във всеки от деветте квадрата с размери 2 × 2 сборът от числата да е еднакъв.\nв) Запишете целите числа от 0 до 15 в малките квадратчета, така че във всеки от деветте квадрата с размери 2 × 2 сборът от числата да е еднакъв.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MZP-2006-MAIN-5-03.png",
+          "role": "solution",
+          "width": 219,
+          "height": 177,
+          "alt": "Примерна таблица за а) с четири копия на всяка цифра от 0 до 3."
+        },
+        {
+          "assetId": "MZP-2006-MAIN-5-03-2.png",
+          "role": "solution",
+          "width": 217,
+          "height": 177,
+          "alt": "Таблицата за б) след прибавяне на 4 във втория и четвъртия стълб."
+        },
+        {
+          "assetId": "MZP-2006-MAIN-5-03-3.png",
+          "role": "solution",
+          "width": 273,
+          "height": 177,
+          "alt": "Таблицата за в) с всички числа от 0 до 15."
+        }
+      ],
+      "answer": "Пример за а) по редове (0, 1, 2, 3), (2, 3, 0, 1), (1, 0, 3, 2), (3, 2, 1, 0). За б) добавяме 4 във втория и четвъртия стълб. За в) към б) добавяме 8 във втория и четвъртия ред.",
+      "solution": "В първата таблица всяко квадратче 2 × 2 съдържа 0, 1, 2 и 3 и има сбор 6. Във всеки такъв квадрат точно два записа са във втория или четвъртия стълб. Добавянето на 4 към тях увеличава всеки сбор с 8 до 14. Аналогично добавянето на 8 във втория и четвъртия ред увеличава всеки сбор с 16 до 30 и дава числата от 0 до 15 по веднъж.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MZP-2006-MAIN-5-03.png",
+            "MZP-2006-MAIN-5-03-2.png",
+            "MZP-2006-MAIN-5-03-3.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MZP-2006-MAIN-6-01",
+      "title": "Лице и успоредник в координатна система",
+      "type": "geometry",
+      "topic": "Координати и вектори – лице и успоредник в координатна система",
+      "problemTypes": [
+        "C7",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "В правоъгълна координатна система са дадени точките O(0; 0), A(3; 1), B(2; −1) и C(0; 5).\nа) Да се намери лицето на четириъгълника OBAC (в кв.ед.).\nб) Да се намерят координатите на точка D, така че ODAC да бъде успоредник.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 10 кв. ед. б) D(3; −4).",
+      "solution": "а) Правоъгълникът с върхове C, E(0; −1), F(3; −1) и G(3; 5) има лице 3·6 = 18 кв. ед. Изваждаме △OBE и △BFA с лица по 1 кв. ед. и △CAG с лице 6 кв. ед. Остават 18 − 1 − 1 − 6 = 10 кв. ед.\nб) Отсечката DA трябва да е равна и успоредна на OC, затова D е на 5 единици под A, т.е. D(3; −4)."
+    },
+    {
+      "id": "MZP-2006-MAIN-6-02",
+      "title": "Боядисване на ограда",
+      "type": "measurement",
+      "topic": "Дроби, отношения и проценти – боядисване на ограда",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": true,
+      "statement": "Кирил и Ели боядисват ограда, съставена от еднакви дъски. Кирил има бяла боя и би могъл да боядиса сам цялата ограда за 6 часа. Ели има розова боя и би могла да боядиса сама цялата ограда за 9 часа. Ели започнала работа в 7:00 часа, а малко по-късно Кирил се присъединил към нея. Точно в 11:00 часа същата сутрин оградата била боядисана.\nа) Кога е започнал работа Кирил?\nб) Колко от дъските са боядисани розови, ако белите са 65?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) В 7:40 часа. б) 52 розови дъски.",
+      "solution": "а) За 4 часа Ели е боядисала 4/9 от оградата, а Кирил останалите 5/9. За това на Кирил са необходими (5/9) : (1/6) = 10/3 часа, т.е. 3 часа и 20 минути. Започнал е в 7:40 часа.\nб) Отношението на белите към розовите дъски е 5 : 4. Следователно розовите са 65·4/5 = 52."
+    },
+    {
+      "id": "MZP-2006-MAIN-6-03",
+      "title": "Знаци в квадратна таблица",
+      "type": "logic",
+      "topic": "Логически таблици и подреждане – знаци в квадратна таблица",
+      "problemTypes": [
+        "B3"
+      ],
+      "isWordProblem": false,
+      "statement": "В шест от полетата на квадратна таблица 4 × 4 поставете числото 1, а в останалите десет поставете числото −1 по такъв начин, че произведението на числата по всеки ред да е 1, по всеки стълб да е 1 и по двата диагонала пак да бъде равно на 1.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MZP-2006-MAIN-6-03.png",
+          "role": "solution",
+          "width": 339,
+          "height": 193,
+          "alt": "Примерно попълване на таблицата 4 × 4 с шест единици и десет числа −1."
+        }
+      ],
+      "answer": "Един пример по редове е (−1, −1, −1, −1), (−1, −1, 1, 1), (−1, 1, −1, 1), (−1, 1, 1, −1).",
+      "solution": "В първия ред и първия стълб поставяме само −1. Поставяме −1 и по главния диагонал. В останалите шест полета записваме 1. Във всеки ред, стълб и диагонал има четен брой отрицателни числа, така че произведението е 1.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MZP-2006-MAIN-6-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MZP-2006-MAIN-6-04",
+      "title": "Игра със знаци и делимост на седем",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – игра със знаци и делимост на седем",
+      "problemTypes": [
+        "B5",
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "На дъската е написано: 70*6*5*4*3*2*1. Ани и Боби играят следната игра, като първа на ход е Ани, после Боби, после пак Ани, пак Боби и т.н. Този, който е на ход, изтрива една от звездичките и я заменя с + (плюс) или − (минус). Ако полученият накрая (след шест хода) резултат се дели на 7, печели Боби; в противен случай печели Ани. Кой от двамата ще спечели при разумна игра и как?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Боби печели.",
+      "solution": "Боби групира 6 и 1, 5 и 2, 4 и 3. Когато Ани постави знак пред едното число от двойката, той поставя същия знак пред другото. Всяка двойка променя 70 с +7 или −7, така че резултатът се дели на 7."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "MZP-2006-MAIN-2-01",
+      "paperId": "MZP-2006-MAIN-2",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a5a1ad227dadc561f7c4c8da8eac6b51b21bcc91359253a7bf08c66197a006a0"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4adbcfc86e9b747ff686dddde6d475534d9f733e7e8f45ed1d438c0ecf133845"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2006-MAIN-2-02",
+      "paperId": "MZP-2006-MAIN-2",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a5a1ad227dadc561f7c4c8da8eac6b51b21bcc91359253a7bf08c66197a006a0"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4adbcfc86e9b747ff686dddde6d475534d9f733e7e8f45ed1d438c0ecf133845"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2006-MAIN-2-03",
+      "paperId": "MZP-2006-MAIN-2",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a5a1ad227dadc561f7c4c8da8eac6b51b21bcc91359253a7bf08c66197a006a0"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4adbcfc86e9b747ff686dddde6d475534d9f733e7e8f45ed1d438c0ecf133845"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2006-MAIN-3-01",
+      "paperId": "MZP-2006-MAIN-3",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "96590bc2c1edaeffe55d7bebe7ce76af36aae5a5af6d0c034d7707efff6d563c"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "230b215bddce6d5ebe10a5c80aa12ecd9716d7239caf76f4d85bb3bcf8d1f30f"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2006-MAIN-3-02",
+      "paperId": "MZP-2006-MAIN-3",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "96590bc2c1edaeffe55d7bebe7ce76af36aae5a5af6d0c034d7707efff6d563c"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "230b215bddce6d5ebe10a5c80aa12ecd9716d7239caf76f4d85bb3bcf8d1f30f"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2006-MAIN-3-03",
+      "paperId": "MZP-2006-MAIN-3",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "96590bc2c1edaeffe55d7bebe7ce76af36aae5a5af6d0c034d7707efff6d563c"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "230b215bddce6d5ebe10a5c80aa12ecd9716d7239caf76f4d85bb3bcf8d1f30f"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2006-MAIN-4-01",
+      "paperId": "MZP-2006-MAIN-4",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "eb4c83b20dfd60c396a7c776d5e289e8555eba4c460c84d6305ec1943df03fac"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5acde46fafa2eaa07dd2fe4ff26f57f7ab314ff4de8920a5fff98c9ec4a2fd13"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2006-MAIN-4-02",
+      "paperId": "MZP-2006-MAIN-4",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "eb4c83b20dfd60c396a7c776d5e289e8555eba4c460c84d6305ec1943df03fac"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5acde46fafa2eaa07dd2fe4ff26f57f7ab314ff4de8920a5fff98c9ec4a2fd13"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2006-MAIN-4-03",
+      "paperId": "MZP-2006-MAIN-4",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "eb4c83b20dfd60c396a7c776d5e289e8555eba4c460c84d6305ec1943df03fac"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5acde46fafa2eaa07dd2fe4ff26f57f7ab314ff4de8920a5fff98c9ec4a2fd13"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2006-MAIN-5-01",
+      "paperId": "MZP-2006-MAIN-5",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6615e35ecb7524a96ed97149aa9e340ad04d65968dd52c868edb390cc8bdb163"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "50a321b223c66e0ee6748ae567645e3ac2a663a504600bb7f802a8023f4c5b7d"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2006-MAIN-5-02",
+      "paperId": "MZP-2006-MAIN-5",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6615e35ecb7524a96ed97149aa9e340ad04d65968dd52c868edb390cc8bdb163"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "50a321b223c66e0ee6748ae567645e3ac2a663a504600bb7f802a8023f4c5b7d"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2006-MAIN-5-03",
+      "paperId": "MZP-2006-MAIN-5",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6615e35ecb7524a96ed97149aa9e340ad04d65968dd52c868edb390cc8bdb163"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "50a321b223c66e0ee6748ae567645e3ac2a663a504600bb7f802a8023f4c5b7d"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2006-MAIN-6-01",
+      "paperId": "MZP-2006-MAIN-6",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9ef82ed886e5509f0db3f52422a7812bbc378388f42e93ffe5a29d2217ca4db"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a13106674bf9c29e1fa3776fade4572dc9d6897fca374e61035b0b1a3569a9c9"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2006-MAIN-6-02",
+      "paperId": "MZP-2006-MAIN-6",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9ef82ed886e5509f0db3f52422a7812bbc378388f42e93ffe5a29d2217ca4db"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a13106674bf9c29e1fa3776fade4572dc9d6897fca374e61035b0b1a3569a9c9"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2006-MAIN-6-03",
+      "paperId": "MZP-2006-MAIN-6",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9ef82ed886e5509f0db3f52422a7812bbc378388f42e93ffe5a29d2217ca4db"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a13106674bf9c29e1fa3776fade4572dc9d6897fca374e61035b0b1a3569a9c9"
+        }
+      ]
+    },
+    {
+      "problemId": "MZP-2006-MAIN-6-04",
+      "paperId": "MZP-2006-MAIN-6",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a9ef82ed886e5509f0db3f52422a7812bbc378388f42e93ffe5a29d2217ca4db"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/MZP/All/2006/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a13106674bf9c29e1fa3776fade4572dc9d6897fca374e61035b0b1a3569a9c9"
+        }
+      ]
+    }
+  ]
+}
