@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 660 papers and 6,095 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 51 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 52 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -75,6 +75,7 @@ The [review queue](tracking.json) contains 660 papers and 6,095 known positions.
 - TD · initial check · <https://klasirane.com/competitions/TD/All>
 - MST · initial check · <https://klasirane.com/competitions/MST/All>
 - PIT · initial check · <https://klasirane.com/competitions/PIT/All>
+- REB · initial check · <https://klasirane.com/competitions/REB/All>
 
 ## Queued documents
 
@@ -84,6 +85,69 @@ The [review queue](tracking.json) contains 660 papers and 6,095 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
+- REB · 2025 · MAIN · <https://klasirane.com/api/competitions/REB/All/2025/1%20%D0%BA%D0%BB/probs>
+- REB · 2025 · MAIN · <https://klasirane.com/api/competitions/REB/All/2025/1%20%D0%BA%D0%BB/sol>
+- REB · 2025 · MAIN · <https://klasirane.com/api/competitions/REB/All/2025/2%20%D0%BA%D0%BB/probs>
+- REB · 2025 · MAIN · <https://klasirane.com/api/competitions/REB/All/2025/2%20%D0%BA%D0%BB/sol>
+- REB · 2025 · MAIN · <https://klasirane.com/api/competitions/REB/All/2025/3%20%D0%BA%D0%BB/probs>
+- REB · 2025 · MAIN · <https://klasirane.com/api/competitions/REB/All/2025/3%20%D0%BA%D0%BB/sol>
+- REB · 2025 · MAIN · <https://klasirane.com/api/competitions/REB/All/2025/4%20%D0%BA%D0%BB/probs>
+- REB · 2025 · MAIN · <https://klasirane.com/api/competitions/REB/All/2025/4%20%D0%BA%D0%BB/sol>
+- REB · 2025 · MAIN · <https://klasirane.com/api/competitions/REB/All/2025/5%20%D0%BA%D0%BB/probs>
+- REB · 2025 · MAIN · <https://klasirane.com/api/competitions/REB/All/2025/5%20%D0%BA%D0%BB/sol>
+- REB · 2025 · MAIN · <https://klasirane.com/api/competitions/REB/All/2025/6%20%D0%BA%D0%BB/probs>
+- REB · 2025 · MAIN · <https://klasirane.com/api/competitions/REB/All/2025/6%20%D0%BA%D0%BB/sol>
+- REB · 2025 · MAIN · <https://klasirane.com/api/competitions/REB/All/2025/7%20%D0%BA%D0%BB/probs>
+- REB · 2025 · MAIN · <https://klasirane.com/api/competitions/REB/All/2025/7%20%D0%BA%D0%BB/sol>
+- REB · 2024 · MAIN · <https://klasirane.com/api/competitions/REB/All/2024/1%20%D0%BA%D0%BB/probs>
+- REB · 2024 · MAIN · <https://klasirane.com/api/competitions/REB/All/2024/1%20%D0%BA%D0%BB/sol>
+- REB · 2024 · MAIN · <https://klasirane.com/api/competitions/REB/All/2024/2%20%D0%BA%D0%BB/probs>
+- REB · 2024 · MAIN · <https://klasirane.com/api/competitions/REB/All/2024/2%20%D0%BA%D0%BB/sol>
+- REB · 2024 · MAIN · <https://klasirane.com/api/competitions/REB/All/2024/3%20%D0%BA%D0%BB/probs>
+- REB · 2024 · MAIN · <https://klasirane.com/api/competitions/REB/All/2024/3%20%D0%BA%D0%BB/sol>
+- REB · 2024 · MAIN · <https://klasirane.com/api/competitions/REB/All/2024/4%20%D0%BA%D0%BB/probs>
+- REB · 2024 · MAIN · <https://klasirane.com/api/competitions/REB/All/2024/4%20%D0%BA%D0%BB/sol>
+- REB · 2024 · MAIN · <https://klasirane.com/api/competitions/REB/All/2024/5%20%D0%BA%D0%BB/probs>
+- REB · 2024 · MAIN · <https://klasirane.com/api/competitions/REB/All/2024/5%20%D0%BA%D0%BB/sol>
+- REB · 2024 · MAIN · <https://klasirane.com/api/competitions/REB/All/2024/6%20%D0%BA%D0%BB/probs>
+- REB · 2024 · MAIN · <https://klasirane.com/api/competitions/REB/All/2024/6%20%D0%BA%D0%BB/sol>
+- REB · 2024 · MAIN · <https://klasirane.com/api/competitions/REB/All/2024/7%20%D0%BA%D0%BB/probs>
+- REB · 2024 · MAIN · <https://klasirane.com/api/competitions/REB/All/2024/7%20%D0%BA%D0%BB/sol>
+- REB · 2023 · MAIN · <https://klasirane.com/api/competitions/REB/All/2023/1%20%D0%BA%D0%BB/probs>
+- REB · 2023 · MAIN · <https://klasirane.com/api/competitions/REB/All/2023/1%20%D0%BA%D0%BB/sol>
+- REB · 2023 · MAIN · <https://klasirane.com/api/competitions/REB/All/2023/2%20%D0%BA%D0%BB/probs>
+- REB · 2023 · MAIN · <https://klasirane.com/api/competitions/REB/All/2023/2%20%D0%BA%D0%BB/sol>
+- REB · 2023 · MAIN · <https://klasirane.com/api/competitions/REB/All/2023/3%20%D0%BA%D0%BB/probs>
+- REB · 2023 · MAIN · <https://klasirane.com/api/competitions/REB/All/2023/3%20%D0%BA%D0%BB/sol>
+- REB · 2023 · MAIN · <https://klasirane.com/api/competitions/REB/All/2023/4%20%D0%BA%D0%BB/probs>
+- REB · 2023 · MAIN · <https://klasirane.com/api/competitions/REB/All/2023/4%20%D0%BA%D0%BB/sol>
+- REB · 2023 · MAIN · <https://klasirane.com/api/competitions/REB/All/2023/5%20%D0%BA%D0%BB/probs>
+- REB · 2023 · MAIN · <https://klasirane.com/api/competitions/REB/All/2023/5%20%D0%BA%D0%BB/sol>
+- REB · 2023 · MAIN · <https://klasirane.com/api/competitions/REB/All/2023/6%20%D0%BA%D0%BB/probs>
+- REB · 2023 · MAIN · <https://klasirane.com/api/competitions/REB/All/2023/6%20%D0%BA%D0%BB/sol>
+- REB · 2023 · MAIN · <https://klasirane.com/api/competitions/REB/All/2023/7%20%D0%BA%D0%BB/probs>
+- REB · 2023 · MAIN · <https://klasirane.com/api/competitions/REB/All/2023/7%20%D0%BA%D0%BB/sol>
+- REB · 2022 · MAIN · <https://klasirane.com/api/competitions/REB/All/2022/1%20%D0%BA%D0%BB/probs>
+- REB · 2022 · MAIN · <https://klasirane.com/api/competitions/REB/All/2022/1%20%D0%BA%D0%BB/sol>
+- REB · 2022 · MAIN · <https://klasirane.com/api/competitions/REB/All/2022/2%20%D0%BA%D0%BB/probs>
+- REB · 2022 · MAIN · <https://klasirane.com/api/competitions/REB/All/2022/2%20%D0%BA%D0%BB/sol>
+- REB · 2022 · MAIN · <https://klasirane.com/api/competitions/REB/All/2022/3%20%D0%BA%D0%BB/probs>
+- REB · 2022 · MAIN · <https://klasirane.com/api/competitions/REB/All/2022/3%20%D0%BA%D0%BB/sol>
+- REB · 2022 · MAIN · <https://klasirane.com/api/competitions/REB/All/2022/4%20%D0%BA%D0%BB/probs>
+- REB · 2022 · MAIN · <https://klasirane.com/api/competitions/REB/All/2022/4%20%D0%BA%D0%BB/sol>
+- REB · 2022 · MAIN · <https://klasirane.com/api/competitions/REB/All/2022/5%20%D0%BA%D0%BB/probs>
+- REB · 2022 · MAIN · <https://klasirane.com/api/competitions/REB/All/2022/5%20%D0%BA%D0%BB/sol>
+- REB · 2022 · MAIN · <https://klasirane.com/api/competitions/REB/All/2022/6%20%D0%BA%D0%BB/probs>
+- REB · 2022 · MAIN · <https://klasirane.com/api/competitions/REB/All/2022/6%20%D0%BA%D0%BB/sol>
+- REB · 2022 · MAIN · <https://klasirane.com/api/competitions/REB/All/2022/7%20%D0%BA%D0%BB/probs>
+- REB · 2022 · MAIN · <https://klasirane.com/api/competitions/REB/All/2022/7%20%D0%BA%D0%BB/sol>
+- REB · 2019 · MAIN · <https://klasirane.com/api/competitions/REB/All/2019/2%20%D0%BA%D0%BB/probs>
+- REB · 2019 · MAIN · <https://klasirane.com/api/competitions/REB/All/2019/3%20%D0%BA%D0%BB/probs>
+- REB · 2019 · MAIN · <https://klasirane.com/api/competitions/REB/All/2019/4%20%D0%BA%D0%BB/probs>
+- REB · 2019 · MAIN · <https://klasirane.com/api/competitions/REB/All/2019/5%20%D0%BA%D0%BB/probs>
+- REB · 2019 · MAIN · <https://klasirane.com/api/competitions/REB/All/2019/6%20%D0%BA%D0%BB/probs>
+- REB · 2019 · MAIN · <https://klasirane.com/api/competitions/REB/All/2019/7%20%D0%BA%D0%BB/probs>
+- REB · 2019 · MAIN · <https://klasirane.com/api/competitions/REB/All/2019/8%20%D0%BA%D0%BB/probs>
 
 ## Hosts awaiting approval
 

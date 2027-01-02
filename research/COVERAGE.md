@@ -51,6 +51,7 @@ Select the competition for the research brief or the paper count for its registe
 | [TD · За тортата на директора на СМГ](competitions/TD.md) | active | [39](../sources/papers/TD.json) | 2023–2025 | 83 | 1 | 0 | 0 | 18 | — |
 | [MST · Математическа стълба](competitions/MST.md) | active | [1](../sources/papers/MST.json) | 2025 | 10 | 0 | 0 | 0 | 0 | — |
 | [PIT · Питагор](competitions/PIT.md) | active | [3](../sources/papers/PIT.json) | 2017–2019 | 48 | 3 | 0 | 0 | 0 | — |
+| [REB · Ребус](competitions/REB.md) | active | [0](../sources/papers/REB.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
