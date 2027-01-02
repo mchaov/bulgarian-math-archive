@@ -62,7 +62,7 @@ Select the competition for the research brief or the paper count for its registe
 | [PMWC · PMWC](competitions/PMWC.md) | active | [44](../sources/papers/PMWC.json) | 2007 | 25 | 0 | 7 | 0 | 42 | — |
 | [RMM · RMM](competitions/RMM.md) | active | [16](../sources/papers/RMM.json) | 2009, 2011, 2013, 2015–2017, 2019, 2021, 2023–2025 | 64 | 0 | 0 | 0 | 5 | — |
 | [SASMO · SASMO](competitions/SASMO.md) | active | [34](../sources/papers/SASMO.json) | 2015 | 200 | 10 | 3 | 0 | 25 | — |
-| [WMTC · Световно отборно първенство по математика](competitions/WMTC.md) | active | [0](../sources/papers/WMTC.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [WMTC · Световно отборно първенство по математика](competitions/WMTC.md) | active | [126](../sources/papers/WMTC.json) | 2022–2025 | 612 | 33 | 0 | 0 | 81 | — |
 
 ## Collections
 
@@ -107,8 +107,8 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 35 | Международна Жаутиковска олимпиада по математика | 72 |
 | 36 | PMWC · ученици в начален етап | 25 |
 | 37 | RMM · група 9.–12. клас | 64 |
-| 38 | WMTC, група Junior | 0 |
-| 39 | WMTC, група Intermediate | 0 |
-| 40 | WMTC, група Advanced | 0 |
+| 38 | WMTC, група Junior | 214 |
+| 39 | WMTC, група Intermediate | 215 |
+| 40 | WMTC, група Advanced | 214 |
 
-65,103 problem and collection pairs across 40 collections.
+65,746 problem and collection pairs across 40 collections.

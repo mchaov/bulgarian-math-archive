@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 10,168 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 11,302 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 968 papers and 9,857 known positions. Of these, 8874 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 1049 papers and 10,991 known positions. Of these, 10008 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -103,257 +103,6 @@ The [review queue](tracking.json) contains 968 papers and 9,857 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
-- WMTC · 2025 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2025a/Individual/probs>
-- WMTC · 2025 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2025a/Individual/sol>
-- WMTC · 2025 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2025a/Relay/probs>
-- WMTC · 2025 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2025a/Relay/sol>
-- WMTC · 2025 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2025a/Team/probs>
-- WMTC · 2025 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2025a/Team/sol>
-- WMTC · 2025 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2025n/Individual/probs>
-- WMTC · 2025 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2025n/Individual/sol>
-- WMTC · 2025 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2025n/Relay/probs>
-- WMTC · 2025 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2025n/Relay/sol>
-- WMTC · 2025 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2025n/Team/sol>
-- WMTC · 2025 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2025a/Individual/probs>
-- WMTC · 2025 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2025a/Individual/sol>
-- WMTC · 2025 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2025a/Relay/probs>
-- WMTC · 2025 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2025a/Relay/sol>
-- WMTC · 2025 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2025a/Team/probs>
-- WMTC · 2025 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2025a/Team/sol>
-- WMTC · 2025 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2025n/Individual/probs>
-- WMTC · 2025 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2025n/Individual/sol>
-- WMTC · 2025 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2025n/Relay/probs>
-- WMTC · 2025 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2025n/Relay/sol>
-- WMTC · 2025 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2025n/Team/probs>
-- WMTC · 2025 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2025n/Team/sol>
-- WMTC · 2025 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2025a/Individual/probs>
-- WMTC · 2025 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2025a/Individual/sol>
-- WMTC · 2025 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2025a/Relay/probs>
-- WMTC · 2025 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2025a/Relay/sol>
-- WMTC · 2025 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2025a/Team/probs>
-- WMTC · 2025 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2025a/Team/sol>
-- WMTC · 2025 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2025n/Individual/probs>
-- WMTC · 2025 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2025n/Individual/sol>
-- WMTC · 2025 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2025n/Relay/probs>
-- WMTC · 2025 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2025n/Relay/sol>
-- WMTC · 2025 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2025n/Team/probs>
-- WMTC · 2025 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2025n/Team/sol>
-- WMTC · 2024 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2024n/Individual/probs>
-- WMTC · 2024 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2024n/Individual/sol>
-- WMTC · 2024 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2024n/Relay/probs>
-- WMTC · 2024 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2024n/Relay/sol>
-- WMTC · 2024 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2024n/Team/probs>
-- WMTC · 2024 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2024n/Team/sol>
-- WMTC · 2024 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2024n/Individual/probs>
-- WMTC · 2024 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2024n/Individual/sol>
-- WMTC · 2024 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2024n/Relay/probs>
-- WMTC · 2024 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2024n/Relay/sol>
-- WMTC · 2024 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2024n/Team/probs>
-- WMTC · 2024 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2024n/Team/sol>
-- WMTC · 2024 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2024n/Individual/probs>
-- WMTC · 2024 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2024n/Individual/sol>
-- WMTC · 2024 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2024n/Relay/probs>
-- WMTC · 2024 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2024n/Relay/sol>
-- WMTC · 2024 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2024n/Team/probs>
-- WMTC · 2024 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2024n/Team/sol>
-- WMTC · 2023 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2023a/Individual/probs>
-- WMTC · 2023 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2023a/Individual/sol>
-- WMTC · 2023 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2023a/Relay/probs>
-- WMTC · 2023 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2023a/Relay/sol>
-- WMTC · 2023 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2023a/Team/probs>
-- WMTC · 2023 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2023a/Team/sol>
-- WMTC · 2023 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2023n/Individual/probs>
-- WMTC · 2023 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2023n/Individual/sol>
-- WMTC · 2023 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2023n/Relay/probs>
-- WMTC · 2023 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2023n/Relay/sol>
-- WMTC · 2023 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2023n/Team/probs>
-- WMTC · 2023 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2023n/Team/sol>
-- WMTC · 2023 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2023a/Individual/probs>
-- WMTC · 2023 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2023a/Individual/sol>
-- WMTC · 2023 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2023a/Relay/probs>
-- WMTC · 2023 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2023a/Relay/sol>
-- WMTC · 2023 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2023a/Team/probs>
-- WMTC · 2023 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2023a/Team/sol>
-- WMTC · 2023 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2023n/Individual/probs>
-- WMTC · 2023 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2023n/Individual/sol>
-- WMTC · 2023 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2023n/Relay/probs>
-- WMTC · 2023 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2023n/Relay/sol>
-- WMTC · 2023 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2023n/Team/probs>
-- WMTC · 2023 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2023n/Team/sol>
-- WMTC · 2023 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2023a/Individual/probs>
-- WMTC · 2023 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2023a/Individual/sol>
-- WMTC · 2023 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2023a/Relay/probs>
-- WMTC · 2023 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2023a/Relay/sol>
-- WMTC · 2023 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2023a/Team/probs>
-- WMTC · 2023 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2023a/Team/sol>
-- WMTC · 2023 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2023n/Individual/probs>
-- WMTC · 2023 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2023n/Individual/sol>
-- WMTC · 2023 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2023n/Relay/probs>
-- WMTC · 2023 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2023n/Relay/sol>
-- WMTC · 2023 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2023n/Team/probs>
-- WMTC · 2023 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2023n/Team/sol>
-- WMTC · 2022 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2022/Individual/probs>
-- WMTC · 2022 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2022/Individual/sol>
-- WMTC · 2022 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2022/Relay/probs>
-- WMTC · 2022 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2022/Relay/sol>
-- WMTC · 2022 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2022/Team/probs>
-- WMTC · 2022 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2022/Team/sol>
-- WMTC · 2022 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2022/Individual/probs>
-- WMTC · 2022 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2022/Individual/sol>
-- WMTC · 2022 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2022/Relay/probs>
-- WMTC · 2022 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2022/Relay/sol>
-- WMTC · 2022 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2022/Team/probs>
-- WMTC · 2022 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2022/Team/sol>
-- WMTC · 2022 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2022/Individual/probs>
-- WMTC · 2022 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2022/Individual/sol>
-- WMTC · 2022 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2022/Relay/probs>
-- WMTC · 2022 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2022/Relay/sol>
-- WMTC · 2022 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2022/Team/probs>
-- WMTC · 2022 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2022/Team/sol>
-- WMTC · 2021 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2021/Individual/probs>
-- WMTC · 2021 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2021/Individual/sol>
-- WMTC · 2021 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2021/Relay/probs>
-- WMTC · 2021 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2021/Relay/sol>
-- WMTC · 2021 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2021/Team/probs>
-- WMTC · 2021 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2021/Team/sol>
-- WMTC · 2021 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2021/Individual/probs>
-- WMTC · 2021 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2021/Individual/sol>
-- WMTC · 2021 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2021/Relay/probs>
-- WMTC · 2021 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2021/Relay/sol>
-- WMTC · 2021 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2021/Team/probs>
-- WMTC · 2021 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2021/Team/sol>
-- WMTC · 2021 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2021/Individual/probs>
-- WMTC · 2021 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2021/Individual/sol>
-- WMTC · 2021 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2021/Relay/probs>
-- WMTC · 2021 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2021/Relay/sol>
-- WMTC · 2021 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2021/Team/probs>
-- WMTC · 2021 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2021/Team/sol>
-- WMTC · 2019 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2019/Individual/probs>
-- WMTC · 2019 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2019/Individual/sol>
-- WMTC · 2019 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2019/Relay/probs>
-- WMTC · 2019 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2019/Relay/sol>
-- WMTC · 2019 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2019/Team/probs>
-- WMTC · 2019 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2019/Team/sol>
-- WMTC · 2019 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2019/Individual/probs>
-- WMTC · 2019 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2019/Individual/sol>
-- WMTC · 2019 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2019/Relay/probs>
-- WMTC · 2019 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2019/Relay/sol>
-- WMTC · 2019 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2019/Team/probs>
-- WMTC · 2019 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2019/Team/sol>
-- WMTC · 2019 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2019/Individual/probs>
-- WMTC · 2019 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2019/Individual/sol>
-- WMTC · 2019 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2019/Relay/probs>
-- WMTC · 2019 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2019/Relay/sol>
-- WMTC · 2019 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2019/Team/probs>
-- WMTC · 2019 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2019/Team/sol>
-- WMTC · 2018 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2018/Individual/probs>
-- WMTC · 2018 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2018/Individual/sol>
-- WMTC · 2018 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2018/Relay/probs>
-- WMTC · 2018 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2018/Relay/sol>
-- WMTC · 2018 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2018/Team/probs>
-- WMTC · 2018 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2018/Team/sol>
-- WMTC · 2018 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2018/Individual/probs>
-- WMTC · 2018 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2018/Individual/sol>
-- WMTC · 2018 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2018/Relay/probs>
-- WMTC · 2018 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2018/Relay/sol>
-- WMTC · 2018 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2018/Team/probs>
-- WMTC · 2018 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2018/Team/sol>
-- WMTC · 2018 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2018/Individual/probs>
-- WMTC · 2018 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2018/Individual/sol>
-- WMTC · 2018 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2018/Relay/probs>
-- WMTC · 2018 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2018/Relay/sol>
-- WMTC · 2018 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2018/Team/probs>
-- WMTC · 2018 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2018/Team/sol>
-- WMTC · 2017 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2017/Individual/probs>
-- WMTC · 2017 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2017/Individual/sol>
-- WMTC · 2017 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2017/Relay/probs>
-- WMTC · 2017 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2017/Relay/sol>
-- WMTC · 2017 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2017/Team/probs>
-- WMTC · 2017 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2017/Team/sol>
-- WMTC · 2017 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2017/Individual/probs>
-- WMTC · 2017 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2017/Individual/sol>
-- WMTC · 2017 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2017/Relay/probs>
-- WMTC · 2017 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2017/Relay/sol>
-- WMTC · 2017 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2017/Team/probs>
-- WMTC · 2017 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2017/Team/sol>
-- WMTC · 2017 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2017/Individual/probs>
-- WMTC · 2017 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2017/Individual/sol>
-- WMTC · 2017 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2017/Relay/probs>
-- WMTC · 2017 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2017/Relay/sol>
-- WMTC · 2017 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2017/Team/probs>
-- WMTC · 2017 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2017/Team/sol>
-- WMTC · 2015 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2015/Individual/probs>
-- WMTC · 2015 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2015/Individual/sol>
-- WMTC · 2015 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2015/Relay/probs>
-- WMTC · 2015 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2015/Relay/sol>
-- WMTC · 2015 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2015/Team/probs>
-- WMTC · 2015 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2015/Team/sol>
-- WMTC · 2015 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2015/Individual/probs>
-- WMTC · 2015 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2015/Individual/sol>
-- WMTC · 2015 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2015/Relay/probs>
-- WMTC · 2015 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2015/Relay/sol>
-- WMTC · 2015 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2015/Team/probs>
-- WMTC · 2015 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2015/Team/sol>
-- WMTC · 2015 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2015/Individual/probs>
-- WMTC · 2015 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2015/Individual/sol>
-- WMTC · 2015 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2015/Relay/probs>
-- WMTC · 2015 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2015/Relay/sol>
-- WMTC · 2015 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2015/Team/probs>
-- WMTC · 2015 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2015/Team/sol>
-- WMTC · 2014 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2014/Individual/probs>
-- WMTC · 2014 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2014/Individual/sol>
-- WMTC · 2014 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2014/Relay/probs>
-- WMTC · 2014 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2014/Relay/sol>
-- WMTC · 2014 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2014/Team/probs>
-- WMTC · 2014 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2014/Team/sol>
-- WMTC · 2014 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2014/Individual/probs>
-- WMTC · 2014 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2014/Individual/sol>
-- WMTC · 2014 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2014/Relay/probs>
-- WMTC · 2014 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2014/Relay/sol>
-- WMTC · 2014 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2014/Team/probs>
-- WMTC · 2014 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2014/Team/sol>
-- WMTC · 2014 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2014/Individual/probs>
-- WMTC · 2014 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2014/Individual/sol>
-- WMTC · 2014 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2014/Relay/probs>
-- WMTC · 2014 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2014/Relay/sol>
-- WMTC · 2014 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2014/Team/probs>
-- WMTC · 2014 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2014/Team/sol>
-- WMTC · 2013 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2013/Individual/probs>
-- WMTC · 2013 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2013/Individual/sol>
-- WMTC · 2013 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2013/Relay/probs>
-- WMTC · 2013 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2013/Relay/sol>
-- WMTC · 2013 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2013/Team/probs>
-- WMTC · 2013 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2013/Team/sol>
-- WMTC · 2012 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2012/Individual/probs>
-- WMTC · 2012 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2012/Individual/sol>
-- WMTC · 2012 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2012/Relay/probs>
-- WMTC · 2012 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2012/Relay/sol>
-- WMTC · 2012 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2012/Team/probs>
-- WMTC · 2012 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2012/Team/sol>
-- WMTC · 2011 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2011/Individual/probs>
-- WMTC · 2011 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2011/Individual/sol>
-- WMTC · 2011 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2011/Relay/probs>
-- WMTC · 2011 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2011/Relay/sol>
-- WMTC · 2011 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2011/Team/probs>
-- WMTC · 2011 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2011/Team/sol>
-- WMTC · 2010 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2010/Individual/probs>
-- WMTC · 2010 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/1-Junior/2010/Individual/sol>
-- WMTC · 2010 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2010/Relay/probs>
-- WMTC · 2010 · RELAY · <https://klasirane.com/api/competitions/WMTC/1-Junior/2010/Relay/sol>
-- WMTC · 2010 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2010/Team/probs>
-- WMTC · 2010 · TEAM · <https://klasirane.com/api/competitions/WMTC/1-Junior/2010/Team/sol>
-- WMTC · 2010 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2010/Individual/probs>
-- WMTC · 2010 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2010/Individual/sol>
-- WMTC · 2010 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2010/Relay/probs>
-- WMTC · 2010 · RELAY · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2010/Relay/sol>
-- WMTC · 2010 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2010/Team/probs>
-- WMTC · 2010 · TEAM · <https://klasirane.com/api/competitions/WMTC/2-Intermediate/2010/Team/sol>
-- WMTC · 2010 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2010/Individual/probs>
-- WMTC · 2010 · INDIVIDUAL · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2010/Individual/sol>
-- WMTC · 2010 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2010/Relay/probs>
-- WMTC · 2010 · RELAY · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2010/Relay/sol>
-- WMTC · 2010 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2010/Team/probs>
-- WMTC · 2010 · TEAM · <https://klasirane.com/api/competitions/WMTC/3-Advanced/2010/Team/sol>
 
 ## Hosts awaiting approval
 
@@ -1244,6 +993,87 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [VK-2016-MAIN-3-ALT](competitions/VK.md) | reviewed | 9 |
 | [VK-2017-MAIN-6](competitions/VK.md) | reviewed | 6 |
 | [VMS-2024-MAIN-10](competitions/VMS.md) | reviewed | 4 |
+| [WMTC-2010-INDIVIDUAL-ADVANCED](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 |
+| [WMTC-2010-INDIVIDUAL-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 |
+| [WMTC-2010-INDIVIDUAL-JUNIOR](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 |
+| [WMTC-2010-RELAY-ADVANCED](competitions/WMTC.md) | incomplete | 1A, 1B, 2A, 2B, 3A, 3B |
+| [WMTC-2010-RELAY-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1A, 1B, 2A, 2B, 3A, 3B |
+| [WMTC-2010-RELAY-JUNIOR](competitions/WMTC.md) | incomplete | 1A, 1B, 2A, 2B, 3A, 3B |
+| [WMTC-2010-TEAM-ADVANCED](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2010-TEAM-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2010-TEAM-JUNIOR](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2011-INDIVIDUAL-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 |
+| [WMTC-2011-RELAY-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1A, 1B, 2A, 2B, 3A, 3B |
+| [WMTC-2011-TEAM-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2012-INDIVIDUAL-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 |
+| [WMTC-2012-RELAY-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1A, 1B, 2A, 2B, 3A, 3B |
+| [WMTC-2012-TEAM-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2013-INDIVIDUAL-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 |
+| [WMTC-2013-RELAY-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1A, 1B, 2A, 2B, 3A, 3B |
+| [WMTC-2013-TEAM-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2014-INDIVIDUAL-ADVANCED](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 |
+| [WMTC-2014-INDIVIDUAL-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 |
+| [WMTC-2014-INDIVIDUAL-JUNIOR](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 |
+| [WMTC-2014-RELAY-ADVANCED](competitions/WMTC.md) | incomplete | 1A, 1B, 2A, 2B, 3A, 3B |
+| [WMTC-2014-RELAY-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1A, 1B, 2A, 2B, 3A, 3B |
+| [WMTC-2014-RELAY-JUNIOR](competitions/WMTC.md) | incomplete | 1A, 1B, 2A, 2B, 3A, 3B |
+| [WMTC-2014-TEAM-ADVANCED](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2014-TEAM-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2014-TEAM-JUNIOR](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2015-INDIVIDUAL-ADVANCED](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2015-INDIVIDUAL-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2015-INDIVIDUAL-JUNIOR](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2015-RELAY-ADVANCED](competitions/WMTC.md) | incomplete | 1A, 1B, 2A, 2B, 3A, 3B |
+| [WMTC-2015-RELAY-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1A, 1B, 2A, 2B, 3A, 3B |
+| [WMTC-2015-RELAY-JUNIOR](competitions/WMTC.md) | incomplete | 1A, 1B, 2A, 2B, 3A, 3B |
+| [WMTC-2015-TEAM-ADVANCED](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2015-TEAM-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2015-TEAM-JUNIOR](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2017-INDIVIDUAL-ADVANCED](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
+| [WMTC-2017-INDIVIDUAL-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
+| [WMTC-2017-INDIVIDUAL-JUNIOR](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
+| [WMTC-2017-RELAY-ADVANCED](competitions/WMTC.md) | incomplete | 1-A, 1-B, 2-A, 2-B, 3-A, 3-B |
+| [WMTC-2017-RELAY-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1-A, 1-B, 2-A, 2-B, 3-A, 3-B |
+| [WMTC-2017-RELAY-JUNIOR](competitions/WMTC.md) | incomplete | 1-A, 1-B, 2-A, 2-B, 3-A, 3-B |
+| [WMTC-2017-TEAM-ADVANCED](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2017-TEAM-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2017-TEAM-JUNIOR](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2018-INDIVIDUAL-ADVANCED](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
+| [WMTC-2018-INDIVIDUAL-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
+| [WMTC-2018-INDIVIDUAL-JUNIOR](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
+| [WMTC-2018-RELAY-ADVANCED](competitions/WMTC.md) | incomplete | 1-A, 1-B, 2-A, 2-B, 3-A, 3-B |
+| [WMTC-2018-RELAY-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1-A, 1-B, 2-A, 2-B, 3-A, 3-B |
+| [WMTC-2018-RELAY-JUNIOR](competitions/WMTC.md) | incomplete | 1-A, 1-B, 2-A, 2-B, 3-A, 3-B |
+| [WMTC-2018-TEAM-ADVANCED](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2018-TEAM-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2018-TEAM-JUNIOR](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2019-INDIVIDUAL-ADVANCED](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
+| [WMTC-2019-INDIVIDUAL-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
+| [WMTC-2019-INDIVIDUAL-JUNIOR](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
+| [WMTC-2019-RELAY-ADVANCED](competitions/WMTC.md) | incomplete | 1-A, 1-B, 2-A, 2-B, 3-A, 3-B |
+| [WMTC-2019-RELAY-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1-A, 1-B, 2-A, 2-B, 3-A, 3-B |
+| [WMTC-2019-RELAY-JUNIOR](competitions/WMTC.md) | incomplete | 1-A, 1-B, 2-A, 2-B, 3-A, 3-B |
+| [WMTC-2019-TEAM-ADVANCED](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2019-TEAM-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2019-TEAM-JUNIOR](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [WMTC-2021-INDIVIDUAL-ADVANCED](competitions/WMTC.md) | incomplete | R1-1, R1-2, R1-3, R1-4, R1-5, R1-6, R1-7, R1-8, R1-9, R1-10, R1-11, R1-12, R1-13, R1-14, R1-15, R2-1, R2-2, R2-3, R2-4, R2-5, R2-6, R2-7, R2-8 |
+| [WMTC-2021-INDIVIDUAL-INTERMEDIATE](competitions/WMTC.md) | incomplete | R1-1, R1-2, R1-3, R1-4, R1-5, R1-6, R1-7, R1-8, R1-9, R1-10, R1-11, R1-12, R1-13, R1-14, R1-15, R2-1, R2-2, R2-3, R2-4, R2-5, R2-6, R2-7, R2-8 |
+| [WMTC-2021-INDIVIDUAL-JUNIOR](competitions/WMTC.md) | incomplete | R1-1, R1-2, R1-3, R1-4, R1-5, R1-6, R1-7, R1-8, R1-9, R1-10, R1-11, R1-12, R1-13, R1-14, R1-15, R2-1, R2-2, R2-3, R2-4, R2-5, R2-6, R2-7, R2-8 |
+| [WMTC-2021-RELAY-ADVANCED](competitions/WMTC.md) | incomplete | 1A, 1B, 2A, 2B, 3A, 3B |
+| [WMTC-2021-RELAY-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1A, 1B, 2A, 2B, 3A, 3B |
+| [WMTC-2021-RELAY-JUNIOR](competitions/WMTC.md) | incomplete | 1A, 1B, 2A, 2B, 3A, 3B |
+| [WMTC-2021-TEAM-ADVANCED](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
+| [WMTC-2021-TEAM-INTERMEDIATE](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
+| [WMTC-2021-TEAM-JUNIOR](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
+| [WMTC-2023-INDIVIDUAL-ADVANCED-N](competitions/WMTC.md) | incomplete | R1-1, R1-2, R1-3, R1-4, R1-5, R1-6, R1-7, R1-8, R1-9, R1-10, R1-11, R1-12, R1-13, R1-14, R1-15, R2-1, R2-2, R2-3, R2-4, R2-5, R2-6, R2-7, R2-8 |
+| [WMTC-2023-INDIVIDUAL-INTERMEDIATE-N](competitions/WMTC.md) | incomplete | R1-1, R1-2, R1-3, R1-4, R1-5, R1-6, R1-7, R1-8, R1-9, R1-10, R1-11, R1-12, R1-13, R1-14, R1-15, R2-1, R2-2, R2-3, R2-4, R2-5, R2-6, R2-7, R2-8 |
+| [WMTC-2023-INDIVIDUAL-JUNIOR-N](competitions/WMTC.md) | incomplete | R1-1, R1-2, R1-3, R1-4, R1-5, R1-6, R1-7, R1-8, R1-9, R1-10, R1-11, R1-12, R1-13, R1-14, R1-15, R2-1, R2-2, R2-3, R2-4, R2-5, R2-6, R2-7, R2-8 |
+| [WMTC-2023-RELAY-ADVANCED-N](competitions/WMTC.md) | incomplete | R1-A, R1-B, R2-A, R2-B, R3-A, R3-B |
+| [WMTC-2023-RELAY-INTERMEDIATE-N](competitions/WMTC.md) | incomplete | R1-A, R1-B, R2-A, R2-B, R3-A, R3-B |
+| [WMTC-2023-RELAY-JUNIOR-N](competitions/WMTC.md) | incomplete | R1-A, R1-B, R2-A, R2-B, R3-A, R3-B |
+| [WMTC-2023-TEAM-ADVANCED-N](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
+| [WMTC-2023-TEAM-INTERMEDIATE-N](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
+| [WMTC-2023-TEAM-JUNIOR-N](competitions/WMTC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
 | [ZMT-1983-MAIN-10](competitions/ZMT.md) | incomplete | 1, 2, 3 |
 | [ZMT-1983-MAIN-11](competitions/ZMT.md) | incomplete | 1, 2, 3 |
 | [ZMT-1983-MAIN-4](competitions/ZMT.md) | incomplete | 1, 2, 3 |
