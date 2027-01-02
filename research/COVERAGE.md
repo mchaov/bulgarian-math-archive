@@ -50,6 +50,7 @@ Select the competition for the research brief or the paper count for its registe
 | [VK · Математическо състезание „Вергил Крумов“](competitions/VK.md) | active | [98](../sources/papers/VK.json) | 2009–2018 | 1,073 | 172 | 0 | 0 | 5 | — |
 | [TD · За тортата на директора на СМГ](competitions/TD.md) | active | [39](../sources/papers/TD.json) | 2023–2025 | 83 | 1 | 0 | 0 | 18 | — |
 | [MST · Математическа стълба](competitions/MST.md) | active | [1](../sources/papers/MST.json) | 2025 | 10 | 0 | 0 | 0 | 0 | — |
+| [PIT · Питагор](competitions/PIT.md) | active | [0](../sources/papers/PIT.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
