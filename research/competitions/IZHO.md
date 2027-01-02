@@ -14,3 +14,9 @@ The [Klasirane listing](https://klasirane.com/competitions/IZHO/All) identifies 
 - [All](https://klasirane.com/competitions/IZHO/All) → MAIN
 
 Provider labels include 9-12. Use the [paper register](../../sources/papers/IZHO.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Edition evidence
+
+Use the dates printed in the individual mathematics papers. The 2022 question sheets identify the second day even though the solutions repeat a first-day heading. The 2011 and 2012 statements have independent solutions. Neither the Klasirane index nor the [Заная listing](https://zanayamath.com/zadachi-ot-sastezania/zhautykov/) supplies grading for those two years.
+
+Only the grading document survives in this intake for 2010 and 2013. It includes the full text of 2010 problem 5 and all six 2013 problems. Seek the remaining five statements and the exact dates. For 2024 the [organizer overview](https://izho.kz/about/) gives 8–13 January as an event period. Verify that lead for the mathematics papers before publication. For 2025 the two numbered pages have no exact dates.

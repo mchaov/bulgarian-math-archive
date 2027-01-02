@@ -2,7 +2,7 @@
 
 [Contribution ledger](LEDGER.md) · [How to contribute](../CONTRIBUTING.md#give-us-a-lead)
 
-**2,735 missing questions or subparts across 203 papers.**
+**2,740 missing questions or subparts across 204 papers.**
 
 Choose a [competition](#competitions) or search for a year or paper ID. A clearer copy of one page may supply a missing diagram or answer choice.
 
@@ -46,6 +46,7 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | [Хитър Петър](#hp) | 4 | 60 |
 | [Австралийско кенгуру](#ak) | 3 | 42 |
 | [Софийски математически турнир](#smt) | 3 | 9 |
+| [Международна Жаутиковска олимпиада (IZhO)](#izho) | 1 | 5 |
 | [Национална олимпиада](#nom) | 1 | 4 |
 | [Балканска олимпиада по математика](#bmo) | 2 | 3 |
 | [Академик Кирил Попов](#kp) | 2 | 2 |
@@ -316,6 +317,14 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | `SMT-2004-MAIN-11-12` | 23.10.2004 | Grades 11, 12 | `12–15` | Incomplete paper | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20SMT-2004-MAIN-11-12) |
 | `SMT-2007-MAIN-3` | 17.11.2007 | Grade 3 | `10` | Incomplete paper | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20SMT-2007-MAIN-3) |
 | `SMT-2008-MAIN-5` | 25.10.2008 | Grade 5 | `10–13` | Incomplete paper | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20SMT-2008-MAIN-5) |
+
+## IZHO
+
+[Международна Жаутиковска олимпиада (IZhO) · research brief](competitions/IZHO.md) · [All competitions](#competitions)
+
+| Paper ID | Date or period | Audience | Missing positions | Evidence | Contribute |
+| --- | --- | --- | --- | --- | --- |
+| `IZHO-2010-MAIN-9-12` | — | Международна Жаутиковска олимпиада по математика | `1–4, 6` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20IZHO-2010-MAIN-9-12) |
 
 ## NOM
 

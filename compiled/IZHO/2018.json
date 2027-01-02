@@ -1,0 +1,279 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IZHO",
+  "year": 2018,
+  "problems": [
+    {
+      "id": "IZHO-2018-MAIN-9-12-01",
+      "title": "Неравенство за косинусите и страните",
+      "type": "algebra",
+      "topic": "Тригонометрия – неравенство за косинусите и страните",
+      "problemTypes": [
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека α, β, γ са ъглите в триъгълник срещу страните съответно a, b, c. Докажете неравенството $2(\\cos^2\\alpha+\\cos^2\\beta+\\cos^2\\gamma)\\geq\\frac{a^2}{b^2+c^2}+\\frac{b^2}{a^2+c^2}+\\frac{c^2}{a^2+b^2}$.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Неравенството е изпълнено за всеки триъгълник.",
+      "solution": "По синусовата теорема $\\frac{a^2}{b^2+c^2}=\\frac{\\sin^2\\alpha}{\\sin^2\\beta+\\sin^2\\gamma}$. От неравенството на Коши–Буняковски получаваме $\\sin^2\\alpha=(\\sin\\beta\\cos\\gamma+\\sin\\gamma\\cos\\beta)^2\\leq(\\sin^2\\beta+\\sin^2\\gamma)(\\cos^2\\gamma+\\cos^2\\beta)$. Следователно първата дроб е най-много $\\cos^2\\beta+\\cos^2\\gamma$. Събираме трите аналогични оценки."
+    },
+    {
+      "id": "IZHO-2018-MAIN-9-12-02",
+      "title": "Два вписани центъра и ъглополовяща",
+      "type": "geometry",
+      "topic": "Планиметрия – два вписани центъра и ъглополовяща",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Точките N, K, L са съответно върху страните AB, BC, CA на триъгълника ABC, като AL = BK и CN е ъглополовяща на ∠C. Отсечките AK и BL се пресичат в P. Нека I и J са центровете на вписаните окръжности на триъгълниците APL и BPK съответно. Правите CN и IJ се пресичат в Q. Докажете, че IP = JQ.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IZHO-2018-MAIN-9-12-02.png",
+          "role": "solution",
+          "width": 581,
+          "height": 499,
+          "alt": "Двете описани окръжности с общи точки P и T и построените точки I₁, J₁, Q и R."
+        }
+      ],
+      "answer": "IP = JQ.",
+      "solution": "При CA = CB твърдението следва от симетрия. Иначе нека CN пресича PK. Означаваме с T втората обща точка на описаните окръжности на APL и BPK. От ∠LAT = ∠TPB = ∠TKB, ∠ALT = ∠APT = ∠TBK и AL = BK следва, че ALT и KBT са еднакви. Значи AT = TK. От първото равенство на ъгли A, C, K, T са на една окръжност и CT разполовява ∠C. Правата IJ минава през P. Нека вторите ѝ пресечни точки с окръжностите са I₁ и J₁. Окръжностите са с равни радиуси поради еднаквите триъгълници. Равните хорди AL и BK имат еднакви дъги със среди I₁ и J₁. По свойството на средата на дъга I₁I = I₁L = J₁K = J₁J. От ∠PI₁T = ∠PAT = ∠PKT = ∠PJ₁T следва TI₁ = TJ₁, т.е. T е и на симетралата на IJ. Нека R = AK ∩ CT. Тогава ∠ART = ∠RAC + ∠ACR = ∠RAC + ∠AKT = ∠RAC + ∠KAT = ∠LAT = ∠BPT. Понеже PQ разполовява ∠RPB, имаме ∠PQT = ∠PRT + ∠RPQ = ∠BPT + ∠BPJ = ∠TPQ. Така T е и на симетралата на PQ и получаваме IP = JQ.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IZHO-2018-MAIN-9-12-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IZHO-2018-MAIN-9-12-03",
+      "title": "Факториели и прости делители",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – факториели и прости делители",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Докажете, че съществуват безкрайно много двойки положителни цели числа (m, n), за които m + n дели $(m!)^n+(n!)^m+1$.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Има безкрайно много такива двойки.",
+      "solution": "Избираме n = 2q за просто q > 2. Нека $A=n^n+n!+(n!)^n$. Никое просто число под n освен 2 и q не дели A, понеже дели n!, но не дели n. Степента на q в n! е 2 и в A е точно 2. Показателят на 2 в n! е сумата на целите части на $n/2,n/4,\\ldots$, която е под n, следователно и в A той е под n. Но $A>n^n>2^{n-1}q^2$, затова има прост делител p > n. Нека m = p − n. По теоремата на Уилсън и четността на n имаме $m!\\equiv n/(n!)\\pmod p$. По малката теорема на Ферма $(n!)^p\\equiv n!\\pmod p$. Умножим ли търсения израз по $(n!)^n$, получаваме A по модул p. Този множител е обратим по модул p, така че m + n дели израза. Различните q дават различни двойки."
+    },
+    {
+      "id": "IZHO-2018-MAIN-9-12-04",
+      "title": "Въпросите на Мечока",
+      "type": "logic",
+      "topic": "Разрязване, покриване и сгъване – въпросите на Мечока",
+      "problemTypes": [
+        "C4"
+      ],
+      "isWordProblem": true,
+      "statement": "Крокодилът си е намислил четири единични квадратчета от таблица 2018 × 2018, образуващи правоъгълник със страни 1 и 4. Мечокът може да избере произволен квадрат от 9 единични квадратчета и да попита дали той съдържа поне едно от четирите квадратчета на Крокодила. Колко най-малко въпроса трябва да зададе, за да е сигурен, че ще получи поне един утвърдителен отговор?",
+      "responseType": "written",
+      "images": [],
+      "answer": "226464",
+      "solution": "Разширяваме таблицата до 2019 × 2019 и я разделяме на 673 × 673 блока 3 × 3. Оцветяваме блоковете шахматно с бели ъгли и проверяваме черните, като крайните при нужда изместваме навътре. Няма четири поредни бели полета по ред или колона. Нужни са (673² − 1)/2 въпроса. За долната граница отделяме полетата (3m + 1, 3n + 1) при 0 ≤ m, n ≤ 672. Един въпрос покрива най-много едно от тях. Групираме по двойки съседните отделени полета по редове, а в останалата колона — по вертикала, като остава едно поле. От всяка двойка трябва да проверим поне едното поле, иначе и двете между тях са непроверени, защото всеки квадрат 3 × 3 през вътрешно поле достига поне един край. Следователно броят на двойките е необходимата долна граница."
+    },
+    {
+      "id": "IZHO-2018-MAIN-9-12-05",
+      "title": "Функционално уравнение с цяла част",
+      "type": "algebra",
+      "topic": "Функции и графики – функционално уравнение с цяла част",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички реални числа a, за които съществува функция f от ℝ в ℝ, такава че f(x − f(y)) = f(x) + a[y] за всички реални x и y, където [y] е цялата част на y.",
+      "responseType": "written",
+      "images": [],
+      "answer": "a = −n² за произволно цяло число n.",
+      "solution": "При a = 0 можем да вземем f = 0. Нека a ≠ 0. Ако f(y) = f(z), от равенството следва [y] = [z]. Обратно, ако [y] = [z], то f(x − f(y)) = f(x − f(z)), затова и целите части на аргументите са равни за всяко x. При x = (f(y) + f(z))/2 това е възможно само ако f(y) = f(z). За цяло m числото f(m) също е цяло. Иначе при достатъчно малко t > 0 целите части на −f(m) и −t − f(m) съвпадат и от уравнението следва f(0) = f(−t), противоречие. За цели аргументи получаваме, че a е цяло, а от f(x − f(0)) = f(x) следва f(0) = 0. При x = f(y) получаваме f(f(y)) = −ay за цяло y. Нека n = f(1). Заместването на y с n дава f(x + a) = f(x) + an, следователно f(ka) = kan за всяко цяло k. Така −a² = f(f(a)) = f(an) = an², значи a = −n². Обратно, f(x) = n[x] удовлетворява равенството."
+    },
+    {
+      "id": "IZHO-2018-MAIN-9-12-06",
+      "title": "Шест вписани окръжности в шестоъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – шест вписани окръжности в шестоъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Изпъкнал шестоъгълник ABCDEF е вписан в окръжност с радиус R. Диагоналите AD и BE, BE и CF, AD и CF се пресичат съответно в M, N, K. Нека r₁, r₂, r₃, r₄, r₅, r₆ са радиусите на вписаните окръжности съответно на триъгълниците ABM, BCN, CDK, DEM, EFN и AFK. Докажете, че r₁ + r₂ + r₃ + r₄ + r₅ + r₆ ≤ R√3.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Сборът на шестте радиуса е най-много R√3.",
+      "solution": "Нека XYZT е вписан четириъгълник, U е пресечната точка на диагоналите, а 2φ, 2ψ и 2θ са ъглите на UXY съответно при U, X и Y. Триъгълникът UZT има същите ъгли. За двата вписани радиуса u и v по дължините на допирателните имаме $XY+ZT=(u+v)(\\cot\\psi+\\cot\\theta)$. Двете дъги имат обща мярка 4φ и сборът на хордите е най-много $4R\\sin\\varphi$. Така $(u+v)/R\\leq 4\\tan\\varphi\\sin\\psi\\sin\\theta\\leq 2\\tan\\varphi(1-\\sin\\varphi)$, защото ψ + θ = π/2 − φ. За ABDE, BCEF и CDFA полагаме 2α = ∠AMB, 2β = ∠BNC, 2γ = ∠CKD. От съответните дъги имаме α + β + γ = π/2. Функцията $f(x)=2\\tan x(1-\\sin x)$ е вдлъбната между 0 и π/2, защото f″(x) = $-2((1-\\sin x)^2+\\cos^4 x)/\\cos^3 x<0$. По Йенсен сборът на шестте радиуса, разделен на R, не надхвърля $f(\\alpha)+f(\\beta)+f(\\gamma)\\leq3f(\\pi/6)=\\sqrt3$."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IZHO-2018-MAIN-9-12-01",
+      "paperId": "IZHO-2018-MAIN-9-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Първи ден, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2018/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "cceb26a38ac2d7f901d8fa1fc1bc030f7711bad00e897f36e6b04f8623eb3ac3"
+        },
+        {
+          "label": "Решение и оценяване, Първи ден, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2018/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ed37e7eb6a3e1c4b390a58be541b4d31960da78e2c49eb9922d9d6d761d8c299"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2018-MAIN-9-12-02",
+      "paperId": "IZHO-2018-MAIN-9-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Първи ден, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2018/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "cceb26a38ac2d7f901d8fa1fc1bc030f7711bad00e897f36e6b04f8623eb3ac3"
+        },
+        {
+          "label": "Решение и оценяване, Първи ден, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2018/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ed37e7eb6a3e1c4b390a58be541b4d31960da78e2c49eb9922d9d6d761d8c299"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2018-MAIN-9-12-03",
+      "paperId": "IZHO-2018-MAIN-9-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Първи ден, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2018/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "cceb26a38ac2d7f901d8fa1fc1bc030f7711bad00e897f36e6b04f8623eb3ac3"
+        },
+        {
+          "label": "Решение и оценяване, Първи ден, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2018/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ed37e7eb6a3e1c4b390a58be541b4d31960da78e2c49eb9922d9d6d761d8c299"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2018-MAIN-9-12-04",
+      "paperId": "IZHO-2018-MAIN-9-12",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Втори ден, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2018/9-12/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "cceb26a38ac2d7f901d8fa1fc1bc030f7711bad00e897f36e6b04f8623eb3ac3"
+        },
+        {
+          "label": "Решение и оценяване, Втори ден, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2018/9-12/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ed37e7eb6a3e1c4b390a58be541b4d31960da78e2c49eb9922d9d6d761d8c299"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2018-MAIN-9-12-05",
+      "paperId": "IZHO-2018-MAIN-9-12",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Втори ден, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2018/9-12/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "cceb26a38ac2d7f901d8fa1fc1bc030f7711bad00e897f36e6b04f8623eb3ac3"
+        },
+        {
+          "label": "Решение и оценяване, Втори ден, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2018/9-12/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ed37e7eb6a3e1c4b390a58be541b4d31960da78e2c49eb9922d9d6d761d8c299"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2018-MAIN-9-12-06",
+      "paperId": "IZHO-2018-MAIN-9-12",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Втори ден, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2018/9-12/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "cceb26a38ac2d7f901d8fa1fc1bc030f7711bad00e897f36e6b04f8623eb3ac3"
+        },
+        {
+          "label": "Решение и оценяване, Втори ден, № 6, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2018/9-12/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ed37e7eb6a3e1c4b390a58be541b4d31960da78e2c49eb9922d9d6d761d8c299"
+        }
+      ]
+    }
+  ]
+}

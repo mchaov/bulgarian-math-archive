@@ -1,0 +1,279 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IZHO",
+  "year": 2020,
+  "problems": [
+    {
+      "id": "IZHO-2020-MAIN-9-12-01",
+      "title": "Две степени по модул n",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – две степени по модул n",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Положителното цяло число n не дели $2^a3^b+1$ за никои положителни цели a и b. Докажете, че n не дели $2^c+3^d$ за никои положителни цели c и d.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Няма такива положителни цели числа c и d.",
+      "solution": "Ако n дели $2^c+3^d$, то n не се дели на 3. Съществува положително цяло k, за което $3^k\\equiv1\\pmod n$. Избираме положително цяло s с ks > d. Умножаваме сбора по $3^{ks-d}$ и изваждаме $3^{ks}-1$. Получаваме, че n дели $2^c3^{ks-d}+1$, което противоречи на условието."
+    },
+    {
+      "id": "IZHO-2020-MAIN-9-12-02",
+      "title": "Пресичащи се подмножества",
+      "type": "counting",
+      "topic": "Комбинации и разположения – пресичащи се подмножества",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "В множество от 20 елемента има 2k + 1 различни седемелементни подмножества, всяко от които се пресича с точно k други от тях. Намерете най-голямото k, за което това е възможно.",
+      "responseType": "written",
+      "images": [],
+      "answer": "2",
+      "solution": "По модул 20 вземаме петте множества от по седем последователни остатъка от 4i + 1 до 4i + 7 за i = 0, 1, 2, 3, 4. Всяко се пресича с двете съседни. Нека k ≥ 2. За фиксирано A означаваме пресичащите го множества с B₁, …, Bₖ, а останалите с C₁, …, Cₖ. Няма три две по две непресичащи се множества, защото 3·7 > 20. Следователно всички C се пресичат по двойки и всяко среща точно едно B. Не могат всички да срещат едно и също B, понеже то среща и A. Нека C₁ среща B₁ и C₂ среща B₂. Всички B без B₁ са непресичащи се с C₁ и затова се пресичат по двойки. Аналогично за всички B без B₂. Значи единствената възможна непресичаща се двойка сред B е B₁ и B₂. Всеки от тях вече среща поне k множества, а всяко друго B среща A и всички останали B. Няма място за още едно C, следователно k ≤ 2."
+    },
+    {
+      "id": "IZHO-2020-MAIN-9-12-03",
+      "title": "Произведения от диагонали и страни",
+      "type": "geometry",
+      "topic": "Планиметрия – произведения от диагонали и страни",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Изпъкнал шестоъгълник ABCDEF е вписан в окръжност. Докажете неравенството AC·BD·CE·DF·AE·BF ≥ 27AB·BC·CD·DE·EF·FA.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Произведението на шестте къси диагонала е поне 27 пъти произведението на страните.",
+      "solution": "Нека x³, y³ и z³ са съответно произведенията на страните, късите диагонали и дългите диагонали. Ползваме, че геометричното средно на сумите на положителни числа по двойки е поне сборът на геометричните средни на двата реда събираеми. Прилагаме го към шестте циклични равенства на Птолемей от вида AC·BD = AB·CD + BC·AD. Получаваме y ≥ x + z√x. От равенствата AD·CF = AC·DF + AF·CD, AD·BE = BD·AE + AB·DE и BE·CF = BF·CE + BC·EF по същия начин следва z² ≥ y + x. Значи (y − x)² ≥ x(y + x), откъдето y ≥ 3x. Повдигането на трета степен дава твърдението."
+    },
+    {
+      "id": "IZHO-2020-MAIN-9-12-04",
+      "title": "Пресечна точка върху симетралата",
+      "type": "geometry",
+      "topic": "Планиметрия – пресечна точка върху симетралата",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В разностранен триъгълник ABC точката I е център на вписаната окръжност, а CN е ъглополовяща на ∠C. Правата CN пресича повторно описаната окръжност на ABC в M. Правата ℓ е успоредна на AB и се допира до вписаната окръжност на ABC. Върху ℓ е избрана точка R така, че CI ⟂ IR. Описаната окръжност на MNR пресича повторно правата IR в S. Докажете, че AS = BS.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IZHO-2020-MAIN-9-12-04.png",
+          "role": "solution",
+          "width": 543,
+          "height": 571,
+          "alt": "Ъглополовящата CM, допирателните ℓ и d и точката T върху MS."
+        }
+      ],
+      "answer": "AS = BS.",
+      "solution": "Работим с насочени ъгли между прави. Нека d е втората допирателна през N към вписаната окръжност. Тогава ∠(ℓ, CI) = ∠(NB, NI) = ∠(NI, d). Симетрията спрямо IR, перпендикулярна на CI, разменя ℓ и d, така че R лежи на d. Нека T е пресечната точка на MS и ℓ. От вписания четириъгълник MNRS и симетрията следва ∠(MN, MS) = ∠(RN, RS) = ∠(RS, RT). Следователно R, T, I, M лежат на една окръжност. Значи ∠(RT, MT) = ∠(RI, MI) = 90° и MS е перпендикулярна на AB. Точката M е средата на дъгата AB без C, затова MS е симетралата на AB.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IZHO-2020-MAIN-9-12-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IZHO-2020-MAIN-9-12-05",
+      "title": "Функция върху целите числа",
+      "type": "algebra",
+      "topic": "Функции и графики – функция върху целите числа",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички функции f от ℤ в ℤ, за които f(4x + 3y) = f(3x + y) + f(x + 2y) за всички цели числа x и y.",
+      "responseType": "written",
+      "images": [],
+      "answer": "При x, кратно на 5, f(x) = ax/5. В останалите случаи f(x) = bx. Числата a и b са произволни цели.",
+      "solution": "При x = 0 получаваме f(3y) = f(y) + f(2y). Замяната y = −2x и това равенство дават f(−x) = −f(x). Означаваме u = 3x + y и v = x + 2y. Равенството f(u + v) = f(u) + f(v) важи точно за разглежданите двойки v ≡ 2u по модул 5, понеже x = (2u − v)/5 и y = (3v − u)/5. В частност върху кратните на 5 функцията е адитивна и f(5t) = tf(5). Нека b = f(1). Двойките (2, −1), (1, 2), (3, 1) дават последователно f(2) = 2b, f(3) = 3b и f(4) = 4b. За t = 5k + r с k ≥ 1 и 1 ≤ r ≤ 4 вземаме v = 5 − r и u = t − v. Тогава v ≡ 2u по модул 5 и двете числа са положителни, по-малки от t и не са кратни на 5. По индукция f(t) = bt, а от нечетността формулата важи и за отрицателни t. Обратно, u, v и u + v или са едновременно кратни на 5, или никое не е кратно на 5, което доказва равенството за посочените функции."
+    },
+    {
+      "id": "IZHO-2020-MAIN-9-12-06",
+      "title": "Разноцветни съседни полета",
+      "type": "counting",
+      "topic": "Графи и мрежи – разноцветни съседни полета",
+      "problemTypes": [
+        "D5"
+      ],
+      "isWordProblem": false,
+      "statement": "В таблица n × n при n > 2 някои полета са черни, а останалите са бели. Във всяко бяло поле записваме броя на черните полета, които имат поне един общ връх с него. Намерете най-големия възможен сбор на всички записани числа.",
+      "responseType": "written",
+      "images": [],
+      "answer": "3n² − 5n + 2",
+      "solution": "Редуващи се едноцветни черни и бели редове дават (n − 1)(3n − 2). За горната граница разпределяме по една единица за всяка разноцветна съседна двойка между общите ѝ върхове поравно. На вътрешен връх се получава 3 само при две съседни черни и две съседни бели полета, иначе най-много 2. На граничен връх без ъглите максимумът е 1/2, а в ъглите е 0. Общата предварителна граница е 3(n − 1)² + 2(n − 1). По всеки път по мрежата от хоризонтална до вертикална страна без ъглови върхове има загуба. Ако всички върхове са максимални, двете начални полета са различни, а при всеки следващ вътрешен връх максимумът продължава вертикалните цветни ивици. На вертикалната страна двете полета тогава са едноцветни. Вземаме по двете вътрешни страни на квадратите с размери от 1 до n − 1 с общ долен ляв ъгъл и аналогично с общ горен десен ъгъл. Тези 2(n − 1) пътя покриват всеки граничен връх без ъглите веднъж, а всеки вътрешен два пъти. Загубата е поне 1/2 на път, дори да разделим загубата от вътрешен връх между двата му пътя. Изваждаме n − 1 и получаваме 3n² − 5n + 2."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IZHO-2020-MAIN-9-12-01",
+      "paperId": "IZHO-2020-MAIN-9-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Първи ден, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2020/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "42f77cbbce09c487bd37c1ca7a0f1743234f9ae2abf26f53c1e163e7119022e8"
+        },
+        {
+          "label": "Решение и оценяване, Първи ден, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2020/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3a8cac3603180aa2910886035abacab1af48bbc1600955e5afbc91b45475a6ad"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2020-MAIN-9-12-02",
+      "paperId": "IZHO-2020-MAIN-9-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Първи ден, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2020/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "42f77cbbce09c487bd37c1ca7a0f1743234f9ae2abf26f53c1e163e7119022e8"
+        },
+        {
+          "label": "Решение и оценяване, Първи ден, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2020/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3a8cac3603180aa2910886035abacab1af48bbc1600955e5afbc91b45475a6ad"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2020-MAIN-9-12-03",
+      "paperId": "IZHO-2020-MAIN-9-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Първи ден, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2020/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "42f77cbbce09c487bd37c1ca7a0f1743234f9ae2abf26f53c1e163e7119022e8"
+        },
+        {
+          "label": "Решение и оценяване, Първи ден, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2020/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3a8cac3603180aa2910886035abacab1af48bbc1600955e5afbc91b45475a6ad"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2020-MAIN-9-12-04",
+      "paperId": "IZHO-2020-MAIN-9-12",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Втори ден, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2020/9-12/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "42f77cbbce09c487bd37c1ca7a0f1743234f9ae2abf26f53c1e163e7119022e8"
+        },
+        {
+          "label": "Решение и оценяване, Втори ден, № 4, с. 3",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2020/9-12/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3a8cac3603180aa2910886035abacab1af48bbc1600955e5afbc91b45475a6ad"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2020-MAIN-9-12-05",
+      "paperId": "IZHO-2020-MAIN-9-12",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Втори ден, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2020/9-12/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "42f77cbbce09c487bd37c1ca7a0f1743234f9ae2abf26f53c1e163e7119022e8"
+        },
+        {
+          "label": "Решение и оценяване, Втори ден, № 5, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2020/9-12/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3a8cac3603180aa2910886035abacab1af48bbc1600955e5afbc91b45475a6ad"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2020-MAIN-9-12-06",
+      "paperId": "IZHO-2020-MAIN-9-12",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Втори ден, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2020/9-12/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "42f77cbbce09c487bd37c1ca7a0f1743234f9ae2abf26f53c1e163e7119022e8"
+        },
+        {
+          "label": "Решение и оценяване, Втори ден, № 6, с. 4",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2020/9-12/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3a8cac3603180aa2910886035abacab1af48bbc1600955e5afbc91b45475a6ad"
+        }
+      ]
+    }
+  ]
+}

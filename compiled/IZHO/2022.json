@@ -1,0 +1,287 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IZHO",
+  "year": 2022,
+  "problems": [
+    {
+      "id": "IZHO-2022-MAIN-9-12-01",
+      "title": "Четност на степени на полиноми",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – четност на степени на полиноми",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Ненулеви полиноми \\(P(x), Q(x), R(x)\\) с реални коефициенти удовлетворяват тъждествата \\(P(x)+Q(x)+R(x)=P(Q(x))+Q(R(x))+R(P(x))=0\\). Докажете, че степените и на трите полинома са четни.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Трите степени са четни.",
+      "solution": "Нека n е най-голямата степен и a, b, c са коефициентите пред \\(x^n\\). Ако n = 0, твърдението е ясно. Иначе сравняваме коефициентите пред \\(x^n\\) и \\(x^{n^2}\\) в съответните равенства. Получаваме \\(a+b+c=0\\) и \\(ab^n+bc^n+ca^n=0\\). Поне два коефициента са ненулеви и от второто равенство следва, че и третият е ненулев. При нечетно n след циклично пренареждане и евентуална смяна на всички знаци имаме a, b > 0 и c = −a − b. Тогава \\(bc^n\\) и \\(ca^n\\) са отрицателни и \\(|bc^n|=b|c|^n>ab^n\\), противоречие."
+    },
+    {
+      "id": "IZHO-2022-MAIN-9-12-02",
+      "title": "Оцветени листа на двоично дърво",
+      "type": "counting",
+      "topic": "Графи и мрежи – оцветени листа на двоично дърво",
+      "problemTypes": [
+        "D5"
+      ],
+      "isWordProblem": false,
+      "statement": "В равнината е начертано двоично дърво с десет нива. Върхът A₁ е свързан с B₁ и B₂. Всеки от тях е свързан с два от върховете C₁, C₂, C₃, C₄, като всеки Cᵢ е свързан с точно един Bⱼ. Продължаваме така до 512 върха J₁, …, J₅₁₂. Всеки от тези 512 върха е син или златист. Разглеждаме пермутациите f на върховете, за които (i) ако X и Y са свързани, то f(X) и f(Y) също са свързани, и (ii) ако X е оцветен, f(X) има същия цвят. Намерете най-голямото M, за което независимо от оцветяването има поне M такива пермутации.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IZHO-2022-MAIN-9-12-02.png",
+          "role": "question",
+          "width": 342,
+          "height": 234,
+          "alt": "Началните нива на двоичното дърво с по два наследника на връх."
+        }
+      ],
+      "answer": "\\(2^{128}\\)",
+      "solution": "Всяко поддърво от последните три нива има поне две допустими пермутации. Или има едноцветна двойка листа с общ родител и можем да ги разменим, или двете двойки са разноцветни и можем да разменим клоните. Имаме 128 независими поддървета, значи поне \\(2^{128}\\) избора. За три нива има три неизоморфни оцветявания с точно две пермутации – три сини и едно златисто листо, обратното и две смесени двойки. На следващото ниво избираме за двата клона две различни от тези три оцветявания. Получават се отново три неизоморфни варианта, а броят на пермутациите се повдига на квадрат, защото клоните не се разменят. Така по индукция границата се достига."
+    },
+    {
+      "id": "IZHO-2022-MAIN-9-12-03",
+      "title": "Отражение и две описани окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – отражение и две описани окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В успоредник ABCD с остър ъгъл A точката N е върху отсечката AD, а точката M – върху отсечката CN, така че AB = BM = CM. Точката K е симетрична на N спрямо правата MD. Правата MK пресича отсечката AD в L. Нека P е общата точка на описаните около AMD и CNK окръжности, която е от същата страна на MK като A. Докажете, че ∠CPM = ∠DPL.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IZHO-2022-MAIN-9-12-03.png",
+          "role": "solution",
+          "width": 586,
+          "height": 572,
+          "alt": "Трите окръжности, отраженията и общата радикална ос PQ."
+        }
+      ],
+      "answer": "∠CPM = ∠DPL.",
+      "solution": "Понеже CM = CD и K е отражението на N, получаваме MK ∥ CD. Нека E е симетричната на C спрямо MD. Тогава DCME и ABME са ромбове, E лежи на KL и ∠DKE = ∠DNM = ∠NDE = ∠NAE. Следователно AEDK е вписан. E е център на окръжността през A, M, D и лежи на тази през C, N, K, понеже CKNE е равнобедрен трапец. Ако Q е втората обща точка, L = AD ∩ KE е радикалният център на трите окръжности и лежи на PQ. Лъчът EC пресича окръжността с център E в I. Дъгите IM и ID са равни, а ∠QPI = ∠QEI/2 = ∠QPC/2. Значи PI разполовява и ∠DPM, и ∠CPQ. Оттук ∠CPM = ∠DPL.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IZHO-2022-MAIN-9-12-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IZHO-2022-MAIN-9-12-04",
+      "title": "Отражения в ъглополовящите",
+      "type": "geometry",
+      "topic": "Отражения и завъртания – отражения в ъглополовящите",
+      "problemTypes": [
+        "C3"
+      ],
+      "isWordProblem": false,
+      "statement": "В триъгълник ABC точката M е средата на AB, а I е центърът на вписаната окръжност. Нека A₁ е отражението на A спрямо BI, а B₁ – на B спрямо AI. Нека N е средата на A₁B₁. Докажете, че IN > IM.",
+      "responseType": "written",
+      "images": [],
+      "answer": "IN > IM.",
+      "solution": "По симетрия IA₁ = IA и IB₁ = IB. С формулата за дължината на медиана получаваме 4(IN² − IM²) = 2IA · IB(cos ∠A₁IB₁ − cos ∠AIB). Нека φ = ∠AIB = 90° + ∠ACB/2. Двата ъгъла ∠A₁IB и ∠AIB₁ също са равни на φ. Затова ∠A₁IB₁ = |360° − 3φ| < φ, понеже 90° < φ < 180°. От намаляването на косинуса следва исканото неравенство."
+    },
+    {
+      "id": "IZHO-2022-MAIN-9-12-05",
+      "title": "Суми от последователни стойности на полином",
+      "type": "algebra",
+      "topic": "Функции и графики – суми от последователни стойности на полином",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е полином \\(f(x)\\) с реални коефициенти от степен, по-голяма от 1. Докажете, че съществуват безброй много положителни цели числа, които не се представят във вида \\(f(n+1)+f(n+2)+\\cdots+f(n+k)\\), където \\(n\\) и \\(k\\) са положителни цели числа.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Има безброй много такива числа.",
+      "solution": "Ако водещият коефициент е отрицателен, само краен брой стойности при естествени аргументи са положителни и сумите са ограничени отгоре. Иначе при степен m ≥ 2 за достатъчно големи x е изпълнено \\(f(x)>bx^m\\) за някое b > 0. Отрицателните членове могат да намалят сумата най-много с константа C. При сума най-много M за голямо n първият член дава \\(bn^m\\le M+C\\). При голямо k последните поне k/2 члена дават \\(b(k/2)^{m+1}\\le M+C\\). Следователно броят на двойките е най-много константа по \\(M^{1/m+1/(m+1)}\\). Показателят е най-много 5/6, така че за достатъчно голямо M повече от половината цели числа от 1 до M не са представени."
+    },
+    {
+      "id": "IZHO-2022-MAIN-9-12-06",
+      "title": "Квадрати с непресичащи се вътрешности",
+      "type": "geometry",
+      "topic": "Координати и вектори – квадрати с непресичащи се вътрешности",
+      "problemTypes": [
+        "C7"
+      ],
+      "isWordProblem": false,
+      "statement": "Съществуват ли две ограничени редици \\(a_1,a_2,\\ldots\\) и \\(b_1,b_2,\\ldots\\), за които при всяка двойка положителни цели числа \\(n\\) и \\(m>n\\) е изпълнено поне едно от неравенствата \\(|a_m-a_n|>1/\\sqrt n\\), \\(|b_m-b_n|>1/\\sqrt n\\)?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не.",
+      "solution": "Да допуснем, че има такива редици, ограничени по абсолютна стойност от C. Около всяка точка \\((a_n,b_n)\\) като център построяваме квадрат със страна \\(1/\\sqrt n\\), успоредна на координатна ос. За m > n сборът от половините на двете страни е най-много \\(1/\\sqrt n\\), така че по условие квадратите са непресичащи се. Всички са в квадрат със страна 2C + 1, но сумата на лицата им е разходящият хармоничен ред. Противоречие."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IZHO-2022-MAIN-9-12-01",
+      "paperId": "IZHO-2022-MAIN-9-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Първи ден, 16 февруари 2022 г., № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2022/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "113e6e3196be112d0526cca60413741028bcfd24061222d3442549eadbdc41b7"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2022/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a92e46eaac4dde859b14c9370ea01e70476278cb0b64ca40905a2e13b1aaf397"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2022-MAIN-9-12-02",
+      "paperId": "IZHO-2022-MAIN-9-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Първи ден, 16 февруари 2022 г., № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2022/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "113e6e3196be112d0526cca60413741028bcfd24061222d3442549eadbdc41b7"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2022/9-12/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a92e46eaac4dde859b14c9370ea01e70476278cb0b64ca40905a2e13b1aaf397"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2022-MAIN-9-12-03",
+      "paperId": "IZHO-2022-MAIN-9-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Първи ден, 16 февруари 2022 г., № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2022/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "113e6e3196be112d0526cca60413741028bcfd24061222d3442549eadbdc41b7"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 4",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2022/9-12/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a92e46eaac4dde859b14c9370ea01e70476278cb0b64ca40905a2e13b1aaf397"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2022-MAIN-9-12-04",
+      "paperId": "IZHO-2022-MAIN-9-12",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Втори ден, 17 февруари 2022 г., № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2022/9-12/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "113e6e3196be112d0526cca60413741028bcfd24061222d3442549eadbdc41b7"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 5",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2022/9-12/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a92e46eaac4dde859b14c9370ea01e70476278cb0b64ca40905a2e13b1aaf397"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2022-MAIN-9-12-05",
+      "paperId": "IZHO-2022-MAIN-9-12",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Втори ден, 17 февруари 2022 г., № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2022/9-12/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "113e6e3196be112d0526cca60413741028bcfd24061222d3442549eadbdc41b7"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 6",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2022/9-12/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a92e46eaac4dde859b14c9370ea01e70476278cb0b64ca40905a2e13b1aaf397"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2022-MAIN-9-12-06",
+      "paperId": "IZHO-2022-MAIN-9-12",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Втори ден, 17 февруари 2022 г., № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2022/9-12/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "113e6e3196be112d0526cca60413741028bcfd24061222d3442549eadbdc41b7"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 7",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2022/9-12/sol#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a92e46eaac4dde859b14c9370ea01e70476278cb0b64ca40905a2e13b1aaf397"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IZHO",
+  "year": 2014,
+  "problems": [
+    {
+      "id": "IZHO-2014-MAIN-9-12-01",
+      "title": "Красиви триъгълници",
+      "type": "geometry",
+      "topic": "Планиметрия – красиви триъгълници",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Точките \\(M,N,K\\) лежат съответно върху страните \\(BC,CA,AB\\) на триъгълник \\(ABC\\) и се различават от върховете му. Наричаме триъгълника \\(MNK\\) красив, ако \\(\\angle BAC=\\angle KMN\\) и \\(\\angle ABC=\\angle KNM\\). Ако в \\(ABC\\) има два красиви триъгълника с общ връх, докажете, че \\(ABC\\) е правоъгълен.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Ъгълът срещу страната с общия връх е \\(90^\\circ\\).",
+      "solution": "Нека общият връх е \\(K\\), а триъгълниците са \\(KMN\\) и \\(KM'N'\\), като \\(M'\\) е между \\(B\\) и \\(M\\). От \\(\\angle MKN=\\angle M'KN'=\\angle C\\) следва, че \\(N'\\) е между \\(N\\) и \\(C\\). Нека \\(R=MN\\cap M'N'\\). Равните ъгли при \\(M,M'\\) и при \\(N,N'\\) дават съответно вписани четириъгълници с върхове \\(K,M,M',R\\) и \\(K,N,N',R\\). Затова \\(\\angle KM'C=180^\\circ-\\angle KRM=\\angle KRN=\\angle KN'N=180^\\circ-\\angle KN'C\\). Значи \\(KM'CN'\\) е вписан и \\(180^\\circ=\\angle C+\\angle M'KN'=2\\angle C\\)."
+    },
+    {
+      "id": "IZHO-2014-MAIN-9-12-02",
+      "title": "Сюрективна функция с дадена композиция",
+      "type": "algebra",
+      "topic": "Функции и графики – сюрективна функция с дадена композиция",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Съществува ли функция \\(f:\\mathbb R\\to\\mathbb R\\), за която (i) за всяко реално \\(y\\) има реално \\(x\\) с \\(f(x)=y\\) и (ii) \\(f(f(x))=(x-1)f(x)+2\\) за всички реални \\(x\\)?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не.",
+      "solution": "Нека \\(a=f(1)\\). Заместването с \\(1\\) и \\(a\\) дава \\(f(a)=2,\\ f(2)=2a\\). Избираме \\(b,c\\) с \\(f(b)=1,\\ f(c)=0\\). Тогава \\(a=b+1\\) и \\(f(0)=2\\). От \\(f(0)=f(a)=2\\), като приложим уравнението при \\(0\\) и \\(a\\), следва \\(0=2a\\). Значи \\(b=-1,\\ f(-1)=1,\\ f(2)=0\\). Но съществува \\(d\\) с \\(f(d)=-1\\), откъдето \\(1=f(-1)=3-d\\) и \\(d=2\\), противоречие."
+    },
+    {
+      "id": "IZHO-2014-MAIN-9-12-03",
+      "title": "Двойки с отношение две или три",
+      "type": "extrema",
+      "topic": "Комбинации и разположения – двойки с отношение две или три",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са 100 различни положителни цели числа. Наричаме двойка от тях добра, ако отношението на по-голямото към по-малкото е 2 или 3. Колко най-много добри двойки могат да се образуват? Едно число може да участва в няколко двойки.",
+      "responseType": "written",
+      "images": [],
+      "answer": "180",
+      "solution": "Записваме всяко число като \\(2^i3^jm\\) с \\(m\\), взаимно просто с 6. За всяко \\(m\\) отбелязваме точките \\((i,j)\\) и отместваме различните групи достатъчно далеч една от друга. Добрите двойки са точно съседните точки на разстояние 1. При \\(a\\) непразни реда и \\(b\\) непразни стълба имаме \\(ab\\ge100\\). В ред с \\(k\\) точки има най-много \\(k-1\\) двойки. Общо получаваме най-много \\((100-a)+(100-b)\\le200-2\\sqrt{ab}\\le180\\) двойки. Квадратът \\(0\\le i,j\\le9\\) при \\(m=1\\) дава точно \\(2\\cdot10\\cdot9=180\\)."
+    },
+    {
+      "id": "IZHO-2014-MAIN-9-12-04",
+      "title": "Полином с две зададени стойности",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – полином с две зададени стойности",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Съществува ли полином \\(P(x)\\) с цели коефициенти, за който \\(P(1+\\sqrt3)=2+\\sqrt3\\) и \\(P(3+\\sqrt5)=3+\\sqrt5\\)?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не.",
+      "solution": "Нека двете стойности на произволен такъв полином са \\(a+b\\sqrt3\\) и \\(c+d\\sqrt5\\), където \\(a,b,c,d\\) са цели. За константите и за \\(P(x)=x\\) са изпълнени \\(a\\equiv c,\\ b\\equiv d\\pmod2\\). Събиране и умножение запазват това свойство, защото при умножението свободните части съдържат съответно множителите 3 и 5 при произведението на коефициентите пред корените, а те са нечетни. Значи свойството важи за всички полиноми с цели коефициенти. Тук обаче 2 и 3 имат различна четност."
+    },
+    {
+      "id": "IZHO-2014-MAIN-9-12-05",
+      "title": "Симетрия при броене на наредени шесторки",
+      "type": "counting",
+      "topic": "Комбинации и разположения – симетрия при броене на наредени шесторки",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(U=\\{1,2,\\ldots,2014\\}\\). За положителни цели \\(a,b,c\\) с \\(f(a,b,c)\\) означаваме броя на наредените шесторки от множества \\((X_1,X_2,X_3,Y_1,Y_2,Y_3)\\), за които (i) \\(Y_1\\subseteq X_1\\subseteq U,\\ |X_1|=a\\), (ii) \\(Y_2\\subseteq X_2\\subseteq U\\setminus Y_1,\\ |X_2|=b\\), (iii) \\(Y_3\\subseteq X_3\\subseteq U\\setminus(Y_1\\cup Y_2),\\ |X_3|=c\\). Докажете, че при разместване на \\(a,b,c\\) стойността на \\(f(a,b,c)\\) не се променя.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(f(a,b,c)=f(b,a,c)=f(a,c,b)\\), откъдето следва пълната симетрия.",
+      "solution": "На всеки елемент на \\(U\\) съпоставяме ред от три цифри. На място \\(i\\) пишем 2 за елемент на \\(Y_i\\), 1 за елемент на \\(X_i\\setminus Y_i\\) и 0 иначе. След 2 може да има само нули. Тази таблица определя еднозначно шесторката, а броевете ненулеви цифри по стълбове са \\(a,b,c\\). Избираме два съседни стълба и във всеки ред разменяме цифрите им освен при двойката \\((1,2)\\). Правилото след 2 остава в сила, а изключението има две ненулеви цифри. Така разменяме съответните броеве. Повторното прилагане връща началната таблица, т.е. получаваме биекция. Съседните размени пораждат всички пермутации."
+    },
+    {
+      "id": "IZHO-2014-MAIN-9-12-06",
+      "title": "Вписани окръжности в мрежа от четириъгълници",
+      "type": "geometry",
+      "topic": "Планиметрия – вписани окръжности в мрежа от четириъгълници",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Четири отсечки разделят изпъкнал четириъгълник на девет четириъгълника. Пресечните точки на отсечките лежат на диагоналите на големия четириъгълник, както е показано на чертежа. Известно е, че в четириъгълниците 1, 2, 3 и 4 могат да се впишат окръжности. Докажете, че и в четириъгълник 5 може да се впише окръжност.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IZHO-2014-MAIN-9-12-06.png",
+          "role": "question",
+          "width": 636,
+          "height": 487,
+          "alt": "Девет четириъгълника. По единия диагонал са 1, 3 и 5, по другия са 4, 3 и 2."
+        },
+        {
+          "assetId": "IZHO-2014-MAIN-9-12-06-2.png",
+          "role": "solution",
+          "width": 636,
+          "height": 691,
+          "alt": "Големият четириъгълник ABCD и четирите вписани окръжности в клетките от условието."
+        }
+      ],
+      "answer": "В четириъгълник 5 може да се впише окръжност.",
+      "solution": "В изпъкнал четириъгълник \\(XYZT\\) нека \\(r_X=\\tan(\\angle YXZ/2)/\\tan(\\angle TXZ/2)\\), а \\(r_Z\\) е аналогичното отношение при \\(Z\\), пак със страната към \\(Y\\) в числителя. Вписаните окръжности на \\(XYZ\\) и \\(XTZ\\) делят с допирните си точки \\(XZ\\) в отношения \\(\\tan(\\angle YZX/2)/\\tan(\\angle YXZ/2)\\) и \\(\\tan(\\angle TZX/2)/\\tan(\\angle TXZ/2)\\). Допирните точки съвпадат точно при \\(r_X=r_Z\\), а чрез формулата за допирателните от \\(X\\) това е равносилно на \\(XY+ZT=XT+YZ\\), критерия за описан четириъгълник. По диагонала \\(AC\\) на втория чертеж при преминаване от една клетка към следващата двата ъгъла са връхни на съответните предишни и отношението се запазва. Клетки 4, 3 и 2 пренасят равенството от \\(A\\) до \\(C\\), следователно \\(ABCD\\) е описан. По диагонала \\(BD\\) клетките 1 и 3 пренасят отношението от \\(B\\) до горния ляв връх на 5. То е равно на това при \\(D\\) по критерия за целия четириъгълник. Това доказва твърдението за 5.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IZHO-2014-MAIN-9-12-06-2.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IZHO-2014-MAIN-9-12-01",
+      "paperId": "IZHO-2014-MAIN-9-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Ден 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2014/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d60c653e4c786e01b75b1e1a9a87a62cba85c671ca63f1557915e39cdde05e0c"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2014/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1806d49c96524fbae73a4f898cd16e377cba3d6f04e461f4500e55e291d96705"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2014-MAIN-9-12-02",
+      "paperId": "IZHO-2014-MAIN-9-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Ден 1, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2014/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d60c653e4c786e01b75b1e1a9a87a62cba85c671ca63f1557915e39cdde05e0c"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2014/9-12/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1806d49c96524fbae73a4f898cd16e377cba3d6f04e461f4500e55e291d96705"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2014-MAIN-9-12-03",
+      "paperId": "IZHO-2014-MAIN-9-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Ден 1, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2014/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d60c653e4c786e01b75b1e1a9a87a62cba85c671ca63f1557915e39cdde05e0c"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 3",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2014/9-12/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1806d49c96524fbae73a4f898cd16e377cba3d6f04e461f4500e55e291d96705"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2014-MAIN-9-12-04",
+      "paperId": "IZHO-2014-MAIN-9-12",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Ден 2, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2014/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d60c653e4c786e01b75b1e1a9a87a62cba85c671ca63f1557915e39cdde05e0c"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 4",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2014/9-12/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1806d49c96524fbae73a4f898cd16e377cba3d6f04e461f4500e55e291d96705"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2014-MAIN-9-12-05",
+      "paperId": "IZHO-2014-MAIN-9-12",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Ден 2, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2014/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d60c653e4c786e01b75b1e1a9a87a62cba85c671ca63f1557915e39cdde05e0c"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 5",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2014/9-12/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1806d49c96524fbae73a4f898cd16e377cba3d6f04e461f4500e55e291d96705"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2014-MAIN-9-12-06",
+      "paperId": "IZHO-2014-MAIN-9-12",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Ден 2, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2014/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d60c653e4c786e01b75b1e1a9a87a62cba85c671ca63f1557915e39cdde05e0c"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 6",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2014/9-12/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1806d49c96524fbae73a4f898cd16e377cba3d6f04e461f4500e55e291d96705"
+        }
+      ]
+    }
+  ]
+}

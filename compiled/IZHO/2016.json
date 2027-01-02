@@ -1,0 +1,280 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IZHO",
+  "year": 2016,
+  "problems": [
+    {
+      "id": "IZHO-2016-MAIN-9-12-01",
+      "title": "Равнолицеви четириъгълници",
+      "type": "geometry",
+      "topic": "Планиметрия – равнолицеви четириъгълници",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Четириъгълник \\(ABCD\\) е вписан в окръжност с център \\(O\\). Диагоналите му се пресичат в \\(M\\). Описаната около \\(ABM\\) окръжност пресича страните \\(AD\\) и \\(BC\\) съответно в \\(N\\) и \\(K\\). Докажете, че получените четириъгълници \\(NOMD\\) и \\(KOMC\\) имат равни лица.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IZHO-2016-MAIN-9-12-01.png",
+          "role": "solution",
+          "width": 459,
+          "height": 463,
+          "alt": "Вписаният четириъгълник ABCD, окръжността през A, B и M и допирателната в D."
+        }
+      ],
+      "answer": "\\(S_{NOMD}=S_{KOMC}\\).",
+      "solution": "Ъглите \\(CAD\\) и \\(DBC\\) лежат на една и съща дъга от първата окръжност. Равенството им дава \\(MN=MK\\) като хорди на втората окръжност. Допирателната в \\(D\\) към първата сключва с \\(AD\\) ъгъл, равен на \\(\\angle ABD=\\angle MND\\), понеже \\(ABMN\\) е вписан. Значи \\(MN\\) е успоредна на допирателната и \\(MN\\perp OD\\). Аналогично \\(MK\\perp OC\\). Понеже \\(OD=OC\\), лицата са равни на половината от равните произведения \\(MN\\cdot OD\\) и \\(MK\\cdot OC\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IZHO-2016-MAIN-9-12-01.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IZHO-2016-MAIN-9-12-02",
+      "title": "Частични суми, които са точни квадрати",
+      "type": "extrema",
+      "topic": "Редици и закономерности – частични суми, които са точни квадрати",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Числата \\(a_1,a_2,\\ldots,a_{100}\\) са пермутация на числата \\(1,2,\\ldots,100\\). Нека \\(S_1=a_1,\\ S_2=a_1+a_2,\\ldots,S_{100}=a_1+\\cdots+a_{100}\\). Колко най-много точни квадрати може да има сред числата \\(S_1,S_2,\\ldots,S_{100}\\)?",
+      "responseType": "written",
+      "images": [],
+      "answer": "60",
+      "solution": "Добавяме \\(S_0=0\\) и подреждаме квадратите като \\(0=m_0^2<m_1^2<\\cdots\\). Понеже \\(S_{100}=5050<72^2\\), корените са най-много 71. Всяка стъпка \\(m_{j+1}-m_j=1\\) изисква нечетно събираемо в съответния блок, затова има най-много 50 такива стъпки. При 61 квадрата освен нулата получаваме \\(m_{61}\\ge50+2\\cdot11=72\\), невъзможно. За пример първо подреждаме нечетните числа във възходящ ред, така че \\(S_i=i^2\\) за \\(1\\le i\\le50\\). После за \\(i=0,1,\\ldots,7\\) добавяме поред четворките \\((2+8i,100-4i,4+8i,98-4i)\\). Така \\(S_{54+4i}=(52+2i)^2\\). Завършваме с \\(30,40,64,66,68,6,8,14,16,32,38,46,54,62,22,24,48,56\\). Всички числа са използвани точно веднъж, а \\(S_{87}=68^2\\) и \\(S_{96}=70^2\\)."
+    },
+    {
+      "id": "IZHO-2016-MAIN-9-12-03",
+      "title": "Червени и зелени градове",
+      "type": "counting",
+      "topic": "Графи и мрежи – червени и зелени градове",
+      "problemTypes": [
+        "D5",
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "В Графландия има 60 града. Всеки два града са свързани с еднопосочен път. Докажете, че четири града могат да се оцветят в червено, а други четири в зелено така, че всеки път между червен и зелен град да е насочен от червения към зеления град.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Такова оцветяване винаги съществува.",
+      "solution": "Нека от град \\(i\\) излизат \\(k_i\\) пътя. Броят на двойките от град и четворка, към чиито градове от него водят пътища, е \\(S=\\sum\\binom{k_i}{4}\\), а \\(\\sum k_i=\\binom{60}{2}=30\\cdot59\\). При \\(m\\ge n+2\\) замяната на две стойности \\(m,n\\) с \\(m-1,n+1\\) не увеличава сумата, защото \\(\\binom{m-1}{3}\\ge\\binom n3\\). След изравняване остават по 30 стойности 29 и 30. Следователно \\(S\\ge30\\binom{29}{4}+30\\binom{30}{4}>3\\binom{60}{4}\\). Към някоя зелена четворка водят пътища от поне четири града, които оцветяваме в червено."
+    },
+    {
+      "id": "IZHO-2016-MAIN-9-12-04",
+      "title": "Строго намаляваща функция с неравенство",
+      "type": "algebra",
+      "topic": "Функции и графики – строго намаляваща функция с неравенство",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички \\(k>0\\), за които съществува строго намаляваща функция \\(g:(0,+\\infty)\\to(0,+\\infty)\\), такава че \\(g(x)\\ge kg(x+g(x))\\) за всяко \\(x>0\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(0<k\\le1\\).",
+      "solution": "При \\(0<k\\le1\\) всяка строго намаляваща положителна функция върши работа, например \\(g(x)=1/x\\). При \\(k>1\\) полагаме \\(s=1/k,\\ x_0=x>0,\\ x_{n+1}=x_n+g(x_n)\\). Тогава \\(g(x_{n+1})\\le sg(x_n)\\), следователно \\(g(x_n)\\le s^ng(x)\\) и \\(x_n\\le x+(1+s+\\cdots+s^{n-1})g(x)<x+g(x)/(1-s)=L\\). Но \\(0<g(L)<g(x_n)\\le s^ng(x)\\to0\\), противоречие."
+    },
+    {
+      "id": "IZHO-2016-MAIN-9-12-05",
+      "title": "Пресечна точка на три перпендикуляра",
+      "type": "geometry",
+      "topic": "Планиметрия – пресечна точка на три перпендикуляра",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е изпъкнал шестоъгълник \\(ABCDEF\\), в който \\(AB\\parallel DE,\\ BC\\parallel EF,\\ CD\\parallel FA\\). Точките \\(M,N,K\\) са пресечните точки съответно на правите \\(BD\\) и \\(AE\\), \\(AC\\) и \\(DF\\), \\(CE\\) и \\(BF\\). Докажете, че перпендикулярите, спуснати от \\(M,N,K\\) съответно към правите \\(AB,CD,EF\\), минават през една точка.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Общата точка е радикалният център на окръжностите с диаметри AD, BE и CF.",
+      "solution": "За трапец \\(PQRS\\) с \\(PQ\\parallel RS\\) и \\(T=PS\\cap QR\\) радикалната ос на окръжностите с диаметри \\(PR,QS\\) е перпендикулярът от \\(T\\) към основите. Наистина, общите хорди на всяка от двете окръжности с окръжността с диаметър \\(PQ\\) лежат върху височините на \\(TPQ\\) от \\(P\\) и \\(Q\\). Следователно радикалната ос минава през ортоцентъра на \\(TPQ\\), а аналогично и през този на \\(TRS\\). И двата са върху височината от \\(T\\). Освен това отсечката между средите на диагоналите е успоредна на основите, което дава посоката на оста и при съвпадащи ортоцентрове. Прилагаме твърдението към \\(ABDE,CDFA,EFBC\\). Получаваме трите по двойки радикални оси на окръжностите с диаметри \\(AD,BE,CF\\), които не са успоредни и минават през радикалния им център."
+    },
+    {
+      "id": "IZHO-2016-MAIN-9-12-06",
+      "title": "Удобни знаменатели на ирационални числа",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – удобни знаменатели на ирационални числа",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Наричаме положителното цяло число \\(q\\) удобен знаменател за реално число \\(\\alpha\\), ако \\(\\left|\\alpha-\\frac pq\\right|<\\frac1{10q}\\) за някое цяло \\(p\\). Докажете, че ако две ирационални числа \\(\\alpha,\\beta\\) имат едно и също множество от удобни знаменатели, то \\(\\alpha+\\beta\\) или \\(\\alpha-\\beta\\) е цяло число.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(\\alpha+\\beta\\in\\mathbb Z\\) или \\(\\alpha-\\beta\\in\\mathbb Z\\).",
+      "solution": "Първо нека \\(0<\\alpha,\\beta<1/10\\). За общите удобни знаменатели \\(q_1<q_2<\\cdots\\) числителите са еднозначни и започват с 0 при \\(q_1=1\\). Ако \\(q_{i+1}=q_i+1\\), числителят остава същият. Иначе нараства точно с 1, защото стъпката при поредните кратни на \\(\\alpha\\) е под \\(1/10\\), така че не може да се прескочи интервалът около следващото цяло число. Същото важи за \\(\\beta\\). Следователно числителите съвпадат и \\(q_i|\\alpha-\\beta|<1/5\\) за всички \\(i\\), значи \\(\\alpha=\\beta\\). В общия случай избираме общ удобен знаменател \\(q\\), който съществува по гъстотата на дробните части на кратните на ирационално число. След евентуални смени на знаците дробните части на \\(q\\alpha,q\\beta\\) са в \\((0,1/10)\\) и имат едни и същи удобни знаменатели, понеже за тях проверяваме кратните на \\(q\\). Значи \\(\\alpha-\\beta=r/q\\) за цяло \\(r\\). Ако това не е цяло, избираме \\(k\\), за което дробната част на \\(kr/q\\) е в \\([1/3,2/3]\\). По гъстотата някое \\((nq+k)\\alpha\\) е на разстояние под \\(1/10\\) от цяло число. Същото трябва да важи за \\((nq+k)\\beta\\), но разликата има дробна част в \\([1/3,2/3]\\), противоречие. Връщането на знаците дава твърдението."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IZHO-2016-MAIN-9-12-01",
+      "paperId": "IZHO-2016-MAIN-9-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Ден 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2016/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c7b598e3f17e0b4dcb9d624b09be9e5a4a079d1169be9417ec9ea7dfdca6ae7d"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2016/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2628a7d85d51c68984cdfe4a8a1ca1bc78db63c7c831759bfb703b50bee96a39"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2016-MAIN-9-12-02",
+      "paperId": "IZHO-2016-MAIN-9-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Ден 1, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2016/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c7b598e3f17e0b4dcb9d624b09be9e5a4a079d1169be9417ec9ea7dfdca6ae7d"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2016/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2628a7d85d51c68984cdfe4a8a1ca1bc78db63c7c831759bfb703b50bee96a39"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2016-MAIN-9-12-03",
+      "paperId": "IZHO-2016-MAIN-9-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Ден 1, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2016/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c7b598e3f17e0b4dcb9d624b09be9e5a4a079d1169be9417ec9ea7dfdca6ae7d"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2016/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2628a7d85d51c68984cdfe4a8a1ca1bc78db63c7c831759bfb703b50bee96a39"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2016-MAIN-9-12-04",
+      "paperId": "IZHO-2016-MAIN-9-12",
+      "position": "4",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Ден 2, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2016/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c7b598e3f17e0b4dcb9d624b09be9e5a4a079d1169be9417ec9ea7dfdca6ae7d"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2016/9-12/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2628a7d85d51c68984cdfe4a8a1ca1bc78db63c7c831759bfb703b50bee96a39"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2016-MAIN-9-12-05",
+      "paperId": "IZHO-2016-MAIN-9-12",
+      "position": "5",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, Ден 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2016/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c7b598e3f17e0b4dcb9d624b09be9e5a4a079d1169be9417ec9ea7dfdca6ae7d"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2016/9-12/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2628a7d85d51c68984cdfe4a8a1ca1bc78db63c7c831759bfb703b50bee96a39"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2016-MAIN-9-12-06",
+      "paperId": "IZHO-2016-MAIN-9-12",
+      "position": "6",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Ден 2, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2016/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c7b598e3f17e0b4dcb9d624b09be9e5a4a079d1169be9417ec9ea7dfdca6ae7d"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2016/9-12/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2628a7d85d51c68984cdfe4a8a1ca1bc78db63c7c831759bfb703b50bee96a39"
+        }
+      ]
+    }
+  ]
+}

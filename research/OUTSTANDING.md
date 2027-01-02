@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 8,986 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 9,010 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 892 papers and 8,675 known positions. Of these, 7692 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 896 papers and 8,699 known positions. Of these, 7716 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -97,34 +97,6 @@ The [review queue](tracking.json) contains 892 papers and 8,675 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
-- IZHO · 2025 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2025/9-12/probs>
-- IZHO · 2025 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2025/9-12/sol>
-- IZHO · 2024 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2024/9-12/probs>
-- IZHO · 2024 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2024/9-12/sol>
-- IZHO · 2023 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2023/9-12/probs>
-- IZHO · 2023 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2023/9-12/sol>
-- IZHO · 2022 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2022/9-12/probs>
-- IZHO · 2022 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2022/9-12/sol>
-- IZHO · 2021 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2021/9-12/probs>
-- IZHO · 2021 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2021/9-12/sol>
-- IZHO · 2020 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2020/9-12/probs>
-- IZHO · 2020 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2020/9-12/sol>
-- IZHO · 2019 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2019/9-12/probs>
-- IZHO · 2019 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2019/9-12/sol>
-- IZHO · 2018 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2018/9-12/probs>
-- IZHO · 2018 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2018/9-12/sol>
-- IZHO · 2017 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2017/9-12/probs>
-- IZHO · 2017 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2017/9-12/sol>
-- IZHO · 2016 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2016/9-12/probs>
-- IZHO · 2016 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2016/9-12/sol>
-- IZHO · 2015 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2015/9-12/probs>
-- IZHO · 2015 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2015/9-12/sol>
-- IZHO · 2014 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2014/9-12/probs>
-- IZHO · 2014 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2014/9-12/sol>
-- IZHO · 2013 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2013/9-12/sol>
-- IZHO · 2012 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2012/9-12/probs>
-- IZHO · 2011 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2011/9-12/probs>
-- IZHO · 2010 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2010/9-12/sol>
 
 ## Hosts awaiting approval
 
@@ -613,6 +585,10 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [IMO-1994-SELECTION](competitions/IMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
 | [IMO-2016-SELECTION](competitions/IMO.md) | incomplete | 1, 2, 3, 4, 5, 6 |
 | [IS-2005-MAIN-4](competitions/IS.md) | reviewed | 13 |
+| [IZHO-2010-MAIN-9-12](competitions/IZHO.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [IZHO-2013-MAIN-9-12](competitions/IZHO.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [IZHO-2024-MAIN-9-12](competitions/IZHO.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [IZHO-2025-MAIN-9-12](competitions/IZHO.md) | incomplete | 1, 2, 3, 4, 5, 6 |
 | [JBMO-1998-FINAL](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
 | [JBMO-1999-FINAL](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |
 | [JBMO-2001-FINAL](competitions/JBMO.md) | incomplete | 1, 2, 3, 4 |

@@ -1,0 +1,295 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IZHO",
+  "year": 2019,
+  "problems": [
+    {
+      "id": "IZHO-2019-MAIN-9-12-01",
+      "title": "Разлагания на факториел",
+      "type": "counting",
+      "topic": "Комбинации и разположения – разлагания на факториел",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Докажете, че има поне 100! начина да се представи числото 100! като сбор на събираеми от множеството {1!, 2!, 3!, …, 99!}. Разлаганията, които се различават само по реда на събираемите, се смятат за еднакви. Всяко събираемо може да участва многократно. Припомняме, че n! = 1·2·…·n.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Начините са поне 100!",
+      "solution": "За n = 4 има 13 разлагания с 1! и 2!, още 10 с точно едно 3! и поне едно с две събираеми 3!, общо поне 24. Нека n! има поне n! разлагания с по-малки факториели. В разлагане на (n + 1)! използваме i събираеми n!, където i е от 0 до n. Останалото (n + 1 − i)n! се разлага по поне n! начина, като във всяко разлагане на n! умножим броя на всяко събираемо по n + 1 − i. Така за различните i получаваме общо поне (n + 1)n! = (n + 1)! начина. По индукция стигаме до n = 100."
+    },
+    {
+      "id": "IZHO-2019-MAIN-9-12-02",
+      "title": "Най-добра константа в цикличен сбор",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – най-добра константа в цикличен сбор",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете най-голямото реално C, за което за всички две по две различни положителни реални числа $a_1,a_2,\\ldots,a_{2019}$ е вярно $\\frac{a_1}{|a_2-a_3|}+\\frac{a_2}{|a_3-a_4|}+\\cdots+\\frac{a_{2018}}{|a_{2019}-a_1|}+\\frac{a_{2019}}{|a_1-a_2|}>C$.",
+      "responseType": "written",
+      "images": [],
+      "answer": "1010",
+      "solution": "След циклично преномериране нека $a_1$ е най-малко. Тръгваме от индекс 2. При $i<2018$ избираме следващ индекс j измежду i + 1 и i + 2 с по-голямо $a_j$. Съответното събираемо е строго над $a_i/a_j$. При 2018 продължаваме до 2019, а оттам до 2, със същата оценка поради минималността на $a_1$. До 2018 или 2019 са нужни поне 1008 или 1009 стъпки, а за затваряне на цикъла съответно още две или една. Поне 1010 отношения имат произведение 1, така че сборът им е поне 1010. За острота нека $a_{2j-1}=1+j\\varepsilon$ за $1\\leq j\\leq1009$, $a_{2j}=j\\varepsilon$ за $1\\leq j\\leq1008$, $a_{2018}=\\varepsilon^2$ и $a_{2019}=1$. При положително ε, клонящо към нула, всички 1010 събираеми с нечетен индекс клонят към 1, а останалите към 0."
+    },
+    {
+      "id": "IZHO-2019-MAIN-9-12-03",
+      "title": "Описан четириъгълник от допирателни",
+      "type": "geometry",
+      "topic": "Планиметрия – описан четириъгълник от допирателни",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Продължението на медианата CM на триъгълника ABC пресича описаната му окръжност ω в N. Точките P и Q лежат съответно на лъчите CA и CB, като PM ∥ BN и QM ∥ AN. Точките X и Y са съответно върху отсечките PM и QM, като PY и QX са допирателни към ω. Отсечките PY и QX се пресичат в Z. Докажете, че в четириъгълника MXZY може да се впише окръжност.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IZHO-2019-MAIN-9-12-03.png",
+          "role": "solution",
+          "width": 1312,
+          "height": 399,
+          "alt": "Фигури 1 и 2 към признака за вписване на окръжност в CKDL."
+        },
+        {
+          "assetId": "IZHO-2019-MAIN-9-12-03-2.png",
+          "role": "solution",
+          "width": 947,
+          "height": 607,
+          "alt": "Фигура 3 с допирателните PY и QX и техните допирни точки Y₁ и X₁."
+        }
+      ],
+      "answer": "MXZY е описан около окръжност.",
+      "solution": "В триъгълник ABC нека K е на BC, L е на AC и D = AK ∩ BL. За вписване на окръжност в CKDL е необходимо и достатъчно AC − BC = AD − BD. Необходимостта следва от равните допирателни от една точка. За обратното прекарваме през A втората допирателна към вписаната окръжност на BLC. Тя пресича BL в D₁, за която AD₁ − BD₁ = AC − BC. Ако D и D₁ са различни, то |AD − AD₁| = DD₁, невъзможно по неравенството на триъгълника. В условието ∠ACN = ∠ABN = ∠AMP, затова PM е допирателна към описаната окръжност на AMC. За допирните точки Y₁ и X₁ на PY и QX с ω получаваме PM² = PA·PC = PY₁² и аналогично QM = QX₁. От ZX₁ = ZY₁ следва PM − QM = PZ − QZ. Прилагаме доказания признак в триъгълника PQM за пресичащите се в Z отсечки PY и QX.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IZHO-2019-MAIN-9-12-03.png",
+            "IZHO-2019-MAIN-9-12-03-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IZHO-2019-MAIN-9-12-04",
+      "title": "Две външновписани окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – две външновписани окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е равнобедрен триъгълник ABC с AC = BC. Избрана е точка D върху страната AC. Окръжността S₁ с радиус R и център O₁ се допира до отсечката AD и до продълженията на BA и BD съответно след A и D. Окръжността S₂ с радиус 2R и център O₂ се допира до отсечката DC и до продълженията на BD и BC съответно след D и C. Допирателната към описаната окръжност на триъгълника BO₁O₂ в точка O₂ пресича правата BA в точка F. Докажете, че O₁F = O₁O₂.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IZHO-2019-MAIN-9-12-04.png",
+          "role": "solution",
+          "width": 575,
+          "height": 574,
+          "alt": "Окръжностите S₁ и S₂ и завъртането, което праща N в K и O₂ в O."
+        }
+      ],
+      "answer": "O₁F = O₁O₂.",
+      "solution": "Имаме ∠A = ∠B и от двете ъглополовящи при B следва ∠O₁BO₂ = ∠B/2. Успоредната на AC права през O₂ е на разстояние 2R от AC и се допира до S₁ в N. Нека K е допирната точка на S₁ с BA. При завъртането около O₁ по часовниковата стрелка, което праща N в K, образът O на O₂ е върху BA. Имаме O₁O = O₁O₂ и ∠OO₁O₂ = ∠NO₁K = 180° − ∠A. Оттук ∠O₁O₂O = ∠B/2 = ∠O₁BO₂, така че O₂O е допирателната към описаната окръжност на BO₁O₂. Следователно O = F.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "IZHO-2019-MAIN-9-12-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IZHO-2019-MAIN-9-12-05",
+      "title": "Минимален период върху взаимно простите числа",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – минимален период върху взаимно простите числа",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n > 1 е цяло и I е множеството от целите числа, взаимно прости с n. Дадена е функция f от I в ℤ, където ℤ е множеството на целите числа. Положително цяло k се нарича период на f, ако f(a) = f(b) за всички a, b от I с a ≡ b по модул k. Известно е, че n е период на f. Докажете, че минималният период на функцията дели всичките ѝ периоди. Например при n = 6 функция с период 6 се определя от f(1) и f(5). Ако f(1) = f(5), минималният период е 1, а ако f(1) ≠ f(5), той е 3.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Минималният период дели всеки период.",
+      "solution": "Нека p и q са периоди и d е най-големият им общ делител. Ако a и b от I са сравними по модул d, системата x ≡ a по модул p и x ≡ b по модул q има решение. За всеки прост делител r на n, който не дели pq, добавяме x ≡ 1 по модул r. Системата остава разрешима по китайската теорема за остатъците. За r, делящ pq и n, вече имаме x ≡ a или x ≡ b по модул r, затова x е взаимно просто с n. Следователно f(a) = f(x) = f(b) и d е период. Ако p е минималният период, непременно d = p, т.е. p дели q."
+    },
+    {
+      "id": "IZHO-2019-MAIN-9-12-06",
+      "title": "Две операции върху кубичен полином",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – две операции върху кубичен полином",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Върху полином от трета степен произволен брой пъти могат да се прилагат следните две операции. Първо, обръщаме реда на коефициентите, включително нулевите, например от x³ − 2x² − 3 получаваме −3x³ − 2x + 1. Второ, заменяме P(x) с P(x + 1). Възможно ли е от x³ − 2 да се получи x³ − 3x² + 3x − 3?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не.",
+      "solution": "За P(x) = ax³ + bx² + cx + d положете Δ(P) = 3ad − bc. Обръщането на коефициентите не променя Δ. При замяна с P(x + 1) получаваме коефициенти a, b + 3a, c + 3a + 2b и d + a + b + c. Новата стойност е Δ(P) − (2b² + 6ab + 6a²), която не надхвърля старата, защото изваждаме 2(b + 3a/2)² + 3a²/2. За началния полином Δ = −6, а за търсения Δ = 0, което е невъзможно."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IZHO-2019-MAIN-9-12-01",
+      "paperId": "IZHO-2019-MAIN-9-12",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, Първи ден, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2019/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4b37e7aef101dd3d39ac7670ef4e929339d880ce81a460dd3c057a693c951594"
+        },
+        {
+          "label": "Решение и оценяване, Първи ден, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2019/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "72e0eef78e3e6fa4768ebbd41eab6471258f92511c36dec08fd9fecd8c77d4ad"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2019-MAIN-9-12-02",
+      "paperId": "IZHO-2019-MAIN-9-12",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, Първи ден, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2019/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4b37e7aef101dd3d39ac7670ef4e929339d880ce81a460dd3c057a693c951594"
+        },
+        {
+          "label": "Решение и оценяване, Първи ден, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2019/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "72e0eef78e3e6fa4768ebbd41eab6471258f92511c36dec08fd9fecd8c77d4ad"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2019-MAIN-9-12-03",
+      "paperId": "IZHO-2019-MAIN-9-12",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, Първи ден, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2019/9-12/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4b37e7aef101dd3d39ac7670ef4e929339d880ce81a460dd3c057a693c951594"
+        },
+        {
+          "label": "Решение и оценяване, Първи ден, № 3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2019/9-12/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "72e0eef78e3e6fa4768ebbd41eab6471258f92511c36dec08fd9fecd8c77d4ad"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2019-MAIN-9-12-04",
+      "paperId": "IZHO-2019-MAIN-9-12",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, Втори ден, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2019/9-12/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4b37e7aef101dd3d39ac7670ef4e929339d880ce81a460dd3c057a693c951594"
+        },
+        {
+          "label": "Решение и оценяване, Втори ден, № 4, с. 3",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2019/9-12/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "72e0eef78e3e6fa4768ebbd41eab6471258f92511c36dec08fd9fecd8c77d4ad"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2019-MAIN-9-12-05",
+      "paperId": "IZHO-2019-MAIN-9-12",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 5, Втори ден, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2019/9-12/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4b37e7aef101dd3d39ac7670ef4e929339d880ce81a460dd3c057a693c951594"
+        }
+      ]
+    },
+    {
+      "problemId": "IZHO-2019-MAIN-9-12-06",
+      "paperId": "IZHO-2019-MAIN-9-12",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, Втори ден, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2019/9-12/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4b37e7aef101dd3d39ac7670ef4e929339d880ce81a460dd3c057a693c951594"
+        },
+        {
+          "label": "Решение и оценяване, Втори ден, № 6, с. 5",
+          "url": "https://klasirane.com/api/competitions/IZHO/All/2019/9-12/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "72e0eef78e3e6fa4768ebbd41eab6471258f92511c36dec08fd9fecd8c77d4ad"
+        }
+      ]
+    }
+  ]
+}
