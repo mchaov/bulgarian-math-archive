@@ -14,3 +14,11 @@ The [Klasirane listing](https://klasirane.com/competitions/NVO%207/All) identifi
 - [All](https://klasirane.com/competitions/NVO%207/All) → MAIN
 
 Provider labels include 7 кл. Use the [paper register](../../sources/papers/NVOVII.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Edition evidence
+
+- Each grade VII mathematics paper has two modules or parts. Keep the date, variant and continuous numbering together. Use physical PDF pages for citations where the page numbering restarts or the key follows a separate booklet.
+- The 2010 and 2011 papers contain 30 positions each. In 2010 the second module and the key identify variant 2. There are 24 positions per indexed sitting from 2012 through 2018, 25 in 2019 and 23 in each of 2020–2025.
+- The 2013 drawing task at № 20 and the 2014 task at № 19 use official assessment criteria. The example constructions are independent. The 2016 test uses one diagram for № 14–16. At № 20 the text mentions eight triangles and the printed grid labels A through G. Preserve the wording, grid and marking guide together.
+- Both modules of the 2017 paper show 22 May and variant 3. The undated scoring guide matches the same choice sequence, attendance table at № 22, polynomial exercise at № 23 and geometry problem at № 24.
+- The formula sheets following the 2022 grading material remain in the original. The 2023 first part has two short written responses after eighteen choice questions. For 2024 and 2025 all twenty responses in the first part are multiple choice.

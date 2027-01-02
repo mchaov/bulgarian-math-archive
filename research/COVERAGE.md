@@ -66,7 +66,7 @@ Select the competition for the research brief or the paper count for its registe
 | [DZI · ДЗИ по математика](competitions/DZI.md) | active | [47](../sources/papers/DZI.json) | 2008–2024 | 1,222 | 34 | 0 | 0 | 0 | — |
 | [NVOX · НВО по математика за 10. клас](competitions/NVOX.md) | active | [5](../sources/papers/NVOX.json) | 2021–2025 | 85 | 0 | 0 | 0 | 0 | — |
 | [NVOIV · НВО по математика за 4. клас](competitions/NVOIV.md) | active | [18](../sources/papers/NVOIV.json) | 2007–2019, 2021–2025 | 364 | 14 | 0 | 0 | 0 | — |
-| [NVOVII · НВО по математика за 7. клас](competitions/NVOVII.md) | active | [0](../sources/papers/NVOVII.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [NVOVII · НВО по математика за 7. клас](competitions/NVOVII.md) | active | [15](../sources/papers/NVOVII.json) | 2010–2014, 2016–2025 | 363 | 4 | 0 | 0 | 0 | — |
 
 ## Collections
 
@@ -80,7 +80,7 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 4 | Четвърти клас | 6,648 |
 | 5 | Пети клас | 5,839 |
 | 6 | Шести клас | 5,903 |
-| 7 | Седми клас | 6,675 |
+| 7 | Седми клас | 7,039 |
 | 8 | Осми клас | 5,304 |
 | 9 | Девети клас | 5,032 |
 | 10 | Десети клас | 4,933 |
@@ -115,4 +115,4 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 39 | WMTC, група Intermediate | 215 |
 | 40 | WMTC, група Advanced | 214 |
 
-67,433 problem and collection pairs across 40 collections.
+67,797 problem and collection pairs across 40 collections.

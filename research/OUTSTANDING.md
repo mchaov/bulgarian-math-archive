@@ -109,36 +109,6 @@ The [review queue](tracking.json) contains 1049 papers and 10,991 known position
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
-- NVOVII · 2025 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2025/7%20%D0%BA%D0%BB/probs>
-- NVOVII · 2025 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2025/7%20%D0%BA%D0%BB/sol>
-- NVOVII · 2024 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2024/7%20%D0%BA%D0%BB/probs>
-- NVOVII · 2024 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2024/7%20%D0%BA%D0%BB/sol>
-- NVOVII · 2023 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2023/7%20%D0%BA%D0%BB/probs>
-- NVOVII · 2023 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2023/7%20%D0%BA%D0%BB/sol>
-- NVOVII · 2022 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2022/7%20%D0%BA%D0%BB/probs>
-- NVOVII · 2022 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2022/7%20%D0%BA%D0%BB/sol>
-- NVOVII · 2021 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2021/7%20%D0%BA%D0%BB/probs>
-- NVOVII · 2021 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2021/7%20%D0%BA%D0%BB/sol>
-- NVOVII · 2020 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2020/7%20%D0%BA%D0%BB/probs>
-- NVOVII · 2020 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2020/7%20%D0%BA%D0%BB/sol>
-- NVOVII · 2019 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2019/7%20%D0%BA%D0%BB/probs>
-- NVOVII · 2019 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2019/7%20%D0%BA%D0%BB/sol>
-- NVOVII · 2018 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2018/7%20%D0%BA%D0%BB/probs>
-- NVOVII · 2018 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2018/7%20%D0%BA%D0%BB/sol>
-- NVOVII · 2017 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2017/7%20%D0%BA%D0%BB/probs>
-- NVOVII · 2017 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2017/7%20%D0%BA%D0%BB/sol>
-- NVOVII · 2016 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2016/7%20%D0%BA%D0%BB/probs>
-- NVOVII · 2016 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2016/7%20%D0%BA%D0%BB/sol>
-- NVOVII · 2014 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2014/7%20%D0%BA%D0%BB/probs>
-- NVOVII · 2014 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2014/7%20%D0%BA%D0%BB/sol>
-- NVOVII · 2013 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2013/7%20%D0%BA%D0%BB/probs>
-- NVOVII · 2013 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2013/7%20%D0%BA%D0%BB/sol>
-- NVOVII · 2012 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2012/7%20%D0%BA%D0%BB/probs>
-- NVOVII · 2012 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2012/7%20%D0%BA%D0%BB/sol>
-- NVOVII · 2011 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2011/7%20%D0%BA%D0%BB/probs>
-- NVOVII · 2011 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2011/7%20%D0%BA%D0%BB/sol>
-- NVOVII · 2010 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2010/7%20%D0%BA%D0%BB/probs>
-- NVOVII · 2010 · MAIN · <https://klasirane.com/api/competitions/NVO%207/All/2010/7%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 
