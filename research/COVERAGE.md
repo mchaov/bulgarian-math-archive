@@ -63,6 +63,7 @@ Select the competition for the research brief or the paper count for its registe
 | [RMM · RMM](competitions/RMM.md) | active | [16](../sources/papers/RMM.json) | 2009, 2011, 2013, 2015–2017, 2019, 2021, 2023–2025 | 64 | 0 | 0 | 0 | 5 | — |
 | [SASMO · SASMO](competitions/SASMO.md) | active | [34](../sources/papers/SASMO.json) | 2015 | 200 | 10 | 3 | 0 | 25 | — |
 | [WMTC · Световно отборно първенство по математика](competitions/WMTC.md) | active | [126](../sources/papers/WMTC.json) | 2022–2025 | 612 | 33 | 0 | 0 | 81 | — |
+| [DZI · ДЗИ по математика](competitions/DZI.md) | active | [0](../sources/papers/DZI.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
