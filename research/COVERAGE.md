@@ -66,6 +66,7 @@ Select the competition for the research brief or the paper count for its registe
 | [DZI · ДЗИ по математика](competitions/DZI.md) | active | [47](../sources/papers/DZI.json) | 2008–2024 | 1,222 | 34 | 0 | 0 | 0 | — |
 | [NVOX · НВО по математика за 10. клас](competitions/NVOX.md) | active | [5](../sources/papers/NVOX.json) | 2021–2025 | 85 | 0 | 0 | 0 | 0 | — |
 | [NVOIV · НВО по математика за 4. клас](competitions/NVOIV.md) | active | [18](../sources/papers/NVOIV.json) | 2007–2019, 2021–2025 | 364 | 14 | 0 | 0 | 0 | — |
+| [NVOVII · НВО по математика за 7. клас](competitions/NVOVII.md) | active | [0](../sources/papers/NVOVII.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
