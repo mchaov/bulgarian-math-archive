@@ -49,6 +49,7 @@ Select the competition for the research brief or the paper count for its registe
 | [SOM · Седмица на олимпийската математика](competitions/SOM.md) | active | [44](../sources/papers/SOM.json) | 2015–2020, 2023–2026 | 126 | 6 | 0 | 0 | 0 | — |
 | [VK · Математическо състезание „Вергил Крумов“](competitions/VK.md) | active | [98](../sources/papers/VK.json) | 2009–2018 | 1,073 | 172 | 0 | 0 | 5 | — |
 | [TD · За тортата на директора на СМГ](competitions/TD.md) | active | [39](../sources/papers/TD.json) | 2023–2025 | 83 | 1 | 0 | 0 | 18 | — |
+| [MST · Математическа стълба](competitions/MST.md) | active | [0](../sources/papers/MST.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
@@ -80,5 +81,6 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 22 | Иранска олимпиада по геометрия · напреднало ниво (Advanced) | 60 |
 | 23 | Младежка Балканиада по математика | 228 |
 | 24 | Седмица на олимпийската математика | 127 |
+| 25 | Предучилищна възраст | 0 |
 
-61,246 problem and collection pairs across 24 collections.
+61,246 problem and collection pairs across 25 collections.

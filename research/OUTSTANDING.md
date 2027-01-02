@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 660 papers and 6,095 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 49 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 50 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -73,6 +73,7 @@ The [review queue](tracking.json) contains 660 papers and 6,095 known positions.
 - SOM · initial check · <https://klasirane.com/competitions/SOM/All>
 - VK · initial check · <https://klasirane.com/competitions/VK/All>
 - TD · initial check · <https://klasirane.com/competitions/TD/All>
+- MST · initial check · <https://klasirane.com/competitions/MST/All>
 
 ## Queued documents
 
@@ -82,6 +83,8 @@ The [review queue](tracking.json) contains 660 papers and 6,095 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
+- MST · 2025 · MAIN · <https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/probs>
+- MST · 2025 · MAIN · <https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/sol>
 
 ## Hosts awaiting approval
 
