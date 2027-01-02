@@ -52,7 +52,7 @@ Select the competition for the research brief or the paper count for its registe
 | [MST · Математическа стълба](competitions/MST.md) | active | [1](../sources/papers/MST.json) | 2025 | 10 | 0 | 0 | 0 | 0 | — |
 | [PIT · Питагор](competitions/PIT.md) | active | [3](../sources/papers/PIT.json) | 2017–2019 | 48 | 3 | 0 | 0 | 0 | — |
 | [REB · Ребус](competitions/REB.md) | active | [35](../sources/papers/REB.json) | 2019, 2022–2025 | 578 | 10 | 0 | 0 | 1 | — |
-| [TNT · 30 задачи на 30 езика](competitions/TNT.md) | active | [0](../sources/papers/TNT.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [TNT · 30 задачи на 30 езика](competitions/TNT.md) | active | [6](../sources/papers/TNT.json) | 2017–2019, 2023–2025 | 179 | 1 | 0 | 0 | 0 | — |
 
 ## Collections
 
@@ -85,6 +85,6 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 23 | Младежка Балканиада по математика | 228 |
 | 24 | Седмица на олимпийската математика | 127 |
 | 25 | Предучилищна възраст | 10 |
-| 26 | 30 задачи на 30 езика | 0 |
+| 26 | 30 задачи на 30 езика | 180 |
 
-61,887 problem and collection pairs across 26 collections.
+62,067 problem and collection pairs across 26 collections.

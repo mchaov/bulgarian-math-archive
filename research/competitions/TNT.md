@@ -14,3 +14,9 @@ The [Klasirane listing](https://klasirane.com/competitions/TNT/All) identifies t
 - [All](https://klasirane.com/competitions/TNT/All) → MAIN
 
 Provider labels include 1-99 кл. Use the [paper register](../../sources/papers/TNT.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Team format and translations
+
+One team attempts 30 problems, one in each language. The language identification exercise uses the same numbers. The shared paper belongs to a named collection, including adult teams. The provider label 1–99 does not represent a range of school grades.
+
+Each original-language prompt is paired with the Bulgarian version and the key in the official answer booklet. Look up the source language in the question citation. Compare the printed A–E choices and their order when reusing an existing problem. The September 2017 and 2018 Sozopol covers establish the month only. The 2023 paper is dated 2 December. The matching answer booklet is dated 9 December. The original printed number can be a word in the language of the question. Use the numeric position for lookups.
