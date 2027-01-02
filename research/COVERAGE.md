@@ -47,6 +47,7 @@ Select the competition for the research brief or the paper count for its registe
 | [VAS · Олимпийциада](competitions/VAS.md) | active | [9](../sources/papers/VAS.json) | — | 0 | 0 | 0 | 0 | 9 | — |
 | [PPMG · ППМГ Бургас Challenge](competitions/PPMG.md) | active | [19](../sources/papers/PPMG.json) | 2019–2020, 2022–2023 | 77 | 0 | 0 | 0 | 0 | — |
 | [SOM · Седмица на олимпийската математика](competitions/SOM.md) | active | [44](../sources/papers/SOM.json) | 2015–2020, 2023–2026 | 126 | 6 | 0 | 0 | 0 | — |
+| [VK · Математическо състезание „Вергил Крумов“](competitions/VK.md) | active | [0](../sources/papers/VK.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
