@@ -14,3 +14,9 @@ The [Klasirane listing](https://klasirane.com/competitions/VK/All) identifies th
 - [All](https://klasirane.com/competitions/VK/All) → MAIN
 
 Provider labels include 2 кл, 3 кл, 4 кл, 5 кл, 6 кл, 7 кл, 8 кл, 9 кл, 10 кл, 11 кл, 12 кл. Use the [paper register](../../sources/papers/VK.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Edition evidence
+
+The [Klasirane index](https://klasirane.com/competitions/VK/All) lists 98 papers for 2009–2018. The 2017 grade 3 link leads to a different paper dated 19 November 2016, headed XX. Keep it separate from the 2016 grade 3 paper with a key. On the 2009 grade 9 sheet, both occurrences of printed № 4 use their own positions in reading order.
+
+The [Zanaya list](https://zanayamath.com/zadachi-ot-sastezania/vergil-krumov/) also lacks keys for 2009, grade 12 in 2010, grades 5–6 and 8–11 in 2011, grade 4 in 2014, grade 5 in 2015 and grades 2–6 listed for 2017. Check any newly recovered grading material against the exact questions before replacing independent answers. The 2018 grade 8 key omits № 6, which also appears in the grade 7 paper with answer Б.

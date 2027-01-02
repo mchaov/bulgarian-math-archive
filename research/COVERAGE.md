@@ -47,7 +47,7 @@ Select the competition for the research brief or the paper count for its registe
 | [VAS · Олимпийциада](competitions/VAS.md) | active | [9](../sources/papers/VAS.json) | — | 0 | 0 | 0 | 0 | 9 | — |
 | [PPMG · ППМГ Бургас Challenge](competitions/PPMG.md) | active | [19](../sources/papers/PPMG.json) | 2019–2020, 2022–2023 | 77 | 0 | 0 | 0 | 0 | — |
 | [SOM · Седмица на олимпийската математика](competitions/SOM.md) | active | [44](../sources/papers/SOM.json) | 2015–2020, 2023–2026 | 126 | 6 | 0 | 0 | 0 | — |
-| [VK · Математическо състезание „Вергил Крумов“](competitions/VK.md) | active | [0](../sources/papers/VK.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [VK · Математическо състезание „Вергил Крумов“](competitions/VK.md) | active | [98](../sources/papers/VK.json) | 2009–2018 | 1,073 | 172 | 0 | 0 | 5 | — |
 
 ## Collections
 
@@ -56,17 +56,17 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | ID | Collection | Distinct problems |
 | ---: | --- | ---: |
 | 1 | Първи клас | 2,245 |
-| 2 | Втори клас | 3,812 |
-| 3 | Трети клас | 5,160 |
-| 4 | Четвърти клас | 5,959 |
-| 5 | Пети клас | 5,546 |
-| 6 | Шести клас | 5,460 |
-| 7 | Седми клас | 6,173 |
-| 8 | Осми клас | 4,956 |
-| 9 | Девети клас | 4,698 |
-| 10 | Десети клас | 4,505 |
-| 11 | Единадесети клас | 4,871 |
-| 12 | Дванадесети клас | 4,842 |
+| 2 | Втори клас | 3,852 |
+| 3 | Трети клас | 5,198 |
+| 4 | Четвърти клас | 6,086 |
+| 5 | Пети клас | 5,671 |
+| 6 | Шести клас | 5,586 |
+| 7 | Седми клас | 6,297 |
+| 8 | Осми клас | 5,070 |
+| 9 | Девети клас | 4,813 |
+| 10 | Десети клас | 4,628 |
+| 11 | Единадесети клас | 4,997 |
+| 12 | Дванадесети клас | 4,962 |
 | 13 | Балканска олимпиада по математика | 307 |
 | 14 | Международна олимпиада по математика | 581 |
 | 15 | Ключът към знанието · група 11+ | 0 |
@@ -80,4 +80,4 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 23 | Младежка Балканиада по математика | 228 |
 | 24 | Седмица на олимпийската математика | 127 |
 
-59,976 problem and collection pairs across 24 collections.
+61,154 problem and collection pairs across 24 collections.
