@@ -1,0 +1,661 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "MST",
+  "year": 2025,
+  "problems": [
+    {
+      "id": "MST-2025-MAIN-PRESCHOOL-01",
+      "title": "Пчелички и техните сенки",
+      "type": "logic",
+      "topic": "Логически таблици и подреждане – пчелички и техните сенки",
+      "problemTypes": [
+        "B3"
+      ],
+      "isWordProblem": false,
+      "statement": "Свържи всяка пчеличка със сянката ѝ, както е показано с птиците в образеца.",
+      "responseType": "drawing",
+      "images": [
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-01.png",
+          "role": "question",
+          "width": 1428,
+          "height": 1174,
+          "alt": "Образец с три птици и два реда с пет пчелички и пет черни силуета."
+        },
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-01-2.png",
+          "role": "solution",
+          "width": 1433,
+          "height": 1168,
+          "alt": "Пет линии между пчеличките и съответните им силуети."
+        }
+      ],
+      "answer": "Отляво надясно пчеличките се свързват със сенки 4, 3, 2, 5 и 1.",
+      "solution": "Цветните линии свързват първата пчеличка с четвъртата сянка, втората с третата, третата с втората, четвъртата с петата и петата с първата.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MST-2025-MAIN-PRESCHOOL-01-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MST-2025-MAIN-PRESCHOOL-02",
+      "title": "Числа върху гъсеница",
+      "type": "patterns",
+      "topic": "Редици и закономерности – числа върху гъсеница",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Попълни липсващите числа отляво надясно върху гъсеницата. Редицата е 9, 10, 8, 9, 7, 8, 6, □, 5, □, □, 5, 3, □, □.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-02.png",
+          "role": "question",
+          "width": 1436,
+          "height": 250,
+          "alt": "Гъсеница с петнадесет кръгчета и пет празни места, отбелязани с въпросителни."
+        },
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-02-2.png",
+          "role": "solution",
+          "width": 1436,
+          "height": 246,
+          "alt": "Попълнена редица с червени числа и стрелки за +1 и −2."
+        }
+      ],
+      "answer": "7, 6, 4, 4, 2",
+      "solution": "Както показват стрелките, последователно прибавяме 1 и изваждаме 2. Получаваме 9, 10, 8, 9, 7, 8, 6, 7, 5, 6, 4, 5, 3, 4, 2.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MST-2025-MAIN-PRESCHOOL-02-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MST-2025-MAIN-PRESCHOOL-03",
+      "title": "Събиране и изваждане на линии",
+      "type": "geometry",
+      "topic": "Разрязване, покриване и сгъване – събиране и изваждане на линии",
+      "problemTypes": [
+        "C4"
+      ],
+      "isWordProblem": false,
+      "statement": "Нарисувай в празните квадратни мрежи резултата от всяко действие с линии. Следвай образеца с двете червени линии.",
+      "responseType": "drawing",
+      "images": [
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-03.png",
+          "role": "question",
+          "width": 1160,
+          "height": 500,
+          "alt": "Един образец и пет действия с удебелени линии върху квадратни мрежи от 4 на 4 клетки."
+        },
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-03-2.png",
+          "role": "solution",
+          "width": 1160,
+          "height": 494,
+          "alt": "Червените линии показват петте получени чертежа."
+        }
+      ],
+      "answer": "Квадрат с върхове в средите на страните, двата диагонала, четири малки ъглови квадратчета и един централен квадрат, три вертикални линии и малък квадрат в средата.",
+      "solution": "При събиране наслагваме линиите, а при изваждане заличаваме показаните във втората мрежа. В последната мрежа остават само страните на средния квадрат.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MST-2025-MAIN-PRESCHOOL-03-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MST-2025-MAIN-PRESCHOOL-04",
+      "title": "Преплетени въженца",
+      "type": "counting",
+      "topic": "Броене на фигури – преплетени въженца",
+      "problemTypes": [
+        "C1"
+      ],
+      "isWordProblem": false,
+      "statement": "Колко въженца са преплетени на картинката? Запиши броя им в квадратчето.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-04.png",
+          "role": "question",
+          "width": 1424,
+          "height": 721,
+          "alt": "Образци с едно и с две въженца и плетеница от еднакви на цвят въженца с топчета по краищата."
+        },
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-04-2.png",
+          "role": "solution",
+          "width": 1427,
+          "height": 734,
+          "alt": "Шест въженца са проследени в шест различни цвята."
+        }
+      ],
+      "answer": "6",
+      "solution": "Всяко въженце е проследено от единия до другия край с отделен цвят. Получават се шест въженца.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MST-2025-MAIN-PRESCHOOL-04-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MST-2025-MAIN-PRESCHOOL-05",
+      "title": "Тройки числа за девет",
+      "type": "arithmetic",
+      "topic": "Числови пирамиди и таблици – тройки числа за девет",
+      "problemTypes": [
+        "B2"
+      ],
+      "isWordProblem": false,
+      "statement": "По образеца за 7 огради в дясната таблица пет тройки съседни числа по ред или колона, в които средното число е 9 и е равно на сбора на другите две.",
+      "responseType": "marking",
+      "images": [
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-05.png",
+          "role": "question",
+          "width": 1430,
+          "height": 555,
+          "alt": "Образец с три оградени тройки около 7 и таблица от 7 реда и 9 колони за числото 9."
+        },
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-05-2.png",
+          "role": "solution",
+          "width": 1430,
+          "height": 568,
+          "alt": "С червено са оградени три хоризонтални и две вертикални тройки с 9 в средата."
+        }
+      ],
+      "answer": "По редове са 6, 9, 3 на ред 2, 8, 9, 1 на ред 4 и 3, 9, 6 на ред 6. По колони са 4, 9, 5 в колона 5 и 2, 9, 7 в колона 8.",
+      "solution": "Във всяка оградена тройка числото 9 е между две числа със сбор 9. Получаваме 6 + 3 = 9, 8 + 1 = 9, 3 + 6 = 9, 4 + 5 = 9 и 2 + 7 = 9.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MST-2025-MAIN-PRESCHOOL-05-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MST-2025-MAIN-PRESCHOOL-06",
+      "title": "Променени фигури и калинки",
+      "type": "patterns",
+      "topic": "Редици и закономерности – променени фигури и калинки",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Следвай образеца. За всяка от двете задачи огради картинката, която трябва да застане на мястото на въпросителния знак.",
+      "responseType": "marking",
+      "images": [
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-06.png",
+          "role": "question",
+          "width": 1288,
+          "height": 1176,
+          "alt": "Образец с триъгълник и трапец, после две задачи с по шест картинки за избор."
+        },
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-06-2.png",
+          "role": "solution",
+          "width": 1223,
+          "height": 1133,
+          "alt": "Оградени са квадратът в средата на горния ред и калинката вляво на долния ред."
+        }
+      ],
+      "answer": "Горният среден квадрат със светлосин кръст и долната лява калинка с 10 точки.",
+      "solution": "В първата задача оцветяването на кръга показва как да се оцвети квадратът. Полетата стават тъмносини, а между тях остава светлосин кръст. Във втората задача броят на листенцата се удвоява. По същия начин петте точки на калинката стават десет.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MST-2025-MAIN-PRESCHOOL-06-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MST-2025-MAIN-PRESCHOOL-07",
+      "title": "От слънцето до цветята",
+      "type": "arithmetic",
+      "topic": "Числови вериги – от слънцето до цветята",
+      "problemTypes": [
+        "A4"
+      ],
+      "isWordProblem": false,
+      "statement": "Впиши липсващите числа в слънцето и цветята. Следвай стрелките по двата пътя. Зелената стрелка означава −1, розовата −2, а оранжевата +3.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-07.png",
+          "role": "question",
+          "width": 1430,
+          "height": 675,
+          "alt": "Слънце, легенда и два пътя с по пет цветя, като в първото горно цвете е дадено 8."
+        },
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-07-2.png",
+          "role": "solution",
+          "width": 1427,
+          "height": 639,
+          "alt": "Попълнени слънце и цветя с означени действия над стрелките."
+        }
+      ],
+      "answer": "Слънцето е 10. Горният ред е 8, 6, 4, 3, 6, а долният ред е 9, 7, 6, 4, 7.",
+      "solution": "От слънцето до 8 изваждаме 2, затова започваме от 10. Горният път дава 10 − 2 = 8, 8 − 2 = 6, 6 − 2 = 4, 4 − 1 = 3, 3 + 3 = 6. Долният дава 10 − 1 = 9, 9 − 2 = 7, 7 − 1 = 6, 6 − 2 = 4, 4 + 3 = 7. Последната зелена стрелка води от 7 към 6.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MST-2025-MAIN-PRESCHOOL-07-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MST-2025-MAIN-PRESCHOOL-08",
+      "title": "Банан, дърво и маймунка",
+      "type": "arithmetic",
+      "topic": "Скрити числа и везни – банан, дърво и маймунка",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": false,
+      "statement": "Кое число съответства на един банан, кое на дървото и кое на една маймунка? Разгледай равенствата и попълни трите квадратчета.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-08.png",
+          "role": "question",
+          "width": 1201,
+          "height": 527,
+          "alt": "Три равенства с картинки на маймунки, дърво и различен брой банани."
+        },
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-08-2.png",
+          "role": "solution",
+          "width": 1304,
+          "height": 762,
+          "alt": "Попълнени стойности и последователно отделяне на един банан, дърво и маймунка."
+        }
+      ],
+      "answer": "Банан — 1, дърво — 3, маймунка — 2.",
+      "solution": "Шест банана дават 6, затова един банан е 1. Дървото с пет банана дава 8, следователно дървото е 8 − 5 = 3. Двете маймунки с един банан дават 5. Без банана остават 4 за две маймунки, значи една маймунка е 2.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MST-2025-MAIN-PRESCHOOL-08-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MST-2025-MAIN-PRESCHOOL-09",
+      "title": "Сборове по редове и колони",
+      "type": "arithmetic",
+      "topic": "Числови пирамиди и таблици – сборове по редове и колони",
+      "problemTypes": [
+        "B2"
+      ],
+      "isWordProblem": false,
+      "statement": "Постави числа в празните квадратчета на дясната фигура. Зелените числа отляво и отгоре показват сборовете по редове и колони, както е в образеца.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-09.png",
+          "role": "question",
+          "width": 1367,
+          "height": 483,
+          "alt": "Пример и стъпаловидна таблица с десет празни квадратчета и зелени сборове."
+        },
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-09-2.png",
+          "role": "solution",
+          "width": 1258,
+          "height": 421,
+          "alt": "В стъпаловидната таблица десетте липсващи числа са нанесени в червено."
+        }
+      ],
+      "answer": "Липсващите числа по редове са 4, 2 / 1, 1 / 1, 1, 3 / 2, 2, 1.",
+      "solution": "Редовете след попълването са (4, 3, 2, 1), (4, 1, 1, 4), (1, 2, 1, 3) и (1, 2, 3, 2, 1). Сборовете им са 10, 10, 7 и 9, а сборовете по колони са 8, 4, 5, 9, 4, 5 и 1.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MST-2025-MAIN-PRESCHOOL-09-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MST-2025-MAIN-PRESCHOOL-10",
+      "title": "Тухлички и медени килийки",
+      "type": "counting",
+      "topic": "Разрязване, покриване и сгъване – тухлички и медени килийки",
+      "problemTypes": [
+        "C4"
+      ],
+      "isWordProblem": false,
+      "statement": "Колко тухлички липсват в стената и колко килийки липсват в пчелната пита? Запиши двата броя под картинките.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-10.png",
+          "role": "question",
+          "width": 1457,
+          "height": 524,
+          "alt": "Образец с две липсващи тухлички и две картинки с празнини в стена и пчелна пита."
+        },
+        {
+          "assetId": "MST-2025-MAIN-PRESCHOOL-10-2.png",
+          "role": "solution",
+          "width": 1452,
+          "height": 511,
+          "alt": "Липсващите седем тухлички и десет шестоъгълни килийки са допълнени с по-светъл цвят."
+        }
+      ],
+      "answer": "7 тухлички и 10 килийки.",
+      "solution": "В стената по редове липсват 3, 2, 1 и 1 тухлички, общо 7. Запълваме и очертанието в питата с еднакви шестоъгълници. В него се побират 10 килийки.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "MST-2025-MAIN-PRESCHOOL-10-2.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "MST-2025-MAIN-PRESCHOOL-01",
+      "paperId": "MST-2025-MAIN-PRESCHOOL",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9026977c4f5f20e1615a0679265c87e14ece8738cd4794099364c959331e62b9"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1. По 2 точки за всяка вярна част. Общо 10 точки.",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d6f68ca2ce0642d372e51d50dc6c0d93cb5a906870a3c2d7f84f28e15539028b"
+        }
+      ]
+    },
+    {
+      "problemId": "MST-2025-MAIN-PRESCHOOL-02",
+      "paperId": "MST-2025-MAIN-PRESCHOOL",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9026977c4f5f20e1615a0679265c87e14ece8738cd4794099364c959331e62b9"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1. По 2 точки за всяка вярна част. Общо 10 точки.",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d6f68ca2ce0642d372e51d50dc6c0d93cb5a906870a3c2d7f84f28e15539028b"
+        }
+      ]
+    },
+    {
+      "problemId": "MST-2025-MAIN-PRESCHOOL-03",
+      "paperId": "MST-2025-MAIN-PRESCHOOL",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9026977c4f5f20e1615a0679265c87e14ece8738cd4794099364c959331e62b9"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2. По 2 точки за всяка вярна част. Общо 10 точки.",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d6f68ca2ce0642d372e51d50dc6c0d93cb5a906870a3c2d7f84f28e15539028b"
+        }
+      ]
+    },
+    {
+      "problemId": "MST-2025-MAIN-PRESCHOOL-04",
+      "paperId": "MST-2025-MAIN-PRESCHOOL",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9026977c4f5f20e1615a0679265c87e14ece8738cd4794099364c959331e62b9"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2. 10 точки за верен отговор. Общо 10 точки.",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d6f68ca2ce0642d372e51d50dc6c0d93cb5a906870a3c2d7f84f28e15539028b"
+        }
+      ]
+    },
+    {
+      "problemId": "MST-2025-MAIN-PRESCHOOL-05",
+      "paperId": "MST-2025-MAIN-PRESCHOOL",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9026977c4f5f20e1615a0679265c87e14ece8738cd4794099364c959331e62b9"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2. По 2 точки за всяка вярна част. Общо 10 точки.",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d6f68ca2ce0642d372e51d50dc6c0d93cb5a906870a3c2d7f84f28e15539028b"
+        }
+      ]
+    },
+    {
+      "problemId": "MST-2025-MAIN-PRESCHOOL-06",
+      "paperId": "MST-2025-MAIN-PRESCHOOL",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, № 6, с. 3",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9026977c4f5f20e1615a0679265c87e14ece8738cd4794099364c959331e62b9"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 3. По 5 точки за всеки верен отговор. Общо 10 точки.",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d6f68ca2ce0642d372e51d50dc6c0d93cb5a906870a3c2d7f84f28e15539028b"
+        }
+      ]
+    },
+    {
+      "problemId": "MST-2025-MAIN-PRESCHOOL-07",
+      "paperId": "MST-2025-MAIN-PRESCHOOL",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, № 7, с. 3",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9026977c4f5f20e1615a0679265c87e14ece8738cd4794099364c959331e62b9"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 3. По 1 точка за всеки верен отговор. Общо 10 точки.",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d6f68ca2ce0642d372e51d50dc6c0d93cb5a906870a3c2d7f84f28e15539028b"
+        }
+      ]
+    },
+    {
+      "problemId": "MST-2025-MAIN-PRESCHOOL-08",
+      "paperId": "MST-2025-MAIN-PRESCHOOL",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, № 8, с. 4",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9026977c4f5f20e1615a0679265c87e14ece8738cd4794099364c959331e62b9"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 4. 2 точки за банана и по 4 точки за дървото и маймунката. Общо 10 точки.",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d6f68ca2ce0642d372e51d50dc6c0d93cb5a906870a3c2d7f84f28e15539028b"
+        }
+      ]
+    },
+    {
+      "problemId": "MST-2025-MAIN-PRESCHOOL-09",
+      "paperId": "MST-2025-MAIN-PRESCHOOL",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 9, № 9, с. 4",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9026977c4f5f20e1615a0679265c87e14ece8738cd4794099364c959331e62b9"
+        },
+        {
+          "label": "Решение и оценяване, № 9, с. 4. По 1 точка за всяко вярно число. Общо 10 точки.",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d6f68ca2ce0642d372e51d50dc6c0d93cb5a906870a3c2d7f84f28e15539028b"
+        }
+      ]
+    },
+    {
+      "problemId": "MST-2025-MAIN-PRESCHOOL-10",
+      "paperId": "MST-2025-MAIN-PRESCHOOL",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 10, № 10, с. 4",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9026977c4f5f20e1615a0679265c87e14ece8738cd4794099364c959331e62b9"
+        },
+        {
+          "label": "Решение и оценяване, № 10, с. 4. По 5 точки за всеки верен отговор. Общо 10 точки.",
+          "url": "https://klasirane.com/api/competitions/MST/All/2025/%D0%9F%D1%80%D0%B5%D0%B4%D1%83%D1%87%D0%B8%D0%BB%D0%B8%D1%89%D0%B5%D0%BD/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d6f68ca2ce0642d372e51d50dc6c0d93cb5a906870a3c2d7f84f28e15539028b"
+        }
+      ]
+    }
+  ]
+}

@@ -14,3 +14,7 @@ The [Klasirane listing](https://klasirane.com/competitions/MST/All) identifies t
 - [All](https://klasirane.com/competitions/MST/All) → MAIN
 
 Provider labels include Предучилищен. Use the [paper register](../../sources/papers/MST.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Visual test for preschool children
+
+The 26 April 2025 paper and marking booklet each contain four pages. Keep the orange dotted examples with the prompts, and the completed versions with the solutions. The short Bulgarian instructions describe the printed pictures. For an independent attempt display only the question image. The test allows 90 minutes and awards up to 10 points on each of ten tasks.
