@@ -55,6 +55,7 @@ Select the competition for the research brief or the paper count for its registe
 | [TNT · 30 задачи на 30 езика](competitions/TNT.md) | active | [6](../sources/papers/TNT.json) | 2017–2019, 2023–2025 | 179 | 1 | 0 | 0 | 0 | — |
 | [RH · Роман Хайнацки](competitions/RH.md) | active | [42](../sources/papers/RH.json) | 2007–2015, 2017 | 179 | 44 | 0 | 0 | 0 | — |
 | [TFMI · Проф. Борислав Боянов](competitions/TFMI.md) | active | [36](../sources/papers/TFMI.json) | 2006–2020, 2023–2025 | 244 | 2 | 0 | 0 | 0 | — |
+| [IFYM · Фестивал на младите математици](competitions/IFYM.md) | active | [0](../sources/papers/IFYM.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
@@ -89,5 +90,7 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 25 | Предучилищна възраст | 10 |
 | 26 | 30 задачи на 30 езика | 180 |
 | 27 | Национално състезание по елементарна математика „Проф. Борислав Боянов“ | 246 |
+| 28 | Фестивал на младите математици · треньори | 0 |
+| 29 | Фестивал на младите математици · учители | 0 |
 
-62,534 problem and collection pairs across 27 collections.
+62,534 problem and collection pairs across 29 collections.
