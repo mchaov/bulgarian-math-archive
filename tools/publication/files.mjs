@@ -3,6 +3,7 @@ import { execFileSync } from "node:child_process";
 import { check, safe, fileHash, sha256 } from "../discovery/session.mjs";
 
 const metadata = [
+  /^summary\.md$/,
   /^compiled\/[A-Z]+\/\d{4}\.json$/,
   /^sources\/(?:papers\/[A-Z]+|documents|websites|scouting)\.json$/,
   /^research\/(?:tracking|events)\.json$/,
@@ -32,7 +33,7 @@ export function list(base, directory) {
 export function baseline(base) {
   const paths = ["catalog", "compiled", "research", "sources"]
     .flatMap(folder => list(base, folder).map(p => folder + "/" + p));
-  paths.push("assets/manifest.json");
+  paths.push("assets/manifest.json", "summary.md");
   return sha256(JSON.stringify(paths.map(path => [path, fileHash(base, path)])));
 }
 

@@ -68,6 +68,8 @@ npm run review -- --run 2027-12-05-01 --prepare
 npm run publish -- --run 2027-12-05-01 --dry-run
 ```
 
+The `--prepare` step generates `.work/<run>/staged/summary.md` and the staged research reports. Check that the changes in problem counts, grading evidence and unresolved positions match your proposal.
+
 Show the maintainer the exact proposed changes, affected IDs, sources and locators, outstanding questions, validation results and digest. **Wait for explicit approval of that digest.** A change to the files, evidence or archive requires another review. The following command applies the reviewed batch locally. Replace the quoted value with the approved digest.
 
 ```sh
@@ -81,11 +83,13 @@ Use the [recovery procedure](docs/maintenance.md#6-publish-and-verify) if a publ
 
 | Command | Use |
 | --- | --- |
-| `npm run report` | Refresh the research overview, coverage and follow-up lists |
+| `npm run report` | Regenerate the [archive summary](summary.md) and research reports |
 | `npm run validate` | Check schemas, record relationships, mathematics, sources, checksums and illustrations |
 | `npm test` | Exercise offline scenarios, including review and recovery |
 | `npm run verify` | Run the tests and validation, then check report freshness |
 | `npm run export` | Build the combined native JSON in `dist/archive.json` |
 | `npm run export -- --check` | Compare an existing export against a fresh build in memory |
 
-Check edited citations against the actual originals by hand. Compare the number of questions, repeats and unresolved positions with your proposal. Follow the [validation guide](docs/validation.md). In a pull request, list the IDs, evidence, decisions, checks run, changed totals and remaining concerns. Keep the root README in Bulgarian, documentation and tooling in English and source evidence in its original language.
+After changing archive records, run `npm run report` and inspect the totals. Correct the underlying records if needed and regenerate the reports. Never edit counts by hand. Run `npm run verify` and include any changes to `summary.md` and the research reports in the same contribution.
+
+Check edited citations against the actual originals by hand. Follow the [validation guide](docs/validation.md). In a pull request, list the IDs, evidence, decisions, checks run, changed totals and remaining concerns. Keep the root README in Bulgarian, documentation and tooling in English and source evidence in its original language.

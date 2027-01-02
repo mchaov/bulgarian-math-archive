@@ -1,16 +1,16 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { JSDOM } from "jsdom";
-import { archive as loadArchive, view } from "../../tools/archive-data.mjs";
+import { view } from "../../tools/archive-data.mjs";
 import { archive } from "../../tools/archive/index.mjs";
 import { inspect } from "../../tools/discovery/check.mjs";
 import { root, save, session, sha256 } from "../../tools/discovery/session.mjs";
 import { inspectReview } from "../../tools/review/index.mjs";
 import { publish } from "../../tools/publication/index.mjs";
-import { reports } from "../../tools/reporting/reports.mjs";
+import { runReports } from "../../tools/reporting/index.mjs";
 import { verify } from "../../tools/validation/verify.mjs";
 
 const page = "https://example.org/";
@@ -47,12 +47,7 @@ function execute(base, tool, mode, staged) {
   const fs = view(staged, base);
   if (tool === "validation") return verify(fs);
   assert.equal(tool, "reporting");
-  for (const [name, lines] of Object.entries(reports(loadArchive(fs)))) {
-    const path = join(fs.stage ?? base, "research", name.endsWith(".html") ? name : name + ".md");
-    const text = lines.join("\n").trimEnd() + "\n";
-    if (mode === "--check") assert.equal(readFileSync(path, "utf8"), text);
-    else writeFileSync(path, text);
-  }
+  runReports(fs, { check: mode === "--check" });
 }
 
 test("one booklet compiles to two papers and replays without duplicating evidence or appearances", async t => {
@@ -137,9 +132,22 @@ test("one booklet compiles to two papers and replays without duplicating evidenc
       assert.equal(counts.published, 2);
       assert.throws(prepare, /Empty batch/);
     } else {
-      prepare();
+      const { batch } = prepare();
+      assert.ok(batch.files.some(f => f.path === "summary.md"));
+      assert.ok(!existsSync(join(base, "summary.md")));
+      assert.ok(!existsSync(join(staged, "research/summary.md")));
+      const summary = readFileSync(join(staged, "summary.md"), "utf8");
+      assert.match(summary, /\| Distinct problems \| 1 \|/);
+      assert.match(summary, /\| No confirmed answer \| 1 \| 50\.00% \|/);
+      runReports(view(join(run.path, "staged"), base), { check: true });
       const { digest: approval } = publish(base, id, { execute });
       assert.equal(publish(base, id, { execute, approval }).changes, 2);
+      assert.equal(readFileSync(join(base, "summary.md"), "utf8"), summary);
+      writeFileSync(join(base, "summary.md"), "outdated");
+      assert.throws(() => runReports(view(undefined, base), { check: true }), /Stale report .*summary\.md/);
+      assert.equal(readFileSync(join(base, "summary.md"), "utf8"), "outdated");
+      runReports(view(undefined, base));
+      assert.equal(readFileSync(join(base, "summary.md"), "utf8"), summary);
     }
     const { data, totals } = verify(view(undefined, base));
     assert.deepEqual([totals.documents, totals.assets, totals.problems, totals.appearances, totals.repeats,

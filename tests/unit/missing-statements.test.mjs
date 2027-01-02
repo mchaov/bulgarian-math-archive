@@ -38,6 +38,10 @@ test('tracker and ledger count the same open positions, including queue override
   const data = fixture();
   const summary = reports(data);
   const md = summary.MISSING.join('\n');
+  assert.ok(summary.SUMMARY.includes('| Original wording, choices or figures | 8 |'));
+  assert.ok(summary.SUMMARY.includes('| Confirmed date or period | 1 |'));
+  assert.ok(summary.SUMMARY.includes('| Official answer key | 1 |'));
+  assert.ok(summary.SUMMARY.includes('| **Total unresolved** | **10** |'));
   assert.match(summary.LEDGER.join('\n'), /wording, choices or diagrams \| 3 \| 8 \|/);
   assert.match(md, /8 missing questions or subparts across 3 papers/);
   assert.match(md, /01\.12\.2025 \| Grade 4 \| `1–3, 4а, 94–23, &` \| Grading reference only/);
@@ -48,8 +52,22 @@ test('tracker and ledger count the same open positions, including queue override
   data.tracking.queue = {};
   data.registers[0].papers[0].positions.forEach(p => { p.status = 'published'; });
   const resolved = reports(data);
+  assert.ok(resolved.SUMMARY.includes('| **Total unresolved** | **0** |'));
   assert.ok(resolved.MISSING.includes('No missing statements or figures are currently recorded.'));
   assert.doesNotMatch(resolved['MISSING.html'].join('\n'), /<details |IS-2025-A/);
+});
+
+test('summary distinguishes unnumbered papers from known gaps when no questions are published', () => {
+  const data = fixture();
+  data.registers[0].papers.push({id:'IS-2026', positions:[]});
+  data.tracking.queue['IS-2026'] = queued('IS','IS-2026',[]);
+  data.tracking.queue['IS-2025-B'].positions[0].status = 'ambiguous';
+  const summary = reports(data).SUMMARY.join('\n');
+  assert.match(summary, /\| Clarification of ambiguous evidence \| 1 \|/);
+  assert.match(summary, /\| \*\*Total unresolved\*\* \| \*\*10\*\* \|/);
+  assert.match(summary, /Papers without confirmed numbering \(1\)/);
+  assert.match(summary, /\| No confirmed answer \| 0 \| — \|/);
+  assert.doesNotMatch(summary, /NaN|Infinity|undefined|\d%/);
 });
 
 test('starter list highlights an isolated gap with its original note', () => {

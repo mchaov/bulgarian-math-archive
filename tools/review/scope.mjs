@@ -17,7 +17,7 @@ function registration(base, staged, run) {
   const allowed = new Set(["catalog/competitions.json", "catalog/collections.json", "sources/websites.json",
     "sources/scouting.json", register, "research/competitions/" + id + ".md", "research/tracking.json",
     "research/events.json", "research/OVERVIEW.md", "research/OUTSTANDING.md", "research/COVERAGE.md",
-    "research/LEDGER.md", "research/MISSING.md", "research/MISSING.html"]);
+    "research/LEDGER.md", "research/MISSING.md", "research/MISSING.html", "summary.md"]);
   for (const path of list(base, staged)) check(allowed.has(path), "Unexpected registration file " + path);
 
   function additions(path, key, accepts) {

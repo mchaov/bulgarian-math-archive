@@ -42,7 +42,8 @@ async function fixture(t) {
 }
 
 test("a registered series can select just its approved indexed documents, without a page request", async t => {
-  const { base, id } = await fixture(t);
+  const { base, id, staged } = await fixture(t);
+  writeFileSync(safe(base, staged + "summary.md"), "# Updated summary\n");
   await assert.rejects(inspect(base, options, deps), /inactive/);
   inspectReview(base, id, { ...mock, prepare: true });
   const { digest } = publish(base, id, mock);

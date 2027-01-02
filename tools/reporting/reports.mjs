@@ -2,11 +2,21 @@ import { counts } from '../archive-data.mjs';
 import { reviewScouting, candidateDocuments } from '../review/scouting.mjs';
 import { NO_ANSWER } from '../validation/content.mjs';
 import { missingStatements } from './missing.mjs';
+import { archiveSummary } from './summary.mjs';
 
 const amount = n => n.toLocaleString('en-US');
 const line = cells => '| ' + cells.join(' | ') + ' |';
 const url = value => '<' + value.replaceAll(' ', '%20').replaceAll('>', '%3E') + '>';
 const size = items => new Set(items).size;
+
+function ranges(values) {
+  const spans = [];
+  for (const n of values) {
+    if (spans.at(-1)?.[1] === n - 1) spans.at(-1)[1] = n;
+    else spans.push([n,n]);
+  }
+  return spans.map(([a,b]) => a === b ? a : a + '–' + b).join(', ') || '—';
+}
 
 // A repeat can supply its own answer or omit one present in the primary edition.
 function unansweredPositions(editions, appearances) {
@@ -74,13 +84,19 @@ function paperNeeds(papers) {
       }
     }
     if (status !== 'unnumbered') total += count;
-    return line([action, amount(paperCount), status === 'unnumbered' ? 'Unknown' : amount(count), example]);
+    return {status, action, paperCount, count, example};
   });
+  return {affected:affected.size, total, rows};
+}
+
+function ledgerNeeds({affected, total, rows}) {
   return [
-    '**' + amount(affected.size) + ' papers** need more evidence. The gaps affect **' +
+    '**' + amount(affected) + ' papers** need more evidence. The gaps affect **' +
       amount(total) + ' numbered questions or subparts**. Some papers still lack a confirmed list of questions.',
     '', '| What you can help with | Papers | Questions or subparts | Competition brief and example paper ID |',
-    '| --- | ---: | ---: | --- |', ...rows, '',
+    '| --- | ---: | ---: | --- |',
+    ...rows.map(({action, paperCount, status, count, example}) =>
+      line([action, amount(paperCount), status === 'unnumbered' ? 'Unknown' : amount(count), example])), '',
     'A paper can appear in several rows. Each question or subpart counts once per paper, even if both the register and the review queue list it. The totals exclude closed investigations and make no estimate for unknown numbering.',
   ];
 }
@@ -92,6 +108,9 @@ export function reports(data) {
   const queue = Object.values(tracking.queue);
   const appearances = editions.flatMap(e => e.appearances);
   const unanswered = unansweredPositions(editions, appearances);
+  const publishedPapers = size(appearances.map(a => a.paperId));
+  const publishedCompetitions = size(editions.map(e => e.competitionId));
+  const uniqueImages = size(assets.map(a => a.sha256));
   const papers = new Map(registers.flatMap(r => r.papers.map(p => [p.id,p])));
   const monitored = websites.series.flatMap(s => s.pages.map(p => ({id:s.id, ...p})));
   const unchecked = monitored.filter(p => !tracking.checks[p.id]?.[p.url]);
@@ -106,24 +125,26 @@ export function reports(data) {
     'Generated from the current catalogs and research records. Run npm run report after review.', ''];
   const overview = ['# Research overview','',...header,
     amount(totals.problems) + ' distinct problems have ' + amount(totals.appearances) + ' appearances in ' +
-    amount(size(appearances.map(a => a.paperId))) + ' published papers. ' + amount(totals.repeats) +
+    amount(publishedPapers) + ' published papers. ' + amount(totals.repeats) +
     ' appearances reuse a stable problem ID, including ' + amount(totals.alternatePresentations) + ' with alternate presentations.', '',
     'The archive monitors ' + websites.series.length + ' competitions and has published material for ' +
-    size(editions.map(e => e.competitionId)) + '. Closed investigations are retained in the [competition catalog](../catalog/competitions.json).','',
+    publishedCompetitions + '. Closed investigations are retained in the [competition catalog](../catalog/competitions.json).','',
     '## Grading evidence','',
     '| Answer | Explanation | Appearances |','| --- | --- | ---: |'];
+  const grading = [];
   for (const answer of ['official-key','official-solution','best-effort']) {
     for (const solution of ['official-solution','best-effort','unavailable']) {
       const n = appearances.filter(a => a.answerBasis === answer && a.solutionBasis === solution && !unanswered.has(a)).length;
-      if (n) overview.push(line([answer,solution,amount(n)]));
+      if (n) grading.push({answer, solution, count:n});
     }
   }
-  if (unanswered.size) overview.push(line(['unavailable','unavailable',amount(unanswered.size)]));
+  if (unanswered.size) grading.push({answer:'unavailable', solution:'unavailable', count:unanswered.size});
+  for (const {answer, solution, count} of grading) overview.push(line([answer,solution,amount(count)]));
   overview.push('', '## Preserved material', '',
     '- [Document inventory](../sources/documents.json) covers ' + amount(documents.length) + ' unique originals and attachments, with ' +
     amount(documents.reduce((n,d) => n + (d.aliases?.length ?? 1),0)) + ' source paths.',
     '- [Image inventory](../assets/manifest.json) covers ' + amount(assets.length) + ' logical images and ' +
-    amount(size(assets.map(a => a.sha256))) + ' unique PNGs. ' + assets.filter(a => a.usage === 'research').length + ' images accompany research only.',
+    amount(uniqueImages) + ' unique PNGs. ' + assets.filter(a => a.usage === 'research').length + ' images accompany research only.',
     '- [Source decisions](../sources/scouting.json) cover ' + amount(scouting.entries.length) + ' reviewed links. ' +
     amount(tracking.unreviewed.length) + ' discovered leads still await decisions. A lead does not establish a new question.',
     '- [Watch list](../sources/websites.json) includes ' + monitored.length + ' pages. The earliest recorded follow-up date is ' + (nextDates[0] ?? 'undetermined') + '.');
@@ -137,20 +158,17 @@ export function reports(data) {
     const rows = reg.papers.flatMap(p => p.positions);
     const years = editions.filter(e => e.competitionId === id).map(e => e.year);
     const n = k => amount(rows.filter(p => p.status === k).length);
-    const spans = [];
-    for (const y of years) {
-      if (spans.at(-1)?.[1] === y - 1) spans.at(-1)[1] = y;
-      else spans.push([y,y]);
-    }
     coverage.push(line(['['+ id + ' · ' + c.name + '](competitions/' + id + '.md)',c.status,
       '[' + reg.papers.length + '](../sources/papers/' + id + '.json)',
-      spans.map(([a,b]) => a === b ? a : a + '–' + b).join(', ') || '—', n('published'),n('duplicate'),n('missing-paper'),
+      ranges(years), n('published'),n('duplicate'),n('missing-paper'),
       n('ambiguous'),queue.filter(p => p.series === id).length, tracking.latest[id]?.nextCheck ?? '—']));
   }
   coverage.push('', '## Collections','', 'A shared problem contributes once to each eligible collection. Collection IDs do not imply school grades.',
     '', '| ID | Collection | Distinct problems |','| ---: | --- | ---: |');
+  const grades = new Set();
   for (const c of data.collections.collections) {
     const ids = appearances.filter(a => papers.get(a.paperId).collectionIds.includes(c.id)).map(a => a.problemId);
+    if (ids.length && c.schoolGrade) grades.add(c.schoolGrade);
     coverage.push(line([c.id,c.name,amount(size(ids))]));
   }
   coverage.push('',amount(totals.memberships) + ' problem and collection pairs across ' + totals.collections + ' collections.');
@@ -181,12 +199,13 @@ export function reports(data) {
   const events = data.events.events;
   const announced = events.filter(e => e.status === 'announced').length;
   const index = paperIndex(data);
+  const needs = paperNeeds(index);
   const missing = missingStatements(index, data.collections.collections);
   const ledger = ['# Contribution ledger', '',
     'One answer key can help verify an entire paper. Start with an example below or [choose a competition](COVERAGE.md) you know. You can [share a lead](#share-a-lead) without installing any tools.',
     '', '## Where you can help', '',
     'Have a paper or a scan? [Find its missing questions and figures](MISSING.md) and share the source directly from the tracker.',
-    '', ...paperNeeds(index), ...gradingNeeds(unanswered),
+    '', ...ledgerNeeds(needs), ...gradingNeeds(unanswered),
     '', '## Where open work lives', '',
     '- **Missing or unclear questions.** Look up the paper ID in the [paper registers](../sources/papers/) or the `queue` in [tracking.json](tracking.json). The `reason` and `next` fields explain the gap and what would resolve it. Browse [pending numbers](OUTSTANDING.md#pending-paper-numbers) by competition.',
     '- **Upcoming work.** The [event calendar](events.json) tracks ' + announced + ' announcements and ' +
@@ -199,6 +218,12 @@ export function reports(data) {
     '[Open an issue](https://github.com/mchaov/bulgarian-math-archive/issues/new) with the paper ID or competition, year, round, grade and variant. Include the question number, a public link, page number and what the evidence confirms. Leave out personal data and private links.',
     '', 'For changes to the archive, follow the [contribution guide](../CONTRIBUTING.md). The ledger is generated from the records above. Run `npm run report` after review and `npm run verify` to check it.',
   ];
-  return { OVERVIEW:overview, COVERAGE:coverage, OUTSTANDING:todo, LEDGER:ledger,
+  const summary = archiveSummary({
+    totals, publishedPapers, publishedCompetitions, monitoredCompetitions:websites.series.length,
+    grades:ranges([...grades].sort((a,b) => a - b)), years:editions.map(e => e.year),
+    grading, needs, uniqueImages, videoAppearances:appearances.filter(a => a.videoSolution).length,
+    leads:tracking.unreviewed.length,
+  });
+  return { SUMMARY:summary, OVERVIEW:overview, COVERAGE:coverage, OUTSTANDING:todo, LEDGER:ledger,
     MISSING:missing.markdown, 'MISSING.html':missing.html };
 }

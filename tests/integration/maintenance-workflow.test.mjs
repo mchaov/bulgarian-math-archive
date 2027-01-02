@@ -1,12 +1,13 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { tmpdir } from "node:os";
-import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { inspect } from "../../tools/discovery/check.mjs";
 import { fileHash, safe, json, save, session, workPath } from "../../tools/discovery/session.mjs";
 import { archive } from "../../tools/archive/index.mjs";
 import { inspectReview } from "../../tools/review/index.mjs";
+import { allowed } from "../../tools/publication/files.mjs";
 import { publish } from "../../tools/publication/index.mjs";
 import { recover } from "../../tools/publication/transaction.mjs";
 
@@ -45,11 +46,13 @@ function baseFor(t) {
   return base;
 }
 
-function prepare(t) {
+function prepare(t, { updateSummary = false } = {}) {
   const base = baseFor(t);
   save(base, path + "/findings.json", findings);
   save(base, staged + compiled, edition);
   save(base, staged + papers, register);
+  writeFileSync(join(base, "summary.md"), "# Previous summary\n");
+  if (updateSummary) writeFileSync(join(base, staged, "summary.md"), "# Updated summary\n");
   inspectReview(base, run, { prepare: true, execute });
   return { base, approval: publish(base, run, { execute }).digest };
 }
@@ -98,8 +101,15 @@ test("dry runs leave the live files intact and only an exact approval promotes t
   assert.throws(() => publish(base, run, { approval, execute }), /Already published/);
 });
 
+test("only the exact root summary path is publishable among root Markdown files", () => {
+  assert.ok(allowed("summary.md"));
+  for (const name of ["SUMMARY.md", "research/summary.md", "README.md", "AGENTS.md", "CONTRIBUTING.md"]) {
+    assert.ok(!allowed(name), name);
+  }
+});
+
 test("approval is stale after edits to staging, findings or the archive baseline", t => {
-  for (const name of [staged + compiled, path + "/findings.json", "sources/websites.json"]) {
+  for (const name of [staged + compiled, path + "/findings.json", "sources/websites.json", "summary.md"]) {
     const { base, approval } = prepare(t);
     save(base, name, { changed: true });
     assert.throws(() => publish(base, run, { approval, execute }), /Stale batch/);
@@ -108,7 +118,7 @@ test("approval is stale after edits to staging, findings or the archive baseline
 });
 
 test("failed final verification undoes replacements and new files", t => {
-  const { base, approval } = prepare(t);
+  const { base, approval } = prepare(t, { updateSummary: true });
   const track = "research/tracking.json";
   const old = fileHash(base, track);
   assert.throws(() => publish(base, run, { approval, execute: (_, tool, mode) => {
@@ -116,8 +126,10 @@ test("failed final verification undoes replacements and new files", t => {
   } }), /report mismatch/);
   assert.equal(fileHash(base, compiled), null);
   assert.equal(fileHash(base, track), old);
+  assert.equal(readFileSync(join(base, "summary.md"), "utf8"), "# Previous summary\n");
   assert.equal(fileHash(base, path + "/publication.json"), null);
   assert.ok(publish(base, run, { approval, execute }));
+  assert.equal(readFileSync(join(base, "summary.md"), "utf8"), "# Updated summary\n");
 });
 
 test("interrupted publication requires explicit recovery, preserving external edits", t => {
