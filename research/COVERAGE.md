@@ -12,7 +12,7 @@ Select the competition for the research brief or the paper count for its registe
 | [BK · Българско кенгуру](competitions/BK.md) | active | [35](../sources/papers/BK.json) | 2022, 2025 | 94 | 4 | 147 | 0 | 0 | 2027-01-20 |
 | [BMO · Балканска олимпиада по математика](competitions/BMO.md) | active | [73](../sources/papers/BMO.json) | 1984–2026 | 307 | 1 | 3 | 0 | 11 | 2027-05-10 |
 | [CH · Черноризец Храбър](competitions/CH.md) | active | [145](../sources/papers/CH.json) | 1992–2000, 2002–2024 | 2,752 | 567 | 152 | 0 | 27 | 2027-01-05 |
-| [EK · Европейско кенгуру](competitions/EK.md) | active | [268](../sources/papers/EK.json) | 2005–2019, 2021–2026 | 4,242 | 810 | 249 | 3 | 18 | 2027-03-18 |
+| [EK · Европейско кенгуру](competitions/EK.md) | active | [268](../sources/papers/EK.json) | 2005–2019, 2021–2026 | 4,427 | 811 | 63 | 3 | 11 | 2027-03-18 |
 | [EKP · Европейско кенгуру Плюс](competitions/EKP.md) | closed | [51](../sources/papers/EKP.json) | — | 0 | 0 | 119 | 0 | 0 | — |
 | [EMT · Есенен математически турнир](competitions/EMT.md) | active | [112](../sources/papers/EMT.json) | 2007–2019, 2022–2026 | 438 | 7 | 0 | 0 | 0 | 2027-01-05 |
 | [FG · Финансова грамотност](competitions/FG.md) | active | [27](../sources/papers/FG.json) | 2024–2026 | 189 | 0 | 0 | 0 | 34 | 2027-02-08 |
@@ -74,18 +74,18 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 
 | ID | Collection | Distinct problems |
 | ---: | --- | ---: |
-| 1 | Първи клас | 2,308 |
-| 2 | Втори клас | 3,956 |
-| 3 | Трети клас | 5,302 |
-| 4 | Четвърти клас | 6,648 |
-| 5 | Пети клас | 5,839 |
-| 6 | Шести клас | 5,903 |
-| 7 | Седми клас | 7,039 |
-| 8 | Осми клас | 5,304 |
-| 9 | Девети клас | 5,032 |
-| 10 | Десети клас | 4,933 |
-| 11 | Единадесети клас | 5,193 |
-| 12 | Дванадесети клас | 6,390 |
+| 1 | Първи клас | 2,326 |
+| 2 | Втори клас | 3,980 |
+| 3 | Трети клас | 5,326 |
+| 4 | Четвърти клас | 6,672 |
+| 5 | Пети клас | 5,869 |
+| 6 | Шести клас | 5,933 |
+| 7 | Седми клас | 7,069 |
+| 8 | Осми клас | 5,334 |
+| 9 | Девети клас | 5,062 |
+| 10 | Десети клас | 4,963 |
+| 11 | Единадесети клас | 5,223 |
+| 12 | Дванадесети клас | 6,420 |
 | 13 | Балканска олимпиада по математика | 307 |
 | 14 | Международна олимпиада по математика | 581 |
 | 15 | Ключът към знанието · група 11+ | 0 |
@@ -115,4 +115,4 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 39 | WMTC, група Intermediate | 215 |
 | 40 | WMTC, група Advanced | 214 |
 
-67,797 problem and collection pairs across 40 collections.
+68,127 problem and collection pairs across 40 collections.

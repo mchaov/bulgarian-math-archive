@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 11,302 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 11,116 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 1049 papers and 10,991 known positions. Of these, 10008 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 1042 papers and 10,805 known positions. Of these, 9822 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -322,13 +322,6 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [EK-2005-REG-9-10](competitions/EK.md) | incomplete | Unconfirmed |
 | [EK-2008-FINAL-11-12](competitions/EK.md) | reviewed | 2 |
 | [EK-2016-FINAL-3-4](competitions/EK.md) | reviewed | 1, 2, 3, 4, 5 |
-| [EK-2016-REG-1](competitions/EK.md) | archived | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18 |
-| [EK-2016-REG-11-12](competitions/EK.md) | archived | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
-| [EK-2016-REG-2](competitions/EK.md) | archived | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 |
-| [EK-2016-REG-3-4](competitions/EK.md) | archived | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 |
-| [EK-2016-REG-5-6](competitions/EK.md) | archived | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
-| [EK-2016-REG-7-8](competitions/EK.md) | archived | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
-| [EK-2016-REG-9-10](competitions/EK.md) | archived | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 |
 | [FG-2021-REG-10](competitions/FG.md) | incomplete | 1, 2, 3, 4, 5, 6, 7 |
 | [FG-2021-REG-11](competitions/FG.md) | incomplete | 1, 2, 3, 4, 5, 6, 7 |
 | [FG-2021-REG-12](competitions/FG.md) | incomplete | 1, 2, 3, 4, 5, 6, 7 |

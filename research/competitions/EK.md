@@ -30,7 +30,7 @@ The grade 3 and grade 4 links point to the same [seven-question paper](../../raw
 
 The [Klasirane index](https://klasirane.com/competitions/EK/1-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BD%20%D0%BA%D1%80%D1%8A%D0%B3) links to [seven papers and seven keys](../../raw/EK/2016/). Grades 1 and 2 have separate papers. Each remaining pair of grades shares a paper and key. The [grade 1 paper](../../raw/EK/2016/klasirane-reg-1-probs-7a945a00dcea.pdf) has 18 questions on three pages. The other papers have four pages each, with 24 questions for grades 2 and 3–4 and 30 for each older group. The [organizer’s notice](https://www.bulgarian-kangaroo.eu/campaign-2016.htm) and the [Заная index](https://zanayamath.com/zadachi-ot-sastezania/evropeysko-kenguru/) remain on record.
 
-Transcribe the 186 numbered questions, options and figures using the [page references](../../sources/papers/EK.json). Read each one-page key visually. Extracted text can include hidden rows for other grades.
+All 186 numbered questions, options and accompanying figures are indexed in the [2016 edition](../../compiled/EK/2016.json). The [paper register](../../sources/papers/EK.json) records the source pages. Answers follow the visible grade table on each one-page key. Extracted text can include hidden rows for other grades. The organizer’s reuse restrictions remain recorded with each original.
 
 ## Regional round, 22 March 2015
 

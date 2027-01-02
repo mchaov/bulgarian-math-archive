@@ -6,11 +6,11 @@ One answer key can help verify an entire paper. Start with an example below or [
 
 Have a paper or a scan? [Find its missing questions and figures](MISSING.md) and share the source directly from the tracker.
 
-**1,194 papers** need more evidence. The gaps affect **12,166 numbered questions or subparts**. Some papers still lack a confirmed list of questions.
+**1,187 papers** need more evidence. The gaps affect **11,980 numbered questions or subparts**. Some papers still lack a confirmed list of questions.
 
 | What you can help with | Papers | Questions or subparts | Competition brief and example paper ID |
 | --- | ---: | ---: | --- |
-| Find the original wording, choices or diagrams | 207 | 2,750 | [Австралийско кенгуру](competitions/AK.md) · `AK-2001-MAIN-11-12` |
+| Find the original wording, choices or diagrams | 200 | 2,564 | [Австралийско кенгуру](competitions/AK.md) · `AK-2001-MAIN-11-12` |
 | Confirm the event date or period from an organizer’s notice | 853 | 9,064 | [Австралийско кенгуру](competitions/AK.md) · `AK-2001-MAIN-7-8` |
 | Find an official answer key for the exact paper | 24 | 276 | [Европейско кенгуру](competitions/EK.md) · `EK-2000-REG-8-9` |
 | Supply a clearer copy or an official correction | 45 | 76 | [Математика без граници](competitions/MBG.md) · `MBG-2020-FINAL-8` |
