@@ -53,7 +53,7 @@ Select the competition for the research brief or the paper count for its registe
 | [PIT · Питагор](competitions/PIT.md) | active | [3](../sources/papers/PIT.json) | 2017–2019 | 48 | 3 | 0 | 0 | 0 | — |
 | [REB · Ребус](competitions/REB.md) | active | [35](../sources/papers/REB.json) | 2019, 2022–2025 | 578 | 10 | 0 | 0 | 1 | — |
 | [TNT · 30 задачи на 30 езика](competitions/TNT.md) | active | [6](../sources/papers/TNT.json) | 2017–2019, 2023–2025 | 179 | 1 | 0 | 0 | 0 | — |
-| [RH · Роман Хайнацки](competitions/RH.md) | active | [0](../sources/papers/RH.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [RH · Роман Хайнацки](competitions/RH.md) | active | [42](../sources/papers/RH.json) | 2007–2015, 2017 | 179 | 44 | 0 | 0 | 0 | — |
 
 ## Collections
 
@@ -62,12 +62,12 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | ID | Collection | Distinct problems |
 | ---: | --- | ---: |
 | 1 | Първи клас | 2,308 |
-| 2 | Втори клас | 3,932 |
-| 3 | Трети клас | 5,278 |
-| 4 | Четвърти клас | 6,214 |
-| 5 | Пети клас | 5,762 |
-| 6 | Шести клас | 5,678 |
-| 7 | Седми клас | 6,414 |
+| 2 | Втори клас | 3,936 |
+| 3 | Трети клас | 5,282 |
+| 4 | Четвърти клас | 6,262 |
+| 5 | Пети клас | 5,814 |
+| 6 | Шести клас | 5,735 |
+| 7 | Седми клас | 6,470 |
 | 8 | Осми клас | 5,098 |
 | 9 | Девети клас | 4,825 |
 | 10 | Десети клас | 4,640 |
@@ -88,4 +88,4 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 25 | Предучилищна възраст | 10 |
 | 26 | 30 задачи на 30 езика | 180 |
 
-62,067 problem and collection pairs across 26 collections.
+62,288 problem and collection pairs across 26 collections.

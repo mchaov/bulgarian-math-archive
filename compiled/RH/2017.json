@@ -1,0 +1,736 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "RH",
+  "year": 2017,
+  "problems": [
+    {
+      "id": "RH-2017-MAIN-4-01",
+      "title": "Цена на пуловер, риза и шалче",
+      "type": "arithmetic",
+      "topic": "Уравнения и неравенства – цена на пуловер, риза и шалче",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": true,
+      "statement": "Един пуловер струва колкото две ризи, три ризи струват колкото четири шалчета. След като закупих един пуловер, пет ризи и седем шалчета, платих 294 лева. По колко лева струва всяка една от тези дрехи?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Пуловер – 48 лв., риза – 24 лв., шалче – 18 лв.",
+      "solution": "Заменяме пуловера с две ризи. Седем ризи и седем шалчета струват 294 лева, така че една риза и едно шалче струват 294 : 7 = 42 лева. Три ризи и три шалчета струват 42 · 3 = 126 лева. Заменяме трите ризи с четири шалчета и получаваме седем шалчета за 126 лева. Едно шалче струва 126 : 7 = 18 лева, една риза 42 − 18 = 24 лева и един пуловер 2 · 24 = 48 лева."
+    },
+    {
+      "id": "RH-2017-MAIN-4-02",
+      "title": "Числа без цифрите две и три",
+      "type": "counting",
+      "topic": "Цифри и разряди – числа без цифрите две и три",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери броят на числата от 1 до 900, които не съдържат нито цифрата 2, нито цифрата 3 в техния запис.",
+      "responseType": "written",
+      "images": [],
+      "answer": "448",
+      "solution": "От 1 до 100 има 36 числа с цифра 2 или 3, защото 20 имат такава цифра на десетиците и още 8 · 2 = 16 на единиците. Всички 200 числа от 200 до 399 съдържат 2 или 3. В стотиците с първа цифра 1, 4, 5, 6, 7 и 8 отново има по 36 такива числа. Числата 100 и 900 не съдържат тези цифри. Изключваме 36 + 200 + 6 · 36 = 452 числа и остават 900 − 452 = 448."
+    },
+    {
+      "id": "RH-2017-MAIN-4-03",
+      "title": "Редица с цифрите 1, 3, 7 и 9",
+      "type": "counting",
+      "topic": "Цифри и разряди – редица с цифрите 1, 3, 7 и 9",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Числата, които се записват само с цифрите 1, 3, 7 и 9, са подредени по големина, т.е. 1, 3, 7, 9, 11, 13, 17, 19, 31, 33, 37, 39, 71 и т.н.\nа) Да се намери броят на тези от числата, които са по-малки от 2017.\nб) Кое е числото, поставено на 101 място в горната последователност?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 148. б) 1311.",
+      "solution": "а) Има 4 едноцифрени, 16 двуцифрени и 64 трицифрени числа, общо 84. Четирицифрените под 2017 започват с 1 и за останалите три цифри има 64 възможности. Така броят е 84 + 64 = 148.\n\nб) Числата от 1111 до 1199 са 16 и заемат местата от 85 до 100. На 101-во място е следващото число 1311."
+    },
+    {
+      "id": "RH-2017-MAIN-4-04",
+      "title": "Квадрат с равни произведения",
+      "type": "arithmetic",
+      "topic": "Числови пирамиди и таблици – квадрат с равни произведения",
+      "problemTypes": [
+        "B2"
+      ],
+      "isWordProblem": false,
+      "statement": "На мястото на буквите в квадратчетата да се поставят числа, различни от 0, така че произведението на всеки три числа от всеки ред, всеки стълб и всеки диагонал да е едно и също.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2017-MAIN-4-04.png",
+          "role": "question",
+          "width": 211,
+          "height": 211,
+          "alt": "Квадрат от три реда. В първия са 4, a и b, във втория 18, 12 и c, в третия d, e и f."
+        }
+      ],
+      "answer": "a = 72, b = 6, c = 8, d = 24, e = 2, f = 36",
+      "solution": "Сравняваме първия стълб и диагонала през b и d. След съкращаване на d имаме 4 · 18 = 12 · b, откъдето b = 6. От другия диагонал и третия стълб след съкращаване на f получаваме 4 · 12 = b · c = 6 · c, откъдето c = 8. Общото произведение е 18 · 12 · 8 = 1728. От първия ред намираме a = 72, от първия стълб d = 24, от втория e = 2 и от третия f = 36."
+    },
+    {
+      "id": "RH-2017-MAIN-5-01",
+      "title": "Класът на Симона",
+      "type": "time",
+      "topic": "Уравнения и неравенства – класът на Симона",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": true,
+      "statement": "Симона постъпи в първи клас на седем години. Тогава сборът от годините на родителите ѝ беше 60. Сега сборът от годините на тримата, разделен на годините на Симона, дава частно 6 и остатък 10. Кой клас е сега Симона, ако тя е преминавала всяка година успешно в следващия клас?",
+      "responseType": "written",
+      "images": [],
+      "answer": "5. клас",
+      "solution": "В примерното решение с k е означен класът, в който е сега Симона. Първоначалният сбор на възрастите е 60 + 7 = 67. Използвано е равенството 67 + 3k = 6 · (7 + k) + 10. От него 67 + 3k = 52 + 6k, т.е. 3k = 15 и k = 5."
+    },
+    {
+      "id": "RH-2017-MAIN-5-02",
+      "title": "Добри числа под 2017",
+      "type": "counting",
+      "topic": "Делимост и остатъци – добри числа под 2017",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Едно число наричаме добро, ако то се дели на две, на три или на пет. Да се намери броят на добрите числа, по-малки от 2017.",
+      "responseType": "written",
+      "images": [],
+      "answer": "1479",
+      "solution": "Понеже 30 е кратно на 2, 3 и 5, числата a и a + 30 са едновременно добри или едновременно не са добри. В първата тридесетица добрите числа са 22. Останалите са 1, 7, 11, 13, 17, 19, 23 и 29. До 2010 има 67 пълни тридесетици, а от 2011 до 2016 добри са 2012, 2013, 2014, 2015 и 2016. Общо получаваме 67 · 22 + 5 = 1479."
+    },
+    {
+      "id": "RH-2017-MAIN-5-03",
+      "title": "Сбор на числа с разместени цифри",
+      "type": "arithmetic",
+      "topic": "Цифри и разряди – сбор на числа с разместени цифри",
+      "problemTypes": [
+        "A2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n > 1 е естествено число и A е число, записано с n ненулеви цифри. Нека B е също n-цифрено число, записано с цифрите на A, но в друг ред, и сборът A + B е число, записано с една единица и n нули след нея.\nа) Да се даде пример на такива числа при n = 3.\nб) Да се докаже, че n е нечетно.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 185 + 815 = 1000. б) n е нечетно.",
+      "solution": "а) Числата 185 и 815 имат едни и същи цифри и сбор 1000.\n\nб) При събирането на единиците сборът е 10, защото цифрите не са нули. Получава се пренос 1. Във всяка следваща позиция двете цифри дават сбор 9, за да се получат нула и нов пренос 1. Сборът на всички цифри на A и B е 9(n − 1) + 10. Той е два пъти сбора на цифрите на A, следователно е четен. Така n − 1 е четно и n е нечетно."
+    },
+    {
+      "id": "RH-2017-MAIN-5-04",
+      "title": "Остатъци на 51 числа",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – остатъци на 51 числа",
+      "problemTypes": [
+        "A5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че измежду всеки 51 четни числа могат да се намерят две, такива че произведението на сбора и разликата им да се дели 400. Вярно ли е твърдението за 51 нечетни числа?",
+      "responseType": "written",
+      "images": [],
+      "answer": "За 51 четни числа се получава делимост на 400. За 51 нечетни числа примерното решение установява делимост на 200 за избраната двойка.",
+      "solution": "Четните числа дават само 50 възможни остатъка при деление на 100, а именно 0, 2, …, 98. Сред 51 четни числа има две с еднакъв остатък, т.е. разликата им се дели на 100. Тогава остатъците им при деление на 4 също са еднакви, и двата 0 или и двата 2. Сборът им се дели на 4, следователно произведението на сбора и разликата им се дели на 400.\n\nЗа нечетните числа също има 50 остатъка при деление на 100. Разликата на така избраните числа е кратна на 100, а сборът е четен. Така за тази двойка се получава делимост на 200. При числата 1 и 101 например произведението е 102 · 100 = 10200, което не се дели на 400."
+    },
+    {
+      "id": "RH-2017-MAIN-6-01",
+      "title": "Два сбора с последователно съкращаване",
+      "type": "fractions",
+      "topic": "Дроби, отношения и проценти – два сбора с последователно съкращаване",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": false,
+      "statement": "Докажете, че \\(A=100\\left(\\frac7{1\\cdot2}+\\frac7{2\\cdot3}+\\cdots+\\frac7{99\\cdot100}\\right)+589\\left(\\frac1{1\\cdot3}+\\frac1{3\\cdot5}+\\cdots+\\frac1{587\\cdot589}\\right)\\) е трицифрено естествено число, записано с различни цифри.",
+      "responseType": "written",
+      "images": [],
+      "answer": "A = 987",
+      "solution": "Разлагаме дробите чрез \\(\\frac1{k(k+1)}=\\frac1k-\\frac1{k+1}\\) и \\(\\frac1{k(k+2)}=\\frac12\\left(\\frac1k-\\frac1{k+2}\\right)\\). След съкращаване на междинните членове получаваме \\(A=700\\left(1-\\frac1{100}\\right)+\\frac{589}2\\left(1-\\frac1{589}\\right)=693+294=987\\). Числото е трицифрено с различни цифри."
+    },
+    {
+      "id": "RH-2017-MAIN-6-02",
+      "title": "Движение на мравка до точка с координати (1, 1)",
+      "type": "geometry",
+      "topic": "Маршрути – движение на мравка до точка с координати (1, 1)",
+      "problemTypes": [
+        "D1"
+      ],
+      "isWordProblem": true,
+      "statement": "В равнината е зададена правоъгълна координатна система с единична отсечка 1 см и са построени всички хоризонтални и вертикални прави линии, минаващи през целочислените точки на двете оси (така наречената квадратна мрежа). Мравка се движи по правите на мрежата, като спазва следните правила: има право да сменя посоката си на движение само във връх на мрежата, т.е. в точка с целочислени координати, като във всяка такава точка може да продължи в каквато посока пожелае – надясно, наляво, нагоре или надолу.\nМравката тръгва от точката O(0, 0) и завършва пътешествието си в точката A(1, 1). Възможно ли е да е изминала:\nа) 1000 см;\nб) 1001 см?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Да. б) Не.",
+      "solution": "а) Мравката изминава 1 см надясно и 1 см наляво обратно до O. Прави това 499 пъти и така изминава 998 см. Накрая изминава 1 см надясно и 1 см нагоре и стига в A, като общо е изминала 1000 см.\n\nб) Нека изминатите сантиметри надясно, наляво, нагоре и надолу са съответно x, y, z и t. Те са цели числа. От координатите на A следва, че x = y + 1 и z = t + 1. Тогава общият път е x + y + z + t = 2(y + t + 1), четно число сантиметри. Значи пътят не може да е 1001 см."
+    },
+    {
+      "id": "RH-2017-MAIN-6-03",
+      "title": "Удължаване на страните на четириъгълник",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – удължаване на страните на четириъгълник",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABCD е четириъгълник с лице S. Върху продължението на страната AB нанасяме точка M (B е между A и M), така че AB = BM. По същия начин върху продължението на BC нанасяме точка N (C е между B и N), така че BC = CN, после върху продължението на CD нанасяме точка P (D е между C и P), така че CD = DP и накрая върху продължението на DA нанасяме точка Q (A е между D и Q), така че DA = AQ. Да се пресметне лицето на четириъгълника MNPQ при условие, че:\nа) ABCD е квадрат;\nб) ABCD е произволен изпъкнал четириъгълник.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2017-MAIN-6-03.png",
+          "role": "solution",
+          "width": 514,
+          "height": 512,
+          "alt": "Четириъгълниците ABCD и MNPQ с построени AC, MC и PA. Означени са три области с лице S₁ и три с лице S₂."
+        }
+      ],
+      "answer": "а) 5S. б) 5S.",
+      "solution": "Разглеждаме изпъкнал четириъгълник, което включва и квадрата. Построяваме AC, MC и PA. Нека \\(S_{ABC}=S_1\\) и \\(S_{ADC}=S_2\\), така че \\(S_1+S_2=S\\). В триъгълника AMC отсечката CB е медиана, затова \\(S_{BMC}=S_1\\). В триъгълника MNB отсечката MC е медиана и \\(S_{MNC}=S_{BMC}=S_1\\). Така \\(S_{MNB}=2S_1\\). Аналогично от триъгълниците CPA и PQD получаваме \\(S_{PQD}=2S_2\\). Сборът на тези две външни лица е 2S. По същия начин с диагонала BD и отсечките ND и QB се получава \\(S_{NPC}+S_{QMA}=2S\\). Прибавяме лицето на ABCD и получаваме \\(S_{MNPQ}=2S+2S+S=5S\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2017-MAIN-6-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2017-MAIN-6-04",
+      "title": "Последователни правоъгълници с общо лице една трета",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – последователни правоъгълници с общо лице една трета",
+      "problemTypes": [
+        "C2",
+        "A6"
+      ],
+      "isWordProblem": false,
+      "statement": "Последователно са построени съседни правоъгълници както е показано на фигурата (два правоъгълника се наричат съседни, ако имат обща страна). Дължините на страните на правоъгълниците са последователно 1, 1/2, 1/3, 1/4, 1/5, … . Докажете, че има група от два или повече последователни съседни правоъгълници, сборът от лицата на които е 1/3.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2017-MAIN-6-04.png",
+          "role": "question",
+          "width": 597,
+          "height": 401,
+          "alt": "Пет съседни правоъгълника със страни от 1 до 1/6, долепени последователно отдясно и отдолу."
+        }
+      ],
+      "answer": "Вторият, третият, четвъртият и петият правоъгълник имат общо лице 1/3.",
+      "solution": "Лицето на правоъгълник с пореден номер i е \\(\\frac1{i(i+1)}=\\frac1i-\\frac1{i+1}\\). До номер n − 1 сборът на лицата е \\(1-\\frac1n\\), а от номер k до номер n − 1 е \\(\\frac1k-\\frac1n\\). Равенството \\(\\frac1k-\\frac1n=\\frac13\\) дава \\(3n-3k=kn\\), т.е. \\((n+3)(3-k)=9\\). За цели числа \\(1\\le k<n\\) единствената възможност е n + 3 = 9 и 3 − k = 1, т.е. n = 6 и k = 2. Затова правоъгълниците с размери 1/2 × 1/3, 1/3 × 1/4, 1/4 × 1/5 и 1/5 × 1/6 имат общо лице 1/3."
+    },
+    {
+      "id": "RH-2017-MAIN-7-01",
+      "title": "Движение на мравка до точка с координати (5, 3)",
+      "type": "geometry",
+      "topic": "Маршрути – движение на мравка до точка с координати (5, 3)",
+      "problemTypes": [
+        "D1"
+      ],
+      "isWordProblem": true,
+      "statement": "В равнината е зададена правоъгълна координатна система с единична отсечка 1 см и са построени всички хоризонтални и вертикални прави линии, минаващи през целочислените точки на двете оси (така наречената квадратна мрежа). Мравка се движи по правите на мрежата, като спазва следните правила: има право да сменя посоката си на движение само във връх на мрежата, т.е. в точка с целочислени координати, като във всяка такава точка може да продължи в каквато посока пожелае – надясно, наляво, нагоре или надолу.\nМравката тръгва от точката O(0, 0) и завършва пътешествието си в точката A(5, 3). Възможно ли е да е изминала:\nа) 1000 см;\nб) 1001 см?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Да. б) Не.",
+      "solution": "а) Мравката изминава 1 см надясно и 1 см наляво обратно до O. Прави това 496 пъти и така изминава 992 см. Накрая изминава 5 см надясно и 3 см нагоре и стига в A, като общо е изминала 1000 см.\n\nб) Нека изминатите сантиметри надясно, наляво, нагоре и надолу са съответно x, y, z и t. Те са цели числа. От координатите на A следва, че x = y + 5 и z = t + 3. Тогава общият път е x + y + z + t = 2(y + t + 4), четно число сантиметри. Значи пътят не може да е 1001 см."
+    },
+    {
+      "id": "RH-2017-MAIN-7-02",
+      "title": "Сбор на степени на седем по модул 400",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – сбор на степени на седем по модул 400",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери остатъкът при деление с 400 на числото \\(N=7+7^2+7^3+7^4+\\cdots+7^{2017}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "7",
+      "solution": "Имаме \\(1+7+7^2+7^3=1+7+49+343=400\\). Групираме по четири последователни степени от \\(7^2\\) до \\(7^{2017}\\). Получават се 2016 : 4 = 504 четворки. Всяка дава 400, умножено по първия ѝ член. Следователно остатъкът е първото събираемо 7."
+    },
+    {
+      "id": "RH-2017-MAIN-7-03",
+      "title": "Представяне на 2017 със събираеми от редица",
+      "type": "extrema",
+      "topic": "Редици и закономерности – представяне на 2017 със събираеми от редица",
+      "problemTypes": [
+        "B1",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека A = {1, 4, 7, 10, 13, 16, 19, …, 2014, 2017}.\nа) Да се намери сборът на първите 37 елемента на множеството A.\nб) Да се докаже, че числото 2017 може да се представи като сбор на различни числа от множеството A и да се намери най-големият брой събираеми в такъв сбор.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) 2035. б) Най-много 34 събираеми, например 1 + 4 + 7 + … + 97 + 400 = 2017.",
+      "solution": "а) Сборът на първите 37 члена е 3 · (0 + 1 + … + 36) + 37 = 3 · 36 · 37 : 2 + 37 = 2035.\n\nб) Дори най-малките 37 различни члена дават повече от 2017. Сборът на s числа от вида 3k + 1 има същия остатък при деление на 3 като s. Затова s трябва да дава остатък 1, а най-голямото такова число под 37 е 34. Пример е сборът на първите 33 члена и 400, защото 33 · (1 + 97) : 2 + 400 = 2017."
+    },
+    {
+      "id": "RH-2017-MAIN-7-04",
+      "title": "Двуцветно оцветяване с предписани разлики",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – двуцветно оцветяване с предписани разлики",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че:\nа) както и да оцветим в два цвята естествените числа от 1 до 101, можем да намерим две едноцветни числа, чиято разлика е равна на 60 или на 50;\nб) можем така да оцветим в два цвята всички естествени числа, че да няма две едноцветни числа, чиято разлика е равна на 60 или на 100.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2017-MAIN-7-04.png",
+          "role": "solution",
+          "width": 722,
+          "height": 88,
+          "alt": "Четворки от поредни числа с редуващи се цветове A, B, A, B, A."
+        }
+      ],
+      "answer": "а) Такава двойка винаги има. б) Подходящо е редуване на цветовете през четири числа.",
+      "solution": "а) Допускаме, че няма такава едноцветна двойка. В редицата 1, 51, 101 цветовете трябва да се редуват, така че 1 и 101 имат един и същ цвят. Но в редицата 1, 61, 11, 71, 21, 81, 31, 91, 41, 101 всяка съседна двойка има разлика 60 или 50. Цветовете отново се редуват и при десет члена 1 и 101 имат различни цветове. Това е противоречие.\n\nб) Разделяме естествените числа на последователни четворки. Числата от 1 до 4 са с цвят A, от 5 до 8 с цвят B, от 9 до 12 отново с цвят A и така нататък. При разлика 60 = 15 · 4 номерата на четворките се различават с 15, а при разлика 100 = 25 · 4 се различават с 25. В двата случая номерата са с различна четност и цветовете са различни.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2017-MAIN-7-04.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "RH-2017-MAIN-4-01",
+      "paperId": "RH-2017-MAIN-4",
+      "position": "1",
+      "number": "4.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9889ceebd1340b69cb32c7208566b13506d7fc7973f10eba388d3a4e24cf367b"
+        },
+        {
+          "label": "Решение и оценяване, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ac58ce3fa4ca112367cf590c0dc9efc6fa541f06261f0ce88c6cd3b44bcb3800"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2017-MAIN-4-02",
+      "paperId": "RH-2017-MAIN-4",
+      "position": "2",
+      "number": "4.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9889ceebd1340b69cb32c7208566b13506d7fc7973f10eba388d3a4e24cf367b"
+        },
+        {
+          "label": "Решение и оценяване, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ac58ce3fa4ca112367cf590c0dc9efc6fa541f06261f0ce88c6cd3b44bcb3800"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2017-MAIN-4-03",
+      "paperId": "RH-2017-MAIN-4",
+      "position": "3",
+      "number": "4.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9889ceebd1340b69cb32c7208566b13506d7fc7973f10eba388d3a4e24cf367b"
+        },
+        {
+          "label": "Решение и оценяване, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ac58ce3fa4ca112367cf590c0dc9efc6fa541f06261f0ce88c6cd3b44bcb3800"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2017-MAIN-4-04",
+      "paperId": "RH-2017-MAIN-4",
+      "position": "4",
+      "number": "4.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9889ceebd1340b69cb32c7208566b13506d7fc7973f10eba388d3a4e24cf367b"
+        },
+        {
+          "label": "Решение и оценяване, № 4.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ac58ce3fa4ca112367cf590c0dc9efc6fa541f06261f0ce88c6cd3b44bcb3800"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2017-MAIN-5-01",
+      "paperId": "RH-2017-MAIN-5",
+      "position": "1",
+      "number": "5.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fc8d56b4684b6ffe43ca9c5905ae3606ddfdac649f0adc201489a264ba737b62"
+        },
+        {
+          "label": "Решение и оценяване, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4b4ed4d86539d2adf1ab568943924f415933696fe5858034163b31f881ba71ad"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2017-MAIN-5-02",
+      "paperId": "RH-2017-MAIN-5",
+      "position": "2",
+      "number": "5.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fc8d56b4684b6ffe43ca9c5905ae3606ddfdac649f0adc201489a264ba737b62"
+        },
+        {
+          "label": "Решение и оценяване, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4b4ed4d86539d2adf1ab568943924f415933696fe5858034163b31f881ba71ad"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2017-MAIN-5-03",
+      "paperId": "RH-2017-MAIN-5",
+      "position": "3",
+      "number": "5.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fc8d56b4684b6ffe43ca9c5905ae3606ddfdac649f0adc201489a264ba737b62"
+        },
+        {
+          "label": "Решение и оценяване, № 5.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4b4ed4d86539d2adf1ab568943924f415933696fe5858034163b31f881ba71ad"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2017-MAIN-5-04",
+      "paperId": "RH-2017-MAIN-5",
+      "position": "4",
+      "number": "5.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fc8d56b4684b6ffe43ca9c5905ae3606ddfdac649f0adc201489a264ba737b62"
+        },
+        {
+          "label": "Решение и оценяване, № 5.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4b4ed4d86539d2adf1ab568943924f415933696fe5858034163b31f881ba71ad"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2017-MAIN-6-01",
+      "paperId": "RH-2017-MAIN-6",
+      "position": "1",
+      "number": "6.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2f0657de3efb2bc10527e313f1a493463c8b2fa44fad213d8d92b468ec482040"
+        },
+        {
+          "label": "Решение и оценяване, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "79f52c880a74e3241adbbaaa53721f6a78c764e3bc119c77c5b3694f2f24280a"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2017-MAIN-6-02",
+      "paperId": "RH-2017-MAIN-6",
+      "position": "2",
+      "number": "6.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2f0657de3efb2bc10527e313f1a493463c8b2fa44fad213d8d92b468ec482040"
+        },
+        {
+          "label": "Решение и оценяване, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "79f52c880a74e3241adbbaaa53721f6a78c764e3bc119c77c5b3694f2f24280a"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2017-MAIN-6-03",
+      "paperId": "RH-2017-MAIN-6",
+      "position": "3",
+      "number": "6.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2f0657de3efb2bc10527e313f1a493463c8b2fa44fad213d8d92b468ec482040"
+        },
+        {
+          "label": "Решение и оценяване, № 6.3, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/6%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "79f52c880a74e3241adbbaaa53721f6a78c764e3bc119c77c5b3694f2f24280a"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2017-MAIN-6-04",
+      "paperId": "RH-2017-MAIN-6",
+      "position": "4",
+      "number": "6.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2f0657de3efb2bc10527e313f1a493463c8b2fa44fad213d8d92b468ec482040"
+        },
+        {
+          "label": "Решение и оценяване, № 6.4, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/6%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "79f52c880a74e3241adbbaaa53721f6a78c764e3bc119c77c5b3694f2f24280a"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2017-MAIN-7-01",
+      "paperId": "RH-2017-MAIN-7",
+      "position": "1",
+      "number": "7.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "de4cd48c22cb4b16f493b4e699559482b42f7857f5c1084b5fd8196c40e37e4b"
+        },
+        {
+          "label": "Решение и оценяване, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3fad123211cc8d9747ba2afe8c11f87071a4ebba05b73702f92ab63f2a2d9299"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2017-MAIN-7-02",
+      "paperId": "RH-2017-MAIN-7",
+      "position": "2",
+      "number": "7.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "de4cd48c22cb4b16f493b4e699559482b42f7857f5c1084b5fd8196c40e37e4b"
+        },
+        {
+          "label": "Решение и оценяване, № 7.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3fad123211cc8d9747ba2afe8c11f87071a4ebba05b73702f92ab63f2a2d9299"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2017-MAIN-7-03",
+      "paperId": "RH-2017-MAIN-7",
+      "position": "3",
+      "number": "7.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "de4cd48c22cb4b16f493b4e699559482b42f7857f5c1084b5fd8196c40e37e4b"
+        },
+        {
+          "label": "Решение и оценяване, № 7.3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3fad123211cc8d9747ba2afe8c11f87071a4ebba05b73702f92ab63f2a2d9299"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2017-MAIN-7-04",
+      "paperId": "RH-2017-MAIN-7",
+      "position": "4",
+      "number": "7.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "de4cd48c22cb4b16f493b4e699559482b42f7857f5c1084b5fd8196c40e37e4b"
+        },
+        {
+          "label": "Решение и оценяване, № 7.4, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2017/7%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "3fad123211cc8d9747ba2afe8c11f87071a4ebba05b73702f92ab63f2a2d9299"
+        }
+      ]
+    }
+  ]
+}

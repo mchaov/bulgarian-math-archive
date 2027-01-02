@@ -1,0 +1,907 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "RH",
+  "year": 2013,
+  "problems": [
+    {
+      "id": "RH-2013-MAIN-4-01",
+      "title": "Буквен ребус със сбор от четири цифри",
+      "type": "arithmetic",
+      "topic": "Цифри и разряди – буквен ребус със сбор от четири цифри",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Решете ребуса \\(\\overline{aa}+\\overline{bcb}=\\overline{deed}\\). (Зад всяка буква се крие цифра, като различните букви означават различни цифри, а еднаквите букви – еднакви цифри.)",
+      "responseType": "written",
+      "images": [],
+      "answer": "22 + 979 = 1001",
+      "solution": "Четирицифрен сбор е възможен само при d = 1 и b = 9. Последната цифра е 1, така че a + 9 = 11 и a = 2. Преносът от десетиците към стотиците дава e = 0. От 2 + c + 1 = 10 получаваме c = 7. Наистина 22 + 979 = 1001."
+    },
+    {
+      "id": "RH-2013-MAIN-4-02",
+      "title": "Премахване на четири кибритени клечки",
+      "type": "geometry",
+      "topic": "Преместване и поправяне – премахване на четири кибритени клечки",
+      "problemTypes": [
+        "D3"
+      ],
+      "isWordProblem": true,
+      "statement": "От 24 кибритени клечки са построени 9 еднакви квадратчета, както е показано на фигурата. Премахнете 4 клечки, така че да останат:\nа) 5 еднакви квадратчета;\nб) 6 еднакви квадратчета.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2013-MAIN-4-02.png",
+          "role": "question",
+          "width": 217,
+          "height": 214,
+          "alt": "Девет квадратчета от 24 кибритени клечки, подредени в три реда и три колони."
+        },
+        {
+          "assetId": "RH-2013-MAIN-4-02-2.png",
+          "role": "solution",
+          "width": 905,
+          "height": 209,
+          "alt": "а) Четири ъглови квадратчета и едно в центъра. б) Два отделни реда от по три квадратчета."
+        }
+      ],
+      "answer": "а) Четирите ъглови квадратчета и централното. б) Горният и долният ред.",
+      "solution": "а) От всяка от четирите външни страни на големия квадрат махаме средната клечка. Остават четирите ъглови квадратчета и средното квадратче.\n\nб) Премахваме четирите вертикални клечки от средния ред. В горния и в долния ред остават по три еднакви квадратчета.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2013-MAIN-4-02-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2013-MAIN-4-03",
+      "title": "Пет праволинейни улици и десет къщи",
+      "type": "geometry",
+      "topic": "Планиметрия – пет праволинейни улици и десет къщи",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": true,
+      "statement": "В село Безмер има 10 къщи, разположени на 5 праволинейни улици, по 4 къщи на всяка улица. Направете примерна схема на селото.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2013-MAIN-4-03.png",
+          "role": "solution",
+          "width": 235,
+          "height": 196,
+          "alt": "Петолъчна звезда с къщи в петте ѝ върха и петте вътрешни пресечни точки."
+        }
+      ],
+      "answer": "Петолъчна звезда с по една къща на всяка пресечна точка.",
+      "solution": "Начертаваме петолъчна звезда с пет прави отсечки. Поставяме къща на всяка пресечна точка, включително в петте върха. Всяка улица има по една къща на двата си края и още две във вътрешните пресечни точки, общо четири. Къщите са десет.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2013-MAIN-4-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2013-MAIN-4-04",
+      "title": "Тортата и гладната Палечка",
+      "type": "logic",
+      "topic": "Уравнения и неравенства – тортата и гладната Палечка",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": true,
+      "statement": "Палечка и джуджето били гладни и след като изяли една торта, се заситили. Оказало се, че гладното джудже тежи по-малко от заситената Палечка, а ситото джудже тежи два пъти повече от гладната Палечка. Кое тежи повече – тортата или гладната Палечка?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Тортата тежи повече.",
+      "solution": "Нека d и D са теглата на гладното и ситото джудже, p и P на гладната и ситата Палечка, а T е теглото на тортата. Тогава d + p + T = D + P. По условие D = 2p, откъдето d + p + T = 2p + P и T − p = P − d. Понеже d < P, имаме T − p > 0. Значи тортата тежи повече от гладната Палечка."
+    },
+    {
+      "id": "RH-2013-MAIN-5-04",
+      "title": "Четност на сборовете в редица от девет и десет числа",
+      "type": "patterns",
+      "topic": "Редици и закономерности – четност на сборовете в редица от девет и десет числа",
+      "problemTypes": [
+        "B1",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Напишете 9 естествени числа \\(a_1,a_2,\\ldots,a_9\\), които притежават следното свойство: сборът на всеки 4 последователни числа от написаните е нечетно число, а сборът на всеки 7 последователни числа е четно число. Покажете, че не е възможно да се напишат 10 естествени числа \\(b_1,b_2,\\ldots,b_{10}\\), които притежават същото свойство.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2013-MAIN-5-04.png",
+          "role": "solution",
+          "width": 461,
+          "height": 221,
+          "alt": "Четири реда от по седем поредни числа. Първият започва от b₁, вторият от b₂, третият от b₃ и четвъртият от b₄."
+        }
+      ],
+      "answer": "Например 2, 2, 1, 2, 2, 2, 1, 2, 2. За десет числа е невъзможно.",
+      "solution": "В редицата 2, 2, 1, 2, 2, 2, 1, 2, 2 всеки четири поредни числа включват точно една единица, а всеки седем – двете единици. Нека съществува редица с десет члена. Записваме в четири реда по седем поредни члена, като започваме съответно от първия, втория, третия и четвъртия член. Във всеки от седемте стълба има четири поредни числа с нечетен сбор. Така сборът на всички числа в таблицата е нечетен. Но по редове всеки сбор е четен, така че общият сбор е четен. Противоречието доказва невъзможността.\n\nДопълнително предизвикателство от сборника с решения. Опитайте се да покажете, че не е възможно да се напишат 100 естествени числа със свойството, че сборът на всеки 30 последователни числа е нечетно число, а сборът на всеки 71 последователни е четно число.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2013-MAIN-5-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2013-MAIN-6-01",
+      "title": "Три цифри в произведения с резултат 2013",
+      "type": "arithmetic",
+      "topic": "Цифри и разряди – три цифри в произведения с резултат 2013",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете цифрите a, b и c, ако са изпълнени равенствата \\(\\overline{abc}\\cdot\\overline{aa}=\\overline{abc}\\cdot(b+c)=2013\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "a = 1, b = 8, c = 3",
+      "solution": "От равните произведения получаваме 11a = b + c. Понеже b и c са цифри, а a е ненулева цифра, единствената възможност е a = 1. Делим 2013 на 11 и получаваме 183, т.е. b = 8 и c = 3. Проверка дава 183 · 11 = 183 · (8 + 3) = 2013. Може да се използва и разлагането 2013 = 3 · 11 · 61."
+    },
+    {
+      "id": "RH-2013-MAIN-6-02",
+      "title": "Две полуокръжности върху отсечка",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – две полуокръжности върху отсечка",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека X е произволна точка върху отсечката AB. Построени са две полуокръжности с диаметри AX и XB. Да се намери сумата от дължините на тези две полуокръжности, ако дължината на полуокръжността с диаметър AB е равна на 10 см.",
+      "responseType": "written",
+      "images": [],
+      "answer": "10 см",
+      "solution": "Сумата от дължините е \\(S=\\frac{\\pi\\cdot AX}{2}+\\frac{\\pi\\cdot XB}{2}=\\frac{\\pi(AX+XB)}2=\\frac{\\pi\\cdot AB}{2}\\). Това е дължината на полуокръжността с диаметър AB, т.е. 10 см."
+    },
+    {
+      "id": "RH-2013-MAIN-6-04",
+      "title": "Равни разстояния до две страни на успоредник",
+      "type": "geometry",
+      "topic": "Планиметрия – равни разстояния до две страни на успоредник",
+      "problemTypes": [
+        "C6",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека M и N са точки съответно върху страните BC и CD на успоредника ABCD, такива че BM = DN. Нека P е пресечната точка на BN и DM. Да се докаже, че точката P е равноотдалечена от правите AB и AD.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2013-MAIN-6-04.png",
+          "role": "solution",
+          "width": 519,
+          "height": 330,
+          "alt": "Успоредник ABCD с точки M върху BC и N върху CD. Правите BN и DM се пресичат в P. Означени са разстоянията x, y, z и t до страните."
+        }
+      ],
+      "answer": "Разстоянията от P до AB и AD са равни.",
+      "solution": "Означаваме AB = a, AD = b, BM = DN = m, а разстоянията от P до AB, BC, CD и DA съответно с x, y, z и t. Височините на успоредника са x + z и t + y. От лицето на трапеца ABND изваждаме това на триъгълника NDP и получаваме \\(2S_{ABPD}=(a+m)(x+z)-mz=a(x+z)+mx\\). По същия начин от трапеца ADMB изваждаме триъгълника MBP и получаваме \\(2S_{ABPD}=(b+m)(t+y)-my=b(t+y)+mt\\). Но \\(a(x+z)=S_{ABCD}=b(t+y)\\). Така mx = mt, откъдето x = t.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2013-MAIN-6-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2013-MAIN-6-05",
+      "title": "Лица на триъгълници с целочислени върхове",
+      "type": "geometry",
+      "topic": "Координати и вектори – лица на триъгълници с целочислени върхове",
+      "problemTypes": [
+        "C7",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В равнината е дадена правоъгълна координатна система и пет точки A, B, C, D, E в първи квадрант, чиито координати са цели числа. Да означим с M множеството от всички триъгълници, чиито върхове са някои три от точките A, B, C, D, E.\nДа се докаже, че:\nа) лицето на всеки триъгълник от множеството M е число от вида n/2, където n е цяло число;\nб) лицето на поне един триъгълник от множеството M е цяло число;\nв) лицата на поне три триъгълника от множеството M са цели числа.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2013-MAIN-6-05.png",
+          "role": "solution",
+          "width": 611,
+          "height": 314,
+          "alt": "Правоъгълен трапец, определен от X, Y и техните ортогонални проекции върху абсцисната ос."
+        },
+        {
+          "assetId": "RH-2013-MAIN-6-05-2.png",
+          "role": "solution",
+          "width": 617,
+          "height": 296,
+          "alt": "Триъгълник ABC и проекции A₁, C₁ и B₁ по абсцисната ос. C е под AB."
+        }
+      ],
+      "answer": "а) Всяко лице е от вида n/2 за цяло n. б) Поне едно лице е цяло. в) Поне три лица са цели.",
+      "solution": "а) За точки \\(X(x_1,x_2)\\) и \\(Y(y_1,y_2)\\) с \\(x_1\\le y_1\\) спускаме перпендикуляри до абсцисната ос с пети \\(X_1,Y_1\\). Лицето на трапеца под XY е \\(T(X,Y)=(x_2+y_2)(y_1-x_1)/2\\), т.е. цяло число или половина от нечетно число. Ако абсцисата на C е между тези на A и B, лицето на ABC е \\(|T(A,B)-T(A,C)-T(C,B)|\\), следователно също е от вида n/2.\n\nб) Поне три точки, например A, B и C, имат абсциси с еднаква четност. Тогава трите лица под страните на ABC са цели и лицето на ABC е цяло.\n\nв) Сред тези три точки има две, например A и B, чиито ординати също са с еднаква четност. Лицето под отсечка е нецяло само ако и абсцисите, и ординатите на краищата се различават по четност. Лицето под AB е цяло. За всеки трети връх C, D или E другите две лица под страните или са и двете цели, или са и двете половини на нечетни числа. И в двата случая сборът и разликата им са цели. Така лицата на ABC, ABD и ABE са цели числа.\n\nДопълнително предизвикателство от сборника с решения. Посочете 5 конкретни точки A, B, C, D, E, такива че лицата на точно 3 измежду триъгълниците с върхове в тези точки са цели числа.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2013-MAIN-6-05.png",
+            "RH-2013-MAIN-6-05-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2013-MAIN-7-02",
+      "title": "Сбор от дължини на 101 полуокръжности",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – сбор от дължини на 101 полуокръжности",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Върху отсечката AB са избрани по произволен начин 100 точки, които я разделят на 101 отсечки. Върху всяка от тези 101 отсечки, като на диаметър, е построена полуокръжност. Да се намери сумата от дължините на построените полуокръжности, ако дължината на полуокръжността с диаметър AB е равна на 10 см.",
+      "responseType": "written",
+      "images": [],
+      "answer": "10 см",
+      "solution": "Ако получените отсечки имат дължини \\(d_1,d_2,\\ldots,d_{101}\\), то сборът е \\(S=\\frac{\\pi d_1}2+\\cdots+\\frac{\\pi d_{101}}2=\\frac{\\pi(d_1+\\cdots+d_{101})}2=\\frac{\\pi\\cdot AB}{2}\\). Това е дължината на полуокръжността с диаметър AB, т.е. 10 см."
+    },
+    {
+      "id": "RH-2013-MAIN-7-03",
+      "title": "Прибраното картонче на Петър",
+      "type": "arithmetic",
+      "topic": "Числови пирамиди и таблици – прибраното картонче на Петър",
+      "problemTypes": [
+        "B2",
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Върху 21 еднакви квадратни картончета Петър написал по една цифра, като сумата на всичките 21 цифри е равна на 64. После прибрал едно картонче в джоба си и с останалите 20 картончета построил правоъгълник с размери 4 × 5. Оказало се, че сумите от цифрите, записани по редовете на правоъгълника са равни помежду си и сумите от цифрите, записани по стълбовете на правоъгълника също са равни помежду си. Коя цифра е написана върху картончето, което Петър прибрал в джоба си?",
+      "responseType": "written",
+      "images": [],
+      "answer": "4",
+      "solution": "Сумата S на двадесетте цифри в правоъгълника се дели на 4 и на 5 поради равенството на сборовете по редове и по стълбове. Следователно S се дели на 20. Прибраната цифра е от 0 до 9, затова 55 ≤ S ≤ 64. Единственото кратно на 20 в този интервал е 60. На прибраното картонче е записано 64 − 60 = 4."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "RH-2013-MAIN-4-01",
+      "paperId": "RH-2013-MAIN-4",
+      "position": "1",
+      "number": "4.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d07fd7cb5a8c9cf4a371050afa29f55060350ad6397dd842d86c7eb5f85c3418"
+        },
+        {
+          "label": "Решение и оценяване, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d2c71c94a59a2be1246b8acf3f662ee253dbbd8ddc989ad152434f8835a30858"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2013-MAIN-4-02",
+      "paperId": "RH-2013-MAIN-4",
+      "position": "2",
+      "number": "4.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d07fd7cb5a8c9cf4a371050afa29f55060350ad6397dd842d86c7eb5f85c3418"
+        },
+        {
+          "label": "Решение и оценяване, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d2c71c94a59a2be1246b8acf3f662ee253dbbd8ddc989ad152434f8835a30858"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2013-MAIN-4-03",
+      "paperId": "RH-2013-MAIN-4",
+      "position": "3",
+      "number": "4.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d07fd7cb5a8c9cf4a371050afa29f55060350ad6397dd842d86c7eb5f85c3418"
+        },
+        {
+          "label": "Решение и оценяване, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d2c71c94a59a2be1246b8acf3f662ee253dbbd8ddc989ad152434f8835a30858"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2013-MAIN-4-04",
+      "paperId": "RH-2013-MAIN-4",
+      "position": "4",
+      "number": "4.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d07fd7cb5a8c9cf4a371050afa29f55060350ad6397dd842d86c7eb5f85c3418"
+        },
+        {
+          "label": "Решение и оценяване, № 4.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d2c71c94a59a2be1246b8acf3f662ee253dbbd8ddc989ad152434f8835a30858"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2013-MAIN-4-01",
+      "paperId": "RH-2013-MAIN-5",
+      "position": "1",
+      "number": "5.1",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b4e03ec35dc3edd8eac8d8dcd6c79e02dea2034708c34f42d05c1eb3f11643b5"
+        },
+        {
+          "label": "Решение и оценяване, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1e222c8a1f507179ad38e3c95d08b9f352990efc24eba5d63c7dbc0fda53142e"
+        }
+      ],
+      "presentation": {
+        "statement": "Решете ребуса \\(\\overline{aa}+\\overline{bcb}=\\overline{deed}\\). (Зад всяка буква се крие цифра, като различните букви означават различни цифри, а еднаквите букви – еднакви цифри.)",
+        "responseType": "written",
+        "images": [],
+        "answer": "22 + 979 = 1001",
+        "solution": "Четирицифрен сбор е възможен само при d = 1 и b = 9. Последната цифра е 1, така че a + 9 = 11 и a = 2. Преносът от десетиците към стотиците дава e = 0. От 2 + c + 1 = 10 получаваме c = 7. Наистина 22 + 979 = 1001."
+      }
+    },
+    {
+      "problemId": "RH-2013-MAIN-4-02",
+      "paperId": "RH-2013-MAIN-5",
+      "position": "2",
+      "number": "5.2",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b4e03ec35dc3edd8eac8d8dcd6c79e02dea2034708c34f42d05c1eb3f11643b5"
+        },
+        {
+          "label": "Решение и оценяване, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1e222c8a1f507179ad38e3c95d08b9f352990efc24eba5d63c7dbc0fda53142e"
+        },
+        {
+          "label": "Чертеж към задачата, № 4.2, с. 1 от темата за 4. клас",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d07fd7cb5a8c9cf4a371050afa29f55060350ad6397dd842d86c7eb5f85c3418"
+        }
+      ],
+      "presentation": {
+        "statement": "От 24 кибритени клечки са построени 9 еднакви квадратчета, както е показано на фигурата. Премахнете 4 клечки, така че да останат:\nа) 5 еднакви квадратчета;\nб) 6 еднакви квадратчета.",
+        "responseType": "written",
+        "images": [
+          {
+            "assetId": "RH-2013-MAIN-4-02.png",
+            "role": "question",
+            "width": 217,
+            "height": 214,
+            "alt": "Девет квадратчета от 24 кибритени клечки, подредени в три реда и три колони."
+          },
+          {
+            "assetId": "RH-2013-MAIN-5-02-2.png",
+            "role": "solution",
+            "width": 905,
+            "height": 209,
+            "alt": "а) Четири ъглови квадратчета и едно в центъра. б) Два отделни реда от по три квадратчета."
+          }
+        ],
+        "answer": "а) Четирите ъглови квадратчета и централното. б) Горният и долният ред.",
+        "solution": "а) От всяка от четирите външни страни на големия квадрат махаме средната клечка. Остават четирите ъглови квадратчета и средното квадратче.\n\nб) Премахваме четирите вертикални клечки от средния ред. В горния и в долния ред остават по три еднакви квадратчета.",
+        "solutionSteps": [
+          {
+            "step": 1,
+            "images": [
+              "RH-2013-MAIN-5-02-2.png"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "RH-2013-MAIN-4-03",
+      "paperId": "RH-2013-MAIN-5",
+      "position": "3",
+      "number": "5.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b4e03ec35dc3edd8eac8d8dcd6c79e02dea2034708c34f42d05c1eb3f11643b5"
+        },
+        {
+          "label": "Решение и оценяване, № 5.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1e222c8a1f507179ad38e3c95d08b9f352990efc24eba5d63c7dbc0fda53142e"
+        }
+      ],
+      "presentation": {
+        "statement": "В село Безмер има 10 къщи, разположени на 5 праволинейни улици, по 4 къщи на всяка улица. Направете примерна схема на селото.",
+        "responseType": "written",
+        "images": [
+          {
+            "assetId": "RH-2013-MAIN-5-03.png",
+            "role": "solution",
+            "width": 228,
+            "height": 198,
+            "alt": "Петолъчна звезда с къщи в петте ѝ върха и петте вътрешни пресечни точки."
+          }
+        ],
+        "answer": "Петолъчна звезда с по една къща на всяка пресечна точка.",
+        "solution": "Начертаваме петолъчна звезда с пет прави отсечки. Поставяме къща на всяка пресечна точка, включително в петте върха. Всяка улица има по една къща на двата си края и още две във вътрешните пресечни точки, общо четири. Къщите са десет.",
+        "solutionSteps": [
+          {
+            "step": 1,
+            "images": [
+              "RH-2013-MAIN-5-03.png"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "RH-2013-MAIN-5-04",
+      "paperId": "RH-2013-MAIN-5",
+      "position": "4",
+      "number": "5.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b4e03ec35dc3edd8eac8d8dcd6c79e02dea2034708c34f42d05c1eb3f11643b5"
+        },
+        {
+          "label": "Решение и оценяване, № 5.4, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "1e222c8a1f507179ad38e3c95d08b9f352990efc24eba5d63c7dbc0fda53142e"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2013-MAIN-6-01",
+      "paperId": "RH-2013-MAIN-6",
+      "position": "1",
+      "number": "6.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "eac77b54d45fecf2bb4d714944efc95a2083b0d9366741544af19c6de231c29b"
+        },
+        {
+          "label": "Решение и оценяване, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a17537008fdb6762d9ccfa89f2757177ed5501e4656b00fa66972371abb4ad"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2013-MAIN-6-02",
+      "paperId": "RH-2013-MAIN-6",
+      "position": "2",
+      "number": "6.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "eac77b54d45fecf2bb4d714944efc95a2083b0d9366741544af19c6de231c29b"
+        },
+        {
+          "label": "Решение и оценяване, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a17537008fdb6762d9ccfa89f2757177ed5501e4656b00fa66972371abb4ad"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2013-MAIN-4-04",
+      "paperId": "RH-2013-MAIN-6",
+      "position": "3",
+      "number": "6.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "eac77b54d45fecf2bb4d714944efc95a2083b0d9366741544af19c6de231c29b"
+        },
+        {
+          "label": "Решение и оценяване, № 6.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a17537008fdb6762d9ccfa89f2757177ed5501e4656b00fa66972371abb4ad"
+        }
+      ],
+      "presentation": {
+        "statement": "Палечка и джуджето били гладни и след като изяли една торта, се заситили. Оказало се, че гладното джудже тежи по-малко от заситената Палечка, а ситото джудже тежи два пъти повече от гладната Палечка. Кое тежи повече – тортата или гладната Палечка?",
+        "responseType": "written",
+        "images": [],
+        "answer": "Тортата тежи повече.",
+        "solution": "Нека d и D са теглата на гладното и ситото джудже, p и P на гладната и ситата Палечка, а T е теглото на тортата. Тогава d + p + T = D + P. По условие D = 2p, откъдето d + p + T = 2p + P и T − p = P − d. Понеже d < P, имаме T − p > 0. Значи тортата тежи повече от гладната Палечка."
+      }
+    },
+    {
+      "problemId": "RH-2013-MAIN-6-04",
+      "paperId": "RH-2013-MAIN-6",
+      "position": "4",
+      "number": "6.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "eac77b54d45fecf2bb4d714944efc95a2083b0d9366741544af19c6de231c29b"
+        },
+        {
+          "label": "Решение и оценяване, № 6.4, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/6%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a17537008fdb6762d9ccfa89f2757177ed5501e4656b00fa66972371abb4ad"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2013-MAIN-6-05",
+      "paperId": "RH-2013-MAIN-6",
+      "position": "5",
+      "number": "6.5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "eac77b54d45fecf2bb4d714944efc95a2083b0d9366741544af19c6de231c29b"
+        },
+        {
+          "label": "Решение и оценяване, № 6.5, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/6%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a17537008fdb6762d9ccfa89f2757177ed5501e4656b00fa66972371abb4ad"
+        }
+      ],
+      "credit": "Кирил Дочев · Съюз на математиците в България · Регионален инспекторат по образованието – Ямбол · Математическа гимназия „Атанас Радев“ – Ямбол"
+    },
+    {
+      "problemId": "RH-2013-MAIN-6-01",
+      "paperId": "RH-2013-MAIN-7",
+      "position": "1",
+      "number": "7.1",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ccddda20dd235e17f574caedff305b80c8a9cae1fd35c55691be8f8e0fea7ad1"
+        },
+        {
+          "label": "Решение и оценяване, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f0d48646d02293e444dc62bc0f029107bb7615ee5137bd4ee626808fe2bbd0d2"
+        }
+      ],
+      "presentation": {
+        "statement": "Намерете цифрите a, b и c, ако са изпълнени равенствата \\(\\overline{abc}\\cdot\\overline{aa}=\\overline{abc}\\cdot(b+c)=2013\\).",
+        "responseType": "written",
+        "images": [],
+        "answer": "a = 1, b = 8, c = 3",
+        "solution": "От равните произведения получаваме 11a = b + c. Понеже b и c са цифри, а a е ненулева цифра, единствената възможност е a = 1. Делим 2013 на 11 и получаваме 183, т.е. b = 8 и c = 3. Проверка дава 183 · 11 = 183 · (8 + 3) = 2013. Може да се използва и разлагането 2013 = 3 · 11 · 61."
+      }
+    },
+    {
+      "problemId": "RH-2013-MAIN-7-02",
+      "paperId": "RH-2013-MAIN-7",
+      "position": "2",
+      "number": "7.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ccddda20dd235e17f574caedff305b80c8a9cae1fd35c55691be8f8e0fea7ad1"
+        },
+        {
+          "label": "Решение и оценяване, № 7.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f0d48646d02293e444dc62bc0f029107bb7615ee5137bd4ee626808fe2bbd0d2"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2013-MAIN-7-03",
+      "paperId": "RH-2013-MAIN-7",
+      "position": "3",
+      "number": "7.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ccddda20dd235e17f574caedff305b80c8a9cae1fd35c55691be8f8e0fea7ad1"
+        },
+        {
+          "label": "Решение и оценяване, № 7.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f0d48646d02293e444dc62bc0f029107bb7615ee5137bd4ee626808fe2bbd0d2"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2013-MAIN-6-04",
+      "paperId": "RH-2013-MAIN-7",
+      "position": "4",
+      "number": "7.4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ccddda20dd235e17f574caedff305b80c8a9cae1fd35c55691be8f8e0fea7ad1"
+        },
+        {
+          "label": "Решение и оценяване, № 7.4, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/7%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f0d48646d02293e444dc62bc0f029107bb7615ee5137bd4ee626808fe2bbd0d2"
+        }
+      ],
+      "presentation": {
+        "statement": "Нека M и N са точки съответно върху страните BC и CD на успоредника ABCD, такива че BM = DN. Нека P е пресечната точка на BN и DM. Да се докаже, че точката P е равноотдалечена от правите AB и AD.",
+        "responseType": "written",
+        "images": [
+          {
+            "assetId": "RH-2013-MAIN-7-04.png",
+            "role": "solution",
+            "width": 520,
+            "height": 333,
+            "alt": "Успоредник ABCD с точки M върху BC и N върху CD. Правите BN и DM се пресичат в P. Означени са разстоянията x, y, z и t до страните."
+          }
+        ],
+        "answer": "Разстоянията от P до AB и AD са равни.",
+        "solution": "Означаваме AB = a, AD = b, BM = DN = m, а разстоянията от P до AB, BC, CD и DA съответно с x, y, z и t. Височините на успоредника са x + z и t + y. От лицето на трапеца ABND изваждаме това на триъгълника NDP и получаваме \\(2S_{ABPD}=(a+m)(x+z)-mz=a(x+z)+mx\\). По същия начин от трапеца ADMB изваждаме триъгълника MBP и получаваме \\(2S_{ABPD}=(b+m)(t+y)-my=b(t+y)+mt\\). Но \\(a(x+z)=S_{ABCD}=b(t+y)\\). Така mx = mt, откъдето x = t.",
+        "solutionSteps": [
+          {
+            "step": 1,
+            "images": [
+              "RH-2013-MAIN-7-04.png"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "RH-2013-MAIN-6-05",
+      "paperId": "RH-2013-MAIN-7",
+      "position": "5",
+      "number": "7.5",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ccddda20dd235e17f574caedff305b80c8a9cae1fd35c55691be8f8e0fea7ad1"
+        },
+        {
+          "label": "Решение и оценяване, № 7.5, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/7%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f0d48646d02293e444dc62bc0f029107bb7615ee5137bd4ee626808fe2bbd0d2"
+        },
+        {
+          "label": "Автор на задачата, бележка към № 6.5, с. 2 от решенията за 6. клас",
+          "url": "https://klasirane.com/api/competitions/RH/All/2013/6%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c7a17537008fdb6762d9ccfa89f2757177ed5501e4656b00fa66972371abb4ad"
+        }
+      ],
+      "presentation": {
+        "statement": "В равнината е дадена правоъгълна координатна система и пет точки A, B, C, D, E в първи квадрант, чиито координати са цели числа. Да означим с M множеството от всички триъгълници, чиито върхове са някои три от точките A, B, C, D, E.\nДа се докаже, че:\nа) лицето на всеки триъгълник от множеството M е число от вида n/2, където n е цяло число;\nб) лицето на поне един триъгълник от множеството M е цяло число;\nв) лицата на поне три триъгълника от множеството M са цели числа.",
+        "responseType": "written",
+        "images": [
+          {
+            "assetId": "RH-2013-MAIN-7-05.png",
+            "role": "solution",
+            "width": 608,
+            "height": 305,
+            "alt": "Правоъгълен трапец, определен от X, Y и техните ортогонални проекции върху абсцисната ос."
+          },
+          {
+            "assetId": "RH-2013-MAIN-7-05-2.png",
+            "role": "solution",
+            "width": 609,
+            "height": 308,
+            "alt": "Триъгълник ABC и проекции A₁, C₁ и B₁ по абсцисната ос. C е под AB."
+          }
+        ],
+        "answer": "а) Всяко лице е от вида n/2 за цяло n. б) Поне едно лице е цяло. в) Поне три лица са цели.",
+        "solution": "а) За точки \\(X(x_1,x_2)\\) и \\(Y(y_1,y_2)\\) с \\(x_1\\le y_1\\) спускаме перпендикуляри до абсцисната ос с пети \\(X_1,Y_1\\). Лицето на трапеца под XY е \\(T(X,Y)=(x_2+y_2)(y_1-x_1)/2\\), т.е. цяло число или половина от нечетно число. Ако абсцисата на C е между тези на A и B, лицето на ABC е \\(|T(A,B)-T(A,C)-T(C,B)|\\), следователно също е от вида n/2.\n\nб) Поне три точки, например A, B и C, имат абсциси с еднаква четност. Тогава трите лица под страните на ABC са цели и лицето на ABC е цяло.\n\nв) Сред тези три точки има две, например A и B, чиито ординати също са с еднаква четност. Лицето под отсечка е нецяло само ако и абсцисите, и ординатите на краищата се различават по четност. Лицето под AB е цяло. За всеки трети връх C, D или E другите две лица под страните или са и двете цели, или са и двете половини на нечетни числа. И в двата случая сборът и разликата им са цели. Така лицата на ABC, ABD и ABE са цели числа.\n\nДопълнително предизвикателство от сборника с решения. Посочете 5 конкретни точки A, B, C, D, E, такива че лицата на точно 3 измежду триъгълниците с върхове в тези точки са цели числа.",
+        "solutionSteps": [
+          {
+            "step": 1,
+            "images": [
+              "RH-2013-MAIN-7-05.png",
+              "RH-2013-MAIN-7-05-2.png"
+            ]
+          }
+        ]
+      },
+      "credit": "Кирил Дочев · Национално състезание по математика „Роман Хайнацки“"
+    }
+  ]
+}

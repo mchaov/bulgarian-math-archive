@@ -1,0 +1,990 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "RH",
+  "year": 2010,
+  "problems": [
+    {
+      "id": "RH-2010-ONLINE-4-01",
+      "title": "Закъснение заради ремонт",
+      "type": "time",
+      "topic": "Дроби, отношения и проценти – закъснение заради ремонт",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": true,
+      "statement": "Поради ремонт на пътя един час пътувах с 30 км/час вместо с 90 км/час. С колко време закъснях за работа?",
+      "responseType": "written",
+      "images": [],
+      "answer": "40 минути",
+      "solution": "За час са изминати с 90 − 30 = 60 км по-малко. При 90 км/час за тези 60 км са нужни 60 : 90 = 2/3 час, тоест 40 минути."
+    },
+    {
+      "id": "RH-2010-ONLINE-4-03",
+      "title": "Шест точки и трета точка на всяка права",
+      "type": "geometry",
+      "topic": "Доказателства и стратегии – шест точки и трета точка на всяка права",
+      "problemTypes": [
+        "B5",
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Могат ли шест точки в равнината, които не лежат на една права да се подредят така, че на всяка права, определена от две от шестте точки да лежи и трета точка от шестте.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2010-ONLINE-4-03.png",
+          "role": "solution",
+          "width": 480,
+          "height": 342,
+          "alt": "През точка 4 и всяка от трите точки на хоризонталната права са начертани три различни прави. Точки 5 и 6 са на първите две."
+        }
+      ],
+      "answer": "Не.",
+      "solution": "Да допуснем, че е възможно. Нека на правата през точки 1 и 2 лежи точка 3. Избираме точка 4 извън правата. На правата през 1 и 4 трябва да има пета точка, а на правата през 2 и 4 – шеста. Правата през 3 и 4 пресича първата права само в 3, а двете други прави само в 4. Нужна е седма точка, което е невъзможно.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2010-ONLINE-4-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2010-ONLINE-4-04",
+      "title": "Десет различни квадрата",
+      "type": "geometry",
+      "topic": "Разрязване, покриване и сгъване – десет различни квадрата",
+      "problemTypes": [
+        "C4"
+      ],
+      "isWordProblem": false,
+      "statement": "Правоъгълник с лице 400 квадратни сантиметра трябва да нарежем на десет различни квадрата всеки със страна цяло число. Възможно ли е това?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не.",
+      "solution": "При десет различни цели дължини най-малкият възможен сбор от лицата е 1² + 2² + … + 10² = 385 см². Всеки друг избор съдържа страна поне 11 см, така че сборът е поне 385 − 10² + 11² = 406 см². Следователно 400 см² е невъзможно."
+    },
+    {
+      "id": "RH-2010-ONLINE-4-05",
+      "title": "По-малка цифра на единиците",
+      "type": "counting",
+      "topic": "Цифри и разряди – по-малка цифра на единиците",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Колко на брой са двуцифрените числа с цифра на единиците по-малка от цифрата на десетиците?",
+      "responseType": "written",
+      "images": [],
+      "answer": "45",
+      "solution": "При цифра на десетиците d единиците могат да са 0, 1, …, d − 1. Има точно d възможности, затова числата са 1 + 2 + … + 9 = 45."
+    },
+    {
+      "id": "RH-2010-ONLINE-4-06",
+      "title": "Моливи с различни цветове",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – моливи с различни цветове",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "В десет кутии има различен брой моливи, като във всяка кутия моливите са различен цвят. Няма празна кутия. Да се докаже, че можем от всяка кутия да си изберем по един молив и десетте молива да са в различни цветове.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Изборът винаги е възможен.",
+      "solution": "Подреждаме кутиите по нарастващ брой моливи. Първата съдържа поне един и избираме произволен молив. Втората съдържа поне два цвята и можем да вземем нов. Така на всяка стъпка в поредната кутия има повече различни цветове, отколкото са вече избраните. След десетата имаме десет различни цвята."
+    },
+    {
+      "id": "RH-2010-ONLINE-5-01",
+      "title": "Редица от дроби със знаменател четири",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – редица от дроби със знаменател четири",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Има ли прости числа в редицата \\(\\frac{120308}{4},\\ \\frac{1203308}{4},\\ \\frac{12033308}{4},\\ \\frac{120333308}{4}\\)?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не.",
+      "solution": "Всички четири числа се делят на 19. Последователно са 19 · 1583, 19 · 15833, 19 · 158333 и 19 · 1583333. Следователно никое не е просто."
+    },
+    {
+      "id": "RH-2010-ONLINE-5-02",
+      "title": "Положителни сборове на петорки",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – положителни сборове на петорки",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Сумата на всеки 5 от дадени 1001 числа е положително число. Може ли сумата от всичките 1001 числа да е отрицателна?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не.",
+      "solution": "Подреждаме числата по големина. Най-голямото е положително, иначе не би имало петорка с положителна сума. Останалите 1000 числа разделяме на 200 петорки, всяка с положителна сума. Следователно общата сума е положителна."
+    },
+    {
+      "id": "RH-2010-ONLINE-5-03",
+      "title": "Победи и равни мачове",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – победи и равни мачове",
+      "problemTypes": [
+        "B5",
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Във футболното ни първенство участват 20 отбора и всеки играе срещу всеки, за да се излъчи шампион и да се направи крайното класиране. Възможно ли е тази година всеки отбор да има колкото победи, толкова и равни мачове в крайното класиране.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не.",
+      "solution": "Сумираме по отбори победите П, равенствата Р и загубите З. Имаме П + Р + З = 20 · 19 = 380. Всяка победа съответства на загуба, затова П = З. Ако и П = Р, получаваме 3П = 380, което е невъзможно, защото 380 не се дели на 3."
+    },
+    {
+      "id": "RH-2010-ONLINE-5-05",
+      "title": "Подреждане на цифрите от едно до девет",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – подреждане на цифрите от едно до девет",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Подредете цифрите от 1 до 9, така че всеки две последователни цифри разгледани, като двуцифрени числа да се делят или на 7 или на 13.",
+      "responseType": "written",
+      "images": [],
+      "answer": "784913526"
+    },
+    {
+      "id": "RH-2010-ONLINE-5-06",
+      "title": "Кафе с мляко за семейството",
+      "type": "fractions",
+      "topic": "Дроби, отношения и проценти – кафе с мляко за семейството",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": true,
+      "statement": "На закуска цялото семейство пие по една малка чашка кафе с мляко, като дори и децата получават равно с възрастните количество. Малката Ели изпива 1/4 от кафето и 1/6 от млякото за закуска. Колко на брой са членовете на семейството на Ели?",
+      "responseType": "written",
+      "images": [],
+      "answer": "5",
+      "solution": "Нека Ели изпива x кафе и y мляко. Общите количества са 4x и 6y. За K души получаваме K(x + y) = 4x + 6y. Тъй като 4(x + y) < 4x + 6y < 6(x + y), числото K е между 4 и 6 и е цяло. Следователно K = 5."
+    },
+    {
+      "id": "RH-2010-ONLINE-6-01",
+      "title": "Ръкостисканията на Гочо",
+      "type": "counting",
+      "topic": "Комбинации и разположения – ръкостисканията на Гочо",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Срещнали се стари приятели и всеки подал ръка на всички останали, но не и на Гочо. Гочо с някои от останалите се здрависал, но с други не се здрависал, така броят на ръкостисканията в групата станал 197. Колко ръкостискания направил Гочо?",
+      "responseType": "written",
+      "images": [],
+      "answer": "7",
+      "solution": "Ако приятелите без Гочо са K, помежду им има K(K − 1)/2 ръкостискания. С Гочо те са повече от този брой, но по-малко от K(K + 1)/2. При K = 19 горната граница е 190, а при K = 21 долната е 210. Значи K = 20. Без Гочо има 20 · 19 : 2 = 190 ръкостискания и Гочо е направил 197 − 190 = 7."
+    },
+    {
+      "id": "RH-2010-ONLINE-6-02",
+      "title": "Число и произведението на цифрите му",
+      "type": "arithmetic",
+      "topic": "Цифри и разряди – число и произведението на цифрите му",
+      "problemTypes": [
+        "A2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Вярно ли е, че всяко 5-цифрено число е по-голямо от произведението на цифрите си?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да.",
+      "solution": "Нека първата цифра е a ≠ 0, а останалите са b, c, d, e. Тъй като всяка от тях е по-малка от 10, имаме a · b · c · d · e < a · 10 000. Числото е поне a · 10 000."
+    },
+    {
+      "id": "RH-2010-ONLINE-6-03",
+      "title": "Цикъл от волейболни победи",
+      "type": "logic",
+      "topic": "Графи и мрежи – цикъл от волейболни победи",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Във волейболното ни първенство участват 30 отбора и всеки играе срещу всеки, за да се излъчи шампион и да се направи крайното класиране. Тази година няма отбор без победа. Да се покаже, че има три отбора A, B и C, в първенството ни, че A да е победил B, B да е победил C, а C да е победил A.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Има такива три отбора.",
+      "solution": "Избираме отбор C с най-много загуби и отбор A, победен от C. Ако всички отбори, победили C, са победили и A, то A има поне една загуба повече от C заради прекия им мач. Това е невъзможно. Следователно някой отбор B е победил C, но е загубил от A."
+    },
+    {
+      "id": "RH-2010-ONLINE-7-02",
+      "title": "Ъглополовяща през средата на основа",
+      "type": "geometry",
+      "topic": "Планиметрия – ъглополовяща през средата на основа",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В равнобедрения триъгълник ABC (CA=CB) с ъгъл C=120° е построена ъглополовящата AM (точка M лежи на бедрото BC). Ако точка P е средата на основата AB да се докаже, че PM е ъглополовяща на ъгъл CPB.",
+      "responseType": "written",
+      "images": [],
+      "answer": "∠CPM = ∠MPB = 45°.",
+      "solution": "В равнобедрения триъгълник CP е височина и ъглополовяща. Ъглите ACP и PCB са по 60°, така че CB е ъглополовяща на външния ъгъл при C на триъгълника APC. Оттук M е на равни разстояния от правите AC и CP. От ъглополовящата AM следва, че M е на равни разстояния и от AC и AB. Значи M е на равни разстояния от CP и PB и е вътре в правия ъгъл CPB. Следователно PM го разполовява."
+    },
+    {
+      "id": "RH-2010-ONLINE-7-04",
+      "title": "Най-къса и най-дълга страна на триъгълник",
+      "type": "logic",
+      "topic": "Графи и мрежи – най-къса и най-дълга страна на триъгълник",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са шест точки в равнината. Всички точки две по две са свързани с отсечки (така получаваме 15 отсечки и 20 триъгълници). Всеки от получените триъгълници е с различни по дължина страни. Може ли една от дадените петнадесет отсечки да бъде едновременно най-къса страна в един от триъгълниците и най-дълга страна в друг от триъгълниците?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да, винаги има такава отсечка.",
+      "solution": "Оцветяваме в червено всяка отсечка, която е най-дълга страна в поне един триъгълник. Останалите са бели. От един връх излизат поне три отсечки с един цвят. Ако две от другите им крайни точки са свързани със същия цвят, получаваме едноцветен триъгълник. Иначе трите крайни точки образуват триъгълник с другия цвят. Изцяло бял триъгълник е невъзможен, защото най-дългата му страна е червена. В изцяло червения триъгълник най-късата страна е най-дълга в друг триъгълник."
+    },
+    {
+      "id": "RH-2010-ONLINE-7-05",
+      "title": "Сравнение на лица чрез успоредник",
+      "type": "geometry",
+      "topic": "Планиметрия – сравнение на лица чрез успоредник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Точките Е и М лежат съответно на страните СА и СВ на триъгълника АВС, а точка К е средата на страната АВ. Може ли така да изберем точка и точка М, че лицето на триъгълника КЕМ да е по-голямо от сумата на лицата на триъгълниците АКЕ и ДКМ.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не, за триъгълниците АКЕ и ВМК от решението.",
+      "solution": "В решението вторият триъгълник е ВМК. Допълваме успоредника АС₁ВС и върху АС₁ вземаме М₁, симетрична на М спрямо К. Успоредникът АМ₁ВМ има център К, затова триъгълниците АМ₁К и ВМК имат равни лица. В триъгълника М₁МЕ отсечката ЕК е медиана, значи лицата на М₁КЕ и ЕКМ са равни. Четириъгълникът АМ₁КЕ съдържа М₁КЕ, а лицето му е сборът на лицата на АКЕ и ВМК. Следователно лицето на КЕМ не е по-голямо от този сбор."
+    },
+    {
+      "id": "RH-2010-ONLINE-7-06",
+      "title": "Равенство между страни на четириъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – равенство между страни на четириъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В четириъгълника АВСД ъгъл А=60°, ъгъл В=40° и ъгъл Д=120°. Ако АД=ДС, да се докаже, че ВС+СД=АВ.",
+      "responseType": "written",
+      "images": [],
+      "answer": "ВС + СД = АВ."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "RH-2010-ONLINE-4-01",
+      "paperId": "RH-2010-ONLINE-4",
+      "position": "1",
+      "number": "4.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f17593c79c551686130e65626b6d93a3924ffa4c18fe15369649a1baf0648fd4"
+        },
+        {
+          "label": "Решение и оценяване, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "26993d954d406fd400e09b47e00c3d85ae6dfd1a3faf2b5e1f1c5dd5b0cae762"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-4-05",
+      "paperId": "RH-2010-ONLINE-4",
+      "position": "2",
+      "number": "4.2",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f17593c79c551686130e65626b6d93a3924ffa4c18fe15369649a1baf0648fd4"
+        },
+        {
+          "label": "Решение и оценяване, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "26993d954d406fd400e09b47e00c3d85ae6dfd1a3faf2b5e1f1c5dd5b0cae762"
+        }
+      ],
+      "presentation": {
+        "statement": "Съществува ли 10 цифрено число написано с различни цифри, което да се дели на 7?",
+        "responseType": "written",
+        "images": [],
+        "answer": "Да, 1054928637.",
+        "solution": "В числото 1054928637 всяка цифра от 0 до 9 се среща по веднъж. Делението е точно, защото 1054928637 : 7 = 150704091."
+      }
+    },
+    {
+      "problemId": "RH-2010-ONLINE-4-03",
+      "paperId": "RH-2010-ONLINE-4",
+      "position": "3",
+      "number": "4.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f17593c79c551686130e65626b6d93a3924ffa4c18fe15369649a1baf0648fd4"
+        },
+        {
+          "label": "Решение и оценяване, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "26993d954d406fd400e09b47e00c3d85ae6dfd1a3faf2b5e1f1c5dd5b0cae762"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2010-ONLINE-4-04",
+      "paperId": "RH-2010-ONLINE-4",
+      "position": "4",
+      "number": "4.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f17593c79c551686130e65626b6d93a3924ffa4c18fe15369649a1baf0648fd4"
+        },
+        {
+          "label": "Решение и оценяване, № 4.4, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/4%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "26993d954d406fd400e09b47e00c3d85ae6dfd1a3faf2b5e1f1c5dd5b0cae762"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2010-ONLINE-4-05",
+      "paperId": "RH-2010-ONLINE-4",
+      "position": "5",
+      "number": "4.5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 4.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f17593c79c551686130e65626b6d93a3924ffa4c18fe15369649a1baf0648fd4"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2010-ONLINE-4-06",
+      "paperId": "RH-2010-ONLINE-4",
+      "position": "6",
+      "number": "4.6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.6, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f17593c79c551686130e65626b6d93a3924ffa4c18fe15369649a1baf0648fd4"
+        },
+        {
+          "label": "Решение и оценяване, № 4.6, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/4%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "26993d954d406fd400e09b47e00c3d85ae6dfd1a3faf2b5e1f1c5dd5b0cae762"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2010-ONLINE-5-01",
+      "paperId": "RH-2010-ONLINE-5",
+      "position": "1",
+      "number": "5.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8e49b8c5990f827987eeab5054d957d7db076fb201042dba8f1dc61e1d1c6a85"
+        },
+        {
+          "label": "Решение и оценяване, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4efe2da6311c078cdb3b758ea5dca87c5ca1344ca2695db83d95d50ecedd9878"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2010-ONLINE-5-02",
+      "paperId": "RH-2010-ONLINE-5",
+      "position": "2",
+      "number": "5.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8e49b8c5990f827987eeab5054d957d7db076fb201042dba8f1dc61e1d1c6a85"
+        },
+        {
+          "label": "Решение и оценяване, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4efe2da6311c078cdb3b758ea5dca87c5ca1344ca2695db83d95d50ecedd9878"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2010-ONLINE-5-03",
+      "paperId": "RH-2010-ONLINE-5",
+      "position": "3",
+      "number": "5.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8e49b8c5990f827987eeab5054d957d7db076fb201042dba8f1dc61e1d1c6a85"
+        },
+        {
+          "label": "Решение и оценяване, № 5.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4efe2da6311c078cdb3b758ea5dca87c5ca1344ca2695db83d95d50ecedd9878"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2010-ONLINE-4-03",
+      "paperId": "RH-2010-ONLINE-5",
+      "position": "4",
+      "number": "5.4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8e49b8c5990f827987eeab5054d957d7db076fb201042dba8f1dc61e1d1c6a85"
+        },
+        {
+          "label": "Решение и оценяване, № 4.3, с. 1 от решенията за 4. клас, посочена изрично за № 5.4 в решенията за 5. клас на с. 1.",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "26993d954d406fd400e09b47e00c3d85ae6dfd1a3faf2b5e1f1c5dd5b0cae762"
+        }
+      ],
+      "presentation": {
+        "statement": "Могат ли шест точки в равнината, които не лежат на една права да се подредят така, че на всяка права, определена от две от шестте точки да лежи и трета точка от шестте.",
+        "responseType": "written",
+        "images": [],
+        "answer": "Не.",
+        "solution": "Да допуснем, че е възможно. Нека на правата през точки 1 и 2 лежи точка 3. Избираме точка 4 извън правата. На правата през 1 и 4 трябва да има пета точка, а на правата през 2 и 4 – шеста. Правата през 3 и 4 пресича първата права само в 3, а двете други прави само в 4. Нужна е седма точка, което е невъзможно."
+      }
+    },
+    {
+      "problemId": "RH-2010-ONLINE-5-05",
+      "paperId": "RH-2010-ONLINE-5",
+      "position": "5",
+      "number": "5.5",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 5.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8e49b8c5990f827987eeab5054d957d7db076fb201042dba8f1dc61e1d1c6a85"
+        },
+        {
+          "label": "Официален ключ, № 5.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "4efe2da6311c078cdb3b758ea5dca87c5ca1344ca2695db83d95d50ecedd9878"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2010-ONLINE-5-06",
+      "paperId": "RH-2010-ONLINE-5",
+      "position": "6",
+      "number": "5.6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.6, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8e49b8c5990f827987eeab5054d957d7db076fb201042dba8f1dc61e1d1c6a85"
+        },
+        {
+          "label": "Решение и оценяване, № 5.6, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4efe2da6311c078cdb3b758ea5dca87c5ca1344ca2695db83d95d50ecedd9878"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2010-ONLINE-6-01",
+      "paperId": "RH-2010-ONLINE-6",
+      "position": "1",
+      "number": "6.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "67b9f095522e67a8b1a4d4d3b6a5b9b6e801d294cc066017602ce720f785fcc2"
+        },
+        {
+          "label": "Решение и оценяване, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0dd5c8fdd7fec499b2293096ab603d1c8ce70dc9b9d8b607b93fb8a862db8a55"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2010-ONLINE-6-02",
+      "paperId": "RH-2010-ONLINE-6",
+      "position": "2",
+      "number": "6.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "67b9f095522e67a8b1a4d4d3b6a5b9b6e801d294cc066017602ce720f785fcc2"
+        },
+        {
+          "label": "Решение и оценяване, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0dd5c8fdd7fec499b2293096ab603d1c8ce70dc9b9d8b607b93fb8a862db8a55"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2010-ONLINE-6-03",
+      "paperId": "RH-2010-ONLINE-6",
+      "position": "3",
+      "number": "6.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "67b9f095522e67a8b1a4d4d3b6a5b9b6e801d294cc066017602ce720f785fcc2"
+        },
+        {
+          "label": "Решение и оценяване, № 6.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0dd5c8fdd7fec499b2293096ab603d1c8ce70dc9b9d8b607b93fb8a862db8a55"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-4-03",
+      "paperId": "RH-2010-ONLINE-6",
+      "position": "4",
+      "number": "6.4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "67b9f095522e67a8b1a4d4d3b6a5b9b6e801d294cc066017602ce720f785fcc2"
+        },
+        {
+          "label": "Решение и оценяване, № 6.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0dd5c8fdd7fec499b2293096ab603d1c8ce70dc9b9d8b607b93fb8a862db8a55"
+        }
+      ],
+      "presentation": {
+        "statement": "Четири крави и три кози изяждат повече от 20 купи сено за една година. Ще стигнат ли 30 купи сено за една година на шест крави и пет кози?",
+        "responseType": "written",
+        "images": [],
+        "answer": "Не.",
+        "solution": "Дванадесет крави и девет кози изяждат повече от 60 купи годишно. Толкова няма да стигнат и за дванадесет крави и десет кози. Затова шест крави и пет кози ще изядат повече от 30 купи."
+      }
+    },
+    {
+      "problemId": "RH-2009-MAIN-5-03",
+      "paperId": "RH-2010-ONLINE-6",
+      "position": "5",
+      "number": "6.5",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "67b9f095522e67a8b1a4d4d3b6a5b9b6e801d294cc066017602ce720f785fcc2"
+        },
+        {
+          "label": "Решение и оценяване, № 6.5, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/6%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0dd5c8fdd7fec499b2293096ab603d1c8ce70dc9b9d8b607b93fb8a862db8a55"
+        }
+      ],
+      "presentation": {
+        "statement": "Може ли квадрат със страна 1 000 м да се раздели на 31 квадрата, като поне един от квадратите е със страна по-малка от 1 метър?",
+        "responseType": "written",
+        "images": [
+          {
+            "assetId": "RH-2010-ONLINE-6-05.png",
+            "role": "solution",
+            "width": 232,
+            "height": 230,
+            "alt": "Последователно разделяне на горния десен квадрат на четири равни части."
+          }
+        ],
+        "answer": "Да.",
+        "solution": "Разделяме квадрата на четири равни квадрата. Още девет пъти разделяме един от най-малките по същия начин. Всяко разделяне добавя три квадрата, затова получаваме 1 + 10 · 3 = 31. Най-малката страна е 1000 : 2¹⁰ = 1000/1024 м, което е по-малко от метър.",
+        "solutionSteps": [
+          {
+            "step": 1,
+            "images": [
+              "RH-2010-ONLINE-6-05.png"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "RH-2009-MAIN-4-04",
+      "paperId": "RH-2010-ONLINE-6",
+      "position": "6",
+      "number": "6.6",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.6, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "67b9f095522e67a8b1a4d4d3b6a5b9b6e801d294cc066017602ce720f785fcc2"
+        },
+        {
+          "label": "Решение и оценяване, № 6.6, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/6%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0dd5c8fdd7fec499b2293096ab603d1c8ce70dc9b9d8b607b93fb8a862db8a55"
+        }
+      ],
+      "presentation": {
+        "statement": "Кои пет цифрени числа са повече на брой тези с най-малка първа цифра или тези с най-малка трета цифра?",
+        "responseType": "written",
+        "images": [],
+        "answer": "Повече са тези с най-малка трета цифра.",
+        "solution": "Ако първата цифра е най-малка, нито една цифра не е нула. Преместваме първата на трето място, като изместваме втората и третата наляво. Всяко такова число дава различно петцифрено число с най-малка трета цифра. Има и други такива числа, например 12034, при които нулата не може да се премести в началото."
+      }
+    },
+    {
+      "problemId": "RH-2010-ONLINE-5-03",
+      "paperId": "RH-2010-ONLINE-7",
+      "position": "1",
+      "number": "7.1",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ed3a346473cd4818fac87b5696fef37ca82245689ff65ca7bcae22407abc23f6"
+        },
+        {
+          "label": "Решение и оценяване, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "32b8cbea46673f65de52bb36aed554b46b2e43265017f89d0fd4a15bd0086075"
+        }
+      ],
+      "presentation": {
+        "statement": "Във футболното ни първенство участват 20 отбора и всеки играе срещу всеки, за да се излъчи шампион и да се направи крайното класиране. Възможно ли е тази година всеки отбор да има колкото победи, толкова и равни мачове в крайното класиране.",
+        "responseType": "written",
+        "images": [],
+        "answer": "Не.",
+        "solution": "Сумираме по отбори победите П, равенствата Р и загубите З. Имаме П + Р + З = 20 · 19 = 380. Всяка победа съответства на загуба, затова П = З. Ако и П = Р, получаваме 3П = 380, което е невъзможно, защото 380 не се дели на 3."
+      }
+    },
+    {
+      "problemId": "RH-2010-ONLINE-7-02",
+      "paperId": "RH-2010-ONLINE-7",
+      "position": "2",
+      "number": "7.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ed3a346473cd4818fac87b5696fef37ca82245689ff65ca7bcae22407abc23f6"
+        },
+        {
+          "label": "Решение и оценяване, № 7.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "32b8cbea46673f65de52bb36aed554b46b2e43265017f89d0fd4a15bd0086075"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-4-04",
+      "paperId": "RH-2010-ONLINE-7",
+      "position": "3",
+      "number": "7.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.3, с. 1. В темата изрично е посочено „Вижте задача 6.6.“",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ed3a346473cd4818fac87b5696fef37ca82245689ff65ca7bcae22407abc23f6"
+        },
+        {
+          "label": "Решение и оценяване, № 7.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "32b8cbea46673f65de52bb36aed554b46b2e43265017f89d0fd4a15bd0086075"
+        }
+      ],
+      "presentation": {
+        "statement": "Кои пет цифрени числа са повече на брой тези с най-малка първа цифра или тези с най-малка трета цифра?",
+        "responseType": "written",
+        "images": [],
+        "answer": "Повече са тези с най-малка трета цифра.",
+        "solution": "Ако първата цифра е най-малка, нито една цифра не е нула. Преместваме първата на трето място, като изместваме втората и третата наляво. Всяко такова число дава различно петцифрено число с най-малка трета цифра. Има и други такива числа, например 12034, при които нулата не може да се премести в началото."
+      }
+    },
+    {
+      "problemId": "RH-2010-ONLINE-7-04",
+      "paperId": "RH-2010-ONLINE-7",
+      "position": "4",
+      "number": "7.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ed3a346473cd4818fac87b5696fef37ca82245689ff65ca7bcae22407abc23f6"
+        },
+        {
+          "label": "Решение и оценяване, № 7.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "32b8cbea46673f65de52bb36aed554b46b2e43265017f89d0fd4a15bd0086075"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2010-ONLINE-7-05",
+      "paperId": "RH-2010-ONLINE-7",
+      "position": "5",
+      "number": "7.5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ed3a346473cd4818fac87b5696fef37ca82245689ff65ca7bcae22407abc23f6"
+        },
+        {
+          "label": "Решение и оценяване, № 7.5, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/7%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "32b8cbea46673f65de52bb36aed554b46b2e43265017f89d0fd4a15bd0086075"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2010-ONLINE-7-06",
+      "paperId": "RH-2010-ONLINE-7",
+      "position": "6",
+      "number": "7.6",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 7.6, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ed3a346473cd4818fac87b5696fef37ca82245689ff65ca7bcae22407abc23f6"
+        },
+        {
+          "label": "Официален ключ, № 7.6, с. 2. Търсеното равенство е записано и в отговора чрез ВЕ = ВС + СД и АВ = ВЕ.",
+          "url": "https://klasirane.com/api/competitions/RH/All/2010/7%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "key"
+          ],
+          "documentId": "32b8cbea46673f65de52bb36aed554b46b2e43265017f89d0fd4a15bd0086075"
+        }
+      ]
+    }
+  ]
+}

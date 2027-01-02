@@ -1,0 +1,919 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "RH",
+  "year": 2015,
+  "problems": [
+    {
+      "id": "RH-2015-MAIN-4-01",
+      "title": "Бонбоните на баба Цоцолана",
+      "type": "logic",
+      "topic": "Делимост и остатъци – бонбоните на баба Цоцолана",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Трима приятели Панчо, Дана и Мика от книгата „Патиланско царство“ тръгнали на излет в планината. Баба Цоцолана им дала 5 еднакви пакетчета с дребни ментови бонбони „дето разхлаждат“. На първата почивка Панчо, Дана и Мика си разделили бонбоните поравно, т.е. на всеки по равен брой дребни ментови бонбони. Ако баба Цоцолана беше купила 13 пакетчета от същите бонбони, могат ли тримата да си разделят бонбоните поравно?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да.",
+      "solution": "Щом могат да си разделят поравно 5 пакетчета, могат да си разделят и 10 пакетчета. От останалите три всяко дете получава по едно."
+    },
+    {
+      "id": "RH-2015-MAIN-4-02",
+      "title": "Страна на квадратче в правоъгълник",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – страна на квадратче в правоъгълник",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Правоъгълникът ABCD има обиколка 32 см и е разделен на квадрат AMND и правоъгълник MBCN, който е разделен на три еднакви по-малки правоъгълника. Средният от тези правоъгълници е разделен на две еднакви квадратчета. Колко сантиметра е страната на едно от тези квадратчета?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2015-MAIN-4-02.png",
+          "role": "question",
+          "width": 304,
+          "height": 264,
+          "alt": "Правоъгълник ABCD, разделен на квадрат и три по-малки правоъгълника."
+        },
+        {
+          "assetId": "RH-2015-MAIN-4-02-2.png",
+          "role": "solution",
+          "width": 363,
+          "height": 255,
+          "alt": "Означения на страните чрез дължината x."
+        }
+      ],
+      "answer": "2 см",
+      "solution": "Ако страната на малкото квадратче е x, страните на правоъгълника са 3x и 3x + 2x. Обиколката е 16x = 32, така че x = 2 см.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2015-MAIN-4-02-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2015-MAIN-4-03",
+      "title": "Ленти за две еднакви кутии",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – ленти за две еднакви кутии",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": true,
+      "statement": "Смехурко и Патиланчо от книгата „Патиланско царство“ днес имат рожден ден. Баба Цоцолана решила да ги зарадва с еднакви подаръци, поставени в еднакви кутии, завързани с еднакви ленти и в края на всяка лента – еднакви панделки. Кутиите са с основа квадрат и с височина, равна на половината от страната на квадрата. Дана завързала с лента кутията на Смехурко, а Мика завързала с лента кутията на Патиланчо, но по друг начин (вижте рисунката) и се появила разлика в дължината на лентата. Намерете дължината на страната на квадрата в основата на кутията, ако Мика е изразходила с 45 см повече лента от Дана.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2015-MAIN-4-03.png",
+          "role": "question",
+          "width": 572,
+          "height": 275,
+          "alt": "Дана кръстосва лентите върху капака, а Мика – отстрани."
+        }
+      ],
+      "answer": "45 см",
+      "solution": "Нека страната е 2x и височината x. Без еднаквите панделки Дана използва две обиколки по 6x, а Мика използва 6x + 8x. Разликата 2x е точно търсената страна, т.е. 45 см."
+    },
+    {
+      "id": "RH-2015-MAIN-4-04",
+      "title": "Войници в еднакви квадрати",
+      "type": "logic",
+      "topic": "Делимост и остатъци – войници в еднакви квадрати",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Един генерал имал по-малко от 160 войници в ротата, но бил горд, че можел да строи войниците във формата на квадрат, т.е. броят на войниците във всяка редица да е равен на броя на редиците и квадратът да е от поне четирима войници. На репетицията за парада старшината установил, че един от войниците е болен, но успял да строи войниците в няколко еднакви квадрата. На самия парад още един войник легнал болен, но старшината пак успял да строи войниците в няколко еднакви квадрата. Колко войници има в ротата?",
+      "responseType": "written",
+      "images": [],
+      "answer": "100 войници",
+      "solution": "Броят на войниците е точен квадрат от 4 до 144. Като извадим 1 от всеки такъв квадрат и запазим само числата, които са сбор от няколко еднакви квадрата, остават 8, 24, 48, 63, 80, 99 и 120. След още едно изваждане на 1 само 98 = 2 · 49 е такъв сбор. Следователно в ротата има 100 войници."
+    },
+    {
+      "id": "RH-2015-MAIN-5-01",
+      "title": "Съседни апартаменти в различни входове",
+      "type": "logic",
+      "topic": "Логически таблици и подреждане – съседни апартаменти в различни входове",
+      "problemTypes": [
+        "B3"
+      ],
+      "isWordProblem": true,
+      "statement": "В нашия блок във всеки вход има по два апартамента на етаж и, разбира се, равен брой етажи във всеки вход. Аз живея в апартамент № 38, а Ани живее в апартамент № 53 и стаите ни се делят от една стена. Когато тръгвам за училище, почуквам на стената и Ани ме чака пред блока. На кой етаж живее Ани?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2015-MAIN-5-01.png",
+          "role": "solution",
+          "width": 1304,
+          "height": 417,
+          "alt": "Таблица с номерата на апартаментите по етажи и входове."
+        }
+      ],
+      "answer": "На третия етаж, във вход Г.",
+      "solution": "Живеем в два съседни входа на един и същ етаж. На нашия етаж са апартаменти 37 и 38, а на етажа на Ани – 53 и 54. Разликата 53 − 37 = 16 дава броя апартаменти във вход. Етажите са 8. Във вход Г първият етаж започва с № 49, т.е. № 53 е на третия етаж.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2015-MAIN-5-01.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2015-MAIN-5-02",
+      "title": "Буквата П от квадрат",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – буквата П от квадрат",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "От картонен квадрат ABCD със страна AB = 5 см е изрязан по-малък квадрат MNPQ със страна MN = 2 см, като страната MN лежи върху AB (вижте чертежа). Остава фигура (светлата част на чертежа), която прилича на буквата „П“. Намерете а) обиколката и лицето на буквата „П“, б) сбора от лицата на триъгълниците MQD, QPD и PNB.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2015-MAIN-5-02.png",
+          "role": "question",
+          "width": 326,
+          "height": 369,
+          "alt": "Изрязан квадрат MNPQ и помощни линии към върховете на ABCD."
+        }
+      ],
+      "answer": "а) 24 см и 21 кв. см, б) 6 кв. см",
+      "solution": "а) Обиколката е 5 + 5 + 5 + (5 − 2) + 2 + 2 + 2 = 24 см. Лицето е 25 − 4 = 21 кв. см. б) Нека BN = x см. Тогава AM = 3 − x см. Трите триъгълника имат основи по 2 см и височини съответно 3 − x, 3 и x см. Сборът на лицата им е 3 − x + 3 + x = 6 кв. см."
+    },
+    {
+      "id": "RH-2015-MAIN-5-03",
+      "title": "Две срещи на автобуси",
+      "type": "measurement",
+      "topic": "Дроби, отношения и проценти – две срещи на автобуси",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": true,
+      "statement": "Всеки ден по обед от Ямбол за Пловдив и от Пловдив за Ямбол тръгват едновременно два автобуса, съответно от фирма „Ямболбус“ и от фирма „Пловдивбус“. Двата автобуса за първи път се срещат на 70 км от Пловдив и продължават всеки по пътя си. В Ямбол автобусът от фирма „Пловдивбус“ обръща и веднага тръгва за Пловдив, а в Пловдив автобусът от фирма „Ямболбус“ обръща и веднага тръгва за Ямбол. Втори път двата автобуса се срещат на 60 км от Ямбол. Ако всеки един от автобусите се движи с постоянна скорост, намерете разстоянието от Ямбол до Пловдив.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2015-MAIN-5-03.png",
+          "role": "solution",
+          "width": 1293,
+          "height": 740,
+          "alt": "Схема и таблица на изминатия път до първата и втората среща."
+        }
+      ],
+      "answer": "150 км",
+      "solution": "Нека разстоянието е x км. До първата среща двата автобуса общо изминават x км, а до втората – 3x км. Изминатото от всеки разстояние също се утроява. За автобуса от Пловдив x + 60 = 3 · 70, откъдето x = 150 км.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2015-MAIN-5-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2015-MAIN-5-04",
+      "title": "Карлсон и шоколадовите бонбони",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – карлсон и шоколадовите бонбони",
+      "problemTypes": [
+        "B5",
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Правоъгълна кутия с шоколадови бонбони е разделена на еднакви квадратчета и във всяко квадратче е поставен бонбон от бял или от черен шоколад. Карлсон преди лягане изяжда четири бонбона, но определя четирите бонбона (когато това е възможно) по много странен начин. От няколко съседни квадратчета (квадратчета с обща страна са съседни) построява мислено правоъгълник и изяжда бонбоните в четирите върха на правоъгълника. Ако четирите бонбона не са от един и същ цвят, Карлсон спи спокойно и не рови в хладилника през нощта. а) Подредете в кутия с 16 квадратчета (4 реда по 4 бонбона) 8 черни шоколадови бонбона и 8 бели шоколадови бонбона, така че Карлсон да спи спокойно всяка вечер (докато свършат бонбоните). б) Нека кутията е с 20 квадратчета (5 реда по 4 бонбона на ред). Покажете, че както и да подредим 11 черни шоколадови бонбона и 9 бели шоколадови бонбона, винаги ще се намери правоъгълник с едноцветни върхове.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2015-MAIN-5-04.png",
+          "role": "solution",
+          "width": 261,
+          "height": 212,
+          "alt": "Примерна подредба на осем черни и осем бели бонбона."
+        }
+      ],
+      "answer": "а) Например ЧББЧ, ЧЧББ, БЧЧБ, ББЧЧ. б) Винаги има такъв правоъгълник.",
+      "solution": "а) В таблицата Ч означава черен бонбон, Б – бял. б) Поне един ред има поне три черни бонбона, защото 5 · 2 < 11. В същите три стълба на останалите четири реда или се срещат два черни бонбона на един ред, или всеки от четирите реда съдържа поне два бели. В първия случай получаваме четири черни върха, а във втория една от трите двойки стълбове се повтаря и дава четири бели върха.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2015-MAIN-5-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2015-MAIN-6-01",
+      "title": "Три числа по средните им аритметични",
+      "type": "algebra",
+      "topic": "Пресмятане и сравняване – три числа по средните им аритметични",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": true,
+      "statement": "Иванчо си намислил 3 числа и казал на Петърчо, че средните аритметични на всевъзможните двойки числа (те са също три) са равни на 2, 6 и 7. Кои числа е намислил Иванчо?",
+      "responseType": "written",
+      "images": [],
+      "answer": "1, 3 и 11",
+      "solution": "Събираме трите средни аритметични и получаваме сбора на трите числа. Той е 15. Изваждаме от него сборовете по двойки 14, 12 и 4 и получаваме 1, 3 и 11."
+    },
+    {
+      "id": "RH-2015-MAIN-6-02",
+      "title": "Пясъчник между две тревни площи",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – пясъчник между две тревни площи",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": true,
+      "statement": "Върху две тревни площи с форма на квадрати, които се застъпват, е построена детска площадка. По-малкият квадрат има страна 7 м, а по-големият − 9 м. Оградата на площадката е 54 м. Общата част на двете тревни площи, която също е квадрат, е направена на пясъчник, дълбок 20 см. Колко кубични метра пясък са необходими, за да се напълни пясъчникът?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2015-MAIN-6-02.png",
+          "role": "question",
+          "width": 263,
+          "height": 266,
+          "alt": "Пясъчникът е общата част на двата квадрата."
+        }
+      ],
+      "answer": "1,25 куб. м",
+      "solution": "Обиколките на квадратите са 28 и 36 м. Обиколката на пясъчника е 28 + 36 − 54 = 10 м. Страната му е 10 : 4 = 2,5 м, а обемът е 2,5 · 2,5 · 0,2 = 1,25 куб. м."
+    },
+    {
+      "id": "RH-2015-MAIN-6-03",
+      "title": "Смяна на цветовете от фокусника Артос",
+      "type": "logic",
+      "topic": "Делимост и остатъци – смяна на цветовете от фокусника Артос",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "В една кутия има няколко топки, част от които са бели, а останалите − черни. Фокусникът Артос бърка в кутията, изважда 4 топки, сменя цвета на всяка от тях (белите стават черни, а черните − бели) и ги връща обратно в кутията. После отново бърка в кутията и повтаря същата операция. Целта на Артос е всички топки в кутията да станат от един и същи цвят. Възможно ли е това, ако в кутията първоначално е имало: а) 101 бели топки и 102 черни топки; б) 101 бели топки и 101 черни топки?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Да. б) Не.",
+      "solution": "а) При първата операция Артос избира една бяла и три черни топки. Получават се 103 бели и 100 черни. След още 25 операции с по четири черни топки всички стават бели. б) Броят на топките от даден цвят се променя с 0, ±2 или ±4. И двата броя остават нечетни и никой от тях не може да стане нула."
+    },
+    {
+      "id": "RH-2015-MAIN-6-04",
+      "title": "Две точки на еднакво разстояние от диагонал",
+      "type": "geometry",
+      "topic": "Планиметрия – две точки на еднакво разстояние от диагонал",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Точките M и N лежат във вътрешността на квадрата ABCD и сборът на разстоянията от точката M до страните AB и AD е равен на сбора на разстоянията от точката N до същите две страни на квадрата. Да се докаже, че M и N са равноотдалечени от диагонала BD.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2015-MAIN-6-04.png",
+          "role": "solution",
+          "width": 398,
+          "height": 468,
+          "alt": "Точка M и перпендикуляри към AB и AD в квадрата."
+        }
+      ],
+      "answer": "Точките M и N са равноотдалечени от BD.",
+      "solution": "Нека квадратът има страна a, а общият сбор на разстоянията е s. Сборът от лицата на ABM и ADM е as/2. Същото получаваме за ABN и ADN. При s ≤ a двете точки са в ABD и триъгълниците BDM и BDN имат лица (a² − as)/2. При s > a и двете са в BCD и лицата са (as − a²)/2. Те имат обща основа BD и равни височини. При s = a и двете точки са върху BD.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2015-MAIN-6-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2015-MAIN-6-05",
+      "title": "Почти цяла разлика",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – почти цяла разлика",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Ще казваме, че едно число x върху числовата ос (с единична отсечка 1 сантиметър) е „почти цяло“, ако разстоянието от x до най-близкото цяло число е не повече от 1 милиметър. Да се докаже, че както и да изберем 11 числа върху числовата ос, разстоянието между някои две от тях ще бъде „почти цяло“ число.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2015-MAIN-6-05.png",
+          "role": "solution",
+          "width": 1246,
+          "height": 145,
+          "alt": "Числова ос с точките −1,3, 2,7 и 4,8."
+        }
+      ],
+      "answer": "Винаги съществуват две такива числа.",
+      "solution": "Записваме всяко число като сбор от цяла и дробна част. Разделяме интервала [0, 1) на десет интервала с дължина 1 мм и нанасяме дробните части на единадесетте числа. Поне две попадат в един интервал. Разликата на дробните части по абсолютна стойност е най-много 1 мм, така че разстоянието между съответните числа е „почти цяло“.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2015-MAIN-6-05.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2015-MAIN-7-01",
+      "title": "Три числа по средните им аритметични",
+      "type": "algebra",
+      "topic": "Пресмятане и сравняване – три числа по средните им аритметични",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": true,
+      "statement": "Иванчо си намислил 3 числа и казал на Петърчо, че средните аритметични на всевъзможните двойки числа (те са също три) са равни на 1, 5 и 7. Кои числа е намислил Иванчо?",
+      "responseType": "written",
+      "images": [],
+      "answer": "−1, 3 и 11",
+      "solution": "Събираме трите средни аритметични и получаваме сбора на трите числа. Той е 13. Изваждаме от него сборовете по двойки 14, 10 и 2 и получаваме −1, 3 и 11."
+    },
+    {
+      "id": "RH-2015-MAIN-7-02",
+      "title": "Медиана и нейната симетрала",
+      "type": "geometry",
+      "topic": "Планиметрия – медиана и нейната симетрала",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Отсечката AM е медиана в равнобедрения △ABC (AC = BC). Симетралата на AM пресича страните AC и AB съответно в точките F и Q. Ако периметърът на △FMC е 24 см и периметърът на △QBM е 23 см, намерете страните на △ABC.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2015-MAIN-7-02.png",
+          "role": "solution",
+          "width": 295,
+          "height": 405,
+          "alt": "Равнобедреният триъгълник ABC с медиана AM и симетрала QF."
+        }
+      ],
+      "answer": "AB = 15 см, AC = BC = 16 см",
+      "solution": "Нека BM = MC = a. Понеже Q и F лежат на симетралата на AM, имаме AQ = MQ = c и AF = MF = b. В триъгълника FMC получаваме 2a − b + b + a = 24, т.е. a = 8. От обиколката на QBM имаме c + QB + 8 = 23. Следователно AB = c + QB = 15 и AC = BC = 16.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2015-MAIN-7-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2015-MAIN-7-04",
+      "title": "Средите на три страни на квадрат",
+      "type": "geometry",
+      "topic": "Планиметрия – средите на три страни на квадрат",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABCD е квадрат с дължина на страната 2 см, точките M, N, P са средите съответно на страните AD, AB, BC и Q е пресечната точка на BM и CN. Да се намерят дължините на отсечките DQ и QP и големината на ∠DQP.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2015-MAIN-7-04.png",
+          "role": "solution",
+          "width": 454,
+          "height": 446,
+          "alt": "Квадрат ABCD с отсечките BM и CN и медианата QP."
+        }
+      ],
+      "answer": "DQ = 2 см, QP = 1 см, ∠DQP = 90°",
+      "solution": "Правоъгълните триъгълници ABM и BCN са еднакви, затова ∠BQC = 90°. В BCQ медианата QP към хипотенузата е равна на половината от BC, следователно QP = CP = 1 см. От еднаквите DCP и CBN получаваме DP ⟂ CQ. Понеже QP = CP, правата DP е симетрала на CQ. Значи DQ = DC = 2 см. Триъгълниците DQP и DCP са еднакви по три страни, откъдето ∠DQP = 90°.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2015-MAIN-7-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2015-MAIN-7-05",
+      "title": "Едноцветни точки на цяло разстояние",
+      "type": "geometry",
+      "topic": "Доказателства и стратегии – едноцветни точки на цяло разстояние",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Окръжност с диаметър 1 сантиметър е нарязана по произволен начин на няколко дъги и всяка дъга е оцветена в един от трите цвята: син, жълт, зелен. После тези дъги са „изправени“, така че да се превърнат в отсечки и получените отсечки са разхвърляни без припокриване върху числовата ос (с единична отсечка 1 сантиметър). Да се докаже, че можем да намерим две (различни) едноцветни точки, разстоянието между които е цяло число сантиметри.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Такива две точки съществуват.",
+      "solution": "Общата дължина на отсечките е π см, което е повече от 3 см. Значи за някой цвят общата дължина надхвърля 1 см. Разделяме оста на интервали [n, n + 1) за цели n и преместваме всеки от тях върху [0, 1). Частите от избрания цвят не могат да се поберат без застъпване. Две части от различни интервали покриват една и съща точка. Съответните точки преди преместването са на цяло разстояние една от друга."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "RH-2015-MAIN-4-01",
+      "paperId": "RH-2015-MAIN-4",
+      "position": "1",
+      "number": "4.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d0c688fac552c4feee3f2ddee151eee6eddc77c1145ab92da742034925063b46"
+        },
+        {
+          "label": "Решение и оценяване, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d6a684edc561ae78cd6a55ef93db017849291dbb32921c274adabbf138ce1177"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2015-MAIN-4-02",
+      "paperId": "RH-2015-MAIN-4",
+      "position": "2",
+      "number": "4.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d0c688fac552c4feee3f2ddee151eee6eddc77c1145ab92da742034925063b46"
+        },
+        {
+          "label": "Решение и оценяване, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d6a684edc561ae78cd6a55ef93db017849291dbb32921c274adabbf138ce1177"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2015-MAIN-4-03",
+      "paperId": "RH-2015-MAIN-4",
+      "position": "3",
+      "number": "4.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d0c688fac552c4feee3f2ddee151eee6eddc77c1145ab92da742034925063b46"
+        },
+        {
+          "label": "Решение и оценяване, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d6a684edc561ae78cd6a55ef93db017849291dbb32921c274adabbf138ce1177"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2015-MAIN-4-04",
+      "paperId": "RH-2015-MAIN-4",
+      "position": "4",
+      "number": "4.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d0c688fac552c4feee3f2ddee151eee6eddc77c1145ab92da742034925063b46"
+        },
+        {
+          "label": "Решение и оценяване, № 4.4, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/4%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d6a684edc561ae78cd6a55ef93db017849291dbb32921c274adabbf138ce1177"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2015-MAIN-5-01",
+      "paperId": "RH-2015-MAIN-5",
+      "position": "1",
+      "number": "5.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "68d1cac45cc7494327c31e892ae65c3e37611e8e0239fc64d995b7b31dcbfe5d"
+        },
+        {
+          "label": "Решение и оценяване, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "917a83c756f08826e2382f6683c104204f3e7947cc2e61c8a7fac715f80bd76b"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2015-MAIN-5-02",
+      "paperId": "RH-2015-MAIN-5",
+      "position": "2",
+      "number": "5.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "68d1cac45cc7494327c31e892ae65c3e37611e8e0239fc64d995b7b31dcbfe5d"
+        },
+        {
+          "label": "Решение и оценяване, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "917a83c756f08826e2382f6683c104204f3e7947cc2e61c8a7fac715f80bd76b"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2015-MAIN-5-03",
+      "paperId": "RH-2015-MAIN-5",
+      "position": "3",
+      "number": "5.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "68d1cac45cc7494327c31e892ae65c3e37611e8e0239fc64d995b7b31dcbfe5d"
+        },
+        {
+          "label": "Решение и оценяване, № 5.3, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/5%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "917a83c756f08826e2382f6683c104204f3e7947cc2e61c8a7fac715f80bd76b"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2015-MAIN-5-04",
+      "paperId": "RH-2015-MAIN-5",
+      "position": "4",
+      "number": "5.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "68d1cac45cc7494327c31e892ae65c3e37611e8e0239fc64d995b7b31dcbfe5d"
+        },
+        {
+          "label": "Решение и оценяване, № 5.4, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/5%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "917a83c756f08826e2382f6683c104204f3e7947cc2e61c8a7fac715f80bd76b"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2015-MAIN-6-01",
+      "paperId": "RH-2015-MAIN-6",
+      "position": "1",
+      "number": "6.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0ab8e4186046b1ea7f2ac757a276982eac01a7b3d536d408e4ef75d568fd31c7"
+        },
+        {
+          "label": "Решение и оценяване, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa369fa8a1ae8874c6b4e25f9cb17a8c6b0a2af25b0bb00db228e9838185ece9"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2015-MAIN-6-02",
+      "paperId": "RH-2015-MAIN-6",
+      "position": "2",
+      "number": "6.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0ab8e4186046b1ea7f2ac757a276982eac01a7b3d536d408e4ef75d568fd31c7"
+        },
+        {
+          "label": "Решение и оценяване, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa369fa8a1ae8874c6b4e25f9cb17a8c6b0a2af25b0bb00db228e9838185ece9"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2015-MAIN-6-03",
+      "paperId": "RH-2015-MAIN-6",
+      "position": "3",
+      "number": "6.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0ab8e4186046b1ea7f2ac757a276982eac01a7b3d536d408e4ef75d568fd31c7"
+        },
+        {
+          "label": "Решение и оценяване, № 6.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa369fa8a1ae8874c6b4e25f9cb17a8c6b0a2af25b0bb00db228e9838185ece9"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2015-MAIN-6-04",
+      "paperId": "RH-2015-MAIN-6",
+      "position": "4",
+      "number": "6.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0ab8e4186046b1ea7f2ac757a276982eac01a7b3d536d408e4ef75d568fd31c7"
+        },
+        {
+          "label": "Решение и оценяване, № 6.4, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/6%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa369fa8a1ae8874c6b4e25f9cb17a8c6b0a2af25b0bb00db228e9838185ece9"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2015-MAIN-6-05",
+      "paperId": "RH-2015-MAIN-6",
+      "position": "5",
+      "number": "6.5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0ab8e4186046b1ea7f2ac757a276982eac01a7b3d536d408e4ef75d568fd31c7"
+        },
+        {
+          "label": "Решение и оценяване, № 6.5, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/6%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "aa369fa8a1ae8874c6b4e25f9cb17a8c6b0a2af25b0bb00db228e9838185ece9"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2015-MAIN-7-01",
+      "paperId": "RH-2015-MAIN-7",
+      "position": "1",
+      "number": "7.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "825453f499ff920b66be8f1406d417c5ca896ec6923e28f0826ee1bf9495d601"
+        },
+        {
+          "label": "Решение и оценяване, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e9f86fef395f1c3c3710927e2fadc0dddff145a667bfb17ba04d11adc792313d"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2015-MAIN-7-02",
+      "paperId": "RH-2015-MAIN-7",
+      "position": "2",
+      "number": "7.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "825453f499ff920b66be8f1406d417c5ca896ec6923e28f0826ee1bf9495d601"
+        },
+        {
+          "label": "Решение и оценяване, № 7.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e9f86fef395f1c3c3710927e2fadc0dddff145a667bfb17ba04d11adc792313d"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2015-MAIN-6-03",
+      "paperId": "RH-2015-MAIN-7",
+      "position": "3",
+      "number": "7.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "825453f499ff920b66be8f1406d417c5ca896ec6923e28f0826ee1bf9495d601"
+        },
+        {
+          "label": "Решение и оценяване, № 7.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e9f86fef395f1c3c3710927e2fadc0dddff145a667bfb17ba04d11adc792313d"
+        }
+      ],
+      "presentation": {
+        "statement": "В една кутия има няколко топки, част от които са бели, а останалите − черни. Фокусникът Артос бърка в кутията, изважда 4 топки, сменя цвета на всяка от тях (белите стават черни, а черните − бели) и ги връща обратно в кутията. После отново бърка в кутията и повтаря същата операция. Целта на Артос е всички топки в кутията да станат от един и същи цвят. Възможно ли е това, ако в кутията първоначално е имало: а) 101 бели топки и 102 черни топки; б) 101 бели топки и 101 черни топки?",
+        "responseType": "written",
+        "images": [],
+        "answer": "а) Да. б) Не.",
+        "solution": "а) При първата операция Артос избира една бяла и три черни топки. Получават се 103 бели и 100 черни. След още 25 операции с по четири черни топки всички стават бели. б) Броят на топките от даден цвят се променя с 0, ±2 или ±4. И двата броя остават нечетни и никой от тях не може да стане нула."
+      }
+    },
+    {
+      "problemId": "RH-2015-MAIN-7-04",
+      "paperId": "RH-2015-MAIN-7",
+      "position": "4",
+      "number": "7.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "825453f499ff920b66be8f1406d417c5ca896ec6923e28f0826ee1bf9495d601"
+        },
+        {
+          "label": "Решение и оценяване, № 7.4, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/7%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e9f86fef395f1c3c3710927e2fadc0dddff145a667bfb17ba04d11adc792313d"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2015-MAIN-7-05",
+      "paperId": "RH-2015-MAIN-7",
+      "position": "5",
+      "number": "7.5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "825453f499ff920b66be8f1406d417c5ca896ec6923e28f0826ee1bf9495d601"
+        },
+        {
+          "label": "Решение и оценяване, № 7.5, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2015/7%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e9f86fef395f1c3c3710927e2fadc0dddff145a667bfb17ba04d11adc792313d"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,668 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "RH",
+  "year": 2012,
+  "problems": [
+    {
+      "id": "RH-2012-ONLINE-4-01",
+      "title": "Деление на четирицифрено число със звездички",
+      "type": "arithmetic",
+      "topic": "Цифри и разряди – деление на четирицифрено число със звездички",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Заменете звездичките с цифри така, че да получите вярно равенство: ∗∗∗5 : 11 = ∗∗",
+      "responseType": "written",
+      "images": [],
+      "answer": "1045 : 11 = 95",
+      "solution": "Произведението на двуцифреното частно и 11 завършва на 5, затова единиците на частното са 5. Десетиците са 9, защото при по-малка цифра произведението не е четирицифрено. Наистина 95 · 11 = 1045."
+    },
+    {
+      "id": "RH-2012-ONLINE-4-02",
+      "title": "Солидни трицифрени числа",
+      "type": "arithmetic",
+      "topic": "Цифри и разряди – солидни трицифрени числа",
+      "problemTypes": [
+        "A2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "От всяко трицифрено число с различни ненулеви цифри можем да съставим шест различни двуцифрени числа (например от 123 получаваме 12, 21, 13, 31, 23, 32). Трицифрено число с различни ненулеви цифри, за което и шестте двуцифрени числа са прости, наричаме „солидно”. Намерете всички солидни числа.",
+      "responseType": "written",
+      "images": [],
+      "answer": "137, 173, 317, 371, 713, 731",
+      "solution": "Всяка цифра може да бъде последна в двуцифрено просто число, затова не е четна или 5. Остават 1, 3, 7 и 9. Сред три различни от тях има поне една от цифрите 1 и 3. Цифрата 9 отпада, защото 91 = 7 · 13 и 39 = 3 · 13 са съставни. От 1, 3 и 7 получаваме само простите числа 13, 31, 17, 71, 37, 73. Следователно всички шест подредби на трите цифри са решения."
+    },
+    {
+      "id": "RH-2012-ONLINE-4-03",
+      "title": "Разделяне на стъпаловидна фигура",
+      "type": "geometry",
+      "topic": "Разрязване, покриване и сгъване – разделяне на стъпаловидна фигура",
+      "problemTypes": [
+        "C4"
+      ],
+      "isWordProblem": false,
+      "statement": "Разделете фигурата на 4 еднакви части:",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2012-ONLINE-4-03.png",
+          "role": "question",
+          "width": 247,
+          "height": 211,
+          "alt": "Фигура върху мрежа с 3, 5, 5, 6 и 5 квадратчета по редове. В последния ред липсва третото квадратче."
+        },
+        {
+          "assetId": "RH-2012-ONLINE-4-03-2.png",
+          "role": "solution",
+          "width": 248,
+          "height": 209,
+          "alt": "Четирите еднакви части на фигурата, отделени с удебелени линии."
+        }
+      ],
+      "answer": "Четири еднакви части с по шест квадратчета.",
+      "solution": "Едно разделяне е показано с дебелите линии на чертежа. Всяка част се състои от квадрат 2 × 2 и още две единични квадратчета, долепени от две съседни страни. При завъртане или обръщане частите съвпадат.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2012-ONLINE-4-03-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2012-ONLINE-4-04",
+      "title": "Шест различни сбора на четири числа",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – шест различни сбора на четири числа",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Петя намислила четири цели неотрицателни числа a, b, c, d и пресметнала всичките шест суми a + b, a + c, a + d, b + c, b + d, c + d. Получила числата 1, 2, 3, 4, 5 и 6 в някакъв ред. Кои числа е намислила Петя?",
+      "responseType": "written",
+      "images": [],
+      "answer": "0, 1, 2 и 4",
+      "solution": "Нека a ≥ b ≥ c ≥ d ≥ 0. Най-малките две суми са c + d = 1 и b + d = 2, а най-големите са a + b = 6 и a + c = 5. Така a + b + c + d = 7. Сборът (a + b) + (a + c) + (a + d) е 2a + 7. Ако a + d = 3, този сбор е 14, невъзможно за цяло a. Остава a + d = 4, тогава 2a + 7 = 15, откъдето a = 4, b = 2, c = 1 и d = 0. Те дават всички искани суми."
+    },
+    {
+      "id": "RH-2012-ONLINE-5-01",
+      "title": "Число, умножено по всяка от цифрите си",
+      "type": "arithmetic",
+      "topic": "Цифри и разряди – число, умножено по всяка от цифрите си",
+      "problemTypes": [
+        "A2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Петя намислила естествено число и след това го умножила последователно с всяка от цифрите му. Получила 1716. Кое е числото?",
+      "responseType": "written",
+      "images": [],
+      "answer": "143",
+      "solution": "Имаме 1716 = 2 · 2 · 3 · 11 · 13. Никоя ненулева цифра не е кратна на 11 или 13, а цифра 0 е невъзможна, затова числото N е кратно на 143. Произведението P на цифрите му дели 12. За P равно на 1, 2, 3, 4, 6, 12 от N · P = 1716 получаваме съответно 1716, 858, 572, 429, 286, 143. При първите пет числа има цифра, която не дели 12. За 143 наистина 1 · 4 · 3 = 12 и 143 · 12 = 1716."
+    },
+    {
+      "id": "RH-2012-ONLINE-5-02",
+      "title": "Четирите ъглови правоъгълника",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – четирите ъглови правоъгълника",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Квадрат със страна 10 е разделен на 9 правоъгълника чрез две хоризонтални и две вертикални прави. Централният правоъгълник е с размери 1 × 2. Намерете сумата от лицата на четирите правоъгълника, които имат общ връх с квадрата.",
+      "responseType": "written",
+      "images": [],
+      "answer": "72",
+      "solution": "Нека централният правоъгълник има хоризонтална страна 1 и вертикална страна 2. Премахваме средната хоризонтална ивица с размери 10 × 2 и събираме двете останали части в правоъгълник 10 × 8. От него отстраняваме средната вертикална ивица 1 × 8. Четирите ъглови правоъгълника сега образуват правоъгълник 9 × 8 с лице 72."
+    },
+    {
+      "id": "RH-2012-ONLINE-5-03",
+      "title": "Остатък на просто число при деление на 30",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – остатък на просто число при деление на 30",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Покажете, че ако разделим просто число на 30, полученият остатък е 1 или просто число.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Остатъкът е 1 или просто число.",
+      "solution": "За просто число p под 30 остатъкът е самото p. Нека p > 30, а r е остатъкът, като 0 < r < 30. Ако r > 1, никой негов прост делител не дели 30, защото тогава би делил и p, а е по-малък от p. Следователно всички прости делители на r са поне 7. Ако r е съставно, то r ≥ 7 · 7 = 49, което противоречи на r < 30. Значи r е просто."
+    },
+    {
+      "id": "RH-2012-ONLINE-5-04",
+      "title": "Червени и сини точки с най-близки съседи",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – червени и сини точки с най-близки съседи",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Дадени са десет червени точки Ч₁, Ч₂, …, Ч₁₀ и десет сини точки С₁, С₂, …, С₁₀. Най-близката синя точка до червената Ч₁ е С₁, най-близката синя точка до червената Ч₂ е С₂ и т. н.; най-близката синя точка до червената Ч₁₀ е С₁₀. Може ли точките да са подредени така, че най-близката червена точка до синята С₁ да не е Ч₁, най-близката червена точка до синята С₂ да не е Ч₂ и т. н.; най-близката червена точка до синята С₉ да не е Ч₉?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да.",
+      "solution": "Върху права отбелязваме отляво надясно Ч₁, С₁, Ч₂, С₂, …, Ч₉, С₉, Ч₁₀, С₁₀ с последователни разстояния 19, 18, 17, …, 3, 2, 1. Всяка точка освен последната е по-близо до десния си съсед, отколкото до който и да е друг. Затова всяка червена точка е най-близо до синята със същия номер, а всяка от първите девет сини е най-близо до червената със следващия номер."
+    },
+    {
+      "id": "RH-2012-ONLINE-6-01",
+      "title": "Делът на боровете след сеч",
+      "type": "fractions",
+      "topic": "Дроби, отношения и проценти – делът на боровете след сеч",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": true,
+      "statement": "Един селски кмет подписва договор с фирма за сеч в общинската гора. Съселяните протестират, защото смятат, че сечта унищожава гората. Кметът ги успокоява: „В гората 99% от дърветата са борове, а фирмата няма да сече от останалите 1% видове дървета. Когато сечта приключи, боровете ще бъдат 98% от всички дървета. От 99% на 98%, какво толкова?” Колко процента от дърветата в гората спрямо общия им брой ще бъдат изсечени?",
+      "responseType": "written",
+      "images": [],
+      "answer": "50%",
+      "solution": "Приемаме, че дърветата са 100 на брой, от които 99 бора и 1 бреза. Ако фирмата изсече x бора, остават 100 − x дървета. От тях 99 − x са борове, съставляващи 98% от новия общ брой. От 99 − x = 0,98(100 − x) получаваме x = 50. Спрямо първоначалния брой това са 50%."
+    },
+    {
+      "id": "RH-2012-ONLINE-6-04",
+      "title": "Сума на последователни нечетни прости числа",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – сума на последователни нечетни прости числа",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Всички нечетни прости числа са подредени по големина в редица: 3, 5, 7, 11, 13, … Събираме две съседни числа в редицата и разлагаме сумата им на прости множители, например 3 + 5 = 2 · 2 · 2, 5 + 7 = 2 · 2 · 3, 7 + 11 = 2 · 3 · 3, 11 + 13 = 2 · 2 · 2 · 3, 37 + 41 = 2 · 3 · 13. В тези примери разлаганията съдържат поне три множителя, по-големи от 1. Покажете, че сумата на всеки две последователни нечетни прости числа може да се представи като произведение на три или повече множители, по-големи от 1 (не непременно различни).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да, сумата винаги е произведение на поне три множителя, по-големи от 1.",
+      "solution": "Нека p < q са последователни нечетни прости числа. Сумата им е четна, затова (p + q)/2 е цяло число. То е строго между p и q и следователно е съставно. Значи (p + q)/2 = ab за естествени a и b, по-големи от 1. Тогава p + q = 2ab е исканото произведение."
+    },
+    {
+      "id": "RH-2012-ONLINE-7-02",
+      "title": "Медиана и височина в остроъгълен триъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – медиана и височина в остроъгълен триъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В остроъгълния триъгълник ABC са построени височината CH и медианата AM. Ако отсечката AH има дължина 1 и ∠ABC = 2∠MAB, намерете дължината на страната BC.",
+      "responseType": "written",
+      "images": [],
+      "answer": "2",
+      "solution": "Тъй като триъгълникът е остроъгълен, H е вътрешна точка за AB. Отсечката HM е медиана към хипотенузата в правоъгълния триъгълник BCH. Значи MH = MB = MC и ∠MHB = ∠MBH = ∠ABC = 2∠MAH. Но ∠MHB е външен за триъгълника AHM. Така ∠AMH = ∠MHB − ∠MAH = ∠MAH, откъдето MH = AH = 1 и BC = 2MH = 2."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "RH-2012-ONLINE-4-01",
+      "paperId": "RH-2012-ONLINE-4",
+      "position": "1",
+      "number": "4.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0ea870aab13e24039ea3c96c33a1cbac24caf740f271990c0f8afa1e76b0ff03"
+        },
+        {
+          "label": "Решение и оценяване, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0ae9e06501a7fa3863d5ec604729fbfd3f930ee971caf312b4e1edc7739e00e9"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2012-ONLINE-4-02",
+      "paperId": "RH-2012-ONLINE-4",
+      "position": "2",
+      "number": "4.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0ea870aab13e24039ea3c96c33a1cbac24caf740f271990c0f8afa1e76b0ff03"
+        },
+        {
+          "label": "Решение и оценяване, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0ae9e06501a7fa3863d5ec604729fbfd3f930ee971caf312b4e1edc7739e00e9"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2012-ONLINE-4-03",
+      "paperId": "RH-2012-ONLINE-4",
+      "position": "3",
+      "number": "4.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0ea870aab13e24039ea3c96c33a1cbac24caf740f271990c0f8afa1e76b0ff03"
+        },
+        {
+          "label": "Решение и оценяване, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0ae9e06501a7fa3863d5ec604729fbfd3f930ee971caf312b4e1edc7739e00e9"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2012-ONLINE-4-04",
+      "paperId": "RH-2012-ONLINE-4",
+      "position": "4",
+      "number": "4.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0ea870aab13e24039ea3c96c33a1cbac24caf740f271990c0f8afa1e76b0ff03"
+        },
+        {
+          "label": "Решение и оценяване, № 4.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0ae9e06501a7fa3863d5ec604729fbfd3f930ee971caf312b4e1edc7739e00e9"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2012-ONLINE-5-01",
+      "paperId": "RH-2012-ONLINE-5",
+      "position": "1",
+      "number": "5.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ddd036c7de7972b7882ea6b1214882ed41c361b449ced261844a8d55c8a81636"
+        },
+        {
+          "label": "Решение и оценяване, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cdeab44596ff9a870c33ae5b0a77c42750b659e40a6bd2b6ac962c92e3d321b1"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2012-ONLINE-5-02",
+      "paperId": "RH-2012-ONLINE-5",
+      "position": "2",
+      "number": "5.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ddd036c7de7972b7882ea6b1214882ed41c361b449ced261844a8d55c8a81636"
+        },
+        {
+          "label": "Решение и оценяване, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cdeab44596ff9a870c33ae5b0a77c42750b659e40a6bd2b6ac962c92e3d321b1"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2012-ONLINE-5-03",
+      "paperId": "RH-2012-ONLINE-5",
+      "position": "3",
+      "number": "5.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ddd036c7de7972b7882ea6b1214882ed41c361b449ced261844a8d55c8a81636"
+        },
+        {
+          "label": "Решение и оценяване, № 5.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cdeab44596ff9a870c33ae5b0a77c42750b659e40a6bd2b6ac962c92e3d321b1"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2012-ONLINE-5-04",
+      "paperId": "RH-2012-ONLINE-5",
+      "position": "4",
+      "number": "5.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ddd036c7de7972b7882ea6b1214882ed41c361b449ced261844a8d55c8a81636"
+        },
+        {
+          "label": "Решение и оценяване, № 5.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cdeab44596ff9a870c33ae5b0a77c42750b659e40a6bd2b6ac962c92e3d321b1"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2012-ONLINE-6-01",
+      "paperId": "RH-2012-ONLINE-6",
+      "position": "1",
+      "number": "6.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "952caf59cfd0e8b18546b83174ee77ee6dfce2b891d8e0ee3a874c66e2abef50"
+        },
+        {
+          "label": "Решение и оценяване, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e775d6b57ca302fc52968a456c87d14a132776de2fac30d3d691c43732e9f001"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2012-ONLINE-5-02",
+      "paperId": "RH-2012-ONLINE-6",
+      "position": "2",
+      "number": "6.2",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "952caf59cfd0e8b18546b83174ee77ee6dfce2b891d8e0ee3a874c66e2abef50"
+        },
+        {
+          "label": "Решение и оценяване, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e775d6b57ca302fc52968a456c87d14a132776de2fac30d3d691c43732e9f001"
+        }
+      ],
+      "presentation": {
+        "statement": "Квадрат със страна 10 е разделен на 9 правоъгълника чрез две хоризонтални и две вертикални прави. Централният правоъгълник е с размери 1 × 2. Намерете сумата от лицата на четирите правоъгълника, които имат общ връх с квадрата.",
+        "responseType": "written",
+        "images": [],
+        "answer": "72",
+        "solution": "Нека централният правоъгълник има хоризонтална страна 1 и вертикална страна 2. Премахваме средната хоризонтална ивица с размери 10 × 2 и събираме двете останали части в правоъгълник 10 × 8. От него отстраняваме средната вертикална ивица 1 × 8. Четирите ъглови правоъгълника сега образуват правоъгълник 9 × 8 с лице 72."
+      }
+    },
+    {
+      "problemId": "RH-2012-ONLINE-5-04",
+      "paperId": "RH-2012-ONLINE-6",
+      "position": "3",
+      "number": "6.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "952caf59cfd0e8b18546b83174ee77ee6dfce2b891d8e0ee3a874c66e2abef50"
+        },
+        {
+          "label": "Решение и оценяване, № 6.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e775d6b57ca302fc52968a456c87d14a132776de2fac30d3d691c43732e9f001"
+        }
+      ],
+      "presentation": {
+        "statement": "Дадени са десет червени точки Ч₁, Ч₂, …, Ч₁₀ и десет сини точки С₁, С₂, …, С₁₀. Най-близката синя точка до червената Ч₁ е С₁, най-близката синя точка до червената Ч₂ е С₂ и т. н.; най-близката синя точка до червената Ч₁₀ е С₁₀. Може ли точките да са подредени така, че най-близката червена точка до синята С₁ да не е Ч₁, най-близката червена точка до синята С₂ да не е Ч₂ и т. н.; най-близката червена точка до синята С₉ да не е Ч₉?",
+        "responseType": "written",
+        "images": [],
+        "answer": "Да.",
+        "solution": "Върху права отбелязваме отляво надясно Ч₁, С₁, Ч₂, С₂, …, Ч₉, С₉, Ч₁₀, С₁₀ с последователни разстояния 19, 18, 17, …, 3, 2, 1. Всяка точка освен последната е по-близо до десния си съсед, отколкото до който и да е друг. Затова всяка червена точка е най-близо до синята със същия номер, а всяка от първите девет сини е най-близо до червената със следващия номер."
+      }
+    },
+    {
+      "problemId": "RH-2012-ONLINE-6-04",
+      "paperId": "RH-2012-ONLINE-6",
+      "position": "4",
+      "number": "6.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "952caf59cfd0e8b18546b83174ee77ee6dfce2b891d8e0ee3a874c66e2abef50"
+        },
+        {
+          "label": "Решение и оценяване, № 6.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e775d6b57ca302fc52968a456c87d14a132776de2fac30d3d691c43732e9f001"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2012-ONLINE-6-01",
+      "paperId": "RH-2012-ONLINE-7",
+      "position": "1",
+      "number": "7.1",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dc37a10099fdd8bf833f825ea8d9da97abaa617c4a7c55cc2469b9e851c55cd6"
+        },
+        {
+          "label": "Решение и оценяване, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b1e9c774e94a08b28039442961dd1d0c433554fa0a3fb6417571040a22b6b985"
+        }
+      ],
+      "presentation": {
+        "statement": "Един селски кмет подписва договор с фирма за сеч в общинската гора. Съселяните протестират, защото смятат, че сечта унищожава гората. Кметът ги успокоява: „В гората 99% от дърветата са борове, а фирмата няма да сече от останалите 1% видове дървета. Когато сечта приключи, боровете ще бъдат 98% от всички дървета. От 99% на 98%, какво толкова?” Колко процента от дърветата в гората спрямо общия им брой ще бъдат изсечени?",
+        "responseType": "written",
+        "images": [],
+        "answer": "50%",
+        "solution": "Приемаме, че дърветата са 100 на брой, от които 99 бора и 1 бреза. Ако фирмата изсече x бора, остават 100 − x дървета. От тях 99 − x са борове, съставляващи 98% от новия общ брой. От 99 − x = 0,98(100 − x) получаваме x = 50. Спрямо първоначалния брой това са 50%."
+      }
+    },
+    {
+      "problemId": "RH-2012-ONLINE-7-02",
+      "paperId": "RH-2012-ONLINE-7",
+      "position": "2",
+      "number": "7.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dc37a10099fdd8bf833f825ea8d9da97abaa617c4a7c55cc2469b9e851c55cd6"
+        },
+        {
+          "label": "Решение и оценяване, № 7.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b1e9c774e94a08b28039442961dd1d0c433554fa0a3fb6417571040a22b6b985"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2012-ONLINE-6-04",
+      "paperId": "RH-2012-ONLINE-7",
+      "position": "3",
+      "number": "7.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dc37a10099fdd8bf833f825ea8d9da97abaa617c4a7c55cc2469b9e851c55cd6"
+        },
+        {
+          "label": "Решение и оценяване, № 7.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b1e9c774e94a08b28039442961dd1d0c433554fa0a3fb6417571040a22b6b985"
+        }
+      ],
+      "presentation": {
+        "statement": "Всички нечетни прости числа са подредени по големина в редица: 3, 5, 7, 11, 13, … Събираме две съседни числа в редицата и разлагаме сумата им на прости множители, например 3 + 5 = 2 · 2 · 2, 5 + 7 = 2 · 2 · 3, 7 + 11 = 2 · 3 · 3, 11 + 13 = 2 · 2 · 2 · 3, 37 + 41 = 2 · 3 · 13. В тези примери разлаганията съдържат поне три множителя, по-големи от 1. Вярно ли е, че сумата на всеки две последователни нечетни прости числа може да се представи като произведение на три или повече множители, по-големи от 1 (не непременно различни)?",
+        "responseType": "written",
+        "images": [],
+        "answer": "Да, сумата винаги е произведение на поне три множителя, по-големи от 1.",
+        "solution": "Нека p < q са последователни нечетни прости числа. Сумата им е четна, затова (p + q)/2 е цяло число. То е строго между p и q и следователно е съставно. Значи (p + q)/2 = ab за естествени a и b, по-големи от 1. Тогава p + q = 2ab е исканото произведение."
+      }
+    },
+    {
+      "problemId": "PMS-2019-MAIN-7-04",
+      "paperId": "RH-2012-ONLINE-7",
+      "position": "4",
+      "number": "7.4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dc37a10099fdd8bf833f825ea8d9da97abaa617c4a7c55cc2469b9e851c55cd6"
+        },
+        {
+          "label": "Решение и оценяване, № 7.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2012/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b1e9c774e94a08b28039442961dd1d0c433554fa0a3fb6417571040a22b6b985"
+        }
+      ],
+      "presentation": {
+        "statement": "Двадесет войници са строени в редица. Всеки от тях освен първия в редицата съобщава на старшината разликата от броя на приятелите си вляво от него и броя на приятелите си вдясно от него. (Разликите са цели числа от интервала [−20, 20].) Докажете, че старшината може сам да определи броя на приятелите на първия войник. Приятелството е взаимно: ако A е приятел на B, то B е приятел на A.",
+        "responseType": "written",
+        "images": [],
+        "answer": "Броят е сборът на съобщените 19 разлики.",
+        "solution": "Представяме си, че всеки двама приятели държат двата края на едно въже. Всяко въже дава по една единица в общия брой приятели вляво и в общия брой приятели вдясно. Затова сборът от разликите на всичките 20 войници е нула. Първият няма приятели вляво, така че неговата разлика е броят на приятелите му с отрицателен знак. Следователно сборът на останалите 19 разлики е точно търсеният брой."
+      }
+    }
+  ]
+}

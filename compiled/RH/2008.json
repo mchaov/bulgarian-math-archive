@@ -1,0 +1,1176 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "RH",
+  "year": 2008,
+  "problems": [
+    {
+      "id": "RH-2008-ONLINE-4-01",
+      "title": "Обиколка на вътрешен правоъгълник",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – обиколка на вътрешен правоъгълник",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Квадрат АВСД със страна АВ = 1 см е разделен на правоъгълници, както е показано на чертежа. Сумата от страните на правоъгълниците, означени с дебела линия, е равна на 1 см. Намерете обиколката на правоъгълника във вътрешността на квадрата.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2008-ONLINE-4-01.png",
+          "role": "question",
+          "width": 251,
+          "height": 235,
+          "alt": "Квадрат с вътрешен правоъгълник и по една удебелена отсечка на всяка външна страна."
+        }
+      ],
+      "answer": "2 см",
+      "solution": "Нека удебелените хоризонтални отсечки са a и c, а вертикалните b и d. Като ги пренесем мислено върху съответните успоредни страни на квадрата, получаваме за размерите на вътрешния правоъгълник 1 − a − c и 1 − b − d. Половината от обиколката е 2 − (a + b + c + d) = 1 см. Обиколката е 2 см."
+    },
+    {
+      "id": "RH-2008-ONLINE-4-02",
+      "title": "Точки от осемнадесет верни отговора",
+      "type": "logic",
+      "topic": "Делимост и остатъци – точки от осемнадесет верни отговора",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "В тест по математика за верен отговор на лесна задача се дава по една точка, а за верен отговор на трудна задача се дават три точки. За осемнадесет верни отговора може ли Петя да получи 17 точки? Може ли Петя да получи 29 точки? Може ли Петя да получи 44 точки? Обосновете отговора си.",
+      "responseType": "written",
+      "images": [],
+      "answer": "17 – не, 29 – не, 44 – да.",
+      "solution": "Осемнадесет верни отговора носят поне 18 точки, така че 17 са невъзможни. Сборът на 18 нечетни числа е четен и не може да е 29. При 13 трудни и 5 лесни задачи Петя получава 13 · 3 + 5 · 1 = 44 точки."
+    },
+    {
+      "id": "RH-2008-ONLINE-4-03",
+      "title": "Скорост за пристигане навреме",
+      "type": "measurement",
+      "topic": "Уравнения и неравенства – скорост за пристигане навреме",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": true,
+      "statement": "Ако велосипедист отиде от къщи до съседния град със скорост 10 км/час ще закъснее с 1 час. Ако велосипедистът се движи със скорост от 15 км/час до съседния град ще пристигне един час по-рано. С колко километра в час трябва да се движи велосипедистът за да пристигне на време? Обосновете твърдението си.",
+      "responseType": "written",
+      "images": [],
+      "answer": "12 км/ч",
+      "solution": "За всеки 30 км с двете скорости са нужни съответно 3 и 2 часа. Разликата във времената е 2 часа, значи разстоянието е 60 км. При 10 км/ч пътят се изминава за 6 часа, а при 15 км/ч за 4 часа. Велосипедистът трябва да пристигне за 5 часа със скорост 60 : 5 = 12 км/ч."
+    },
+    {
+      "id": "RH-2008-ONLINE-4-04",
+      "title": "Циклична смяна на три цифри",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – циклична смяна на три цифри",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Ако трицифреното число \\(\\overline{abc}\\) се дели на 37, числото \\(A=\\overline{bca}+\\overline{cab}\\) дели ли се на 37?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да",
+      "solution": "Имаме \\(A+\\overline{abc}=\\overline{bca}+\\overline{cab}+\\overline{abc}=111(a+b+c)=3\\cdot37(a+b+c)\\). Сборът се дели на 37 и \\(\\overline{abc}\\) се дели на 37 по условие. Следователно A се дели на 37."
+    },
+    {
+      "id": "RH-2008-ONLINE-4-05",
+      "title": "Пакетчета чай от мента",
+      "type": "arithmetic",
+      "topic": "Пресмятане и сравняване – пакетчета чай от мента",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": true,
+      "statement": "Петя и Петър си купили по една кутийка чай от мента. Колко пакетчета чай има във всяка кутийка, ако от едно пакетче могат да се направят два или три чая и Петър е изпил 42 чая, а Петя е изпила 61 чая?",
+      "responseType": "written",
+      "images": [],
+      "answer": "21 пакетчета",
+      "solution": "При p пакетчета броят на чайовете е от 2p до 3p. От 2p ≤ 42 следва p ≤ 21, а от 61 ≤ 3p получаваме p ≥ 21. При 21 пакетчета Петър може да изпие 21 · 2 = 42 чая, а Петя – 19 · 3 + 2 · 2 = 61."
+    },
+    {
+      "id": "RH-2008-ONLINE-4-06",
+      "title": "Най-малко число със сбор от квадрати 2008",
+      "type": "extrema",
+      "topic": "Цифри и разряди – най-малко число със сбор от квадрати 2008",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете най-малкото число \\(A=\\overline{abcde\\ldots uz}\\), за което сумата от квадратите на цифрите му да е равна на 2008, т.е. a · a + b · b + c · c + d · d + e · e + … + u · u + z · z = 2008.",
+      "responseType": "written",
+      "images": [],
+      "answer": "8999999999999999999999999",
+      "solution": "Търсим число с възможно най-малък брой цифри. Най-големият квадрат на цифра е 9² = 81. Понеже 2008 = 24 · 81 + 64, нужни са поне 25 цифри. При 25 цифри първата трябва да има квадрат поне 64, т.е. да е поне 8. С първа цифра 8 всички следващи 24 цифри трябва да са деветки."
+    },
+    {
+      "id": "RH-2008-ONLINE-5-01",
+      "title": "Част от двор между два квадрата",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – част от двор между два квадрата",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": true,
+      "statement": "Квадратна къща АВСД със страна АВ = 100 метра е построена в центъра на квадратен двор А₁В₁С₁Д₁ със страна А₁В₁ = 200 метра така, че двата квадрата да са с взаимно успоредни страни (АВ ∥ А₁В₁, ВС ∥ В₁С₁, СД ∥ С₁Д₁ и ДА ∥ Д₁А₁). Намерете лицето на двора, затворено в четириъгълника АВ₁С₁В.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2008-ONLINE-5-01.png",
+          "role": "question",
+          "width": 237,
+          "height": 224,
+          "alt": "Квадратна къща в центъра на квадратен двор и двете отсечки към десните върхове на двора."
+        },
+        {
+          "assetId": "RH-2008-ONLINE-5-01-2.png",
+          "role": "solution",
+          "width": 554,
+          "height": 545,
+          "alt": "Двата квадрата с означени върхове и височини по 50 м към основите на триъгълниците."
+        }
+      ],
+      "answer": "7500 м²",
+      "solution": "Разстоянието от всяка страна на къщата до съответната страна на двора е (200 − 100) : 2 = 50 м. Триъгълникът ВВ₁С₁ има лице 200 · 50 : 2 = 5000 м², а АВВ₁ има лице 100 · 50 : 2 = 2500 м². Общото лице е 7500 м².",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2008-ONLINE-5-01-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2008-ONLINE-5-02",
+      "title": "Момчета и момичета в кръжок",
+      "type": "fractions",
+      "topic": "Дроби, отношения и проценти – момчета и момичета в кръжок",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": true,
+      "statement": "В кръжока по математика 4/5 от броя на момичетата са момчета. Каква част от броя на момчетата са момичета?",
+      "responseType": "written",
+      "images": [],
+      "answer": "5/4",
+      "solution": "Нека момичетата са 5x на брой. Момчетата тогава са 4x и броят на момичетата е 5x : (4x) = 5/4 от броя на момчетата."
+    },
+    {
+      "id": "RH-2008-ONLINE-5-04",
+      "title": "Сбор от три факториела",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – сбор от три факториела",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Ако означим n! = 1 · 2 · 3 · … · (n − 1) · n, решете в цели положителни числа уравнението a! + b! + c! = d!",
+      "responseType": "written",
+      "images": [],
+      "answer": "a = b = c = 2, d = 3",
+      "solution": "Всеки от факториелите вляво е по-малък от d!, т.е. a, b и c не надминават d − 1. Затова d! ≤ 3(d − 1)! и d ≤ 3. За d = 1 или d = 2 лявата страна е поне 3 и няма решение. При d = 3 трябва да има равенство и трите събираеми да са 2!, откъдето a = b = c = 2."
+    },
+    {
+      "id": "RH-2008-ONLINE-5-05",
+      "title": "Еднакви числени стойности на лице и обиколка",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – еднакви числени стойности на лице и обиколка",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички правоъгълници с дължини на страните цели числа, на които обиколката е равна на лицето.",
+      "responseType": "written",
+      "images": [],
+      "answer": "(3, 6), (4, 4) и (6, 3)",
+      "solution": "Нека страните са a и b. От ab = 2(a + b) следва 1/a + 1/b = 1/2. При a = b получаваме (4, 4). Ако a > b, то 2/b > 1/2 и 1/b < 1/2, така че 2 < b < 4. Получаваме b = 3 и a = 6. Включваме и разменените страни."
+    },
+    {
+      "id": "RH-2008-ONLINE-5-06",
+      "title": "Превоз с камиони",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – превоз с камиони",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "Товар с общо тегло 18 тона е натоварен в поне 35 контейнера, които са с такива размери, че всеки 35 от контейнерите може да се натовари на седемте камиона на фирмата. Ако всеки от седемте камиона може да превози не повече от 3 тона ще може ли фирмата да превози товара от 35 тона с тези камиони?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да, за товара от 18 тона, разгледан в решението.",
+      "solution": "Решението използва общото тегло 18 тона от първото изречение. Контейнерите, по-тежки от 500 кг, са най-много 35, така че първо натоварваме тях. След това добавяме по-леките. Ако контейнер с тегло x ≤ 0,5 тона не може да се постави никъде, всеки камион вече носи повече от 3 − x тона. Заедно с този контейнер теглото ще е над 7(3 − x) + x = 21 − 6x ≥ 18 тона, което е невъзможно. Следователно товарът се побира."
+    },
+    {
+      "id": "RH-2008-ONLINE-6-02",
+      "title": "Подреждане с кратни на три сборове",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – подреждане с кратни на три сборове",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Може ли да напишем числата 1, 2, 3, 4, 5, …, 15, 16 в някакъв ред, че сумата на всеки четири последователни числа да се дели на 3?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не",
+      "solution": "Разделяме редицата на четири последователни групи по четири числа. Ако всеки от четирите сбора се делеше на 3, то и общият сбор 1 + 2 + … + 16 = 8 · 17 = 136 щеше да се дели на 3, което не е вярно."
+    },
+    {
+      "id": "RH-2008-ONLINE-6-03",
+      "title": "Четност след заместване със сбор от квадрати",
+      "type": "logic",
+      "topic": "Делимост и остатъци – четност след заместване със сбор от квадрати",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Ани е написала 20 цели числа, от които 7 нечетни. Тя изтрива две от числата и записва на тяхно място сбора от квадратите им. После повтаря тази операция многократно, докато накрая остане само едно число. Какво е то – четно или нечетно?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Нечетно",
+      "solution": "Две четни числа дават четен сбор от квадрати, две нечетни също дават четен сбор, а едно четно и едно нечетно дават нечетен сбор. Броят на нечетните числа се запазва или намалява с две. Той започва от 7 и остава нечетен, затова последното число е нечетно."
+    },
+    {
+      "id": "RH-2008-ONLINE-6-04",
+      "title": "Проценти и запазване на произведението",
+      "type": "fractions",
+      "topic": "Дроби, отношения и проценти – проценти и запазване на произведението",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": true,
+      "statement": "Учителката написала три положителни числа на дъската и Петър трябвало да намали първото с 3%, да намали второто с 4%, а третото да увеличи с 5%. След пресмятане Петър получил същите три числа (в друг ред), които му дала учителката. Вярно ли е смятал Петър?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не",
+      "solution": "Ако трите числа само се разместят, произведението им ще се запази. За числа 100a, 100b, 100c това би означавало 100a · 100b · 100c = 97a · 96b · 105c. След съкращаване получаваме 100³ = 97 · 96 · 105, което е невъзможно."
+    },
+    {
+      "id": "RH-2008-ONLINE-6-06",
+      "title": "Сбор на три дроби с двойни суми",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – сбор на три дроби с двойни суми",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Ако a, b и c са цели положителни числа, да се докаже неравенството \\(\\frac{a}{b+c}+\\frac{b}{c+a}+\\frac{c}{b+a}\\ge\\frac{3}{2}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Неравенството е вярно.",
+      "solution": "Нека a ≥ b ≥ c. Поставяме x = 1/(b + c), y = 1/(c + a), z = 1/(a + b). Тогава x ≥ y ≥ z и сборът \\((a-b)(x-y)+(b-c)(y-z)+(a-c)(x-z)\\) е неотрицателен. След разкриване на скобите \\(2(ax+by+cz)\\ge (b+c)x+(c+a)y+(a+b)z=3\\). Делим на 2 и получаваме исканото неравенство."
+    },
+    {
+      "id": "RH-2008-ONLINE-6-07",
+      "title": "Четириъгълник в правилен осмоъгълник",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – четириъгълник в правилен осмоъгълник",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Правилен осмоъгълник ABCDEFGH е с лице единица. Намерете лицето на четириъгълника ABCF.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2008-ONLINE-6-07.png",
+          "role": "solution",
+          "width": 387,
+          "height": 359,
+          "alt": "Осмоъгълникът с прекарани успоредни на AC и BF прави и преместване на части до правоъгълник."
+        }
+      ],
+      "answer": "1/2",
+      "solution": "През B и F прекарваме прави, успоредни на AC, а през D и H – прави, успоредни на BF. Получаваме правоъгълник със страни AC и BF. Преместването на еднаквите триъгълни части, както е показано на чертежа, дава за правоъгълника същото лице като на осмоъгълника. Четириъгълникът ABCF има перпендикулярни диагонали AC и BF и лицето му е AC · BF : 2, т.е. 1/2.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2008-ONLINE-6-07.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2008-ONLINE-7-01",
+      "title": "Разлика на квадрати на деветцифрени числа",
+      "type": "arithmetic",
+      "topic": "Алгебрични изрази – разлика на квадрати на деветцифрени числа",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете числото A = 666 666 666² − 333 333 333².",
+      "responseType": "written",
+      "images": [],
+      "answer": "333333332666666667",
+      "solution": "По формулата за разлика на квадрати A = 333 333 333 · 999 999 999 = 333 333 333 · (10⁹ − 1) = 333 333 333 000 000 000 − 333 333 333 = 333 333 332 666 666 667."
+    },
+    {
+      "id": "RH-2008-ONLINE-7-05",
+      "title": "Пресечни точки на страни на два квадрата",
+      "type": "geometry",
+      "topic": "Планиметрия – пресечни точки на страни на два квадрата",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Два еднакви квадрата АВСД и А₁В₁С₁Д₁ със страна 1 см пресичат взаимно страните си в осем точки. Нека АВ да пресича А₁Д₁ и А₁В₁ съответно в точки М и К, а СД да пресича С₁В₁ и С₁Д₁ съответно в точки Р и Т. Намерете острия ъгъл между МР и КТ.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2008-ONLINE-7-05.png",
+          "role": "solution",
+          "width": 446,
+          "height": 409,
+          "alt": "Два пресичащи се квадрата с означени точки М, К, Р, Т и правите МР и КТ."
+        }
+      ],
+      "answer": "45°",
+      "solution": "Точката М е на разстояние 1 см от правите РД и РВ₁ поради успоредността на срещуположните страни на двата квадрата. Затова РМ е ъглополовяща на ∠ТРВ₁. Аналогично К е на разстояние 1 см от ТР и ТД₁, следователно ТК е ъглополовяща на ∠Д₁ТС. Тези прави са ъглополовящите на външните ъгли при Р и Т в правоъгълния триъгълник ТРС₁. Острият ъгъл между тях е половината от сбора на двата остри ъгъла, т.е. 45°.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2008-ONLINE-7-05.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2008-ONLINE-7-06",
+      "title": "Лица на триъгълници при върховете",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – лица на триъгълници при върховете",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Точката M лежи на страната BC на триъгълника ABC, точката K лежи на страната CA, а точката P на страната AB. Да се докаже, че поне едно от лицата на триъгълниците APK, BMP и CMK е не по-голямо от една четвъртината на лицето на триъгълника ABC.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2008-ONLINE-7-06.png",
+          "role": "solution",
+          "width": 495,
+          "height": 325,
+          "alt": "Точки M, K и P и триъгълникът на средите A₁, B₁ и C₁ в ABC."
+        }
+      ],
+      "answer": "Поне едно от трите лица не надминава 1/4 от лицето на ABC.",
+      "solution": "Нека A₁, B₁, C₁ са средите на BC, CA, AB. Ако две от точките са в половините на страните към общия връх, например M е в CA₁ и K в CB₁, то CMK е в CA₁B₁ и има най-много четвърт от лицето на ABC. В останалия случай, след преименуване, M е в CA₁, K в AB₁, а P в BC₁. При обща основа KM височината от P е поне колкото тази от C₁, затова лицето на MKP е поне това на KMC₁. При обща основа MC₁ височината от K е поне тази от B₁. Следователно лицето на KMC₁ е поне това на B₁MC₁. Последното е равно на лицето на A₁B₁C₁, защото B₁C₁ е успоредна на BC. Значи MKP заема поне четвърт от ABC и трите ъглови триъгълника имат сбор на лицата най-много три четвърти. Поне едно от лицата е най-много една четвърт.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2008-ONLINE-7-06.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2008-ONLINE-7-07",
+      "title": "Уравнение и последователни числа на Фибоначи",
+      "type": "arithmetic",
+      "topic": "Редици и закономерности – уравнение и последователни числа на Фибоначи",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Решете в естествени числа уравнението |n² − mn − m²| = 1.",
+      "responseType": "written",
+      "images": [],
+      "answer": "(n, m) = (1, 1), (2, 1), (3, 2), (5, 3), (8, 5), … – последователни числа на Фибоначи в този ред.",
+      "solution": "При n = m единственото решение е (1, 1). Ако (n, m) е решение, то (n + m, n) също е решение, защото (n + m)² − (n + m)n − n² = −(n² − mn − m²). Така получаваме изредените двойки. Обратно, за положителни n < m имаме m² + mn − n² > 1. При n > m от решението (n, m) получаваме решението (m, n − m), тъй като m² − (n − m)m − (n − m)² = −(n² − mn − m²). Сборът на числата намалява и неизбежно стигаме до (1, 1). Значи всички решения са получени по горния начин."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "RH-2008-ONLINE-4-01",
+      "paperId": "RH-2008-ONLINE-4",
+      "position": "1",
+      "number": "4.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "86677f3c38bc309dfe09fdf3be1c7eeb4218ae1198cbb3f0c28b7fbdf0ab9389"
+        },
+        {
+          "label": "Решение и оценяване, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a7d44b0059d9e330c9a88f64475286d3daa83d24b73a145585a01eacddb0d24b"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-4-02",
+      "paperId": "RH-2008-ONLINE-4",
+      "position": "2",
+      "number": "4.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "86677f3c38bc309dfe09fdf3be1c7eeb4218ae1198cbb3f0c28b7fbdf0ab9389"
+        },
+        {
+          "label": "Решение и оценяване, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a7d44b0059d9e330c9a88f64475286d3daa83d24b73a145585a01eacddb0d24b"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-4-03",
+      "paperId": "RH-2008-ONLINE-4",
+      "position": "3",
+      "number": "4.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "86677f3c38bc309dfe09fdf3be1c7eeb4218ae1198cbb3f0c28b7fbdf0ab9389"
+        },
+        {
+          "label": "Решение и оценяване, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a7d44b0059d9e330c9a88f64475286d3daa83d24b73a145585a01eacddb0d24b"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-4-04",
+      "paperId": "RH-2008-ONLINE-4",
+      "position": "4",
+      "number": "4.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "86677f3c38bc309dfe09fdf3be1c7eeb4218ae1198cbb3f0c28b7fbdf0ab9389"
+        },
+        {
+          "label": "Решение и оценяване, № 4.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a7d44b0059d9e330c9a88f64475286d3daa83d24b73a145585a01eacddb0d24b"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-4-05",
+      "paperId": "RH-2008-ONLINE-4",
+      "position": "5",
+      "number": "4.5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "86677f3c38bc309dfe09fdf3be1c7eeb4218ae1198cbb3f0c28b7fbdf0ab9389"
+        },
+        {
+          "label": "Решение и оценяване, № 4.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a7d44b0059d9e330c9a88f64475286d3daa83d24b73a145585a01eacddb0d24b"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-4-06",
+      "paperId": "RH-2008-ONLINE-4",
+      "position": "6",
+      "number": "4.6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.6, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "86677f3c38bc309dfe09fdf3be1c7eeb4218ae1198cbb3f0c28b7fbdf0ab9389"
+        },
+        {
+          "label": "Решение и оценяване, № 4.6, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a7d44b0059d9e330c9a88f64475286d3daa83d24b73a145585a01eacddb0d24b"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-5-01",
+      "paperId": "RH-2008-ONLINE-5",
+      "position": "1",
+      "number": "5.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2fa8bc98935d98c89fdd0e5f91492f9f1b405c2680d96ef7afecd787ad52c161"
+        },
+        {
+          "label": "Решение и оценяване, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "664ba84b4f2092f5f204caff1bb2aa9158c2e4b41bdb86591644bf8838cd3d6f"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-5-02",
+      "paperId": "RH-2008-ONLINE-5",
+      "position": "2",
+      "number": "5.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2fa8bc98935d98c89fdd0e5f91492f9f1b405c2680d96ef7afecd787ad52c161"
+        },
+        {
+          "label": "Решение и оценяване, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "664ba84b4f2092f5f204caff1bb2aa9158c2e4b41bdb86591644bf8838cd3d6f"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-4-01",
+      "paperId": "RH-2008-ONLINE-5",
+      "position": "3",
+      "number": "5.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2fa8bc98935d98c89fdd0e5f91492f9f1b405c2680d96ef7afecd787ad52c161"
+        },
+        {
+          "label": "Решение и оценяване, № 4.1, с. 1, решения за 4. клас",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a7d44b0059d9e330c9a88f64475286d3daa83d24b73a145585a01eacddb0d24b"
+        }
+      ],
+      "presentation": {
+        "statement": "Квадрат АВСД със страна АВ = 1 см е разделен на правоъгълници, както е показано на чертежа. Сумата от страните на правоъгълниците, означени с дебела линия, е равна на 1 см. Намерете обиколката на правоъгълника във вътрешността на квадрата.",
+        "responseType": "written",
+        "images": [
+          {
+            "assetId": "RH-2008-ONLINE-5-03.png",
+            "role": "question",
+            "width": 246,
+            "height": 221,
+            "alt": "Квадрат с вътрешен правоъгълник и по една удебелена отсечка на всяка от страните."
+          }
+        ],
+        "answer": "2 см",
+        "solution": "Нека удебелените хоризонтални отсечки са a и c, а вертикалните b и d. Като ги пренесем мислено върху съответните успоредни страни на квадрата, получаваме за размерите на вътрешния правоъгълник 1 − a − c и 1 − b − d. Половината от обиколката е 2 − (a + b + c + d) = 1 см. Обиколката е 2 см."
+      }
+    },
+    {
+      "problemId": "RH-2008-ONLINE-4-06",
+      "paperId": "RH-2008-ONLINE-5",
+      "position": "3a",
+      "number": "5.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.3, с. 1 от решенията за 5. клас, алтернативно условие",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "664ba84b4f2092f5f204caff1bb2aa9158c2e4b41bdb86591644bf8838cd3d6f"
+        },
+        {
+          "label": "Решение и оценяване, № 4.6, с. 1, решения за 4. клас",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a7d44b0059d9e330c9a88f64475286d3daa83d24b73a145585a01eacddb0d24b"
+        }
+      ],
+      "presentation": {
+        "statement": "Намерете най-малкото число \\(A=\\overline{abcde\\ldots uz}\\), за което сумата от квадратите на цифрите му да е равна на 2008, т.е. a · a + b · b + c · c + d · d + e · e + … + u · u + z · z = 2008.",
+        "responseType": "written",
+        "images": [],
+        "answer": "8999999999999999999999999",
+        "solution": "Търсим число с възможно най-малък брой цифри. Най-големият квадрат на цифра е 9² = 81. Понеже 2008 = 24 · 81 + 64, нужни са поне 25 цифри. При 25 цифри първата трябва да има квадрат поне 64, т.е. да е поне 8. С първа цифра 8 всички следващи 24 цифри трябва да са деветки."
+      }
+    },
+    {
+      "problemId": "RH-2008-ONLINE-5-04",
+      "paperId": "RH-2008-ONLINE-5",
+      "position": "4",
+      "number": "5.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2fa8bc98935d98c89fdd0e5f91492f9f1b405c2680d96ef7afecd787ad52c161"
+        },
+        {
+          "label": "Решение и оценяване, № 5.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "664ba84b4f2092f5f204caff1bb2aa9158c2e4b41bdb86591644bf8838cd3d6f"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-5-05",
+      "paperId": "RH-2008-ONLINE-5",
+      "position": "5",
+      "number": "5.5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2fa8bc98935d98c89fdd0e5f91492f9f1b405c2680d96ef7afecd787ad52c161"
+        },
+        {
+          "label": "Решение и оценяване, № 5.5, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/5%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "664ba84b4f2092f5f204caff1bb2aa9158c2e4b41bdb86591644bf8838cd3d6f"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-5-06",
+      "paperId": "RH-2008-ONLINE-5",
+      "position": "6",
+      "number": "5.6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.6, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2fa8bc98935d98c89fdd0e5f91492f9f1b405c2680d96ef7afecd787ad52c161"
+        },
+        {
+          "label": "Решение и оценяване, № 5.6, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/5%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "664ba84b4f2092f5f204caff1bb2aa9158c2e4b41bdb86591644bf8838cd3d6f"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-4-03",
+      "paperId": "RH-2008-ONLINE-6",
+      "position": "1",
+      "number": "6.1",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a33adb8f163b284b7292aea2a98f25598f69a6f3074e864d06d9607cf92b8091"
+        },
+        {
+          "label": "Решение и оценяване, № 4.3, с. 1, решения за 4. клас",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a7d44b0059d9e330c9a88f64475286d3daa83d24b73a145585a01eacddb0d24b"
+        }
+      ],
+      "presentation": {
+        "statement": "Ако велосипедист отиде от къщи до съседния град със скорост 10 км/час ще закъснее с 1 час. Ако велосипедистът се движи със скорост от 15 км/час до съседния град ще пристигне един час по-рано. С колко км/час трябва да се движи велосипедистът за да пристигне на време? Обосновете твърдението си.",
+        "responseType": "written",
+        "images": [],
+        "answer": "12 км/ч",
+        "solution": "За всеки 30 км с двете скорости са нужни съответно 3 и 2 часа. Разликата във времената е 2 часа, значи разстоянието е 60 км. При 10 км/ч пътят се изминава за 6 часа, а при 15 км/ч за 4 часа. Велосипедистът трябва да пристигне за 5 часа със скорост 60 : 5 = 12 км/ч."
+      }
+    },
+    {
+      "problemId": "RH-2008-ONLINE-6-02",
+      "paperId": "RH-2008-ONLINE-6",
+      "position": "2",
+      "number": "6.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a33adb8f163b284b7292aea2a98f25598f69a6f3074e864d06d9607cf92b8091"
+        },
+        {
+          "label": "Решение и оценяване, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "86ea1f705be47964b2263029b23b4bc65adcb502087b9ec10fe36fb079c8de6c"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-6-03",
+      "paperId": "RH-2008-ONLINE-6",
+      "position": "3",
+      "number": "6.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a33adb8f163b284b7292aea2a98f25598f69a6f3074e864d06d9607cf92b8091"
+        },
+        {
+          "label": "Решение и оценяване, № 6.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "86ea1f705be47964b2263029b23b4bc65adcb502087b9ec10fe36fb079c8de6c"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-6-04",
+      "paperId": "RH-2008-ONLINE-6",
+      "position": "4",
+      "number": "6.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a33adb8f163b284b7292aea2a98f25598f69a6f3074e864d06d9607cf92b8091"
+        },
+        {
+          "label": "Решение и оценяване, № 6.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "86ea1f705be47964b2263029b23b4bc65adcb502087b9ec10fe36fb079c8de6c"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-5-05",
+      "paperId": "RH-2008-ONLINE-6",
+      "position": "5",
+      "number": "6.5",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a33adb8f163b284b7292aea2a98f25598f69a6f3074e864d06d9607cf92b8091"
+        },
+        {
+          "label": "Решение и оценяване, № 5.5, с. 2, решения за 5. клас",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/5%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "664ba84b4f2092f5f204caff1bb2aa9158c2e4b41bdb86591644bf8838cd3d6f"
+        }
+      ],
+      "presentation": {
+        "statement": "Намерете всички правоъгълници с дължини на страните цели числа, на които обиколката е равна на лицето.",
+        "responseType": "written",
+        "images": [],
+        "answer": "(3, 6), (4, 4) и (6, 3)",
+        "solution": "Нека страните са a и b. От ab = 2(a + b) следва 1/a + 1/b = 1/2. При a = b получаваме (4, 4). Ако a > b, то 2/b > 1/2 и 1/b < 1/2, така че 2 < b < 4. Получаваме b = 3 и a = 6. Включваме и разменените страни."
+      }
+    },
+    {
+      "problemId": "RH-2008-ONLINE-6-06",
+      "paperId": "RH-2008-ONLINE-6",
+      "position": "6",
+      "number": "6.6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.6, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a33adb8f163b284b7292aea2a98f25598f69a6f3074e864d06d9607cf92b8091"
+        },
+        {
+          "label": "Решение и оценяване, № 6.6, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "86ea1f705be47964b2263029b23b4bc65adcb502087b9ec10fe36fb079c8de6c"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-6-07",
+      "paperId": "RH-2008-ONLINE-6",
+      "position": "7",
+      "number": "6.7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.7, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a33adb8f163b284b7292aea2a98f25598f69a6f3074e864d06d9607cf92b8091"
+        },
+        {
+          "label": "Решение и оценяване, № 6.7, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "86ea1f705be47964b2263029b23b4bc65adcb502087b9ec10fe36fb079c8de6c"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-7-01",
+      "paperId": "RH-2008-ONLINE-7",
+      "position": "1",
+      "number": "7.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "551143c1c2b17e9020c548bd38806187d7175172baa9ae899ed6f65234a58a43"
+        },
+        {
+          "label": "Решение и оценяване, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "488f03de260d677edfa14220ef002d293162d9bea870cb93ffddf82dfc2d0f84"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-6-02",
+      "paperId": "RH-2008-ONLINE-7",
+      "position": "2",
+      "number": "7.2",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "551143c1c2b17e9020c548bd38806187d7175172baa9ae899ed6f65234a58a43"
+        },
+        {
+          "label": "Решение и оценяване, № 6.2, с. 1, решения за 6. клас",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "86ea1f705be47964b2263029b23b4bc65adcb502087b9ec10fe36fb079c8de6c"
+        }
+      ],
+      "presentation": {
+        "statement": "Може ли да напишем числата 1, 2, 3, 4, 5, …, 15, 16 в някакъв ред, че сумата на всеки четири последователни числа да се дели на 3?",
+        "responseType": "written",
+        "images": [],
+        "answer": "Не",
+        "solution": "Разделяме редицата на четири последователни групи по четири числа. Ако всеки от четирите сбора се делеше на 3, то и общият сбор 1 + 2 + … + 16 = 8 · 17 = 136 щеше да се дели на 3, което не е вярно."
+      }
+    },
+    {
+      "problemId": "RH-2008-ONLINE-6-04",
+      "paperId": "RH-2008-ONLINE-7",
+      "position": "3",
+      "number": "7.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "551143c1c2b17e9020c548bd38806187d7175172baa9ae899ed6f65234a58a43"
+        },
+        {
+          "label": "Решение и оценяване, № 6.4, с. 1, решения за 6. клас",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "86ea1f705be47964b2263029b23b4bc65adcb502087b9ec10fe36fb079c8de6c"
+        }
+      ],
+      "presentation": {
+        "statement": "Учителката написала три положителни числа на дъската и Петър трябвало да намали първото с 3%, да намали второто с 4%, а третото да увеличи с 5%. След пресмятане Петър получил същите три числа (в друг ред), които му дала учителката. Вярно ли е смятал Петър?",
+        "responseType": "written",
+        "images": [],
+        "answer": "Не",
+        "solution": "Ако трите числа само се разместят, произведението им ще се запази. За числа 100a, 100b, 100c това би означавало 100a · 100b · 100c = 97a · 96b · 105c. След съкращаване получаваме 100³ = 97 · 96 · 105, което е невъзможно."
+      }
+    },
+    {
+      "problemId": "RH-2008-ONLINE-6-06",
+      "paperId": "RH-2008-ONLINE-7",
+      "position": "4",
+      "number": "7.4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "551143c1c2b17e9020c548bd38806187d7175172baa9ae899ed6f65234a58a43"
+        },
+        {
+          "label": "Решение и оценяване, № 6.6, с. 1, решения за 6. клас",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "86ea1f705be47964b2263029b23b4bc65adcb502087b9ec10fe36fb079c8de6c"
+        }
+      ],
+      "presentation": {
+        "statement": "Ако a, b и c са цели положителни числа, да се докаже неравенството \\(\\frac{a}{b+c}+\\frac{b}{c+a}+\\frac{c}{b+a}\\ge\\frac{3}{2}\\).",
+        "responseType": "written",
+        "images": [],
+        "answer": "Неравенството е вярно.",
+        "solution": "Нека a ≥ b ≥ c. Поставяме x = 1/(b + c), y = 1/(c + a), z = 1/(a + b). Тогава x ≥ y ≥ z и сборът \\((a-b)(x-y)+(b-c)(y-z)+(a-c)(x-z)\\) е неотрицателен. След разкриване на скобите \\(2(ax+by+cz)\\ge (b+c)x+(c+a)y+(a+b)z=3\\). Делим на 2 и получаваме исканото неравенство."
+      }
+    },
+    {
+      "problemId": "RH-2008-ONLINE-7-05",
+      "paperId": "RH-2008-ONLINE-7",
+      "position": "5",
+      "number": "7.5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "551143c1c2b17e9020c548bd38806187d7175172baa9ae899ed6f65234a58a43"
+        },
+        {
+          "label": "Решение и оценяване, № 7.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "488f03de260d677edfa14220ef002d293162d9bea870cb93ffddf82dfc2d0f84"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-7-06",
+      "paperId": "RH-2008-ONLINE-7",
+      "position": "6",
+      "number": "7.6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.6, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "551143c1c2b17e9020c548bd38806187d7175172baa9ae899ed6f65234a58a43"
+        },
+        {
+          "label": "Решение и оценяване, № 7.6, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "488f03de260d677edfa14220ef002d293162d9bea870cb93ffddf82dfc2d0f84"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2008-ONLINE-7-07",
+      "paperId": "RH-2008-ONLINE-7",
+      "position": "7",
+      "number": "7.7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.7, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "551143c1c2b17e9020c548bd38806187d7175172baa9ae899ed6f65234a58a43"
+        },
+        {
+          "label": "Решение и оценяване, № 7.7, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2008/7%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "488f03de260d677edfa14220ef002d293162d9bea870cb93ffddf82dfc2d0f84"
+        }
+      ]
+    }
+  ]
+}

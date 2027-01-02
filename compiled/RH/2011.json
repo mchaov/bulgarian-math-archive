@@ -1,0 +1,1057 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "RH",
+  "year": 2011,
+  "problems": [
+    {
+      "id": "RH-2011-MAIN-4-01",
+      "title": "Седем ябълки за дванадесет деца",
+      "type": "fractions",
+      "topic": "Дроби, отношения и проценти – седем ябълки за дванадесет деца",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": true,
+      "statement": "Разделете 7 ябълки по равно на 12 деца, като имате право да режете една ябълка на не повече от 4 части.",
+      "responseType": "written",
+      "images": [],
+      "answer": "По една трета и една четвърт ябълка на дете.",
+      "solution": "Разделяме три от ябълките на по четири равни части и получаваме 12 четвъртинки. Останалите четири ябълки режем на по три равни части и получаваме 12 третинки. На всяко дете даваме по една третинка и по една четвъртинка."
+    },
+    {
+      "id": "RH-2011-MAIN-4-02",
+      "title": "Светлинни сигнали на фар",
+      "type": "patterns",
+      "topic": "Редици и закономерности – светлинни сигнали на фар",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": true,
+      "statement": "На диаграмата виждате как светлината на един крайбрежен фар примигва, редувайки се с периоди на тъмнина.\nКолко общо секунди светлина излъчва фарът в продължение на една минута, ако този модел на светлина и тъмнина се редува непрекъснато?\nНаправете модел (в същия вид таблица) на светлинните сигнали на фар, който излъчва светлина 30 секунди в рамките на една минута.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2011-MAIN-4-02.png",
+          "role": "question",
+          "width": 681,
+          "height": 200,
+          "alt": "За пет секунди фарът е тъмен през първите две и четвъртата секунда. През третата и петата свети. Показани са два периода."
+        },
+        {
+          "assetId": "RH-2011-MAIN-4-02-2.png",
+          "role": "solution",
+          "width": 791,
+          "height": 204,
+          "alt": "Модел с два периода от по три секунди тъмнина, последвани от три секунди светлина."
+        }
+      ],
+      "answer": "24 секунди. За 30 секунди светлина може да се редуват 3 секунди тъмнина и 3 секунди светлина.",
+      "solution": "Моделът се повтаря през 5 секунди и във всеки период фарът свети 2 секунди. За една минута има 60 : 5 = 12 периода и 12 · 2 = 24 секунди светлина. Във втория модел фарът първо е тъмен 3 секунди, после свети 3 секунди. В минута се събират 10 такива периода с общо 30 секунди светлина.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2011-MAIN-4-02-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2011-MAIN-4-03",
+      "title": "Четири различни многоъгълника от триъгълник",
+      "type": "geometry",
+      "topic": "Разрязване, покриване и сгъване – четири различни многоъгълника от триъгълник",
+      "problemTypes": [
+        "C4"
+      ],
+      "isWordProblem": false,
+      "statement": "Нарежете с ножица (с прави линии) триъгълник на четири парчета, които да са триъгълник, четириъгълник, петоъгълник и шестоъгълник.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2011-MAIN-4-03.png",
+          "role": "solution",
+          "width": 896,
+          "height": 230,
+          "alt": "Две разрязвания на триъгълник на четири многоъгълника. Отляво всички части са изпъкнали, отдясно шестоъгълникът е неизпъкнал."
+        }
+      ],
+      "answer": "Два възможни начина са показани на чертежа.",
+      "solution": "На първия чертеж вътрешният триъгълник и отсечките от върховете му до страните на големия триъгълник дават четири части с 3, 4, 5 и 6 страни. И трите многоъгълника около вътрешния триъгълник са изпъкнали. На втория чертеж два прави разреза отделят триъгълник и четириъгълник вляво. Останалата част се разделя по начупената линия на петоъгълник и неизпъкнал шестоъгълник.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2011-MAIN-4-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2011-MAIN-4-04",
+      "title": "Разговори по телефона във влака",
+      "type": "time",
+      "topic": "Дроби, отношения и проценти – разговори по телефона във влака",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": true,
+      "statement": "Ако Петя говори непрекъснато по мобилния си телефон, батерията на телефона свършва за 6 часа, ако Петя не говори по мобилния си телефон, батерията му свършва за 12 часа. Намерете колко време Петя е пътувала във влака, ако половината време от пътуването е говорила по телефона си, а другата половина от времето е говорила с пътниците от купето (в началото на пътуването батерията е била заредена, а в края е била изхабена).",
+      "responseType": "written",
+      "images": [],
+      "answer": "8 часа",
+      "solution": "За 12 часа разговори по телефона Петя би изхабила две батерии, а за 12 часа без такива разговори една батерия. Така за 24 часа, разделени поравно между двата режима, се изхабяват три батерии. Една стига за 24 : 3 = 8 часа."
+    },
+    {
+      "id": "RH-2011-MAIN-4-05",
+      "title": "Четири котета на пощенска теглилка",
+      "type": "logic",
+      "topic": "Логически изводи – четири котета на пощенска теглилка",
+      "problemTypes": [
+        "B4"
+      ],
+      "isWordProblem": true,
+      "statement": "Четири котета се качили на пощенска теглилка, но не виждали от там стрелката и скалата. Най-умното коте скочило на земята, погледнало скалата, казало „Вие трите котета тежите общо 4 килограма” и се върнало при другите котета в теглилката. Второто коте скочило на земята, погледнало скалата, казало „Вие трите котета тежите общо 3 килограма” и се върнало при другите котета в теглилката. Третото коте скочило на земята, погледнало скалата, казало „Вие трите котета тежите общо 7 килограма” и се върнало при другите котета в теглилката. Тогава четвъртото коте казало „Някой от вас е сгрешил, приятели”. Вярно ли е това?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да, някое от първите три котета е сгрешило.",
+      "solution": "Нека теглата в килограми са К₁, К₂, К₃ и К₄. Според първите две котета К₂ + К₃ + К₄ = 4 и К₁ + К₃ + К₄ = 3. Сборът на тези две тегления е 7 и е строго по-голям от К₁ + К₂ + К₄, защото включва допълнително 2К₃ + К₄. Затова третото твърдение К₁ + К₂ + К₄ = 7 не може да е вярно заедно с другите две."
+    },
+    {
+      "id": "RH-2011-MAIN-5-02",
+      "title": "Вложена дроб с три неизвестни",
+      "type": "fractions",
+      "topic": "Уравнения и неравенства – вложена дроб с три неизвестни",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете целите положителни числа x, y, z, за които се изпълнява равенството \\(x+\\frac{1}{y+\\frac1z}=\\frac{10}{7}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "x = 1, y = 2, z = 3",
+      "solution": "Имаме \\(\\frac{10}{7}=1+\\frac37=1+\\frac1{7/3}=1+\\frac1{2+\\frac13}\\). Дробта, прибавена към x, е по-малка от 1, така че x = 1. От \\(y+\\frac1z=\\frac73\\) получаваме y = 2 и z = 3."
+    },
+    {
+      "id": "RH-2011-MAIN-5-06",
+      "title": "Винетки с три цени",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – винетки с три цени",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "На бензиностанция продават винетки от 10, 15 и 20 лева на обща стойност 500 лева. Ако общо винетките са 30 на брой, покажете, че винетките от 20 лв. са повече от винетките от 10 лв.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Винетките от 20 лв. са повече.",
+      "solution": "Заменяме по една винетка от 10 и една от 20 лева с две от 15 лева. Броят, стойността и разликата между броевете на най-скъпите и най-евтините се запазват. Ако първо или едновременно свършат винетките от 20 лева, всички останали ще струват най-много 15 лева всяка. Общата стойност ще е най-много 30 · 15 = 450 лева, което е невъзможно. Следователно първо свършват винетките от 10 лева."
+    },
+    {
+      "id": "RH-2011-MAIN-6-01",
+      "title": "Площ на маска на клоун",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – площ на маска на клоун",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се пресметне площта на маската на клоуна (затъмнената част на чертежа), като се има предвид, че всяко квадратче е със страна 1 см.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2011-MAIN-6-01.png",
+          "role": "question",
+          "width": 230,
+          "height": 233,
+          "alt": "Кръг върху квадратна мрежа 8×8 с незатъмнени полукръгли очи и уста и кръгъл нос."
+        }
+      ],
+      "answer": "12π см²",
+      "solution": "Целият кръг има радиус 4 см и лице 16π см². Очите са два полукръга с радиус 1 см, носът е кръг с радиус 1 см, а устата е полукръг с радиус 2 см. Лицето на маската е 16π − π − π − 2π = 12π см²."
+    },
+    {
+      "id": "RH-2011-MAIN-6-02",
+      "title": "Майстор и ученик",
+      "type": "fractions",
+      "topic": "Дроби, отношения и проценти – майстор и ученик",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": true,
+      "statement": "Майсторът свършва цялата работа за 6 дни, а заедно с ученика си – за 5 дни. За колко дни ученикът сам ще свърши цялата работа?",
+      "responseType": "written",
+      "images": [],
+      "answer": "30 дни",
+      "solution": "За ден майсторът извършва 1/6 от работата, а заедно с ученика 1/5. Сам ученикът за ден извършва 1/5 − 1/6 = 1/30 от работата. Ще я свърши за 30 дни."
+    },
+    {
+      "id": "RH-2011-MAIN-6-03",
+      "title": "Височини на цилиндър и конус",
+      "type": "geometry",
+      "topic": "Стереометрия – височини на цилиндър и конус",
+      "problemTypes": [
+        "C8"
+      ],
+      "isWordProblem": false,
+      "statement": "Цилиндър и конус имат равни обеми и радиусът на основата на цилиндъра е два пъти по-голям от радиуса на основата на конуса. Колко пъти височината на конуса е по-голяма от височината на цилиндъра?",
+      "responseType": "written",
+      "images": [],
+      "answer": "12 пъти",
+      "solution": "При радиус R и височина H обемът на конуса е πR²H/3. При радиус 2R и височина h обемът на цилиндъра е 4πR²h. Приравняваме и получаваме H/3 = 4h, тоест H = 12h."
+    },
+    {
+      "id": "RH-2011-MAIN-6-04",
+      "title": "Произведение с число с обърнати цифри",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – произведение с число с обърнати цифри",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Ако умножим естественото трицифрено число n с числото, записано със същите цифри, но в обратен ред, се получава шестцифрено число, завършващо на две нули. Да се намерят всички числа n с това свойство.",
+      "responseType": "written",
+      "images": [],
+      "answer": "425, 524, 825, 528, 275, 572, 675, 576",
+      "solution": "Нека числото с обърнати цифри е m. За да е произведението шестцифрено, n не завършва на нула, а m също не завършва на нула. За делимост на 100 едното число трябва да се дели на 25, а другото на 4. Първото завършва на 25 или 75, затова другото започва с 52 или 57. Възможните кратни на 4 са 524, 528, 572 и 576. След обръщане получаваме 425, 825, 275 и 675. И четирите произведения са шестцифрени и всеки множител може да е n."
+    },
+    {
+      "id": "RH-2011-MAIN-6-05",
+      "title": "Сбор в магически квадрат",
+      "type": "logic",
+      "topic": "Числови пирамиди и таблици – сбор в магически квадрат",
+      "problemTypes": [
+        "B2",
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "В клетките на квадратна таблица 3×3 са разположени 9 цели числа по такъв начин, че се получава „магически квадрат”, т.е. сборът на числата, стоящи във всеки ред, във всеки стълб и във всеки от двата диагонала, е едно и също число S. Да се докаже, че S се дели на 3.",
+      "responseType": "written",
+      "images": [],
+      "answer": "S е три пъти числото в центъра и се дели на 3.",
+      "solution": "Сборът на всички девет числа е 3S. Нека b е централното число. Събираме втория ред, втория стълб и двата диагонала. Получаваме 4S, но така сме преброили всички числа по веднъж, а централното още три пъти. Следователно 4S = 3S + 3b и S = 3b."
+    },
+    {
+      "id": "RH-2011-MAIN-6-06",
+      "title": "Събиране на шестнадесет топки в една кутия",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – събиране на шестнадесет топки в една кутия",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "В няколко кутии са поставени по произволен начин 16 топки. Позволена е следната операция: вземаме две кутии и от тази, в която има повече топки, пресипваме в другата още толкова топки, колкото е имало в нея. Ако в двете кутии е имало равен брой топки, просто пресипваме всички топки от едната кутия в другата. Да се докаже, че след краен брой такива операции можем да пресипем всички топки в една кутия.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2011-MAIN-6-06.png",
+          "role": "solution",
+          "width": 513,
+          "height": 190,
+          "alt": "Случаи с четири четворки, две четворки и една осмица или две осмици. Всяко кръгче е непразна кутия."
+        }
+      ],
+      "answer": "Винаги можем да съберем всички топки в една кутия.",
+      "solution": "Кутиите с нечетен брой топки са четен брой, защото сборът е 16. Разделяме ги по двойки и прилагаме операцията. Във всяка двойка по-малкият брой се удвоява, а от по-големия се изважда по-малкият. Така и двата стават четни. По същия начин сдвояваме кутиите с остатък 2 при деление на 4, които също са четен брой. След операцията всички бройки са кратни на 4. Обединяваме две четворки в осмица и две осмици в една кутия с 16 топки. Ако останат 4 и 12, едно пресипване дава две осмици.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2011-MAIN-6-06.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2011-MAIN-7-01",
+      "title": "Израз при сбор единица",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – израз при сбор единица",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Ако за числата a и b е изпълнено a + b = 1, да се пресметне стойността на израза a³ + b³ − a²b − ab² − (a − b)².",
+      "responseType": "written",
+      "images": [],
+      "answer": "0",
+      "solution": "Разлагаме сбора на кубовете и изнасяме ab. Получаваме (a + b)(a² − ab + b²) − ab(a + b) − (a − b)². При a + b = 1 това е a² − 2ab + b² − (a − b)² = 0."
+    },
+    {
+      "id": "RH-2011-MAIN-7-03",
+      "title": "Равностранен триъгълник върху бедрото",
+      "type": "geometry",
+      "topic": "Планиметрия – равностранен триъгълник върху бедрото",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Триъгълникът ABC е равнобедрен (AC = BC) и върху бедрото BC, външно за △ABC, е построен равностранен △BCD. Да се намери мярката на ∠ABC, ако ∠CAD = 40°.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2011-MAIN-7-03.png",
+          "role": "solution",
+          "width": 1388,
+          "height": 401,
+          "alt": "Условие и решение с чертеж на триъгълници ABC и BCD с обща страна BC и начертана отсечка AD. Отбелязани са ъгли 40° при A и D и 60° при C."
+        }
+      ],
+      "answer": "70°",
+      "solution": "Имаме CD = CB = CA, така че △ADC е равнобедрен и ∠ADC = ∠CAD = 40°. Значи ∠ACD = 100°. Изваждаме ∠BCD = 60° и получаваме ∠ACB = 40°. Равните ъгли при основата AB са по (180° − 40°) : 2 = 70°.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2011-MAIN-7-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2011-MAIN-7-04",
+      "title": "Сбор от реципрочни квадрати",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – сбор от реципрочни квадрати",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички естествени числа a, b, c, d, които удовлетворяват равенството \\(\\frac1{a^2}+\\frac1{b^2}+\\frac1{c^2}+\\frac1{d^2}=1\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "a = b = c = d = 2",
+      "solution": "Нито едно от числата не е 1, защото останалите събираеми са положителни. Ако поне едно е не по-малко от 3, сборът е най-много 1/9 + 1/4 + 1/4 + 1/4 = 31/36 < 1. Затова всички числа са 2 и тогава сборът действително е 1."
+    },
+    {
+      "id": "RH-2011-MAIN-7-05",
+      "title": "Две пресечни точки на ъглополовящи",
+      "type": "geometry",
+      "topic": "Планиметрия – две пресечни точки на ъглополовящи",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABC е правоъгълен триъгълник, CD е височината към хипотенузата AB (D ∈ AB), J е пресечната точка на ъглополовящите на ∠ADC и ∠ACD, а K е пресечната точка на ъглополовящите на ∠BDC и ∠BCD. Нека правата JK пресича катетите AC и BC съответно в точките M и N. Да се докаже, че триъгълникът CMN е равнобедрен и да се пресметне лицето му, ако CD = 2 см.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2011-MAIN-7-05.png",
+          "role": "solution",
+          "width": 512,
+          "height": 258,
+          "alt": "В правоъгълния триъгълник ABC са начертани височината CD и правата през J и K. Отбелязани са равните отсечки CM, CD и CN."
+        }
+      ],
+      "answer": "CM = CN = CD и лицето на CMN е 2 см².",
+      "solution": "Избираме M₁ и N₁ върху AC и BC с CM₁ = CN₁ = CD. Ъглите при основата M₁N₁ на равнобедрения правоъгълен триъгълник са по 45°. Нека M₁N₁ пресича ъглополовящите на ∠ACD и ∠BCD в J₁ и K₁. Триъгълниците CM₁J₁ и CDJ₁ са еднакви по две страни и ъгъла между тях. Следователно ∠CDJ₁ = ∠CM₁J₁ = 45° и DJ₁ разполовява ∠ADC. Значи J₁ съвпада с J. По същия начин K₁ съвпада с K. Получаваме M = M₁ и N = N₁, така че CM = CN = CD и лицето е CD²/2 = 2 см².",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2011-MAIN-7-05.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "RH-2011-MAIN-4-01",
+      "paperId": "RH-2011-MAIN-4",
+      "position": "1",
+      "number": "4.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6c7934c927f01887e72ff4b2d144b7d6f8c5c60040acae49ba8097a59077e0c9"
+        },
+        {
+          "label": "Решение и оценяване, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cb3d20c360ebb4b81d28750e8a61944cf4206b472f5af99c62c4f4b892884fa1"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2011-MAIN-4-02",
+      "paperId": "RH-2011-MAIN-4",
+      "position": "2",
+      "number": "4.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6c7934c927f01887e72ff4b2d144b7d6f8c5c60040acae49ba8097a59077e0c9"
+        },
+        {
+          "label": "Решение и оценяване, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cb3d20c360ebb4b81d28750e8a61944cf4206b472f5af99c62c4f4b892884fa1"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2011-MAIN-4-03",
+      "paperId": "RH-2011-MAIN-4",
+      "position": "3",
+      "number": "4.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6c7934c927f01887e72ff4b2d144b7d6f8c5c60040acae49ba8097a59077e0c9"
+        },
+        {
+          "label": "Решение и оценяване, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cb3d20c360ebb4b81d28750e8a61944cf4206b472f5af99c62c4f4b892884fa1"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2011-MAIN-4-04",
+      "paperId": "RH-2011-MAIN-4",
+      "position": "4",
+      "number": "4.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6c7934c927f01887e72ff4b2d144b7d6f8c5c60040acae49ba8097a59077e0c9"
+        },
+        {
+          "label": "Решение и оценяване, № 4.4, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/4%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cb3d20c360ebb4b81d28750e8a61944cf4206b472f5af99c62c4f4b892884fa1"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2011-MAIN-4-05",
+      "paperId": "RH-2011-MAIN-4",
+      "position": "5",
+      "number": "4.5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6c7934c927f01887e72ff4b2d144b7d6f8c5c60040acae49ba8097a59077e0c9"
+        },
+        {
+          "label": "Решение и оценяване, № 4.5, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/4%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "cb3d20c360ebb4b81d28750e8a61944cf4206b472f5af99c62c4f4b892884fa1"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2011-MAIN-4-01",
+      "paperId": "RH-2011-MAIN-5",
+      "position": "1",
+      "number": "5.1",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7376e13477b1e55c7e69b37e350f644b50d64f8829587073699da80b572c8a02"
+        },
+        {
+          "label": "Решение и оценяване, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b5c4b9110d473b8216a3da6bee799982a293bce08bc3031b568a3232f42929bd"
+        }
+      ],
+      "presentation": {
+        "statement": "Разделете 7 ябълки по равно на 12 деца, като имате право да режете една ябълка на не повече от 4 части.",
+        "responseType": "written",
+        "images": [],
+        "answer": "По една трета и една четвърт ябълка на дете.",
+        "solution": "Разделяме три от ябълките на по четири равни части и получаваме 12 четвъртинки. Останалите четири ябълки режем на по три равни части и получаваме 12 третинки. На всяко дете даваме по една третинка и по една четвъртинка."
+      }
+    },
+    {
+      "problemId": "RH-2011-MAIN-5-02",
+      "paperId": "RH-2011-MAIN-5",
+      "position": "2",
+      "number": "5.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7376e13477b1e55c7e69b37e350f644b50d64f8829587073699da80b572c8a02"
+        },
+        {
+          "label": "Решение и оценяване, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b5c4b9110d473b8216a3da6bee799982a293bce08bc3031b568a3232f42929bd"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2011-MAIN-4-04",
+      "paperId": "RH-2011-MAIN-5",
+      "position": "3",
+      "number": "5.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7376e13477b1e55c7e69b37e350f644b50d64f8829587073699da80b572c8a02"
+        },
+        {
+          "label": "Решение и оценяване, № 5.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b5c4b9110d473b8216a3da6bee799982a293bce08bc3031b568a3232f42929bd"
+        }
+      ],
+      "presentation": {
+        "statement": "Ако Петя говори непрекъснато по мобилния си телефон, батерията на телефона свършва за 6 часа, ако Петя не говори по мобилния си телефон, батерията му свършва за 12 часа. Намерете колко време Петя е пътувала във влака, ако половината време от пътуването е говорила по телефона си, а другата половина от времето е говорила с пътниците от купето (в началото на пътуването батерията е била заредена, а в края е била изхабена).",
+        "responseType": "written",
+        "images": [],
+        "answer": "8 часа",
+        "solution": "За 12 часа разговори по телефона Петя би изхабила две батерии, а за 12 часа без такива разговори една батерия. Така за 24 часа, разделени поравно между двата режима, се изхабяват три батерии. Една стига за 24 : 3 = 8 часа."
+      }
+    },
+    {
+      "problemId": "RH-2011-MAIN-4-03",
+      "paperId": "RH-2011-MAIN-5",
+      "position": "4",
+      "number": "5.4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7376e13477b1e55c7e69b37e350f644b50d64f8829587073699da80b572c8a02"
+        },
+        {
+          "label": "Решение и оценяване, № 5.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b5c4b9110d473b8216a3da6bee799982a293bce08bc3031b568a3232f42929bd"
+        }
+      ],
+      "presentation": {
+        "statement": "Нарежете с ножица (с прави линии) триъгълник на четири парчета, които да са триъгълник, четириъгълник, петоъгълник и шестоъгълник.",
+        "responseType": "written",
+        "images": [
+          {
+            "assetId": "RH-2011-MAIN-5-04.png",
+            "role": "solution",
+            "width": 887,
+            "height": 231,
+            "alt": "Две разрязвания на триъгълник на четири многоъгълника. Отляво всички части са изпъкнали, отдясно шестоъгълникът е неизпъкнал."
+          }
+        ],
+        "answer": "Два възможни начина са показани на чертежа.",
+        "solution": "На първия чертеж вътрешният триъгълник и отсечките от върховете му до страните на големия триъгълник дават четири части с 3, 4, 5 и 6 страни. И трите многоъгълника около вътрешния триъгълник са изпъкнали. На втория чертеж два прави разреза отделят триъгълник и четириъгълник вляво. Останалата част се разделя по начупената линия на петоъгълник и неизпъкнал шестоъгълник.",
+        "solutionSteps": [
+          {
+            "step": 1,
+            "images": [
+              "RH-2011-MAIN-5-04.png"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "RH-2011-MAIN-4-05",
+      "paperId": "RH-2011-MAIN-5",
+      "position": "5",
+      "number": "5.5",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "7376e13477b1e55c7e69b37e350f644b50d64f8829587073699da80b572c8a02"
+        },
+        {
+          "label": "Решение и оценяване, № 5.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b5c4b9110d473b8216a3da6bee799982a293bce08bc3031b568a3232f42929bd"
+        }
+      ],
+      "presentation": {
+        "statement": "Четири котета се качили на пощенска теглилка, но не виждали от там стрелката и скалата. Най-умното коте скочило на земята, погледнало скалата, казало „Вие трите котета тежите общо 4 килограма” и се върнало при другите котета в теглилката. Второто коте скочило на земята, погледнало скалата, казало „Вие трите котета тежите общо 3 килограма” и се върнало при другите котета в теглилката. Третото коте скочило на земята, погледнало скалата, казало „Вие трите котета тежите общо 7 килограма” и се върнало при другите котета в теглилката. Тогава четвъртото коте казало „Някой от вас е сгрешил, приятели”. Вярно ли е това?",
+        "responseType": "written",
+        "images": [],
+        "answer": "Да, някое от първите три котета е сгрешило.",
+        "solution": "Нека теглата в килограми са К₁, К₂, К₃ и К₄. Според първите две котета К₂ + К₃ + К₄ = 4 и К₁ + К₃ + К₄ = 3. Сборът на тези две тегления е 7 и е строго по-голям от К₁ + К₂ + К₄, защото включва допълнително 2К₃ + К₄. Затова третото твърдение К₁ + К₂ + К₄ = 7 не може да е вярно заедно с другите две."
+      }
+    },
+    {
+      "problemId": "RH-2011-MAIN-5-06",
+      "paperId": "RH-2011-MAIN-5",
+      "position": "6",
+      "number": "5.6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.6, с. 2 от решенията, след № 5.5.",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/5%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b5c4b9110d473b8216a3da6bee799982a293bce08bc3031b568a3232f42929bd"
+        },
+        {
+          "label": "Решение и оценяване, № 5.6, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/5%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b5c4b9110d473b8216a3da6bee799982a293bce08bc3031b568a3232f42929bd"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2011-MAIN-6-01",
+      "paperId": "RH-2011-MAIN-6",
+      "position": "1",
+      "number": "6.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e28cc866f8ea286c836fcc949a9e50d2231997ec548028903fd99accd2d2bd88"
+        },
+        {
+          "label": "Решение и оценяване, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5c381e65600b5bc3a4683917ad5a9399fb0fa52c15768585d5fa82836a55286f"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2011-MAIN-6-02",
+      "paperId": "RH-2011-MAIN-6",
+      "position": "2",
+      "number": "6.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e28cc866f8ea286c836fcc949a9e50d2231997ec548028903fd99accd2d2bd88"
+        },
+        {
+          "label": "Решение и оценяване, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5c381e65600b5bc3a4683917ad5a9399fb0fa52c15768585d5fa82836a55286f"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2011-MAIN-6-03",
+      "paperId": "RH-2011-MAIN-6",
+      "position": "3",
+      "number": "6.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e28cc866f8ea286c836fcc949a9e50d2231997ec548028903fd99accd2d2bd88"
+        },
+        {
+          "label": "Решение и оценяване, № 6.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5c381e65600b5bc3a4683917ad5a9399fb0fa52c15768585d5fa82836a55286f"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2011-MAIN-6-04",
+      "paperId": "RH-2011-MAIN-6",
+      "position": "4",
+      "number": "6.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e28cc866f8ea286c836fcc949a9e50d2231997ec548028903fd99accd2d2bd88"
+        },
+        {
+          "label": "Решение и оценяване, № 6.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5c381e65600b5bc3a4683917ad5a9399fb0fa52c15768585d5fa82836a55286f"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2011-MAIN-6-05",
+      "paperId": "RH-2011-MAIN-6",
+      "position": "5",
+      "number": "6.5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e28cc866f8ea286c836fcc949a9e50d2231997ec548028903fd99accd2d2bd88"
+        },
+        {
+          "label": "Решение и оценяване, № 6.5, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5c381e65600b5bc3a4683917ad5a9399fb0fa52c15768585d5fa82836a55286f"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2011-MAIN-6-06",
+      "paperId": "RH-2011-MAIN-6",
+      "position": "6",
+      "number": "6.6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.6, с. 2 от решенията, след № 6.5.",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/6%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5c381e65600b5bc3a4683917ad5a9399fb0fa52c15768585d5fa82836a55286f"
+        },
+        {
+          "label": "Решение и оценяване, № 6.6, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/6%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5c381e65600b5bc3a4683917ad5a9399fb0fa52c15768585d5fa82836a55286f"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2011-MAIN-7-01",
+      "paperId": "RH-2011-MAIN-7",
+      "position": "1",
+      "number": "7.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "615b346129287dec855f9588f042e697053fd66368b306420a6a66148658265c"
+        },
+        {
+          "label": "Решение и оценяване, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f68c0dc640afe5b93534eea3dafcd9f9a3cc15218007d11cd15651c6ca7c3f0c"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2011-MAIN-6-02",
+      "paperId": "RH-2011-MAIN-7",
+      "position": "2",
+      "number": "7.2",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "615b346129287dec855f9588f042e697053fd66368b306420a6a66148658265c"
+        },
+        {
+          "label": "Решение и оценяване, № 7.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f68c0dc640afe5b93534eea3dafcd9f9a3cc15218007d11cd15651c6ca7c3f0c"
+        }
+      ],
+      "presentation": {
+        "statement": "Майсторът свършва цялата работа за 6 дни, а заедно с ученика си – за 5 дни. За колко дни ученикът сам ще свърши цялата работа?",
+        "responseType": "written",
+        "images": [],
+        "answer": "30 дни",
+        "solution": "За ден майсторът извършва 1/6 от работата, а заедно с ученика 1/5. Сам ученикът за ден извършва 1/5 − 1/6 = 1/30 от работата. Ще я свърши за 30 дни."
+      }
+    },
+    {
+      "problemId": "RH-2011-MAIN-7-03",
+      "paperId": "RH-2011-MAIN-7",
+      "position": "3",
+      "number": "7.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "615b346129287dec855f9588f042e697053fd66368b306420a6a66148658265c"
+        },
+        {
+          "label": "Решение и оценяване, № 7.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f68c0dc640afe5b93534eea3dafcd9f9a3cc15218007d11cd15651c6ca7c3f0c"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2011-MAIN-7-04",
+      "paperId": "RH-2011-MAIN-7",
+      "position": "4",
+      "number": "7.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "615b346129287dec855f9588f042e697053fd66368b306420a6a66148658265c"
+        },
+        {
+          "label": "Решение и оценяване, № 7.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f68c0dc640afe5b93534eea3dafcd9f9a3cc15218007d11cd15651c6ca7c3f0c"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2011-MAIN-7-05",
+      "paperId": "RH-2011-MAIN-7",
+      "position": "5",
+      "number": "7.5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "615b346129287dec855f9588f042e697053fd66368b306420a6a66148658265c"
+        },
+        {
+          "label": "Решение и оценяване, № 7.5, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f68c0dc640afe5b93534eea3dafcd9f9a3cc15218007d11cd15651c6ca7c3f0c"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2011-MAIN-6-06",
+      "paperId": "RH-2011-MAIN-7",
+      "position": "6",
+      "number": "7.6",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.6, с. 2 от решенията, след № 7.5.",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/7%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f68c0dc640afe5b93534eea3dafcd9f9a3cc15218007d11cd15651c6ca7c3f0c"
+        },
+        {
+          "label": "Решение и оценяване, № 7.6, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2011/7%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f68c0dc640afe5b93534eea3dafcd9f9a3cc15218007d11cd15651c6ca7c3f0c"
+        }
+      ],
+      "presentation": {
+        "statement": "В няколко кутии са поставени по произволен начин 16 топки. Позволена е следната операция: вземаме две кутии и от тази, в която има повече топки, пресипваме в другата още толкова топки, колкото е имало в нея. Ако в двете кутии е имало равен брой топки, просто пресипваме всички топки от едната кутия в другата. Да се докаже, че след краен брой такива операции можем да пресипем всички топки в една кутия.",
+        "responseType": "written",
+        "images": [
+          {
+            "assetId": "RH-2011-MAIN-7-06.png",
+            "role": "solution",
+            "width": 521,
+            "height": 182,
+            "alt": "Случаи с четири четворки, две четворки и една осмица или две осмици. Всяко кръгче е непразна кутия."
+          }
+        ],
+        "answer": "Винаги можем да съберем всички топки в една кутия.",
+        "solution": "Кутиите с нечетен брой топки са четен брой, защото сборът е 16. Разделяме ги по двойки и прилагаме операцията. Във всяка двойка по-малкият брой се удвоява, а от по-големия се изважда по-малкият. Така и двата стават четни. По същия начин сдвояваме кутиите с остатък 2 при деление на 4, които също са четен брой. След операцията всички бройки са кратни на 4. Обединяваме две четворки в осмица и две осмици в една кутия с 16 топки. Ако останат 4 и 12, едно пресипване дава две осмици.",
+        "solutionSteps": [
+          {
+            "step": 1,
+            "images": [
+              "RH-2011-MAIN-7-06.png"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

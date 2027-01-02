@@ -1,0 +1,1259 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "RH",
+  "year": 2009,
+  "problems": [
+    {
+      "id": "RH-2009-MAIN-4-01",
+      "title": "Настигане на път за училище",
+      "type": "fractions",
+      "topic": "Дроби, отношения и проценти – настигане на път за училище",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": true,
+      "statement": "Евгений отива от вкъщи до училище за 30 минути, а сестра му Петя за 40 минути. Днес Петя е тръгнала 5 минути преди Евгений за училище. На каква част от пътя от дома до училище Евгений ще застигне Петя?",
+      "responseType": "written",
+      "images": [],
+      "answer": "На средата на пътя.",
+      "solution": "За целия път Евгений печели 40 − 30 = 10 минути спрямо Петя. За половината път той печели 5 минути. Точно толкова по-рано е тръгнала Петя, така че той ще я застигне на средата."
+    },
+    {
+      "id": "RH-2009-MAIN-4-02",
+      "title": "Кой казва истината",
+      "type": "logic",
+      "topic": "Логически изводи – кой казва истината",
+      "problemTypes": [
+        "B4"
+      ],
+      "isWordProblem": true,
+      "statement": "Учениците Асен, Борис и Васил (А, Б и В) или винаги лъжат, или винаги казват истината. Учителката по математика ги попитала: „Кой от вас лъже?“. Асен казал: „Борис лъже.“ Борис казал: „Асен лъже.“ Васил казал: „Те и двамата лъжат.“ Колко от учениците казват истината?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Един",
+      "solution": "Ако Асен казва истината, Борис лъже и Васил също лъже, защото твърди, че и двамата лъжат. Ако Асен лъже, Борис казва истината и Васил отново лъже. И в двата случая само един казва истината."
+    },
+    {
+      "id": "RH-2009-MAIN-4-03",
+      "title": "Купи сено за крави и кози",
+      "type": "logic",
+      "topic": "Пресмятане и сравняване – купи сено за крави и кози",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": true,
+      "statement": "Четири крави и три кози изяждат повече от 20 купи сено за една година. Ще стигнат ли 30 купи сено да изхраним за една година шест крави и пет кози?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не достигат.",
+      "solution": "Дванадесет крави и девет кози ще изядат повече от 3 · 20 = 60 купи за година. Още повече ще изядат дванадесет крави и десет кози. Затова шест крави и пет кози ще изядат повече от 30 купи."
+    },
+    {
+      "id": "RH-2009-MAIN-4-04",
+      "title": "Положение на най-малката цифра",
+      "type": "counting",
+      "topic": "Цифри и разряди – положение на най-малката цифра",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Кои 5-цифрени числа са повече на брой – тези 5-цифрени числа с най-малка първа цифра или тези 5-цифрени числа с най-малка трета цифра?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Повече са числата с най-малка трета цифра.",
+      "solution": "От всяко число с най-малка първа цифра преместваме първата цифра на трето място. Втората цифра не е нула, понеже първата е най-малка и не е нула. Полученото число е петцифрено с най-малка трета цифра и различни числа дават различни резултати. Но има и числа с най-малка трета цифра нула, например 11021, които не се получават така."
+    },
+    {
+      "id": "RH-2009-MAIN-4-05",
+      "title": "Десетцифрено кратно на седем",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – десетцифрено кратно на седем",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Има ли 10-цифрено число, написано с различни цифри, което да се дели на 7?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да, например 1054928637.",
+      "solution": "Избираме групи от една, две или три цифри, всяка от които образува число, кратно на 7. Подреждаме 105, 49, 28, 63 и 7 едно след друго. Използвани са всички цифри по веднъж и 1054928637 : 7 = 150704091."
+    },
+    {
+      "id": "RH-2009-MAIN-4-06",
+      "title": "Еднакви сборове в малките квадрати",
+      "type": "patterns",
+      "topic": "Числови пирамиди и таблици – еднакви сборове в малките квадрати",
+      "problemTypes": [
+        "B2"
+      ],
+      "isWordProblem": false,
+      "statement": "Може ли квадратна таблица с 25 квадратчета (5 × 5) да се попълни с 5 петици, с 5 четворки, с 5 тройки, с 5 двойки и с 5 единици, така че във всеки квадрат, съставен от 4 квадратчета (2 × 2) сумата от написаните числа да е една и съща?\nМоже ли квадратна таблица с 36 квадратчета (6 × 6) да се попълни с 6 шестици, с 6 петици, с 6 четворки, с 6 тройки, с 6 двойки и с 6 единици, като сумата от написаните числа във всеки квадрат от 9 квадратчета (3 × 3) да е една и съща?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2009-MAIN-4-06.png",
+          "role": "solution",
+          "width": 513,
+          "height": 214,
+          "alt": "Попълване на таблица 5 × 5 със сбор 12 във всеки квадрат 2 × 2."
+        }
+      ],
+      "answer": "За 5 × 5 е възможно, за 6 × 6 е невъзможно.",
+      "solution": "В дадената таблица 5 × 5 редовете са 15151, 51515, 33333, 42424 и 24242. Всеки две съседни числа по редове имат сбор 6, затова всеки квадрат 2 × 2 има сбор 12. Разделяме таблицата 6 × 6 на четири квадрата 3 × 3. Ако всеки има сбор A, то 4A = 6 · (1 + 2 + 3 + 4 + 5 + 6) = 126 и 2A = 63, което е невъзможно за цяло A.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2009-MAIN-4-06.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2009-MAIN-5-01",
+      "title": "Дроби с числител единица",
+      "type": "fractions",
+      "topic": "Дроби, отношения и проценти – дроби с числител единица",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете две различни обикновени дроби с числител 1 и сбор 1/8.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Например 1/72 и 1/9.",
+      "solution": "От 1/8 − 1/9 = (9 − 8)/72 = 1/72 следва 1/72 + 1/9 = 1/8. Задачата има и други решения."
+    },
+    {
+      "id": "RH-2009-MAIN-5-02",
+      "title": "Цели числа от единадесет дроби",
+      "type": "extrema",
+      "topic": "Делимост и остатъци – цели числа от единадесет дроби",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "На 22 картончета са написани числата 1, 2, 3, 4, 5, 6, …, 21 и 22. Групирайте картончетата по двойки и от всяка двойка съставете дроб. Така получаваме 11 дроби. Колко най-много от тези дроби са цели числа?",
+      "responseType": "written",
+      "images": [],
+      "answer": "10",
+      "solution": "Простите числа 13, 17 и 19 нямат кратни сред другите числа, а от тях ги дели само 1. Затова не може всичките 11 дроби да са цели числа. Десет са възможни при 22/11, 21/7, 20/10, 19/1, 18/9, 16/8, 15/5, 14/2, 12/4, 6/3 и 13/17."
+    },
+    {
+      "id": "RH-2009-MAIN-5-03",
+      "title": "Разделяне на квадрат на тридесет и един квадрата",
+      "type": "geometry",
+      "topic": "Разрязване, покриване и сгъване – разделяне на квадрат на тридесет и един квадрата",
+      "problemTypes": [
+        "C4"
+      ],
+      "isWordProblem": false,
+      "statement": "Може ли квадрат със страна 1000 метра да се раздели на 31 квадратчета, като поне едно от квадратчетата е със страна по-малка от 1 метър?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2009-MAIN-5-03.png",
+          "role": "solution",
+          "width": 225,
+          "height": 231,
+          "alt": "Първите последователни разделяния на горния десен квадрат на четири еднакви квадрата."
+        }
+      ],
+      "answer": "Да",
+      "solution": "Разделяме квадрата на четири равни квадрата. Повтаряме делението върху един от най-малките квадрати, докато извършим общо десет деления. Всяко увеличава броя с 3, затова получаваме 1 + 10 · 3 = 31 квадрата. При начална страна 1024 м най-малката страна би била 1024 : 2¹⁰ = 1 м. При 1000 м тя е по-малка от 1 м.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2009-MAIN-5-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2009-MAIN-5-04",
+      "title": "Кой изяжда повече сено",
+      "type": "logic",
+      "topic": "Пресмятане и сравняване – кой изяжда повече сено",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": true,
+      "statement": "Седем крави и четири коня изяждат повече от 11 купи сено за една година. Четири крави и три коня изяждат по-малко от 7 купи сено за една година. Кой яде повече – конят или кравата?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Кравата",
+      "solution": "По първото условие 49 крави и 28 коня изяждат повече от 77 купи. По второто 44 крави и 33 коня изяждат по-малко от 77 купи. Изключваме общите 44 крави и 28 коня. Пет крави ядат повече от пет коня. Следователно кравата яде повече."
+    },
+    {
+      "id": "RH-2009-MAIN-5-05",
+      "title": "Единица като сбор от три дроби",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – единица като сбор от три дроби",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички естествени числа a, b и c, такива че \\(\\frac{1}{a}+\\frac{1}{a+b}+\\frac{1}{a+b+c}=1\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "a = 2, b = 1, c = 3",
+      "solution": "При a = 1 сборът е по-голям от 1. При a ≥ 3 първата дроб е най-много 1/3, а другите две са по-малки от 1/3. Значи a = 2 и последните две дроби имат сбор 1/2. При b ≥ 2 първата от тях е най-много 1/4, а втората е по-малка от 1/4. Следва b = 1. Получаваме 1/(3 + c) = 1/6 и c = 3."
+    },
+    {
+      "id": "RH-2009-MAIN-6-01",
+      "title": "Произведение на крайните множители",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – произведение на крайните множители",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Произведението на четири различни цели числа е равно на 22. На колко е равно произведението на най-големия и най-малкия множител?",
+      "responseType": "written",
+      "images": [],
+      "answer": "−22",
+      "solution": "От разлагането 22 = 2 · 11 и изискването за различни цели числа получаваме само −1, 1, −2, 11 или −1, 1, 2, −11. В първия случай произведението е −2 · 11 = −22, а във втория −11 · 2 = −22."
+    },
+    {
+      "id": "RH-2009-MAIN-6-02",
+      "title": "Пътят на професор Забраванов",
+      "type": "time",
+      "topic": "Пресмятане и сравняване – пътят на професор Забраванов",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": true,
+      "statement": "Всяка сутрин професор Забраванов отива на лекции, като се движи пеша от дома си до Университета със скорост 4 км/час. Една сутрин по средата на пътя потърсил очилата си в джоба и като не ги намерил, се върнал да ги вземе. Точно пред дома си намерил очилата в другия джоб и тръгнал обратно към Университета, като закъснял за лекцията си с 15 минути. На какво разстояние от Университета живее професор Забраванов?",
+      "responseType": "written",
+      "images": [],
+      "answer": "1 км",
+      "solution": "Връщането от средата на пътя до дома и изминаването на същата половина отново са равни на целия обичаен път. Той отнема 15 минути, т.е. 1/4 час. При скорост 4 км/ч това е 4 · 1/4 = 1 км."
+    },
+    {
+      "id": "RH-2009-MAIN-6-03",
+      "title": "Цена на сладолед",
+      "type": "logic",
+      "topic": "Скрити числа и везни – цена на сладолед",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "На Иванчо не му достигат 90 стотинки за да си купи един сладолед, а на Марийка не ѝ достига само 1 стотинка. Ако двамата заедно съберат парите си, отново не им достигат за един сладолед. Колко струва сладоледът?",
+      "responseType": "written",
+      "images": [],
+      "answer": "90 ст.",
+      "solution": "Ако Иванчо имаше поне 1 стотинка, тя би стигнала в допълнение към парите на Марийка. Значи Иванчо няма стотинки, а Марийка има 89 стотинки. Сладоледът струва 90 стотинки."
+    },
+    {
+      "id": "RH-2009-MAIN-6-04",
+      "title": "Височина през връх на основата",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – височина през връх на основата",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Точката T лежи върху основата AB на равнобедрения триъгълник ABC и сборът на разстоянията от T до двете бедра е 10 см. Да се намери дължината на височината през върха A на триъгълника ABC.",
+      "responseType": "written",
+      "images": [],
+      "answer": "10 см",
+      "solution": "Нека AC = BC = a, а TT₁ и TT₂ са перпендикулярите към AC и BC. Сборът от лицата на ATC и BTC е a(TT₁ + TT₂)/2 = 10a/2. Той е равен и на лицето на ABC, което е a · hₐ/2. Следователно hₐ = 10 см."
+    },
+    {
+      "id": "RH-2009-MAIN-6-05",
+      "title": "Средно аритметично на съседите",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – средно аритметично на съседите",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Върху окръжност са написани 2009 числа, като всяко число е средно аритметично на двете си съседни. Да се докаже, че всички написани числа върху окръжността са равни помежду си.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всички числа са равни.",
+      "solution": "Нека m е най-малкото число, а a и b са съседите му. По условие a + b = 2m. Понеже a ≥ m и b ≥ m, равенството е възможно само ако a = b = m. Прилагаме същото разсъждение към съседите на тези две числа и продължаваме по окръжността. Получаваме, че всички числа са равни на m."
+    },
+    {
+      "id": "RH-2009-MAIN-6-06",
+      "title": "Пресечна точка с абсцисната ос",
+      "type": "geometry",
+      "topic": "Координати и вектори – пресечна точка с абсцисната ос",
+      "problemTypes": [
+        "C7"
+      ],
+      "isWordProblem": false,
+      "statement": "Спрямо правоъгълна координатна система в равнината са дадени точките с координати O(0, 0), A(a, 1), B(b, −3), където a и b са положителни числа. Да се намери пресечната точка на правата AB с абсцисната ос, ако лицето на триъгълника OAB е равно на 12 кв.см.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2009-MAIN-6-06.png",
+          "role": "solution",
+          "width": 423,
+          "height": 319,
+          "alt": "Триъгълник OAB с пресечна точка C на страната AB и положителната полуос Ox."
+        }
+      ],
+      "answer": "(6, 0)",
+      "solution": "Нека правата AB пресича абсцисната ос в точка C(c, 0). Понеже a и b са положителни, c > 0. Лицето на OAB е сборът от лицата на OAC и OBC, т.е. 12 = c · 1/2 + c · 3/2 = 2c. Следователно c = 6.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2009-MAIN-6-06.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2009-MAIN-6-07",
+      "title": "Четност на сбор от абсолютни стойности",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – четност на сбор от абсолютни стойности",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a₁, a₂, a₃, …, a₂₀₀₉ са всички цели числа от 1 до 2009, записани в някакъв ред. Да се докаже, че сумата S = |a₁ − 1| + |a₂ − 2| + … + |a₂₀₀₉ − 2009| е четно число.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Сумата S е четно число.",
+      "solution": "Разглеждаме M = (a₁ − 1) + (a₂ − 2) + … + (a₂₀₀₉ − 2009). Имаме M = 0, понеже всяко число от 1 до 2009 участва веднъж със знак плюс и веднъж със знак минус. Броят на нечетните събираеми е четен и при вземане на абсолютните им стойности не се променя. Следователно S е четно число."
+    },
+    {
+      "id": "RH-2009-MAIN-6-08",
+      "title": "Избор на картички със сбор, кратен на десет",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – избор на картички със сбор, кратен на десет",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Върху девет картички са написани някои от целите числа от 1 до 9, като не всички написани числа са равни помежду си. Да се докаже, че можем да подберем няколко от тези картички, такива че сумата на числата, написани върху тях, да се дели на 10.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Винаги съществува такъв избор.",
+      "solution": "Подреждаме числата a₁, a₂, …, a₉ така, че a₁ ≠ a₂. Разглеждаме частичните сборове S₁ = a₁, S₂ = a₁ + a₂, …, S₉ = a₁ + … + a₉. Ако някой завършва на 0, вземаме съответните карти. Ако два сбора завършват на една и съща цифра, разликата им е сбор от последователни карти и се дели на 10. Иначе последните цифри на сборовете са точно 1, 2, …, 9. Някой Sₖ завършва на a₂ и k > 1, защото a₁ ≠ a₂. Избираме първите k карти без втората и получаваме сбор Sₖ − a₂, кратен на 10."
+    },
+    {
+      "id": "RH-2009-MAIN-7-01",
+      "title": "Лице по височина и ъгъл с основата",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – лице по височина и ъгъл с основата",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Височината към бедрото на равнобедрен триъгълник е с дължина 1 см и сключва с основата ъгъл с големина 15°. Да се намери лицето на триъгълника.",
+      "responseType": "written",
+      "images": [],
+      "answer": "1 кв.см",
+      "solution": "Нека AH е височината към BC в равнобедрения триъгълник ABC с основа AB. Тогава ∠CBA = ∠CAB = 75° и ∠ACB = 30°. В правоъгълния триъгълник AHC срещу ъгъла 30° лежи катетът AH = 1 см. Значи AC = BC = 2 см и лицето на ABC е 1 · 2 : 2 = 1 кв.см."
+    },
+    {
+      "id": "RH-2009-MAIN-7-02",
+      "title": "Средна скорост по три участъка",
+      "type": "measurement",
+      "topic": "Дроби, отношения и проценти – средна скорост по три участъка",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": true,
+      "statement": "Маршрутът на колоездач се състои от три участъка с равни дължини, но с различен наклон, по които той се движи съответно със скорост 12 км/час, 16 км/час и 24 км/час. Да се намери средната скорост на велосипедиста за целия маршрут.",
+      "responseType": "written",
+      "images": [],
+      "answer": "16 км/час",
+      "solution": "При дължина x км на всеки участък общото време е x/12 + x/16 + x/24 = 9x/48 = 3x/16 часа. Делим пътя 3x км на това време и получаваме 16 км/час."
+    },
+    {
+      "id": "RH-2009-MAIN-7-03",
+      "title": "Квадрати върху страни на правоъгълник",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – квадрати върху страни на правоъгълник",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Върху страните AB и BC на правоъгълника ABCD са построени квадрати. Да се намери сборът от лицата на тези квадрати, ако лицето на правоъгълника е 24 кв.см., а периметърът му е 22 см.",
+      "responseType": "written",
+      "images": [],
+      "answer": "146 кв.см",
+      "solution": "В официалното решение са взети двете двойки равни страни на правоъгълника. Нека дължините им са a и b. Тогава a + b = 11 и ab = 24. Повдигаме първото равенство на квадрат и получаваме a² + b² = 121 − 2 · 24 = 73. За двете двойки сборът е 2(a² + b²) = 146 кв.см."
+    },
+    {
+      "id": "RH-2009-MAIN-7-05",
+      "title": "Равнобедрен триъгълник и вътрешна точка",
+      "type": "geometry",
+      "topic": "Планиметрия – равнобедрен триъгълник и вътрешна точка",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Точката M лежи във вътрешността на равнобедрения триъгълник ABC (AC = BC) и е такава, че CM е перпендикулярна на AM, CM = 2BM и ∠MBC = ∠MCA. Да се намерят ъглите на триъгълника ABC.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2009-MAIN-7-05.png",
+          "role": "solution",
+          "width": 330,
+          "height": 324,
+          "alt": "Вътрешна точка M с AM ⟂ CM, среда K на CM и помощна отсечка AK."
+        }
+      ],
+      "answer": "60°, 60°, 60°",
+      "solution": "Нека K е средата на CM. Тогава CK = BM, CA = BC и ∠KCA = ∠MBC. Триъгълниците AKC и CMB са еднакви по първи признак. Следователно AK = CM и ∠CAK = ∠MCB. В правоъгълния триъгълник AMK катетът KM е половината от хипотенузата AK. Значи ∠KAM = 30°, ∠AKM = 60° и ∠AKC = 120°. Оттук 60° = ∠KAC + ∠ACK = ∠MCB + ∠MCA = ∠ACB. Равнобедреният триъгълник ABC е равностранен.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2009-MAIN-7-05.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2009-MAIN-7-06",
+      "title": "Четност на сбор и произведение",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – четност на сбор и произведение",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a₁, a₂, a₃, …, a₂₀₀₉ са всички цели числа от 1 до 2009, записани в някакъв ред. Да разгледаме сумата S = |a₁ − 1| + |a₂ − 2| + … + |a₂₀₀₉ − 2009| и произведението T = (a₁ − 1)(a₂ − 2)…(a₂₀₀₉ − 2009). Да се докаже, че S и T са четни числа.",
+      "responseType": "written",
+      "images": [],
+      "answer": "И S, и T са четни числа.",
+      "solution": "Сборът M = (a₁ − 1) + (a₂ − 2) + … + (a₂₀₀₉ − 2009) е нула, защото всяко число от 1 до 2009 се среща по веднъж със знак плюс и със знак минус. Броят на нечетните събираеми е четен и не се променя, когато вземем абсолютните стойности. Значи S е четно. От общо 2009 събираеми поне едно е четно. То е множител на T, следователно и T е четно."
+    },
+    {
+      "id": "RH-2009-MAIN-7-07",
+      "title": "Периметър на триъгълник в квадрат",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – периметър на триъгълник в квадрат",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е квадрат ABCD с дължина на страната 1 см. Точките M и N лежат съответно на страните BC и CD на квадрата, като ∠MAN = 45°. Да се намери периметърът на триъгълника CMN.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2009-MAIN-7-07.png",
+          "role": "solution",
+          "width": 313,
+          "height": 358,
+          "alt": "Квадрат ABCD с точки M и N и продължение на CB до N₁, за което BN₁ = DN."
+        }
+      ],
+      "answer": "2 см",
+      "solution": "Нека MC = x и CN = y. Продължаваме CB след B до N₁ така, че BN₁ = DN = 1 − y. Правоъгълните триъгълници ADN и ABN₁ са еднакви по двата катета, така че AN = AN₁ и ∠DAN = ∠BAN₁. Тогава ∠MAN₁ = ∠MAB + ∠BAN₁ = ∠MAB + ∠DAN = 90° − ∠MAN = 45°. Триъгълниците AMN и AMN₁ имат обща страна AM, равни страни AN и AN₁ и равни ъгли между тях. Следователно MN = MN₁ = 1 − x + 1 − y и периметърът е x + y + 1 − x + 1 − y = 2 см.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2009-MAIN-7-07.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "RH-2009-MAIN-4-01",
+      "paperId": "RH-2009-MAIN-4",
+      "position": "1",
+      "number": "4.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "efb8a37e5397ca482f5b4c8e5b16d2854e9cdb9c65707d8d5186da6ac67c9d9f"
+        },
+        {
+          "label": "Решение и оценяване, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "acb8374734f4c6c0517f4114bc4df29f8984c5e9d79973df1e6d4c3716b3c7e8"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-4-02",
+      "paperId": "RH-2009-MAIN-4",
+      "position": "2",
+      "number": "4.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "efb8a37e5397ca482f5b4c8e5b16d2854e9cdb9c65707d8d5186da6ac67c9d9f"
+        },
+        {
+          "label": "Решение и оценяване, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "acb8374734f4c6c0517f4114bc4df29f8984c5e9d79973df1e6d4c3716b3c7e8"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-4-03",
+      "paperId": "RH-2009-MAIN-4",
+      "position": "3",
+      "number": "4.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "efb8a37e5397ca482f5b4c8e5b16d2854e9cdb9c65707d8d5186da6ac67c9d9f"
+        },
+        {
+          "label": "Решение и оценяване, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "acb8374734f4c6c0517f4114bc4df29f8984c5e9d79973df1e6d4c3716b3c7e8"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-4-04",
+      "paperId": "RH-2009-MAIN-4",
+      "position": "4",
+      "number": "4.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "efb8a37e5397ca482f5b4c8e5b16d2854e9cdb9c65707d8d5186da6ac67c9d9f"
+        },
+        {
+          "label": "Решение и оценяване, № 4.4, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "acb8374734f4c6c0517f4114bc4df29f8984c5e9d79973df1e6d4c3716b3c7e8"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-4-05",
+      "paperId": "RH-2009-MAIN-4",
+      "position": "5",
+      "number": "4.5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "efb8a37e5397ca482f5b4c8e5b16d2854e9cdb9c65707d8d5186da6ac67c9d9f"
+        },
+        {
+          "label": "Решение и оценяване, № 4.5, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/4%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "acb8374734f4c6c0517f4114bc4df29f8984c5e9d79973df1e6d4c3716b3c7e8"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-4-06",
+      "paperId": "RH-2009-MAIN-4",
+      "position": "6",
+      "number": "4.6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.6, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "efb8a37e5397ca482f5b4c8e5b16d2854e9cdb9c65707d8d5186da6ac67c9d9f"
+        },
+        {
+          "label": "Решение и оценяване, № 4.6, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/4%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "acb8374734f4c6c0517f4114bc4df29f8984c5e9d79973df1e6d4c3716b3c7e8"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-5-01",
+      "paperId": "RH-2009-MAIN-5",
+      "position": "1",
+      "number": "5.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "60b85b3f9463aa3e28de73e60a448a0f070a3b99f76086dbf6d289cfef5bcce3"
+        },
+        {
+          "label": "Решение и оценяване, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fc78a359e04a5882cf3341d8ad6e04589ac5be596a88e4623f9c16fac6c54e8e"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-5-02",
+      "paperId": "RH-2009-MAIN-5",
+      "position": "2",
+      "number": "5.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "60b85b3f9463aa3e28de73e60a448a0f070a3b99f76086dbf6d289cfef5bcce3"
+        },
+        {
+          "label": "Решение и оценяване, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fc78a359e04a5882cf3341d8ad6e04589ac5be596a88e4623f9c16fac6c54e8e"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-5-03",
+      "paperId": "RH-2009-MAIN-5",
+      "position": "3",
+      "number": "5.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "60b85b3f9463aa3e28de73e60a448a0f070a3b99f76086dbf6d289cfef5bcce3"
+        },
+        {
+          "label": "Решение и оценяване, № 5.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fc78a359e04a5882cf3341d8ad6e04589ac5be596a88e4623f9c16fac6c54e8e"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-5-04",
+      "paperId": "RH-2009-MAIN-5",
+      "position": "4",
+      "number": "5.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "60b85b3f9463aa3e28de73e60a448a0f070a3b99f76086dbf6d289cfef5bcce3"
+        },
+        {
+          "label": "Решение и оценяване, № 5.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fc78a359e04a5882cf3341d8ad6e04589ac5be596a88e4623f9c16fac6c54e8e"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-5-05",
+      "paperId": "RH-2009-MAIN-5",
+      "position": "5",
+      "number": "5.5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "60b85b3f9463aa3e28de73e60a448a0f070a3b99f76086dbf6d289cfef5bcce3"
+        },
+        {
+          "label": "Решение и оценяване, № 5.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fc78a359e04a5882cf3341d8ad6e04589ac5be596a88e4623f9c16fac6c54e8e"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-4-06",
+      "paperId": "RH-2009-MAIN-5",
+      "position": "6",
+      "number": "5.6",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.6, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "60b85b3f9463aa3e28de73e60a448a0f070a3b99f76086dbf6d289cfef5bcce3"
+        },
+        {
+          "label": "Решение и оценяване, № 5.6, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/5%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fc78a359e04a5882cf3341d8ad6e04589ac5be596a88e4623f9c16fac6c54e8e"
+        }
+      ],
+      "presentation": {
+        "statement": "Може ли квадратна таблица с 25 квадратчета (5 × 5) да се попълни с 5 петици, с 5 четворки, с 5 тройки, с 5 двойки и с 5 единици, така че във всеки квадрат, съставен от 4 квадратчета (2 × 2) сумата от написаните числа да е една и съща?\nМоже ли квадратна таблица с 36 квадратчета (6 × 6) да се попълни с 6 шестици, с 6 петици, с 6 четворки, с 6 тройки, с 6 двойки и с 6 единици, като сумата от написаните числа във всеки квадрат от 9 квадратчета (3 × 3) да е една и съща?",
+        "responseType": "written",
+        "images": [
+          {
+            "assetId": "RH-2009-MAIN-5-06.png",
+            "role": "solution",
+            "width": 514,
+            "height": 234,
+            "alt": "Пример за таблица 5 × 5, във която всички квадрати 2 × 2 имат еднаква сума."
+          }
+        ],
+        "answer": "За 5 × 5 е възможно, за 6 × 6 е невъзможно.",
+        "solution": "В дадената таблица 5 × 5 редовете са 15151, 51515, 33333, 42424 и 24242. Всеки две съседни числа по редове имат сбор 6, затова всеки квадрат 2 × 2 има сбор 12. Разделяме таблицата 6 × 6 на четири квадрата 3 × 3. Ако всеки има сбор A, то 4A = 6 · (1 + 2 + 3 + 4 + 5 + 6) = 126 и 2A = 63, което е невъзможно за цяло A.",
+        "solutionSteps": [
+          {
+            "step": 1,
+            "images": [
+              "RH-2009-MAIN-5-06.png"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "RH-2009-MAIN-6-01",
+      "paperId": "RH-2009-MAIN-6",
+      "position": "1",
+      "number": "6.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "85a71e496fc19e6de8cf6a883f2ad6fc8af086a84fcd6a5c6ddbacce15d58976"
+        },
+        {
+          "label": "Решение и оценяване, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2b0975c3e8ec3265b0bc96c4fe6135127b0a3c95fe1fd0cb8c596eb704a63000"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-6-02",
+      "paperId": "RH-2009-MAIN-6",
+      "position": "2",
+      "number": "6.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "85a71e496fc19e6de8cf6a883f2ad6fc8af086a84fcd6a5c6ddbacce15d58976"
+        },
+        {
+          "label": "Решение и оценяване, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2b0975c3e8ec3265b0bc96c4fe6135127b0a3c95fe1fd0cb8c596eb704a63000"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-6-03",
+      "paperId": "RH-2009-MAIN-6",
+      "position": "3",
+      "number": "6.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "85a71e496fc19e6de8cf6a883f2ad6fc8af086a84fcd6a5c6ddbacce15d58976"
+        },
+        {
+          "label": "Решение и оценяване, № 6.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2b0975c3e8ec3265b0bc96c4fe6135127b0a3c95fe1fd0cb8c596eb704a63000"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-6-04",
+      "paperId": "RH-2009-MAIN-6",
+      "position": "4",
+      "number": "6.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "85a71e496fc19e6de8cf6a883f2ad6fc8af086a84fcd6a5c6ddbacce15d58976"
+        },
+        {
+          "label": "Решение и оценяване, № 6.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2b0975c3e8ec3265b0bc96c4fe6135127b0a3c95fe1fd0cb8c596eb704a63000"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-6-05",
+      "paperId": "RH-2009-MAIN-6",
+      "position": "5",
+      "number": "6.5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "85a71e496fc19e6de8cf6a883f2ad6fc8af086a84fcd6a5c6ddbacce15d58976"
+        },
+        {
+          "label": "Решение и оценяване, № 7.4, с. 1, решения за 7. клас",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0a68af22efdf59b4b8ef27986f4ccc88acd7c57af2036d3dec8f83e392682f71"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-6-06",
+      "paperId": "RH-2009-MAIN-6",
+      "position": "6",
+      "number": "6.6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.6, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "85a71e496fc19e6de8cf6a883f2ad6fc8af086a84fcd6a5c6ddbacce15d58976"
+        },
+        {
+          "label": "Решение и оценяване, № 6.6, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2b0975c3e8ec3265b0bc96c4fe6135127b0a3c95fe1fd0cb8c596eb704a63000"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-6-07",
+      "paperId": "RH-2009-MAIN-6",
+      "position": "7",
+      "number": "6.7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.7, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "85a71e496fc19e6de8cf6a883f2ad6fc8af086a84fcd6a5c6ddbacce15d58976"
+        },
+        {
+          "label": "Решение и оценяване, № 6.7, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/6%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2b0975c3e8ec3265b0bc96c4fe6135127b0a3c95fe1fd0cb8c596eb704a63000"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-6-08",
+      "paperId": "RH-2009-MAIN-6",
+      "position": "8",
+      "number": "6.8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.8, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "85a71e496fc19e6de8cf6a883f2ad6fc8af086a84fcd6a5c6ddbacce15d58976"
+        },
+        {
+          "label": "Решение и оценяване, № 6.8, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/6%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2b0975c3e8ec3265b0bc96c4fe6135127b0a3c95fe1fd0cb8c596eb704a63000"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-7-01",
+      "paperId": "RH-2009-MAIN-7",
+      "position": "1",
+      "number": "7.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c82faa08ea1fa6e8cd1c82dc1519fe00acf93db092ca5e8c780383a50692bf78"
+        },
+        {
+          "label": "Решение и оценяване, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0a68af22efdf59b4b8ef27986f4ccc88acd7c57af2036d3dec8f83e392682f71"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-7-02",
+      "paperId": "RH-2009-MAIN-7",
+      "position": "2",
+      "number": "7.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c82faa08ea1fa6e8cd1c82dc1519fe00acf93db092ca5e8c780383a50692bf78"
+        },
+        {
+          "label": "Решение и оценяване, № 7.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0a68af22efdf59b4b8ef27986f4ccc88acd7c57af2036d3dec8f83e392682f71"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-7-03",
+      "paperId": "RH-2009-MAIN-7",
+      "position": "3",
+      "number": "7.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c82faa08ea1fa6e8cd1c82dc1519fe00acf93db092ca5e8c780383a50692bf78"
+        },
+        {
+          "label": "Решение и оценяване, № 7.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0a68af22efdf59b4b8ef27986f4ccc88acd7c57af2036d3dec8f83e392682f71"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-6-05",
+      "paperId": "RH-2009-MAIN-7",
+      "position": "4",
+      "number": "7.4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c82faa08ea1fa6e8cd1c82dc1519fe00acf93db092ca5e8c780383a50692bf78"
+        },
+        {
+          "label": "Решение и оценяване, № 7.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0a68af22efdf59b4b8ef27986f4ccc88acd7c57af2036d3dec8f83e392682f71"
+        }
+      ],
+      "presentation": {
+        "statement": "Върху окръжност са написани 2009 числа, като всяко число е средно аритметично на двете си съседни. Да се докаже, че всички написани числа върху окръжността са равни помежду си.",
+        "responseType": "written",
+        "images": [],
+        "answer": "Всички числа са равни.",
+        "solution": "Нека m е най-малкото число, а a и b са съседите му. По условие a + b = 2m. Понеже a ≥ m и b ≥ m, равенството е възможно само ако a = b = m. Прилагаме същото разсъждение към съседите на тези две числа и продължаваме по окръжността. Получаваме, че всички числа са равни на m."
+      }
+    },
+    {
+      "problemId": "RH-2009-MAIN-7-05",
+      "paperId": "RH-2009-MAIN-7",
+      "position": "5",
+      "number": "7.5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c82faa08ea1fa6e8cd1c82dc1519fe00acf93db092ca5e8c780383a50692bf78"
+        },
+        {
+          "label": "Решение и оценяване, № 7.5, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0a68af22efdf59b4b8ef27986f4ccc88acd7c57af2036d3dec8f83e392682f71"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-7-06",
+      "paperId": "RH-2009-MAIN-7",
+      "position": "6",
+      "number": "7.6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.6, с. 2 от решенията, с пълните формули за S и T",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0a68af22efdf59b4b8ef27986f4ccc88acd7c57af2036d3dec8f83e392682f71"
+        },
+        {
+          "label": "Решение и оценяване, № 7.6, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0a68af22efdf59b4b8ef27986f4ccc88acd7c57af2036d3dec8f83e392682f71"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-7-07",
+      "paperId": "RH-2009-MAIN-7",
+      "position": "7",
+      "number": "7.7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.7, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c82faa08ea1fa6e8cd1c82dc1519fe00acf93db092ca5e8c780383a50692bf78"
+        },
+        {
+          "label": "Решение и оценяване, № 7.7, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0a68af22efdf59b4b8ef27986f4ccc88acd7c57af2036d3dec8f83e392682f71"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2009-MAIN-6-08",
+      "paperId": "RH-2009-MAIN-7",
+      "position": "8",
+      "number": "7.8",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.8, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c82faa08ea1fa6e8cd1c82dc1519fe00acf93db092ca5e8c780383a50692bf78"
+        },
+        {
+          "label": "Решение и оценяване, № 7.8, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0a68af22efdf59b4b8ef27986f4ccc88acd7c57af2036d3dec8f83e392682f71"
+        }
+      ],
+      "presentation": {
+        "statement": "Върху девет картички са написани някои от целите числа от 1 до 9, като не всички написани числа са равни помежду си. Да се докаже, че можем да подберем няколко от тези картички, такива че сумата на числата, написани върху тях, да се дели на 10.",
+        "responseType": "written",
+        "images": [],
+        "answer": "Винаги съществува такъв избор.",
+        "solution": "Подреждаме числата a₁, a₂, …, a₉ така, че a₁ ≠ a₂. Разглеждаме частичните сборове S₁ = a₁, S₂ = a₁ + a₂, …, S₉ = a₁ + … + a₉. Ако някой завършва на 0, вземаме съответните карти. Ако два сбора завършват на една и съща цифра, разликата им е сбор от последователни карти и се дели на 10. Иначе последните цифри на сборовете са точно 1, 2, …, 9. Някой Sₖ завършва на a₂ и k > 1, защото a₁ ≠ a₂. Избираме първите k карти без втората и получаваме сбор Sₖ − a₂, кратен на 10."
+      }
+    }
+  ]
+}

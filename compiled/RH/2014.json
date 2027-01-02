@@ -1,0 +1,1153 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "RH",
+  "year": 2014,
+  "problems": [
+    {
+      "id": "RH-2014-ONLINE-2-01",
+      "title": "Време с две еднакви цифри",
+      "type": "time",
+      "topic": "Цифри и разряди – време с две еднакви цифри",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": true,
+      "statement": "Иван има електронен часовник, който показва 10:23 (десет часа и двадесет и три минути). Цифрите 1, 0, 2, 3 в 10:23 са различни. След колко минути най-малко Иван трябва да погледне часовника си, за да прочете време, в което две цифри са равни?",
+      "responseType": "written",
+      "images": [],
+      "answer": "7 минути",
+      "solution": "Времената са 10:24, 10:25, 10:26, 10:27, 10:28, 10:29 и 10:30. При последното има две нули, след 7 минути."
+    },
+    {
+      "id": "RH-2014-ONLINE-2-02",
+      "title": "Домино във формата на буква Р",
+      "type": "logic",
+      "topic": "Скрити числа и везни – домино във формата на буква Р",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Мария наредила 5 плочки от домино във формата на буквата Р, спазвайки правилото да има еднакъв брой точки върху половинките от плочки, които се допират. Сборът на всички точки бил 29. Мария направила чертеж на буквата, но забравила да означи точките върху две от плочките. Колко точки е имало на мястото на звездичката?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2014-ONLINE-2-02.png",
+          "role": "question",
+          "width": 233,
+          "height": 370,
+          "alt": "Буквата Р от плочки домино със звездичка в горния ред."
+        },
+        {
+          "assetId": "RH-2014-ONLINE-2-02-2.png",
+          "role": "solution",
+          "width": 244,
+          "height": 381,
+          "alt": "Попълнени допиращи се половинки на плочките домино."
+        }
+      ],
+      "answer": "3 точки",
+      "solution": "Попълваме две от празните места според правилото, както е показано на чертежа. Сборът от точките е 23. За последните две места остават 29 − 23 = 6 точки. На мястото на звездичката има 3 точки.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2014-ONLINE-2-02-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2014-ONLINE-2-03",
+      "title": "Еднакви сборове по редове и различни по стълбове",
+      "type": "logic",
+      "topic": "Числови пирамиди и таблици – еднакви сборове по редове и различни по стълбове",
+      "problemTypes": [
+        "B2"
+      ],
+      "isWordProblem": false,
+      "statement": "Шестнадесет празни квадратчета са разположени във формата на квадрат 4 × 4 както на фигурата вляво. Във всяко квадратче напишете 0 или 1 така, че сборът на числата, написани във всеки ред, да е един и същ, а сборовете на числата, написани във всеки два стълба, да са различни. Например таблицата вдясно е попълнена неправилно, защото сборовете на числата по редове не са едни и същи (те са 2, 2, 2 и 1). Тя е попълнена неправилно и защото сборовете на числата в първия и втория стълб не са различни (те са равни на 2).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2014-ONLINE-2-03.png",
+          "role": "question",
+          "width": 748,
+          "height": 203,
+          "alt": "Празен квадрат 4 × 4 и пример за неправилно попълване."
+        },
+        {
+          "assetId": "RH-2014-ONLINE-2-03-2.png",
+          "role": "solution",
+          "width": 251,
+          "height": 249,
+          "alt": "Таблица с еднакви сборове по редове и различни по стълбове."
+        }
+      ],
+      "answer": "Пример по редове – 1100, 1100, 1100, 1010.",
+      "solution": "Четирите суми по редове са равни на 2. Сумите по стълбове са 4, 3, 1 и 0.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2014-ONLINE-2-03-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2014-ONLINE-2-04",
+      "title": "Събиране на клечки за по-малко от седем хода",
+      "type": "logic",
+      "topic": "Преместване и поправяне – събиране на клечки за по-малко от седем хода",
+      "problemTypes": [
+        "D3"
+      ],
+      "isWordProblem": true,
+      "statement": "В девет купчинки има 1, 2, 3, 4, 5, 6, 7, 8 и 9 клечки. Имаме право да вземем по равен брой клечки от две различни купчинки и да ги преместим в трета. Целта е да съберем всички клечки в една купчинка. Можем ли да направим това за по-малко от 7 хода?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да, за 6 хода.",
+      "solution": "Прехвърляме последователно по 1, 3, 2, 4, 6 и 8 клечки от две купчинки в трета. (1,2,3,4,5,6,7,8,9) → (0,2,3,4,5,6,6,8,11) → (0,2,0,4,2,6,6,8,17) → (0,0,4,4,0,6,6,8,17) → (0,8,0,0,0,6,6,8,17) → (0,8,0,0,0,0,0,8,29) → (0,0,0,0,0,0,0,0,45)."
+    },
+    {
+      "id": "RH-2014-ONLINE-3-01",
+      "title": "Време с три еднакви цифри",
+      "type": "time",
+      "topic": "Цифри и разряди – време с три еднакви цифри",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": true,
+      "statement": "Иван има електронен часовник, който показва 10:23 (десет часа и двадесет и три минути). Цифрите 1, 0, 2, 3 в 10:23 са различни. След колко минути най-малко Иван трябва да погледне часовника си, за да прочете време, в което три цифри са равни?",
+      "responseType": "written",
+      "images": [],
+      "answer": "38 минути",
+      "solution": "В 11:01 часа има три единици, т.е. след 38 минути."
+    },
+    {
+      "id": "RH-2014-ONLINE-3-02",
+      "title": "Домино във формата на буква Р",
+      "type": "logic",
+      "topic": "Скрити числа и везни – домино във формата на буква Р",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Мария наредила 6 плочки от домино във формата на буквата Р, спазвайки правилото да има еднакъв брой точки върху половинките от плочки, които се допират. Сборът на всички точки бил 37. Мария направила чертеж на буквата, но забравила да означи точките върху някои половинки. Колко точки е имало на мястото на звездичката?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2014-ONLINE-3-02.png",
+          "role": "question",
+          "width": 233,
+          "height": 442,
+          "alt": "Буквата Р от плочки домино със звездичка в горния ред."
+        },
+        {
+          "assetId": "RH-2014-ONLINE-3-02-2.png",
+          "role": "solution",
+          "width": 242,
+          "height": 450,
+          "alt": "Попълнени допиращи се половинки на плочките домино."
+        }
+      ],
+      "answer": "6 точки",
+      "solution": "Попълваме пет от празните места според правилото, както е показано на чертежа. Сборът от точките е 25. За последните две места остават 37 − 25 = 12 точки. На мястото на звездичката има 6 точки.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2014-ONLINE-3-02-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2014-ONLINE-3-04",
+      "title": "Събиране на клечки за по-малко от шест хода",
+      "type": "logic",
+      "topic": "Преместване и поправяне – събиране на клечки за по-малко от шест хода",
+      "problemTypes": [
+        "D3"
+      ],
+      "isWordProblem": true,
+      "statement": "В девет купчинки има 1, 2, 3, 4, 5, 6, 7, 8 и 9 клечки. Имаме право да вземем по равен брой клечки от две различни купчинки и да ги преместим в трета. Целта е да съберем всички клечки в една купчинка. Можем ли да направим това за по-малко от 6 хода?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да, за 5 хода.",
+      "solution": "(1,2,3,4,5,6,7,8,9) → (1,1,3,3,7,6,7,8,9) → (0,0,3,3,7,8,7,8,9) → (0,0,0,0,7,8,7,8,15) → (0,0,0,0,0,8,0,8,29) → (0,0,0,0,0,0,0,0,45)."
+    },
+    {
+      "id": "RH-2014-ONLINE-4-01",
+      "title": "Площ на изрязания квадрат",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – площ на изрязания квадрат",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "От хартиен триъгълник ABC, с обиколка 33 см е изрязан квадрат MNPQ и получената фигура сме нарекли Ф (виж чертежа). Ако обиколката на фигурата Ф е равна на 39 см, намерете лицето на квадрата MNPQ.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2014-ONLINE-4-01.png",
+          "role": "question",
+          "width": 507,
+          "height": 314,
+          "alt": "Триъгълник ABC с изрязан квадрат MNPQ със страна MN върху AB."
+        }
+      ],
+      "answer": "9 кв. см",
+      "solution": "Увеличението на обиколката е 39 − 33 = 6 см. Страната на квадрата е 6 : 2 = 3 см. Лицето му е 9 кв. см."
+    },
+    {
+      "id": "RH-2014-ONLINE-4-02",
+      "title": "Четен кон на шахматна дъска",
+      "type": "logic",
+      "topic": "Маршрути – четен кон на шахматна дъска",
+      "problemTypes": [
+        "D1"
+      ],
+      "isWordProblem": true,
+      "statement": "На шахматна дъска 8 × 8 в най-лявото ъглово поле A1 е поставена фигурата „четен кон“, който „скача“, както обикновената шахматна фигура кон във формата на буква „Г“, но размерите на буквата Г са 4 × 1. Може ли, скачайки по правилата, четният кон да отиде в най-горното дясно поле H8, което с полето A1 прави диагонал на дъската?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2014-ONLINE-4-02.png",
+          "role": "question",
+          "width": 152,
+          "height": 86,
+          "alt": "Ход във формата на Г с четири полета в ред и още едно под крайното."
+        }
+      ],
+      "answer": "Да.",
+      "solution": "A1 → D2 → E5 → H6 → E7 → H8."
+    },
+    {
+      "id": "RH-2014-ONLINE-4-03",
+      "title": "Котка и куче делят салам",
+      "type": "arithmetic",
+      "topic": "Скрити числа и везни – котка и куче делят салам",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Котка и куче едновременно са захапали парче салам и дърпат с все сила. Ако котката отхапе своята част и избяга, за кучето ще остане парче с 500 грама повече от отхапаната от нея част. Ако кучето отхапе своята част и избяга, за котката ще остане парче с 300 грама повече от отхапаната от кучето. Ако и котката и кучето отхапят своите парчета и избягат, колко грама от салама ще остане?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2014-ONLINE-4-03.png",
+          "role": "solution",
+          "width": 1150,
+          "height": 286,
+          "alt": "Три сравнения на дължините на парчетата салам и остатъка."
+        }
+      ],
+      "answer": "400 грама",
+      "solution": "При две котки биха останали 500 г, а при две кучета – 300 г. При една котка и едно куче остават 250 + 150 = 400 грама.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2014-ONLINE-4-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2014-ONLINE-5-01",
+      "title": "Сливи с различни костилки",
+      "type": "fractions",
+      "topic": "Дроби, отношения и проценти – сливи с различни костилки",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": true,
+      "statement": "Селянин продава два вида сливи от сорта „Захарни“, като първият вид сливи са с големи костилки – половината от теглото на всяка слива идва от теглото на костилката ѝ, а вторият вид сливи са с малки костилки – едва една трета от теглото на всяка слива идва от теглото на костилката ѝ. Първият вид сливи селянинът продава по 1 лв. за килограм, а вторият вид сливи селянинът продава по 1 лв. и 50 ст. за килограм. От кой вид сливи е по-изгодно да си купим? Обосновете отговора.",
+      "responseType": "written",
+      "images": [],
+      "answer": "От първия вид.",
+      "solution": "За 2 кг сливи без костилки от първия вид плащаме 4 лв., а за 2 кг без костилки от втория вид – 4 лв. и 50 ст."
+    },
+    {
+      "id": "RH-2014-ONLINE-5-02",
+      "title": "Две числа с различни разрешени цифри",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – две числа с различни разрешени цифри",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Ана пише числа А само с цифри 1 и 7. Боби пише число В само с цифри 2 и 3. Намерете число от вида А, което да се дели на число от вида В.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Например А = 1771 и В = 23.",
+      "solution": "От 23 · 7 = 161 следва 23 · 77 = 1771, т.е. 1771 : 23 = 77."
+    },
+    {
+      "id": "RH-2014-ONLINE-5-03",
+      "title": "Игра с редица от монети",
+      "type": "logic",
+      "topic": "Доказателства и стратегии – игра с редица от монети",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "В редица са подредени 2014 различни монети на обща стойност 1000 лв. Ани и Бояна вземат една след друга по една монета от единия край на редицата, т.е. вземат най-лявата или най-дясната, докато свършат монетите. Първа на ход е Ани, втора на ход е Бояна. Може ли Ани при разумна игра да вземе 1007 монети на обща стойност равна или повече от 500 лв.?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да.",
+      "solution": "Оцветяваме последователно монетите в бяло и черно, започвайки с бяла. Монетите от поне един цвят струват общо поне 500 лв. Нека са черните. Ани взема дясната черна монета. И двата края остават бели и Бояна е принудена да вземе бяла. Ани отново взема черна и така събира всичките 1007 черни монети. За белите тя започва отляво."
+    },
+    {
+      "id": "RH-2014-ONLINE-5-04",
+      "title": "Четири квадрата и две перпендикулярни прави",
+      "type": "geometry",
+      "topic": "Планиметрия – четири квадрата и две перпендикулярни прави",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са две перпендикулярни прави. Начертайте 4 еднакви квадрата, които да нямат обща точка помежду си, но всеки квадрат да отсича по една отсечка от всяка права.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2014-ONLINE-5-04.png",
+          "role": "solution",
+          "width": 1035,
+          "height": 666,
+          "alt": "Четири отделни наклонени квадрата, всеки пресечен от двете прави."
+        }
+      ],
+      "answer": "Възможно е, както е показано на чертежа.",
+      "solution": "Подреждаме квадратите в два реда около пресечната точка и ги накланяме в една и съща посока. Разположението е показано на чертежа.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2014-ONLINE-5-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RH-2014-ONLINE-6-02",
+      "title": "Четири точки на права",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – четири точки на права",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Четири различни точки А, В, С и D лежат на една права в този ред. С S(A) сме означили сумата от разстоянията от точката А до точките В, С и D, с S(B) сме означили сумата от разстоянията от точката В до точките А, С и D, с S(C) сме означили сумата от разстоянията от точката С до точките А, В и D и с S(D) сме означили сумата от разстоянията от точката D до точките А, В и С. Може ли S(A)=35, S(B)=29, S(C)=29 и S(D)=37?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да, AB = 3, BC = 11 и CD = 4.",
+      "solution": "Нека AB = a, BC = b и CD = c. Тогава S(A) = 3a + 2b + c, S(B) = S(C) = a + 2b + c и S(D) = a + 2b + 3c. Получаваме 4AD = S(A) + S(D) = 72. Значи AD = 18, 2AB = 35 − 29 = 6, 2CD = 37 − 29 = 8, откъдето AB = 3, CD = 4 и BC = 11."
+    },
+    {
+      "id": "RH-2014-ONLINE-6-03",
+      "title": "Прости сборове на тройки естествени числа",
+      "type": "extrema",
+      "topic": "Делимост и остатъци – прости сборове на тройки естествени числа",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Няколко различни естествени числа имат следното свойство: сборът на всеки три от тях е просто число. Колко най-много могат да бъдат тези числа?",
+      "responseType": "written",
+      "images": [],
+      "answer": "4 числа",
+      "solution": "Сред пет числа или три дават един и същ остатък при деление на 3, или има три с различни остатъци. Сборът на тази тройка се дели на 3 и е по-голям от 3. Пример за четири числа е (1, 3, 7, 9)."
+    },
+    {
+      "id": "RH-2014-ONLINE-7-01",
+      "title": "Изваждане на най-големия собствен делител",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – изваждане на най-големия собствен делител",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "От числото N=61⁶¹ изваждаме най-големия му собствен делител (различен от N) и така намираме числото N₁. От числото N₁ изваждаме най-големия му собствен делител и така получаваме числото N₂. Продължаваме да повтаряме същата операция докато получим 1. Намерете номера k на последното число Nₖ=1.",
+      "responseType": "written",
+      "images": [],
+      "answer": "k = 488",
+      "solution": "Числото 61 е просто. Най-големият собствен делител на 61⁶¹ е 61⁶⁰. При следващите стъпки получаваме 61⁶⁰, умножено последователно по 60, 30, 15, 10, 5, 4, 2 и 1. За 8 операции намаляваме степента с единица. След 60 · 8 = 480 операции остават 61, а след още 8 – единица."
+    },
+    {
+      "id": "RH-2014-ONLINE-7-02",
+      "title": "Равнолицеви успоредници около вътрешна точка",
+      "type": "geometry",
+      "topic": "Планиметрия – равнолицеви успоредници около вътрешна точка",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "През точка Х вътрешна за успоредника АВСD, са построени прави MN и PQ, съответно успоредни на страните АВ и АD, като точките М, N, P и Q лежат съответно на отсечките AD, BC, AB и CD. Да се докаже, че ако успоредниците XQDM и XPBN са с равни лица, то точката Х лежи на диагонала АС на успоредника АВСD.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Точката X лежи на AC.",
+      "solution": "Нека X е в триъгълника ADC. В другия случай доводът е същият. Означаваме лицата със S. От равните лица на двете половини на ABCD следва S(XQDM) + S(XAM) + S(XCQ) + S(XAC) = S(XAP) + S(XNC) + S(XPBN) − S(XAC). Двата дадени успоредника са равнолицеви, а диагоналите на APXM и XNCQ ги разделят на равни части. След съкращаване получаваме 2S(XAC) = 0, следователно X е на AC."
+    },
+    {
+      "id": "RH-2014-ONLINE-7-03",
+      "title": "Прости сборове на тройки цели числа",
+      "type": "extrema",
+      "topic": "Делимост и остатъци – прости сборове на тройки цели числа",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Няколко различни цели числа (не непременно положителни) имат следното свойство: сборът на всеки три от тях е положителен и освен това е просто число. Колко най-много могат да бъдат тези числа?",
+      "responseType": "written",
+      "images": [],
+      "answer": "5 числа",
+      "solution": "Нека има шест такива числа x₁ < x₂ < … < x₆. Двете най-малки суми S = x₁ + x₂ + x₃ и Q = x₁ + x₂ + x₄ удовлетворяват S ≥ 2 и Q ≥ 3. Сборът на кои да е три от петте най-големи числа е над Q. Сред тези пет има три с равни или с три различни остатъка при деление на 3. Сборът им се дели на 3 и е над 3 – противоречие. Пример за пет числа е (−13, −1, 17, 25, 53)."
+    },
+    {
+      "id": "RH-2014-ONLINE-7-04",
+      "title": "Разрез през пръстени в квадрат",
+      "type": "geometry",
+      "topic": "Планиметрия – разрез през пръстени в квадрат",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В квадрат със страна 30 см са хвърлени по произволен начин няколко пръстена, като сумата от обиколките им е равна на 1 метър. Да се докаже, че можем да разрежем квадрата по права линия, която пресича поне два пръстена.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "RH-2014-ONLINE-7-04.png",
+          "role": "solution",
+          "width": 392,
+          "height": 399,
+          "alt": "Проекции на пръстени с диаметър d върху страната AB на квадрата."
+        }
+      ],
+      "answer": "Такава права съществува.",
+      "solution": "Сборът на диаметрите е 100/π > 100/3,15 > 30 см. Проекцията на всеки пръстен върху страна AB има дължина, равна на диаметъра му. Сборът на дължините надхвърля AB, затова две проекции се застъпват. Перпендикуляр към AB през общата им част пресича и двата пръстена.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "RH-2014-ONLINE-7-04.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "RH-2014-ONLINE-2-01",
+      "paperId": "RH-2014-ONLINE-2",
+      "position": "1",
+      "number": "2.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f6fdc608145b58a8498025d0bdbef7a3b4fbfcb0ae4170ae7c9d6ca5d4dd6a5"
+        },
+        {
+          "label": "Решение и оценяване, № 2.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "02abab7aa3a84eb5ba8f20b1567c0b0f9c56349d0639299d167a3eb7a693b36a"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-2-02",
+      "paperId": "RH-2014-ONLINE-2",
+      "position": "2",
+      "number": "2.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f6fdc608145b58a8498025d0bdbef7a3b4fbfcb0ae4170ae7c9d6ca5d4dd6a5"
+        },
+        {
+          "label": "Решение и оценяване, № 2.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "02abab7aa3a84eb5ba8f20b1567c0b0f9c56349d0639299d167a3eb7a693b36a"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-2-03",
+      "paperId": "RH-2014-ONLINE-2",
+      "position": "3",
+      "number": "2.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f6fdc608145b58a8498025d0bdbef7a3b4fbfcb0ae4170ae7c9d6ca5d4dd6a5"
+        },
+        {
+          "label": "Решение и оценяване, № 2.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "02abab7aa3a84eb5ba8f20b1567c0b0f9c56349d0639299d167a3eb7a693b36a"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-2-04",
+      "paperId": "RH-2014-ONLINE-2",
+      "position": "4",
+      "number": "2.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/2%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f6fdc608145b58a8498025d0bdbef7a3b4fbfcb0ae4170ae7c9d6ca5d4dd6a5"
+        },
+        {
+          "label": "Решение и оценяване, № 2.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "02abab7aa3a84eb5ba8f20b1567c0b0f9c56349d0639299d167a3eb7a693b36a"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-3-01",
+      "paperId": "RH-2014-ONLINE-3",
+      "position": "1",
+      "number": "3.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4f906317df6292c45e5c381cb58da882add3f671022afbce98db80734c9a6f9a"
+        },
+        {
+          "label": "Решение и оценяване, № 3.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5f1bbd29afe24d2b179bd524b229f77cbf8ebcab10e32ec7ef25f72caa2f847e"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-3-02",
+      "paperId": "RH-2014-ONLINE-3",
+      "position": "2",
+      "number": "3.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4f906317df6292c45e5c381cb58da882add3f671022afbce98db80734c9a6f9a"
+        },
+        {
+          "label": "Решение и оценяване, № 3.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5f1bbd29afe24d2b179bd524b229f77cbf8ebcab10e32ec7ef25f72caa2f847e"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-2-03",
+      "paperId": "RH-2014-ONLINE-3",
+      "position": "3",
+      "number": "3.3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4f906317df6292c45e5c381cb58da882add3f671022afbce98db80734c9a6f9a"
+        },
+        {
+          "label": "Решение и оценяване, № 3.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5f1bbd29afe24d2b179bd524b229f77cbf8ebcab10e32ec7ef25f72caa2f847e"
+        },
+        {
+          "label": "Посоченото решение на № 2.3, с. 1 от решенията за 2. клас",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/2%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "02abab7aa3a84eb5ba8f20b1567c0b0f9c56349d0639299d167a3eb7a693b36a"
+        }
+      ],
+      "presentation": {
+        "statement": "Шестнадесет празни квадратчета са разположени във формата на квадрат 4 × 4 както на фигурата вляво. Във всяко квадратче напишете 0 или 1 така, че сборът на числата, написани във всеки ред, да е един и същ, а сборовете на числата, написани във всеки два стълба, да са различни. Например таблицата вдясно е попълнена неправилно, защото сборовете на числата по редове не са едни и същи (те са 2, 2, 2 и 1). Тя е попълнена неправилно и защото сборовете на числата в първия и втория стълб не са различни (те са равни на 2).",
+        "responseType": "written",
+        "images": [
+          {
+            "assetId": "RH-2014-ONLINE-3-03.png",
+            "role": "question",
+            "width": 748,
+            "height": 195,
+            "alt": "Празен квадрат 4 × 4 и пример за неправилно попълване."
+          }
+        ],
+        "answer": "Пример по редове – 1100, 1100, 1100, 1010.",
+        "solution": "Решението препраща към задача 2.3. С редове 1100, 1100, 1100 и 1010 получаваме сбор 2 във всеки ред и сборове 4, 3, 1 и 0 по стълбове."
+      }
+    },
+    {
+      "problemId": "RH-2014-ONLINE-3-04",
+      "paperId": "RH-2014-ONLINE-3",
+      "position": "4",
+      "number": "3.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/3%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4f906317df6292c45e5c381cb58da882add3f671022afbce98db80734c9a6f9a"
+        },
+        {
+          "label": "Решение и оценяване, № 3.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/3%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5f1bbd29afe24d2b179bd524b229f77cbf8ebcab10e32ec7ef25f72caa2f847e"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-4-01",
+      "paperId": "RH-2014-ONLINE-4",
+      "position": "1",
+      "number": "4.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e7dca5e2f0ea5897e7c6992cfd28b0170addc10b1a1fc9f661a9d1f12a4f8757"
+        },
+        {
+          "label": "Решение и оценяване, № 4.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a7f52f5c84cb5bd2fa7447a325c9b9ac8c2565f86d26fa5d5aafc9e927f26e49"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-4-02",
+      "paperId": "RH-2014-ONLINE-4",
+      "position": "2",
+      "number": "4.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e7dca5e2f0ea5897e7c6992cfd28b0170addc10b1a1fc9f661a9d1f12a4f8757"
+        },
+        {
+          "label": "Решение и оценяване, № 4.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a7f52f5c84cb5bd2fa7447a325c9b9ac8c2565f86d26fa5d5aafc9e927f26e49"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-4-03",
+      "paperId": "RH-2014-ONLINE-4",
+      "position": "3",
+      "number": "4.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e7dca5e2f0ea5897e7c6992cfd28b0170addc10b1a1fc9f661a9d1f12a4f8757"
+        },
+        {
+          "label": "Решение и оценяване, № 4.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a7f52f5c84cb5bd2fa7447a325c9b9ac8c2565f86d26fa5d5aafc9e927f26e49"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-3-04",
+      "paperId": "RH-2014-ONLINE-4",
+      "position": "4",
+      "number": "4.4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e7dca5e2f0ea5897e7c6992cfd28b0170addc10b1a1fc9f661a9d1f12a4f8757"
+        },
+        {
+          "label": "Решение и оценяване, № 4.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/4%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a7f52f5c84cb5bd2fa7447a325c9b9ac8c2565f86d26fa5d5aafc9e927f26e49"
+        }
+      ],
+      "presentation": {
+        "statement": "В девет купчинки има 1, 2, 3, 4, 5, 6, 7, 8 и 9 клечки. Имаме право да вземем по равен брой клечки от две различни купчинки и да ги преместим в трета. Целта е да съберем всички клечки в една купчинка. Можем ли да направим това за по-малко от 6 хода?",
+        "responseType": "written",
+        "images": [],
+        "answer": "Да, за 5 хода.",
+        "solution": "Минималният брой ходове е 5. (1,2,3,4,5,6,7,8,9) → (1,1,3,3,7,6,7,8,9) → (0,0,3,3,7,8,7,8,9) → (0,0,0,0,7,8,7,8,15) → (0,0,0,0,0,8,0,8,29) → (0,0,0,0,0,0,0,0,45)."
+      }
+    },
+    {
+      "problemId": "RH-2014-ONLINE-5-01",
+      "paperId": "RH-2014-ONLINE-5",
+      "position": "1",
+      "number": "5.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3fe947a805364e306bba025dae1600ce700968fec7903ed6150e0d36e87d1ea7"
+        },
+        {
+          "label": "Решение и оценяване, № 5.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0ef76474ae4968258d3317cc856e7c75ed0651935fca623d116da9a2078b5c27"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-5-02",
+      "paperId": "RH-2014-ONLINE-5",
+      "position": "2",
+      "number": "5.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3fe947a805364e306bba025dae1600ce700968fec7903ed6150e0d36e87d1ea7"
+        },
+        {
+          "label": "Решение и оценяване, № 5.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0ef76474ae4968258d3317cc856e7c75ed0651935fca623d116da9a2078b5c27"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-5-03",
+      "paperId": "RH-2014-ONLINE-5",
+      "position": "3",
+      "number": "5.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3fe947a805364e306bba025dae1600ce700968fec7903ed6150e0d36e87d1ea7"
+        },
+        {
+          "label": "Решение и оценяване, № 5.3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/5%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0ef76474ae4968258d3317cc856e7c75ed0651935fca623d116da9a2078b5c27"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-5-04",
+      "paperId": "RH-2014-ONLINE-5",
+      "position": "4",
+      "number": "5.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/5%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3fe947a805364e306bba025dae1600ce700968fec7903ed6150e0d36e87d1ea7"
+        },
+        {
+          "label": "Решение и оценяване, № 5.4, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/5%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0ef76474ae4968258d3317cc856e7c75ed0651935fca623d116da9a2078b5c27"
+        }
+      ]
+    },
+    {
+      "problemId": "NOM-2019-FINAL-7-02",
+      "paperId": "RH-2014-ONLINE-6",
+      "position": "1",
+      "number": "6.1",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6552b847c6646416b36faac2a233a68f3fed48349a45465467fe731047effa5b"
+        },
+        {
+          "label": "Решение и оценяване, № 6.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e3f448435d0b11c373547efb2bde5d128eb6c12cf411ca5be0ca5e870b1e952e"
+        }
+      ],
+      "presentation": {
+        "statement": "На магистралата от Бургас до Ямбол на всеки километър има знак с две числа, изписани от двете му страни. За тези, които пътуват от Бургас, числото от табелата показва колко километра остават до Ямбол, а за тези които пътуват от Ямбол табелата показва колко километра остават до Бургас. Намерете разстоянието по магистралата между двата града, ако сумата от цифрите на двете числа, написани на всяка табела, е равна на 17.",
+        "responseType": "written",
+        "images": [],
+        "answer": "89 км",
+        "solution": "Ако разстоянието е над 89 км, на табелата с 89 от едната страна ще има положително число от другата и сборът на цифрите ще е над 17. При разстояние до 10 км сборът не достига 17. На табелата с 10 от другата страна трябва да има поне 79, защото до 78 сборът на цифрите е най-много 15. Значи разстоянието е точно 89 км. За всяка двойка допълващи се до 89 числа единиците имат сбор 9, а десетиците – 8."
+      }
+    },
+    {
+      "problemId": "RH-2014-ONLINE-6-02",
+      "paperId": "RH-2014-ONLINE-6",
+      "position": "2",
+      "number": "6.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6552b847c6646416b36faac2a233a68f3fed48349a45465467fe731047effa5b"
+        },
+        {
+          "label": "Решение и оценяване, № 6.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/6%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e3f448435d0b11c373547efb2bde5d128eb6c12cf411ca5be0ca5e870b1e952e"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-6-03",
+      "paperId": "RH-2014-ONLINE-6",
+      "position": "3",
+      "number": "6.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6552b847c6646416b36faac2a233a68f3fed48349a45465467fe731047effa5b"
+        },
+        {
+          "label": "Решение и оценяване, № 6.3, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/6%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e3f448435d0b11c373547efb2bde5d128eb6c12cf411ca5be0ca5e870b1e952e"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-5-04",
+      "paperId": "RH-2014-ONLINE-6",
+      "position": "4",
+      "number": "6.4",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/6%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "6552b847c6646416b36faac2a233a68f3fed48349a45465467fe731047effa5b"
+        },
+        {
+          "label": "Решение и оценяване, № 6.4, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/6%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e3f448435d0b11c373547efb2bde5d128eb6c12cf411ca5be0ca5e870b1e952e"
+        }
+      ],
+      "presentation": {
+        "statement": "Дадени са две перпендикулярни прави. Начертайте четири еднакви квадрата, които да нямат обща точка помежду си, но всеки квадрат да отсича по една отсечка от всяка от двете прави.",
+        "responseType": "written",
+        "images": [
+          {
+            "assetId": "RH-2014-ONLINE-6-04.png",
+            "role": "solution",
+            "width": 1035,
+            "height": 663,
+            "alt": "Четири отделни наклонени квадрата, всеки пресечен от двете прави."
+          }
+        ],
+        "answer": "Възможно е, както е показано на чертежа.",
+        "solution": "Подреждаме квадратите в два реда около пресечната точка и ги накланяме в една и съща посока. Разположението е показано на чертежа.",
+        "solutionSteps": [
+          {
+            "step": 1,
+            "images": [
+              "RH-2014-ONLINE-6-04.png"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "RH-2014-ONLINE-7-01",
+      "paperId": "RH-2014-ONLINE-7",
+      "position": "1",
+      "number": "7.1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8dd157b0003a8744f0e627151a91d29463e2a49d13f3a01f8d0f32883f2aafb9"
+        },
+        {
+          "label": "Решение и оценяване, № 7.1, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7d125591388f40832be23696f71dc18e2fb17b031dbddbbf393bb80511c46b28"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-7-02",
+      "paperId": "RH-2014-ONLINE-7",
+      "position": "2",
+      "number": "7.2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8dd157b0003a8744f0e627151a91d29463e2a49d13f3a01f8d0f32883f2aafb9"
+        },
+        {
+          "label": "Решение и оценяване, № 7.2, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/7%20%D0%BA%D0%BB/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7d125591388f40832be23696f71dc18e2fb17b031dbddbbf393bb80511c46b28"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-7-03",
+      "paperId": "RH-2014-ONLINE-7",
+      "position": "3",
+      "number": "7.3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.3, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8dd157b0003a8744f0e627151a91d29463e2a49d13f3a01f8d0f32883f2aafb9"
+        },
+        {
+          "label": "Решение и оценяване, № 7.3, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/7%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7d125591388f40832be23696f71dc18e2fb17b031dbddbbf393bb80511c46b28"
+        }
+      ]
+    },
+    {
+      "problemId": "RH-2014-ONLINE-7-04",
+      "paperId": "RH-2014-ONLINE-7",
+      "position": "4",
+      "number": "7.4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7.4, с. 1",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/7%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8dd157b0003a8744f0e627151a91d29463e2a49d13f3a01f8d0f32883f2aafb9"
+        },
+        {
+          "label": "Решение и оценяване, № 7.4, с. 2",
+          "url": "https://klasirane.com/api/competitions/RH/All/2014/7%20%D0%BA%D0%BB/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7d125591388f40832be23696f71dc18e2fb17b031dbddbbf393bb80511c46b28"
+        }
+      ]
+    }
+  ]
+}
