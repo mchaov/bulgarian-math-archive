@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 6,298 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 6,406 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 642 papers and 5,987 known positions. Of these, 5004 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 660 papers and 6,095 known positions. Of these, 5112 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -82,83 +82,6 @@ The [review queue](tracking.json) contains 642 papers and 5,987 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
-- TD · 2025 · MAIN · <https://klasirane.com/api/competitions/TD/All/2025/5%20%D0%BA%D0%BB/probs>
-- TD · 2025 · MAIN · <https://klasirane.com/api/competitions/TD/All/2025/5%20%D0%BA%D0%BB/sol>
-- TD · 2025 · MAIN · <https://klasirane.com/api/competitions/TD/All/2025/6%20%D0%BA%D0%BB/probs>
-- TD · 2025 · MAIN · <https://klasirane.com/api/competitions/TD/All/2025/6%20%D0%BA%D0%BB/sol>
-- TD · 2025 · MAIN · <https://klasirane.com/api/competitions/TD/All/2025/7%20%D0%BA%D0%BB/probs>
-- TD · 2025 · MAIN · <https://klasirane.com/api/competitions/TD/All/2025/7%20%D0%BA%D0%BB/sol>
-- TD · 2025 · MAIN · <https://klasirane.com/api/competitions/TD/All/2025/8%20%D0%BA%D0%BB/probs>
-- TD · 2025 · MAIN · <https://klasirane.com/api/competitions/TD/All/2025/8%20%D0%BA%D0%BB/sol>
-- TD · 2025 · MAIN · <https://klasirane.com/api/competitions/TD/All/2025/9%20%D0%BA%D0%BB/probs>
-- TD · 2025 · MAIN · <https://klasirane.com/api/competitions/TD/All/2025/9%20%D0%BA%D0%BB/sol>
-- TD · 2025 · MAIN · <https://klasirane.com/api/competitions/TD/All/2025/10%20%D0%BA%D0%BB/probs>
-- TD · 2025 · MAIN · <https://klasirane.com/api/competitions/TD/All/2025/10%20%D0%BA%D0%BB/sol>
-- TD · 2025 · MAIN · <https://klasirane.com/api/competitions/TD/All/2025/11%20%D0%BA%D0%BB/probs>
-- TD · 2025 · MAIN · <https://klasirane.com/api/competitions/TD/All/2025/11%20%D0%BA%D0%BB/sol>
-- TD · 2024 · MAIN · <https://klasirane.com/api/competitions/TD/All/2024/5%20%D0%BA%D0%BB/probs>
-- TD · 2024 · MAIN · <https://klasirane.com/api/competitions/TD/All/2024/6%20%D0%BA%D0%BB/probs>
-- TD · 2024 · MAIN · <https://klasirane.com/api/competitions/TD/All/2024/7%20%D0%BA%D0%BB/probs>
-- TD · 2024 · MAIN · <https://klasirane.com/api/competitions/TD/All/2024/8%20%D0%BA%D0%BB/probs>
-- TD · 2024 · MAIN · <https://klasirane.com/api/competitions/TD/All/2024/9%20%D0%BA%D0%BB/probs>
-- TD · 2024 · MAIN · <https://klasirane.com/api/competitions/TD/All/2024/10%20%D0%BA%D0%BB/probs>
-- TD · 2024 · MAIN · <https://klasirane.com/api/competitions/TD/All/2024/11%20%D0%BA%D0%BB/probs>
-- TD · 2023 · MAIN · <https://klasirane.com/api/competitions/TD/All/2023/5%20%D0%BA%D0%BB/probs>
-- TD · 2023 · MAIN · <https://klasirane.com/api/competitions/TD/All/2023/5%20%D0%BA%D0%BB/sol>
-- TD · 2023 · MAIN · <https://klasirane.com/api/competitions/TD/All/2023/6%20%D0%BA%D0%BB/probs>
-- TD · 2023 · MAIN · <https://klasirane.com/api/competitions/TD/All/2023/6%20%D0%BA%D0%BB/sol>
-- TD · 2023 · MAIN · <https://klasirane.com/api/competitions/TD/All/2023/7%20%D0%BA%D0%BB/probs>
-- TD · 2023 · MAIN · <https://klasirane.com/api/competitions/TD/All/2023/7%20%D0%BA%D0%BB/sol>
-- TD · 2023 · MAIN · <https://klasirane.com/api/competitions/TD/All/2023/8%20%D0%BA%D0%BB/probs>
-- TD · 2023 · MAIN · <https://klasirane.com/api/competitions/TD/All/2023/8%20%D0%BA%D0%BB/sol>
-- TD · 2023 · MAIN · <https://klasirane.com/api/competitions/TD/All/2023/9%20%D0%BA%D0%BB/probs>
-- TD · 2023 · MAIN · <https://klasirane.com/api/competitions/TD/All/2023/9%20%D0%BA%D0%BB/sol>
-- TD · 2023 · MAIN · <https://klasirane.com/api/competitions/TD/All/2023/10%20%D0%BA%D0%BB/probs>
-- TD · 2023 · MAIN · <https://klasirane.com/api/competitions/TD/All/2023/10%20%D0%BA%D0%BB/sol>
-- TD · 2023 · MAIN · <https://klasirane.com/api/competitions/TD/All/2023/11%20%D0%BA%D0%BB/probs>
-- TD · 2023 · MAIN · <https://klasirane.com/api/competitions/TD/All/2023/11%20%D0%BA%D0%BB/sol>
-- TD · 2022 · MAIN · <https://klasirane.com/api/competitions/TD/All/2022/5%20%D0%BA%D0%BB/probs>
-- TD · 2022 · MAIN · <https://klasirane.com/api/competitions/TD/All/2022/5%20%D0%BA%D0%BB/sol>
-- TD · 2022 · MAIN · <https://klasirane.com/api/competitions/TD/All/2022/6%20%D0%BA%D0%BB/probs>
-- TD · 2022 · MAIN · <https://klasirane.com/api/competitions/TD/All/2022/6%20%D0%BA%D0%BB/sol>
-- TD · 2022 · MAIN · <https://klasirane.com/api/competitions/TD/All/2022/7%20%D0%BA%D0%BB/probs>
-- TD · 2022 · MAIN · <https://klasirane.com/api/competitions/TD/All/2022/7%20%D0%BA%D0%BB/sol>
-- TD · 2022 · MAIN · <https://klasirane.com/api/competitions/TD/All/2022/8%20%D0%BA%D0%BB/probs>
-- TD · 2022 · MAIN · <https://klasirane.com/api/competitions/TD/All/2022/8%20%D0%BA%D0%BB/sol>
-- TD · 2022 · MAIN · <https://klasirane.com/api/competitions/TD/All/2022/9%20%D0%BA%D0%BB/probs>
-- TD · 2022 · MAIN · <https://klasirane.com/api/competitions/TD/All/2022/9%20%D0%BA%D0%BB/sol>
-- TD · 2022 · MAIN · <https://klasirane.com/api/competitions/TD/All/2022/10%20%D0%BA%D0%BB/probs>
-- TD · 2022 · MAIN · <https://klasirane.com/api/competitions/TD/All/2022/10%20%D0%BA%D0%BB/sol>
-- TD · 2022 · MAIN · <https://klasirane.com/api/competitions/TD/All/2022/11%20%D0%BA%D0%BB/probs>
-- TD · 2022 · MAIN · <https://klasirane.com/api/competitions/TD/All/2022/11%20%D0%BA%D0%BB/sol>
-- TD · 2017 · MAIN · <https://klasirane.com/api/competitions/TD/All/2017/5%20%D0%BA%D0%BB/probs>
-- TD · 2017 · MAIN · <https://klasirane.com/api/competitions/TD/All/2017/5%20%D0%BA%D0%BB/sol>
-- TD · 2017 · MAIN · <https://klasirane.com/api/competitions/TD/All/2017/6%20%D0%BA%D0%BB/probs>
-- TD · 2017 · MAIN · <https://klasirane.com/api/competitions/TD/All/2017/6%20%D0%BA%D0%BB/sol>
-- TD · 2017 · MAIN · <https://klasirane.com/api/competitions/TD/All/2017/7%20%D0%BA%D0%BB/probs>
-- TD · 2017 · MAIN · <https://klasirane.com/api/competitions/TD/All/2017/7%20%D0%BA%D0%BB/sol>
-- TD · 2017 · MAIN · <https://klasirane.com/api/competitions/TD/All/2017/8%20%D0%BA%D0%BB/probs>
-- TD · 2017 · MAIN · <https://klasirane.com/api/competitions/TD/All/2017/8%20%D0%BA%D0%BB/sol>
-- TD · 2017 · MAIN · <https://klasirane.com/api/competitions/TD/All/2017/9%20%D0%BA%D0%BB/probs>
-- TD · 2017 · MAIN · <https://klasirane.com/api/competitions/TD/All/2017/9%20%D0%BA%D0%BB/sol>
-- TD · 2017 · MAIN · <https://klasirane.com/api/competitions/TD/All/2017/10%20%D0%BA%D0%BB/probs>
-- TD · 2017 · MAIN · <https://klasirane.com/api/competitions/TD/All/2017/10%20%D0%BA%D0%BB/sol>
-- TD · 2017 · MAIN · <https://klasirane.com/api/competitions/TD/All/2017/11%20%D0%BA%D0%BB/probs>
-- TD · 2017 · MAIN · <https://klasirane.com/api/competitions/TD/All/2017/11%20%D0%BA%D0%BB/sol>
-- TD · 2016 · MAIN · <https://klasirane.com/api/competitions/TD/All/2016/5%20%D0%BA%D0%BB/probs>
-- TD · 2016 · MAIN · <https://klasirane.com/api/competitions/TD/All/2016/5%20%D0%BA%D0%BB/sol>
-- TD · 2016 · MAIN · <https://klasirane.com/api/competitions/TD/All/2016/6%20%D0%BA%D0%BB/probs>
-- TD · 2016 · MAIN · <https://klasirane.com/api/competitions/TD/All/2016/6%20%D0%BA%D0%BB/sol>
-- TD · 2016 · MAIN · <https://klasirane.com/api/competitions/TD/All/2016/7%20%D0%BA%D0%BB/probs>
-- TD · 2016 · MAIN · <https://klasirane.com/api/competitions/TD/All/2016/7%20%D0%BA%D0%BB/sol>
-- TD · 2016 · MAIN · <https://klasirane.com/api/competitions/TD/All/2016/8%20%D0%BA%D0%BB/probs>
-- TD · 2016 · MAIN · <https://klasirane.com/api/competitions/TD/All/2016/8%20%D0%BA%D0%BB/sol>
-- TD · 2016 · MAIN · <https://klasirane.com/api/competitions/TD/All/2016/9%20%D0%BA%D0%BB/probs>
-- TD · 2016 · MAIN · <https://klasirane.com/api/competitions/TD/All/2016/9%20%D0%BA%D0%BB/sol>
-- TD · 2016 · MAIN · <https://klasirane.com/api/competitions/TD/All/2016/10%20%D0%BA%D0%BB/probs>
-- TD · 2016 · MAIN · <https://klasirane.com/api/competitions/TD/All/2016/10%20%D0%BA%D0%BB/sol>
-- TD · 2016 · MAIN · <https://klasirane.com/api/competitions/TD/All/2016/11%20%D0%BA%D0%BB/probs>
-- TD · 2016 · MAIN · <https://klasirane.com/api/competitions/TD/All/2016/11%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 
@@ -708,6 +631,24 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [SP-2024-MAIN-7](competitions/SP.md) | inaccessible | Unconfirmed |
 | [SP-2024-MAIN-8](competitions/SP.md) | inaccessible | Unconfirmed |
 | [SP-2024-MAIN-9](competitions/SP.md) | inaccessible | Unconfirmed |
+| [TD-2016-MAIN-10-11](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [TD-2016-MAIN-5](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [TD-2016-MAIN-6](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [TD-2016-MAIN-7](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [TD-2016-MAIN-8](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [TD-2016-MAIN-9](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [TD-2017-MAIN-10-11](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [TD-2017-MAIN-5](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [TD-2017-MAIN-6](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [TD-2017-MAIN-7](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [TD-2017-MAIN-8](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [TD-2017-MAIN-9](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [TD-2022-MAIN-10-12](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [TD-2022-MAIN-5](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [TD-2022-MAIN-6](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [TD-2022-MAIN-7](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [TD-2022-MAIN-8](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [TD-2022-MAIN-9](competitions/TD.md) | incomplete | 1, 2, 3, 4, 5, 6 |
 | [VAS-2020-MAIN-11-12](competitions/VAS.md) | incomplete | 1, 2, 3, 4 |
 | [VAS-2020-MAIN-7-8](competitions/VAS.md) | incomplete | 1, 2, 3, 4 |
 | [VAS-2020-MAIN-9-10](competitions/VAS.md) | incomplete | 1, 2, 3, 4 |
