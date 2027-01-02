@@ -56,7 +56,7 @@ Select the competition for the research brief or the paper count for its registe
 | [RH · Роман Хайнацки](competitions/RH.md) | active | [42](../sources/papers/RH.json) | 2007–2015, 2017 | 179 | 44 | 0 | 0 | 0 | — |
 | [TFMI · Проф. Борислав Боянов](competitions/TFMI.md) | active | [36](../sources/papers/TFMI.json) | 2006–2020, 2023–2025 | 244 | 2 | 0 | 0 | 0 | — |
 | [IFYM · Фестивал на младите математици](competitions/IFYM.md) | active | [222](../sources/papers/IFYM.json) | 2010–2014 | 497 | 14 | 0 | 0 | 158 | — |
-| [IMAS · IMAS](competitions/IMAS.md) | active | [0](../sources/papers/IMAS.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [IMAS · IMAS](competitions/IMAS.md) | active | [58](../sources/papers/IMAS.json) | — | 0 | 0 | 0 | 0 | 58 | — |
 
 ## Collections
 
