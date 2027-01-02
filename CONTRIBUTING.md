@@ -27,6 +27,12 @@ npm run verify
 
 These checks work offline once dependencies are installed. For commands with arguments in Windows PowerShell, use `npm.cmd` to preserve the separator, for example `npm.cmd run check -- --series IS --year 2027 --round MAIN`. The [maintenance guide](docs/maintenance.md) includes the complete procedure, field names, sample findings, recovery steps and batch format.
 
+## Pick up a task
+
+For work that spans several sessions, follow the [task guide](tasks/README.md). Run `npm run tasks -- list`, then `npm run tasks -- status PLAN`. Check with other contributors before starting the next task. Local checkpoints stay on your machine.
+
+Commit the scoped work first. Record evidence for every acceptance criterion, including a reason for leaving files unchanged. After verification, commit the generated board and history entry together. Use a follow-up plan for remaining work. Keep earlier outcomes intact.
+
 ## Discover and archive material
 
 **For people** — Start with the [monitored pages](sources/websites.json). Compare the organizer's index with [current decisions](sources/scouting.json) and the [research queue](research/tracking.json). Read the actual document, confirm its printed edition and check for corrections. A calendar can confirm a date while the paper is still missing. A web search snippet alone is insufficient.

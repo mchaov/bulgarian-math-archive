@@ -37,13 +37,15 @@ function gradingNeeds(unanswered) {
 }
 
 // Match the queue to the register by paper and printed position, including subparts.
-function paperIndex({ competitions, registers, tracking }) {
+export function paperIndex({ competitions, registers, tracking }) {
   const active = new Map(competitions.competitions.filter(c => c.status === 'active').map(c => [c.id, c.name]));
   const papers = new Map();
   function record(series, id, paper) {
     if (!active.has(series) || Object.hasOwn(tracking.closedAliases, id)) return;
     if (!papers.has(id)) papers.set(id, {
       id, series, name: active.get(series), period: paper.dateLabel ?? paper.period,
+      year: paper.year, round: paper.roundCode ?? paper.round,
+      urls: paper.urls, documentIds: paper.documentIds,
       collectionIds: paper.collectionIds, positions: new Map(),
     });
     const rows = papers.get(id).positions;

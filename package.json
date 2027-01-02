@@ -14,8 +14,9 @@
     "report": "node tools/reporting/index.mjs",
     "validate": "node tools/validation/index.mjs",
     "export": "node tools/export/index.mjs",
+    "tasks": "node tools/tasks/index.mjs",
     "test": "node --test",
-    "verify": "npm test && npm run validate && npm run report -- --check"
+    "verify": "npm test && npm run validate && npm run report -- --check && npm run tasks -- validate"
   },
   "devDependencies": {
     "ajv": "^8.17.1",

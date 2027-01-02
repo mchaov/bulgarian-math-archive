@@ -46,7 +46,14 @@ Run commands from the repository root. The first `--` passes subsequent flags to
 | `npm run validate` | [validation/index.mjs](tools/validation/index.mjs) | Checks schemas, relationships, evidence, research state, original bytes and PNG dimensions. Prints totals. |
 | `npm run export` | [export/index.mjs](tools/export/index.mjs) | Validates and writes `dist/archive.json`. Use `--check` to compare an existing export without replacing it. |
 | `npm test` | [tests](tests/) | Runs `node --test` for unit and integration tests. |
-| `npm run verify` | [package.json](package.json) | Runs tests, validation and the read-only report check in order. Stops at the first failure. |
+| `npm run tasks -- --help` | [tasks/index.mjs](tools/tasks/index.mjs) | Lists commands for creating plans, recording checkpoints and reconciling outcomes. |
+| `npm run verify` | [package.json](package.json) | Runs tests, archive validation, report freshness and portable task validation. Stops at the first failure. |
+
+### Plan and track work
+
+The [task guide](tasks/README.md) covers manual plans, ledger and approved index generators, separate work and tracking commits, recovery, and follow-up. Execution needs Git and a full checkout. The tests use isolated temporary Git repositories. `npm run tasks -- validate` reads portable plans, templates, history and boards without local state.
+
+Use [generate.mjs](tools/tasks/generate.mjs) to add a source adapter. Return ordered tasks with stable selectors and input hashes. Resolve those selectors in `slices` and check them in `validateSource`. The [queue](tools/tasks/queue.mjs) checks transitions, [proof](tools/tasks/proof.mjs) matches publications to commits, and [receipts](tools/tasks/receipts.mjs) checks records. Exercise a handoff with `node --test tests/integration/tasks-workflow.test.mjs`.
 
 ### Routine maintenance
 

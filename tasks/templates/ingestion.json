@@ -1,0 +1,42 @@
+{
+  "id": "T001",
+  "title": "Archive the example paper",
+  "type": "ingestion",
+  "purpose": "Preserve and compile the complete paper.",
+  "scope": [
+    "raw/EX/",
+    "compiled/EX/2027.json",
+    "sources/documents.json",
+    "sources/papers/EX.json",
+    "assets/EX/",
+    "assets/manifest.json",
+    "research/",
+    "summary.md"
+  ],
+  "steps": [
+    {
+      "id": "S001",
+      "title": "Review the 2027 main round.",
+      "slice": {
+        "series": "EX",
+        "year": 2027,
+        "targetRound": "MAIN",
+        "groups": [
+          {
+            "group": "Group A",
+            "questions": "https://example.org/paper.pdf",
+            "keys": "https://example.org/key.pdf",
+            "video": null
+          }
+        ]
+      }
+    }
+  ],
+  "outputs": [
+    "Originals with inventory entries, paper register, compiled appearances and updated research reports"
+  ],
+  "criteria": [
+    "Every document has a recorded disposition and extraction evidence where applicable.",
+    "Every position has a verified appearance or a documented research gap."
+  ]
+}

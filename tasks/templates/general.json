@@ -1,0 +1,26 @@
+{
+  "id": "T001",
+  "title": "Check the setup guide",
+  "type": "general",
+  "purpose": "Help a new contributor run the documented checks.",
+  "scope": [
+    "developer.md"
+  ],
+  "steps": [
+    {
+      "id": "S001",
+      "title": "Compare the setup instructions with package.json and the locked dependencies."
+    },
+    {
+      "id": "S002",
+      "title": "Correct any differences and test the documented commands."
+    }
+  ],
+  "outputs": [
+    "An accurate setup section in developer.md"
+  ],
+  "criteria": [
+    "The guide names the supported Node.js version.",
+    "The listed verification command works from the repository root."
+  ]
+}

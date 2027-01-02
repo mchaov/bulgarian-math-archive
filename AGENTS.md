@@ -2,6 +2,10 @@
 
 Read [README.md](README.md), [CONTRIBUTING.md](CONTRIBUTING.md) and the [data model](docs/data-model.md). This repository preserves mathematical originals, structured questions, evidence and current research. Executable work is limited to gathering, maintaining, checking, reporting and exporting the archive.
 
+## Work through a plan
+
+For multi-task work, follow the [task guide](tasks/README.md). Check `status` and `next` before starting. Resume an active task from its verified checkpoints. Stop on failed checks or unexpected changes. Follow the plan's policy for partial or deferred work. Report the verified changes, evidence, remaining work and next task at each handoff. Preserve tracked outcomes and keep detailed receipts in `.work/tasks/`. A plan grants no publication or Git permissions.
+
 ## Find sources
 
 Use [`$scan-contest-sources`](.agents/skills/scan-contest-sources/SKILL.md) when researching a new URL, correction or missing document. Example: `$scan-contest-sources Check IS 2018 for amended keys`. Read the competition brief, paper register, [follow-up report](research/OUTSTANDING.md) and existing source decisions first.
