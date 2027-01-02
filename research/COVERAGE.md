@@ -57,7 +57,7 @@ Select the competition for the research brief or the paper count for its registe
 | [TFMI · Проф. Борислав Боянов](competitions/TFMI.md) | active | [36](../sources/papers/TFMI.json) | 2006–2020, 2023–2025 | 244 | 2 | 0 | 0 | 0 | — |
 | [IFYM · Фестивал на младите математици](competitions/IFYM.md) | active | [222](../sources/papers/IFYM.json) | 2010–2014 | 497 | 14 | 0 | 0 | 158 | — |
 | [IMAS · IMAS](competitions/IMAS.md) | active | [58](../sources/papers/IMAS.json) | — | 0 | 0 | 0 | 0 | 58 | — |
-| [IMC · IMC](competitions/IMC.md) | active | [0](../sources/papers/IMC.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [IMC · IMC](competitions/IMC.md) | active | [92](../sources/papers/IMC.json) | 2003–2019, 2021–2024, 2026 | 939 | 23 | 1 | 0 | 15 | — |
 
 ## Collections
 
@@ -97,7 +97,7 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 30 | IMAS · група Junior | 0 |
 | 31 | IMAS · група Middle Primary | 0 |
 | 32 | IMAS · група Upper Primary | 0 |
-| 33 | IMC · група EMIC | 0 |
-| 34 | IMC · група IWYMIC | 0 |
+| 33 | IMC · група EMIC | 494 |
+| 34 | IMC · група IWYMIC | 467 |
 
-63,771 problem and collection pairs across 34 collections.
+64,732 problem and collection pairs across 34 collections.

@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 8,815 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 8,986 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 877 papers and 8,504 known positions. Of these, 7521 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 892 papers and 8,675 known positions. Of these, 7692 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -96,194 +96,6 @@ The [review queue](tracking.json) contains 877 papers and 8,504 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
-- IMC · 2026 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2026/Individual/probs>
-- IMC · 2026 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2026/Individual/sol>
-- IMC · 2026 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2026/Team/probs>
-- IMC · 2026 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2026/Team/sol>
-- IMC · 2026 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2026/Individual/probs>
-- IMC · 2026 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2026/Individual/sol>
-- IMC · 2026 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2026/Team/probs>
-- IMC · 2026 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2026/Team/sol>
-- IMC · 2024 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2024/Individual/probs>
-- IMC · 2024 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2024/Individual/sol>
-- IMC · 2024 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2024/Team/probs>
-- IMC · 2024 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2024/Team/sol>
-- IMC · 2024 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2024/Individual/probs>
-- IMC · 2024 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2024/Individual/sol>
-- IMC · 2024 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2024/Team/probs>
-- IMC · 2024 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2024/Team/sol>
-- IMC · 2023 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2023/Individual/probs>
-- IMC · 2023 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2023/Individual/sol>
-- IMC · 2023 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2023/Team/probs>
-- IMC · 2023 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2023/Team/sol>
-- IMC · 2023 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2023/Individual/probs>
-- IMC · 2023 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2023/Individual/sol>
-- IMC · 2023 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2023/Team/probs>
-- IMC · 2023 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2023/Team/sol>
-- IMC · 2022 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2022/Individual/probs>
-- IMC · 2022 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2022/Individual/sol>
-- IMC · 2022 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2022/Team/probs>
-- IMC · 2022 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2022/Team/sol>
-- IMC · 2022 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2022/Individual/probs>
-- IMC · 2022 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2022/Individual/sol>
-- IMC · 2022 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2022/Team/probs>
-- IMC · 2022 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2022/Team/sol>
-- IMC · 2021 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2021/Individual/probs>
-- IMC · 2021 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2021/Individual/sol>
-- IMC · 2021 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2021/Team/probs>
-- IMC · 2021 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2021/Team/sol>
-- IMC · 2021 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2021/Individual/probs>
-- IMC · 2021 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2021/Individual/sol>
-- IMC · 2021 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2021/Team/probs>
-- IMC · 2021 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2021/Team/sol>
-- IMC · 2019 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2019/Individual/probs>
-- IMC · 2019 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2019/Individual/sol>
-- IMC · 2019 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2019/Team/probs>
-- IMC · 2019 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2019/Team/sol>
-- IMC · 2019 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2019/Individual/probs>
-- IMC · 2019 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2019/Individual/sol>
-- IMC · 2019 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2019/Team/probs>
-- IMC · 2019 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2019/Team/sol>
-- IMC · 2018 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2018/Individual/probs>
-- IMC · 2018 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2018/Individual/sol>
-- IMC · 2018 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2018/Team/probs>
-- IMC · 2018 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2018/Team/sol>
-- IMC · 2018 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2018/Individual/probs>
-- IMC · 2018 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2018/Individual/sol>
-- IMC · 2018 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2018/Team/probs>
-- IMC · 2018 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2018/Team/sol>
-- IMC · 2017 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Individual/probs>
-- IMC · 2017 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Individual/sol>
-- IMC · 2017 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/probs>
-- IMC · 2017 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/sol>
-- IMC · 2017 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Individual/probs>
-- IMC · 2017 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Individual/sol>
-- IMC · 2017 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/probs>
-- IMC · 2017 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/sol>
-- IMC · 2016 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2016/Individual/probs>
-- IMC · 2016 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2016/Individual/sol>
-- IMC · 2016 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2016/Team/probs>
-- IMC · 2016 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2016/Team/sol>
-- IMC · 2016 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2016/Individual/probs>
-- IMC · 2016 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2016/Individual/sol>
-- IMC · 2016 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2016/Team/probs>
-- IMC · 2016 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2016/Team/sol>
-- IMC · 2015 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2015/Individual/probs>
-- IMC · 2015 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2015/Individual/sol>
-- IMC · 2015 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2015/Team/probs>
-- IMC · 2015 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2015/Team/sol>
-- IMC · 2015 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2015/Individual/probs>
-- IMC · 2015 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2015/Individual/sol>
-- IMC · 2015 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2015/Team/probs>
-- IMC · 2015 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2015/Team/sol>
-- IMC · 2014 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2014/Individual/probs>
-- IMC · 2014 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2014/Individual/sol>
-- IMC · 2014 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2014/Team/probs>
-- IMC · 2014 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2014/Team/sol>
-- IMC · 2014 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2014/Individual/probs>
-- IMC · 2014 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2014/Individual/sol>
-- IMC · 2014 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2014/Team/probs>
-- IMC · 2014 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2014/Team/sol>
-- IMC · 2013 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2013/Individual/probs>
-- IMC · 2013 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2013/Individual/sol>
-- IMC · 2013 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2013/Team/probs>
-- IMC · 2013 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2013/Team/sol>
-- IMC · 2013 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2013/Individual/probs>
-- IMC · 2013 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2013/Individual/sol>
-- IMC · 2013 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2013/Team/probs>
-- IMC · 2013 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2013/Team/sol>
-- IMC · 2012 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2012/Individual/probs>
-- IMC · 2012 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2012/Individual/sol>
-- IMC · 2012 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2012/Team/probs>
-- IMC · 2012 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2012/Team/sol>
-- IMC · 2012 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2012/Individual/probs>
-- IMC · 2012 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2012/Individual/sol>
-- IMC · 2012 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2012/Team/probs>
-- IMC · 2012 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2012/Team/sol>
-- IMC · 2011 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2011/Individual/probs>
-- IMC · 2011 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2011/Individual/sol>
-- IMC · 2011 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2011/Team/probs>
-- IMC · 2011 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2011/Team/sol>
-- IMC · 2011 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2011/Individual/probs>
-- IMC · 2011 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2011/Individual/sol>
-- IMC · 2011 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2011/Team/probs>
-- IMC · 2011 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2011/Team/sol>
-- IMC · 2010 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2010/Individual/probs>
-- IMC · 2010 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2010/Individual/sol>
-- IMC · 2010 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2010/Team/probs>
-- IMC · 2010 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2010/Team/sol>
-- IMC · 2010 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2010/Individual/probs>
-- IMC · 2010 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2010/Individual/sol>
-- IMC · 2010 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2010/Team/probs>
-- IMC · 2010 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2010/Team/sol>
-- IMC · 2009 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2009/Individual/probs>
-- IMC · 2009 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2009/Individual/sol>
-- IMC · 2009 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2009/Team/probs>
-- IMC · 2009 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2009/Team/sol>
-- IMC · 2009 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2009/Individual/probs>
-- IMC · 2009 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2009/Individual/sol>
-- IMC · 2009 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2009/Team/probs>
-- IMC · 2009 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2009/Team/sol>
-- IMC · 2008 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2008/Individual/probs>
-- IMC · 2008 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2008/Individual/sol>
-- IMC · 2008 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2008/Team/probs>
-- IMC · 2008 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2008/Team/sol>
-- IMC · 2008 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2008/Individual/probs>
-- IMC · 2008 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2008/Individual/sol>
-- IMC · 2008 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2008/Team/probs>
-- IMC · 2008 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2008/Team/sol>
-- IMC · 2007 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2007/Individual/probs>
-- IMC · 2007 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2007/Individual/sol>
-- IMC · 2007 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2007/Team/probs>
-- IMC · 2007 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2007/Team/sol>
-- IMC · 2007 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2007/Individual/probs>
-- IMC · 2007 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2007/Individual/sol>
-- IMC · 2007 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2007/Team/probs>
-- IMC · 2007 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2007/Team/sol>
-- IMC · 2006 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2006/Individual/probs>
-- IMC · 2006 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2006/Individual/sol>
-- IMC · 2006 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2006/Team/probs>
-- IMC · 2006 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2006/Team/sol>
-- IMC · 2006 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2006/Individual/probs>
-- IMC · 2006 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2006/Individual/sol>
-- IMC · 2006 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2006/Team/probs>
-- IMC · 2006 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2006/Team/sol>
-- IMC · 2005 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2005/Individual/probs>
-- IMC · 2005 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2005/Individual/sol>
-- IMC · 2005 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2005/Team/probs>
-- IMC · 2005 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2005/Team/sol>
-- IMC · 2005 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2005/Individual/probs>
-- IMC · 2005 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2005/Individual/sol>
-- IMC · 2005 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2005/Team/probs>
-- IMC · 2005 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2005/Team/sol>
-- IMC · 2004 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2004/Individual/probs>
-- IMC · 2004 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2004/Individual/sol>
-- IMC · 2004 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2004/Team/probs>
-- IMC · 2004 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2004/Team/sol>
-- IMC · 2004 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2004/Individual/probs>
-- IMC · 2004 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2004/Individual/sol>
-- IMC · 2004 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2004/Team/probs>
-- IMC · 2004 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2004/Team/sol>
-- IMC · 2003 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2003/Individual/probs>
-- IMC · 2003 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2003/Individual/sol>
-- IMC · 2003 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2003/Team/probs>
-- IMC · 2003 · EMIC · <https://klasirane.com/api/competitions/IMC/1-EMIC/2003/Team/sol>
-- IMC · 2002 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2002/Individual/probs>
-- IMC · 2002 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2002/Individual/sol>
-- IMC · 2002 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2002/Team/probs>
-- IMC · 2002 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2002/Team/sol>
-- IMC · 2001 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2001/Individual/probs>
-- IMC · 2001 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2001/Individual/sol>
-- IMC · 2001 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2001/Team/probs>
-- IMC · 2001 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2001/Team/sol>
-- IMC · 2000 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2000/Individual/probs>
-- IMC · 2000 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2000/Individual/sol>
-- IMC · 2000 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2000/Team/probs>
-- IMC · 2000 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/2000/Team/sol>
-- IMC · 1999 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/1999/Individual/probs>
-- IMC · 1999 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/1999/Individual/sol>
-- IMC · 1999 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/1999/Team/probs>
-- IMC · 1999 · IWYMIC · <https://klasirane.com/api/competitions/IMC/2-IWYMIC/1999/Team/sol>
 
 ## Hosts awaiting approval
 
@@ -754,6 +566,21 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [IMAS-2020-SECOND-J](competitions/IMAS.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
 | [IMAS-2020-SECOND-MP](competitions/IMAS.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
 | [IMAS-2020-SECOND-UP](competitions/IMAS.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [IMC-1999-IWYMIC-IND](competitions/IMC.md) | incomplete | A1, A2, A3, A4, A5, A6, A7, A8, A9, A10, A11, A12, B1, B2, B3 |
+| [IMC-1999-IWYMIC-TEAM](competitions/IMC.md) | incomplete | 1, 2, 3, 4, 5 |
+| [IMC-2000-IWYMIC-IND](competitions/IMC.md) | incomplete | A1, A2, A3, A4, A5, A6, A7, A8, A9, A10, A11, A12, B1, B2, B3 |
+| [IMC-2000-IWYMIC-TEAM](competitions/IMC.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [IMC-2001-IWYMIC-IND](competitions/IMC.md) | incomplete | A1, A2, A3, A4, A5, A6, A7, A8, A9, A10, B1, B2, B3 |
+| [IMC-2001-IWYMIC-TEAM](competitions/IMC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IMC-2002-IWYMIC-IND](competitions/IMC.md) | incomplete | A1, A2, A3, A4, A5, A6, A7, A8, A9, A10, A11, A12, B1, B2, B3 |
+| [IMC-2002-IWYMIC-TEAM](competitions/IMC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IMC-2005-EMIC-IND](competitions/IMC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [IMC-2005-EMIC-TEAM](competitions/IMC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [IMC-2015-EMIC-IND](competitions/IMC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [IMC-2015-IWYMIC-IND](competitions/IMC.md) | incomplete | A1, A2, A3, A4, A5, A6, A7, A8, A9, A10, A11, A12, B1, B2, B3 |
+| [IMC-2016-IWYMIC-IND](competitions/IMC.md) | reviewed | A12 |
+| [IMC-2017-EMIC-IND](competitions/IMC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [IMC-2017-IWYMIC-IND](competitions/IMC.md) | incomplete | A1, A2, A3, A4, A5, A6, A7, A8, A9, A10, A11, A12, B1, B2, B3 |
 | [IMO-1994-SELECTION](competitions/IMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
 | [IMO-2016-SELECTION](competitions/IMO.md) | incomplete | 1, 2, 3, 4, 5, 6 |
 | [IS-2005-MAIN-4](competitions/IS.md) | reviewed | 13 |

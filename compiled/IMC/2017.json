@@ -1,0 +1,947 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "IMC",
+  "year": 2017,
+  "problems": [
+    {
+      "id": "IMC-2017-EMIC-TEAM-01",
+      "title": "Разрязване и сглобяване на квадрат",
+      "type": "geometry",
+      "topic": "Разрязване, покриване и сгъване – разрязване и сглобяване на квадрат",
+      "problemTypes": [
+        "C4"
+      ],
+      "isWordProblem": false,
+      "statement": "Разрежете дадената фигура на две еднакви части и от тях сглобете квадрат. Можете да завъртате частите или да ги обръщате огледално.",
+      "responseType": "marking",
+      "images": [
+        {
+          "assetId": "IMC-2017-EMIC-TEAM-01.png",
+          "role": "question",
+          "width": 635,
+          "height": 550,
+          "alt": "Фигура с последен ред, изместен надясно с една клетка."
+        },
+        {
+          "assetId": "IMC-2017-EMIC-TEAM-01-2.png",
+          "role": "answer",
+          "width": 874,
+          "height": 281,
+          "alt": "Разделяне на две еднакви части и сглобяване на квадрата."
+        }
+      ],
+      "answer": "Двете части с по три зъба се подреждат в квадрат 6 × 6, както е показано."
+    },
+    {
+      "id": "IMC-2017-EMIC-TEAM-02",
+      "title": "Буквено събиране",
+      "type": "counting",
+      "topic": "Скрити числа и везни – буквено събиране",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека всяка от буквите L, U, C, K, N, W, I, M означава различна цифра от 1 до 9, а O означава 0. Намерете броя на решенията на \\(\\overline{LUCK}+\\overline{NOW}=\\overline{IIMC}\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IMC-2017-EMIC-TEAM-02.png",
+          "role": "question",
+          "width": 391,
+          "height": 225,
+          "alt": "Вертикално събиране на LUCK и NOW със сбор IIMC."
+        }
+      ],
+      "answer": "24"
+    },
+    {
+      "id": "IMC-2017-EMIC-TEAM-03",
+      "title": "Кратно на 704",
+      "type": "extrema",
+      "topic": "Делимост и остатъци – кратно на 704",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете най-малкото кратно на 704, което е записано само с цифрите 1 и 2. Цифрите могат да се повтарят.",
+      "responseType": "written",
+      "images": [],
+      "answer": "2112"
+    },
+    {
+      "id": "IMC-2017-EMIC-TEAM-04",
+      "title": "Сбор на два точни квадрата",
+      "type": "counting",
+      "topic": "Делимост и остатъци – сбор на два точни квадрата",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Колко цели положителни числа, по-малки или равни на 2017, имат цифра на единиците 7 и могат да се представят като сбор на два точни квадрата?",
+      "responseType": "written",
+      "images": [],
+      "answer": "63"
+    },
+    {
+      "id": "IMC-2017-EMIC-TEAM-05",
+      "title": "Диагонали без общи точки",
+      "type": "extrema",
+      "topic": "Броене на фигури – диагонали без общи точки",
+      "problemTypes": [
+        "C1"
+      ],
+      "isWordProblem": false,
+      "statement": "В някои от единичните квадратчета на квадратна мрежа 18 × 18 са начертани диагонали, всичките в една и съща посока. Ако никои два диагонала нямат обща точка, колко най-много диагонала могат да се начертаят? Покажете пример, с който този брой се постига.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IMC-2017-EMIC-TEAM-05.png",
+          "role": "question",
+          "width": 761,
+          "height": 759,
+          "alt": "Квадратна мрежа 18 × 18."
+        },
+        {
+          "assetId": "IMC-2017-EMIC-TEAM-05-2.png",
+          "role": "answer",
+          "width": 441,
+          "height": 416,
+          "alt": "Подреждане на 171 диагонала без общи точки."
+        }
+      ],
+      "answer": "171 диагонала. Един пример е показан на фигурата."
+    },
+    {
+      "id": "IMC-2017-EMIC-TEAM-06",
+      "title": "Сборове в ъглите",
+      "type": "logic",
+      "topic": "Числови пирамиди и таблици – сборове в ъглите",
+      "problemTypes": [
+        "B2"
+      ],
+      "isWordProblem": false,
+      "statement": "Осем от числата от 1 до 10 се записват в квадратчетата A, B, C, D, I, II, III и IV. Числата в I, II, III и IV са сборовете на числата в двете им съседни квадратчета. Намерете всички възможни решения. Допускат се завъртания и отражения.",
+      "responseType": "marking",
+      "images": [
+        {
+          "assetId": "IMC-2017-EMIC-TEAM-06.png",
+          "role": "question",
+          "width": 306,
+          "height": 299,
+          "alt": "Мрежа с букви в средата на страните и римски цифри в ъглите."
+        },
+        {
+          "assetId": "IMC-2017-EMIC-TEAM-06-2.png",
+          "role": "answer",
+          "width": 1242,
+          "height": 396,
+          "alt": "Девет разпределения на осем от числата от 1 до 10."
+        }
+      ],
+      "answer": "Деветте попълвания от ключа са показани на фигурата."
+    },
+    {
+      "id": "IMC-2017-EMIC-TEAM-07",
+      "title": "Равнолицеви триъгълници",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – равнолицеви триъгълници",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "H е точка върху страната BC на квадрата ABCD. Точка F е извън квадрата и страната AB пресича FD в E, а FH в G. Дадено е, че DE : EF = 5 : 3 и GH : FG = 5 : 4. Ако триъгълниците ADE, EFG и BGH имат равни лица, намерете отношението на лицето на DEGH към лицето на CDH.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IMC-2017-EMIC-TEAM-07.png",
+          "role": "question",
+          "width": 413,
+          "height": 600,
+          "alt": "Квадрат ABCD и триъгълник DFH с оцветени равнолицеви области."
+        }
+      ],
+      "answer": "5 : 1"
+    },
+    {
+      "id": "IMC-2017-EMIC-TEAM-08",
+      "title": "Седем кръгчета",
+      "type": "counting",
+      "topic": "Числови пирамиди и таблици – седем кръгчета",
+      "problemTypes": [
+        "B2"
+      ],
+      "isWordProblem": false,
+      "statement": "Целите числа от 1 до 7 трябва да се поставят в седемте кръгчета от чертежа така, че сборът на трите числа във всеки от трите триъгълника да е един и същ. Дадено е мястото на числото 4. По колко различни начина могат да се поставят останалите шест числа?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IMC-2017-EMIC-TEAM-08.png",
+          "role": "question",
+          "width": 590,
+          "height": 511,
+          "alt": "Три триъгълника с общ връх и дадено число 4 вдясно."
+        }
+      ],
+      "answer": "16"
+    },
+    {
+      "id": "IMC-2017-EMIC-TEAM-09",
+      "title": "Машина за числа",
+      "type": "extrema",
+      "topic": "Числови вериги – машина за числа",
+      "problemTypes": [
+        "A4"
+      ],
+      "isWordProblem": true,
+      "statement": "Когато в машина се въведе цяло положително число, тя връща половината му, ако е четно, а ако е нечетно, връща числото, намалено с 1. Намерете най-малкото цяло положително число, което може да се въведе в машината така, че като продължим да въвеждаме всеки получен резултат обратно, след общо 17 действия да получим 1.",
+      "responseType": "written",
+      "images": [],
+      "answer": "1022"
+    },
+    {
+      "id": "IMC-2017-EMIC-TEAM-10",
+      "title": "Произведение на цифрите",
+      "type": "extrema",
+      "topic": "Цифри и разряди – произведение на цифрите",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете най-голямото четирицифрено число \\(\\overline{abcd}\\), поне една от цифрите на което е 1 и за което \\(\\overline{abcd}=2\\cdot a\\cdot b\\cdot c\\cdot d+2017\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "2157"
+    },
+    {
+      "id": "IMC-2017-IWYMIC-TEAM-01",
+      "title": "Сечение на кух куб",
+      "type": "geometry",
+      "topic": "Стереометрия – сечение на кух куб",
+      "problemTypes": [
+        "C8"
+      ],
+      "isWordProblem": false,
+      "statement": "Кухият куб на чертежа е куб 3 × 3 × 3 без централните части, с проходни отвори, през които се вижда. Разгледайте сечението на куба с равнината, минаваща през върховете A, B и C. Начертайте сечението. Оцветете плътната част от триъгълника ABC в черно и оставете кухата част бяла.",
+      "responseType": "drawing",
+      "images": [
+        {
+          "assetId": "IMC-2017-IWYMIC-TEAM-01.png",
+          "role": "question",
+          "width": 424,
+          "height": 411,
+          "alt": "Куб с проходни отвори и означени върхове A, B и C."
+        },
+        {
+          "assetId": "IMC-2017-IWYMIC-TEAM-01-2.png",
+          "role": "answer",
+          "width": 876,
+          "height": 364,
+          "alt": "Сечение ABC със затъмнени плътни части."
+        }
+      ],
+      "answer": "В триъгълника ABC плътните части са трите ромба при върховете, показани на чертежа."
+    },
+    {
+      "id": "IMC-2017-IWYMIC-TEAM-02",
+      "title": "Монети в кутии",
+      "type": "extrema",
+      "topic": "Преместване и поправяне – монети в кутии",
+      "problemTypes": [
+        "D3"
+      ],
+      "isWordProblem": true,
+      "statement": "В 21 кутии има общо 314 монети. На всеки ход можете да вземете по една монета от две произволни кутии и да поставите двете монети в трета кутия. При последния ход вземате всички монети от една кутия. Колко най-много монети можете да вземете?",
+      "responseType": "written",
+      "images": [],
+      "answer": "314"
+    },
+    {
+      "id": "IMC-2017-IWYMIC-TEAM-03",
+      "title": "Три завъртания",
+      "type": "geometry",
+      "topic": "Планиметрия – три завъртания",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Правоъгълен триъгълник с хипотенуза a е поставен върху по-късия си катет c = 1. Завъртаме го последователно три пъти, както е показано. Ако TS е обща допирателна на трите дъги, намерете a.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IMC-2017-IWYMIC-TEAM-03.png",
+          "role": "question",
+          "width": 1029,
+          "height": 435,
+          "alt": "Три последователни завъртания на триъгълника и обща допирателна TS."
+        }
+      ],
+      "answer": "\\(\\frac{1+\\sqrt{5}}2\\)"
+    },
+    {
+      "id": "IMC-2017-IWYMIC-TEAM-04",
+      "title": "Наредени двойки",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – наредени двойки",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете всички наредени двойки цели положителни числа (x, y), които удовлетворяват уравнението \\(x^3+y^3=x^2+18xy+y^2\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "(10, 10), (10, 6), (6, 10)"
+    },
+    {
+      "id": "IMC-2017-IWYMIC-TEAM-05",
+      "title": "Корени на полином от трета степен",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – корени на полином от трета степен",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(P(x)\\) е полином от трета степен и \\(x_1,x_2,x_3\\) са решенията на \\(P(x)=0\\). Нека \\(\\frac{P(1/3)-P(-1/3)}{P(0)}=8\\), \\(\\frac{P(1/4)-P(-1/4)}{P(0)}=9\\) и \\(x_1+x_2+x_3=35\\). Намерете стойността на \\(\\frac{x_2+x_3}{x_1}+\\frac{x_1+x_3}{x_2}+\\frac{x_1+x_2}{x_3}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "−903"
+    },
+    {
+      "id": "IMC-2017-IWYMIC-TEAM-06",
+      "title": "Три окръжности и права през обща точка",
+      "type": "geometry",
+      "topic": "Планиметрия – три окръжности и права през обща точка",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Четириъгълникът ABCD е вписан в окръжност с център O. Диагоналите AC и BD се пресичат в K. Центровете на описаните окръжности на триъгълниците ABK и CDK са съответно O₁ и O₂. Права l през K пресича отново двете окръжности съответно в E и F, а описаната около ABCD окръжност – в G и H. Докажете, че EG = FH.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IMC-2017-IWYMIC-TEAM-06.png",
+          "role": "question",
+          "width": 775,
+          "height": 1064,
+          "alt": "Описаните окръжности на ABCD, ABK и CDK и правата през K."
+        }
+      ],
+      "answer": "EG = FH",
+      "solution": "Приемаме K за начало и отъждествяваме точките с радиус-векторите им. Проекциите на O₁ и O₂ върху правата AC са средите на KA и KC, а проекцията на O е средата на AC. Затова върху AC проекцията на сумата O₁ + O₂ съвпада с проекцията на O. Същото важи за BD. Тъй като правите не са успоредни, O₁ + O₂ = O. Проектираме равенството върху l. Проекциите на центровете са средите съответно на KE, KF и GH. За насочените координати по l получаваме e + f = g + h, откъдето e − g = h − f и EG = FH."
+    },
+    {
+      "id": "IMC-2017-IWYMIC-TEAM-07",
+      "title": "Последна цифра на член на редица",
+      "type": "patterns",
+      "topic": "Редици и закономерности – последна цифра на член на редица",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадено е \\(a>0\\) и \\(x_n=a^n-\\frac1{a^n}\\) за \\(n=1,2,3,\\ldots\\). Ако \\(x_1=3\\), намерете цифрата на единиците на \\(x_{2017}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "3"
+    },
+    {
+      "id": "IMC-2017-IWYMIC-TEAM-08",
+      "title": "Минимуми на два израза",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – минимуми на два израза",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека x, y и z са неотрицателни реални числа. С k и m означаваме най-малките възможни стойности съответно на \\(\\frac{x^2+y^2+z^2+1}{xy+yz+z}\\) и \\(\\frac{x^2+y^2+z^2+1}{xy+y+z}\\). Намерете \\(km+k+m\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "4"
+    },
+    {
+      "id": "IMC-2017-IWYMIC-TEAM-09",
+      "title": "Симетрична фигура от три тетрамина",
+      "type": "geometry",
+      "topic": "Разрязване, покриване и сгъване – симетрична фигура от три тетрамина",
+      "problemTypes": [
+        "C4"
+      ],
+      "isWordProblem": false,
+      "statement": "Използвайте три непрепокриващи се копия на показаното L-тетрамино, за да построите симетрична фигура. Всяко тетрамино трябва да има обща точка с поне едно от другите. Намерете решение, при което копията могат да се завъртат, но не и да се обръщат огледално.",
+      "responseType": "drawing",
+      "images": [
+        {
+          "assetId": "IMC-2017-IWYMIC-TEAM-09.png",
+          "role": "question",
+          "width": 551,
+          "height": 233,
+          "alt": "Три копия на L-тетрамино."
+        },
+        {
+          "assetId": "IMC-2017-IWYMIC-TEAM-09-2.png",
+          "role": "answer",
+          "width": 376,
+          "height": 346,
+          "alt": "Симетрична конструкция от три L-тетрамина."
+        }
+      ],
+      "answer": "Фигура от три завъртени копия, както е показано в ключа."
+    },
+    {
+      "id": "IMC-2017-IWYMIC-TEAM-10",
+      "title": "Разполагане на пентамино",
+      "type": "counting",
+      "topic": "Разрязване, покриване и сгъване – разполагане на пентамино",
+      "problemTypes": [
+        "C4"
+      ],
+      "isWordProblem": false,
+      "statement": "По колко начина може да се постави едно L-пентамино върху шахматна дъска 8 × 8 така, че да покрива изцяло някои пет малки квадратчета от дъската?",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "IMC-2017-IWYMIC-TEAM-10.png",
+          "role": "question",
+          "width": 965,
+          "height": 558,
+          "alt": "L-пентамино и шахматна дъска 8 × 8."
+        }
+      ],
+      "answer": "280"
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "IMC-2017-EMIC-TEAM-01",
+      "paperId": "IMC-2017-EMIC-TEAM",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 2",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c51a53ce557d8d8b82e48c368d024023fd74c2b95f9941495aa2018e91b5950a"
+        },
+        {
+          "label": "Официален ключ, Team, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "6e96b1a375d8675a61393bf963cac6a4716a8ea7b6502b455bda1f744f60b3b0"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-EMIC-TEAM-02",
+      "paperId": "IMC-2017-EMIC-TEAM",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 3",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c51a53ce557d8d8b82e48c368d024023fd74c2b95f9941495aa2018e91b5950a"
+        },
+        {
+          "label": "Официален ключ, Team, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "6e96b1a375d8675a61393bf963cac6a4716a8ea7b6502b455bda1f744f60b3b0"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-EMIC-TEAM-03",
+      "paperId": "IMC-2017-EMIC-TEAM",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 4",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c51a53ce557d8d8b82e48c368d024023fd74c2b95f9941495aa2018e91b5950a"
+        },
+        {
+          "label": "Официален ключ, Team, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "6e96b1a375d8675a61393bf963cac6a4716a8ea7b6502b455bda1f744f60b3b0"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-EMIC-TEAM-04",
+      "paperId": "IMC-2017-EMIC-TEAM",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 5",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/probs#page=5",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c51a53ce557d8d8b82e48c368d024023fd74c2b95f9941495aa2018e91b5950a"
+        },
+        {
+          "label": "Официален ключ, Team, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "6e96b1a375d8675a61393bf963cac6a4716a8ea7b6502b455bda1f744f60b3b0"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-EMIC-TEAM-05",
+      "paperId": "IMC-2017-EMIC-TEAM",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 6",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/probs#page=6",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c51a53ce557d8d8b82e48c368d024023fd74c2b95f9941495aa2018e91b5950a"
+        },
+        {
+          "label": "Официален ключ, Team, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "6e96b1a375d8675a61393bf963cac6a4716a8ea7b6502b455bda1f744f60b3b0"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-EMIC-TEAM-06",
+      "paperId": "IMC-2017-EMIC-TEAM",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 6, № 6, с. 7",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/probs#page=7",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c51a53ce557d8d8b82e48c368d024023fd74c2b95f9941495aa2018e91b5950a"
+        },
+        {
+          "label": "Официален ключ, Team, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "6e96b1a375d8675a61393bf963cac6a4716a8ea7b6502b455bda1f744f60b3b0"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-EMIC-TEAM-07",
+      "paperId": "IMC-2017-EMIC-TEAM",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 7, № 7, с. 8",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/probs#page=8",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c51a53ce557d8d8b82e48c368d024023fd74c2b95f9941495aa2018e91b5950a"
+        },
+        {
+          "label": "Официален ключ, Team, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "6e96b1a375d8675a61393bf963cac6a4716a8ea7b6502b455bda1f744f60b3b0"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-EMIC-TEAM-08",
+      "paperId": "IMC-2017-EMIC-TEAM",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 8, № 8, с. 9",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/probs#page=9",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c51a53ce557d8d8b82e48c368d024023fd74c2b95f9941495aa2018e91b5950a"
+        },
+        {
+          "label": "Официален ключ, Team, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "6e96b1a375d8675a61393bf963cac6a4716a8ea7b6502b455bda1f744f60b3b0"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-EMIC-TEAM-09",
+      "paperId": "IMC-2017-EMIC-TEAM",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 9, № 9, с. 10",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/probs#page=10",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c51a53ce557d8d8b82e48c368d024023fd74c2b95f9941495aa2018e91b5950a"
+        },
+        {
+          "label": "Официален ключ, Team, № 9, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "6e96b1a375d8675a61393bf963cac6a4716a8ea7b6502b455bda1f744f60b3b0"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-EMIC-TEAM-10",
+      "paperId": "IMC-2017-EMIC-TEAM",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 10, № 10, с. 11",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/probs#page=11",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c51a53ce557d8d8b82e48c368d024023fd74c2b95f9941495aa2018e91b5950a"
+        },
+        {
+          "label": "Официален ключ, Team, № 10, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/1-EMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "6e96b1a375d8675a61393bf963cac6a4716a8ea7b6502b455bda1f744f60b3b0"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-IWYMIC-TEAM-01",
+      "paperId": "IMC-2017-IWYMIC-TEAM",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 2",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1698991fb37609f79b8fae05fc4368c7f872aaf2cdf11aae40bb28f34bbe7410"
+        },
+        {
+          "label": "Официален ключ, Team, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "76200cf065e457d8e110b42316d1623ac4b05b2ad38828e98a17f1364c22aa72"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-IWYMIC-TEAM-02",
+      "paperId": "IMC-2017-IWYMIC-TEAM",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 3",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1698991fb37609f79b8fae05fc4368c7f872aaf2cdf11aae40bb28f34bbe7410"
+        },
+        {
+          "label": "Официален ключ, Team, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "76200cf065e457d8e110b42316d1623ac4b05b2ad38828e98a17f1364c22aa72"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-IWYMIC-TEAM-03",
+      "paperId": "IMC-2017-IWYMIC-TEAM",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 4",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/probs#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1698991fb37609f79b8fae05fc4368c7f872aaf2cdf11aae40bb28f34bbe7410"
+        },
+        {
+          "label": "Официален ключ, Team, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "76200cf065e457d8e110b42316d1623ac4b05b2ad38828e98a17f1364c22aa72"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-IWYMIC-TEAM-04",
+      "paperId": "IMC-2017-IWYMIC-TEAM",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 5",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/probs#page=5",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1698991fb37609f79b8fae05fc4368c7f872aaf2cdf11aae40bb28f34bbe7410"
+        },
+        {
+          "label": "Официален ключ, Team, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "76200cf065e457d8e110b42316d1623ac4b05b2ad38828e98a17f1364c22aa72"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-IWYMIC-TEAM-05",
+      "paperId": "IMC-2017-IWYMIC-TEAM",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 6",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/probs#page=6",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1698991fb37609f79b8fae05fc4368c7f872aaf2cdf11aae40bb28f34bbe7410"
+        },
+        {
+          "label": "Официален ключ, Team, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "76200cf065e457d8e110b42316d1623ac4b05b2ad38828e98a17f1364c22aa72"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-IWYMIC-TEAM-06",
+      "paperId": "IMC-2017-IWYMIC-TEAM",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 6, № 6, с. 7",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/probs#page=7",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1698991fb37609f79b8fae05fc4368c7f872aaf2cdf11aae40bb28f34bbe7410"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-IWYMIC-TEAM-07",
+      "paperId": "IMC-2017-IWYMIC-TEAM",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 7, № 7, с. 8",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/probs#page=8",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1698991fb37609f79b8fae05fc4368c7f872aaf2cdf11aae40bb28f34bbe7410"
+        },
+        {
+          "label": "Официален ключ, Team, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "76200cf065e457d8e110b42316d1623ac4b05b2ad38828e98a17f1364c22aa72"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-IWYMIC-TEAM-08",
+      "paperId": "IMC-2017-IWYMIC-TEAM",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 8, № 8, с. 9",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/probs#page=9",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1698991fb37609f79b8fae05fc4368c7f872aaf2cdf11aae40bb28f34bbe7410"
+        },
+        {
+          "label": "Официален ключ, Team, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "76200cf065e457d8e110b42316d1623ac4b05b2ad38828e98a17f1364c22aa72"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-IWYMIC-TEAM-09",
+      "paperId": "IMC-2017-IWYMIC-TEAM",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 9, № 9, с. 10",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/probs#page=10",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1698991fb37609f79b8fae05fc4368c7f872aaf2cdf11aae40bb28f34bbe7410"
+        },
+        {
+          "label": "Официален ключ, Team, № 9, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "76200cf065e457d8e110b42316d1623ac4b05b2ad38828e98a17f1364c22aa72"
+        }
+      ]
+    },
+    {
+      "problemId": "IMC-2017-IWYMIC-TEAM-10",
+      "paperId": "IMC-2017-IWYMIC-TEAM",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 10, № 10, с. 11",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/probs#page=11",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1698991fb37609f79b8fae05fc4368c7f872aaf2cdf11aae40bb28f34bbe7410"
+        },
+        {
+          "label": "Официален ключ, Team, № 10, с. 1",
+          "url": "https://klasirane.com/api/competitions/IMC/2-IWYMIC/2017/Team/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "76200cf065e457d8e110b42316d1623ac4b05b2ad38828e98a17f1364c22aa72"
+        }
+      ]
+    }
+  ]
+}
