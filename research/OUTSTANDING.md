@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 943 papers and 9,252 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 66 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 67 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -90,6 +90,7 @@ The [review queue](tracking.json) contains 943 papers and 9,252 known positions.
 - IZHO · initial check · <https://klasirane.com/competitions/IZHO/All>
 - PMWC · initial check · <https://klasirane.com/competitions/PMWC/All>
 - RMM · initial check · <https://klasirane.com/competitions/RMM/All>
+- SASMO · initial check · <https://klasirane.com/competitions/SASMO/All>
 
 ## Queued documents
 
@@ -99,6 +100,65 @@ The [review queue](tracking.json) contains 943 papers and 9,252 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
+- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/2%20%D0%BA%D0%BB/probs>
+- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/3%20%D0%BA%D0%BB/probs>
+- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/4%20%D0%BA%D0%BB/probs>
+- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/5%20%D0%BA%D0%BB/probs>
+- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/6%20%D0%BA%D0%BB/probs>
+- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/7%20%D0%BA%D0%BB/probs>
+- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/8%20%D0%BA%D0%BB/probs>
+- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/9%20%D0%BA%D0%BB/probs>
+- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/10%20%D0%BA%D0%BB/probs>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/2%20%D0%BA%D0%BB/probs>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/2%20%D0%BA%D0%BB/sol>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/3%20%D0%BA%D0%BB/probs>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/3%20%D0%BA%D0%BB/sol>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/4%20%D0%BA%D0%BB/probs>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/4%20%D0%BA%D0%BB/sol>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/5%20%D0%BA%D0%BB/probs>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/5%20%D0%BA%D0%BB/sol>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/6%20%D0%BA%D0%BB/probs>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/6%20%D0%BA%D0%BB/sol>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/7%20%D0%BA%D0%BB/probs>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/7%20%D0%BA%D0%BB/sol>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/8%20%D0%BA%D0%BB/probs>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/8%20%D0%BA%D0%BB/sol>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/9%20%D0%BA%D0%BB/probs>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/9%20%D0%BA%D0%BB/sol>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/10%20%D0%BA%D0%BB/probs>
+- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/10%20%D0%BA%D0%BB/sol>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/2%20%D0%BA%D0%BB/probs>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/2%20%D0%BA%D0%BB/sol>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/3%20%D0%BA%D0%BB/probs>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/3%20%D0%BA%D0%BB/sol>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/4%20%D0%BA%D0%BB/probs>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/4%20%D0%BA%D0%BB/sol>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/5%20%D0%BA%D0%BB/probs>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/5%20%D0%BA%D0%BB/sol>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/6%20%D0%BA%D0%BB/probs>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/6%20%D0%BA%D0%BB/sol>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/7%20%D0%BA%D0%BB/probs>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/7%20%D0%BA%D0%BB/sol>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/8%20%D0%BA%D0%BB/probs>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/8%20%D0%BA%D0%BB/sol>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/9%20%D0%BA%D0%BB/probs>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/9%20%D0%BA%D0%BB/sol>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/10%20%D0%BA%D0%BB/probs>
+- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/10%20%D0%BA%D0%BB/sol>
+- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/2%20%D0%BA%D0%BB/probs>
+- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/2%20%D0%BA%D0%BB/sol>
+- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/3%20%D0%BA%D0%BB/probs>
+- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/3%20%D0%BA%D0%BB/sol>
+- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/4%20%D0%BA%D0%BB/probs>
+- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/4%20%D0%BA%D0%BB/sol>
+- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/5%20%D0%BA%D0%BB/probs>
+- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/5%20%D0%BA%D0%BB/sol>
+- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/6%20%D0%BA%D0%BB/probs>
+- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/6%20%D0%BA%D0%BB/sol>
+- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/7%20%D0%BA%D0%BB/probs>
+- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/7%20%D0%BA%D0%BB/sol>
+- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/8%20%D0%BA%D0%BB/probs>
+- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/8%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 

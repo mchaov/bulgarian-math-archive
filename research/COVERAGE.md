@@ -61,6 +61,7 @@ Select the competition for the research brief or the paper count for its registe
 | [IZHO · Международна Жаутиковска олимпиада (IZhO)](competitions/IZHO.md) | active | [16](../sources/papers/IZHO.json) | 2011–2012, 2014–2023 | 72 | 0 | 5 | 0 | 4 | — |
 | [PMWC · PMWC](competitions/PMWC.md) | active | [44](../sources/papers/PMWC.json) | 2007 | 25 | 0 | 7 | 0 | 42 | — |
 | [RMM · RMM](competitions/RMM.md) | active | [16](../sources/papers/RMM.json) | 2009, 2011, 2013, 2015–2017, 2019, 2021, 2023–2025 | 64 | 0 | 0 | 0 | 5 | — |
+| [SASMO · SASMO](competitions/SASMO.md) | active | [0](../sources/papers/SASMO.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
