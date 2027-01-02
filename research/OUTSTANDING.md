@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 892 papers and 8,675 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 63 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 64 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -87,6 +87,7 @@ The [review queue](tracking.json) contains 892 papers and 8,675 known positions.
 - IMAS · initial check · <https://klasirane.com/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3>
 - IMC · initial check · <https://klasirane.com/competitions/IMC/1-EMIC>
 - IMC · initial check · <https://klasirane.com/competitions/IMC/2-IWYMIC>
+- IZHO · initial check · <https://klasirane.com/competitions/IZHO/All>
 
 ## Queued documents
 
@@ -96,6 +97,34 @@ The [review queue](tracking.json) contains 892 papers and 8,675 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
+- IZHO · 2025 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2025/9-12/probs>
+- IZHO · 2025 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2025/9-12/sol>
+- IZHO · 2024 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2024/9-12/probs>
+- IZHO · 2024 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2024/9-12/sol>
+- IZHO · 2023 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2023/9-12/probs>
+- IZHO · 2023 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2023/9-12/sol>
+- IZHO · 2022 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2022/9-12/probs>
+- IZHO · 2022 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2022/9-12/sol>
+- IZHO · 2021 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2021/9-12/probs>
+- IZHO · 2021 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2021/9-12/sol>
+- IZHO · 2020 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2020/9-12/probs>
+- IZHO · 2020 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2020/9-12/sol>
+- IZHO · 2019 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2019/9-12/probs>
+- IZHO · 2019 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2019/9-12/sol>
+- IZHO · 2018 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2018/9-12/probs>
+- IZHO · 2018 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2018/9-12/sol>
+- IZHO · 2017 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2017/9-12/probs>
+- IZHO · 2017 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2017/9-12/sol>
+- IZHO · 2016 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2016/9-12/probs>
+- IZHO · 2016 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2016/9-12/sol>
+- IZHO · 2015 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2015/9-12/probs>
+- IZHO · 2015 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2015/9-12/sol>
+- IZHO · 2014 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2014/9-12/probs>
+- IZHO · 2014 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2014/9-12/sol>
+- IZHO · 2013 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2013/9-12/sol>
+- IZHO · 2012 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2012/9-12/probs>
+- IZHO · 2011 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2011/9-12/probs>
+- IZHO · 2010 · MAIN · <https://klasirane.com/api/competitions/IZHO/All/2010/9-12/sol>
 
 ## Hosts awaiting approval
 
