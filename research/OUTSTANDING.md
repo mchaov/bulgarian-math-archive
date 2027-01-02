@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 661 papers and 6,096 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 53 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 54 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -77,6 +77,7 @@ The [review queue](tracking.json) contains 661 papers and 6,096 known positions.
 - PIT · initial check · <https://klasirane.com/competitions/PIT/All>
 - REB · initial check · <https://klasirane.com/competitions/REB/All>
 - TNT · initial check · <https://klasirane.com/competitions/TNT/All>
+- RH · initial check · <https://klasirane.com/competitions/RH/All>
 
 ## Queued documents
 
@@ -86,6 +87,90 @@ The [review queue](tracking.json) contains 661 papers and 6,096 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
+- RH · 2017 · MAIN · <https://klasirane.com/api/competitions/RH/All/2017/4%20%D0%BA%D0%BB/probs>
+- RH · 2017 · MAIN · <https://klasirane.com/api/competitions/RH/All/2017/4%20%D0%BA%D0%BB/sol>
+- RH · 2017 · MAIN · <https://klasirane.com/api/competitions/RH/All/2017/5%20%D0%BA%D0%BB/probs>
+- RH · 2017 · MAIN · <https://klasirane.com/api/competitions/RH/All/2017/5%20%D0%BA%D0%BB/sol>
+- RH · 2017 · MAIN · <https://klasirane.com/api/competitions/RH/All/2017/6%20%D0%BA%D0%BB/probs>
+- RH · 2017 · MAIN · <https://klasirane.com/api/competitions/RH/All/2017/6%20%D0%BA%D0%BB/sol>
+- RH · 2017 · MAIN · <https://klasirane.com/api/competitions/RH/All/2017/7%20%D0%BA%D0%BB/probs>
+- RH · 2017 · MAIN · <https://klasirane.com/api/competitions/RH/All/2017/7%20%D0%BA%D0%BB/sol>
+- RH · 2015 · MAIN · <https://klasirane.com/api/competitions/RH/All/2015/4%20%D0%BA%D0%BB/probs>
+- RH · 2015 · MAIN · <https://klasirane.com/api/competitions/RH/All/2015/4%20%D0%BA%D0%BB/sol>
+- RH · 2015 · MAIN · <https://klasirane.com/api/competitions/RH/All/2015/5%20%D0%BA%D0%BB/probs>
+- RH · 2015 · MAIN · <https://klasirane.com/api/competitions/RH/All/2015/5%20%D0%BA%D0%BB/sol>
+- RH · 2015 · MAIN · <https://klasirane.com/api/competitions/RH/All/2015/6%20%D0%BA%D0%BB/probs>
+- RH · 2015 · MAIN · <https://klasirane.com/api/competitions/RH/All/2015/6%20%D0%BA%D0%BB/sol>
+- RH · 2015 · MAIN · <https://klasirane.com/api/competitions/RH/All/2015/7%20%D0%BA%D0%BB/probs>
+- RH · 2015 · MAIN · <https://klasirane.com/api/competitions/RH/All/2015/7%20%D0%BA%D0%BB/sol>
+- RH · 2014 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2014/2%20%D0%BA%D0%BB/probs>
+- RH · 2014 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2014/2%20%D0%BA%D0%BB/sol>
+- RH · 2014 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2014/3%20%D0%BA%D0%BB/probs>
+- RH · 2014 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2014/3%20%D0%BA%D0%BB/sol>
+- RH · 2014 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2014/4%20%D0%BA%D0%BB/probs>
+- RH · 2014 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2014/4%20%D0%BA%D0%BB/sol>
+- RH · 2014 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2014/5%20%D0%BA%D0%BB/probs>
+- RH · 2014 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2014/5%20%D0%BA%D0%BB/sol>
+- RH · 2014 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2014/6%20%D0%BA%D0%BB/probs>
+- RH · 2014 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2014/6%20%D0%BA%D0%BB/sol>
+- RH · 2014 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2014/7%20%D0%BA%D0%BB/probs>
+- RH · 2014 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2014/7%20%D0%BA%D0%BB/sol>
+- RH · 2013 · MAIN · <https://klasirane.com/api/competitions/RH/All/2013/4%20%D0%BA%D0%BB/probs>
+- RH · 2013 · MAIN · <https://klasirane.com/api/competitions/RH/All/2013/4%20%D0%BA%D0%BB/sol>
+- RH · 2013 · MAIN · <https://klasirane.com/api/competitions/RH/All/2013/5%20%D0%BA%D0%BB/probs>
+- RH · 2013 · MAIN · <https://klasirane.com/api/competitions/RH/All/2013/5%20%D0%BA%D0%BB/sol>
+- RH · 2013 · MAIN · <https://klasirane.com/api/competitions/RH/All/2013/6%20%D0%BA%D0%BB/probs>
+- RH · 2013 · MAIN · <https://klasirane.com/api/competitions/RH/All/2013/6%20%D0%BA%D0%BB/sol>
+- RH · 2013 · MAIN · <https://klasirane.com/api/competitions/RH/All/2013/7%20%D0%BA%D0%BB/probs>
+- RH · 2013 · MAIN · <https://klasirane.com/api/competitions/RH/All/2013/7%20%D0%BA%D0%BB/sol>
+- RH · 2012 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2012/4%20%D0%BA%D0%BB/probs>
+- RH · 2012 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2012/4%20%D0%BA%D0%BB/sol>
+- RH · 2012 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2012/5%20%D0%BA%D0%BB/probs>
+- RH · 2012 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2012/5%20%D0%BA%D0%BB/sol>
+- RH · 2012 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2012/6%20%D0%BA%D0%BB/probs>
+- RH · 2012 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2012/6%20%D0%BA%D0%BB/sol>
+- RH · 2012 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2012/7%20%D0%BA%D0%BB/probs>
+- RH · 2012 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2012/7%20%D0%BA%D0%BB/sol>
+- RH · 2011 · MAIN · <https://klasirane.com/api/competitions/RH/All/2011/4%20%D0%BA%D0%BB/probs>
+- RH · 2011 · MAIN · <https://klasirane.com/api/competitions/RH/All/2011/4%20%D0%BA%D0%BB/sol>
+- RH · 2011 · MAIN · <https://klasirane.com/api/competitions/RH/All/2011/5%20%D0%BA%D0%BB/probs>
+- RH · 2011 · MAIN · <https://klasirane.com/api/competitions/RH/All/2011/5%20%D0%BA%D0%BB/sol>
+- RH · 2011 · MAIN · <https://klasirane.com/api/competitions/RH/All/2011/6%20%D0%BA%D0%BB/probs>
+- RH · 2011 · MAIN · <https://klasirane.com/api/competitions/RH/All/2011/6%20%D0%BA%D0%BB/sol>
+- RH · 2011 · MAIN · <https://klasirane.com/api/competitions/RH/All/2011/7%20%D0%BA%D0%BB/probs>
+- RH · 2011 · MAIN · <https://klasirane.com/api/competitions/RH/All/2011/7%20%D0%BA%D0%BB/sol>
+- RH · 2010 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2010/4%20%D0%BA%D0%BB/probs>
+- RH · 2010 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2010/4%20%D0%BA%D0%BB/sol>
+- RH · 2010 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2010/5%20%D0%BA%D0%BB/probs>
+- RH · 2010 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2010/5%20%D0%BA%D0%BB/sol>
+- RH · 2010 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2010/6%20%D0%BA%D0%BB/probs>
+- RH · 2010 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2010/6%20%D0%BA%D0%BB/sol>
+- RH · 2010 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2010/7%20%D0%BA%D0%BB/probs>
+- RH · 2010 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2010/7%20%D0%BA%D0%BB/sol>
+- RH · 2009 · MAIN · <https://klasirane.com/api/competitions/RH/All/2009/4%20%D0%BA%D0%BB/probs>
+- RH · 2009 · MAIN · <https://klasirane.com/api/competitions/RH/All/2009/4%20%D0%BA%D0%BB/sol>
+- RH · 2009 · MAIN · <https://klasirane.com/api/competitions/RH/All/2009/5%20%D0%BA%D0%BB/probs>
+- RH · 2009 · MAIN · <https://klasirane.com/api/competitions/RH/All/2009/5%20%D0%BA%D0%BB/sol>
+- RH · 2009 · MAIN · <https://klasirane.com/api/competitions/RH/All/2009/6%20%D0%BA%D0%BB/probs>
+- RH · 2009 · MAIN · <https://klasirane.com/api/competitions/RH/All/2009/6%20%D0%BA%D0%BB/sol>
+- RH · 2009 · MAIN · <https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/probs>
+- RH · 2009 · MAIN · <https://klasirane.com/api/competitions/RH/All/2009/7%20%D0%BA%D0%BB/sol>
+- RH · 2008 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2008/4%20%D0%BA%D0%BB/probs>
+- RH · 2008 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2008/4%20%D0%BA%D0%BB/sol>
+- RH · 2008 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2008/5%20%D0%BA%D0%BB/probs>
+- RH · 2008 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2008/5%20%D0%BA%D0%BB/sol>
+- RH · 2008 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2008/6%20%D0%BA%D0%BB/probs>
+- RH · 2008 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2008/6%20%D0%BA%D0%BB/sol>
+- RH · 2008 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2008/7%20%D0%BA%D0%BB/probs>
+- RH · 2008 · ONLINE · <https://klasirane.com/api/competitions/RH/All/2008/7%20%D0%BA%D0%BB/sol>
+- RH · 2007 · MAIN · <https://klasirane.com/api/competitions/RH/All/2007/4%20%D0%BA%D0%BB/probs>
+- RH · 2007 · MAIN · <https://klasirane.com/api/competitions/RH/All/2007/4%20%D0%BA%D0%BB/sol>
+- RH · 2007 · MAIN · <https://klasirane.com/api/competitions/RH/All/2007/5%20%D0%BA%D0%BB/probs>
+- RH · 2007 · MAIN · <https://klasirane.com/api/competitions/RH/All/2007/5%20%D0%BA%D0%BB/sol>
+- RH · 2007 · MAIN · <https://klasirane.com/api/competitions/RH/All/2007/6%20%D0%BA%D0%BB/probs>
+- RH · 2007 · MAIN · <https://klasirane.com/api/competitions/RH/All/2007/6%20%D0%BA%D0%BB/sol>
+- RH · 2007 · MAIN · <https://klasirane.com/api/competitions/RH/All/2007/7%20%D0%BA%D0%BB/probs>
+- RH · 2007 · MAIN · <https://klasirane.com/api/competitions/RH/All/2007/7%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 
