@@ -65,6 +65,7 @@ Select the competition for the research brief or the paper count for its registe
 | [WMTC · Световно отборно първенство по математика](competitions/WMTC.md) | active | [126](../sources/papers/WMTC.json) | 2022–2025 | 612 | 33 | 0 | 0 | 81 | — |
 | [DZI · ДЗИ по математика](competitions/DZI.md) | active | [47](../sources/papers/DZI.json) | 2008–2024 | 1,222 | 34 | 0 | 0 | 0 | — |
 | [NVOX · НВО по математика за 10. клас](competitions/NVOX.md) | active | [5](../sources/papers/NVOX.json) | 2021–2025 | 85 | 0 | 0 | 0 | 0 | — |
+| [NVOIV · НВО по математика за 4. клас](competitions/NVOIV.md) | active | [0](../sources/papers/NVOIV.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 

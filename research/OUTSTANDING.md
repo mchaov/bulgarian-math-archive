@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 1049 papers and 10,991 known position
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 74 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 75 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -98,6 +98,7 @@ The [review queue](tracking.json) contains 1049 papers and 10,991 known position
 - DZI · initial check · <https://klasirane.com/competitions/NVO%2012/2-%D0%9E%D0%B1%D1%89%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%BD%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0>
 - DZI · initial check · <https://klasirane.com/competitions/NVO%2012/3-%D0%9C%D0%B0%D1%82%D1%83%D1%80%D0%B0%20%D0%BF%D0%BE%20%D0%B6%D0%B5%D0%BB%D0%B0%D0%BD%D0%B8%D0%B5>
 - NVOX · initial check · <https://klasirane.com/competitions/NVO%2010/All>
+- NVOIV · initial check · <https://klasirane.com/competitions/NVO%204/All>
 
 ## Queued documents
 
@@ -107,6 +108,41 @@ The [review queue](tracking.json) contains 1049 papers and 10,991 known position
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
+- NVOIV · 2025 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2025/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2025 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2025/4%20%D0%BA%D0%BB/sol>
+- NVOIV · 2024 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2024/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2024 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2024/4%20%D0%BA%D0%BB/sol>
+- NVOIV · 2023 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2023/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2023 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2023/4%20%D0%BA%D0%BB/sol>
+- NVOIV · 2022 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2022/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2022 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2022/4%20%D0%BA%D0%BB/sol>
+- NVOIV · 2021 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2021/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2021 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2021/4%20%D0%BA%D0%BB/sol>
+- NVOIV · 2019 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2019/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2019 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2019/4%20%D0%BA%D0%BB/sol>
+- NVOIV · 2018 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2018/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2018 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2018/4%20%D0%BA%D0%BB/sol>
+- NVOIV · 2017 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2017/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2017 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2017/4%20%D0%BA%D0%BB/sol>
+- NVOIV · 2016 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2016/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2016 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2016/4%20%D0%BA%D0%BB/sol>
+- NVOIV · 2015 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2015/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2015 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2015/4%20%D0%BA%D0%BB/sol>
+- NVOIV · 2014 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2014/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2014 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2014/4%20%D0%BA%D0%BB/sol>
+- NVOIV · 2013 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2013/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2012 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2012/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2012 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2012/4%20%D0%BA%D0%BB/sol>
+- NVOIV · 2011 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2011/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2011 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2011/4%20%D0%BA%D0%BB/sol>
+- NVOIV · 2010 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2010/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2010 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2010/4%20%D0%BA%D0%BB/sol>
+- NVOIV · 2009 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2009/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2009 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2009/4%20%D0%BA%D0%BB/sol>
+- NVOIV · 2008 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2008/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2008 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2008/4%20%D0%BA%D0%BB/sol>
+- NVOIV · 2007 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2007/4%20%D0%BA%D0%BB/probs>
+- NVOIV · 2007 · MAIN · <https://klasirane.com/api/competitions/NVO%204/All/2007/4%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 
