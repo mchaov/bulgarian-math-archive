@@ -56,6 +56,7 @@ Select the competition for the research brief or the paper count for its registe
 | [RH · Роман Хайнацки](competitions/RH.md) | active | [42](../sources/papers/RH.json) | 2007–2015, 2017 | 179 | 44 | 0 | 0 | 0 | — |
 | [TFMI · Проф. Борислав Боянов](competitions/TFMI.md) | active | [36](../sources/papers/TFMI.json) | 2006–2020, 2023–2025 | 244 | 2 | 0 | 0 | 0 | — |
 | [IFYM · Фестивал на младите математици](competitions/IFYM.md) | active | [222](../sources/papers/IFYM.json) | 2010–2014 | 497 | 14 | 0 | 0 | 158 | — |
+| [IMAS · IMAS](competitions/IMAS.md) | active | [0](../sources/papers/IMAS.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
@@ -92,5 +93,8 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 27 | Национално състезание по елементарна математика „Проф. Борислав Боянов“ | 246 |
 | 28 | Фестивал на младите математици · треньори | 0 |
 | 29 | Фестивал на младите математици · учители | 0 |
+| 30 | IMAS · група Junior | 0 |
+| 31 | IMAS · група Middle Primary | 0 |
+| 32 | IMAS · група Upper Primary | 0 |
 
-63,771 problem and collection pairs across 29 collections.
+63,771 problem and collection pairs across 32 collections.

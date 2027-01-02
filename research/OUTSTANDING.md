@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 819 papers and 7,344 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 59 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 61 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -83,6 +83,8 @@ The [review queue](tracking.json) contains 819 papers and 7,344 known positions.
 - IFYM · initial check · <https://klasirane.com/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81>
 - IFYM · initial check · <https://klasirane.com/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81>
 - IFYM · initial check · <https://klasirane.com/competitions/IFYM/4-%D1%83%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D0%B8%20%D0%B8%20%D1%82%D1%80%D0%B5%D0%BD%D1%8C%D0%BE%D1%80%D0%B8>
+- IMAS · initial check · <https://klasirane.com/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3>
+- IMAS · initial check · <https://klasirane.com/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3>
 
 ## Queued documents
 
@@ -92,6 +94,121 @@ The [review queue](tracking.json) contains 819 papers and 7,344 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
+- IMAS · 2020 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2020/Junior/probs>
+- IMAS · 2020 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2020/Junior/sol>
+- IMAS · 2020 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2020/Middle%20Primary/probs>
+- IMAS · 2020 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2020/Middle%20Primary/sol>
+- IMAS · 2020 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2020/Upper%20Primary/probs>
+- IMAS · 2020 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2020/Upper%20Primary/sol>
+- IMAS · 2020 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2020/Junior/probs>
+- IMAS · 2020 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2020/Junior/sol>
+- IMAS · 2020 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2020/Middle%20Primary/probs>
+- IMAS · 2020 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2020/Middle%20Primary/sol>
+- IMAS · 2020 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2020/Upper%20Primary/probs>
+- IMAS · 2020 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2020/Upper%20Primary/sol>
+- IMAS · 2019 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2019/Junior/probs>
+- IMAS · 2019 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2019/Junior/sol>
+- IMAS · 2019 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2019/Middle%20Primary/probs>
+- IMAS · 2019 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2019/Middle%20Primary/sol>
+- IMAS · 2019 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2019/Upper%20Primary/probs>
+- IMAS · 2019 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2019/Upper%20Primary/sol>
+- IMAS · 2019 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2019/Junior/probs>
+- IMAS · 2019 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2019/Junior/sol>
+- IMAS · 2019 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2019/Middle%20Primary/probs>
+- IMAS · 2019 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2019/Middle%20Primary/sol>
+- IMAS · 2019 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2019/Upper%20Primary/probs>
+- IMAS · 2019 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2019/Upper%20Primary/sol>
+- IMAS · 2018 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2018/Junior/probs>
+- IMAS · 2018 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2018/Junior/sol>
+- IMAS · 2018 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2018/Middle%20Primary/probs>
+- IMAS · 2018 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2018/Middle%20Primary/sol>
+- IMAS · 2018 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2018/Upper%20Primary/probs>
+- IMAS · 2018 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2018/Upper%20Primary/sol>
+- IMAS · 2018 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2018/Junior/probs>
+- IMAS · 2018 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2018/Junior/sol>
+- IMAS · 2018 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2018/Middle%20Primary/probs>
+- IMAS · 2018 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2018/Middle%20Primary/sol>
+- IMAS · 2018 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2018/Upper%20Primary/probs>
+- IMAS · 2018 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2018/Upper%20Primary/sol>
+- IMAS · 2017 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2017/Junior/probs>
+- IMAS · 2017 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2017/Junior/sol>
+- IMAS · 2017 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2017/Middle%20Primary/probs>
+- IMAS · 2017 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2017/Middle%20Primary/sol>
+- IMAS · 2017 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2017/Upper%20Primary/probs>
+- IMAS · 2017 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2017/Upper%20Primary/sol>
+- IMAS · 2017 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2017/Junior/probs>
+- IMAS · 2017 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2017/Junior/sol>
+- IMAS · 2017 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2017/Middle%20Primary/probs>
+- IMAS · 2017 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2017/Middle%20Primary/sol>
+- IMAS · 2017 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2017/Upper%20Primary/probs>
+- IMAS · 2017 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2017/Upper%20Primary/sol>
+- IMAS · 2016 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2016/Junior/probs>
+- IMAS · 2016 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2016/Junior/sol>
+- IMAS · 2016 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2016/Middle%20Primary/probs>
+- IMAS · 2016 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2016/Middle%20Primary/sol>
+- IMAS · 2016 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2016/Upper%20Primary/probs>
+- IMAS · 2016 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2016/Upper%20Primary/sol>
+- IMAS · 2016 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2016/Junior/probs>
+- IMAS · 2016 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2016/Junior/sol>
+- IMAS · 2016 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2016/Middle%20Primary/probs>
+- IMAS · 2016 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2016/Middle%20Primary/sol>
+- IMAS · 2016 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2016/Upper%20Primary/probs>
+- IMAS · 2016 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2016/Upper%20Primary/sol>
+- IMAS · 2015 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2015/Junior/probs>
+- IMAS · 2015 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2015/Junior/sol>
+- IMAS · 2015 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2015/Middle%20Primary/probs>
+- IMAS · 2015 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2015/Middle%20Primary/sol>
+- IMAS · 2015 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2015/Upper%20Primary/probs>
+- IMAS · 2015 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2015/Upper%20Primary/sol>
+- IMAS · 2015 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2015/Junior/probs>
+- IMAS · 2015 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2015/Junior/sol>
+- IMAS · 2015 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2015/Middle%20Primary/probs>
+- IMAS · 2015 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2015/Middle%20Primary/sol>
+- IMAS · 2015 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2015/Upper%20Primary/probs>
+- IMAS · 2015 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2015/Upper%20Primary/sol>
+- IMAS · 2014 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2014/Junior/probs>
+- IMAS · 2014 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2014/Junior/sol>
+- IMAS · 2014 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2014/Middle%20Primary/probs>
+- IMAS · 2014 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2014/Middle%20Primary/sol>
+- IMAS · 2014 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2014/Upper%20Primary/probs>
+- IMAS · 2014 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2014/Upper%20Primary/sol>
+- IMAS · 2014 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2014/Junior/probs>
+- IMAS · 2014 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2014/Junior/sol>
+- IMAS · 2014 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2014/Middle%20Primary/sol>
+- IMAS · 2014 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2014/Upper%20Primary/probs>
+- IMAS · 2014 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2014/Upper%20Primary/sol>
+- IMAS · 2013 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2013/Junior/probs>
+- IMAS · 2013 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2013/Junior/sol>
+- IMAS · 2013 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2013/Middle%20Primary/probs>
+- IMAS · 2013 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2013/Middle%20Primary/sol>
+- IMAS · 2013 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2013/Upper%20Primary/probs>
+- IMAS · 2013 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2013/Upper%20Primary/sol>
+- IMAS · 2013 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2013/Junior/probs>
+- IMAS · 2013 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2013/Junior/sol>
+- IMAS · 2013 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2013/Middle%20Primary/probs>
+- IMAS · 2013 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2013/Middle%20Primary/sol>
+- IMAS · 2013 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2013/Upper%20Primary/probs>
+- IMAS · 2013 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2013/Upper%20Primary/sol>
+- IMAS · 2012 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2012/Junior/probs>
+- IMAS · 2012 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2012/Junior/sol>
+- IMAS · 2012 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2012/Middle%20Primary/probs>
+- IMAS · 2012 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2012/Middle%20Primary/sol>
+- IMAS · 2012 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2012/Upper%20Primary/probs>
+- IMAS · 2012 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2012/Upper%20Primary/sol>
+- IMAS · 2012 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2012/Junior/probs>
+- IMAS · 2012 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2012/Junior/sol>
+- IMAS · 2012 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2012/Middle%20Primary/probs>
+- IMAS · 2012 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2012/Middle%20Primary/sol>
+- IMAS · 2012 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2012/Upper%20Primary/probs>
+- IMAS · 2012 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2012/Upper%20Primary/sol>
+- IMAS · 2011 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2011/Junior/probs>
+- IMAS · 2011 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2011/Junior/sol>
+- IMAS · 2011 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2011/Upper%20Primary/probs>
+- IMAS · 2011 · FIRST · <https://klasirane.com/api/competitions/IMAS/1-%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2011/Upper%20Primary/sol>
+- IMAS · 2011 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2011/Junior/probs>
+- IMAS · 2011 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2011/Junior/sol>
+- IMAS · 2011 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2011/Upper%20Primary/probs>
+- IMAS · 2011 · SECOND · <https://klasirane.com/api/competitions/IMAS/2-%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/2011/Upper%20Primary/sol>
 
 ## Hosts awaiting approval
 
