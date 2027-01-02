@@ -4,24 +4,24 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-46,274 distinct problems have 50,208 appearances in 4,508 published papers. 3,934 appearances reuse a stable problem ID, including 3,390 with alternate presentations.
+46,771 distinct problems have 50,719 appearances in 4,572 published papers. 3,948 appearances reuse a stable problem ID, including 3,404 with alternate presentations.
 
-The archive monitors 47 competitions and has published material for 41. Closed investigations are retained in the [competition catalog](../catalog/competitions.json).
+The archive monitors 47 competitions and has published material for 42. Closed investigations are retained in the [competition catalog](../catalog/competitions.json).
 
 ## Grading evidence
 
 | Answer | Explanation | Appearances |
 | --- | --- | ---: |
 | official-key | official-solution | 5,951 |
-| official-key | best-effort | 26,529 |
-| official-key | unavailable | 5,457 |
-| official-solution | official-solution | 8,878 |
-| best-effort | best-effort | 3,356 |
+| official-key | best-effort | 26,543 |
+| official-key | unavailable | 5,463 |
+| official-solution | official-solution | 9,314 |
+| best-effort | best-effort | 3,411 |
 | unavailable | unavailable | 37 |
 
 ## Preserved material
 
-- [Document inventory](../sources/documents.json) covers 14,780 unique originals and attachments, with 14,810 source paths.
-- [Image inventory](../assets/manifest.json) covers 15,686 logical images and 15,528 unique PNGs. 59 images accompany research only.
+- [Document inventory](../sources/documents.json) covers 15,215 unique originals and attachments, with 15,245 source paths.
+- [Image inventory](../assets/manifest.json) covers 15,743 logical images and 15,585 unique PNGs. 59 images accompany research only.
 - [Source decisions](../sources/scouting.json) cover 12,524 reviewed links. 7,045 discovered leads still await decisions. A lead does not establish a new question.
 - [Watch list](../sources/websites.json) includes 187 pages. The earliest recorded follow-up date is 2027-01-05.

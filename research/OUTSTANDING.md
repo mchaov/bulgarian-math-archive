@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 6,407 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 7,655 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 661 papers and 6,096 known positions. Of these, 5113 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 819 papers and 7,344 known positions. Of these, 6361 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -92,447 +92,6 @@ The [review queue](tracking.json) contains 661 papers and 6,096 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
-- IFYM · 2026 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2026 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2026 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2026 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2026 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2026 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2026 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2026 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2026 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2026 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2026 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2026 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2026 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2026 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2026 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2026 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2026 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2026 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2026 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2026 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2026 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2026 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2026 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2026 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2026 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2026 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2026 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2026 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2026 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2026 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2026/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2025 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2025 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2025 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2025 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2025 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2025 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2025 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2025 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2025 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2025 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2025 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2025 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2025 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2025 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2025 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2025 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2025 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2025 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2025 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2025 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2025 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2025 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2025 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2025 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2025 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2025 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2025 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2025 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2025 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2025 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2025/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2024 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2024 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2024 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2024 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2024 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2024 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2024 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2024 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2024 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2024 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2024 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2024 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2024 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2024 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2024 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2024 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2024 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2024 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2024 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2024 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2024 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2024 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2024 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2024 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2024 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2024 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2024 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2024 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2024 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2024 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2024/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2024 · ADULT · <https://klasirane.com/api/competitions/IFYM/4-%D1%83%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D0%B8%20%D0%B8%20%D1%82%D1%80%D0%B5%D0%BD%D1%8C%D0%BE%D1%80%D0%B8/2024/%D0%A2%D1%80%D0%B5%D0%BD%D1%8C%D0%BE%D1%80%D0%B8/probs>
-- IFYM · 2024 · ADULT · <https://klasirane.com/api/competitions/IFYM/4-%D1%83%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D0%B8%20%D0%B8%20%D1%82%D1%80%D0%B5%D0%BD%D1%8C%D0%BE%D1%80%D0%B8/2024/%D0%A2%D1%80%D0%B5%D0%BD%D1%8C%D0%BE%D1%80%D0%B8/sol>
-- IFYM · 2024 · ADULT · <https://klasirane.com/api/competitions/IFYM/4-%D1%83%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D0%B8%20%D0%B8%20%D1%82%D1%80%D0%B5%D0%BD%D1%8C%D0%BE%D1%80%D0%B8/2024/%D0%A3%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D0%B8/probs>
-- IFYM · 2024 · ADULT · <https://klasirane.com/api/competitions/IFYM/4-%D1%83%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D0%B8%20%D0%B8%20%D1%82%D1%80%D0%B5%D0%BD%D1%8C%D0%BE%D1%80%D0%B8/2024/%D0%A3%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D0%B8/sol>
-- IFYM · 2023 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2023 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2023 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2023 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2023 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2023 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2023 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2023 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2023 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2023 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2023 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2023 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2023 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2023 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2023 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2023 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2023 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2023 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2023 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2023 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2023 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2023 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2023 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2023 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2023 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2023 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2023 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2023 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2023 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2023 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2023/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2022 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2022 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2022 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2022 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2022 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2022 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2022 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2022 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2022 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2022 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2022 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2022 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2022 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2022 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2022 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2022 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2022 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2022 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2022 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2022 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2022 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2022 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2022 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2022 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2022 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2022 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2022 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2022 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2022 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2022 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2022/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2019 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2019 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2019 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2019 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2019 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2019 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2019 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2019 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2019 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2019 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2019 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2019 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2019 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2019 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2019 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2019 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2019 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2019 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2019 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2019 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2019 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2019 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2019 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2019 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2019 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2019 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2019 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2019 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2019 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2019 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2019/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2018 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2018 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2018 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2018 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2018 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2018 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2018 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2018 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2018 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2018 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2018 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2018 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2018 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2018 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2018 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2018 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2018 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2018 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2018 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2018 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2018 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2018 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2018 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2018 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2018 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2018 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2018 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2018 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2018 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2018 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2018/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2017 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2017 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2017 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2017 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2017 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2017 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2017 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2017 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2017 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2017 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2017 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2017 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2017 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2017 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2017 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2017 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2017 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2017 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2017 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2017 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2017 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2017 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2017 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2017 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2017 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2017 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2017 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2017 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2017 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2017 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2017/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2016 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2016 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2016 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2016 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2016 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2016 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2016 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2016 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2016 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2016 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2016 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2016 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2016 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2016 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2016 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2016 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2016 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2016 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2016 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2016 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2016 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2016/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2015 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2015 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2015 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2015 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2015 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2015 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2015 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2015 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2015 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2015 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2015 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2015 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2015 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2015 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2015 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2015 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2015 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2015 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2015 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2015 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2015 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2015 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2015 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2015 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2015 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2015 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2015 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2015 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2015 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2015 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2015/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2014 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2014 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2014 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2014 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2014 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2014 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2014 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2014 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2014 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2014 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2014 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2014 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2014 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2014 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2014 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2014 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2014 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2014 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2014 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2014 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2014 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2014 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2014 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2014 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2014 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2014 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2014 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2014 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2014 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2014 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2014/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2013 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2013 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2013 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2013 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2013 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2013 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2013 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2013 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2013 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2013 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2013 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2013 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2013 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2013 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2013 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2013 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2013 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2013 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2013 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2013 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2013 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2013 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2013 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2013 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2013 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2013 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2013 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2013/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2012 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2012 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2012 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2012 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2012 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2012 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2012 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2012 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2012 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2012 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2012 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2012 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2012 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2012 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2012 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2012 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2012 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2012 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2012 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2012 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2012 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2012 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2012 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2012 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2012 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2012 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2012 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2012 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2012 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2012/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2011 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2011 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2011 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2011 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2011 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2011 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2011 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2011 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2011 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2011 · JUNIOR · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2011 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2011 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2011 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2011 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2011 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2011 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2011 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2011 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2011 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2011 · MIDDLE · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2011 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2011 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2011 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2011 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2011 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2011 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2011 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2011 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2011 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2011 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2011/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/1-6-7%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2010 · JOINT · <https://klasirane.com/api/competitions/IFYM/2-8-9%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
-- IFYM · 2010 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%201/probs>
-- IFYM · 2010 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%201/sol>
-- IFYM · 2010 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%202/probs>
-- IFYM · 2010 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%202/sol>
-- IFYM · 2010 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%203/probs>
-- IFYM · 2010 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%203/sol>
-- IFYM · 2010 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%204/probs>
-- IFYM · 2010 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%94%D0%B5%D0%BD%204/sol>
-- IFYM · 2010 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/probs>
-- IFYM · 2010 · SENIOR · <https://klasirane.com/api/competitions/IFYM/3-10-12%20%D0%BA%D0%BB%D0%B0%D1%81/2010/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB/sol>
 
 ## Hosts awaiting approval
 
@@ -787,6 +346,164 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [FG-2026-MAIN-2](competitions/FG.md) | incomplete | 1, 2, 3, 4, 5, 6, 7 |
 | [FG-2026-MAIN-3](competitions/FG.md) | incomplete | 1, 2, 3, 4, 5, 6, 7 |
 | [FG-2026-MAIN-4](competitions/FG.md) | incomplete | 1, 2, 3, 4, 5, 6, 7 |
+| [IFYM-2014-JUNIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2014-JUNIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2014-MIDDLE-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2014-MIDDLE-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2014-SENIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2014-SENIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2015-JUNIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2015-JUNIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2015-JUNIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2015-JUNIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2015-JUNIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2015-MIDDLE-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2015-MIDDLE-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2015-MIDDLE-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2015-MIDDLE-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2015-MIDDLE-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2015-SENIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2015-SENIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2015-SENIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2015-SENIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2015-SENIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2016-JUNIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2016-JUNIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2016-JUNIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2016-JUNIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2016-JUNIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 4, 5, 6, 7, 8 |
+| [IFYM-2016-MIDDLE-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2016-MIDDLE-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2016-MIDDLE-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2016-MIDDLE-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2016-MIDDLE-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4 |
+| [IFYM-2016-SENIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2016-SENIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2016-SENIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2016-SENIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2016-SENIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3a, 4, 3b, 5, 7, 6 |
+| [IFYM-2017-JUNIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2017-JUNIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2017-JUNIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2017-JUNIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2017-JUNIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2017-MIDDLE-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2017-MIDDLE-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2017-MIDDLE-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2017-MIDDLE-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2017-MIDDLE-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2017-SENIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2017-SENIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2017-SENIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2017-SENIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2017-SENIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2018-JUNIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2018-JUNIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2018-JUNIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2018-JUNIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2018-JUNIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2018-MIDDLE-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2018-MIDDLE-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2018-MIDDLE-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2018-MIDDLE-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2018-MIDDLE-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2018-SENIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2018-SENIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2018-SENIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2018-SENIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2018-SENIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2019-JUNIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2019-JUNIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2019-JUNIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2019-JUNIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2019-JUNIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2019-MIDDLE-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2019-MIDDLE-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2019-MIDDLE-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2019-MIDDLE-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2019-MIDDLE-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2019-SENIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2019-SENIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2019-SENIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2019-SENIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2019-SENIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2022-JUNIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2022-JUNIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2022-JUNIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2022-JUNIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2022-JUNIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2022-MIDDLE-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2022-MIDDLE-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2022-MIDDLE-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2022-MIDDLE-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2022-MIDDLE-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2022-SENIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2022-SENIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2022-SENIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2022-SENIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2022-SENIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2023-JUNIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2023-JUNIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2023-JUNIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2023-JUNIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2023-JUNIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2023-MIDDLE-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2023-MIDDLE-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2023-MIDDLE-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2023-MIDDLE-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2023-MIDDLE-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2023-SENIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2023-SENIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2023-SENIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2023-SENIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2023-SENIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2024-ADULT-COACHES](competitions/IFYM.md) | incomplete | 1, 2, 3 |
+| [IFYM-2024-ADULT-TEACHERS](competitions/IFYM.md) | incomplete | 1, 2, 3 |
+| [IFYM-2024-JUNIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2024-JUNIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2024-JUNIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2024-JUNIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2024-JUNIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2024-MIDDLE-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2024-MIDDLE-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2024-MIDDLE-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2024-MIDDLE-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2024-MIDDLE-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2024-SENIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2024-SENIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2024-SENIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2024-SENIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2024-SENIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2025-JUNIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2025-JUNIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2025-JUNIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2025-JUNIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2025-JUNIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2025-MIDDLE-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2025-MIDDLE-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2025-MIDDLE-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2025-MIDDLE-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2025-MIDDLE-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2025-SENIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2025-SENIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2025-SENIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2025-SENIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2025-SENIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2026-JUNIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2026-JUNIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2026-JUNIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2026-JUNIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2026-JUNIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2026-MIDDLE-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2026-MIDDLE-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2026-MIDDLE-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2026-MIDDLE-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2026-MIDDLE-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2026-SENIOR-DAY1](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2026-SENIOR-DAY2](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2026-SENIOR-DAY3](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2026-SENIOR-DAY4](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
+| [IFYM-2026-SENIOR-FINAL](competitions/IFYM.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8 |
 | [IMO-1994-SELECTION](competitions/IMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 |
 | [IMO-2016-SELECTION](competitions/IMO.md) | incomplete | 1, 2, 3, 4, 5, 6 |
 | [IS-2005-MAIN-4](competitions/IS.md) | reviewed | 13 |

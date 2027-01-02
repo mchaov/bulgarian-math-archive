@@ -19,3 +19,11 @@ The [Klasirane listing](https://klasirane.com/competitions/IFYM) identifies the 
 - 2010 / 2-8-9 клас → JOINT (edition exception)
 
 Provider labels include Ден 1, Ден 2, Ден 3, Ден 4, Финал, Треньори, Учители. Use the [paper register](../../sources/papers/IFYM.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Edition evidence
+
+- The two lower divisions in 2010 point to the same five papers for grades 7–9. The rendered pages agree. Retain all links and count each appearance once.
+- The fifth festival is indexed as 2014. Rounds two, three and the final for grades 8–9 print 2013, whereas both other divisions of the same edition give 2, 4 and 6 September 2014. Keep that discrepancy in the paper notes.
+- The 2022 middle division prints grades 8–10. The senior papers print 10–12 for the first round and 11–12 thereafter. Keep the two 2024 adult papers separate.
+- The question papers in 2016 include gaps and repeated labels. The final for grades 8–9 contains four problems with some solutions on the same sheet. Check the original numbers before adding grading evidence.
+- The [Заная index](https://zanayamath.com/zadachi-ot-sastezania/festival-na-mladite-matematitsi/) also lacks separate solutions for the 2012 middle final, all three first rounds in 2013 and rounds three, four and the final in 2016. Seek a dated program for each remaining paper.

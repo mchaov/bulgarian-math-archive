@@ -55,7 +55,7 @@ Select the competition for the research brief or the paper count for its registe
 | [TNT · 30 задачи на 30 езика](competitions/TNT.md) | active | [6](../sources/papers/TNT.json) | 2017–2019, 2023–2025 | 179 | 1 | 0 | 0 | 0 | — |
 | [RH · Роман Хайнацки](competitions/RH.md) | active | [42](../sources/papers/RH.json) | 2007–2015, 2017 | 179 | 44 | 0 | 0 | 0 | — |
 | [TFMI · Проф. Борислав Боянов](competitions/TFMI.md) | active | [36](../sources/papers/TFMI.json) | 2006–2020, 2023–2025 | 244 | 2 | 0 | 0 | 0 | — |
-| [IFYM · Фестивал на младите математици](competitions/IFYM.md) | active | [0](../sources/papers/IFYM.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [IFYM · Фестивал на младите математици](competitions/IFYM.md) | active | [222](../sources/papers/IFYM.json) | 2010–2014 | 497 | 14 | 0 | 0 | 158 | — |
 
 ## Collections
 
@@ -68,13 +68,13 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 3 | Трети клас | 5,282 |
 | 4 | Четвърти клас | 6,262 |
 | 5 | Пети клас | 5,814 |
-| 6 | Шести клас | 5,735 |
-| 7 | Седми клас | 6,470 |
-| 8 | Осми клас | 5,098 |
-| 9 | Девети клас | 4,825 |
-| 10 | Десети клас | 4,640 |
-| 11 | Единадесети клас | 5,009 |
-| 12 | Дванадесети клас | 4,970 |
+| 6 | Шести клас | 5,878 |
+| 7 | Седми клас | 6,650 |
+| 8 | Осми клас | 5,279 |
+| 9 | Девети клас | 5,007 |
+| 10 | Десети клас | 4,823 |
+| 11 | Единадесети клас | 5,193 |
+| 12 | Дванадесети клас | 5,154 |
 | 13 | Балканска олимпиада по математика | 307 |
 | 14 | Международна олимпиада по математика | 581 |
 | 15 | Ключът към знанието · група 11+ | 0 |
@@ -93,4 +93,4 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 28 | Фестивал на младите математици · треньори | 0 |
 | 29 | Фестивал на младите математици · учители | 0 |
 
-62,534 problem and collection pairs across 29 collections.
+63,771 problem and collection pairs across 29 collections.
