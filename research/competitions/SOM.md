@@ -14,3 +14,9 @@ The [Klasirane listing](https://klasirane.com/competitions/SOM/All) identifies t
 - [All](https://klasirane.com/competitions/SOM/All) → MAIN
 
 Provider labels include Алгебра, Геометрия, Комбинаторика, Теория на числата. Use the [paper register](../../sources/papers/SOM.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Subject tests and variants
+
+Preserve each of the four subjects separately. The January labels on older tests are month-level dates. Their start and end fields describe the bounds of that month. In 2026 each subject file includes the main and training variants. Five training positions repeat main problems.
+
+The [Заная index](https://zanayamath.com/zadachi-ot-sastezania/sedmitsa-na-olimpiyskata-matematika/) and Klasirane both lack a key for number theory in 2016 and geometry in 2024. The 2016 combinatorics key only covers C1. Seek the omitted solutions, including the end of the 2016 geometry proof for G3.

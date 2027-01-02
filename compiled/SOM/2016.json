@@ -1,0 +1,477 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "SOM",
+  "year": 2016,
+  "problems": [
+    {
+      "id": "SOM-2016-MAIN-A-01",
+      "title": "Циклична сума при произведение единица",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – циклична сума при произведение единица",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b, c, d са положителни числа, за които abcd = 1. Да се докаже, че\n\\(\\frac{1+ab}{1+a}+\\frac{1+bc}{1+b}+\\frac{1+cd}{1+c}+\\frac{1+da}{1+d}\\ge4.\\)",
+      "responseType": "written",
+      "images": [],
+      "answer": "Сумата е поне 4.",
+      "solution": "Нека \\(D=1+a+ab+abc\\). От cd = 1/(ab) и неравенството \\(1/u+1/v\\ge4/(u+v)\\) получаваме\n\\(\\frac{1+ab}{1+a}+\\frac{1+cd}{1+c}=(1+ab)\\left(\\frac1{1+a}+\\frac1{ab(1+c)}\\right)\\ge\\frac{4(1+ab)}D.\\)\nАналогично втората и четвъртата дроб имат сбор поне \\(4(1+bc)/(1+b+bc+bcd)=4a(1+bc)/D\\). Сборът на двете оценки е 4."
+    },
+    {
+      "id": "SOM-2016-MAIN-A-02",
+      "title": "Полиноми при заместване на аргумента",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – полиноми при заместване на аргумента",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички полиноми \\(P\\in\\mathbb R[x]\\) такива, че\n\\(P(x)P(2x^2)=P(2x^3+x)\\) за всяко \\(x\\in\\mathbb R\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(P\\equiv0,\\ P\\equiv1\\) или \\(P(x)=(x^2+1)^n\\) за естествено n ≥ 1.",
+      "solution": "Постоянните решения са 0 и 1. За непостоянен P сравняваме старшите коефициенти и получаваме, че P е моничен. Ако 0 е корен с кратност k, кратностите от двете страни са 3k и k, противоречие. Затова \\(P(0)=1\\) и произведението от модулите на всички корени е 1.\nНека z е корен с максимален модул. Тогава и \\(2z^3+z\\) е корен. При \\(|z|>1\\) имаме \\(|2z^3+z|\\ge |z|(2|z|^2-1)>|z|\\), противоречие. Следователно всички корени имат модул 1. За всеки от тях \\(|2z^2+1|=1\\), което при \\(|z|=1\\) изисква \\(z^2=-1\\). Двата спрегнати корена са с равни кратности. Проверката следва от \\((x^2+1)(4x^4+1)=(2x^3+x)^2+1\\)."
+    },
+    {
+      "id": "SOM-2016-MAIN-A-03",
+      "title": "Експоненциална функция от неравенство",
+      "type": "algebra",
+      "topic": "Функции и графики – експоненциална функция от неравенство",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички функции \\(f:\\mathbb R\\to\\mathbb R\\) такива, че\n\\(f(x+y)\\ge(y+1)f(x)\\) за всички реални x, y.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(f(x)=ce^x\\) при константа c ≥ 0.",
+      "solution": "При y = −1 следва, че f е неотрицателна. За цяло \\(n>|x|\\) прилагаме неравенството n пъти със стъпка x/n от 0 до x и със стъпка −x/n обратно. Получаваме \\(f(x)\\ge(1+x/n)^nf(0)\\) и \\(f(0)\\ge(1-x/n)^nf(x)\\). При \\(n\\to\\infty\\) двете оценки дават \\(f(x)=e^xf(0)\\). Обратно, за c ≥ 0 условието следва от \\(e^y\\ge1+y\\)."
+    },
+    {
+      "id": "SOM-2016-MAIN-C-01",
+      "title": "Два независими едноцветни триъгълника",
+      "type": "logic",
+      "topic": "Графи и мрежи – два независими едноцветни триъгълника",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Ребрата на пълния граф с 11 върха са оцветени в червено и синьо. Да се докаже, че съществуват два независими (без общи върхове) едноцветни триъгълника, които са с един и същи цвят (и двата червени или и двата сини).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Два такива триъгълника винаги съществуват.",
+      "solution": "Сред всеки шест върха има едноцветен триъгълник. Действително, от един връх излизат три ребра в един цвят. Или между другите им краища има ребро в този цвят, или трите образуват триъгълник в другия. Намираме два триъгълника без общи върхове. Ако са разноцветни, нека X е червеният, Y е синият, а Z са останалите пет върха. Всеки връх на Y заедно със Z дава едноцветен триъгълник, който трябва да е син, иначе приключваме с X. Аналогично всеки връх на X заедно със Z дава червен триъгълник. Ако от връх на Y към X има две червени ребра, полученото червено триъгълниче е независимо от червения триъгълник през останалия връх на X и Z. Аналогично за сините ребра от X към Y. Значи между X и Y има най-много три червени и три сини ребра, а трябва да са девет."
+    },
+    {
+      "id": "SOM-2016-MAIN-C-02",
+      "title": "Пермутации с минимално четири транспозиции",
+      "type": "counting",
+      "topic": "Комбинации и разположения – пермутации с минимално четири транспозиции",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери броят на пермутациите (a₁, a₂, …, a₆) на числата 1, 2, …, 6 със следното свойство: Минималният брой транспозиции (размяна на местата на две от числата в дадена пермутация), необходими за получаване на пермутацията (1, 2, …, 6) от (a₁, a₂, …, a₆), е равен на 4.",
+      "responseType": "written",
+      "images": [],
+      "answer": "274",
+      "solution": "Всяка транспозиция разделя един цикъл на два или слива два цикъла. За подреждане трябват най-малко 6 минус броя на циклите транспозиции, което се достига с последователно отделяне на по един елемент от всеки цикъл. Търсим пермутации с два цикъла. За дължини 1 и 5 има 6 · 4! = 144 възможности, за 2 и 4 има 15 · 3! = 90, а за 3 и 3 има 10 · 2! · 2! = 40. Сборът е 274."
+    },
+    {
+      "id": "SOM-2016-MAIN-C-03",
+      "title": "Скокове на пулове върху безкрайна дъска",
+      "type": "logic",
+      "topic": "Комбинации и разположения – скокове на пулове върху безкрайна дъска",
+      "problemTypes": [
+        "D2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "В клетките на безкрайна таблица са разположени n² пула във формата на квадрат n × n. За един ход даден пул прескача съседен пул (хоризонтално или вертикално), като се поставя в празна клетка, а прескоченият пул се отстранява от таблицата. Да се докаже, че ако в даден момент не са възможни повече ходове, то са били направени поне n²/3 хода.",
+      "responseType": "written",
+      "images": [],
+      "answer": "За n ≥ 2 са нужни поне n²/3 хода.",
+      "solution": "В края няма съседни пулове, защото от края на редица с поне два пула е възможен скок. Групираме началните клетки по хода, при който за пръв път се изпразват. Получаваме d домина и s единични клетки. Останалите u клетки винаги са заети и са несъседни. По четирите страни на квадрата броим b срещания на винаги заети клетки и t срещания на блокове (домино или единична клетка). Всеки блок се брои веднъж за всяка докосната страна. Между две винаги заети клетки има блок, затова b ≤ t + 4. Съседствата с блоковете са 4u − b. Всяка страна на блок граничи с най-много една винаги заета клетка, включително дългите страни на домино, защото такива клетки не са съседни. Значи 4u − b ≤ 4(d + s) − t и n² = 2d + s + u ≤ 3d + 2s + 1. Ако ходовете са под n²/3, то понеже са поне d + s, имаме s = 0 и равенство навсякъде. Всички ъгли са винаги заети и всяка вътрешна къса страна на домино граничи с винаги заета клетка. Всяко домино трябва да има къса страна на границата, иначе няма къде да завърши скокът. При n = 2 има съседни заети ъгли. При n ≥ 3 домината до горния ляв ъгъл вдясно и отдолу трябва да са перпендикулярни на съответната граница, понеже двата края на всяка страна на квадрата са заети. И двете биха заели клетка (2, 2), противоречие."
+    },
+    {
+      "id": "SOM-2016-MAIN-G-01",
+      "title": "Успоредност при пресичане на продължения на срещуположни страни",
+      "type": "geometry",
+      "topic": "Планиметрия – успоредност при пресичане на продължения на срещуположни страни",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е вписан четириъгълник \\(ABCD\\) с пресечна точка на диагоналите \\(F\\). Нека правите \\(AB\\) и \\(CD\\) се пресичат в точка \\(P\\), а точка \\(M\\) е от лъча \\(\\overrightarrow{PD}\\), такава, че \\(PA\\cdot AB=PM\\cdot CD\\). Ако \\(N\\) е симетричната точка на \\(M\\) относно \\(P\\), то да се докаже, че \\(PF\\parallel AN\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(PF\\parallel AN\\).",
+      "solution": "Нека \\(h_1,h_2\\) са разстоянията от \\(F\\) до \\(AP,DP\\). От \\(\\triangle DCF\\sim\\triangle ABF\\) следва \\(h_1/h_2=AB/CD=PM/PA\\). Така \\(PM\\cdot h_2=PA\\cdot h_1\\), т.е. триъгълниците \\(PMF\\) и \\(PAF\\) имат равни лица. Те имат обща основа \\(PF\\), затова \\(PF\\) пресича \\(AM\\) в средата му. Понеже \\(P\\) е средата на \\(MN\\), получаваме средна отсечка на \\(\\triangle AMN\\), успоредна на \\(AN\\)."
+    },
+    {
+      "id": "SOM-2016-MAIN-G-02",
+      "title": "Симетрала на страна в изпъкнал четириъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – симетрала на страна в изпъкнал четириъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е изпъкнал четириъгълник \\(ABCD\\), в който \\(\\angle DAC=\\angle ABC\\) и \\(\\angle DCA=\\angle ACB\\). Точка \\(N\\) лежи на отсечката \\(AB\\) и е такава, че \\(\\angle NCB=\\angle ABD\\). Нека \\(M\\) е средата на \\(BD\\). Правите \\(AM\\) и \\(BC\\) се пресичат в точка \\(P\\). Да се докаже, че \\(PN\\perp AB\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(PN\\perp AB\\).",
+      "solution": "Нека \\(K,L\\) са средите на \\(AD,AB\\). В подобните триъгълници \\(DAC,ABC\\) медианите \\(CK,CL\\) дават \\(\\angle AKC=\\angle BLC\\). Значи \\(AKCL\\) е вписан. От \\(KL\\parallel DB\\) получаваме \\(\\angle ABD=\\angle ALK=\\angle ACK=\\angle BCL\\), затова \\(N=L\\).\n\nСега \\(\\angle ANM=180^\\circ-\\angle BAD=\\angle ACB\\) и \\(AN/MN=AB/AD=BC/AC\\). Значи \\(\\triangle ANM\\sim\\triangle BCA\\), откъдето \\(\\angle BAP=\\angle ABC\\). Така \\(AP=BP\\) и медианата \\(PN\\) към основата е височина."
+    },
+    {
+      "id": "SOM-2016-MAIN-G-03",
+      "title": "Радикален център на три полувписани окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – радикален център на три полувписани окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е \\(\\triangle ABC\\), който е вписан в окръжност \\(k\\) с център \\(O\\). Разглеждаме трите полувписани окръжности за \\(\\triangle ABC\\), т.е. окръжностите, които се допират вътрешно до \\(k\\) и до две от страните му. Да се докаже, че техният радикален център лежи на правата \\(IO\\), където \\(I\\) е центърът на вписаната в \\(\\triangle ABC\\) окръжност.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Радикалният център лежи на \\(IO\\).",
+      "solution": "Избираме \\(O\\) за начало на векторите. Нека \\(R,r\\) са радиусите на описаната и вписаната окръжност. За полувписаната окръжност при \\(A\\) означаваме центъра с \\(J\\) и радиуса с \\(tr\\). Понеже центровете са на една ъглополовяща, \\(J=(1-t)A+tI\\). Вътрешното допиране дава \\(|J|^2=(R-tr)^2\\). Заместваме \\(|A|^2=R^2\\) и \\(|I|^2=R^2-2Rr\\) по формулата на Ойлер и получаваме \\((1-t)(Rr-R^2+A\\cdot I)=tr^2/2\\). Така \\(I\\cdot J=R^2-Rr+t(r^2/2-Rr)\\).\n\nЗа точката \\(P=\\frac{2R}{2R-r}I\\) степента спрямо тази окръжност е \\(|P-J|^2-t^2r^2=|P|^2+R^2-2Rtr-2P\\cdot J\\). След заместване членовете с \\(t\\) се унищожават. Остава една и съща стойност и за трите окръжности, следователно \\(P\\) е техният радикален център и \\(P\\) лежи на \\(IO\\)."
+    },
+    {
+      "id": "SOM-2016-MAIN-NT-01",
+      "title": "Прост делител на скаларно произведение",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – прост делител на скаларно произведение",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Естествените числа a, b, c и d са такива, че a² + b² = c² + d² и a ≠ d. Да се докаже, че числото ac + bd има прост делител, който дава остатък 1 при деление на 4.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Съществува прост делител p на ac + bd с p ≡ 1 (mod 4).",
+      "solution": "Нека g = НОД(a + d, c + b), a + d = gx, c + b = gy, където x и y са взаимно прости. От (a − d)(a + d) = (c − b)(c + b) следва a − d = hy и c − b = hx за цяло h ≠ 0. Имаме gx > |h|y и gy > |h|x, откъдето g > |h|. При събиране и изваждане на равенствата за сумите и разликите получаваме 2(ac + bd) = xy(g² + h²).\nСъкращаваме g и |h| с общия им най-голям делител до взаимно прости u > v ≥ 1. Числото u² + v² е или нечетно, или сравнимо с 2 по модул 4 и е по-голямо от 2. Затова има нечетен прост делител p. Той дели ac + bd. Понеже p не дели v, от u² ≡ −v² (mod p) следва, че −1 е квадратен остатък по модул p. Тогава p ≡ 1 (mod 4), както се иска."
+    },
+    {
+      "id": "SOM-2016-MAIN-NT-02",
+      "title": "Нечетни съставни числа в рекурентна редица",
+      "type": "patterns",
+      "topic": "Редици и закономерности – нечетни съставни числа в рекурентна редица",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Редицата от естествени числа a₁, a₂, … удовлетворява връзката aₙ₊₃ = aₙ₊₂aₙ₊₁aₙ + 1 за всяко естествено число n. Да се докаже, че съществуват безбройно много естествени числа n, за които aₙ − 43 е нечетно съставно число.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Такива индекси има безбройно много.",
+      "solution": "Сред първите четири члена има четен. След всеки четен член следват три нечетни и после пак четен. Нека aᵢ е четен и поставяме j = i + 1. Тогава aⱼ е нечетен, а aⱼ₊₇ = aᵢ₊₈ е четен. По модул aⱼ следващите седем члена са сравними последователно с 1, 1, 1, 2, 3, 7 и 43, което се вижда чрез заместване в рекурентната връзка. Значи aⱼ дели нечетното число aⱼ₊₇ − 43. От четвъртия член нататък редицата строго расте и е неограничена. За достатъчно голямо j е изпълнено aⱼ₊₇ > aⱼ² > aⱼ + 43. Така aⱼ е нетривиален делител на aⱼ₊₇ − 43 за безбройно много j."
+    },
+    {
+      "id": "SOM-2016-MAIN-NT-03",
+      "title": "Единствено представяне чрез кратни от последователни интервали",
+      "type": "patterns",
+      "topic": "Редици и закономерности – единствено представяне чрез кратни от последователни интервали",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a₁ = 1 < a₂ < a₃ < … < aₙ < … е редица от естествени числа. За всяко i = 1, 2, … дефинираме множеството Aᵢ = {k ∈ ℕ: k < aᵢ₊₁ и k се дели на aᵢ}. Да се опишат тези редици aᵢ, които притежават следното свойство: всяко естествено число се представя по единствен начин като сума на елементи от множествата Aᵢ, като при това от всяко множество участва не повече от един елемент.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Точно редиците, за които aᵢ дели aᵢ₊₁ за всяко i.",
+      "solution": "Ако aᵢ₊₁ = qaᵢ + r с 0 < r < aᵢ, то qaᵢ ∈ Aᵢ. Числото r се представя само с елементи от предходните множества, защото е по-малко от aᵢ. Така aᵢ₊₁ се представя и като един елемент на Aᵢ₊₁, и като qaᵢ плюс представянето на r – противоречие.\nОбратно, нека aᵢ₊₁ = qᵢaᵢ с цели qᵢ ≥ 2. Допускаме цифра 0 за пропускане на Aᵢ. Разделяме даденото число на q₁, после частното на q₂ и така нататък до нулево частно. Остатъците rᵢ са еднозначни и 0 ≤ rᵢ < qᵢ. Възстановяването на деленията дава сумата от rᵢaᵢ с всяко ненулево събираемо в Aᵢ. Всяко представяне трябва да даде същите остатъци, така че е единствено."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "SOM-2016-MAIN-A-01",
+      "paperId": "SOM-2016-MAIN-A",
+      "position": "1",
+      "number": "A1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № A1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78b8d321ed74596819f748121d7a0757d2e8f9cf92c8cabad035644cc63e9897"
+        },
+        {
+          "label": "Решение и оценяване, № A1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f96465c3873e22bbc282636289657554c8c5a823d1cd4f6ae5d77d3092dfa78f"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2016-MAIN-A-02",
+      "paperId": "SOM-2016-MAIN-A",
+      "position": "2",
+      "number": "A2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № A2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78b8d321ed74596819f748121d7a0757d2e8f9cf92c8cabad035644cc63e9897"
+        },
+        {
+          "label": "Решение и оценяване, № A2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f96465c3873e22bbc282636289657554c8c5a823d1cd4f6ae5d77d3092dfa78f"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2016-MAIN-A-03",
+      "paperId": "SOM-2016-MAIN-A",
+      "position": "3",
+      "number": "A3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № A3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "78b8d321ed74596819f748121d7a0757d2e8f9cf92c8cabad035644cc63e9897"
+        },
+        {
+          "label": "Решение и оценяване, № A3, с. 2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "f96465c3873e22bbc282636289657554c8c5a823d1cd4f6ae5d77d3092dfa78f"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2016-MAIN-C-01",
+      "paperId": "SOM-2016-MAIN-C",
+      "position": "1",
+      "number": "C1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, C1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4502bacad23e3ac2febce07ffa176e97ab64b54092c287aa270f2e243e6e7a72"
+        },
+        {
+          "label": "Решение и оценяване, C1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "6e5f6cdea6b632c273234856c626f0e0daa8caa4326d406cb54bba48e93d9750"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2016-MAIN-C-02",
+      "paperId": "SOM-2016-MAIN-C",
+      "position": "2",
+      "number": "C2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 2, C2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4502bacad23e3ac2febce07ffa176e97ab64b54092c287aa270f2e243e6e7a72"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2016-MAIN-C-03",
+      "paperId": "SOM-2016-MAIN-C",
+      "position": "3",
+      "number": "C3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 3, C3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4502bacad23e3ac2febce07ffa176e97ab64b54092c287aa270f2e243e6e7a72"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2016-MAIN-G-01",
+      "paperId": "SOM-2016-MAIN-G",
+      "position": "1",
+      "number": "G1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, G1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "12286064973afe35263b6eedb549ed12e6c8bf7909c4217e4497b7a3ce7bfb55"
+        },
+        {
+          "label": "Решение и оценяване, G1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4d9d58e05c47c0ed84f9f7458b60b3f00c5ece9df4ead9a84c64c8fa08cae3d8"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2016-MAIN-G-02",
+      "paperId": "SOM-2016-MAIN-G",
+      "position": "2",
+      "number": "G2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, G2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "12286064973afe35263b6eedb549ed12e6c8bf7909c4217e4497b7a3ce7bfb55"
+        },
+        {
+          "label": "Решение и оценяване, G2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4d9d58e05c47c0ed84f9f7458b60b3f00c5ece9df4ead9a84c64c8fa08cae3d8"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2016-MAIN-G-03",
+      "paperId": "SOM-2016-MAIN-G",
+      "position": "3",
+      "number": "G3",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 3, G3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "12286064973afe35263b6eedb549ed12e6c8bf7909c4217e4497b7a3ce7bfb55"
+        },
+        {
+          "label": "Официален ключ, G3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=1",
+          "roles": [
+            "key"
+          ],
+          "documentId": "4d9d58e05c47c0ed84f9f7458b60b3f00c5ece9df4ead9a84c64c8fa08cae3d8"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2016-MAIN-NT-01",
+      "paperId": "SOM-2016-MAIN-NT",
+      "position": "1",
+      "number": "NT1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 1, NT1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f01a0092707e1ec0ab0b22f00b81df8473fcc0d39cef01f6e1d90597702f3838"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2016-MAIN-NT-02",
+      "paperId": "SOM-2016-MAIN-NT",
+      "position": "2",
+      "number": "NT2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 2, NT2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f01a0092707e1ec0ab0b22f00b81df8473fcc0d39cef01f6e1d90597702f3838"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2016-MAIN-NT-03",
+      "paperId": "SOM-2016-MAIN-NT",
+      "position": "3",
+      "number": "NT3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 3, NT3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2016/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f01a0092707e1ec0ab0b22f00b81df8473fcc0d39cef01f6e1d90597702f3838"
+        }
+      ]
+    }
+  ]
+}

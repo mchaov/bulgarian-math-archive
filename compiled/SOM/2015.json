@@ -1,0 +1,516 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "SOM",
+  "year": 2015,
+  "problems": [
+    {
+      "id": "SOM-2015-MAIN-A-01",
+      "title": "Сбор на квадрати на различни числа",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – сбор на квадрати на различни числа",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(a_1,\\ldots,a_n\\) са различни естествени числа. Да се докаже, че\n\\(a_1^2+\\cdots+a_n^2\\ge\\frac{2n+1}{3}(a_1+\\cdots+a_n).\\)",
+      "responseType": "written",
+      "images": [],
+      "answer": "Неравенството е вярно, с равенство за числата от 1 до n.",
+      "solution": "Подреждаме числата във възходящ ред и записваме \\(S_{k-1}=\\sum_{i=1}^{k-1}a_i\\). Тогава \\(a_k\\ge k\\) и \\(S_{k-1}\\le(k-1)a_k-k(k-1)/2\\). Следователно\n\\(2S_{k-1}+(2k+1)a_k\\le3a_k^2-(a_k-k)(3a_k-k+1)\\le3a_k^2.\\)\nСъбираме за k от 1 до n. Коефициентът на \\(a_k\\) вляво е \\(2(n-k)+2k+1=2n+1\\), което доказва неравенството."
+    },
+    {
+      "id": "SOM-2015-MAIN-A-02",
+      "title": "Полином с целочислени коефициенти",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – полином с целочислени коефициенти",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че не съществува полином p(x) с цели коефициенти, за който\n\\(p(\\sqrt[3]{3}+\\sqrt[3]{9})=3+\\sqrt[3]{3}.\\)",
+      "responseType": "written",
+      "images": [],
+      "answer": "Такъв полином не съществува.",
+      "solution": "Нека \\(t=\\sqrt[3]{3}\\) и \\(u=t+t^2\\). Тогава \\(u^3=9u+12\\) и \\(u^2-u=6+2t\\). При деление на моничния полином \\(x^3-9x-12\\) остатъкът r на p е с цели коефициенти, от степен под 3 и \\(r(u)=3+t=(u^2-u)/2\\). Но \\(1,t,t^2\\) са линейно независими над рационалните числа, защото \\(x^3-3\\) няма рационален корен и е неприводим. Сравняването на коефициентите при заместване на u дава единствено \\(r(x)=(x^2-x)/2\\), което не е с цели коефициенти."
+    },
+    {
+      "id": "SOM-2015-MAIN-A-03",
+      "title": "Функционално уравнение с положителни аргументи",
+      "type": "algebra",
+      "topic": "Функции и графики – функционално уравнение с положителни аргументи",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички функции \\(f:\\mathbb R^+\\to\\mathbb R^+\\) такива, че\n\\(f(y)f(xf(y))=f(x+y)\\)\nза произволни x, y > 0.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(f(x)=1/(1+cx)\\) за произволна константа c ≥ 0.",
+      "solution": "Ако \\(f(y)>1\\), полагаме \\(x=y/(f(y)-1)\\). Тогава \\(xf(y)=x+y\\) и уравнението дава f(y) = 1, противоречие. Значи \\(f\\le1\\) и \\(f(x+y)\\le f(y)\\). Ако f(y) = 1 за някое y, имаме \\(f(x+y)=f(x)\\) и по монотонност \\(f\\equiv1\\).\nИначе \\(f<1\\), откъдето f е строго намаляваща. Разлагаме \\(x+y=xf(y)+y+x(1-f(y))\\) и прилагаме уравнението втори път. След съкращаване получаваме \\(f(y)=f((y+x(1-f(y)))f(xf(y)))\\). По инективност \\(y=(y+x(1-f(y)))f(xf(y))\\). При y = 1 и \\(z=xf(1)\\) излиза \\(f(z)=1/(1+cz)\\) с \\(c=1/f(1)-1>0\\). Заместването проверява всички решения."
+    },
+    {
+      "id": "SOM-2015-MAIN-C-01",
+      "title": "Пълнене на кофа при изпразване след всеки ход",
+      "type": "logic",
+      "topic": "Редици и закономерности – пълнене на кофа при изпразване след всеки ход",
+      "problemTypes": [
+        "B1",
+        "E2"
+      ],
+      "isWordProblem": true,
+      "statement": "Дадени са 2015 кофи с еднаква вместимост от v литра. На един ход Иван разпределя 1 литър вода в дадените кофи, а Петър може да изпразни произволни 2014 от кофите. Да се намерят всички стойности на v, за които Иван може да напълни догоре някоя кофа за краен брой ходове.",
+      "responseType": "written",
+      "images": [],
+      "answer": "0 < v < 2015/2014.",
+      "solution": "Нека кофите са k = 2015 и \\(a_i\\) е най-голямото гарантирано количество, останало след i-тия ход. Петър може да остави най-малкото количество, а Иван може да изравни кофите. Така \\(a_0=0\\), \\(a_i=(1+a_{i-1})/k=(1-k^{-i})/(k-1)\\). Изравняването е възможно, понеже \\(a_{i-1}<1/(k-1)\\). Иван може да излее целия следващ литър в непразната кофа, затова достижимата вместимост расте към \\(1+1/(k-1)\\), без да достига тази граница."
+    },
+    {
+      "id": "SOM-2015-MAIN-C-02",
+      "title": "Двоични редици с различни резултати при изтриване",
+      "type": "extrema",
+      "topic": "Комбинации и разположения – двоични редици с различни резултати при изтриване",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "За всяка редица u от нули и единици с дължина 5 с D(u) означаваме множеството от редиците с дължина 4, които могат да се получат чрез изтриване на един елемент на редицата u. Множеството A, съставено от няколко редици с дължина 5, е такова, че за всеки две редици u, v ∈ A е изпълнено, че множествата D(u) и D(v) нямат общи елементи. Да се намери max |A|.",
+      "responseType": "written",
+      "images": [],
+      "answer": "6",
+      "solution": "Пример са 00000, 11111, 11000, 00011, 10101 и 01110. Множествата на резултатите при изтриване са два по два непресичащи се. Можем да приемем, че 00000 и 11111 са включени, защото иначе добавяме постоянната редица или заменяме единствената редица, която дава съответните четири еднакви цифри. Всяка останала редица има две или три единици. Ако са поне пет допълнителни редици, три започват с една и съща цифра, например 0 след размяна на символите. Две от трите завършват еднакво. При край 0 и двете дават 0110 след изтриване. При край 1 проверката на възможните редици оставя само двойките 01101 и 00011 или 00111 и 01001. Във всеки случай никоя трета допустима редица с начало 0 не е съвместима и с двете."
+    },
+    {
+      "id": "SOM-2015-MAIN-C-03",
+      "title": "Оцветени отсечки с нулев векторен сбор",
+      "type": "counting",
+      "topic": "Графи и мрежи – оцветени отсечки с нулев векторен сбор",
+      "problemTypes": [
+        "D5",
+        "C7"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е правилен p-гълник M, където p е просто число. Оцветяване на част от диагоналите и страните на M в червено се нарича интересно, ако е оцветена поне една отсечка и върху всяка от оцветените отсечки може да се избере посока, така че сборът от получените вектори да е 0. Да се намери броят на интересните оцветявания.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(2^{\\binom{p-1}{2}}-1\\)",
+      "solution": "Ако степените в графа на оцветените отсечки са четни, ориентираме ребрата по Ойлеров цикъл във всяка нетривиална компонента и векторният сбор е нула. Обратно, представяме върховете с p-тите корени на единицата. При нулев сбор получаваме полином от степен най-много p − 1 с корен примитивен p-ти корен на единицата и с коефициенти разликите на входящи и изходящи степени. Сборът на коефициентите е нула. Понеже p е просто, минималният полином е \\(1+x+\\cdots+x^{p-1}\\), който при 1 дава p. Следователно всички коефициенти на първия полином са нула и степените са четни. На p − 1 върха избираме произволен непразен граф, после свързваме последния връх точно с върховете с нечетна степен. Те са четен брой и продължението е единствено."
+    },
+    {
+      "id": "SOM-2015-MAIN-G-01",
+      "title": "Ортоцентрове и център на описана окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – ортоцентрове и център на описана окръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълният \\(\\triangle ABC\\) с център на описаната окръжност точка \\(O\\). Нека \\(H_A,H_B\\) и \\(H_C\\) са ортоцентровете съответно на \\(\\triangle BOC,\\triangle AOC\\) и \\(\\triangle AOB\\). Да се докаже, че ако точката \\(O\\) е ортоцентърът на \\(\\triangle H_AH_BH_C\\), то \\(\\triangle ABC\\) е равностранен.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(AB=BC=CA\\).",
+      "solution": "Понеже \\(OH_C\\) е перпендикулярна и на \\(H_AH_B\\), и на \\(AB\\), имаме \\(H_AH_B\\parallel AB\\). Освен това \\(BH_A\\) и \\(AH_B\\) са перпендикулярни на \\(OC\\). Значи \\(H_AH_BAB\\) е успоредник и \\(BH_A=AH_B\\).\n\nОзначаваме ъглите при \\(A,B\\) с \\(\\alpha,\\beta\\). В равнобедрения \\(\\triangle BH_AC\\) ъгълът при \\(H_A\\) е \\(180^\\circ-2\\alpha\\), затова \\(BH_A=BC/(2\\cos\\alpha)\\). Аналогично \\(AH_B=AC/(2\\cos\\beta)\\). По синусовата теорема от равенството им следва \\(\\sin\\alpha\\cos\\beta=\\cos\\alpha\\sin\\beta\\), т.е. \\(\\alpha=\\beta\\). Циклично получаваме равенство на трите ъгъла."
+    },
+    {
+      "id": "SOM-2015-MAIN-G-02",
+      "title": "Неравенство с ъглополовящи през два върха",
+      "type": "geometry",
+      "topic": "Планиметрия – неравенство с ъглополовящи през два върха",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълният \\(\\triangle ABC\\) с ортоцентър \\(H\\). Ъглополовящите на \\(\\angle ABH\\) и \\(\\angle ACH\\) се пресичат в точката \\(E\\). Нека \\(CE\\cap AB=F\\). Нека \\(AE\\) пресича описаната окръжност около \\(\\triangle BEF\\) за втори път в точката \\(G\\). Да се докаже, че \\(AG\\cdot BC\\ge CG\\cdot AB\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(AG\\cdot BC\\ge CG\\cdot AB\\).",
+      "solution": "Нека \\(D=BE\\cap AC\\) и \\(\\alpha=\\angle BAC\\). От \\(\\angle BFC=\\angle BDC=45^\\circ+\\alpha/2\\) следва, че \\(BFDC\\) е вписан. Получаваме \\(AC\\cdot AD=AB\\cdot AF=AE\\cdot AG\\), т.е. и \\(DEGC\\) е вписан. Така \\(\\angle BGC=\\angle EGC+\\angle EGB=\\angle ADE+\\angle AFE=90^\\circ+\\alpha\\).\n\nПострояваме \\(\\triangle BGM\\sim\\triangle BAC\\) така, че \\(\\angle CGM=90^\\circ\\). Тогава \\(AB/BG=BC/BM\\) и \\(\\angle ABG=\\angle CBM\\), откъдето \\(\\triangle ABG\\sim\\triangle CBM\\). Значи \\(CM=AG\\cdot BC/AB\\). В правоъгълния \\(\\triangle CGM\\) имаме \\(CG\\le CM\\), както се иска."
+    },
+    {
+      "id": "SOM-2015-MAIN-G-03",
+      "title": "Обща ъглополовяща и център на вписана окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – обща ъглополовяща и център на вписана окръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е изпъкналият четириъгълник \\(ABCD\\), описан около окръжност с център \\(I\\). Точката \\(P\\) е такава, че \\(\\angle APC\\) и \\(\\angle BPD\\) имат обща вътрешна ъглополовяща \\(l\\). Да се докаже, че \\(I\\) лежи върху \\(l\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(I\\in l\\).",
+      "solution": "Нека \\(M\\) е точката на Микел на правите \\(AB,BC,CD,DA\\). Избираме \\(Q,R\\) чрез еднопосочните подобия \\(\\triangle MIQ\\sim\\triangle MCB\\) и \\(\\triangle MIR\\sim\\triangle MAB\\). От \\(\\triangle MDA\\sim\\triangle MIQ\\sim\\triangle MCB\\) следва \\(\\triangle BQA\\sim\\triangle CID\\). Тогава \\(\\angle BQA+\\angle AIB=\\angle CID+\\angle AIB=180^\\circ\\), т.е. \\(AIBQ\\) е вписан. Аналогично \\(ICRB\\) е вписан. Сравнявайки ъглите, получаваме \\(MICRB\\sim MAIBQ\\), откъдето \\(\\triangle MIC\\sim\\triangle MAI\\). Аналогично \\(\\triangle MDI\\sim\\triangle MIB\\).\n\nНека директното подобие с център \\(M\\), което праща \\(D\\) в \\(P\\), праща \\(C,I,A\\) съответно в \\(C',I',A'\\). От общата ъглополовяща и \\(\\triangle CPD\\sim\\triangle BA' A\\) следва \\(\\angle BPA=\\angle CPD=\\angle BA' A\\). Значи \\(BAPA'\\) е вписан, а аналогично и \\(BCPC'\\).\n\nС насочени ъгли получаваме \\(\\angle IBP=(\\angle AA' P+\\angle CC' P)/2\\). По подобието \\(\\angle AA' M=\\angle CC' M=\\angle II' M\\). Също \\((\\angle PA' M+\\angle PC' M)/2=(\\angle ABM+\\angle CBM)/2=\\angle IBM=\\angle PI' M\\). Изваждаме и получаваме \\(\\angle IBP=\\angle II' P\\), т.е. \\(BIPI'\\) е вписан. Понеже \\(\\triangle MPI'\\sim\\triangle MDI\\sim\\triangle MIB\\), имаме \\(\\angle IPD=\\angle BI' I=\\angle BPI\\). Следователно \\(I\\) лежи на общата ъглополовяща."
+    },
+    {
+      "id": "SOM-2015-MAIN-NT-01",
+      "title": "Непредставимо число чрез квадратична форма",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – непредставимо число чрез квадратична форма",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери най-малкото естествено число, което не може да се представи във вида x² + 2y² + 4z² + yz, където x, y и z са цели числа.",
+      "responseType": "written",
+      "images": [],
+      "answer": "31",
+      "solution": "При y от −3 до 3 и z = 0, 1, 2 изразът 2y² + 4z² + yz приема стойностите 0, 2, 4, 5, 7, 8, 10, 14, 16, 18, 19, 20, 25, 28 и 40. Прибавянето към тях на 0, 1, 4, 9, 16 или 25 покрива всяко число от 1 до 30. Ако изразът в условието е 31, то 16x² + (8z + y)² = 31(16 − y²). Тъй като 31 ≡ 3 (mod 4), от делимостта на сбора на двата квадрата следва, че 31 дели x и 8z + y. Значи 31 дели 16 − y², което е между 0 и 16. Следователно y = ±4 и 8z + y = 0, невъзможно за цяло z."
+    },
+    {
+      "id": "SOM-2015-MAIN-NT-02",
+      "title": "Точни степени с предписан остатък",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – точни степени с предписан остатък",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са естествени числа m ≥ 3 и s ≥ 2, като s не се дели на 4. Да се докаже, че за всяко естествено число k съществува естествено число n такова, че числото n·2ᵏ − 2ᵐ + 1 е точна s-та степен на естествено число.",
+      "responseType": "written",
+      "images": [],
+      "answer": "За всяко k съществува такова n.",
+      "solution": "Достатъчно е да намерим положително x с xˢ ≡ 1 − 2ᵐ (mod 2ᵏ). За k ≤ m вземаме x = 1. Пишем s = 2ᵃb, където a е 0 или 1 и b е нечетно. Нека имаме решение x при k ≥ m. Ако то не е решение по модул 2ᵏ⁺¹, тогава xˢ ≡ 1 − 2ᵐ + 2ᵏ (mod 2ᵏ⁺¹). Заменяме x с x + 2ᵏ⁻ᵃ. В биномното разложение всички членове от втора степен на добавката нагоре се делят на 2ᵏ⁺¹, тъй като 2(k − a) ≥ k + 1. Новата степен е сравнима с xˢ + 2ᵏbxˢ⁻¹ и понеже b и x са нечетни, получаваме желания остатък. Индукцията дава решението и n = (xˢ + 2ᵐ − 1)/2ᵏ е естествено."
+    },
+    {
+      "id": "SOM-2015-MAIN-NT-03",
+      "title": "Суперредици от нули и единици",
+      "type": "counting",
+      "topic": "Комбинации и разположения – суперредици от нули и единици",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са редица \\(Y=(y_1,y_2,\\ldots,y_{n-t})\\) от нули и единици, където \\(n,t\\in\\mathbb N\\), \\(1\\le t\\le n-1\\), и цяло число \\(a\\in\\{0,1,\\ldots,n\\}\\). Редицата \\(X=(x_1,x_2,\\ldots,x_n)\\), също от нули и единици, се нарича суперредица на Y, ако Y може да бъде получена от X с премахване на t елемента. Да се намери броят на суперредиците X на Y, за които е изпълнено сравнението \\(x_1+2x_2+\\cdots+nx_n\\equiv a\\pmod{n+1}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "В последния ред на решението е посочено \\(\\sum_{i=0}^{n-1}\\binom{n-1}{i}\\)."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "SOM-2015-MAIN-A-01",
+      "paperId": "SOM-2015-MAIN-A",
+      "position": "1",
+      "number": "A1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № A1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e6c80020e702785a2441a7fcd7adfe1e70b1b430598cd36f67bfd15d3766751d"
+        },
+        {
+          "label": "Решение и оценяване, № A1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "76e4f8cd278199302293453818731170968c7ed827f7c058d61ef9b1fb27de01"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2015-MAIN-A-02",
+      "paperId": "SOM-2015-MAIN-A",
+      "position": "2",
+      "number": "A2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № A2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e6c80020e702785a2441a7fcd7adfe1e70b1b430598cd36f67bfd15d3766751d"
+        },
+        {
+          "label": "Решение и оценяване, № A2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "76e4f8cd278199302293453818731170968c7ed827f7c058d61ef9b1fb27de01"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2015-MAIN-A-03",
+      "paperId": "SOM-2015-MAIN-A",
+      "position": "3",
+      "number": "A3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № A3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e6c80020e702785a2441a7fcd7adfe1e70b1b430598cd36f67bfd15d3766751d"
+        },
+        {
+          "label": "Решение и оценяване, № A3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "76e4f8cd278199302293453818731170968c7ed827f7c058d61ef9b1fb27de01"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2015-MAIN-C-01",
+      "paperId": "SOM-2015-MAIN-C",
+      "position": "1",
+      "number": "C1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, C1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2c9bd93be1eaea9a9207097b621de30eeca59ad64cfcc185e4a5cb0b240d2682"
+        },
+        {
+          "label": "Решение и оценяване, C1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "38ac7d36e812b28cdc51ded3907a4ab7d67601aa8ac8a7d225771516dd64b01c"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2015-MAIN-C-02",
+      "paperId": "SOM-2015-MAIN-C",
+      "position": "2",
+      "number": "C2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, C2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2c9bd93be1eaea9a9207097b621de30eeca59ad64cfcc185e4a5cb0b240d2682"
+        },
+        {
+          "label": "Решение и оценяване, C2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "38ac7d36e812b28cdc51ded3907a4ab7d67601aa8ac8a7d225771516dd64b01c"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2015-MAIN-C-03",
+      "paperId": "SOM-2015-MAIN-C",
+      "position": "3",
+      "number": "C3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, C3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2c9bd93be1eaea9a9207097b621de30eeca59ad64cfcc185e4a5cb0b240d2682"
+        },
+        {
+          "label": "Решение и оценяване, C3, с. 2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "38ac7d36e812b28cdc51ded3907a4ab7d67601aa8ac8a7d225771516dd64b01c"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2015-MAIN-G-01",
+      "paperId": "SOM-2015-MAIN-G",
+      "position": "1",
+      "number": "G1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, G1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b0aafc1a44127fc86c48f84a6545d4f1ce86e4af1d6a71410f7c2da0fde0a933"
+        },
+        {
+          "label": "Решение и оценяване, G1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "850c3a4378a62c315aad4d7dcc946018aec9054ced0b759a2ddc9411cb13835d"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2015-MAIN-G-02",
+      "paperId": "SOM-2015-MAIN-G",
+      "position": "2",
+      "number": "G2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, G2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b0aafc1a44127fc86c48f84a6545d4f1ce86e4af1d6a71410f7c2da0fde0a933"
+        },
+        {
+          "label": "Решение и оценяване, G2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "850c3a4378a62c315aad4d7dcc946018aec9054ced0b759a2ddc9411cb13835d"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2015-MAIN-G-03",
+      "paperId": "SOM-2015-MAIN-G",
+      "position": "3",
+      "number": "G3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, G3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b0aafc1a44127fc86c48f84a6545d4f1ce86e4af1d6a71410f7c2da0fde0a933"
+        },
+        {
+          "label": "Решение и оценяване, G3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "850c3a4378a62c315aad4d7dcc946018aec9054ced0b759a2ddc9411cb13835d"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2015-MAIN-NT-01",
+      "paperId": "SOM-2015-MAIN-NT",
+      "position": "1",
+      "number": "NT1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, NT1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1e2f97a8957c0ad7fad1ad643be74d7a6a022b95bdf357950592f0db45feae2f"
+        },
+        {
+          "label": "Решение и оценяване, NT1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8edcb86048070ff2688f0aaf5096dac8d580f983204368cd3fd45b4a7f37af05"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2015-MAIN-NT-02",
+      "paperId": "SOM-2015-MAIN-NT",
+      "position": "2",
+      "number": "NT2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, NT2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1e2f97a8957c0ad7fad1ad643be74d7a6a022b95bdf357950592f0db45feae2f"
+        },
+        {
+          "label": "Решение и оценяване, NT2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8edcb86048070ff2688f0aaf5096dac8d580f983204368cd3fd45b4a7f37af05"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2015-MAIN-NT-03",
+      "paperId": "SOM-2015-MAIN-NT",
+      "position": "3",
+      "number": "NT3",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 3, NT3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1e2f97a8957c0ad7fad1ad643be74d7a6a022b95bdf357950592f0db45feae2f"
+        },
+        {
+          "label": "Официален ключ, NT3, с. 2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2015/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=2",
+          "roles": [
+            "key"
+          ],
+          "documentId": "8edcb86048070ff2688f0aaf5096dac8d580f983204368cd3fd45b4a7f37af05"
+        }
+      ]
+    }
+  ]
+}

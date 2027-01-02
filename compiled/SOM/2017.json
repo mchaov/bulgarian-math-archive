@@ -1,0 +1,518 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "SOM",
+  "year": 2017,
+  "problems": [
+    {
+      "id": "SOM-2017-MAIN-A-01",
+      "title": "Преминаване през единица",
+      "type": "patterns",
+      "topic": "Редици и закономерности – преминаване през единица",
+      "problemTypes": [
+        "B1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(a_0,a_1,\\ldots,a_n,a_{n+1}\\) е такава редица, че \\(a_0=1/2\\) и\n\\(a_{k+1}=a_k+\\frac{a_k^2}{n},\\quad k=0,1,\\ldots,n.\\)\nДа се докаже, че \\(a_n<1<a_{n+1}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(a_n<1<a_{n+1}\\).",
+      "solution": "Всички членове са положителни и редицата расте. Понеже \\(\\frac1{a_k}-\\frac1{a_{k+1}}=\\frac1{n+a_k}<\\frac1n\\), при събиране за k от 0 до n − 1 получаваме \\(2-1/a_n<1\\), т.е. \\(a_n<1\\). Затова същите разлики са по-големи от \\(1/(n+1)\\). След събиране \\(2-1/a_n>n/(n+1)\\), откъдето \\(a_n>(n+1)/(n+2)\\). Тогава\n\\(a_{n+1}>\\frac{n+1}{n+2}+\\frac{(n+1)^2}{n(n+2)^2}=1+\\frac1{n(n+2)^2}>1\\)."
+    },
+    {
+      "id": "SOM-2017-MAIN-A-02",
+      "title": "Неравенство с косинусите на три ъгъла",
+      "type": "geometry",
+      "topic": "Тригонометрия – неравенство с косинусите на три ъгъла",
+      "problemTypes": [
+        "E4",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че ако \\(\\alpha,\\beta,\\gamma\\) са ъгли в триъгълник, то\n\\(\\frac1{3-2\\cos\\alpha}+\\frac1{3-2\\cos\\beta}+\\frac1{3-2\\cos\\gamma}\\ge\\frac32.\\)",
+      "responseType": "written",
+      "images": [],
+      "answer": "Сборът е поне 3/2.",
+      "solution": "Слагаме \\(x=2\\sin(\\alpha/2),\\ y=2\\sin(\\beta/2),\\ z=2\\sin(\\gamma/2)\\). От \\(\\gamma/2=\\pi/2-\\alpha/2-\\beta/2\\) и формулата за косинус на сбор получаваме \\(x^2+y^2+z^2+xyz=4\\). Нека \\(p=xyz\\) и \\(s=x^2+y^2+z^2=4-p\\). По неравенството между средните \\(4-p\\ge3p^{2/3}\\), затова \\(0<p\\le1\\).\nЗнаменателите стават \\(1+x^2,1+y^2,1+z^2\\). След умножение търсеното е \\(s+3\\ge x^2y^2+y^2z^2+z^2x^2+3p^2\\). Сборът на първите три члена вдясно е най-много \\(s^2/3\\), а \\(s+3-s^2/3-3p^2=5(1-p)(2p+1)/3\\ge0\\)."
+    },
+    {
+      "id": "SOM-2017-MAIN-A-03",
+      "title": "Полином с разредени степени",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – полином с разредени степени",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека f е полином с реални коефициенти и степен n ≥ 1. Да се докаже, че съществуват реални числа \\(a_0,a_1,\\ldots,a_n\\), не всички равни на 0, за които полиномът\n\\(\\sum_{i=0}^n a_i x^{2^i}\\)\nсе дели на f(x).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Такива коефициенти съществуват за всеки f.",
+      "solution": "Записваме \\(x^{2^i}=q_i(x)f(x)+r_i(x)\\) с остатък от степен под n или нулев остатък. Получаваме n + 1 остатъка във векторното пространство с базис \\(1,x,\\ldots,x^{n-1}\\), така че са линейно зависими. Избираме реални числа \\(a_i\\), не всички нули, с \\(\\sum a_i r_i(x)=0\\). Тогава \\(\\sum a_i x^{2^i}=f(x)\\sum a_iq_i(x)\\)."
+    },
+    {
+      "id": "SOM-2017-MAIN-C-01",
+      "title": "Покрития с Г-образни плочки",
+      "type": "geometry",
+      "topic": "Разрязване, покриване и сгъване – покрития с Г-образни плочки",
+      "problemTypes": [
+        "C4"
+      ],
+      "isWordProblem": false,
+      "statement": "Равнината е разделена на единични квадратчета и е покрита с плочки, съставени от четири единични квадратчета, подредени във формата на буква Г. Да се докаже, че равнината може да се покрие по още 16 начина с такива плочки така, че в кои да е две различни покрития (от всичките 17 покрития) да няма съвпадащи плочки.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Могат да се добавят 16 такива покрития.",
+      "solution": "Разделяме равнината на правоъгълници 2 × 4 в двете ориентации. За всяка ориентация има 2 · 4 измествания на мрежата, общо 16 възможности. Правоъгълници от две различни мрежи се пресичат най-много в 1 × 3, 2 × 2 или по-малка част, която не побира Г-образната плочка. Всеки правоъгълник може да се запълни по два начина с по две Г-образни плочки. Ако плочка съвпада с някоя от първоначалното покритие, избираме другия начин. Всяка от новите две плочки пресича първата и не може да съвпада с първоначална плочка."
+    },
+    {
+      "id": "SOM-2017-MAIN-C-02",
+      "title": "Обръщане на ребра за премахване на цикли",
+      "type": "logic",
+      "topic": "Графи и мрежи – обръщане на ребра за премахване на цикли",
+      "problemTypes": [
+        "D5"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е ориентиран граф G. Да се докаже, че ориентацията на някои (възможно нула) от ребрата на G може да се промени така, че да се получи граф H със следните свойства: 1. В H няма цикли. 2. Най-дългият път между произволни два върха в H не надминава най-дългия път между тези върхове в G.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Такава преориентация винаги съществува.",
+      "solution": "Избираме ацикличен подграф X с максимален брой ребра върху всички върхове и подреждаме върховете топологично. Всяко ребро извън X би създало цикъл при добавяне, значи е насочено назад спрямо реда и в X има път с обратна посока между краищата му. Обръщаме всички такива ребра и получаваме ацикличен граф H. В произволен път в H заменяме всяко обърнато ребро със съответния път в X. По топологичния ред няма повторени върхове. Получаваме път в G с не по-малка дължина."
+    },
+    {
+      "id": "SOM-2017-MAIN-C-03",
+      "title": "Преместване на празно ъглово квадратче",
+      "type": "logic",
+      "topic": "Преместване и поправяне – преместване на празно ъглово квадратче",
+      "problemTypes": [
+        "D3",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Всички клетки на таблица m × n, където m и n са нечетни числа без едно ъглово квадратче са покрити с домина 1×2. За един ход може да изберем домино, което заедно с непокритото квадратче образува правоъгълник 1 × 3 и да преместим това домино на едно квадратче в посока на празното квадратче. Да се докаже, че с няколко хода празното квадратче може да се премести във всеки от ъглите на таблицата m × n.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Празното квадратче може да достигне и четирите ъгъла.",
+      "solution": "Номерираме от свободния ъгъл (1, 1). Празната клетка се движи с две места и има две нечетни координати. Да оцветим тези клетки в зелено и да разгледаме достижимите сред тях. Ако не всички са достижими, между двете части има граница. За две зелени клетки на разстояние 2 от различни части отбелязваме средната клетка. Доминото там е перпендикулярно на отсечката между тях, иначе чрез плъзгане границата би се преминала. По контура от отбелязани клетки и клетките с две четни координати получаваме линия от края на дъската до края ѝ. Тази линия има нечетен брой клетки, защото двата края са отбелязани, а двата вида се редуват. Всеки отбелязан участък е покрит от домино по линията. Това е невъзможно при нечетна дължина. Значи и останалите три зелени ъгъла са достижими."
+    },
+    {
+      "id": "SOM-2017-MAIN-G-01",
+      "title": "Сбор от радиуси в равнобедрен триъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – сбор от радиуси в равнобедрен триъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е равнобедрен \\(\\triangle ABC\\) (\\(AC=BC\\)), вписан в окръжност \\(k\\). Нека \\(X\\) е произволна точка от страната \\(AB\\). Разглеждаме окръжностите \\(k_1\\) и \\(k_2\\), които се допират до страната \\(AB\\), до отсечката \\(CX\\) и вътрешно до \\(k\\). Ако означим техните радиуси с \\(r_1\\) и \\(r_2\\), да се докаже, че \\(r_1+r_2\\le2r\\), където \\(r\\) е радиусът на вписаната в \\(\\triangle ABC\\) окръжност.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(r_1+r_2\\le2r\\).",
+      "solution": "Нека \\(I_1,I_2,I\\) са центровете на двете окръжности и на вписаната, а \\(P_1,P_2,P\\) – допирните им точки с \\(AB\\). Номерираме ги така, че \\(P_1\\) лежи на \\(AX\\). По теоремата на Виктор–Тебо \\(I\\) е върху \\(I_1I_2\\). При \\(\\angle AXC\\le90^\\circ\\) имаме \\(I_1I/II_2=P_1P/PP_2=\\tan(\\angle AXC/2)\\le1\\). Понеже \\(AC=BC\\), \\(P\\) е средата на \\(AB\\) и при този избор \\(r_1\\ge r_2\\). Следователно средата на \\(I_1I_2\\) е между \\(I\\) и \\(I_2\\), а разстоянието ѝ до \\(AB\\) е \\((r_1+r_2)/2\\le r\\). При другия случай разменяме \\(A\\) и \\(B\\)."
+    },
+    {
+      "id": "SOM-2017-MAIN-G-02",
+      "title": "Допиране на променлива и неподвижна окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – допиране на променлива и неподвижна окръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е \\(\\triangle ABC\\). Нека \\(M\\) и \\(N\\) са точки върху страните \\(AC\\) и \\(BC\\) съответно, такива че при симетрия относно правата \\(MN\\) образът \\(\\omega'\\) на описаната около \\(\\triangle MNC\\) окръжност \\(\\omega\\) се допира до страната \\(AB\\). Да се докаже, че при всеки такъв избор на точките \\(M\\) и \\(N\\), окръжността \\(\\omega\\) се допира до фиксирана окръжност.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Фиксираната окръжност е \\((ABP)\\), където \\(P\\) е точката на Микел от доказателството.",
+      "solution": "Нека \\(T\\) е допирната точка на \\(\\omega'\\) с \\(AB\\), а \\(P\\) е втората обща точка на \\((AMT)\\) и \\((BNT)\\). Ако \\(P\\) е вътрешна за триъгълника, \\(\\angle MPN=360^\\circ-\\angle MPT-\\angle NPT=180^\\circ-\\angle ACB\\), т.е. \\(P\\in\\omega\\). Освен това \\(\\angle APB=\\angle AMT+\\angle BNT=\\angle ACB+\\angle MTN=2\\angle ACB\\), затова \\((ABP)\\) е фиксирана.\n\nИмаме \\(\\angle MPA+\\angle NPB=\\angle MTA+\\angle NTB=180^\\circ-\\angle ACB=(\\angle MNP+\\angle NMP)+(\\angle ABP+\\angle BAP)\\). Тези равенства дават съвпадение на допирателните към \\(\\omega\\) и \\((ABP)\\) в \\(P\\). При друго разположение същите зависимости се записват с насочени ъгли."
+    },
+    {
+      "id": "SOM-2017-MAIN-G-03",
+      "title": "Допирни точки на две външновписани окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – допирни точки на две външновписани окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е \\(\\triangle ABC\\) и точка \\(T\\) върху страната \\(AB\\). Да означим с \\(N\\) и \\(M\\) допирните точки на външновписаната за \\(\\triangle ATC\\) окръжност към страната \\(AC\\) със страната \\(AC\\) и продължението на \\(AT\\). Съответно с \\(L\\) и \\(K\\) означаваме допирните точки на външновписаната за \\(\\triangle BTC\\) окръжност към страната \\(BC\\) със страната \\(BC\\) и продължението на \\(BT\\). Да се докаже, че пресечната точка на правите \\(MN\\) и \\(KL\\), средата \\(X\\) на \\(CT\\) и центърът \\(I\\) на вписаната в \\(\\triangle ABC\\) окръжност \\(k\\) лежат на една права тогава и само тогава, когато \\(T\\) съвпада с допирната точка на \\(k\\) с \\(AB\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Колинеарността е равносилна на допиране на \\(k\\) до \\(AB\\) в \\(T\\).",
+      "solution": "Нека \\(O_1,O_2\\) са центровете на външновписаните окръжности и \\(P=MN\\cap O_1T\\), \\(Q=KL\\cap O_2T\\). Четириъгълниците \\(O_1CNP\\) и \\(O_2CLQ\\) са вписани, затова \\(\\angle O_1PC=\\angle O_2QC=90^\\circ\\). Понеже и \\(TO_1\\perp TO_2\\), получаваме правоъгълник \\(PTQC\\). Следователно \\(X\\) е средата на \\(PQ\\), а от ъглополовящите при \\(T\\) следва \\(PQ\\parallel AB\\).\n\nНека \\(Y\\) е средата на \\(MK\\). В трапеца \\(MKQP\\) правата през пресечната точка на бедрата и \\(X\\) минава през \\(Y\\). Построяваме върху \\(PQ\\) точките \\(D,E\\) така, че \\(MADP\\) и \\(BKQE\\) са успоредници. Тогава \\(AD\\parallel MN\\) и \\(BE\\parallel KL\\) са ъглополовящите при \\(A,B\\), значи те се пресичат в \\(I\\). Нека \\(U,V\\) са средите на \\(AB,DE\\). Тогава \\(I,U,V\\) са колинеарни, а от успоредниците \\(\\overrightarrow{UV}=\\overrightarrow{YX}\\). Следователно \\(I\\) лежи на \\(XY\\) точно когато \\(Y=U\\), т.е. \\(AM=BK\\).\n\nОт равните допирателни \\(2AM=AC+CT-AT\\) и \\(2BK=BC+CT-BT\\). Те са равни точно при \\(AT=(AB+AC-BC)/2\\), т.е. когато \\(T\\) е допирната точка на вписаната окръжност."
+    },
+    {
+      "id": "SOM-2017-MAIN-NT-01",
+      "title": "Уравнение със степен на две и квадрат",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – уравнение със степен на две и квадрат",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши в цели числа уравнението 2ᵐ − 37n² = 19.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Няма решения в цели числа.",
+      "solution": "От условието 2ᵐ ≥ 19. След умножение по 4 и прегрупиране получаваме 2(2ᵐ⁺¹ − 1) = 37((2n)² + 2). Редът на 2 по модул 37 е 36, понеже 2¹⁸ ≡ −1 и 2¹² ≡ 26 (mod 37). Следователно 36 ∣ m + 1 и 7 = 2³ − 1 дели 2ᵐ⁺¹ − 1. Но тогава (2n)² ≡ −2 ≡ 5 (mod 7), невъзможно, тъй като квадратните остатъци са 0, 1, 2 и 4."
+    },
+    {
+      "id": "SOM-2017-MAIN-NT-02",
+      "title": "Остатък на произведение от геометрични прогресии",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – остатък на произведение от геометрични прогресии",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека p и q са нечетни прости числа, като q > p и \\(A_k=k^{p-1}+k^{p-2}+\\cdots+k^2+k+1\\) за \\(k\\in\\{1,2,\\ldots,q-1\\}\\). Да се намерят всички възможни остатъци, които могат да се получат при деление на q на числото \\(A_1A_2\\cdots A_{q-1}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Остатъкът е 0 при q ≡ 1 (mod p) и p в останалите случаи.",
+      "solution": "За k ≥ 2 имаме Aₖ = (kᵖ − 1)/(k − 1). Ако p ∣ q − 1, в цикличната група на ненулевите остатъци по модул q има елемент k от ред p. За него q ∣ Aₖ. Иначе p е взаимно просто с q − 1, затова повдигането на степен p пермутира ненулевите остатъци, като фиксира 1. Следователно за k от 2 до q − 1 множителите kᵖ − 1 дават същите остатъци като k − 1, само че в друг ред. Произведението A₂⋯A_{q−1} е сравнимо с 1 и остава A₁ = p."
+    },
+    {
+      "id": "SOM-2017-MAIN-NT-03",
+      "title": "Квадратични остатъци сред първите сто числа",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – квадратични остатъци сред първите сто числа",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "За дадени естествено число n и просто число p > n означаваме с fₚ(n) броя на числата от множеството {1, 2, …, n}, които са квадратични остатъци по модул p. Естественото число n се нарича спокойно по отношение на квадратичните остатъци (споко), ако за всяко просто число p > n имаме fₚ(n) ≥ n/2. Да се определи дали 100 е споко.\nЗабележка. Едно цяло число a се нарича квадратичен остатък по модул p, ако сравнението x² ≡ a (mod p) има решение. Например 2 е, а 3 не е квадратичен остатък по модул 7.",
+      "responseType": "written",
+      "images": [],
+      "answer": "100 не е споко.",
+      "solution": "Избираме p = 109. Сред числата от 1 до 108 точно 54 са квадратични остатъци. Сред последните осем поне пет са такива, защото по модул 109 имаме 102 ≡ 50², 104 ≡ 39², 105 ≡ 43², 106 ≡ 18² и 108 ≡ 33². Следователно сред първите 100 има най-много 54 − 5 = 49 квадратични остатъка."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "SOM-2017-MAIN-A-01",
+      "paperId": "SOM-2017-MAIN-A",
+      "position": "1",
+      "number": "A1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № A1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "461aedea8921c7da13790991b90547e094efc1ca9ac887d851d8a2cfecb3983c"
+        },
+        {
+          "label": "Решение и оценяване, № A1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a5279788d6d4d8f685a28251d794c010de4b208d7dbc8a0b7062a67b58f89098"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2017-MAIN-A-02",
+      "paperId": "SOM-2017-MAIN-A",
+      "position": "2",
+      "number": "A2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № A2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "461aedea8921c7da13790991b90547e094efc1ca9ac887d851d8a2cfecb3983c"
+        },
+        {
+          "label": "Решение и оценяване, № A2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a5279788d6d4d8f685a28251d794c010de4b208d7dbc8a0b7062a67b58f89098"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2017-MAIN-A-03",
+      "paperId": "SOM-2017-MAIN-A",
+      "position": "3",
+      "number": "A3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № A3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "461aedea8921c7da13790991b90547e094efc1ca9ac887d851d8a2cfecb3983c"
+        },
+        {
+          "label": "Решение и оценяване, № A3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a5279788d6d4d8f685a28251d794c010de4b208d7dbc8a0b7062a67b58f89098"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2017-MAIN-C-01",
+      "paperId": "SOM-2017-MAIN-C",
+      "position": "1",
+      "number": "C1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, C1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f521bb6aac33de48a23237ce2c61922e1781ba23e6bcf44d20f0a63395870060"
+        },
+        {
+          "label": "Решение и оценяване, C1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d66a7f416fa1dd6cfa074c559df27e0ef770d17d742059a44200e6d258c8ef80"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2017-MAIN-C-02",
+      "paperId": "SOM-2017-MAIN-C",
+      "position": "2",
+      "number": "C2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, C2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f521bb6aac33de48a23237ce2c61922e1781ba23e6bcf44d20f0a63395870060"
+        },
+        {
+          "label": "Решение и оценяване, C2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d66a7f416fa1dd6cfa074c559df27e0ef770d17d742059a44200e6d258c8ef80"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2017-MAIN-C-03",
+      "paperId": "SOM-2017-MAIN-C",
+      "position": "3",
+      "number": "C3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, C3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f521bb6aac33de48a23237ce2c61922e1781ba23e6bcf44d20f0a63395870060"
+        },
+        {
+          "label": "Решение и оценяване, C3, с. 2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "d66a7f416fa1dd6cfa074c559df27e0ef770d17d742059a44200e6d258c8ef80"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2017-MAIN-G-01",
+      "paperId": "SOM-2017-MAIN-G",
+      "position": "1",
+      "number": "G1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, G1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f5e18fd55070890c759afc83ba2c8544ba0cbf3252586eedeb1b771daf612806"
+        },
+        {
+          "label": "Решение и оценяване, G1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e3417d9d86d21550425767671a0c1421522c7d11d52abb728ffb0e5d021c084b"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2017-MAIN-G-02",
+      "paperId": "SOM-2017-MAIN-G",
+      "position": "2",
+      "number": "G2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, G2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f5e18fd55070890c759afc83ba2c8544ba0cbf3252586eedeb1b771daf612806"
+        },
+        {
+          "label": "Решение и оценяване, G2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e3417d9d86d21550425767671a0c1421522c7d11d52abb728ffb0e5d021c084b"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2017-MAIN-G-03",
+      "paperId": "SOM-2017-MAIN-G",
+      "position": "3",
+      "number": "G3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, G3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f5e18fd55070890c759afc83ba2c8544ba0cbf3252586eedeb1b771daf612806"
+        },
+        {
+          "label": "Решение и оценяване, G3, с. 2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e3417d9d86d21550425767671a0c1421522c7d11d52abb728ffb0e5d021c084b"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2017-MAIN-NT-01",
+      "paperId": "SOM-2017-MAIN-NT",
+      "position": "1",
+      "number": "NT1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, NT1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "edb0fd177808da2270fdc3c4866c28538c57b80a1927abe6eabf33dd43674317"
+        },
+        {
+          "label": "Решение и оценяване, NT1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "97a11da843def42812767fc99061743e92d619779a02e9ae2417f1da15d31300"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2017-MAIN-NT-02",
+      "paperId": "SOM-2017-MAIN-NT",
+      "position": "2",
+      "number": "NT2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, NT2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "edb0fd177808da2270fdc3c4866c28538c57b80a1927abe6eabf33dd43674317"
+        },
+        {
+          "label": "Решение и оценяване, NT2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "97a11da843def42812767fc99061743e92d619779a02e9ae2417f1da15d31300"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2017-MAIN-NT-03",
+      "paperId": "SOM-2017-MAIN-NT",
+      "position": "3",
+      "number": "NT3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, NT3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "edb0fd177808da2270fdc3c4866c28538c57b80a1927abe6eabf33dd43674317"
+        },
+        {
+          "label": "Решение и оценяване, NT3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2017/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "97a11da843def42812767fc99061743e92d619779a02e9ae2417f1da15d31300"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "SOM",
+  "year": 2023,
+  "problems": [
+    {
+      "id": "SOM-2023-MAIN-A-01",
+      "title": "Полином и квадрат на аргумента",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – полином и квадрат на аргумента",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n е естествено число. Да се намерят всички двойки ненулеви полиноми f и g с реални коефициенти от степен n и n + 1 съответно, за които е изпълнено\n\\((f(x))^2-f(x^2)=g(x)\\)\nза всички реални x.",
+      "responseType": "written",
+      "images": [],
+      "answer": "За n = 1 имаме \\(f(x)=ax+b\\), \\(g(x)=(a^2-a)x^2+2abx+b^2-b\\), където \\(a\\ne0,1\\). За n > 1 имаме \\(f(x)=x^n+ax+b\\), \\(g(x)=2ax^{n+1}+(a^2-a)x^2+2abx+b^2-b\\), където \\(a\\ne0\\). В двата случая b е произволно реално число.",
+      "solution": "За n = 1 директното заместване дава първия случай. При n > 1 степента 2n трябва да се съкрати. Затова старшият коефициент е равен на квадрата си и е 1. Ако няма следващ ненулев член, g е нулев. Нека следващият член е \\(ax^k\\), k < n. Понеже n + k > 2k, старшият член на разликата е \\(2ax^{n+k}\\). От n + k = n + 1 следва k = 1. Заместването дава посочения полином g и проверява решенията."
+    },
+    {
+      "id": "SOM-2023-MAIN-A-02",
+      "title": "Произведение на три израза",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – произведение на три израза",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b, c са положителни реални числа. Да се докаже, че\n\\((a^7-a^4+3)(b^7-b^4+3)(c^7-c^4+3)\\ge(a+b+c)^3.\\)",
+      "responseType": "written",
+      "images": [],
+      "answer": "Неравенството е вярно, като равенство има при a = b = c = 1.",
+      "solution": "За x > 0 имаме \\(x^7-x^4-x^3+1=(x^4-1)(x^3-1)\\ge0\\), т.е. \\(x^7-x^4+3\\ge x^3+2\\). По неравенството на Хьолдер за тройките (a,1,1), (1,b,1) и (1,1,c) получаваме \\((a^3+2)(b^3+2)(c^3+2)\\ge(a+b+c)^3\\)."
+    },
+    {
+      "id": "SOM-2023-MAIN-A-03",
+      "title": "Стойности на полином в цели точки",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – стойности на полином в цели точки",
+      "problemTypes": [
+        "E1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека f е полином с реални коефициенти от степен n ≥ 1 и старши коефициент 1 и нека \\(x_0<x_1<x_2<\\cdots<x_n\\) са цели числа.\nа) Да се докаже, че \\(\\sum_{k=0}^n\\frac{|f(x_k)|}{\\prod_{j\\ne k}|x_k-x_j|}\\ge1\\).\nб) Да се докаже, че съществува k, за което \\(|f(x_k)|\\ge\\frac{n!}{2^n}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Сумата е поне 1. б) Максимумът на \\(|f(x_k)|\\) е поне \\(n!/2^n\\).",
+      "solution": "а) Сравняваме коефициентите пред \\(x^n\\) в интерполационната формула на Лагранж. Получаваме \\(1=\\sum_{k=0}^n f(x_k)/\\prod_{j\\ne k}(x_k-x_j)\\). Прилагаме неравенството на триъгълника.\nб) Понеже точките са различни цели числа в нарастващ ред, \\(|x_k-x_j|\\ge|k-j|\\) и произведението в знаменателя е поне \\(k!(n-k)!\\). Ако M е най-големият от модулите, по а) имаме \\(1\\le M\\sum_{k=0}^n1/(k!(n-k)!)=M2^n/n!\\)."
+    },
+    {
+      "id": "SOM-2023-MAIN-C-01",
+      "title": "Цифри върху точки и отсечки",
+      "type": "logic",
+      "topic": "Графи и мрежи – цифри върху точки и отсечки",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "В равнината са дадени 128 точки, всеки две от които са свързани с отсечка. Иван записва на всяка отсечка по една цифра, а след това Петър записва на всяка точка по една цифра. Ако има две точки на които е записана една и съща цифра и на отсечката между тях е записана същата цифра, печели Иван. В противен случай печели Петър. Да се определи кой има печеливша стратегия.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Иван.",
+      "solution": "Иван означава 121 от точките с всички наредени двойки (a, b) от остатъци по модул 11. За всяка цифра k групира точките по стойността на a − kb по модул 11 и означава с k отсечките в една група. Две различни точки попадат в обща група за най-много едно k, понеже 11 е просто число. Останалите отсечки се означават произволно. Сред тези 121 точки Петър ще използва някоя цифра k поне 13 пъти. Поне две от тях попадат в една от 11-те групи за k и отсечката им носи същата цифра."
+    },
+    {
+      "id": "SOM-2023-MAIN-C-02",
+      "title": "Разделяне на сумите на подмножества",
+      "type": "extrema",
+      "topic": "Комбинации и разположения – разделяне на сумите на подмножества",
+      "problemTypes": [
+        "D2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "За всяко непразно множество A от реални числа с S(A) означаваме сбора от елементите на A. Да се намери най-малкото реално число t със следното свойство: за всяко естествено число n и всяко множество M от n положителни реални числа, множеството от всички непразни подмножества на M може да се раздели на n непресичащи се групи, така че ако P и Q са множества от една и съща група, то S(P)/S(Q) ≤ t.",
+      "responseType": "written",
+      "images": [],
+      "answer": "2",
+      "solution": "Нареждаме числата във възходящ ред и означаваме с \\(S_i\\) сумата на първите i, със \\(S_0=0\\). Групираме по \\(S_{i-1}<S(P)\\le S_i\\). В P има елемент поне колкото i-тия, затова \\(2S(P)>S_i\\) и 2 е достатъчно. За необходимост избираме M от първите n степени на 2, започвайки от 1. Сумите са точно целите числа от 1 до \\(2^n-1\\). При t < 2 всяка степен \\(2^k\\) е в отделна група и в нея има най-много \\(2^k\\) числа, иначе разликата между крайните е поне \\(2^k\\). Сборът на тези граници е броят на числата, така че всяка граница се достига. В последната група отношението е поне \\(2-1/2^{n-1}\\), което за достатъчно голямо n надхвърля t."
+    },
+    {
+      "id": "SOM-2023-MAIN-C-03",
+      "title": "Нарастващи маршрути между планети",
+      "type": "extrema",
+      "topic": "Графи и мрежи – нарастващи маршрути между планети",
+      "problemTypes": [
+        "D5",
+        "B1"
+      ],
+      "isWordProblem": true,
+      "statement": "В галактика има N планети, като някои от тях са свързани с двупосочни авиолинии. Броят на линиите е N − 1 и те са номерирани с числата 1, 2, …, N − 1 по произволен начин. За всяка планета A с S(A) означаваме броя на планетите B ≠ A, които са свързани директно с A или за които съществува път от A до B, като номерата на авиолиниите по този път са в нарастващ ред. Да се намери най-малката стойност на N, за която е възможно S(A) ≥ 2023 за всяка планета A.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(2^{2023}\\)",
+      "solution": "В графа има компонента, която е дърво, понеже ребрата са по-малко от върховете. Нека във всяко начало се достигат поне k други върха. При k = 1 са нужни поне два върха. Премахваме реброто с най-голям номер в дървото. Нарастващ път може да го използва само накрая, затова във всяко от двете получени дървета се достигат поне k − 1 други върха. По индукция общо са нужни поне \\(2^k\\) върха. Започваме от едно ребро. На всяка стъпка добавяме по един нов лист към всеки стар връх, като новите ребра получават най-малките номера, а старите се преномерират със запазен ред. Всеки стар връх достига и своя лист, а всеки лист достига стария си съсед и всички достижими от него стари върхове. Така удвояваме броя и повишаваме гаранцията с едно."
+    },
+    {
+      "id": "SOM-2023-MAIN-G-01",
+      "title": "Равенство на ъгли при пресичане на окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – равенство на ъгли при пресичане на окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е триъгълник \\(ABC\\) с \\(BC>AB>AC\\). Нека точките \\(B_1\\) и \\(C_1\\) са на отсечките \\(AC\\) и \\(AB\\) съответно и отсечките \\(BB_1\\) и \\(CC_1\\) се пресичат в точка \\(G\\). Описаната около триъгълника \\(BB_1C\\) окръжност пресича отсечката \\(AB\\) за втори път в точката \\(X\\), а описаната около триъгълника \\(BC_1C\\) окръжност пресича отсечката \\(BB_1\\) за втори път в точката \\(P\\). Допирателната в \\(G\\) към описаната около триъгълника \\(BGC\\) окръжност пресича отсечката \\(CP\\) в точка \\(Y\\). Описаната около триъгълника \\(GYC\\) окръжност пресича отсечката \\(BG\\) за втори път в точката \\(Z\\), а правите \\(B_1Y\\) и \\(XG\\) се пресичат в точка \\(T\\). Ако \\(\\angle XC_1G=\\angle XB_1G\\), то да се докаже, че \\(\\angle TC_1B=\\angle TCZ\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "SOM-2023-MAIN-G-01.png",
+          "role": "solution",
+          "width": 708,
+          "height": 664,
+          "alt": "Окръжностите през B, C и G и точката T, в която се пресичат XG и правата през B₁ и Y."
+        }
+      ],
+      "answer": "\\(\\angle TC_1B=\\angle TCZ\\).",
+      "solution": "От \\(\\angle CC_1X=\\angle CPB_1\\) и \\(\\angle CB_1P=\\angle CXC_1\\) следва \\(\\triangle CPB_1\\sim\\triangle CC_1X\\). Освен това \\(\\angle CGY=\\angle GBC=\\angle CC_1P\\), т.е. \\(C_1P\\parallel GY\\). По Талес \\(C_1G/GC=PY/YC\\), така че \\(Y\\) и \\(G\\) са съответни точки. Значи \\(\\angle PB_1Y=\\angle C_1XG\\), откъдето \\(T\\in(BB_1C)\\).\n\nПо условие \\(\\angle GC_1X=\\angle GB_1X=\\angle BTG\\), следователно \\(B,C_1,G,T\\) са на една окръжност. От \\(\\angle CGY=\\angle CBB_1=\\angle CTB_1\\) следва, че и \\(T,G,C,Y,Z\\) са на една окръжност. Получаваме \\(\\angle TC_1B=\\angle TGZ=\\angle TCZ\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "SOM-2023-MAIN-G-01.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SOM-2023-MAIN-G-02",
+      "title": "Обща точка на две педални окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – обща точка на две педални окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В изпъкналия четириъгълник \\(ABCD\\) ъглите при върховете \\(A\\) и \\(C\\) са остри. Нека \\(B_1,B_2,B_3\\) са петите на перпендикулярите от \\(B\\) към \\(AD,AC\\) и \\(DC\\), съответно, и нека \\(D_1,D_2,D_3\\) са петите на перпендикулярите от \\(D\\) към \\(AB,AC\\) и \\(BC\\), съответно. Да се докаже, че окръжностите, описани около триъгълниците \\(B_1B_2B_3\\) и \\(D_1D_2D_3\\), се пресичат върху правата \\(AC\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Окръжностите имат обща точка върху \\(AC\\).",
+      "solution": "Избираме \\(P\\) от другата страна на \\(AC\\) спрямо \\(B\\) с \\(\\angle PAC=\\angle BAD\\) и \\(\\angle PCA=\\angle BCD\\). Нека \\(P_1,P_2,P_3\\) са петите на перпендикулярите от \\(P\\) съответно към \\(AD,AC,DC\\). От \\(\\triangle CBB_2\\sim\\triangle CPP_3\\) и \\(\\triangle CBB_3\\sim\\triangle CPP_2\\) получаваме \\(CB_2/CP_3=CB/CP=CB_3/CP_2\\). Следователно \\(P_2,B_2,P_3,B_3\\) са на една окръжност. Симетралите на \\(P_2B_2\\) и \\(P_3B_3\\) минават през средата на \\(BP\\), която е центърът ѝ.\n\nАналогично \\(P_2,B_2,P_1,B_1\\) лежат на окръжност със същия център, значи \\(P_2\\in(B_1B_2B_3)\\). При размяна на \\(B,D\\) построената точка е отражението на \\(P\\) спрямо \\(AC\\) и има същата проекция \\(P_2\\). Тя лежи и на \\((D_1D_2D_3)\\)."
+    },
+    {
+      "id": "SOM-2023-MAIN-G-03",
+      "title": "Три прави през точката на Жергон",
+      "type": "geometry",
+      "topic": "Планиметрия – три прави през точката на Жергон",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е разностранен триъгълник \\(ABC\\). Произволна окръжност \\(\\omega_C\\) се допира до правите \\(CA\\) и \\(CB\\) съответно в точките \\(P\\) и \\(Q\\), като \\(A\\) е между \\(C\\) и \\(P\\), \\(B\\) е между \\(C\\) и \\(Q\\) и \\(\\omega_C\\) и триъгълникът \\(ABC\\) нямат общи точки. Окръжността \\(\\Omega_C\\) минава през \\(A\\) и \\(B\\) и се допира до \\(\\omega_C\\) в точка \\(T_C\\) (като \\(\\omega_C\\) е във вътрешността на \\(\\Omega_C\\)). Правите \\(PQ\\) и \\(AB\\) се пресичат в точка \\(K_C\\), а правата \\(K_CT_C\\) пресича \\(\\omega_C\\) за втори път в точка \\(L_C\\). Аналогично се дефинират точките \\(L_A\\) и \\(L_B\\) (като произволните окръжности \\(\\omega_A,\\omega_B\\) и \\(\\omega_C\\) са независими една от друга). Да се докаже, че правите \\(AL_A,BL_B\\) и \\(CL_C\\) се пресичат в една точка.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Трите прави се пресичат в точката на Жергон на триъгълника.",
+      "solution": "Нека \\(C_1\\) е допирната точка на вписаната окръжност с \\(AB\\), а \\(X,Y\\) са вторите пресечни точки на \\(AT_C,BT_C\\) с \\(\\omega_C\\). Хомотетията с център \\(T_C\\) дава \\(XY\\parallel AB\\). Хомотетията с център \\(C\\) от вписаната окръжност към \\(\\omega_C\\) изпраща \\(C_1\\) в средата на дъгата \\(XT_CY\\). Достатъчно е \\(T_CK_C\\) да е външната ъглополовяща на \\(\\angle AT_CB\\), за да е тази среда именно \\(L_C\\).\n\nПо Менелай в \\(\\triangle CPQ\\) и \\(CP=CQ\\) имаме \\(AK_C/K_CB=AP/BQ\\). По степен на точка \\(AP^2=AX\\cdot AT_C\\), \\(BQ^2=BY\\cdot BT_C\\). Понеже \\(XY\\parallel AB\\), получаваме \\(AP/BQ=AT_C/BT_C\\). Това доказва исканото свойство на ъглополовящата. Значи \\(CL_C\\) минава през \\(C_1\\), а аналогично и другите две прави минават през съответните допирни точки."
+    },
+    {
+      "id": "SOM-2023-MAIN-NT-01",
+      "title": "Два полинома и изваждане на 2023",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – два полинома и изваждане на 2023",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са полиномите f(x) = x² + 2x + 3 и g(x) = 5x² + 2. Разрешено ни е да започнем с произволно цяло число x, да го заменим с f(x), g(x) или x − 2023 и т.н. (на всяка стъпка заменяме текущото число y с f(y), g(y) или y − 2023). Съществува ли начално число x, за което да е възможно получаването на което и да е естествено число след краен брой операции от описания вид?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Не.",
+      "solution": "Имаме f(y) = (y + 1)² + 2 и g(y) = 5y² + 2. Ако резултатът от някой от тези полиноми е сравним с 2 по модул 17, то той е сравним с 2 и по модул 17². Изваждането на 2023 = 7·17² не променя остатъка по модул 17². Значи след поне една полиномна стъпка не можем да получим число, сравнимо с 19 по модул 17². Само с изваждания не можем да достигнем такова число, по-голямо от началното x."
+    },
+    {
+      "id": "SOM-2023-MAIN-NT-02",
+      "title": "Сбор с ограничения върху делителите",
+      "type": "patterns",
+      "topic": "Редици и закономерности – сбор с ограничения върху делителите",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Редицата (aₙ)ₙ≥₁ е дефинирана чрез равенствата a₁ = 2, aₙ₊₁ = a₁a₂⋯aₙ + 1 за всяко n ≥ 1. Естествените числа x₁, x₂, …, x₂₀₂₃ са по-големи от 1, X = x₁ + x₂ + … + x₂₀₂₃ и са такива, че xᵢ − 1 ∣ X за всяко 1 ≤ i ≤ 2023. Да се докаже, че X ≤ 2023(a₂₀₂₄ − 1) и да се определи кога се достига равенство.",
+      "responseType": "written",
+      "images": [],
+      "answer": "X ≤ 2023(a₂₀₂₄ − 1). Равенство се достига точно когато след пренареждане xᵢ = 2023(a₂₀₂₄ − 1)/aᵢ + 1 за i = 1, …, 2023.",
+      "solution": "Нека \\(A_n=a_1\\cdots a_n\\). По индукция \\(C_n=\\sum_{i=1}^n1/a_i=1-1/A_n\\). За естествени \\(b_1\\le\\cdots\\le b_n\\) с \\(B_n=\\sum_{i=1}^n1/b_i<1\\) ще докажем \\(B_n\\le C_n\\). Нека n е първият индекс с \\(B_n>C_n\\). Сумирането по Абел дава \\(\\sum_{i=1}^n b_i/a_i=\\sum_{i=1}^{n-1} C_i(b_i-b_{i+1})+C_nb_n<n\\), защото замяната на C с B дава n. От неравенството между средното аритметично и средното геометрично следва \\(b_1\\cdots b_n<A_n\\). Но \\(B_n\\le1-1/(b_1\\cdots b_n)<C_n\\), противоречие. При равенство същите оценки с нестроги знаци налагат еднакви отношения bᵢ/aᵢ с произведение 1, т.е. bᵢ = aᵢ.\nПодреждаме числата bᵢ = X/(xᵢ − 1) във възходящ ред. Сборът на реципрочните им е 1 − 2023/X. Получаваме 1 − 2023/X ≤ 1 − 1/A₂₀₂₃, откъдето X ≤ 2023A₂₀₂₃ = 2023(a₂₀₂₄ − 1). Условието bᵢ = aᵢ дава точно посочените числа, които удовлетворяват равенството."
+    },
+    {
+      "id": "SOM-2023-MAIN-NT-03",
+      "title": "Мултипликативна функция и различни прости делители",
+      "type": "algebra",
+      "topic": "Функции и графики – мултипликативна функция и различни прости делители",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека p е фиксирано просто число. С radₚ(n) означаваме произведението на всички различни прости делители на n, различни от p. Нека c ≠ 0 е цяло число и f: ℕ → ℕ е мултипликативна функция със свойството radₚ(n) ∣ f(n + 1) − c за всяко естествено число n. Да се докаже, че f(n) = nʳ за някакво естествено число r.",
+      "responseType": "written",
+      "images": [],
+      "answer": "f(n) = nʳ за някакво естествено число r.",
+      "solution": "Фиксираме a, b и произволно голямо просто q, различно от p и неделящо abc. Избираме взаимно прости x и y, взаимно прости и с ab, така че ax ≡ by ≡ 1 (mod q). Това става чрез китайската теорема за остатъците, като изискваме x ≡ 1 (mod ab), после y ≡ 1 (mod abx). Тогава f(a)f(x), f(b)f(y) и f(ab)f(x)f(y) са сравними с c по модул q. Понеже q не дели c, следва f(a)f(b) ≡ cf(ab) (mod q). За произволно големи q това е равенство. При a = b = 1 получаваме c = 1 и f е напълно мултипликативна.\nАко прост делител q на f(N) не дели pN, избираме x с Nx ≡ 1 (mod q), Nx > 1 и получаваме 0 ≡ f(N)f(x) = f(Nx) ≡ 1 (mod q). Затова f(p) = pʳ. За всеки прост делител q на np²ˢ − 1 имаме f(np²ˢ) ≡ 1 и nʳf(np²ˢ) = f(n)(np²ˢ)ʳ ≡ f(n) по модул q. Следователно q дели f(n) − nʳ. Такива q са безбройно много. Иначе фиксираме s и увеличаваме s с общ период на степените на p по модули q^(v + 1) за всички тях, където v е текущият показател на q в np²ˢ − 1. Всички показатели биха останали същите, а числото нараства. Значи f(n) = nʳ."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "SOM-2023-MAIN-A-01",
+      "paperId": "SOM-2023-MAIN-A",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "40c65706c8abcf49fcadd6c1b07b5ff94bd473f42371374b792635f1bd14e4c5"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "289935eebba00b222658db5e1387935c87c846f2fc8d39a36dc82d537f44dc1c"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2023-MAIN-A-02",
+      "paperId": "SOM-2023-MAIN-A",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "40c65706c8abcf49fcadd6c1b07b5ff94bd473f42371374b792635f1bd14e4c5"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "289935eebba00b222658db5e1387935c87c846f2fc8d39a36dc82d537f44dc1c"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2023-MAIN-A-03",
+      "paperId": "SOM-2023-MAIN-A",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "40c65706c8abcf49fcadd6c1b07b5ff94bd473f42371374b792635f1bd14e4c5"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "289935eebba00b222658db5e1387935c87c846f2fc8d39a36dc82d537f44dc1c"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2023-MAIN-C-01",
+      "paperId": "SOM-2023-MAIN-C",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "14e0735b2bb97123c1372d18a41db7728f502042026603e9fac555047662647f"
+        },
+        {
+          "label": "Решение и оценяване, 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "354e2503c03c9cf7e2f684779bf7fdf77a6d58b5cca3ae87e0f636458bb0c543"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2023-MAIN-C-02",
+      "paperId": "SOM-2023-MAIN-C",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "14e0735b2bb97123c1372d18a41db7728f502042026603e9fac555047662647f"
+        },
+        {
+          "label": "Решение и оценяване, 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "354e2503c03c9cf7e2f684779bf7fdf77a6d58b5cca3ae87e0f636458bb0c543"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2023-MAIN-C-03",
+      "paperId": "SOM-2023-MAIN-C",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "14e0735b2bb97123c1372d18a41db7728f502042026603e9fac555047662647f"
+        },
+        {
+          "label": "Решение и оценяване, 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "354e2503c03c9cf7e2f684779bf7fdf77a6d58b5cca3ae87e0f636458bb0c543"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2023-MAIN-G-01",
+      "paperId": "SOM-2023-MAIN-G",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c835cf5ff901643c2fad975802b84447e7088bfe8c1b3c16e24106802a4e6bc6"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "dc69b5bf8e2126aad3be173d73d5cfea841c024503cca211702e6591b7b5b134"
+        }
+      ],
+      "credit": "Кристиян Василев · Седмица на олимпийската математика"
+    },
+    {
+      "problemId": "SOM-2023-MAIN-G-02",
+      "paperId": "SOM-2023-MAIN-G",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c835cf5ff901643c2fad975802b84447e7088bfe8c1b3c16e24106802a4e6bc6"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2–3. Първи начин на А. Иванов, втори начин на М. Маринов.",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "dc69b5bf8e2126aad3be173d73d5cfea841c024503cca211702e6591b7b5b134"
+        }
+      ],
+      "credit": "Александър Иванов · Седмица на олимпийската математика"
+    },
+    {
+      "problemId": "SOM-2023-MAIN-G-03",
+      "paperId": "SOM-2023-MAIN-G",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c835cf5ff901643c2fad975802b84447e7088bfe8c1b3c16e24106802a4e6bc6"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "dc69b5bf8e2126aad3be173d73d5cfea841c024503cca211702e6591b7b5b134"
+        }
+      ],
+      "credit": "Александър Иванов · Седмица на олимпийската математика"
+    },
+    {
+      "problemId": "SOM-2023-MAIN-NT-01",
+      "paperId": "SOM-2023-MAIN-NT",
+      "position": "1",
+      "number": "NT1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, NT1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "58a829130173c1e11fa9921a46603501d9938f799414ffa2b5a9a18e8fd159e6"
+        },
+        {
+          "label": "Решение и оценяване, NT1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e524f7af00cfa8354e05cd3b57ad3e8dbdea792604d1980b1f92d1474f6f0579"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2023-MAIN-NT-02",
+      "paperId": "SOM-2023-MAIN-NT",
+      "position": "2",
+      "number": "NT2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, NT2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "58a829130173c1e11fa9921a46603501d9938f799414ffa2b5a9a18e8fd159e6"
+        },
+        {
+          "label": "Решение и оценяване, NT2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e524f7af00cfa8354e05cd3b57ad3e8dbdea792604d1980b1f92d1474f6f0579"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2023-MAIN-NT-03",
+      "paperId": "SOM-2023-MAIN-NT",
+      "position": "3",
+      "number": "NT3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, NT3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "58a829130173c1e11fa9921a46603501d9938f799414ffa2b5a9a18e8fd159e6"
+        },
+        {
+          "label": "Решение и оценяване, NT3, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2023/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e524f7af00cfa8354e05cd3b57ad3e8dbdea792604d1980b1f92d1474f6f0579"
+        }
+      ]
+    }
+  ]
+}

@@ -46,7 +46,7 @@ Select the competition for the research brief or the paper count for its registe
 | [OBLK · Областен математически турнир – Кърджали](competitions/OBLK.md) | active | [60](../sources/papers/OBLK.json) | 2009–2010, 2012–2015 | 413 | 7 | 0 | 0 | 0 | — |
 | [VAS · Олимпийциада](competitions/VAS.md) | active | [9](../sources/papers/VAS.json) | — | 0 | 0 | 0 | 0 | 9 | — |
 | [PPMG · ППМГ Бургас Challenge](competitions/PPMG.md) | active | [19](../sources/papers/PPMG.json) | 2019–2020, 2022–2023 | 77 | 0 | 0 | 0 | 0 | — |
-| [SOM · Седмица на олимпийската математика](competitions/SOM.md) | active | [0](../sources/papers/SOM.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [SOM · Седмица на олимпийската математика](competitions/SOM.md) | active | [44](../sources/papers/SOM.json) | 2015–2020, 2023–2026 | 126 | 6 | 0 | 0 | 0 | — |
 
 ## Collections
 
@@ -77,6 +77,6 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 21 | Иранска олимпиада по геометрия · средно ниво (Intermediate) | 60 |
 | 22 | Иранска олимпиада по геометрия · напреднало ниво (Advanced) | 60 |
 | 23 | Младежка Балканиада по математика | 228 |
-| 24 | Седмица на олимпийската математика | 0 |
+| 24 | Седмица на олимпийската математика | 127 |
 
-59,849 problem and collection pairs across 24 collections.
+59,976 problem and collection pairs across 24 collections.

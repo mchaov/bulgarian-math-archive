@@ -1,0 +1,513 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "SOM",
+  "year": 2018,
+  "problems": [
+    {
+      "id": "SOM-2018-MAIN-A-01",
+      "title": "Симетрична функция на две променливи",
+      "type": "counting",
+      "topic": "Комбинации и разположения – симетрична функция на две променливи",
+      "problemTypes": [
+        "D2",
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(f:\\mathbb N\\times\\mathbb N\\to\\mathbb N\\) е такава функция, че \\(f(i,1)=f(1,i)=i+1\\) при \\(i\\in\\mathbb N\\) и \\(f(i,j)=f(i-1,j)+j\\cdot f(i-1,j-1)\\) при i,j > 1. Да се докаже, че \\(f(i,j)=f(j,i)\\) при \\(i,j\\in\\mathbb N\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Функцията е симетрична.",
+      "solution": "Броим записите с i места и цифри 0, 1, …, j, в които всяка ненулева цифра се среща най-много веднъж. Разрешаваме начални нули. При i = 1 или j = 1 броят е както в граничните условия. Ако първата цифра е 0, остават \\(f(i-1,j)\\) възможности, а ако е ненулева, имаме j избора и за всеки от тях \\(f(i-1,j-1)\\) възможности. По индукция броят е f(i,j). Всеки запис задава съответствие между заетите места и използваните ненулеви цифри. Поставяме в нов запис с j места на място k индекса на мястото, където е била цифрата k, или 0, ако я няма. Операцията е обратима и дава точно записите, броени от f(j,i)."
+    },
+    {
+      "id": "SOM-2018-MAIN-A-02",
+      "title": "Горна граница на сбор от дроби",
+      "type": "fractions",
+      "topic": "Дроби, отношения и проценти – горна граница на сбор от дроби",
+      "problemTypes": [
+        "A6",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че за всяко естествено число n е в сила неравенството\n\\(\\sum_{i=1}^{n}\\frac1{i^2+i+1}<\\frac45.\\)",
+      "responseType": "written",
+      "images": [],
+      "answer": "Сумата е най-много \\(\\frac45-\\frac{n+1}{(n+1)^2+2/7}<\\frac45\\).",
+      "solution": "Поставяме \\(u_t=t/(t^2+2/7)\\). За n = 1 сборът е \\(1/3=4/5-u_2\\). При t ≥ 2 имаме \\(u_t-u_{t+1}\\ge1/(t^2+t+1)\\), понеже след привеждане под общ знаменател и умножение по положителните множители това е равносилно на \\(7t(t+1)\\ge32\\). Следователно по индукция сборът до n не надхвърля \\(4/5-u_{n+1}\\), а \\(u_{n+1}>0\\)."
+    },
+    {
+      "id": "SOM-2018-MAIN-A-03",
+      "title": "Знак на непрекъсната функция",
+      "type": "algebra",
+      "topic": "Функции и графики – знак на непрекъсната функция",
+      "problemTypes": [
+        "E3",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(f:\\mathbb R\\to\\mathbb R\\) е такава непрекъсната функция, че\n\\(f(x+y)\\ge f(x)+yf(f(x))\\)\nза произволни \\(x,y\\in\\mathbb R\\). Да се докаже, че \\(f(x)\\le0\\) при \\(x\\ge-1\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "За всяко x ≥ −1 е изпълнено f(x) ≤ 0.",
+      "solution": "Ако \\(f(f(z))>0\\), даденото неравенство при x = z и y = t − z води до \\(f(t)\\to+\\infty\\) и \\(f(f(t))\\to+\\infty\\) при \\(t\\to+\\infty\\). Фиксираме x с \\(f(f(x))>1\\). За достатъчно голямо t имаме \\(f(t)>t+1\\) и \\(f(f(t+1))>0\\). Прилагаме условието с x = t + 1 и y = f(t) − t − 1. Получаваме \\(f(f(t))\\ge f(t+1)\\ge f(t)+f(f(t))\\), противоречие.\nЗначи \\(f(f(x))\\le0\\). С y < 0 виждаме, че f е ненарастваща. Ако приема положителни стойности, множеството им от аргументи е ограничено отгоре, понеже \\(f(f(0))\\le0\\). Нека a е точната му горна граница. По непрекъснатост f(a) = 0. За t < a слагаме x = t и y = f(t) − t. Получаваме \\((1+t-f(t))f(f(t))\\ge f(t)>0\\), т.е. \\(1+t-f(t)<0\\). При t, клонящо към a отляво, следва \\(a\\le-1\\)."
+    },
+    {
+      "id": "SOM-2018-MAIN-C-01",
+      "title": "Нарастващи редове и стълбове",
+      "type": "counting",
+      "topic": "Комбинации и разположения – нарастващи редове и стълбове",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "По колко начина числата 1, 2, …, 2n могат да бъдат разположени в таблица 2 × n, така че числата във всеки ред (отляво надясно) и във всеки стълб (отгоре надолу) да са в нарастващ ред.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(\\frac{1}{n+1}\\binom{2n}{n}\\)",
+      "solution": "Четем числата от 1 до 2n. Записваме 1 за число от първия ред и 0 за число от втория. Редовете са определени еднозначно от този запис. Стълбовете растат точно когато във всяко начало на записа единиците не са по-малко от нулите, защото горното число от всеки стълб трябва да се появи първо. Думите с n единици и n нули с това свойство се броят с n-тото число на Каталан."
+    },
+    {
+      "id": "SOM-2018-MAIN-C-03",
+      "title": "Игра с оцветяване на отсечки и точки",
+      "type": "logic",
+      "topic": "Графи и мрежи – игра с оцветяване на отсечки и точки",
+      "problemTypes": [
+        "D5",
+        "B5"
+      ],
+      "isWordProblem": true,
+      "statement": "В пространството са дадени 200 точки, всеки две от които са съединени с отсечка и k цвята. Двама играчи оцветяват точките и отсечките по следния начин. Първият играч оцветява всяка от отсечките в един от цветовете. След това вторият играч оцветява всяка от точките в един от цветовете. Ако след тези оцветявания има две точки оцветени в един и същи цвят и отсечката между тях е оцветена в същия цвят, печели първият играч. Да се докаже, че първият играч има печеливша стратегия при: а) k = 7 б) k = 10.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Първият играч печели и при k = 7, и при k = 10.",
+      "solution": "а) При k цвята са достатъчни 2ᵏ точки. За един цвят трябват две точки. При добавяне на цвят разделяме точките на две равни групи, оцветяваме вътре по индукция, а между групите използваме новия цвят. За да избегне загуба във всяка група, вторият трябва да използва новия цвят и в двете, с което губи. За k = 7 трябват 128 точки. б) Означаваме 121 точки с двойките (a, b) по модул 11. За k от 0 до 9 оцветяваме с цвят k + 1 ребрата между точки с равни стойности на a − kb по модул 11. За две различни точки е възможно най-много едно k. Останалите ребра оцветяваме произволно. Някой цвят се среща върху повече от 11 точки, две от които попадат в един от 11-те класа на този цвят."
+    },
+    {
+      "id": "SOM-2018-MAIN-G-01",
+      "title": "Втори пресечни точки на три окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – втори пресечни точки на три окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е \\(\\triangle ABC\\). Нека \\(A_1,B_1\\) и \\(C_1\\) са средите на страните \\(BC,CA\\) и \\(AB\\) съответно. Описаната окръжност около \\(\\triangle CA_1B_1\\) пресича за втори път описаните окръжности около \\(\\triangle CAC_1\\) и \\(\\triangle CBC_1\\) в точките \\(M\\) и \\(N\\) съответно. Ако \\(O\\) е центърът на описаната окръжност около \\(\\triangle ABC\\), то да се докаже, че \\(OM=ON\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(OM=ON\\).",
+      "solution": "От \\(\\angle CMC_1=180^\\circ-\\angle BAC\\) и \\(\\angle CMA_1=\\angle CB_1A_1=\\angle BAC\\) получаваме \\(M\\in A_1C_1\\). Аналогично \\(N\\in B_1C_1\\). Правите \\(OA_1\\) и \\(OB_1\\) са перпендикулярни съответно на \\(B_1C_1\\) и \\(A_1C_1\\), затова \\(O\\) е ортоцентърът на \\(\\triangle A_1B_1C_1\\). Следователно \\(\\angle A_1OB_1=180^\\circ-\\angle ACB\\) и \\(O\\) лежи върху \\((CA_1B_1)\\). Равните ъгли \\(\\angle C_1A_1O=\\angle C_1B_1O\\) дават равни хорди \\(OM\\) и \\(ON\\)."
+    },
+    {
+      "id": "SOM-2018-MAIN-G-02",
+      "title": "Ъглополовяща през средата на отсечка между диагонали",
+      "type": "geometry",
+      "topic": "Планиметрия – ъглополовяща през средата на отсечка между диагонали",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Диагоналите на четириъгълника \\(ABCD\\) се пресичат в точка \\(P\\). Означаваме с \\(M\\) и \\(N\\) средите на страните \\(AD\\) и \\(BC\\) съответно. Ако \\(MN\\) пресича диагоналите \\(AC\\) и \\(BD\\) в точките \\(K\\) и \\(L\\) съответно, а описаните окръжности около \\(\\triangle APD\\) и \\(\\triangle BPC\\) се пресичат за втори път в точка \\(Q\\), то да се докаже, че \\(MN\\) разполовява \\(\\angle PSQ\\), където \\(S\\) е средата на \\(KL\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(MN\\) е ъглополовяща на \\(\\angle PSQ\\).",
+      "solution": "От вписаните четириъгълници следва \\(\\angle QAC=\\angle QDB\\) и \\(\\angle QCA=\\angle QBD\\). Значи \\(\\triangle AQC\\sim\\triangle DQB\\). Понеже \\(M,N\\) са среди, чрез лица получаваме \\(AK/KC=S_{AMN}/S_{CNM}=S_{DMN}/S_{BNM}=DL/BL\\). Така \\(K,L\\) са съответни точки и \\(\\angle AKQ=\\angle DLQ\\), т.е. \\(KQLP\\) е вписан.\n\nПо подобието и чрез лица \\(\\frac{KQ}{QL}=\\frac{AK}{DL}=\\frac{S_{AML}}{S_{MPL}}\\frac{KP}{PL}\\frac{S_{PMK}}{S_{DMK}}=\\frac{KP}{PL}\\). Нека \\(T\\) е другата пресечна точка на \\(PS\\) с тази окръжност. От \\(SP\\cdot ST=SK^2=SL^2\\) и подобие следва \\(LT/TK=KP/PL\\). Следователно отражението на \\(T\\) спрямо симетралата на \\(KL\\) е \\(Q\\), понеже е на окръжността, има същото отношение на разстоянията до \\(K,L\\) и е от страната на \\(Q\\). Ето защо \\(\\angle PSK=\\angle QSK\\)."
+    },
+    {
+      "id": "SOM-2018-MAIN-G-03",
+      "title": "Точката на Нагел и отражения на среди на дъги",
+      "type": "geometry",
+      "topic": "Планиметрия – точката на Нагел и отражения на среди на дъги",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълен \\(\\triangle ABC\\). Нека \\(A_1\\) е средата на дъгата \\(BC\\) от описаната окръжност около \\(\\triangle ABC\\), несъдържаща връх \\(A\\), а \\(A_2\\) е симетричната на \\(A_1\\) относно \\(BC\\). Аналогично дефинираме точките \\(B_2\\) и \\(C_2\\). Да се докаже, че описаната окръжност около \\(\\triangle A_2B_2C_2\\) минава през точката на Нагел за \\(\\triangle ABC\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Точката на Нагел \\(N\\) е на окръжността с диаметър \\(NH\\), която минава през \\(A_2,B_2,C_2\\), където \\(H\\) е ортоцентърът.",
+      "solution": "Нека \\(I\\) е центърът на вписаната окръжност, \\(G\\) е медицентърът и \\(M\\) е средата на \\(AB\\). От правата на Нагел \\(\\overrightarrow{GN}=-2\\overrightarrow{GI}\\), а \\(\\overrightarrow{GC}=-2\\overrightarrow{GM}\\). Следователно отражението \\(P\\) на \\(N\\) спрямо \\(M\\) е отражението на \\(C\\) спрямо \\(I\\). Значи \\(P,C,C_1\\) са колинеарни.\n\nНека \\(Q\\) и \\(H'\\) са отраженията на \\(N\\) и \\(H\\) спрямо \\(AB\\). Тогава \\(Q\\) е отражението на \\(P\\) спрямо симетралата на \\(AB\\), която минава през \\(C_1\\). Ако \\(C'\\) е отражението на \\(C\\) спрямо същата симетрала, то \\(C',C_1,Q\\) са колинеарни. Нека \\(O\\) е центърът на описаната окръжност. От \\(\\overrightarrow{CH}=2\\overrightarrow{OM}\\) следва, че \\(H'\\) е диаметралнопротивоположна на \\(C'\\). Следователно \\(QC_1\\perp H' C_1\\). Отразяваме обратно спрямо \\(AB\\) и получаваме \\(NC_2\\perp HC_2\\). Аналогично за \\(A_2\\) и \\(B_2\\)."
+    },
+    {
+      "id": "SOM-2018-MAIN-NT-01",
+      "title": "Степен на сбор от квадрати",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – степен на сбор от квадрати",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a и b са естествени числа. Да се докаже, че за всяко естествено число n числото (a² + b²)ⁿ може да се представи като сума от n + 1 естествени числа, всяко от които е точен квадрат или удвоен точен квадрат.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Такова представяне съществува за всяко n.",
+      "solution": "Означаваме S = a² + b². От разликата на степени имаме \\(S^n=b^{2n}+a^2\\sum_{j=0}^{n-1}b^{2(n-1-j)}S^j\\). Групираме по двойки членовете в сумата с j = 2r и j = 2r + 1. Заедно с множителя a² такава двойка е \\(a^2 b^{2(n-2-2r)} S^{2r}(b^2+S)\\). Множителят пред скобата е квадрат, а b² + S = a² + 2b². Така всяка двойка дава точно две събираеми от желания вид. Ако остане последен член без двойка, показателят му j е четен, т.е. той е квадрат. Заедно с b²ⁿ получаваме n + 1 събираеми."
+    },
+    {
+      "id": "SOM-2018-MAIN-NT-02",
+      "title": "Факториел и два близки множителя",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – факториел и два близки множителя",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички естествени числа n ≥ 2, за които числото (n²)! − n² може да се представи като произведение на две естествени числа a и b, за които |a − b| < n.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Само n = 2.",
+      "solution": "Нека n ≥ 3 и b = a + x, 0 ≤ x < n. Получаваме (n²)! − (n² − x²) = a² + ax + x². Числото n² − x² е множител на (n²)!, а след отделянето му остава кратно на 3. Следователно (n² − x²)(3k − 1) = a² + ax + x². В 3k − 1 има прост множител p ≡ 2 (mod 3) с нечетен показател.\nАко p ∣ a² + ax + x², то p дели и a, и x. В противен случай a/x би бил нетривиален кубичен корен на 1 по модул p, какъвто няма. След последователно съкращаване получаваме четен показател на p в дясната страна. При x = 0 лявата страна има нечетен показател, което е невъзможно. При x > 0 показателят на p в n² − x² трябва да е нечетен. Това е възможно само ако показателите на p в n и x съвпадат, понеже при различни показатели разликата на квадратите има четен показател. Тогава обаче показателят в n² − x² е поне два пъти този в x, докато вдясно е най-много два пъти този в x. Допълнителният множител 3k − 1 прави равенството невъзможно. За n = 2 имаме 4! − 4 = 20 = 4·5."
+    },
+    {
+      "id": "SOM-2018-MAIN-NT-03",
+      "title": "Делители на степен на две минус единица",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – делители на степен на две минус единица",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че за всяко естествено число k съществуват безбройно много естествени числа n, за които n ∣ 2^(n + k) − 1.",
+      "responseType": "written",
+      "images": [],
+      "answer": "За всяко k има безбройно много такива n.",
+      "solution": "Започваме от решение с n + k ≥ 7. За k ≥ 6 вземаме n = 1, а за k = 1, 2, 3, 4, 5 – съответно n = 15, 7, 5, 31, 3. По теоремата на Жигмонди съществува прост делител p на 2^(n + k) − 1, който не дели нито едно 2ⁱ − 1 за 1 ≤ i < n + k. Значи редът на 2 по модул p е n + k и n + k ∣ p − 1. Следователно pn + k = (p − 1)n + (n + k) е кратно на n + k. Така 2^(pn + k) − 1 се дели и на p, и на n, които са взаимно прости, защото p > n. Получаваме по-голямо решение pn и повтаряме."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "SOM-2018-MAIN-A-01",
+      "paperId": "SOM-2018-MAIN-A",
+      "position": "1",
+      "number": "A1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № A1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "31faa8ab0844e31c742e423f4a24d3b0abb694e98d07cf486fa0c53f65eedf5b"
+        },
+        {
+          "label": "Решение и оценяване, № A1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2f3964dea12117134689bce973c17372fab72445c2c3a23018125ce154228f61"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2018-MAIN-A-02",
+      "paperId": "SOM-2018-MAIN-A",
+      "position": "2",
+      "number": "A2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № A2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "31faa8ab0844e31c742e423f4a24d3b0abb694e98d07cf486fa0c53f65eedf5b"
+        },
+        {
+          "label": "Решение и оценяване, № A2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2f3964dea12117134689bce973c17372fab72445c2c3a23018125ce154228f61"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2018-MAIN-A-03",
+      "paperId": "SOM-2018-MAIN-A",
+      "position": "3",
+      "number": "A3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № A3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "31faa8ab0844e31c742e423f4a24d3b0abb694e98d07cf486fa0c53f65eedf5b"
+        },
+        {
+          "label": "Решение и оценяване, № A3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2f3964dea12117134689bce973c17372fab72445c2c3a23018125ce154228f61"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2018-MAIN-C-01",
+      "paperId": "SOM-2018-MAIN-C",
+      "position": "1",
+      "number": "C1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, C1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1cf81c3ccc087b7bcbc2806115b8256e129633823d0782f44ec6061c223c1c03"
+        },
+        {
+          "label": "Решение и оценяване, C1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e71bf2676bf1d4e5bd9d1996f30e440c2caf5ae5e33d260a444e5e7ad040d0de"
+        }
+      ]
+    },
+    {
+      "problemId": "KZ-2024-SECOND-8-02",
+      "paperId": "SOM-2018-MAIN-C",
+      "position": "2",
+      "number": "C2",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, C2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1cf81c3ccc087b7bcbc2806115b8256e129633823d0782f44ec6061c223c1c03"
+        },
+        {
+          "label": "Решение и оценяване, C2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e71bf2676bf1d4e5bd9d1996f30e440c2caf5ae5e33d260a444e5e7ad040d0de"
+        }
+      ],
+      "presentation": {
+        "statement": "В страна има n града, някои от които са съединени с директни пътища. Известно е, че: 1. Няма град свързан с всички останали градове. 2. За произволни градове A и B съществува единствен начин да се стигне от A до B, като се мине по не повече от два пътя. Да се докаже, че n − 1 е точен квадрат.",
+        "responseType": "written",
+        "images": [],
+        "answer": "Ако всеки град има k съседи, то n − 1 = k².",
+        "solution": "Графът няма цикли с дължини 3 и 4. За връх v със съседи \\(v_1,\\ldots,v_k\\) останалите върхове се разделят по единствения си общ съсед с v на групи \\(T_i\\). Всяка група е непразна, защото иначе от \\(v_i\\) не може да се стигне за две стъпки до несъсед на v. От всеки връх в \\(T_i\\) излиза точно едно ребро към всяко \\(T_j\\) за j ≠ i, за да има единствен път с две ребра до \\(v_j\\). Вътре в група няма ребра. Следователно всички групи са равномощни и всеки несъсед на v има степен k. Прилагаме това за \\(v_1\\) и \\(v_2\\). Съседите на v имат еднаква степен, а поради непразните групи и невъзможността всички групи да са едноелементни при k > 2, тя е k. При едноелементни групи и k = 2 графът е петоъгълник. И така n = 1 + k + k(k − 1)."
+      }
+    },
+    {
+      "problemId": "SOM-2018-MAIN-C-03",
+      "paperId": "SOM-2018-MAIN-C",
+      "position": "3",
+      "number": "C3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, C3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1cf81c3ccc087b7bcbc2806115b8256e129633823d0782f44ec6061c223c1c03"
+        },
+        {
+          "label": "Решение и оценяване, C3, с. 2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e71bf2676bf1d4e5bd9d1996f30e440c2caf5ae5e33d260a444e5e7ad040d0de"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2018-MAIN-G-01",
+      "paperId": "SOM-2018-MAIN-G",
+      "position": "1",
+      "number": "G1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, G1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ed095cae795b1708678913f49ee50ca4d89c91b82bac8e723aad463bf5dc1951"
+        },
+        {
+          "label": "Решение и оценяване, G1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "db1defbcb292bb648f72270b6a09cdee1d623831832813c6953891e7210f5d6d"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2018-MAIN-G-02",
+      "paperId": "SOM-2018-MAIN-G",
+      "position": "2",
+      "number": "G2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, G2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ed095cae795b1708678913f49ee50ca4d89c91b82bac8e723aad463bf5dc1951"
+        },
+        {
+          "label": "Решение и оценяване, G2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "db1defbcb292bb648f72270b6a09cdee1d623831832813c6953891e7210f5d6d"
+        }
+      ],
+      "credit": "Е. Стоянов / С. Боев · Седмица на олимпийската математика"
+    },
+    {
+      "problemId": "SOM-2018-MAIN-G-03",
+      "paperId": "SOM-2018-MAIN-G",
+      "position": "3",
+      "number": "G3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, G3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ed095cae795b1708678913f49ee50ca4d89c91b82bac8e723aad463bf5dc1951"
+        },
+        {
+          "label": "Решение и оценяване, G3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "db1defbcb292bb648f72270b6a09cdee1d623831832813c6953891e7210f5d6d"
+        }
+      ],
+      "credit": "С. Димитров · Седмица на олимпийската математика"
+    },
+    {
+      "problemId": "SOM-2018-MAIN-NT-01",
+      "paperId": "SOM-2018-MAIN-NT",
+      "position": "1",
+      "number": "NT1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, NT1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3ebcda25b6109f2a7d6ccc20c9d7dc504452e0566375f37cc5de43337b97cdf1"
+        },
+        {
+          "label": "Решение и оценяване, NT1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "08db994ec019d878685104600ba0987d8256c29141f0b40f92d82ff9660871ad"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2018-MAIN-NT-02",
+      "paperId": "SOM-2018-MAIN-NT",
+      "position": "2",
+      "number": "NT2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, NT2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3ebcda25b6109f2a7d6ccc20c9d7dc504452e0566375f37cc5de43337b97cdf1"
+        },
+        {
+          "label": "Решение и оценяване, NT2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "08db994ec019d878685104600ba0987d8256c29141f0b40f92d82ff9660871ad"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2018-MAIN-NT-03",
+      "paperId": "SOM-2018-MAIN-NT",
+      "position": "3",
+      "number": "NT3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, NT3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3ebcda25b6109f2a7d6ccc20c9d7dc504452e0566375f37cc5de43337b97cdf1"
+        },
+        {
+          "label": "Решение и оценяване, NT3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2018/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "08db994ec019d878685104600ba0987d8256c29141f0b40f92d82ff9660871ad"
+        }
+      ]
+    }
+  ]
+}

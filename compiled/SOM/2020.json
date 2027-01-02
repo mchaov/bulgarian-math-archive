@@ -1,0 +1,521 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "SOM",
+  "year": 2020,
+  "problems": [
+    {
+      "id": "SOM-2020-MAIN-A-01",
+      "title": "Непериодична редица с цели части",
+      "type": "patterns",
+      "topic": "Редици и закономерности – непериодична редица с цели части",
+      "problemTypes": [
+        "B1",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че ако a > 1 не е цяло число, то редицата с общ член \\(a_n=[a^{n+1}]-a[a^n]\\) \\((n\\in\\mathbb N)\\) не е периодична.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Редицата не е периодична.",
+      "solution": "Нека има период p. Полагаме \\(b_n=\\lfloor a^n\\rfloor\\) и \\(d_n=b_{n+p}-b_n\\). От \\(a_{n+p}=a_n\\) следва \\(d_{n+1}=ad_n\\). За достатъчно голямо n разликата \\(d_n\\) е положителна, защото \\(a^n(a^p-1)\\) расте неограничено. Тогава \\(a=d_{n+1}/d_n=r/s\\) с взаимно прости r,s и s > 1. Но \\(d_{n+j}=r^jd_n/s^j\\) е цяло за всяко j, така че \\(s^j\\) дели едно и също положително цяло \\(d_n\\) за всяко j. Противоречие."
+    },
+    {
+      "id": "SOM-2020-MAIN-A-02",
+      "title": "Изображение с перпендикулярни прави",
+      "type": "algebra",
+      "topic": "Функции и графики – изображение с перпендикулярни прави",
+      "problemTypes": [
+        "E3",
+        "C8"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека F е такова непостоянно изображение на тримерното пространство в себе си, че ако A ≠ B и F(A) ≠ F(B), то правите AB и F(A)F(B) са перпендикулярни. Да се докаже, че образът на F е равнина.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Образът на F е равнина през F(0).",
+      "solution": "Избираме начало и полагаме \\(g(a)=F(a)-F(0)\\). Условието \\((a-b)\\cdot(g(a)-g(b))=0\\) важи и при съвпадащи точки или образи. С b = 0 получаваме \\(a\\cdot g(a)=0\\), след което \\(a\\cdot g(b)=-b\\cdot g(a)\\). При фиксиран a дясната страна е линейна по b, значи всяка координата на g е линейна. Матрицата ѝ в ортонормиран базис е кососиметрична. Тя е ненулева, следователно има ненулев минор от втори ред, а детерминантата ѝ е нула, понеже е от нечетен ред. Рангът е 2. Затова образът на g е двумерно подпространство, а преместването му с F(0) е равнина."
+    },
+    {
+      "id": "SOM-2020-MAIN-A-03",
+      "title": "Реципрочни числа без съседни еднакви цифри",
+      "type": "arithmetic",
+      "topic": "Цифри и разряди – реципрочни числа без съседни еднакви цифри",
+      "problemTypes": [
+        "A2",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Възможно ли е сумата от реципрочните на няколко две по две различни естествени числа, всяко от които няма две еднакви съседни цифри в десетичния си запис, да е по-голяма от: а) 10. б) 30?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Да. б) Не.",
+      "solution": "Нека \\(S_i\\) е сборът на реципрочните на всички допустими i-цифрени числа. Те са \\(9^i\\), затова \\(S_i>(9/10)^i\\). Понеже \\(S_1>2\\), сборът до n цифри е над \\(2+\\sum_{i=2}^n(9/10)^i\\), а тази долна граница клони към 10,1. Значи при достатъчно голямо n надминаваме 10.\nВсяко допустимо число a има девет допустими продължения \\(10a+b\\). Сборът на техните реципрочни е под \\(9/(10a)\\). Следователно \\(S_{i+1}<0,9S_i\\). От \\(S_1<3\\) получаваме за всеки краен сбор горна граница \\(3/(1-0,9)=30\\), която не се достига."
+    },
+    {
+      "id": "SOM-2020-MAIN-C-01",
+      "title": "Пресичане на равномощни подмножества",
+      "type": "logic",
+      "topic": "Комбинации и разположения – пресичане на равномощни подмножества",
+      "problemTypes": [
+        "D2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадено е множество A с n елемента. Множествата A₁, A₂, …, Aₙ са подмножества на A и всяко от тях има по k елемента. Известно е, че всяко подмножество X на A с два елемента е подмножество на точно едно от множествата A₁, A₂, …, Aₙ. Да се докаже, че всеки две от множествата A₁, A₂, …, Aₙ се пресичат.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всеки две от множествата имат общ елемент.",
+      "solution": "Двойното броене на двойките елементи дава n(n − 1) = nk(k − 1). Всеки елемент a участва в точно k множества, защото ако броят им е t, то t(k − 1) = n − 1. Ако множество B не съдържа a, всяко от k-те множества през a съдържа най-много един елемент на B, а двойките от a и елемент на B трябва да се срещнат точно веднъж. Следователно всички множества през a пресичат B."
+    },
+    {
+      "id": "SOM-2020-MAIN-C-02",
+      "title": "Път с нарастващи етикети",
+      "type": "logic",
+      "topic": "Графи и мрежи – път с нарастващи етикети",
+      "problemTypes": [
+        "D5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Ребрата на пълния граф с n върха са маркирани по произволен начин с числата 1, 2, …, n(n − 1)/2, като всяко ребро получава различно число. Да се докаже, че съществува път с дължина поне n − 1 (възможно с повтарящи се върхове), за който редицата от етикетите е нарастваща.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Съществува такъв път с дължина поне n − 1.",
+      "solution": "Добавяме ребрата по реда на етикетите. За всеки връх следим най-голямата дължина на нарастващ път с край този връх. При добавяне на ребро с равни стойности в двата края и двете се увеличават с единица. Ако са различни, по-малката става поне с единица по-голяма от досегашната по-голяма. Сборът расте с поне 2 за всяко ребро и накрая е поне n(n − 1). Поне една дължина е не по-малка от n − 1."
+    },
+    {
+      "id": "SOM-2020-MAIN-C-03",
+      "title": "Сума върху симетрични разлики",
+      "type": "extrema",
+      "topic": "Комбинации и разположения – сума върху симетрични разлики",
+      "problemTypes": [
+        "D2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека d и k < d са естествени числа, а \\(m=2^k\\). Да се докаже, че \\(\\sum_{i=1}^{m}\\sum_{j=1}^{m}\\sum_{S\\subseteq A_i\\triangle A_j}(-1)^{|S|-1}|S|\\le k2^k\\), когато \\(A_1,A_2,\\ldots,A_m\\subseteq\\{1,2,\\ldots,d\\}\\). Тук B△C = (B ∖ C) ∪ (C ∖ B).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Сумата е най-много \\(k2^k\\).",
+      "solution": "Вътрешният сбор е 1 за едноелементна разлика и 0 иначе, като групираме по избрания елемент на S и сумираме знаците за останалите. Търсим броя наредени съседни двойки между характеристичните вектори на множествата. Разделяме по една координата. Между двете части има най-много два пъти размера на по-малката част наредени двойки. По индукция по размерността замяната на всяка част с начален лексикографски отрязък не намалява вътрешните двойки и достига тази граница между частите. Повтаряме за всички координати, докато няма промяна. Всяка промяна намалява сумата от лексикографските номера. Ако пропуснат вектор предшества избран, двата се различават във всяка координата. Остава само граничният случай на разменени \\(011\\ldots1\\) и \\(100\\ldots0\\), при който връщането в ред не намалява броя съседи. Първите \\(2^k\\) вектора образуват k-мерен куб с k съседи на всеки връх."
+    },
+    {
+      "id": "SOM-2020-MAIN-G-01",
+      "title": "Построяване на триъгълник по медицентър и допирателна",
+      "type": "geometry",
+      "topic": "Планиметрия – построяване на триъгълник по медицентър и допирателна",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В равнината е дадена окръжност \\(k\\), точка \\(M\\), вътрешна за \\(k\\) и права \\(l\\), която се допира до \\(k\\). Да се построят с линийка и пергел точки \\(A\\) и \\(B\\) върху \\(l\\), такива че ако допирателните от \\(A\\) и \\(B\\) към \\(k\\) (различни от \\(l\\)) се пресичат в точка \\(C\\), то \\(M\\) е медицентър за \\(\\triangle ABC\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Според официалното решение построението е единствено при \\(d\\ge2r/3\\), където \\(d\\) е разстоянието от \\(M\\) до \\(l\\), а \\(r\\) е радиусът на \\(k\\).",
+      "solution": "Построяваме центъра \\(I\\) на \\(k\\), допирната точка \\(P\\) с \\(l\\) и диаметралнопротивоположната ѝ точка \\(Q\\). На лъча \\(IM\\) вземаме \\(N\\) с \\(MN=2IM\\) след \\(M\\). Намираме \\(R=QN\\cap l\\) и средата \\(S\\) на \\(PR\\). Построяваме \\(C\\) върху лъча \\(SM\\) след \\(M\\) така, че \\(MC=2SM\\). Пресечните точки на двете допирателни от \\(C\\) към \\(k\\) с \\(l\\) дават \\(A\\) и \\(B\\).\n\nНаистина, в търсения триъгълник \\(N\\) е точката на Нагел, а \\(R\\) е допирната точка на външновписаната срещу \\(C\\) окръжност с \\(AB\\). Тогава \\(S\\) е и средата на \\(AB\\), така че \\(CS\\) е медиана, разделена от \\(M\\) в отношение \\(2:1\\). Условието \\(N\\) да е в полуравнината на \\(k\\) спрямо \\(l\\) е \\(3d-2r\\ge0\\)."
+    },
+    {
+      "id": "SOM-2020-MAIN-G-02",
+      "title": "Неподвижна точка от правата през две пресечни точки",
+      "type": "geometry",
+      "topic": "Планиметрия – неподвижна точка от правата през две пресечни точки",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е остроъгълен \\(\\triangle ABC\\), вписан в окръжност \\(k\\) и произволна точка \\(P\\) върху дъгата \\(BC\\), несъдържаща точка \\(A\\). Нека \\(M\\) е средата на \\(AB\\), а \\(N\\) е точка върху страната \\(BC\\), такава че \\(PN\\parallel AB\\). Правата \\(PM\\) пресича \\(k\\) за втори път в точка \\(F\\), а правите \\(FC\\) и \\(BP\\) се пресичат в точка \\(Q\\). Да се докаже, че правата \\(QN\\) минава през постоянна точка, независеща от положението на \\(P\\) върху дъгата \\(BC\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Постоянната точка е пресечната точка на допирателните към \\(k\\) в \\(A\\) и \\(B\\).",
+      "solution": "Нека \\(T\\) е пресечната точка на двете допирателни и \\(L\\) е втората обща точка на \\(PN\\) и \\(k\\). Понеже \\(M\\) е средата на \\(AB\\), точките \\(A,M,B\\) и безкрайно далечната точка по \\(AB\\) образуват хармонична четворка. След проектиране от \\(P\\) върху \\(k\\) получаваме хармоничния четириъгълник \\(AFBL\\). Следователно \\(L,F,T\\) са колинеарни. По теоремата на Паскал за изродения шестоъгълник \\(PBBCFL\\) пресечните точки \\(PB\\cap CF=Q\\), \\(BB\\cap FL=T\\) и \\(BC\\cap LP=N\\) са на една права, като \\(BB\\) означава допирателната в \\(B\\)."
+    },
+    {
+      "id": "SOM-2020-MAIN-G-03",
+      "title": "Критерий за описан четириъгълник чрез равенство на ъгли",
+      "type": "geometry",
+      "topic": "Планиметрия – критерий за описан четириъгълник чрез равенство на ъгли",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е изпъкнал четириъгълник \\(ABCD\\) и вътрешна за него точка \\(O\\), такава че \\(AO\\) и \\(CO\\) са ъглополовящи на \\(\\angle BAD\\) и \\(\\angle BCD\\) съответно. Върху отсечките \\(AO\\) и \\(CO\\) са избрани съответно точки \\(M\\) и \\(N\\), така че \\(\\angle MBN=\\frac12\\angle ABC\\). Да се докаже, че \\(ABCD\\) е описан четириъгълник тогава и само тогава, когато \\(\\angle MNB=\\angle DNO\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(ABCD\\) е описан точно когато \\(\\angle MNB=\\angle DNO\\).",
+      "solution": "Нека \\(I,J\\) са центровете на вписаните окръжности в \\(ABD,CBD\\). От \\(\\angle IBJ=\\angle MBN\\) можем без ограничение да вземем \\(M\\in AI\\). Построяваме окръжността с център \\(M\\), допираща \\(AD\\) и \\(AB\\). Вторите допирателни от \\(B,D\\) се пресичат в \\(L\\). Равенството на допирателните от една точка дава \\(BL-DL=BA-DA\\), така че по критерия на Пито \\(ABCD\\) е описан точно когато \\(LBCD\\) е описан.\n\nИмаме \\(\\angle LBN=\\angle MBN-\\angle MBL=\\frac12\\angle LBC\\). Следователно при \\(E=BL\\cap CD\\) точката \\(N\\) е център на вписаната окръжност на \\(BEC\\). Нека \\(P=BL\\cap AD\\) и \\(F\\) е центърът на вписаната окръжност на \\(PDE\\). Тогава \\(E,F,N\\) са колинеарни, както и \\(M,P,F\\), защото лежат на съответните ъглополовящи.\n\nОстава \\(DN\\) да разполовява \\(\\angle LDC\\). Понеже \\(DM\\) разполовява \\(\\angle ADL\\), това е равносилно на \\(\\angle MDN=\\frac12\\angle ADC=\\angle MFN\\), т.е. \\(MNDF\\) е вписан. Имаме \\(\\angle MFD=\\angle BNC=90^\\circ+\\frac12\\angle BEC\\). Затова условието е \\(\\angle MND+\\angle BNC=180^\\circ\\), т.е. \\(\\angle MND=\\angle ONB\\), или \\(\\angle MNB=\\angle DNO\\)."
+    },
+    {
+      "id": "SOM-2020-MAIN-NT-01",
+      "title": "Специални четворки и четири шести степени",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – специални четворки и четири шести степени",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Четворка цели ненулеви числа {a, b, c, d} ще наричаме (2, 3)-специална, ако едновременно са изпълнени:\n1. a² + b² = c³ + d³ = n.\n2. Не съществува четворка цели числа {x, y, z, t}, такава че x⁶ + y⁶ + z⁶ + t⁶ = n.\nа) Да се намери най-малката възможна стойност на k = c + d в (2, 3)-специална четворка.\nб) Да се докаже, че съществуват безброй много (2, 3)-специални четворки, за които минимумът k = c + d от а) се достига.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) k = 1. б) Има безброй много такива четворки, например първата в построената редица е {6, 5, 5, −4}.",
+      "solution": "Понеже n = (c + d)(c² − cd + d²) > 0, имаме c + d ≥ 1. Търсим четворки (a, a − 1, c, 1 − c). След заместване t = 2a − 1 и m = 2c − 1 равенството става 3m² − 2t² = 1. Започваме от m₁ = t₁ = 1 и полагаме tᵢ₊₁ = 5tᵢ + 6mᵢ, mᵢ₊₁ = 4tᵢ + 5mᵢ. Чрез заместване се проверява, че равенството се запазва, а числата остават нечетни и растат. Така aᵢ = (tᵢ + 1)/2 и cᵢ = (mᵢ + 1)/2 дават ненулеви компоненти за i ≥ 2.\nИмаме cᵢ₊₁ = 10cᵢ − cᵢ₋₁ − 4, c₁ = 1, c₂ = 5. По модул 7 се повтарят остатъците 1, 5, 3, 0, 0, 3, 5, 1. При i = 8j + 2 получаваме cᵢ ≡ 5 и cᵢ³ + (1 − cᵢ)³ ≡ 5 (mod 7). Всяка шеста степен е 0 или 1 по модул 7, затова сумата на четири такива степени не дава 5. Получаваме безкрайно много специални четворки с k = 1."
+    },
+    {
+      "id": "SOM-2020-MAIN-NT-02",
+      "title": "Знаменатели за апроксимиране на реално число",
+      "type": "arithmetic",
+      "topic": "Дроби, отношения и проценти – знаменатели за апроксимиране на реално число",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": false,
+      "statement": "Ще казваме, че естественото число q е добро за апроксимиране на реалното число α, ако съществува цяло число p, такова че |α − p/q| ≤ 1/q². За фиксирано α ∈ ℝ означаваме с D_α множеството от всички естествени числа, които са добри за апроксимиране на α. Да се докаже, че ако D_α съдържа всички числа от вида 2ᵏ + 1, където k ∈ ℕ, то D_α = ℕ.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Числото α е цяло и D_α = ℕ.",
+      "solution": "Нека qₖ = 2ᵏ + 1. За съответните цели числа pₖ имаме |qₖα − pₖ| ≤ 1/qₖ. Следователно 2ᵏα − pₖ клони към −α. Сравняваме две последователни стойности, като използваме qₖ₊₁ = 2qₖ − 1. Получаваме |α − (2pₖ − pₖ₊₁)| ≤ 2/qₖ + 1/qₖ₊₁. Дясната страна клони към нула, така че α е граница на редица от цели числа и е цяло. За всеки q вземаме p = qα."
+    },
+    {
+      "id": "SOM-2020-MAIN-NT-03",
+      "title": "Квадрат на произведение с полиномни показатели",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – квадрат на произведение с полиномни показатели",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека P и Q са неконстантни полиноми с цели неотрицателни коефициенти и старши коефициент 1, а k е естествено число. Естествените числа \\(a_1,a_2,\\ldots,a_k\\), \\(a_i\\ge2\\) за \\(i=1,2,\\ldots,k\\), са такива, че за всяко естествено число n числото \\((a_1^{P(n)}+Q(n))(a_2^{P(n)}+Q(n))\\cdots(a_k^{P(n)}+Q(n))\\) е точен квадрат. Да се докаже, че числото \\(a_1a_2\\cdots a_k\\) също е точен квадрат.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Произведението a₁a₂⋯aₖ е точен квадрат.",
+      "solution": "Премахваме двойките равни множители. Ще докажем, че не могат да останат различни числа aᵢ. За естествено b полагаме \\(c=P(b)\\) и \\(g(x)=Q(x)+a_1^c\\). Избираме b достатъчно голямо, така че g да няма кратни корени. Това е възможно, понеже Q′ има само краен брой корени, а добавяните константи са различни за различните b.\nПо лемата на Шур безброй много прости p делят стойности g(t). Понеже g и g′ са взаимно прости, по Безу извън краен брой p тогава p не дели Q′(t). Избираме такова достатъчно голямо p и по китайската теорема за остатъците вземаме n ≡ b (mod p − 1) и n ≡ t (mod p). Тогава P(n) ≡ c (mod p − 1), така че \\(a_1^{P(n)}+Q(n)\\) се дели на p. Ако се дели и на p², заместваме n с n + p(p − 1). Показателят се променя с кратно на p(p − 1), така че по теоремата на Ойлер степента се запазва по модул p². Но Q(n) се променя по този модул с p(p − 1)Q′(n), което не се дели на p². Значи можем да постигнем показател точно 1 за p в първия множител.\nЗа да е произведението квадрат, p трябва да дели и друг множител, откъдето \\(p\\mid a_1^c-a_i^c\\) за някое i ≠ 1. Това е невъзможно при достатъчно голямо p и различни aᵢ. Следователно след премахването на двойките не остава нищо."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "SOM-2020-MAIN-A-01",
+      "paperId": "SOM-2020-MAIN-A",
+      "position": "1",
+      "number": "A1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № A1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dde9f093ab47dffa307d3fa40b145455d2d49defe3316fe5130d441387016415"
+        },
+        {
+          "label": "Решение и оценяване, № A1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a4a9fdb36c551876fd84c717b1d6c9ca3df3b08ca565446673b02eb6b9d239cb"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2020-MAIN-A-02",
+      "paperId": "SOM-2020-MAIN-A",
+      "position": "2",
+      "number": "A2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № A2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dde9f093ab47dffa307d3fa40b145455d2d49defe3316fe5130d441387016415"
+        },
+        {
+          "label": "Решение и оценяване, № A2, с. 2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a4a9fdb36c551876fd84c717b1d6c9ca3df3b08ca565446673b02eb6b9d239cb"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2020-MAIN-A-03",
+      "paperId": "SOM-2020-MAIN-A",
+      "position": "3",
+      "number": "A3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № A3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dde9f093ab47dffa307d3fa40b145455d2d49defe3316fe5130d441387016415"
+        },
+        {
+          "label": "Решение и оценяване, № A3, с. 2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a4a9fdb36c551876fd84c717b1d6c9ca3df3b08ca565446673b02eb6b9d239cb"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2020-MAIN-C-01",
+      "paperId": "SOM-2020-MAIN-C",
+      "position": "1",
+      "number": "C1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, C1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "edb0eea254a6f1707472d448ad17ccf6ecb790d90d48fac1edfb7f4cf8a3da74"
+        },
+        {
+          "label": "Решение и оценяване, C1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ecbeaa3b470c0ebb510bbb8f2c438d7df80721c0a7bcbdf1dc051e02087ad819"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2020-MAIN-C-02",
+      "paperId": "SOM-2020-MAIN-C",
+      "position": "2",
+      "number": "C2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, C2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "edb0eea254a6f1707472d448ad17ccf6ecb790d90d48fac1edfb7f4cf8a3da74"
+        },
+        {
+          "label": "Решение и оценяване, C2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ecbeaa3b470c0ebb510bbb8f2c438d7df80721c0a7bcbdf1dc051e02087ad819"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2020-MAIN-C-03",
+      "paperId": "SOM-2020-MAIN-C",
+      "position": "3",
+      "number": "C3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, C3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "edb0eea254a6f1707472d448ad17ccf6ecb790d90d48fac1edfb7f4cf8a3da74"
+        },
+        {
+          "label": "Решение и оценяване, C3, с. 1–3",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ecbeaa3b470c0ebb510bbb8f2c438d7df80721c0a7bcbdf1dc051e02087ad819"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2020-MAIN-G-01",
+      "paperId": "SOM-2020-MAIN-G",
+      "position": "1",
+      "number": "G1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, G1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "da6f0584970ccb9c132df2dead792e7226ea922d2da0589466f145f3327395db"
+        },
+        {
+          "label": "Решение и оценяване, G1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e13d1419d175ad92419fa5607bbadfe424eea9bb8b8db3e51185973019e484e1"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2020-MAIN-G-02",
+      "paperId": "SOM-2020-MAIN-G",
+      "position": "2",
+      "number": "G2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, G2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "da6f0584970ccb9c132df2dead792e7226ea922d2da0589466f145f3327395db"
+        },
+        {
+          "label": "Решение и оценяване, G2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e13d1419d175ad92419fa5607bbadfe424eea9bb8b8db3e51185973019e484e1"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2020-MAIN-G-03",
+      "paperId": "SOM-2020-MAIN-G",
+      "position": "3",
+      "number": "G3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, G3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "da6f0584970ccb9c132df2dead792e7226ea922d2da0589466f145f3327395db"
+        },
+        {
+          "label": "Решение и оценяване, G3, с. 2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e13d1419d175ad92419fa5607bbadfe424eea9bb8b8db3e51185973019e484e1"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2020-MAIN-NT-01",
+      "paperId": "SOM-2020-MAIN-NT",
+      "position": "1",
+      "number": "NT1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, NT1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0cda56161c3e0a99e7ad4d55413bf5ce3f5897e476007c37cec741b669c16885"
+        },
+        {
+          "label": "Решение и оценяване, NT1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "4fbb5f8c9d5c22e2828bad6cbe1105aab01a0ff2a4df54d0f2d296d942ccf3b2"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2020-MAIN-NT-02",
+      "paperId": "SOM-2020-MAIN-NT",
+      "position": "2",
+      "number": "NT2",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 2, NT2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0cda56161c3e0a99e7ad4d55413bf5ce3f5897e476007c37cec741b669c16885"
+        },
+        {
+          "label": "Официален ключ, NT2, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=2",
+          "roles": [
+            "key"
+          ],
+          "documentId": "4fbb5f8c9d5c22e2828bad6cbe1105aab01a0ff2a4df54d0f2d296d942ccf3b2"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2020-MAIN-NT-03",
+      "paperId": "SOM-2020-MAIN-NT",
+      "position": "3",
+      "number": "NT3",
+      "primary": true,
+      "answerBasis": "official-key",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 3, NT3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "0cda56161c3e0a99e7ad4d55413bf5ce3f5897e476007c37cec741b669c16885"
+        },
+        {
+          "label": "Официален ключ, NT3, с. 3",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2020/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=3",
+          "roles": [
+            "key"
+          ],
+          "documentId": "4fbb5f8c9d5c22e2828bad6cbe1105aab01a0ff2a4df54d0f2d296d942ccf3b2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "SOM",
+  "year": 2024,
+  "problems": [
+    {
+      "id": "SOM-2024-MAIN-A-01",
+      "title": "Пермутация с голям сбор от произведения",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – пермутация с голям сбор от произведения",
+      "problemTypes": [
+        "E2",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Неотрицателните реални числа a, b, c, d са такива, че\n\\(\\frac1{a+3}+\\frac1{b+3}+\\frac1{c+3}+\\frac1{d+3}=1.\\)\nДа се докаже, че съществува пермутация \\((x_1,x_2,x_3,x_4)\\) на редицата (a,b,c,d) такава, че\n\\(x_1x_2+x_2x_3+x_3x_4+x_4x_1\\ge4\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "При a ≥ b ≥ c ≥ d е подходяща пермутацията (a, b, d, c).",
+      "solution": "Преномерираме така, че a ≥ b ≥ c ≥ d, и полагаме \\(x=(a+d)/2,\\ y=(b+c)/2\\). Търсеният сбор при (a,b,d,c) е \\(4xy\\). Понеже \\(\\frac1{b+3}+\\frac1{c+3}\\ge\\frac2{y+3}\\), имаме\n\\(\\frac{2(x+3)}{ad+6x+9}\\le\\frac{y+1}{y+3}\\).\nНо \\((y-a)(y-d)\\le0\\), т.е. \\(ad\\le2xy-y^2\\). Заместваме тази горна граница в знаменателя и използваме \\(2xy-y^2+6x+9=(2x-y+3)(y+3)\\). Получаваме \\(2(x+3)\\le(y+1)(2x-y+3)\\), равносилно на \\(2(xy-1)\\ge(y-1)^2\\). Значи \\(4xy\\ge4\\)."
+    },
+    {
+      "id": "SOM-2024-MAIN-A-02",
+      "title": "Удвояване в растяща редица",
+      "type": "patterns",
+      "topic": "Редици и закономерности – удвояване в растяща редица",
+      "problemTypes": [
+        "B1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(\\varepsilon>0\\) е реално число. Да се докаже, че съществува константа C > 0, такава, че за всяко \\(\\alpha\\in(0,1)\\) и всяко \\(m\\ge C/\\alpha\\), редицата \\((a_n)\\), дефинирана чрез \\(a_0=\\alpha\\) и \\(a_{n+1}=a_n+\\varepsilon a_n^2\\), изпълнява условието \\(a_m>1\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Например \\(C=2/\\varepsilon+1/\\ln2+2\\).",
+      "solution": "Редицата е растяща, следователно \\(a_{i+j}\\ge a_i+\\varepsilon j a_i^2\\). За \\(m_i=\\lceil1/(\\varepsilon a_i)\\rceil\\) това дава \\(a_{i+m_i}\\ge2a_i\\). Слагаме \\(b_0=0,\\ b_{k+1}=b_k+m_{b_k}\\). По индукция \\(a_{b_k}\\ge2^k\\alpha\\). За \\(N=\\lfloor\\log_2(1/\\alpha)\\rfloor+1\\) получаваме \\(a_{b_N}>1\\). Освен това\n\\(b_N\\le\\sum_{k=0}^{N-1}(1/(\\varepsilon2^k\\alpha)+1)\\le2/(\\varepsilon\\alpha)+N<C/\\alpha\\),\nпонеже \\(\\ln(1/\\alpha)\\le1/\\alpha\\). Твърдението следва от монотонността."
+    },
+    {
+      "id": "SOM-2024-MAIN-A-03",
+      "title": "Полиноми с едни и същи стойности",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – полиноми с едни и същи стойности",
+      "problemTypes": [
+        "E1",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са 100 различни реални числа \\(a_1,a_2,\\ldots,a_{100}\\). Винаги ли съществуват 100 различни реални числа \\(b_1,b_2,\\ldots,b_{100}\\) и 2024 различни полинома с реални коефициенти \\(P_1,P_2,\\ldots,P_{2024}\\in\\mathbb R[X]\\), всеки от степен най-много 98, такива, че за всяко i = 1, 2, …, 2024 стойностите \\((P_i(a_1),P_i(a_2),\\ldots,P_i(a_{100}))\\) са винаги пермутация на \\((b_1,b_2,\\ldots,b_{100})\\)?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Да, винаги.",
+      "solution": "Нека \\(c_i=1/\\prod_{j\\ne i}(a_i-a_j)\\). По интерполационната формула на Лагранж полиномът със стойности \\(y_i\\) в точките \\(a_i\\) има степен до 98 точно когато \\(\\sum c_i y_i=0\\), тъй като това е коефициентът пред \\(X^{99}\\).\nАко има 11 непресичащи се двойки равни коефициенти, за всяка двойка i от 1 до 11 задаваме стойности i и −i в произволен ред. Така получаваме \\(2^{11}=2048\\) варианта с нулев принос.\nИначе след отделяне на максимален брой такива двойки остават поне 80 различни коефициента. Избираме 28 от тях и ги подреждаме \\(d_1<\\cdots<d_{28}\\). За i = 1, …, 14 даваме на местата с коефициенти \\(d_{29-i},d_i\\) съответно стойностите \\(u_i,-u_i\\), където \\(u_i=\\varepsilon_i/(d_{29-i}-d_i)\\), \\(\\varepsilon_i=\\pm1\\). Модулите на \\(u_i\\) са различни. Избираме седем знака плюс, за да бъде общият принос нула. Вариантите са \\(\\binom{14}{7}=3432\\).\nИ в двата случая запълваме останалите места с фиксирани различни стойности с достатъчно малки модули и нулев претеглен сбор. Това е възможно, защото хиперравнината на сбора не се покрива от краен брой нейни собствени подпространства, зададени с равенства между две координати, и можем да мащабираме. Различните пермутации дават различни полиноми, от които избираме 2024."
+    },
+    {
+      "id": "SOM-2024-MAIN-C-01",
+      "title": "Приятели около кръгла маса",
+      "type": "logic",
+      "topic": "Графи и мрежи – приятели около кръгла маса",
+      "problemTypes": [
+        "D5"
+      ],
+      "isWordProblem": true,
+      "statement": "В компания всеки има поне двама приятели сред останалите. Известно е, че които и да е членове на компанията да изберем и както и да ги подредим около кръгла маса, ако всеки двама съседи са приятели, то не съществуват двама души около масата, които не са съседи и са приятели. Да се докаже, че в тази компания има двама души, които имат по точно двама приятели, поне единият от които е общ.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Винаги има двама с точно двама приятели и с общ приятел.",
+      "solution": "В графа на приятелствата никой цикъл няма хорда. Нека \\(v_1,\\ldots,v_n\\) е най-дълъг прост път. Всички съседи на последния връх са по пътя. Освен предпоследния има точно още един съсед \\(v_i\\), защото при повече най-дългият така образуван цикъл би имал хорда. Значи краят на всеки най-дълъг път има степен 2. Но \\(v_1,\\ldots,v_i,v_n,v_{n-1},\\ldots,v_{i+1}\\) също е най-дълъг път. Двата крайни върха \\(v_n\\) и \\(v_{i+1}\\) имат общ съсед \\(v_i\\)."
+    },
+    {
+      "id": "SOM-2024-MAIN-C-02",
+      "title": "Претеглен сбор за мъдри редици",
+      "type": "counting",
+      "topic": "Комбинации и разположения – претеглен сбор за мъдри редици",
+      "problemTypes": [
+        "D2",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Една редица \\(a_1,a_2,\\ldots,a_{1000}\\) от естествени числа ще наричаме мъдра, ако \\(a_i\\in\\{1,2,3,4\\}\\) за всяко \\(i=1,2,\\ldots,1000\\) и \\(\\sum_{i=1}^{1000}a_i=2024\\). За всяка мъдра редица на дъската е записано числото \\(3^X\\), където X е общият брой на двойките и тройките в редицата. Колко е сборът на всички записани числа?",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(\\binom{3000}{1024}\\)",
+      "solution": "За всяко място от редицата избираме член от \\(x+3x^2+3x^3+x^4=x(1+x)^3\\). Степента отчита сумата, а коефициентът дава теглото. Търсим коефициента пред \\(x^{2024}\\) в \\(x^{1000}(1+x)^{3000}\\), който е \\(\\binom{3000}{1024}\\)."
+    },
+    {
+      "id": "SOM-2024-MAIN-C-03",
+      "title": "Смяна на ориентацията на един триъгълник",
+      "type": "geometry",
+      "topic": "Координати и вектори – смяна на ориентацията на един триъгълник",
+      "problemTypes": [
+        "C7",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички естествени числа n ≥ 3, за които съществуват n точки в равнината, никои три от които не лежат на една права, които могат да бъдат номерирани с числата от 1 до n по два различни начина така, че да е изпълнено следното условие: за всяка тройка {i, j, k}, 1 ≤ i < j < k ≤ n, триъгълникът ijk в едната номерация има същата ориентация като триъгълника ijk в другата ориентация, освен за {i, j, k} = {1, 2, 3}, където ориентациите на двата триъгълника са противоположни.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Всички нечетни n ≥ 3.",
+      "solution": "При размяна на два номера n − 2 тройки съдържат и двата номера и обръщат ориентацията си. Тройките с точно един от номерата образуват двойки и дават четен брой промени. Следователно за четно n всяка поредица от размени променя четен брой ориентации. За n = 3 разменяме два номера. За нечетно n ≥ 5 вземаме правилен (n − 1)-ъгълник. Два противоположни върха са 2 и 3. Номерираме останалите от 4 до n по реда на обхождането от 2. Поставяме 1 в триъгълника с върхове центъра O, 2 и 4, достатъчно близо до O и извън диагоналите. Завъртаме номерацията на многоъгълника с една позиция в посоката от 2 към 4. За тройките с 1 и два непротивоположни върха положението спрямо хордата остава като при O. От диаметрите само този с номера 2 и 3 сменя страната си спрямо точка 1. Всички тройки от върхове запазват ориентацията си."
+    },
+    {
+      "id": "SOM-2024-MAIN-G-01",
+      "title": "Постоянно отношение във вписан петоъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – постоянно отношение във вписан петоъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Петоъгълник \\(ABCDE\\) е вписан в окръжност, като \\(\\angle ABE=\\angle BEC=\\angle ECD=\\varphi\\). Нека \\(P\\) е произволна точка върху отсечката \\(DC\\). Отсечката \\(AP\\) пресича отсечките \\(BE\\) и \\(CE\\) съответно в точки \\(R\\) и \\(Q\\). Точка \\(T\\) върху отсечката \\(BE\\) е между точките \\(E\\) и \\(R\\), като \\(\\angle TPA=\\varphi\\). Ако отсечката \\(TP\\) пресича \\(CE\\) в точка \\(S\\), да се докаже, че отношението \\(\\frac{SQ}{TR}\\) не зависи от избора на точка \\(P\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(\\frac{SQ}{TR}=\\frac{AC}{CE}\\).",
+      "solution": "Нека върховете са в положителна посока. Дъгите \\(AE,BC,DE\\) са по \\(2\\varphi\\). Следователно \\(BE\\parallel CD\\), а насочените ъгли от \\(BE\\) към \\(CE\\) и от \\(CE\\) към \\(AC\\) са по \\(\\varphi\\) по модул \\(180^\\circ\\). Означаваме с \\(s(u,v)\\) абсолютната стойност на синуса на ъгъла между правите \\(u,v\\). Понеже \\(PT\\) се получава от \\(PA\\) със завъртане на \\(-\\varphi\\) около \\(P\\), имаме \\(s(PT,BE)=s(AP,CE)\\) и \\(s(PT,CE)=s(AP,AC)\\).\n\nПо синусовата теорема в \\(PQS\\) и \\(PRT\\) получаваме \\(\\frac{SQ}{TR}=\\frac{PQ}{PR}\\frac{s(AP,CE)}{s(AP,AC)}\\). Тук \\(PQ\\cdot s(AP,CE)=PC\\sin\\varphi\\) е разстоянието от \\(P\\) до \\(CE\\), а \\(PR\\cdot s(AP,BE)=CE\\sin\\varphi\\) е разстоянието между успоредните \\(BE\\) и \\(CD\\). Затова \\(\\frac{SQ}{TR}=\\frac{PC}{CE}\\frac{\\sin\\angle APC}{\\sin\\angle PAC}=\\frac{AC}{CE}\\)."
+    },
+    {
+      "id": "SOM-2024-MAIN-G-02",
+      "title": "Обща права през две пресечни точки и центъра на успоредник",
+      "type": "geometry",
+      "topic": "Планиметрия – обща права през две пресечни точки и центъра на успоредник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е успоредник \\(ABCD\\) и произволна вътрешна точка \\(X\\) за него. Нека \\(P\\) е втората пресечна точка на описаните окръжности за \\(\\triangle ABX\\) и \\(\\triangle CDX\\), а \\(Q\\) е втората пресечна точка на описаните окръжности за \\(\\triangle ADX\\) и \\(\\triangle BCX\\). Предполагаме, че точките \\(X,P\\) и \\(Q\\) са различни. Да се докаже, че правите \\(AC,BD\\) и \\(PQ\\) се пресичат в една точка.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(PQ\\) минава през центъра \\(O=AC\\cap BD\\) на успоредника.",
+      "solution": "Вземаме за начало \\(O\\) и базис \\(\\overrightarrow{OA},\\overrightarrow{OB}\\). Нека \\(X=(p,q)\\), а квадратът на дължината на вектора \\((x,y)\\) е \\(N(x,y)=ux^2+2rxy+vy^2\\). Поставяме \\(w=N(p,q)\\), \\(s=p+q\\), \\(t=up+vq\\), \\(H=(w-st)/(1-s^2)\\) и \\(J=t-Hs\\). Знаменателят е положителен, защото \\(X\\) е вътрешна.\n\nТочките \\(X,P\\) удовлетворяват системата \\(N(x,y)=H+J(x+y)\\) и \\(ux+vy=J+H(x+y)\\). Наистина, като извадим лявата и дясната страна на второто равенство от съответните страни на първото, получаваме уравнение на окръжността през \\(A,B,X\\). Събирането им дава окръжността през \\(C,D,X\\).\n\nНека \\(L=(u-H)x+(v-H)y\\). За общите точки \\(L=J\\), така че посоките \\(OX,OP\\) удовлетворяват хомогенното квадратно уравнение \\(J^2N(x,y)-HL^2-J^2(x+y)L=0\\). Коефициентите на \\(x^2\\) и \\(y^2\\) са \\(H(J^2-(u-H)^2)\\) и \\(H(J^2-(v-H)^2)\\). От определенията чрез разлагане на разлика на квадрати получаваме \\((1-s^2)(J^2-(u-H)^2)=(u-v)^2q^2-(u-w)^2\\) и аналогично \\((1-s^2)(J^2-(v-H)^2)=(u-v)^2p^2-(v-w)^2\\).\n\nПо Виет произведението на наклоните \\(y/x\\) на \\(OX,OP\\) е отношението на тези два коефициента. При размяна на \\(B,D\\) сменяме втория базисен вектор с противоположния, т.е. \\(q\\) става \\(-q\\), а \\(u,v,w\\) се запазват. Отношението не се променя. Двата наклона сменят знаците си при връщане към първоначалния базис, затова произведението за \\(OX,OQ\\) е същото. Така \\(OP\\) и \\(OQ\\) съвпадат. Изключителните положения с нулеви знаменатели или съвпадащи посоки следват по непрекъснатост от общия случай при дадените различни пресечни точки."
+    },
+    {
+      "id": "SOM-2024-MAIN-G-03",
+      "title": "Условие за перпендикулярност в конфигурация с вписан четириъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – условие за перпендикулярност в конфигурация с вписан четириъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(ABCD\\) е вписан четириъгълник. Правите \\(DA\\) и \\(BC\\) се пресичат в \\(E\\), а правите \\(AB\\) и \\(CD\\) се пресичат в \\(F\\). Да приемем, че \\(A,E\\) и \\(F\\) лежат от една и съща страна на \\(BD\\). Нека \\(P\\) от страната \\(DA\\) е такава, че \\(\\angle CPD=\\angle CBP\\), а \\(Q\\) от страната \\(CD\\) такава, че \\(\\angle DQA=\\angle QBA\\). Нека \\(AC\\) и \\(PQ\\) се пресичат в \\(X\\). Да се докаже, че ако \\(EX=EP\\), то \\(EF\\perp AC\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(EF\\perp AC\\).",
+      "solution": "Нека \\(u=DP/PA\\) и \\(v=DQ/QC\\). Понеже \\(\\angle PBA=\\angle PCD\\) и \\(\\angle DBP=\\angle CPD-\\angle CAD\\), по синусовата теорема получаваме \\(\\sin\\angle PBA=DP\\sin\\angle ADC/CP\\) и \\(\\sin\\angle DBP=CD\\cdot PA\\sin\\angle ADC/(AC\\cdot CP)\\). Тогава \\(u=\\frac{BD\\sin\\angle DBP}{BA\\sin\\angle PBA}\\), т.е. \\(u^2=\\frac{BD\\cdot CD}{AB\\cdot AC}\\). Аналогично \\(v^2=\\frac{BD\\cdot AD}{BC\\cdot AC}\\). От сечението на \\(PQ\\) с \\(AC\\) по Менелай следва \\(X=(tA-C)/(t-1)\\) във векторен запис, където \\(t=u/v\\).\n\nВземаме \\(E\\) за начало и \\(EA=1\\). Точките са подредени \\(E,A,D\\) и \\(E,B,C\\). Нека \\(EB=b\\), \\(EC=c\\), \\(ED=d=bc\\) по степен на точка. От подобните триъгълници получаваме \\(BD=b\\cdot AC\\) и \\(CD=c\\cdot AB\\). Така \\(u=\\sqrt d\\), \\(EP=1+(d-1)/(1+\\sqrt d)=\\sqrt d\\) и \\(t^2=c(c-b)/(d-1)\\).\n\nОзначаваме \\(h=\\cos\\angle AEC\\). Условието \\(EX^2=EP^2\\) дава \\(t^2-2tch+c^2=d(t-1)^2\\). Понеже \\((d-1)t^2=c^2-d\\), остава \\(ch=d\\), т.е. \\(h=b\\). Следователно \\(B\\) е ортогоналната проекция на \\(A\\) върху \\(EC\\). От \\(\\angle ABC=90^\\circ\\) следва \\(\\angle ADC=90^\\circ\\). Така \\(F=AB\\cap CD\\) е ортоцентърът на \\(\\triangle EAC\\), откъдето \\(EF\\perp AC\\)."
+    },
+    {
+      "id": "SOM-2024-MAIN-NT-01",
+      "title": "Сбор на два точни квадрата",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – сбор на два точни квадрата",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Естествените числа a, b, c, които не са задължително различни, са такива, че a + bc, b + ca и c + ab са точни квадрати. Да се докаже, че a²(b + c) + b²(c + a) + c²(a + b) + 2abc може да се запише като сума на два точни квадрата.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Изразът е сума на два точни квадрата.",
+      "solution": "Полагаме x² = a + bc, y² = b + ca и z² = c + ab. Изразът е (a + b)(b + c)(c + a). По теоремата за сумата от два квадрата е достатъчно всеки прост делител p ≡ 3 (mod 4) да участва с четен показател. Нека p дели a + b. От x² + y² = (a + b)(c + 1) следва, че p дели и x, и y. Ако c ≡ −1 (mod p), то 0 ≡ x² ≡ a − b (mod p), откъдето p дели и a, и b. Тогава z² ≡ −1 (mod p), което е невъзможно. Следователно p не дели c + 1 и показателят му в a + b е равен на този в x² + y², който е четен. Аналогично за другите две суми."
+    },
+    {
+      "id": "SOM-2024-MAIN-NT-02",
+      "title": "Полином и общ прост делител на два израза",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – полином и общ прост делител на два израза",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички полиноми P(x) с цели коефициенти, такива че за всяко естествено число n > 2024 стойността на P(n) е положителна, а числата nⁿ + 2ⁿ и 2^P(n) + 1 не са взаимно прости.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Такъв полином не съществува.",
+      "solution": "Полагаме n = 2ᵏ, k > 10. Числата 2^((k − 1)2ᵏ) + 1 и 2^P(2ᵏ) + 1 трябва да имат общ нечетен прост делител p. Ако p дели 2ᵘ + 1, то редът на 2 по модул p дели 2u, но не дели u. Затова показателят на 2 в този ред е с единица по-голям от ν₂(u). Прилагането към двата израза дава ν₂(P(2ᵏ)) = k + ν₂(k − 1). Записваме P(x) = xˢQ(x) с Q(0) ≠ 0. За k > ν₂(Q(0)) лявата страна е sk + ν₂(Q(0)). Четните k налагат s = 1 и ν₂(Q(0)) = 0, а за нечетните k получаваме противоречие."
+    },
+    {
+      "id": "SOM-2024-MAIN-NT-03",
+      "title": "Делимост при повдигане на степен",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – делимост при повдигане на степен",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че за всяко естествено число N съществува двойка естествени числа (a, b), за които b > a > N, a − 1 ∣ b − 1, но aⁿ − 1 не дели bⁿ − 1 за никое естествено n > 1.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Подходящи са a = (3l² + 10)/11 и b = 3l² за l > 11N с l ≡ 2 (mod 22).",
+      "solution": "За такова l числото a е четно, b > a > N и b − 1 = 11(a − 1). Също a ≡ 2 (mod 3). Ако aⁿ − 1 дели bⁿ − 1 за n > 1, то n е нечетно, иначе 3 дели aⁿ − 1, но не и bⁿ − 1. Числото aⁿ − 1 е сравнимо с 3 по модул 4, затова има нечетен брой прости множители, сравними с 3 по модул 4, броени с кратностите. За всеки прост делител p на aⁿ − 1 имаме bⁿ ≡ 1 (mod p), а n е нечетно. Значи b = 3l² е квадратен остатък и 3 също е квадратен остатък по модул p. По квадратичната реципрочност p ≡ 2 (mod 3) при p ≡ 3 (mod 4), а p ≡ 1 (mod 3) при p ≡ 1 (mod 4). Следователно aⁿ − 1 ≡ 2 (mod 3), което противоречи на a ≡ 2 (mod 3) за нечетно n."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "SOM-2024-MAIN-A-01",
+      "paperId": "SOM-2024-MAIN-A",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c28e5d531550cc0aa5b0538ab01517da22b4d1f0392654b93283f16f1562ccac"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ac8076a3f84d2f55776cb6bd971c399e6e849109fb0de37de1f52a46cb5509cf"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2024-MAIN-A-02",
+      "paperId": "SOM-2024-MAIN-A",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c28e5d531550cc0aa5b0538ab01517da22b4d1f0392654b93283f16f1562ccac"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ac8076a3f84d2f55776cb6bd971c399e6e849109fb0de37de1f52a46cb5509cf"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2024-MAIN-A-03",
+      "paperId": "SOM-2024-MAIN-A",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c28e5d531550cc0aa5b0538ab01517da22b4d1f0392654b93283f16f1562ccac"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ac8076a3f84d2f55776cb6bd971c399e6e849109fb0de37de1f52a46cb5509cf"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2024-MAIN-C-01",
+      "paperId": "SOM-2024-MAIN-C",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5746f02fe0c1b44fc3db22d8356f95f96a0c27f8dd98e579dd94a7308ea51e1a"
+        },
+        {
+          "label": "Решение и оценяване, 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "768644fe671d62e2e20a6d31fdcd6af7f62825bb9e6f461720192a41a8184da1"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2024-MAIN-C-02",
+      "paperId": "SOM-2024-MAIN-C",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5746f02fe0c1b44fc3db22d8356f95f96a0c27f8dd98e579dd94a7308ea51e1a"
+        },
+        {
+          "label": "Решение и оценяване, 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "768644fe671d62e2e20a6d31fdcd6af7f62825bb9e6f461720192a41a8184da1"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2024-MAIN-C-03",
+      "paperId": "SOM-2024-MAIN-C",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5746f02fe0c1b44fc3db22d8356f95f96a0c27f8dd98e579dd94a7308ea51e1a"
+        },
+        {
+          "label": "Решение и оценяване, 3, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%9A%D0%BE%D0%BC%D0%B1%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "768644fe671d62e2e20a6d31fdcd6af7f62825bb9e6f461720192a41a8184da1"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2024-MAIN-G-01",
+      "paperId": "SOM-2024-MAIN-G",
+      "position": "1",
+      "number": "G1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 1, G1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25a8c71eba6268bc0b065f32bc7941103efa282438719d4be378deb86dac16ad"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2024-MAIN-G-02",
+      "paperId": "SOM-2024-MAIN-G",
+      "position": "2",
+      "number": "G2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 2, G2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25a8c71eba6268bc0b065f32bc7941103efa282438719d4be378deb86dac16ad"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2024-MAIN-G-03",
+      "paperId": "SOM-2024-MAIN-G",
+      "position": "3",
+      "number": "G3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 3, G3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%93%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25a8c71eba6268bc0b065f32bc7941103efa282438719d4be378deb86dac16ad"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2024-MAIN-NT-01",
+      "paperId": "SOM-2024-MAIN-NT",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dd224f2b4d4d8be12aae95373341924b21f698abf3262c17bf28edc6e3c930dc"
+        },
+        {
+          "label": "Решение и оценяване, 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b0dda217f51fdeb921d53185726050ffec7605425d25bf9c6fc612c93da98b35"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2024-MAIN-NT-02",
+      "paperId": "SOM-2024-MAIN-NT",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dd224f2b4d4d8be12aae95373341924b21f698abf3262c17bf28edc6e3c930dc"
+        },
+        {
+          "label": "Решение и оценяване, 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b0dda217f51fdeb921d53185726050ffec7605425d25bf9c6fc612c93da98b35"
+        }
+      ]
+    },
+    {
+      "problemId": "SOM-2024-MAIN-NT-03",
+      "paperId": "SOM-2024-MAIN-NT",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "dd224f2b4d4d8be12aae95373341924b21f698abf3262c17bf28edc6e3c930dc"
+        },
+        {
+          "label": "Решение и оценяване, 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/SOM/All/2024/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D0%B0/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b0dda217f51fdeb921d53185726050ffec7605425d25bf9c6fc612c93da98b35"
+        }
+      ]
+    }
+  ]
+}
