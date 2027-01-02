@@ -84,9 +84,6 @@ The [review queue](tracking.json) contains 660 papers and 6,095 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
-- PIT · 2019 · MAIN · <https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs>
-- PIT · 2018 · MAIN · <https://klasirane.com/api/competitions/PIT/All/2018/4%20%D0%BA%D0%BB/probs>
-- PIT · 2017 · MAIN · <https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs>
 
 ## Hosts awaiting approval
 

@@ -1,0 +1,812 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "PIT",
+  "year": 2017,
+  "problems": [
+    {
+      "id": "PIT-2017-MAIN-4-01",
+      "title": "Сбор на две произведения",
+      "type": "arithmetic",
+      "topic": "Пресмятане и сравняване – сбор на две произведения",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": false,
+      "statement": "Стойността на израза 235 · 20 + 8 · 2350 е:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "23 500",
+      "choices": [
+        {
+          "label": "А",
+          "text": "4700"
+        },
+        {
+          "label": "Б",
+          "text": "18 800"
+        },
+        {
+          "label": "В",
+          "text": "22 500"
+        },
+        {
+          "label": "Г",
+          "text": "23 500"
+        }
+      ],
+      "correctChoice": "Г",
+      "solution": "Пресмятаме 235 · 20 = 4700 и 8 · 2350 = 18 800. Сборът е 4700 + 18 800 = 23 500."
+    },
+    {
+      "id": "PIT-2017-MAIN-4-03",
+      "title": "Сравняване на мерни единици",
+      "type": "measurement",
+      "topic": "Пресмятане и сравняване – сравняване на мерни единици",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": false,
+      "statement": "Открийте грешното сравнение.",
+      "responseType": "choice",
+      "images": [],
+      "answer": "2 килограма и 30 грама > 2200 грама",
+      "choices": [
+        {
+          "label": "А",
+          "text": "3 часа < 300 минути"
+        },
+        {
+          "label": "Б",
+          "text": "3 метра и 2 дециметра = 320 сантиметра"
+        },
+        {
+          "label": "В",
+          "text": "2 килограма и 30 грама > 2200 грама"
+        },
+        {
+          "label": "Г",
+          "text": "1840 стотинки = 18 лева и 40 стотинки"
+        }
+      ],
+      "correctChoice": "В",
+      "solution": "Два килограма и 30 грама са 2000 + 30 = 2030 грама. Това е по-малко от 2200 грама. Останалите сравнения са верни, защото 3 часа са 180 минути, 3 метра и 2 дециметра са 320 сантиметра, а 1840 стотинки са 18 лева и 40 стотинки."
+    },
+    {
+      "id": "PIT-2017-MAIN-4-04",
+      "title": "Съседни числа с различни цифри",
+      "type": "extrema",
+      "topic": "Цифри и разряди – съседни числа с различни цифри",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Числото A е най-голямото с различни цифри и по-малко от 201 700, а B е най-малкото число с различни цифри и по-голямо от 201 700. Разликата B − A е равна на:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "36",
+      "choices": [
+        {
+          "label": "А",
+          "text": "2"
+        },
+        {
+          "label": "Б",
+          "text": "36"
+        },
+        {
+          "label": "В",
+          "text": "46"
+        },
+        {
+          "label": "Г",
+          "text": "136"
+        }
+      ],
+      "correctChoice": "Б",
+      "solution": "Под 201 700 запазваме първите три цифри, избираме 6 за стотици и завършваме с най-големите останали цифри 9 и 8. Получаваме A = 201 698. Над 201 700 запазваме 2017 и дописваме най-малките неизползвани цифри 3 и 4. Така B = 201 734 и B − A = 36."
+    },
+    {
+      "id": "PIT-2017-MAIN-4-05",
+      "title": "Обиколка на два квадрата и триъгълник",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – обиколка на два квадрата и триъгълник",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Фигурата на чертежа е образувана от два квадрата и равностранен триъгълник. Лицето на единия квадрат е 36 кв. см, а страната му е два пъти по-малка от страната на другия квадрат. Намерете обиколката на фигурата.",
+      "responseType": "choice",
+      "images": [
+        {
+          "assetId": "PIT-2017-MAIN-4-05.png",
+          "role": "question",
+          "width": 358,
+          "height": 242,
+          "alt": "Два квадрата с различни страни, долепени един до друг по част от страна на по-големия. По една страна от всеки квадрат образува страна на равностранен триъгълник."
+        }
+      ],
+      "answer": "78",
+      "choices": [
+        {
+          "label": "А",
+          "text": "78"
+        },
+        {
+          "label": "Б",
+          "text": "72"
+        },
+        {
+          "label": "В",
+          "text": "56"
+        },
+        {
+          "label": "Г",
+          "text": "44"
+        }
+      ],
+      "correctChoice": "А",
+      "solution": "Страната на малкия квадрат е 6 см, защото 6 · 6 = 36. Големият има страна 12 см, а равностранният триъгълник има страна 6 + 12 = 18 см. От големия квадрат отвън остават две цели страни и част от трета с дължина 12 − 6 = 6 см. От малкия квадрат и триъгълника остават по две страни. Обиколката е 2 · 12 + 6 + 2 · 6 + 2 · 18 = 78 см."
+    },
+    {
+      "id": "PIT-2017-MAIN-4-06",
+      "title": "Места в киносалона",
+      "type": "counting",
+      "topic": "Пресмятане и сравняване – места в киносалона",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": true,
+      "statement": "В киносалон на всеки ред има по равен брой столове. Пред Петър има 11 реда, а зад него 6 реда. Кое от посочените произведения изразява броя на всички места в салона, ако на реда на Петър има по 6 места и от двете му страни?",
+      "responseType": "choice",
+      "images": [],
+      "answer": "18 · 13",
+      "choices": [
+        {
+          "label": "А",
+          "text": "17 · 12"
+        },
+        {
+          "label": "Б",
+          "text": "17 · 13"
+        },
+        {
+          "label": "В",
+          "text": "18 · 12"
+        },
+        {
+          "label": "Г",
+          "text": "18 · 13"
+        }
+      ],
+      "correctChoice": "Г",
+      "solution": "Заедно с реда на Петър редовете са 11 + 1 + 6 = 18. На всеки ред има 6 + 1 + 6 = 13 места. Общият брой се изразява с произведението 18 · 13."
+    },
+    {
+      "id": "PIT-2017-MAIN-4-07",
+      "title": "Лице на лист със затъмнена част",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – лице на лист със затъмнена част",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Правоъгълният лист на чертежа е разделен на еднакви квадрати със страна 2 см. Ако затъмнената част е с лице три пъти по-малко от лицето на останалата част, намерете лицето на листа в квадратни сантиметри.",
+      "responseType": "choice",
+      "images": [
+        {
+          "assetId": "PIT-2017-MAIN-4-07.png",
+          "role": "question",
+          "width": 415,
+          "height": 222,
+          "alt": "Правоъгълен лист на квадратна мрежа с 8 реда. Вляво от тъмната ивица има 4 колони бели квадрати, а вдясно има 8."
+        }
+      ],
+      "answer": "512 кв. см",
+      "choices": [
+        {
+          "label": "А",
+          "text": "96 кв. см"
+        },
+        {
+          "label": "Б",
+          "text": "128 кв. см."
+        },
+        {
+          "label": "В",
+          "text": "256 кв. см"
+        },
+        {
+          "label": "Г",
+          "text": "512 кв. см"
+        }
+      ],
+      "correctChoice": "Г",
+      "solution": "В осемте реда има по 4 бели квадрата вляво и по 8 вдясно. Лицето на бялата част е 8 · (4 + 8) · 2 · 2 = 384 кв. см. Затъмнената част има лице 384 : 3 = 128 кв. см. Лицето на целия лист е 384 + 128 = 512 кв. см."
+    },
+    {
+      "id": "PIT-2017-MAIN-4-08",
+      "title": "Поправка на сбор",
+      "type": "arithmetic",
+      "topic": "Цифри и разряди – поправка на сбор",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": true,
+      "statement": "Ева не внимавала, когато събирала няколко естествени числа и в едно от числата разчела 7 вместо 1 в единиците, а в друго от числата – 0 вместо 9 в десетиците. Получила 2991. Кой е верният сбор?",
+      "responseType": "choice",
+      "images": [],
+      "answer": "3075",
+      "choices": [
+        {
+          "label": "А",
+          "text": "2975"
+        },
+        {
+          "label": "Б",
+          "text": "3074"
+        },
+        {
+          "label": "В",
+          "text": "3075"
+        },
+        {
+          "label": "Г",
+          "text": "3087"
+        }
+      ],
+      "correctChoice": "В",
+      "solution": "Заради първата грешка сборът е увеличен със 7 − 1 = 6. Заради втората е намален с 9 десетици, или 90. Поправеният сбор е 2991 − 6 + 90 = 3075."
+    },
+    {
+      "id": "PIT-2017-MAIN-4-09",
+      "title": "Цена на кутия с балони",
+      "type": "measurement",
+      "topic": "Пресмятане и сравняване – цена на кутия с балони",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": true,
+      "statement": "Сини и червени балони се продават на една и съща цена. Сините са в кутия по 20 броя, а червените са в кутия по 12 броя. Кутията със сини балони струва с 6 лв. и 72 ст. повече от кутията с червени. Колко струва кутията с червени балони?",
+      "responseType": "choice",
+      "images": [],
+      "answer": "10 лв. 8 ст.",
+      "choices": [
+        {
+          "label": "А",
+          "text": "10 лв. 8 ст."
+        },
+        {
+          "label": "Б",
+          "text": "14 лв. 12 ст."
+        },
+        {
+          "label": "В",
+          "text": "20 лв. 16 ст."
+        },
+        {
+          "label": "Г",
+          "text": "40 лв. 32 ст."
+        }
+      ],
+      "correctChoice": "А",
+      "solution": "Разликата от 672 ст. е цената на 20 − 12 = 8 балона. Един балон струва 672 : 8 = 84 ст. Червените струват 12 · 84 = 1008 ст. = 10 лв. 8 ст."
+    },
+    {
+      "id": "PIT-2017-MAIN-4-10",
+      "title": "Пакети с шоколади",
+      "type": "arithmetic",
+      "topic": "Пресмятане и сравняване – пакети с шоколади",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": true,
+      "statement": "В една фабрика за шоколад първия ден произвели 3000 шоколада, втория ден – с 324 шоколада повече от първия, а през третия – със 162 шоколада по-малко от първия ден. В колко пакета могат да се подредят произведените общо през трите дни шоколади, ако един пакет съдържа 18 шоколада?",
+      "responseType": "choice",
+      "images": [],
+      "answer": "509",
+      "choices": [
+        {
+          "label": "А",
+          "text": "509"
+        },
+        {
+          "label": "Б",
+          "text": "513"
+        },
+        {
+          "label": "В",
+          "text": "527"
+        },
+        {
+          "label": "Г",
+          "text": "558"
+        }
+      ],
+      "correctChoice": "А",
+      "solution": "През втория ден са произведени 3000 + 324 = 3324 шоколада, а през третия 3000 − 162 = 2838. За трите дни са произведени 3000 + 3324 + 2838 = 9162 шоколада. Броят на пакетите е 9162 : 18 = 509."
+    },
+    {
+      "id": "PIT-2017-MAIN-4-11",
+      "title": "Трицифрени четни числа",
+      "type": "counting",
+      "topic": "Цифри и разряди – трицифрени четни числа",
+      "problemTypes": [
+        "A2",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "Намерете колко трицифрени четни числа с различни цифри могат да се напишат с цифрите 2, 0, 1, 7.",
+      "responseType": "written",
+      "images": [],
+      "answer": "10",
+      "solution": "При последна цифра 0 имаме 3 избора за стотиците и 2 за десетиците, или 6 числа. При последна цифра 2 стотиците могат да са 1 или 7, а за десетиците пак остават 2 избора. Така получаваме още 4 числа, общо 10."
+    },
+    {
+      "id": "PIT-2017-MAIN-4-12",
+      "title": "Намислено число",
+      "type": "arithmetic",
+      "topic": "Числови вериги – намислено число",
+      "problemTypes": [
+        "A4"
+      ],
+      "isWordProblem": true,
+      "statement": "Намислих число. Намалих го с 222. Получената разлика увеличих 17 пъти. Полученото произведение намалих 12 пъти и полученото частно намалих с 21. Получих 591. Кое число си намислих?",
+      "responseType": "written",
+      "images": [],
+      "answer": "654",
+      "solution": "Извършваме обратните действия от последното към първото. Получаваме 591 + 21 = 612, после 612 · 12 = 7344, след това 7344 : 17 = 432 и накрая 432 + 222 = 654."
+    },
+    {
+      "id": "PIT-2017-MAIN-4-13",
+      "title": "Тенис среща с прекъсване",
+      "type": "time",
+      "topic": "Пресмятане и сравняване – тенис среща с прекъсване",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": true,
+      "statement": "Гришо и Тишо започнали в 14:10 часа да играят тенис. В 14:48 часа завалял дъжд и съдията прекъснал срещата за половин час. След подновяването играли два пъти повече минути, отколкото преди прекъсването. В колко часа е приключила срещата?",
+      "responseType": "written",
+      "images": [],
+      "answer": "16:34 ч.",
+      "solution": "До прекъсването са играли 48 − 10 = 38 минути. Подновили са играта в 15:18 ч. и са играли още 2 · 38 = 76 минути, т.е. 1 час и 16 минути. Срещата е приключила в 16:34 ч."
+    },
+    {
+      "id": "PIT-2017-MAIN-4-14",
+      "title": "Членове на клуб „Зимни спортове“",
+      "type": "counting",
+      "topic": "Логически изводи – членове на клуб „Зимни спортове“",
+      "problemTypes": [
+        "B4"
+      ],
+      "isWordProblem": true,
+      "statement": "В клуб „Зимни спортове“ членуват 24 ученици – всеки от тях кара ски, или сноуборд или и двете. 17 ученици карат ски, а 15 – сноуборд. Колко ученици карат само ски?",
+      "responseType": "written",
+      "images": [],
+      "answer": "9",
+      "solution": "Всички ученици, които не карат сноуборд, карат само ски. Те са 24 − 15 = 9."
+    },
+    {
+      "id": "PIT-2017-MAIN-4-15",
+      "title": "Събиране с еднакви букви",
+      "type": "arithmetic",
+      "topic": "Скрити числа и везни – събиране с еднакви букви",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": false,
+      "statement": "В ребуса еднаквите букви съответстват на еднакви цифри. Намерете сбора A + B + C + D.\n\nABE + ACE + ADE = 2017",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "PIT-2017-MAIN-4-15.png",
+          "role": "question",
+          "width": 145,
+          "height": 183,
+          "alt": "Събиране на три числа в колона. Събираемите са ABE, ACE и ADE, а сборът е 2017."
+        }
+      ],
+      "answer": "25",
+      "solution": "Сборът на трите единици E завършва на 7 и не е по-голям от 27. Единствено 27 от числата 7, 17 и 27 се дели на 3. Следователно E = 9 и пренасяме 2 десетици. В стотиците трите цифри A заедно с преноса от десетиците дават 20. Преносът е най-много 2, затова A = 6 и преносът е 2. Получаваме B + C + D + 2 = 21 и търсеният сбор е 6 + 19 = 25."
+    },
+    {
+      "id": "PIT-2017-MAIN-4-16",
+      "title": "Връщане с моторна лодка",
+      "type": "time",
+      "topic": "Маршрути – връщане с моторна лодка",
+      "problemTypes": [
+        "D1"
+      ],
+      "isWordProblem": true,
+      "statement": "Томи и Роди тренират гребане. Те изминали 12 км по течението на реката за един час и половина. Когато започнали да гребат със същата сила, но срещу течението, установили, че лодката им стои неподвижно спрямо брега. Уморени, за да се приберат по-бързо, те се качили на моторна лодка, чиято скорост в спокойна вода е 28 км/ч. За колко време са се върнали обратно?",
+      "responseType": "written",
+      "images": [],
+      "answer": "30 минути",
+      "solution": "За три половин часа гребците изминават 12 км по течението, т.е. по 4 км за половин час или 8 км за час. Щом срещу течението лодката стои на място, скоростта на течението е равна на скоростта на гребците в спокойна вода. По течението двете скорости се събират и всяка е 8 : 2 = 4 км/ч. Моторната лодка се връща със скорост 28 − 4 = 24 км/ч, затова изминава 12 км за половин час."
+    },
+    {
+      "id": "PIT-2017-MAIN-4-17",
+      "title": "Верижка от правоъгълници и квадрати",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – верижка от правоъгълници и квадрати",
+      "problemTypes": [
+        "C2",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е правоъгълник с обиколка 24 см. Върху всяка от страните му вън от него са построени квадрати.\nа) Намерете обиколката на получената фигура.\nб) Няколко еднакви фигури са долепени една до друга във верижка, без да се препокриват. Ако размерите на началния правоъгълник са две последователни нечетни числа и дължината на верижката е 2 м и 4 см, то намерете нейната обиколка.\nв) Ако решим да оцветим верижка, съставена от 2017 фигури, като редуваме последователно жълт, зелен, син и червен цвят, то в какъв цвят ще е оцветена последната по ред фигура? Обосновете своя отговор.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "PIT-2017-MAIN-4-17.png",
+          "role": "question",
+          "width": 425,
+          "height": 266,
+          "alt": "Правоъгълник и фигурата, получена с построяване на квадрат върху всяка от четирите му страни."
+        },
+        {
+          "assetId": "PIT-2017-MAIN-4-17-2.png",
+          "role": "question",
+          "width": 798,
+          "height": 268,
+          "alt": "Верижка с дължина 2 м 4 см. Съседни фигури са долепени по една страна на малките квадрати."
+        }
+      ],
+      "answer": "а) 72 см. б) 754 см. в) Жълт.",
+      "solution": "а) Всяка страна на правоъгълника е заменена по контура с три равни на нея страни на квадрат. Обиколката е 3 · 24 = 72 см.\nб) Двете различни страни имат сбор 24 : 2 = 12 см и разлика 2 см, значи са 5 и 7 см. Една фигура е широка 5 + 7 + 5 = 17 см. В дължината 204 см има 204 : 17 = 12 фигури. На всяко от 11-те съединения две страни по 5 см остават вътрешни. Обиколката е 12 · 72 − 11 · 2 · 5 = 754 см.\nв) Четирите цвята се повтарят през 4 фигури. Понеже 2017 = 504 · 4 + 1, последната фигура е жълта като първата."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "PIT-2017-MAIN-4-01",
+      "paperId": "PIT-2017-MAIN-4",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4d91ccd492596fedcab6c6b7ded092d0a770204667eaf7b722eaeb49ff341e1a"
+        }
+      ]
+    },
+    {
+      "problemId": "MBG-2023-SEMI-4-10",
+      "paperId": "PIT-2017-MAIN-4",
+      "position": "2",
+      "number": "2",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4d91ccd492596fedcab6c6b7ded092d0a770204667eaf7b722eaeb49ff341e1a"
+        }
+      ],
+      "presentation": {
+        "statement": "Часовете на един часовник са изписани с римски цифри. Колко пъти е изписана римската цифра V?",
+        "responseType": "choice",
+        "images": [],
+        "answer": "5",
+        "choices": [
+          {
+            "label": "А",
+            "text": "4"
+          },
+          {
+            "label": "Б",
+            "text": "5"
+          },
+          {
+            "label": "В",
+            "text": "7"
+          },
+          {
+            "label": "Г",
+            "text": "10"
+          }
+        ],
+        "correctChoice": "Б",
+        "solution": "В числата от I до XII цифрата V се среща по веднъж в IV, V, VI, VII и VIII. Общо е изписана 5 пъти."
+      }
+    },
+    {
+      "problemId": "PIT-2017-MAIN-4-03",
+      "paperId": "PIT-2017-MAIN-4",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4d91ccd492596fedcab6c6b7ded092d0a770204667eaf7b722eaeb49ff341e1a"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2017-MAIN-4-04",
+      "paperId": "PIT-2017-MAIN-4",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4d91ccd492596fedcab6c6b7ded092d0a770204667eaf7b722eaeb49ff341e1a"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2017-MAIN-4-05",
+      "paperId": "PIT-2017-MAIN-4",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4d91ccd492596fedcab6c6b7ded092d0a770204667eaf7b722eaeb49ff341e1a"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2017-MAIN-4-06",
+      "paperId": "PIT-2017-MAIN-4",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 6, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4d91ccd492596fedcab6c6b7ded092d0a770204667eaf7b722eaeb49ff341e1a"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2017-MAIN-4-07",
+      "paperId": "PIT-2017-MAIN-4",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 7, № 7, с. 2",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4d91ccd492596fedcab6c6b7ded092d0a770204667eaf7b722eaeb49ff341e1a"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2017-MAIN-4-08",
+      "paperId": "PIT-2017-MAIN-4",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 8, № 8, с. 2",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4d91ccd492596fedcab6c6b7ded092d0a770204667eaf7b722eaeb49ff341e1a"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2017-MAIN-4-09",
+      "paperId": "PIT-2017-MAIN-4",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 9, № 9, с. 2",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4d91ccd492596fedcab6c6b7ded092d0a770204667eaf7b722eaeb49ff341e1a"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2017-MAIN-4-10",
+      "paperId": "PIT-2017-MAIN-4",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 10, № 10, с. 2",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4d91ccd492596fedcab6c6b7ded092d0a770204667eaf7b722eaeb49ff341e1a"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2017-MAIN-4-11",
+      "paperId": "PIT-2017-MAIN-4",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 11, № 11, с. 2",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4d91ccd492596fedcab6c6b7ded092d0a770204667eaf7b722eaeb49ff341e1a"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2017-MAIN-4-12",
+      "paperId": "PIT-2017-MAIN-4",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 12, № 12, с. 2",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4d91ccd492596fedcab6c6b7ded092d0a770204667eaf7b722eaeb49ff341e1a"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2017-MAIN-4-13",
+      "paperId": "PIT-2017-MAIN-4",
+      "position": "13",
+      "number": "13",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 13, № 13, с. 2",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4d91ccd492596fedcab6c6b7ded092d0a770204667eaf7b722eaeb49ff341e1a"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2017-MAIN-4-14",
+      "paperId": "PIT-2017-MAIN-4",
+      "position": "14",
+      "number": "14",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 14, № 14, с. 2",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4d91ccd492596fedcab6c6b7ded092d0a770204667eaf7b722eaeb49ff341e1a"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2017-MAIN-4-15",
+      "paperId": "PIT-2017-MAIN-4",
+      "position": "15",
+      "number": "15",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 15, № 15, с. 2",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4d91ccd492596fedcab6c6b7ded092d0a770204667eaf7b722eaeb49ff341e1a"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2017-MAIN-4-16",
+      "paperId": "PIT-2017-MAIN-4",
+      "position": "16",
+      "number": "16",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 16, № 16, с. 3",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4d91ccd492596fedcab6c6b7ded092d0a770204667eaf7b722eaeb49ff341e1a"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2017-MAIN-4-17",
+      "paperId": "PIT-2017-MAIN-4",
+      "position": "17",
+      "number": "17",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 17, № 17, с. 3",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2017/4%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4d91ccd492596fedcab6c6b7ded092d0a770204667eaf7b722eaeb49ff341e1a"
+        }
+      ]
+    }
+  ]
+}

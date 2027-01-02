@@ -1,0 +1,788 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "PIT",
+  "year": 2019,
+  "problems": [
+    {
+      "id": "PIT-2019-MAIN-4-01",
+      "title": "Израз с две произведения и деления",
+      "type": "arithmetic",
+      "topic": "Пресмятане и сравняване – израз с две произведения и деления",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": false,
+      "statement": "Стойността на израза (435 · 9) : 5 + (91 · 9) : 7 е:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "900",
+      "choices": [
+        {
+          "label": "А",
+          "text": "800"
+        },
+        {
+          "label": "Б",
+          "text": "850"
+        },
+        {
+          "label": "В",
+          "text": "900"
+        },
+        {
+          "label": "Г",
+          "text": "1000"
+        }
+      ],
+      "correctChoice": "В",
+      "solution": "Първото частно е (435 : 5) · 9 = 87 · 9 = 783, а второто е (91 : 7) · 9 = 13 · 9 = 117. Сборът е 783 + 117 = 900."
+    },
+    {
+      "id": "PIT-2019-MAIN-4-02",
+      "title": "Сравняване на дължини и маси",
+      "type": "measurement",
+      "topic": "Пресмятане и сравняване – сравняване на дължини и маси",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": false,
+      "statement": "Посочете вярното сравнение:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "3010 м > 3 км",
+      "choices": [
+        {
+          "label": "А",
+          "text": "20 дм > 201 см"
+        },
+        {
+          "label": "Б",
+          "text": "7 т > 8000 кг"
+        },
+        {
+          "label": "В",
+          "text": "3010 м > 3 км"
+        },
+        {
+          "label": "Г",
+          "text": "900 г > 1 кг"
+        }
+      ],
+      "correctChoice": "В",
+      "solution": "Преобразуваме в еднакви мерни единици. Имаме 20 дм = 200 см, 7 т = 7000 кг, 3 км = 3000 м и 1 кг = 1000 г. Вярно е само 3010 м > 3000 м."
+    },
+    {
+      "id": "PIT-2019-MAIN-4-03",
+      "title": "Дни за мътене на яйца",
+      "type": "time",
+      "topic": "Пресмятане и сравняване – дни за мътене на яйца",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": true,
+      "statement": "Врабчето мъти яйцата си за XIV дни, гугутката с VI дни повече, а патицата колкото врабчето и гугутката взети заедно. Колко дни мъти патицата?",
+      "responseType": "choice",
+      "images": [],
+      "answer": "XXXIV",
+      "choices": [
+        {
+          "label": "А",
+          "text": "XXX"
+        },
+        {
+          "label": "Б",
+          "text": "XXXIV"
+        },
+        {
+          "label": "В",
+          "text": "XL"
+        },
+        {
+          "label": "Г",
+          "text": "LX"
+        }
+      ],
+      "correctChoice": "Б",
+      "solution": "Врабчето мъти 14 дни, а гугутката 14 + 6 = 20 дни. Патицата мъти 14 + 20 = 34 дни, което с римски цифри е XXXIV."
+    },
+    {
+      "id": "PIT-2019-MAIN-4-04",
+      "title": "Квадрат с равностранни триъгълници",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – квадрат с равностранни триъгълници",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Лицето на квадрата в средата на фигурата е 64 кв. см., а триъгълниците долепени до него са равностранни. Колко сантиметра е обиколката на фигурата?",
+      "responseType": "choice",
+      "images": [
+        {
+          "assetId": "PIT-2019-MAIN-4-04.png",
+          "role": "question",
+          "width": 330,
+          "height": 322,
+          "alt": "Квадрат с по един равностранен триъгълник от външната страна на всяка негова страна. Страните на квадрата са пунктирни."
+        }
+      ],
+      "answer": "64 см",
+      "choices": [
+        {
+          "label": "А",
+          "text": "64 см"
+        },
+        {
+          "label": "Б",
+          "text": "80 см"
+        },
+        {
+          "label": "В",
+          "text": "96 см"
+        },
+        {
+          "label": "Г",
+          "text": "108 см"
+        }
+      ],
+      "correctChoice": "А",
+      "solution": "Страната на квадрата е 8 см, защото 8 · 8 = 64. Всеки от четирите равностранни триъгълника има по две външни страни от 8 см. Обиколката е 4 · 2 · 8 = 64 см."
+    },
+    {
+      "id": "PIT-2019-MAIN-4-05",
+      "title": "Маса на бонбон",
+      "type": "measurement",
+      "topic": "Пресмятане и сравняване – маса на бонбон",
+      "problemTypes": [
+        "A1"
+      ],
+      "isWordProblem": true,
+      "statement": "Кутия, пълна с 9 бонбона, тежи 432 грама. Колко грама тежи един бонбон, ако празната кутия тежи 72 грама, а пластмасовата форма, в която са поставени, тежи 36 грама?",
+      "responseType": "choice",
+      "images": [],
+      "answer": "36 грама",
+      "choices": [
+        {
+          "label": "А",
+          "text": "36 грама"
+        },
+        {
+          "label": "Б",
+          "text": "24 грама"
+        },
+        {
+          "label": "В",
+          "text": "21 грама"
+        },
+        {
+          "label": "Г",
+          "text": "18 грама"
+        }
+      ],
+      "correctChoice": "А",
+      "solution": "Деветте бонбона тежат 432 − 72 − 36 = 324 грама. Един бонбон тежи 324 : 9 = 36 грама."
+    },
+    {
+      "id": "PIT-2019-MAIN-4-06",
+      "title": "От юни до юли",
+      "type": "time",
+      "topic": "Делимост и остатъци – от юни до юли",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "В една година датата 14 юни е петък. Денят от седмицата, който е 15 юли същата година, се пада в:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "понеделник",
+      "choices": [
+        {
+          "label": "А",
+          "text": "понеделник"
+        },
+        {
+          "label": "Б",
+          "text": "вторник"
+        },
+        {
+          "label": "В",
+          "text": "сряда"
+        },
+        {
+          "label": "Г",
+          "text": "неделя"
+        }
+      ],
+      "correctChoice": "А",
+      "solution": "От 14 юни до 15 юли минават 30 − 14 + 15 = 31 дни. Това са 4 седмици и 3 дни. Три дни след петък е понеделник."
+    },
+    {
+      "id": "PIT-2019-MAIN-4-07",
+      "title": "Крачките на туриста",
+      "type": "measurement",
+      "topic": "Дроби, отношения и проценти – крачките на туриста",
+      "problemTypes": [
+        "A6"
+      ],
+      "isWordProblem": true,
+      "statement": "Един турист изминал 12 км. С пет крачки той изминава два метра. Крачките, които е направил туристът по време на прехода, са:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "30 000",
+      "choices": [
+        {
+          "label": "А",
+          "text": "3000"
+        },
+        {
+          "label": "Б",
+          "text": "4800"
+        },
+        {
+          "label": "В",
+          "text": "15 000"
+        },
+        {
+          "label": "Г",
+          "text": "30 000"
+        }
+      ],
+      "correctChoice": "Г",
+      "solution": "Дванадесет километра са 12 000 м. В тях има 12 000 : 2 = 6000 отсечки по два метра. За всяка са нужни пет крачки, общо 6000 · 5 = 30 000."
+    },
+    {
+      "id": "PIT-2019-MAIN-4-08",
+      "title": "Най-малко число със сбор на цифрите 41",
+      "type": "extrema",
+      "topic": "Цифри и разряди – най-малко число със сбор на цифрите 41",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": false,
+      "statement": "Най-малкото естествено число, сборът от цифрите на което е равен на 41, има за цифра на единиците:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "9",
+      "choices": [
+        {
+          "label": "А",
+          "text": "0"
+        },
+        {
+          "label": "Б",
+          "text": "5"
+        },
+        {
+          "label": "В",
+          "text": "8"
+        },
+        {
+          "label": "Г",
+          "text": "9"
+        }
+      ],
+      "correctChoice": "Г",
+      "solution": "Четири цифри имат сбор най-много 36, затова са нужни поне пет. При пет цифри първата е поне 41 − 36 = 5. Ако я изберем 5, останалите са деветки. Най-малкото число е 59 999, с цифра на единиците 9."
+    },
+    {
+      "id": "PIT-2019-MAIN-4-09",
+      "title": "Лице на неоцветената част",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – лице на неоцветената част",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Правоъгълник е разделен на квадрати, както е показано на чертежа. Обиколката на оцветената част от правоъгълника е 32 см. Колко квадратни сантиметра е лицето на неоцветената му част?",
+      "responseType": "choice",
+      "images": [
+        {
+          "assetId": "PIT-2019-MAIN-4-09.png",
+          "role": "question",
+          "width": 468,
+          "height": 322,
+          "alt": "Правоъгълна мрежа с 5 реда и 7 колони. В първите три реда са оцветени колоните от втора до пета, а в четвъртия – втора и трета."
+        }
+      ],
+      "answer": "84 кв. см",
+      "choices": [
+        {
+          "label": "А",
+          "text": "84 кв. см"
+        },
+        {
+          "label": "Б",
+          "text": "70 кв. см"
+        },
+        {
+          "label": "В",
+          "text": "21 кв. см"
+        },
+        {
+          "label": "Г",
+          "text": "16 кв. см"
+        }
+      ],
+      "correctChoice": "А",
+      "solution": "Обиколката на оцветената част се състои от 4 + 3 + 2 + 1 + 2 + 4 = 16 страни на малки квадрати. Всяка е дълга 32 : 16 = 2 см. От 7 · 5 = 35 квадрата са оцветени 3 · 4 + 2 = 14. Остават 21 квадрата с общо лице 21 · 2 · 2 = 84 кв. см."
+    },
+    {
+      "id": "PIT-2019-MAIN-4-10",
+      "title": "Сбор на шест последователни числа",
+      "type": "arithmetic",
+      "topic": "Редици и закономерности – сбор на шест последователни числа",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Числото 2019 е записано като сбор на шест последователни естествени числа. Най-малкото от тях е:",
+      "responseType": "choice",
+      "images": [],
+      "answer": "334",
+      "choices": [
+        {
+          "label": "А",
+          "text": "332"
+        },
+        {
+          "label": "Б",
+          "text": "333"
+        },
+        {
+          "label": "В",
+          "text": "334"
+        },
+        {
+          "label": "Г",
+          "text": "673"
+        }
+      ],
+      "correctChoice": "В",
+      "solution": "Изваждаме от сбора разликите на всяко число спрямо първото. Остават 2019 − (1 + 2 + 3 + 4 + 5) = 2004, което е шест пъти първото число. То е 2004 : 6 = 334."
+    },
+    {
+      "id": "PIT-2019-MAIN-4-11",
+      "title": "Любители на два спорта",
+      "type": "counting",
+      "topic": "Комбинации и разположения – любители на два спорта",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "В училището на Йоан учат 1125 ученици. Любители на футбола в това училище са 649 деца, а волейбола обичат 505 деца. Само 41 деца не обичат нито футбол, нито волейбол. Какъв е броят на децата, които обичат и двата спорта?",
+      "responseType": "written",
+      "images": [],
+      "answer": "70",
+      "solution": "Поне един от спортовете обичат 1125 − 41 = 1084 деца. В сбора 649 + 505 = 1154 децата, които обичат и двата спорта, са преброени два пъти. Те са 1154 − 1084 = 70."
+    },
+    {
+      "id": "PIT-2019-MAIN-4-13",
+      "title": "Колко струва една круша",
+      "type": "arithmetic",
+      "topic": "Скрити числа и везни – колко струва една круша",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Четири ябълки, три круши и две праскови струват 3 лева и 90 стотинки. Една ябълка, три круши и две праскови струват 3 лева. Една праскова е два пъти по-скъпа от една ябълка. Колко стотинки струва една круша?",
+      "responseType": "written",
+      "images": [],
+      "answer": "50",
+      "solution": "Три ябълки струват 390 − 300 = 90 стотинки, а една струва 30 стотинки. Една праскова струва 2 · 30 = 60 стотинки. За трите круши остават 300 − 30 − 2 · 60 = 150 стотинки, т.е. по 50 стотинки за круша."
+    },
+    {
+      "id": "PIT-2019-MAIN-4-14",
+      "title": "Белите животни във фермата",
+      "type": "logic",
+      "topic": "Логически таблици и подреждане – белите животни във фермата",
+      "problemTypes": [
+        "B3"
+      ],
+      "isWordProblem": true,
+      "statement": "Във ферма има 17 животни. Девет от тях имат по четири крака, а останалите са птици. Общо 10 от животните са бели. Две от птиците не са бели. Колко крака имат белите животни във фермата?",
+      "responseType": "written",
+      "images": [],
+      "answer": "28",
+      "solution": "Птиците са 17 − 9 = 8. От тях 8 − 2 = 6 са бели. Белите четириноги са 10 − 6 = 4. Общо белите животни имат 6 · 2 + 4 · 4 = 28 крака."
+    },
+    {
+      "id": "PIT-2019-MAIN-4-15",
+      "title": "Зачертаване на четири цифри",
+      "type": "extrema",
+      "topic": "Цифри и разряди – зачертаване на четири цифри",
+      "problemTypes": [
+        "A2"
+      ],
+      "isWordProblem": true,
+      "statement": "В числото 6 857 023 Любен зачертал четири цифри, така че останалите цифри в същия ред образуват възможно най-голямото четно трицифрено число. Извадил полученото число от най-малкото четирицифрено нечетно число с различни цифри. Какъв е резултатът от изваждането?",
+      "responseType": "written",
+      "images": [],
+      "answer": "151",
+      "solution": "За стотици можем да запазим 8, за десетици най-голямата следваща цифра 7, а след нея за единици най-голямата четна цифра 2. Получаваме 872. Най-малкото четирицифрено нечетно число с различни цифри започва с 102 и завършва на 3. Разликата е 1023 − 872 = 151."
+    },
+    {
+      "id": "PIT-2019-MAIN-4-16",
+      "title": "Монетите на баба Вили",
+      "type": "arithmetic",
+      "topic": "Числови вериги – монетите на баба Вили",
+      "problemTypes": [
+        "A4"
+      ],
+      "isWordProblem": true,
+      "statement": "Баба Вили има в касичка монети по един лев. Решила да даде част от тях на внуците си Преслав и Вяра. Първо баба Вили дала на Преслав 1 монета, половината от останалите в касичката и още 2 монети. След това дала на Вяра 2 монети, половината от останалите в касичката и още 3 монети.\nНакрая баба Вили взела за себе си 2 монети и половината от останалите. Така в касичката останали 9 монети, които бабата разделила по равно между тримата. По колко монети е взел всеки от тях?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Преслав – 56 монети, Вяра – 31 монети, баба Вили – 14 монети.",
+      "solution": "Връщаме се назад. Преди баба Вили да вземе своя дял, е имало 9 · 2 + 2 = 20 монети. Преди Вяра е имало (20 + 3) · 2 + 2 = 48, а преди Преслав – (48 + 2) · 2 + 1 = 101. Накрая всеки получава още 9 : 3 = 3 монети. Така Преслав взема 101 − 48 + 3 = 56, Вяра взема 48 − 20 + 3 = 31, а баба Вили взема 20 − 9 + 3 = 14."
+    },
+    {
+      "id": "PIT-2019-MAIN-4-17",
+      "title": "Плочник и рози в градинката",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – плочник и рози в градинката",
+      "problemTypes": [
+        "C2",
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Александра решила да направи градинка с рози пред къщата си. Разполага с дворно място с размери 3 м и 20 см на 2 м и 40 см. Първо решила да направи плочник с ширина 60 см от всички страни на градинката. След това засадила рози в останалата вътрешна част по прави редове.\nА) Избрала да покрие плочника с квадратни плочки със страна 20 см. Колко лева ще струват необходимите за целта плочки, ако в магазина се продават в кашони по 20 броя и един кашон струва 12 лева?\nБ) Колко рози най-много може да засади в градинката, ако разстоянието между две рози е 20 см?",
+      "responseType": "written",
+      "images": [],
+      "answer": "А) 84 лева. Б) 77 рози при прави редове през 20 см с рози и в двата края.",
+      "solution": "А) Вътрешният правоъгълник е с размери 320 − 2 · 60 = 200 см и 240 − 2 · 60 = 120 см. Цялото място побира 16 · 12 = 192 плочки, а вътрешният правоъгълник – 10 · 6 = 60. За плочника трябват 192 − 60 = 132 плочки. Шест кашона дават само 120 плочки, затова се купуват 7 кашона за 7 · 12 = 84 лева.\nБ) Приемаме, че редовете са успоредни на дългата страна, разстоянието и между редовете, и между съседните рози в ред е 20 см, а по края на почвата също може да има рози. По дължината има най-много 200 : 20 = 10 разстояния, т.е. 11 рози. По ширината има най-много 120 : 20 = 6 разстояния, т.е. 7 реда. Така се побират 7 · 11 = 77 рози."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "PIT-2019-MAIN-4-01",
+      "paperId": "PIT-2019-MAIN-4",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 1, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25baef2df2bea8de6f05881b226e80af09bcc49add2e5f00dc7b0632fb5b3296"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2019-MAIN-4-02",
+      "paperId": "PIT-2019-MAIN-4",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 2, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25baef2df2bea8de6f05881b226e80af09bcc49add2e5f00dc7b0632fb5b3296"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2019-MAIN-4-03",
+      "paperId": "PIT-2019-MAIN-4",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 3, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25baef2df2bea8de6f05881b226e80af09bcc49add2e5f00dc7b0632fb5b3296"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2019-MAIN-4-04",
+      "paperId": "PIT-2019-MAIN-4",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 4, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25baef2df2bea8de6f05881b226e80af09bcc49add2e5f00dc7b0632fb5b3296"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2019-MAIN-4-05",
+      "paperId": "PIT-2019-MAIN-4",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 5, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25baef2df2bea8de6f05881b226e80af09bcc49add2e5f00dc7b0632fb5b3296"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2019-MAIN-4-06",
+      "paperId": "PIT-2019-MAIN-4",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 6, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25baef2df2bea8de6f05881b226e80af09bcc49add2e5f00dc7b0632fb5b3296"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2019-MAIN-4-07",
+      "paperId": "PIT-2019-MAIN-4",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 7, № 7, с. 2",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25baef2df2bea8de6f05881b226e80af09bcc49add2e5f00dc7b0632fb5b3296"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2019-MAIN-4-08",
+      "paperId": "PIT-2019-MAIN-4",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 8, № 8, с. 2",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25baef2df2bea8de6f05881b226e80af09bcc49add2e5f00dc7b0632fb5b3296"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2019-MAIN-4-09",
+      "paperId": "PIT-2019-MAIN-4",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 9, № 9, с. 2",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25baef2df2bea8de6f05881b226e80af09bcc49add2e5f00dc7b0632fb5b3296"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2019-MAIN-4-10",
+      "paperId": "PIT-2019-MAIN-4",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 10, № 10, с. 2",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25baef2df2bea8de6f05881b226e80af09bcc49add2e5f00dc7b0632fb5b3296"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2019-MAIN-4-11",
+      "paperId": "PIT-2019-MAIN-4",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 11, № 11, с. 2",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25baef2df2bea8de6f05881b226e80af09bcc49add2e5f00dc7b0632fb5b3296"
+        }
+      ]
+    },
+    {
+      "problemId": "MBG-2021-SEMI-4-20",
+      "paperId": "PIT-2019-MAIN-4",
+      "position": "12",
+      "number": "12",
+      "primary": false,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 12, № 12, с. 2",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs#page=2",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25baef2df2bea8de6f05881b226e80af09bcc49add2e5f00dc7b0632fb5b3296"
+        }
+      ],
+      "presentation": {
+        "statement": "Два кита плуват един срещу друг. Единият изминава 100 метра за минута, а другият 270 метра за минута и половина. Първоначално разстоянието между тях е 16 километра и 800 метра. След колко часа ще се срещнат?",
+        "responseType": "written",
+        "images": [],
+        "answer": "1",
+        "solution": "За 3 минути вторият кит изминава 2 · 270 = 540 м, следователно за една минута изминава 180 м. Двата кита се приближават със 100 + 180 = 280 м за минута. До срещата минават 16 800 : 280 = 60 минути, т.е. 1 час."
+      }
+    },
+    {
+      "problemId": "PIT-2019-MAIN-4-13",
+      "paperId": "PIT-2019-MAIN-4",
+      "position": "13",
+      "number": "13",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 13, № 13, с. 3",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25baef2df2bea8de6f05881b226e80af09bcc49add2e5f00dc7b0632fb5b3296"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2019-MAIN-4-14",
+      "paperId": "PIT-2019-MAIN-4",
+      "position": "14",
+      "number": "14",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 14, № 14, с. 3",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25baef2df2bea8de6f05881b226e80af09bcc49add2e5f00dc7b0632fb5b3296"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2019-MAIN-4-15",
+      "paperId": "PIT-2019-MAIN-4",
+      "position": "15",
+      "number": "15",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 15, № 15, с. 3",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25baef2df2bea8de6f05881b226e80af09bcc49add2e5f00dc7b0632fb5b3296"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2019-MAIN-4-16",
+      "paperId": "PIT-2019-MAIN-4",
+      "position": "16",
+      "number": "16",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 16, № 16, с. 3",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25baef2df2bea8de6f05881b226e80af09bcc49add2e5f00dc7b0632fb5b3296"
+        }
+      ]
+    },
+    {
+      "problemId": "PIT-2019-MAIN-4-17",
+      "paperId": "PIT-2019-MAIN-4",
+      "position": "17",
+      "number": "17",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 17, № 17, с. 3",
+          "url": "https://klasirane.com/api/competitions/PIT/All/2019/4%20%D0%BA%D0%BB/probs#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "25baef2df2bea8de6f05881b226e80af09bcc49add2e5f00dc7b0632fb5b3296"
+        }
+      ]
+    }
+  ]
+}

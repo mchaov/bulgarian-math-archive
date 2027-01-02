@@ -14,3 +14,7 @@ The [Klasirane listing](https://klasirane.com/competitions/PIT/All) identifies t
 - [All](https://klasirane.com/competitions/PIT/All) → MAIN
 
 Provider labels include 4 кл. Use the [paper register](../../sources/papers/PIT.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Grade 4 papers and grading
+
+The printed dates are 14 May 2017, 28 April 2018 and 13 April 2019. The Ministry of Education and Science appears on the 2018 and 2019 covers. The [Klasirane listing](https://klasirane.com/competitions/PIT/All) and the [Заная archive](https://zanayamath.com/zadachi-ot-sastezania/pitagor/) list only the papers. All supplied answers are independent. If an official key appears, compare the edition, position and printed choice label before upgrading the grading evidence.

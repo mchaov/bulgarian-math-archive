@@ -50,7 +50,7 @@ Select the competition for the research brief or the paper count for its registe
 | [VK · Математическо състезание „Вергил Крумов“](competitions/VK.md) | active | [98](../sources/papers/VK.json) | 2009–2018 | 1,073 | 172 | 0 | 0 | 5 | — |
 | [TD · За тортата на директора на СМГ](competitions/TD.md) | active | [39](../sources/papers/TD.json) | 2023–2025 | 83 | 1 | 0 | 0 | 18 | — |
 | [MST · Математическа стълба](competitions/MST.md) | active | [1](../sources/papers/MST.json) | 2025 | 10 | 0 | 0 | 0 | 0 | — |
-| [PIT · Питагор](competitions/PIT.md) | active | [0](../sources/papers/PIT.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [PIT · Питагор](competitions/PIT.md) | active | [3](../sources/papers/PIT.json) | 2017–2019 | 48 | 3 | 0 | 0 | 0 | — |
 
 ## Collections
 
@@ -61,7 +61,7 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 1 | Първи клас | 2,245 |
 | 2 | Втори клас | 3,852 |
 | 3 | Трети клас | 5,198 |
-| 4 | Четвърти клас | 6,086 |
+| 4 | Четвърти клас | 6,134 |
 | 5 | Пети клас | 5,683 |
 | 6 | Шести клас | 5,598 |
 | 7 | Седми клас | 6,309 |
@@ -84,4 +84,4 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 24 | Седмица на олимпийската математика | 127 |
 | 25 | Предучилищна възраст | 10 |
 
-61,256 problem and collection pairs across 25 collections.
+61,304 problem and collection pairs across 25 collections.
