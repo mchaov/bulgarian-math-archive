@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 1049 papers and 10,991 known position
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 73 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 74 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -97,6 +97,7 @@ The [review queue](tracking.json) contains 1049 papers and 10,991 known position
 - DZI · initial check · <https://klasirane.com/competitions/NVO%2012/1-%D0%9F%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D0%B8%D1%80%D0%B0%D0%BD%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0>
 - DZI · initial check · <https://klasirane.com/competitions/NVO%2012/2-%D0%9E%D0%B1%D1%89%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%BD%D0%B0%20%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0>
 - DZI · initial check · <https://klasirane.com/competitions/NVO%2012/3-%D0%9C%D0%B0%D1%82%D1%83%D1%80%D0%B0%20%D0%BF%D0%BE%20%D0%B6%D0%B5%D0%BB%D0%B0%D0%BD%D0%B8%D0%B5>
+- NVOX · initial check · <https://klasirane.com/competitions/NVO%2010/All>
 
 ## Queued documents
 
@@ -106,6 +107,16 @@ The [review queue](tracking.json) contains 1049 papers and 10,991 known position
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
+- NVOX · 2025 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2025/10%20%D0%BA%D0%BB/probs>
+- NVOX · 2025 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2025/10%20%D0%BA%D0%BB/sol>
+- NVOX · 2024 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2024/10%20%D0%BA%D0%BB/probs>
+- NVOX · 2024 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2024/10%20%D0%BA%D0%BB/sol>
+- NVOX · 2023 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2023/10%20%D0%BA%D0%BB/probs>
+- NVOX · 2023 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2023/10%20%D0%BA%D0%BB/sol>
+- NVOX · 2022 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2022/10%20%D0%BA%D0%BB/probs>
+- NVOX · 2022 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2022/10%20%D0%BA%D0%BB/sol>
+- NVOX · 2021 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2021/10%20%D0%BA%D0%BB/probs>
+- NVOX · 2021 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2021/10%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 

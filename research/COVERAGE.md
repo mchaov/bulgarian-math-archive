@@ -64,6 +64,7 @@ Select the competition for the research brief or the paper count for its registe
 | [SASMO · SASMO](competitions/SASMO.md) | active | [34](../sources/papers/SASMO.json) | 2015 | 200 | 10 | 3 | 0 | 25 | — |
 | [WMTC · Световно отборно първенство по математика](competitions/WMTC.md) | active | [126](../sources/papers/WMTC.json) | 2022–2025 | 612 | 33 | 0 | 0 | 81 | — |
 | [DZI · ДЗИ по математика](competitions/DZI.md) | active | [47](../sources/papers/DZI.json) | 2008–2024 | 1,222 | 34 | 0 | 0 | 0 | — |
+| [NVOX · НВО по математика за 10. клас](competitions/NVOX.md) | active | [0](../sources/papers/NVOX.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
