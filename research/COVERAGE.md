@@ -48,6 +48,7 @@ Select the competition for the research brief or the paper count for its registe
 | [PPMG · ППМГ Бургас Challenge](competitions/PPMG.md) | active | [19](../sources/papers/PPMG.json) | 2019–2020, 2022–2023 | 77 | 0 | 0 | 0 | 0 | — |
 | [SOM · Седмица на олимпийската математика](competitions/SOM.md) | active | [44](../sources/papers/SOM.json) | 2015–2020, 2023–2026 | 126 | 6 | 0 | 0 | 0 | — |
 | [VK · Математическо състезание „Вергил Крумов“](competitions/VK.md) | active | [98](../sources/papers/VK.json) | 2009–2018 | 1,073 | 172 | 0 | 0 | 5 | — |
+| [TD · За тортата на директора на СМГ](competitions/TD.md) | active | [0](../sources/papers/TD.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
