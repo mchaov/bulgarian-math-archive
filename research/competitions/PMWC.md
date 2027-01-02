@@ -16,3 +16,11 @@ The [Klasirane listing](https://klasirane.com/competitions/PMWC/All) identifies 
 - Team → TEAM
 
 Provider labels include Individual, Team. Use the [paper register](../../sources/papers/PMWC.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Edition evidence
+
+The 2007 answer sheets give the contest period of 13–18 July in Hong Kong. Other papers in this intake need dated programs or originals. Calendar problems in 2004, 2025 and 2026 mention July dates inside the exercise. Check them against the program before assigning dates.
+
+The 2001 Team links lead to the opposite document types. The register follows the PDF headings. The 2000 Team paper ends after 8 and the 2008 Individual paper after 10. The extra entries in the answer sheets identify seven more positions without recoverable statements.
+
+The [Заная PMWC index](https://zanayamath.com/zadachi-ot-sastezania/pmwc/) also lacks keys for both contests in 2003, 2005, 2010 and 2011, and for Team in 2008. The 2006 Individual answer sheet is handwritten. Seek an organizer key.

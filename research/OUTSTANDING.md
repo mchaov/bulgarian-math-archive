@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 9,010 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 9,535 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 896 papers and 8,699 known positions. Of these, 7716 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 938 papers and 9,224 known positions. Of these, 8241 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -98,85 +98,6 @@ The [review queue](tracking.json) contains 896 papers and 8,699 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
-- PMWC · 2026 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2026/Individual/probs>
-- PMWC · 2026 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2026/Individual/sol>
-- PMWC · 2026 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2026/Team/probs>
-- PMWC · 2026 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2026/Team/sol>
-- PMWC · 2025 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2025/Individual/probs>
-- PMWC · 2025 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2025/Individual/sol>
-- PMWC · 2025 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2025/Team/probs>
-- PMWC · 2025 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2025/Team/sol>
-- PMWC · 2024 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2024/Individual/probs>
-- PMWC · 2024 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2024/Individual/sol>
-- PMWC · 2024 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2024/Team/probs>
-- PMWC · 2024 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2024/Team/sol>
-- PMWC · 2016 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2016/Individual/probs>
-- PMWC · 2016 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2016/Individual/sol>
-- PMWC · 2016 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2016/Team/probs>
-- PMWC · 2016 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2016/Team/sol>
-- PMWC · 2015 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2015/Individual/probs>
-- PMWC · 2015 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2015/Individual/sol>
-- PMWC · 2015 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2015/Team/probs>
-- PMWC · 2015 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2015/Team/sol>
-- PMWC · 2014 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2014/Individual/probs>
-- PMWC · 2014 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2014/Individual/sol>
-- PMWC · 2014 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2014/Team/probs>
-- PMWC · 2014 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2014/Team/sol>
-- PMWC · 2013 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2013/Individual/probs>
-- PMWC · 2013 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2013/Individual/sol>
-- PMWC · 2013 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2013/Team/probs>
-- PMWC · 2013 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2013/Team/sol>
-- PMWC · 2012 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2012/Individual/probs>
-- PMWC · 2012 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2012/Individual/sol>
-- PMWC · 2012 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2012/Team/probs>
-- PMWC · 2012 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2012/Team/sol>
-- PMWC · 2011 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2011/Individual/probs>
-- PMWC · 2011 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2011/Team/probs>
-- PMWC · 2010 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2010/Individual/probs>
-- PMWC · 2010 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2010/Team/probs>
-- PMWC · 2008 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2008/Individual/probs>
-- PMWC · 2008 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2008/Individual/sol>
-- PMWC · 2008 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2008/Team/probs>
-- PMWC · 2007 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2007/Individual/probs>
-- PMWC · 2007 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2007/Individual/sol>
-- PMWC · 2007 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2007/Team/probs>
-- PMWC · 2007 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2007/Team/sol>
-- PMWC · 2006 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2006/Individual/probs>
-- PMWC · 2006 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2006/Individual/sol>
-- PMWC · 2006 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2006/Team/probs>
-- PMWC · 2006 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2006/Team/sol>
-- PMWC · 2005 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2005/Individual/probs>
-- PMWC · 2005 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2005/Team/probs>
-- PMWC · 2004 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2004/Individual/probs>
-- PMWC · 2004 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2004/Individual/sol>
-- PMWC · 2004 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2004/Team/probs>
-- PMWC · 2004 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2004/Team/sol>
-- PMWC · 2003 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2003/Individual/probs>
-- PMWC · 2003 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2003/Team/probs>
-- PMWC · 2002 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2002/Individual/probs>
-- PMWC · 2002 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2002/Individual/sol>
-- PMWC · 2002 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2002/Team/probs>
-- PMWC · 2002 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2002/Team/sol>
-- PMWC · 2001 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2001/Individual/probs>
-- PMWC · 2001 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2001/Individual/sol>
-- PMWC · 2001 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2001/Team/probs>
-- PMWC · 2001 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2001/Team/sol>
-- PMWC · 2000 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2000/Individual/probs>
-- PMWC · 2000 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/2000/Individual/sol>
-- PMWC · 2000 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2000/Team/probs>
-- PMWC · 2000 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/2000/Team/sol>
-- PMWC · 1999 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/1999/Individual/probs>
-- PMWC · 1999 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/1999/Individual/sol>
-- PMWC · 1999 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/1999/Team/probs>
-- PMWC · 1999 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/1999/Team/sol>
-- PMWC · 1998 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/1998/Individual/probs>
-- PMWC · 1998 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/1998/Individual/sol>
-- PMWC · 1998 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/1998/Team/probs>
-- PMWC · 1998 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/1998/Team/sol>
-- PMWC · 1997 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/1997/Individual/probs>
-- PMWC · 1997 · INDIVIDUAL · <https://klasirane.com/api/competitions/PMWC/All/1997/Individual/sol>
-- PMWC · 1997 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/1997/Team/probs>
-- PMWC · 1997 · TEAM · <https://klasirane.com/api/competitions/PMWC/All/1997/Team/sol>
 
 ## Hosts awaiting approval
 
@@ -921,6 +842,48 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [PMT-2026-MAIN-4](competitions/PMT.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
 | [PMT-2026-MAIN-5-6](competitions/PMT.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
 | [PMT-2026-MAIN-7](competitions/PMT.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-1997-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-1997-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-1998-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-1998-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-1999-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-1999-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2000-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2000-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2001-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2001-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2002-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2002-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2003-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2003-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2004-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2004-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2005-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2005-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2006-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2006-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2008-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2008-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2010-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2010-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2011-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2011-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2012-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2012-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2013-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2013-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2014-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2014-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2015-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2015-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2016-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2016-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2024-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2024-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2025-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2025-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
+| [PMWC-2026-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [PMWC-2026-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | [REB-2025-MAIN-5](competitions/REB.md) | reviewed | 5 |
 | [SMT-2004-MAIN-11-12](competitions/SMT.md) | reviewed | 12, 13, 14, 15 |
 | [SMT-2006-MAIN-11-12](competitions/SMT.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
