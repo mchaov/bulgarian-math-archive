@@ -14,3 +14,7 @@ The [Klasirane listing](https://klasirane.com/competitions/NVO%2010/All) identif
 - [All](https://klasirane.com/competitions/NVO%2010/All) → MAIN
 
 Provider labels include 10 кл. Use the [paper register](../../sources/papers/NVOX.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Edition evidence
+
+All five Ministry assessments (2021–2025) give the sitting date and grade on the first page. Each contains fifteen multiple-choice questions followed by two written problems. Subparts stay with their printed question. The grading files supply the labels, results and example solutions. The 2023 key uses Latin A in two rows, corresponding to the first Cyrillic option on the question paper.

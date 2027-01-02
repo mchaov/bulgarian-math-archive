@@ -107,16 +107,6 @@ The [review queue](tracking.json) contains 1049 papers and 10,991 known position
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
-- NVOX · 2025 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2025/10%20%D0%BA%D0%BB/probs>
-- NVOX · 2025 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2025/10%20%D0%BA%D0%BB/sol>
-- NVOX · 2024 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2024/10%20%D0%BA%D0%BB/probs>
-- NVOX · 2024 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2024/10%20%D0%BA%D0%BB/sol>
-- NVOX · 2023 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2023/10%20%D0%BA%D0%BB/probs>
-- NVOX · 2023 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2023/10%20%D0%BA%D0%BB/sol>
-- NVOX · 2022 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2022/10%20%D0%BA%D0%BB/probs>
-- NVOX · 2022 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2022/10%20%D0%BA%D0%BB/sol>
-- NVOX · 2021 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2021/10%20%D0%BA%D0%BB/probs>
-- NVOX · 2021 · MAIN · <https://klasirane.com/api/competitions/NVO%2010/All/2021/10%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 
