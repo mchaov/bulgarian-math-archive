@@ -17,3 +17,9 @@ The [Klasirane listing](https://klasirane.com/competitions/NVO%2012) identifies 
 - 2022 / 3-Матура по желание → PROFILE (edition exception)
 
 Provider labels include Редовна, Поправителна. Use the [paper register](../../sources/papers/DZI.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Edition evidence
+
+The 96 indexed documents cover 47 different grade 12 papers from 2008 to 2024. The Ministry headings establish the exam dates and variants. For earlier papers without a printed programme name the programme and session are the provider’s classifications. PDF page references include formula sheets and follow the file order where the printed page numbers restart.
+
+The two listings for the profiled paper of 26 May 2022 and its key agree throughout, including the diagrams. Only the provider footer differs. Both pairs of originals are preserved under the same paper. The 29 August 2022 general exam, question 23(a), follows the summary answer on page 1 of the key (+2). Page 4 gives +4 in both the working and the rubric. Both references are retained with the original, and no explanation is attached to that answer.
