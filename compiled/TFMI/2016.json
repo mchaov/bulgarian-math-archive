@@ -1,0 +1,653 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "TFMI",
+  "year": 2016,
+  "problems": [
+    {
+      "id": "TFMI-2016-FIRST-01",
+      "title": "Разлика и квадратен корен",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – разлика и квадратен корен",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението \\(x-6=\\sqrt{x}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "9",
+      "solution": "За \\(y=\\sqrt{x}\\ge0\\) получаваме \\(y^2-y-6=(y-3)(y+2)=0\\), т.е. \\(y=3,\\ x=9\\)."
+    },
+    {
+      "id": "TFMI-2016-FIRST-02",
+      "title": "Страни по два радиуса и ъгъл",
+      "type": "geometry",
+      "topic": "Планиметрия – страни по два радиуса и ъгъл",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В триъгълник \\(ABC\\) \\(\\angle BAC=120^\\circ\\), а радиусите на вписаната окръжност и описаната окръжност имат дължини съответно \\(\\sqrt3\\) и \\(14\\sqrt3/3\\). Да се намерят дължините на страните на триъгълника.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2016-FIRST-02.png",
+          "role": "solution",
+          "width": 452,
+          "height": 450,
+          "alt": "Триъгълник ABC с двете окръжности и означени радиуси."
+        }
+      ],
+      "answer": "\\(BC=14\\), другите страни са 6 и 10.",
+      "solution": "По синусовата теорема \\(a=2R\\sin120^\\circ=14\\). За \\(u=b+c,\\ v=bc\\) от косинусовата теорема и \\(bc\\sin120^\\circ=r(a+b+c)\\) следват \\(u^2-v=196,\\ v=2u+28\\). Положителното решение е \\(u=16,\\ v=60\\), така че \\(b,c\\) са 6 и 10 в някакъв ред.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2016-FIRST-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2016-FIRST-03",
+      "title": "Неравенство с общ логаритмичен множител",
+      "type": "algebra",
+      "topic": "Степени и логаритми – неравенство с общ логаритмичен множител",
+      "problemTypes": [
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши неравенството \\(3^{x^2+14}\\log_{10}(x^2+1)\\le3^{9x}\\log_{10}(x^2+1)\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(\\{0\\}\\cup[2,7]\\)",
+      "solution": "Логаритъмът е нула при \\(x=0\\) и положителен иначе. Във втория случай делим и сравняваме показателите, т.е. \\((x-2)(x-7)\\le0\\)."
+    },
+    {
+      "id": "TFMI-2016-FIRST-04",
+      "title": "Проекции върху страните на успоредник",
+      "type": "geometry",
+      "topic": "Планиметрия – проекции върху страните на успоредник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В успоредника \\(ABCD\\) (\\(AC>BD\\)) са построени перпендикулярите \\(CE\\) (\\(E\\in AB\\)) и \\(CL\\) (\\(L\\in AD\\)). Да се пресметне стойността на израза \\(\\frac{AB\\cdot AE+AD\\cdot AL}{AC^2}\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2016-FIRST-04.png",
+          "role": "solution",
+          "width": 431,
+          "height": 450,
+          "alt": "Перпендикулярите CE и CL към продълженията на страните и BM към диагонала AC."
+        }
+      ],
+      "answer": "1",
+      "solution": "Спускаме \\(BM\\perp AC\\). От подобието на \\(ABM\\) и \\(ACE\\) получаваме \\(AB\\cdot AE=AM\\cdot AC\\). Аналогично от \\(CBM\\) и \\(CAL\\) следва \\(AD\\cdot AL=BC\\cdot AL=CM\\cdot AC\\). Сборът е \\(AC^2\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2016-FIRST-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2016-FIRST-05",
+      "title": "Симетрична система от висока степен",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – симетрична система от висока степен",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши системата \\((x^2+y^2)(x+y)=\\frac{15}{2}xy,\\quad(x^4+y^4)(x^2+y^2)=\\frac{85}{8}x^3y^3\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\((0,0),(2,1),(1,2)\\)",
+      "solution": "Ако \\(xy=0\\), от първото уравнение и двете са нула. Иначе при \\(p=x/y+y/x\\) получаваме \\(p(x+y)=15/2,\\ (p^2-2)p=85/8\\). Второто се свежда до \\((2p-5)(4p^2+10p+17)=0\\). Значи \\(p=5/2,\\ x+y=3\\), а \\(x/y\\) е 2 или \\(1/2\\)."
+    },
+    {
+      "id": "TFMI-2016-FIRST-06",
+      "title": "Ъгъл в квадрат",
+      "type": "geometry",
+      "topic": "Планиметрия – ъгъл в квадрат",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Върху страните \\(AD\\) и \\(CD\\) на квадрата \\(ABCD\\) са взети съответно точки \\(P\\) и \\(Q\\) такива, че \\(DP=DQ\\). Ако правата \\(DM\\) (\\(M\\in PC\\)) е перпендикулярна на правата \\(PC\\), да се намери големината на \\(\\angle BMQ\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2016-FIRST-06.png",
+          "role": "solution",
+          "width": 295,
+          "height": 303,
+          "alt": "Точките K, M и D са на една права в квадрата ABCD."
+        }
+      ],
+      "answer": "90°",
+      "solution": "Нека \\(K=DM\\cap AB\\). Правоъгълните триъгълници \\(AKD\\) и \\(DPC\\) са еднакви по равните катети \\(AD=DC\\) и равните ъгли при \\(D\\) и \\(C\\). Тогава \\(AK=DP=DQ\\) и \\(KBCQ\\) е правоъгълник. Понеже \\(\\angle KMC=90^\\circ\\), точката \\(M\\) е на описаната му окръжност, а \\(BQ\\) е диаметър.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2016-FIRST-06.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2016-FIRST-07",
+      "title": "Двустенен ъгъл в правилна пирамида",
+      "type": "geometry",
+      "topic": "Стереометрия – двустенен ъгъл в правилна пирамида",
+      "problemTypes": [
+        "C8"
+      ],
+      "isWordProblem": false,
+      "statement": "В правилна триъгълна пирамида околна стена сключва с равнината на основата ъгъл, чийто косинус е равен на \\(\\sqrt{2/3}\\). Да се намери големината на ъгъла, който сключват две околни съседни стени.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2016-FIRST-07.png",
+          "role": "solution",
+          "width": 540,
+          "height": 621,
+          "alt": "Пирамидата ABCD с център на основата H и линейния ъгъл ATC."
+        }
+      ],
+      "answer": "120°",
+      "solution": "Нека \\(D\\) е върхът, \\(H\\) центърът на основата \\(ABC\\), \\(M\\) средата на \\(AB\\). Тогава \\(HM/DM=AB\\sqrt3/(6DM)=\\sqrt{2/3}\\), т.е. \\(AB=2\\sqrt2 DM\\) и \\(BD=\\sqrt3 DM\\). При \\(AT\\perp DB,\\ T\\in DB\\) имаме и \\(CT\\perp DB,\\ CT=AT\\). От лицето на \\(ABD\\) следва \\(AB/AT=BD/DM=\\sqrt3\\). Търсеният \\(\\angle ATC\\) има косинус \\(1-AC^2/(2AT^2)=-1/2\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2016-FIRST-07.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2016-FIRST-08",
+      "title": "Максимум при равни сборове на логаритми",
+      "type": "extrema",
+      "topic": "Степени и логаритми – максимум при равни сборове на логаритми",
+      "problemTypes": [
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека реалните числа \\(x\\) и \\(y\\) са решения на уравнението \\(\\log_{10}(x-1)+\\log_{10}(x-3)=\\log_{10}(y+1)+\\log_{10}(2-y)\\). Да се намери най-голямата стойност на \\(6x+4y\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "27",
+      "solution": "При \\(x>3,\\ -1<y<2\\) уравнението става \\(x^2-4x+y^2-y+1=0\\). След заместване на \\(y=(z-6x)/4\\) имаме \\(52x^2-4(10+3z)x+z^2-4z+16=0\\). Неотрицателната дискриминанта дава \\((z-1)(z-27)\\le0\\). Стойността 27 се достига при \\(x=7/2,\\ y=3/2\\)."
+    },
+    {
+      "id": "TFMI-2016-SECOND-01",
+      "title": "Степенно уравнение с модул",
+      "type": "algebra",
+      "topic": "Степени и логаритми – степенно уравнение с модул",
+      "problemTypes": [
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението \\((x+1)^2 2^{x+2}+2^{|x-2|+2}=(x+1)^2 2^{|x-2|+4}+2^x\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(\\{-3/2,-1/2\\}\\cup[2,+\\infty)\\)",
+      "solution": "При \\(x\\ge2\\) уравнението е тъждество. За \\(x<2\\) получаваме \\((4(x+1)^2-1)(2^x-2^{4-x})=0\\). Вторият множител е ненулев, а първият дава \\(x=-1\\pm1/2\\)."
+    },
+    {
+      "id": "TFMI-2016-SECOND-02",
+      "title": "Четири вписани окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – четири вписани окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Четириъгълникът \\(ABCD\\) е вписан в окръжност. Означаваме с \\(D_1,A_1,B_1\\) и \\(C_1\\) центровете на окръжностите, вписани съответно в триъгълниците \\(ABC,BCD,CDA\\) и \\(DAB\\). Да се намерят ъглите на четириъгълника \\(A_1B_1C_1D_1\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2016-SECOND-02.png",
+          "role": "solution",
+          "width": 553,
+          "height": 506,
+          "alt": "Четирите вписани центъра в ABCD и средите M и N на дъгите CD и BC."
+        }
+      ],
+      "answer": "И четирите ъгъла са по 90°.",
+      "solution": "Нека последователните дъги от \\(AB\\) нататък са \\(2\\alpha,2\\beta,2\\gamma,2\\delta\\), а \\(M,N\\) са средите на дъгите \\(CD,BC\\). Тогава \\(A_1=BM\\cap DN\\). Средата на дъга между два върха е равноотдалечена от тях и вписания център на триъгълника с трети връх върху другата дъга (от равенството на ъглите при върха и центъра). Така \\(MA_1=MB_1,\\ NA_1=ND_1\\), откъдето \\(\\angle B_1A_1M=90^\\circ-\\alpha/2,\\ \\angle D_1A_1N=90^\\circ-\\delta/2\\). Изваждаме сбора им от \\(360^\\circ-\\angle MA_1N=180^\\circ+(\\beta+\\gamma)/2\\) и получаваме \\(\\angle B_1A_1D_1=90^\\circ\\). Аналогично за останалите.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2016-SECOND-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2016-SECOND-03",
+      "title": "Неотрицателен полином с параметър",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – неотрицателен полином с параметър",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят стойностите на реалния параметър \\(a\\), за които неравенството \\(ax^4+96x^3+84x^2+28x+3\\ge0\\) е изпълнено за всяко реално число \\(x\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(a\\ge64\\)",
+      "solution": "За нула неравенството е вярно. Делим на \\(x^4\\) и полагаме \\(y=1/x\\). Получаваме \\(f(y)=3y^4+28y^3+84y^2+96y+a\\ge0\\). Понеже \\(f'(y)=12(y+4)(y+2)(y+1)\\), минимумите са \\(f(-4)=a-64\\) и \\(f(-1)=a-37\\). Необходимо и достатъчно е и двата да са неотрицателни."
+    },
+    {
+      "id": "TFMI-2016-SECOND-04",
+      "title": "Равноъгълен осмоъгълник",
+      "type": "geometry",
+      "topic": "Отражения и завъртания – равноъгълен осмоъгълник",
+      "problemTypes": [
+        "C3"
+      ],
+      "isWordProblem": false,
+      "statement": "В осмоъгълника \\(A_1A_2A_3A_4A_5A_6A_7A_8\\) всички ъгли са равни, а дължините на страните му са рационални числа. Да се докаже, че той има център на симетрия.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2016-SECOND-04.png",
+          "role": "solution",
+          "width": 589,
+          "height": 434,
+          "alt": "Правоъгълникът около осмоъгълника и общият център O."
+        }
+      ],
+      "answer": "Центърът е общата среда на отсечките между срещуположните върхове.",
+      "solution": "Пишем \\(a_i=A_iA_{i+1}\\) при \\(A_9=A_1\\). Всеки ъгъл е \\(135^\\circ\\). Продължаваме нечетните страни до правоъгълник. Сравняването на срещуположните му страни чрез проекции дава \\(\\sqrt2(a_1-a_5)=a_4+a_6-a_2-a_8\\) и \\(\\sqrt2(a_3-a_7)=a_6+a_8-a_2-a_4\\). От рационалността всички разлики са нула. Следователно \\(a_i=a_{i+4}\\) за \\(1\\le i\\le4\\). Векторите на срещуположните страни са противоположни, затова средите на всички \\(A_iA_{i+4}\\) съвпадат.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2016-SECOND-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2016-SECOND-05",
+      "title": "Неравенство за страни и срещулежащи ъгли",
+      "type": "geometry",
+      "topic": "Тригонометрия – неравенство за страни и срещулежащи ъгли",
+      "problemTypes": [
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(a,b\\) и \\(c\\) са дължините на страните на триъгълник, а \\(\\alpha,\\beta\\) и \\(\\gamma\\) са съответните им срещуположни ъгли. Да се докаже, че ако \\(\\alpha\\ge\\beta\\ge\\gamma\\), то \\((\\gamma-\\beta)a+(\\alpha-\\gamma)b+(\\beta-\\alpha)c\\ge0\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Равенство има точно когато два от ъглите са равни.",
+      "solution": "При два равни ъгъла съответните страни са равни и изразът е нула. Иначе от синусовата теорема, след деление на \\(2R(\\alpha-\\beta)(\\beta-\\gamma)>0\\), получаваме \\(\\frac{\\sin\\beta-\\sin\\gamma}{\\beta-\\gamma}-\\frac{\\sin\\alpha-\\sin\\beta}{\\alpha-\\beta}\\). По теоремата на Лагранж това е \\(\\cos u-\\cos v>0\\), защото \\(\\gamma<u<\\beta<v<\\alpha<\\pi\\)."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "TFMI-2016-FIRST-01",
+      "paperId": "TFMI-2016-FIRST",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e76e5f8533c83c56541718e5524d7bbddde3dfa7483797060fd1d17e6dee06bb"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5e6a801c0d76fabfb30dc374bac17f89b7d83ace6d3d981964be36f153c68d40"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2016-FIRST-02",
+      "paperId": "TFMI-2016-FIRST",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e76e5f8533c83c56541718e5524d7bbddde3dfa7483797060fd1d17e6dee06bb"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5e6a801c0d76fabfb30dc374bac17f89b7d83ace6d3d981964be36f153c68d40"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2016-FIRST-03",
+      "paperId": "TFMI-2016-FIRST",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e76e5f8533c83c56541718e5524d7bbddde3dfa7483797060fd1d17e6dee06bb"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5e6a801c0d76fabfb30dc374bac17f89b7d83ace6d3d981964be36f153c68d40"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2016-FIRST-04",
+      "paperId": "TFMI-2016-FIRST",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e76e5f8533c83c56541718e5524d7bbddde3dfa7483797060fd1d17e6dee06bb"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5e6a801c0d76fabfb30dc374bac17f89b7d83ace6d3d981964be36f153c68d40"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2016-FIRST-05",
+      "paperId": "TFMI-2016-FIRST",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e76e5f8533c83c56541718e5524d7bbddde3dfa7483797060fd1d17e6dee06bb"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5e6a801c0d76fabfb30dc374bac17f89b7d83ace6d3d981964be36f153c68d40"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2016-FIRST-06",
+      "paperId": "TFMI-2016-FIRST",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e76e5f8533c83c56541718e5524d7bbddde3dfa7483797060fd1d17e6dee06bb"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5e6a801c0d76fabfb30dc374bac17f89b7d83ace6d3d981964be36f153c68d40"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2016-FIRST-07",
+      "paperId": "TFMI-2016-FIRST",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e76e5f8533c83c56541718e5524d7bbddde3dfa7483797060fd1d17e6dee06bb"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5e6a801c0d76fabfb30dc374bac17f89b7d83ace6d3d981964be36f153c68d40"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2016-FIRST-08",
+      "paperId": "TFMI-2016-FIRST",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "e76e5f8533c83c56541718e5524d7bbddde3dfa7483797060fd1d17e6dee06bb"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "5e6a801c0d76fabfb30dc374bac17f89b7d83ace6d3d981964be36f153c68d40"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2016-SECOND-01",
+      "paperId": "TFMI-2016-SECOND",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c9c5d6737c90907e0a298740981cc585a232aa6b1ab7e927b36af35621d4849c"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "917293636c9b34fda588ac9869165f51a72ffcb8182e5e40b5cab28723f597d3"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2016-SECOND-02",
+      "paperId": "TFMI-2016-SECOND",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c9c5d6737c90907e0a298740981cc585a232aa6b1ab7e927b36af35621d4849c"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "917293636c9b34fda588ac9869165f51a72ffcb8182e5e40b5cab28723f597d3"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2016-SECOND-03",
+      "paperId": "TFMI-2016-SECOND",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c9c5d6737c90907e0a298740981cc585a232aa6b1ab7e927b36af35621d4849c"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "917293636c9b34fda588ac9869165f51a72ffcb8182e5e40b5cab28723f597d3"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2016-SECOND-04",
+      "paperId": "TFMI-2016-SECOND",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c9c5d6737c90907e0a298740981cc585a232aa6b1ab7e927b36af35621d4849c"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "917293636c9b34fda588ac9869165f51a72ffcb8182e5e40b5cab28723f597d3"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2016-SECOND-05",
+      "paperId": "TFMI-2016-SECOND",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c9c5d6737c90907e0a298740981cc585a232aa6b1ab7e927b36af35621d4849c"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2016/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "917293636c9b34fda588ac9869165f51a72ffcb8182e5e40b5cab28723f597d3"
+        }
+      ]
+    }
+  ]
+}

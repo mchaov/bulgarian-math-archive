@@ -1,0 +1,605 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "TFMI",
+  "year": 2014,
+  "problems": [
+    {
+      "id": "TFMI-2014-FIRST-01",
+      "title": "Сбор на две реципрочни дроби",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – сбор на две реципрочни дроби",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението \\(\\frac{x^2+1}{x}+\\frac{x}{x^2+1}=\\frac{29}{10}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "x = 1/2 или x = 2",
+      "solution": "Полагаме y = x/(x² + 1), y ≠ 0. Получаваме 10y² − 29y + 10 = 0 с корени 2/5 и 5/2. За y = 2/5 решаваме 2x² − 5x + 2 = 0 и намираме 1/2 и 2. За y = 5/2 уравнението 5x² − 2x + 5 = 0 няма реални корени."
+    },
+    {
+      "id": "TFMI-2014-FIRST-02",
+      "title": "Триъгълник с върхове по страните на друг",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – триъгълник с върхове по страните на друг",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Върху страните на триъгълник ABC са избрани точки M ∈ AB, N ∈ BC и P ∈ AC такива, че AM : BM = 2 : 3, BN : CN = 1 : 4, AP : CP = 1 : 5. Да се намери лицето на △MNP, ако лицето на △ABC е 75.",
+      "responseType": "written",
+      "images": [],
+      "answer": "11",
+      "solution": "При всеки връх отношението на лицето на отсечения триъгълник към лицето на ABC е произведението на двете отношения на прилежащите страни. Получаваме за AMP лице 75 · (2/5) · (1/6) = 5, за BNM лице 75 · (1/5) · (3/5) = 9 и за CPN лице 75 · (5/6) · (4/5) = 50. Остава 75 − 5 − 9 − 50 = 11."
+    },
+    {
+      "id": "TFMI-2014-FIRST-03",
+      "title": "Сбор на целите решения с вложени корени",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – сбор на целите решения с вложени корени",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери сумата на целите числа, които са решения на уравнението \\(\\sqrt{x-18\\sqrt{x-7}+74}+\\sqrt{x+10\\sqrt{x-7}+18}=14\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "3895",
+      "solution": "Нека u = √(x − 7) ≥ 0. От x = u² + 7 под корените получаваме (u − 9)² и (u + 5)². Равенството |u − 9| + |u + 5| = 14 е изпълнено точно при 0 ≤ u ≤ 9, т.е. 7 ≤ x ≤ 88. Сборът на 82-те цели решения е 82 · (7 + 88)/2 = 3895."
+    },
+    {
+      "id": "TFMI-2014-FIRST-04",
+      "title": "Допиращи се окръжности в квадрат",
+      "type": "geometry",
+      "topic": "Планиметрия – допиращи се окръжности в квадрат",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Дължината на страната на квадрат ABCD е 1. Построени са две окръжности: k₁, с център A и радиус 1, и k₂, с център B и радиус 1. Окръжност k₃ се допира до k₁, k₂ и страната CD във вътрешна за нея точка, а окръжност k₄ се допира до k₁, k₂ и страната AD във вътрешна за нея точка. Да се намерят радиусите на k₃ и k₄.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2014-FIRST-04.png",
+          "role": "solution",
+          "width": 1336,
+          "height": 493,
+          "alt": "Център P на k₃ върху симетралата на AB и център F на k₄ с проекция L върху AB."
+        }
+      ],
+      "answer": "Радиусът на k₃ е 1/16, а на k₄ е 1/6.",
+      "solution": "Окръжността k₃ се допира външно до k₁ и k₂. Центърът P е на симетралата на AB. За радиуса r на k₃ по Питагоровата теорема имаме (1 + r)² = (1 − r)² + 1/4, т.е. r = 1/16. Окръжността k₄ се допира вътрешно до k₁ и външно до k₂. Нека F е центърът ѝ, R – радиусът, а L – проекцията на F върху AB. Тогава AL = R, AF = 1 − R и BF = 1 + R. Пресмятаме LF² по два начина и получаваме (1 − R)² − R² = (1 + R)² − (1 − R)². Следователно R = 1/6.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2014-FIRST-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2014-FIRST-05",
+      "title": "Деветцифрено число, кратно на девет",
+      "type": "probability-statistics",
+      "topic": "Вероятности и статистика – деветцифрено число, кратно на девет",
+      "problemTypes": [
+        "D4"
+      ],
+      "isWordProblem": false,
+      "statement": "Цифрите на деветцифрено число са различни. Каква е вероятността числото да се дели на 9?",
+      "responseType": "written",
+      "images": [],
+      "answer": "17/81",
+      "solution": "Подредбите на девет от десет цифри са 10!, от които 9! започват с нула. Остават 9 · 9! числа. Сборът на десетте цифри е 45, следователно липсващата цифра трябва да е 0 или 9. Без 0 числата са 9!, а без 9 са 9! − 8! = 8 · 8!. Вероятността е (9! + 8 · 8!)/(9 · 9!) = 17/81."
+    },
+    {
+      "id": "TFMI-2014-FIRST-06",
+      "title": "Модул с логаритмичен показател",
+      "type": "algebra",
+      "topic": "Степени и логаритми – модул с логаритмичен показател",
+      "problemTypes": [
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши неравенството \\(|3x+2|^{\\log_{\\sqrt2}|3x+2|}<4\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(x\\in\\left(-\\frac43,-\\frac56\\right)\\cup\\left(-\\frac12,0\\right)\\)",
+      "solution": "При 3x + 2 ≠ 0 логаритмуваме с основа √2 > 1 и получаваме \\((\\log_{\\sqrt2}|3x+2|)^2<4\\). Логаритъмът е между −2 и 2, откъдето 1/2 < |3x + 2| < 2. Разглеждаме поотделно −2 < 3x + 2 < −1/2 и 1/2 < 3x + 2 < 2 и получаваме двата интервала."
+    },
+    {
+      "id": "TFMI-2014-FIRST-07",
+      "title": "Радиус на вписана в пирамида сфера",
+      "type": "geometry",
+      "topic": "Стереометрия – радиус на вписана в пирамида сфера",
+      "problemTypes": [
+        "C8"
+      ],
+      "isWordProblem": false,
+      "statement": "Дължините на ръбовете на триъгълна пирамида ABCD са: AC = AD = BD = 8, AB = CD = 10, BC = 6. Да се намери радиусът на вписаната в пирамидата сфера.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2014-FIRST-07.png",
+          "role": "solution",
+          "width": 968,
+          "height": 726,
+          "alt": "Пирамида ABCD, проекция P на D в равнината ABC и среда M на AB."
+        }
+      ],
+      "answer": "\\(\\frac{3\\sqrt{399}}{24+5\\sqrt{39}}\\)",
+      "solution": "Стените DBC и ACB са правоъгълни с катети 6 и 8 и лице по 24. Стените ADB и DAC са равнобедрени с основа 10 и височина √39, затова пълната повърхнина е S = 48 + 10√39. Нека P е проекцията на D върху ABC, а M е средата на AB. Понеже DB ⟂ BC, имаме PB ⟂ BC и PB ∥ CA. От AD = BD следва PA = PB и PM ⟂ AB. По подобие на BMP и ACB получаваме BP/AB = BM/AC, т.е. BP = 25/4. Тогава CP² = BC² + BP² = 1201/16 и DP² = CD² − CP² = 399/16. От 3V = 24 · DP = 6√399 и 3V = rS получаваме r = 3√399/(24 + 5√39).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2014-FIRST-07.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2014-FIRST-08",
+      "title": "Дължина на множество от решения",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – дължина на множество от решения",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Определяме „дължина“ на множество, за някои ограничени множества от реални числа, по следния начин:\n• дължината на празното множество е 0.\n• дължината на интервал ((a, b), [a, b), (a, b] или [a, b]) е b − a.\n• дължината на обединение на краен брой непресичащи се интервали е сумата на дължините на отделните интервали.\nДа се намери максимално възможната дължина на множеството от решенията на неравенството |x² + 2px + q| < 1.",
+      "responseType": "written",
+      "images": [],
+      "answer": "2√2",
+      "solution": "Заместването t = x + p запазва дължината. При a = q − p² имаме −1 − a < t² < 1 − a. За a ≥ 1 дължината е нула. За −1 < a < 1 тя е \\(2\\sqrt{1-a}\\). При a ≤ −1 двата интервала имат обща дължина \\(2(\\sqrt{1-a}-\\sqrt{-1-a})=4/(\\sqrt{1-a}+\\sqrt{-1-a})\\). Тази стойност расте до a = −1, а за по-големи a дължината намалява до нула. Максимумът е 2√2 при q = p² − 1."
+    },
+    {
+      "id": "TFMI-2014-SECOND-01",
+      "title": "Параметър за три различни реални решения",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – параметър за три различни реални решения",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят стойностите на параметъра a, за които уравнението (x² + 4x + 4a + 52)² = 16a(5x² + 4x + 52) има точно три различни реални решения.",
+      "responseType": "written",
+      "images": [],
+      "answer": "4 и 13",
+      "solution": "Преобразуваме до (x² + 4x − 4a + 52)² = 64ax². За a ≤ 0 няма решение. Пишем a = b² с b > 0. Получаваме две уравнения x² + 4(1 ± 2b)x − 4b² + 52 = 0 с дискриминанти 16(5b² ± 4b − 12). Ако едното има двоен корен и другото два различни, по-малката дискриминанта е нула, т.е. b = 2, a = 4. Корените са −18, −2 и 6. Ако уравненията имат общ корен, изваждането дава 16bx = 0 и x = 0. Тогава a = 13 и другите два корена са −4 ± 8√13, различни и ненулеви."
+    },
+    {
+      "id": "TFMI-2014-SECOND-02",
+      "title": "Куб като сбор на четвърти степени",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – куб като сбор на четвърти степени",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери целочислено решение на уравнението k³ = a⁴ + (a + b)⁴ + b⁴, за което 0 < a < b.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Например k = 392, a = 28, b = 56. Друг пример е k = 392, a = 4, b = 72.",
+      "solution": "Нека a = dx, b = dy за взаимно прости положителни x и y. При x = 1, y = 2 получаваме k³ = (1 + 81 + 16)d⁴ = 2 · 7² · d⁴. Избираме d = 2² · 7 = 28. Тогава k³ = 2⁹ · 7⁶, т.е. k = 2³ · 7² = 392 и a = 28, b = 56. Проверка на втория пример дава 4⁴ + 76⁴ + 72⁴ = 60236288 = 392³."
+    },
+    {
+      "id": "TFMI-2014-SECOND-03",
+      "title": "Максимален сбор от разстояния до две прави",
+      "type": "extrema",
+      "topic": "Планиметрия – максимален сбор от разстояния до две прави",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Върху малката дъга AB на описаната около триъгълник ABC окръжност е избрана точка M. Нека MP и MQ са разстоянията от M до правите AC и BC. Да се намери ∠ACM, за който сумата MP + MQ е най-голяма, ако ∠BAC = 37° и ∠ABC = 73°.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2014-SECOND-03.png",
+          "role": "solution",
+          "width": 1013,
+          "height": 768,
+          "alt": "Ъглополовяща CL, диаметър M*N и допирателната в точката M* на максимума."
+        }
+      ],
+      "answer": "∠ACM = 26°",
+      "solution": "Нека CL е ъглополовящата при C и правата през M, перпендикулярна на CL, пресича CA, CL и CB в D, T и E. Тогава CD = CE. Изразяваме удвоеното лице на CDE по два начина и получаваме CD(MP + MQ) = 2CD · CT sin 35°. Следователно максимизираме CT. Това става, когато правата през M е допирателна, т.е. M е точката M* върху дъгата AB с диаметър M*N ∥ CL. За θ = ∠LCM* имаме ∠NAC = ∠N M*C = θ по вписаните ъгли и успоредността. Понеже ∠NAM* = 90° и ∠BAM* = ∠BCM* = 35° + θ, получаваме θ + 37° + 35° + θ = 90°. Значи θ = 9° и ∠ACM* = 35° − 9° = 26°.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2014-SECOND-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2014-SECOND-04",
+      "title": "Разлики в множество от триста цели числа",
+      "type": "counting",
+      "topic": "Доказателства и стратегии – разлики в множество от триста цели числа",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "а) Да се докаже, че за всяко цяло число 1 ≤ k ≤ 99 във всяко множество от 300 различни цели числа от интервала [1, 500] има две числа с разлика, равна на k.\nб) Вярно ли е, че във всяко множество от 300 различни цели числа от интервала [1, 500] има две числа с разлика, равна на 100?\nв) Вярно ли е, че във всяко множество от 300 различни цели числа от интервала [1, 500] има две числа с разлика, равна на 101?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Да. б) Не. в) Да.",
+      "solution": "а) За избраното множество M разглеждаме и M + k. Двете множества имат по 300 елемента и се съдържат в [1, 599], затова имат общ елемент. Това дава търсената двойка.\nб) Контрапример са всички цели числа в [1, 100], [201, 300] и [401, 500]. В един интервал разликата е до 99, а между два интервала е поне 101.\nв) Разделяме числата от 1 до 500 на редици със стъпка 101 според остатъка. Има 96 редици по пет числа и 5 по четири. Без два съседни члена от една редица бихме могли да вземем най-много 96 · 3 + 5 · 2 = 298 числа. Следователно разлика 101 е задължителна."
+    },
+    {
+      "id": "TFMI-2014-SECOND-05",
+      "title": "Най-голяма долна граница на сбор от дроби",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – най-голяма долна граница на сбор от дроби",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери най-голямото реално число R, за което неравенството \\(R\\le\\frac{u}{x+v}+\\frac{v}{y+u}\\) е изпълнено за всички неотрицателни x, y и положителни u, v, за които x + y ≤ u + v.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(R=\\frac{2\\sqrt2-1}{2}\\)",
+      "solution": "Можем да увеличим y до x + y = u + v, с което сборът не нараства. Делим всички променливи на u + v, за да имаме x + y = u + v = 1. При t = u − x ∈ (−1, 1) сборът е \\((2tu-t+1)/(1-t^2)\\). За t = 0 той е 1. За t > 0 е най-малък при u = t, а за t < 0 при u = 1 + t. Със s = |t| и в двата случая минимумът е \\(M(s)=(2s^2-s+1)/(1-s^2)\\). Поставяме \\(p=3-2\\sqrt2\\). От \\(p^2-6p+1=0\\) следва \\(M(s)-\\frac{2\\sqrt2-1}{2}=\\frac{(s-p)^2}{2p(1-s^2)}\\ge0\\). Равенство има при x = 0, y = 1, u = p, v = 1 − p, следователно това е най-голямото R."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "TFMI-2014-FIRST-01",
+      "paperId": "TFMI-2014-FIRST",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b250bd9d3edb65a0bba4f9a7f77eedeb6102f1f4a9102d2400968e2af50572c6"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "62b1402e401b86c0b60784630f5aaf4ed2d879593ec61e8213592ae878e3f02d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2014-FIRST-02",
+      "paperId": "TFMI-2014-FIRST",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b250bd9d3edb65a0bba4f9a7f77eedeb6102f1f4a9102d2400968e2af50572c6"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "62b1402e401b86c0b60784630f5aaf4ed2d879593ec61e8213592ae878e3f02d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2014-FIRST-03",
+      "paperId": "TFMI-2014-FIRST",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b250bd9d3edb65a0bba4f9a7f77eedeb6102f1f4a9102d2400968e2af50572c6"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "62b1402e401b86c0b60784630f5aaf4ed2d879593ec61e8213592ae878e3f02d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2014-FIRST-04",
+      "paperId": "TFMI-2014-FIRST",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b250bd9d3edb65a0bba4f9a7f77eedeb6102f1f4a9102d2400968e2af50572c6"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "62b1402e401b86c0b60784630f5aaf4ed2d879593ec61e8213592ae878e3f02d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2014-FIRST-05",
+      "paperId": "TFMI-2014-FIRST",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b250bd9d3edb65a0bba4f9a7f77eedeb6102f1f4a9102d2400968e2af50572c6"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "62b1402e401b86c0b60784630f5aaf4ed2d879593ec61e8213592ae878e3f02d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2014-FIRST-06",
+      "paperId": "TFMI-2014-FIRST",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b250bd9d3edb65a0bba4f9a7f77eedeb6102f1f4a9102d2400968e2af50572c6"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "62b1402e401b86c0b60784630f5aaf4ed2d879593ec61e8213592ae878e3f02d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2014-FIRST-07",
+      "paperId": "TFMI-2014-FIRST",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b250bd9d3edb65a0bba4f9a7f77eedeb6102f1f4a9102d2400968e2af50572c6"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "62b1402e401b86c0b60784630f5aaf4ed2d879593ec61e8213592ae878e3f02d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2014-FIRST-08",
+      "paperId": "TFMI-2014-FIRST",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b250bd9d3edb65a0bba4f9a7f77eedeb6102f1f4a9102d2400968e2af50572c6"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "62b1402e401b86c0b60784630f5aaf4ed2d879593ec61e8213592ae878e3f02d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2014-SECOND-01",
+      "paperId": "TFMI-2014-SECOND",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b7abdf65a730f70163b554f65b12af6e1bc795797bc6d459f1c0676c094ac951"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "491e200edc98e02bbecc40eeb271130bb6e67dc34976968807e543d2003ea2ac"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2014-SECOND-02",
+      "paperId": "TFMI-2014-SECOND",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b7abdf65a730f70163b554f65b12af6e1bc795797bc6d459f1c0676c094ac951"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "491e200edc98e02bbecc40eeb271130bb6e67dc34976968807e543d2003ea2ac"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2014-SECOND-03",
+      "paperId": "TFMI-2014-SECOND",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b7abdf65a730f70163b554f65b12af6e1bc795797bc6d459f1c0676c094ac951"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "491e200edc98e02bbecc40eeb271130bb6e67dc34976968807e543d2003ea2ac"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2014-SECOND-04",
+      "paperId": "TFMI-2014-SECOND",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b7abdf65a730f70163b554f65b12af6e1bc795797bc6d459f1c0676c094ac951"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "491e200edc98e02bbecc40eeb271130bb6e67dc34976968807e543d2003ea2ac"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2014-SECOND-05",
+      "paperId": "TFMI-2014-SECOND",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "b7abdf65a730f70163b554f65b12af6e1bc795797bc6d459f1c0676c094ac951"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2014/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "491e200edc98e02bbecc40eeb271130bb6e67dc34976968807e543d2003ea2ac"
+        }
+      ]
+    }
+  ]
+}

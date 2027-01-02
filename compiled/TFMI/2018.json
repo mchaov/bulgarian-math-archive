@@ -1,0 +1,653 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "TFMI",
+  "year": 2018,
+  "problems": [
+    {
+      "id": "TFMI-2018-FIRST-01",
+      "title": "Куб на модул",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – куб на модул",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши неравенството \\(x^6+8\\le9|x|^3\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\([-2,-1]\\cup[1,2]\\)",
+      "solution": "При \\(y=|x|^3\\) получаваме \\((y-1)(y-8)\\le0\\), т.е. \\(1\\le|x|^3\\le8\\). Следователно \\(1\\le|x|\\le2\\)."
+    },
+    {
+      "id": "TFMI-2018-FIRST-02",
+      "title": "Окръжност с диаметър бедрото",
+      "type": "geometry",
+      "topic": "Планиметрия – окръжност с диаметър бедрото",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е равнобедрен триъгълник \\(ABC\\) с основа \\(AB=10\\) и бедра \\(AC=BC=25\\). Окръжност с диаметър \\(BC\\) пресича страните \\(AC\\) и \\(AB\\) съответно в точките \\(M\\) и \\(N\\). Да се намерят дължините на страните на \\(\\triangle AMN\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2018-FIRST-02.png",
+          "role": "solution",
+          "width": 384,
+          "height": 613,
+          "alt": "Точките M и N върху полуокръжността с диаметър BC."
+        }
+      ],
+      "answer": "\\(AM=2,\\ AN=MN=5\\)",
+      "solution": "Ъглите \\(BMC\\) и \\(BNC\\) са прави. Височината \\(CN\\) е медиана, затова \\(AN=5\\). Медианата \\(MN\\) към хипотенузата на \\(ABM\\) е също 5. От подобието на равнобедрените \\(MAN\\) и \\(ABC\\) с общ ъгъл при \\(A\\) следва \\(MA/AB=AN/BC=1/5\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2018-FIRST-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2018-FIRST-03",
+      "title": "Логаритъм на рационален израз",
+      "type": "algebra",
+      "topic": "Степени и логаритми – логаритъм на рационален израз",
+      "problemTypes": [
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши неравенството \\(\\log_2\\frac{4^x-3\\cdot2^{x+1}+8}{2^x-1}\\le x+2\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\([2-\\log_2 3,1)\\cup(2,+\\infty)\\)",
+      "solution": "С \\(y=2^x>0\\) трябва \\(0<(y-2)(y-4)/(y-1)\\le4y\\). Положителността дава \\(1<y<2\\) или \\(y>4\\). При тези стойности второто неравенство е \\((3y-4)(y+2)\\ge0\\), значи \\(4/3\\le y<2\\) или \\(y>4\\). Логаритмуваме при основа 2."
+    },
+    {
+      "id": "TFMI-2018-FIRST-04",
+      "title": "Равни лица и равни периметри",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – равни лица и равни периметри",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Точката \\(M\\) от хипотенузата \\(AB\\) на правоъгълния \\(\\triangle ABC\\) и точката \\(N\\) от катета \\(AC\\) на същия триъгълник са такива, че лицата и периметрите на \\(\\triangle AMN\\) и четириъгълника \\(NMBC\\) са равни. Да се намери \\(MN\\), ако \\(AC=6\\) и \\(BC=8\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2018-FIRST-04.png",
+          "role": "solution",
+          "width": 683,
+          "height": 396,
+          "alt": "Отсечката MN дели триъгълника ABC на две равнолицеви части."
+        }
+      ],
+      "answer": "\\(4\\sqrt3\\)",
+      "solution": "Имаме \\(AB=10\\). За \\(x=AM,\\ y=AN\\) равните периметри дават \\(x+y=12\\), а половината лице при общ ъгъл \\(A\\) дава \\(xy=10\\cdot6/2=30\\). Следователно \\(MN^2=(x+y)^2-2xy(1+\\cos A)=144-60(1+3/5)=48\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2018-FIRST-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2018-FIRST-05",
+      "title": "Сбор на шести степени",
+      "type": "algebra",
+      "topic": "Тригонометрия – сбор на шести степени",
+      "problemTypes": [
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението \\(\\sin^6x+\\cos^6x=7/16\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(x\\in\\{\\pi/6+k\\pi,\\pi/3+k\\pi,-\\pi/6+k\\pi,2\\pi/3+k\\pi\\},\\ k\\in\\mathbb Z\\)",
+      "solution": "По формулата за сбор на кубове лявата страна е \\(1-3\\sin^2x\\cos^2x=1-\\frac34\\sin^2(2x)\\). Получаваме \\(\\sin(2x)=\\pm\\sqrt3/2\\), откъдето следват четирите серии решения."
+    },
+    {
+      "id": "TFMI-2018-FIRST-06",
+      "title": "Паролата на Кума Лиса",
+      "type": "counting",
+      "topic": "Комбинации и разположения – паролата на Кума Лиса",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Кума Лиса решила да постави парола на новия си лаптоп, която да се получава от пренареждането на буквите в думата ХИТРУША (всичките главни), и в нея да има точно една двойка от последователни съгласни. Да се намери броят на различните пароли, които могат да се получат по този начин.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2018-FIRST-06.png",
+          "role": "solution",
+          "width": 1384,
+          "height": 73,
+          "alt": "Шест схеми без съседни гласни. Точка означава съгласна, а черта – гласна."
+        },
+        {
+          "assetId": "TFMI-2018-FIRST-06-2.png",
+          "role": "solution",
+          "width": 1386,
+          "height": 67,
+          "alt": "Шест схеми с две съседни гласни. Точка означава съгласна, а черта – гласна."
+        }
+      ],
+      "answer": "1728",
+      "solution": "Нареждаме четирите различни съгласни по \\(4!\\) начина и трите гласни по \\(3!\\) начина. В реда на съгласните избираме една от трите пролуки за съседната двойка. В другите две поставяме по една гласна. Останалата гласна може да бъде в началото, в края или в една от двете заети пролуки, като спазваме реда. Общо \\(4!\\cdot3!\\cdot3\\cdot4=1728\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2018-FIRST-06.png",
+            "TFMI-2018-FIRST-06-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2018-FIRST-07",
+      "title": "Най-голямо отношение на лица",
+      "type": "extrema",
+      "topic": "Обиколка, лице и измерване – най-голямо отношение на лица",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Точката \\(M\\) от страната \\(AB\\) на \\(\\triangle ABC\\) е такава, че \\(AM:MB=3:7\\). Нека \\(P\\) и \\(Q\\) са точки съответно от лъчите \\(\\overrightarrow{CA}\\) и \\(\\overrightarrow{CB}\\), така че \\(M\\) да лежи на отсечката \\(PQ\\). Да се намери най-голямата възможна стойност на отношението \\(S_{ABC}/S_{PQC}\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2018-FIRST-07.png",
+          "role": "solution",
+          "width": 501,
+          "height": 538,
+          "alt": "Успоредникът CP₀DQ₀ и две положения на правата през M."
+        },
+        {
+          "assetId": "TFMI-2018-FIRST-07-2.png",
+          "role": "solution",
+          "width": 516,
+          "height": 520,
+          "alt": "При най-малко лице на CP₀Q₀ точката M дели P₀Q₀ наполовина."
+        }
+      ],
+      "answer": "\\(25/21\\)",
+      "solution": "Допълваме \\(C\\) и симетричната му спрямо \\(M\\) точка \\(D\\) до успоредник \\(CP_0DQ_0\\) с \\(P_0,Q_0\\) на двата лъча. Тогава \\(MP_0=MQ_0\\). Ако \\(P\\) е между \\(C,P_0\\), то \\(Q_0\\) е между \\(C,Q\\). Правата \\(PQ\\) пресича \\(DQ_0\\) в \\(K\\). По централна симетрия \\(S_{P_0PM}=S_{Q_0KM}\\), така че \\(S_{CPQ}-S_{CP_0Q_0}=S_{Q_0KQ}>0\\). Обратният случай е аналогичен. При минимума на знаменателя от \\(2\\overrightarrow{CM}=\\overrightarrow{CP_0}+\\overrightarrow{CQ_0}\\) и даденото делене следват \\(CP_0/CA=7/5,\\ CQ_0/CB=3/5\\). Търсеният максимум е \\(1/((7/5)(3/5))\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2018-FIRST-07.png",
+            "TFMI-2018-FIRST-07-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2018-FIRST-08",
+      "title": "Два корена на ирационално уравнение",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – два корена на ирационално уравнение",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички реални стойности на \\(c\\), за които уравнението \\(x^2-4x-c-\\sqrt{8x^2-32x-4c}=0\\) има точно две различни реални решения.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(c\\in\\{-4\\}\\cup(0,+\\infty)\\)",
+      "solution": "С \\(y=\\sqrt{2x^2-8x-c}\\) получаваме \\(y^2-4y-c=0,\\ y\\ge0,\\ (x-2)^2=(y-1)^2+3\\). Всеки допустим \\(y\\) дава два различни корена \\(x\\), като \\(x\\) определя еднозначно \\(y\\). Търсим точно един неотрицателен корен на квадратното уравнение със сбор на корените 4. Това става при двоен корен (\\(c=-4\\)) или при противоположни знаци (\\(c>0\\))."
+    },
+    {
+      "id": "TFMI-2018-SECOND-01",
+      "title": "Монетите на осем пирати",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – монетите на осем пирати",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": true,
+      "statement": "Осем пирати броили златните си монети. Оказало се, че всеки двама имат различен брой монети, като единият от тях има цяло число пъти повече монети от другия. Възможно ли е общият брой монети да е бил а) 2018, б) 2019?",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Не. б) Да.",
+      "solution": "Подреждаме броевете във възходящ ред. Всеки е кратен на предишния, поне два пъти по-голям. За сбор \\(S\\) на \\(m\\) броя най-малкият \\(d\\) дели \\(S\\) и \\(d(2^m-1)\\le S\\). След деление на \\(d\\) и отстраняване на първия остава сбор \\(S/d-1\\) с най-малък член поне 2. При 2018 е възможно само \\(d=1,2\\). Първото оставя простия сбор 2017, невъзможен за седем члена. Второто оставя 1008, с възможности за следващ делител 2, 3, 4, 6, 7. Новите сборове са съответно 503, 335, 251, 167, 143. Първият, третият и четвъртият са прости, а \\(143=11\\cdot13\\) няма делител между 2 и \\(143/63\\). За 335 единственият избор е 5, после за 66 е 2 и за 32 е 2. За останалия сбор 15 няма делител между 2 и \\(15/7\\). За б) пример е \\(1+2+32+64+128+256+512+1024=2019\\)."
+    },
+    {
+      "id": "TFMI-2018-SECOND-02",
+      "title": "Целочислени решения на квадратно неравенство",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – целочислени решения на квадратно неравенство",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички цели числа \\((a,b,c)\\), които са решения на неравенството \\(2a^2+2b^2+11c^2-ab-7bc+4ac-8a-7b-2c+20<0\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\((2,3,1),(2,5,1),(2,4,1),(1,4,1),(3,4,1)\\)",
+      "solution": "Лявата страна е цяло число, значи е най-много \\(-1\\). Допълваме до квадрати и получаваме \\((a-b/2)^2+7(b/2-c-1)^2+(a+2c-4)^2\\le2\\). При нечетно \\(b\\) първите два квадрата са по \\(1/4\\) преди умножението със 7, а третият е нула. Така \\(a=4-2c,\\ |a-c-1|\\le1\\), откъдето \\(c=1,a=2,b=3,5\\). При четно \\(b\\) имаме \\(c=b/2-1\\), а \\(a-b/2\\) и \\(a+b-6\\) са сред \\(-1,0,1\\). Разликата им \\(3b/2-6\\) е кратна на 3, значи е нула. Получаваме \\(b=4,c=1,a=1,2,3\\)."
+    },
+    {
+      "id": "TFMI-2018-SECOND-03",
+      "title": "Вписано петоъгълно сечение",
+      "type": "geometry",
+      "topic": "Стереометрия – вписано петоъгълно сечение",
+      "problemTypes": [
+        "C8"
+      ],
+      "isWordProblem": false,
+      "statement": "На ръбовете \\(AB\\) и \\(BC\\) на правоъгълен паралелепипед \\(ABCDA_1B_1C_1D_1\\) са взети точки \\(M\\in AB\\) и \\(N\\in BC\\), като \\(AM:MB=1:3\\) и \\(BN:NC=2:1\\). Да се намери отношението \\(AB:BC:AA_1\\), ако около многоъгълника, получен от пресичането на паралелепипеда с равнината, определена от точките \\(M,N\\) и \\(C_1\\), може да се опише окръжност.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2018-SECOND-03.png",
+          "role": "solution",
+          "width": 1053,
+          "height": 719,
+          "alt": "Петоъгълното сечение MNC₁PK на паралелепипеда и проекцията P₁ на P."
+        }
+      ],
+      "answer": "\\(8\\sqrt2:9:3\\sqrt7\\)",
+      "solution": "Нека ръбовете са \\(a,b,c\\). Равнината пресича \\(A_1D_1\\) в \\(P\\) и \\(AA_1\\) в \\(K\\). От \\(MN\\parallel C_1P\\) следва \\(D_1P=a\\cdot BN/MB=8b/9\\). От \\(NC_1\\parallel PK\\) аналогично \\(A_1K=c/3\\). Трапеците \\(MNC_1P\\) и \\(NC_1PK\\) са вписани, значи равнобедрени. От \\(MP^2=NC_1^2\\) получаваме \\(a^2/16+b^2/81+c^2=b^2/9+c^2\\). От \\(KN^2=C_1P^2\\) получаваме \\(4c^2/9+a^2+4b^2/9=a^2+64b^2/81\\). Така \\(a/b=8\\sqrt2/9,\\ c/b=\\sqrt7/3\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2018-SECOND-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2018-SECOND-04",
+      "title": "Циклична сума на произведения",
+      "type": "extrema",
+      "topic": "Алгебрични изрази – циклична сума на произведения",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Сумата на неотрицателните числа \\(x_i,\\ i=1,\\ldots,n\\) (\\(n\\ge2\\)) е равна на 1. Да се намери най-голямата възможна стойност на \\(x_1x_2+x_2x_3+\\cdots+x_{n-1}x_n+x_nx_1\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(1/\\min(n,4)\\)",
+      "solution": "При \\(n=2\\) имаме \\(2x_1x_2\\le1/2\\), а при \\(n=3\\) сумата е \\((1-\\sum x_i^2)/2\\le1/3\\), с равенство за равни числа. Нека \\(n\\ge4\\), а \\(S\\) е сборът на членовете с четни индекси. При четно \\(n\\) всички произведения влизат в \\(S(1-S)\\le1/4\\). При нечетно \\(n\\ge5\\) завъртаме така, че \\(x_1\\) да е минимално. Единственото липсващо произведение \\(x_nx_1\\) не надхвърля неизползваното \\(x_nx_2\\), значи оценката важи пак. Две съседни числа по \\(1/2\\) и останалите нули дават равенство."
+    },
+    {
+      "id": "TFMI-2018-SECOND-05",
+      "title": "Максимум на най-големия корен",
+      "type": "extrema",
+      "topic": "Алгебрични изрази – максимум на най-големия корен",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(n\\ge3\\) е естествено число, и \\(a_1=3n,\\ a_2=\\frac52(n-1)n\\). Полиномът \\(P(x)=x^n+\\sum_{k=1}^n(-1)^ka_kx^{n-k}\\) има само реални и положителни корени. Ако \\(x_n\\) е най-големият от тези корени, да се намери максималната стойност на \\(x_n\\) и полином \\(P(x)\\), за който тази стойност се достига.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(x_n=2n+1,\\quad P(x)=(x-1)^{n-1}(x-2n-1)\\)",
+      "solution": "По Виет \\(\\sum x_i=3n,\\ \\sum x_i^2=a_1^2-2a_2=4n^2+5n\\). За първите \\(n-1\\) корена неравенството между средното квадратично и аритметичното дава \\((3n-x_n)^2\\le(n-1)(4n^2+5n-x_n^2)\\), т.е. \\((x_n-5+2n)(x_n-2n-1)\\le0\\). Горната граница \\(2n+1\\) се достига, когато всички останали корени са равни на 1."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "TFMI-2018-FIRST-01",
+      "paperId": "TFMI-2018-FIRST",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4df07815f30e924a90cde62d4e7199b913835ce3ae5d146527a0aebc6deb86e1"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ed610398104201e333c8606d3ba4b66eed5241c92796b4f2911e57243d99fbdb"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2018-FIRST-02",
+      "paperId": "TFMI-2018-FIRST",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4df07815f30e924a90cde62d4e7199b913835ce3ae5d146527a0aebc6deb86e1"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ed610398104201e333c8606d3ba4b66eed5241c92796b4f2911e57243d99fbdb"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2018-FIRST-03",
+      "paperId": "TFMI-2018-FIRST",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4df07815f30e924a90cde62d4e7199b913835ce3ae5d146527a0aebc6deb86e1"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ed610398104201e333c8606d3ba4b66eed5241c92796b4f2911e57243d99fbdb"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2018-FIRST-04",
+      "paperId": "TFMI-2018-FIRST",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4df07815f30e924a90cde62d4e7199b913835ce3ae5d146527a0aebc6deb86e1"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ed610398104201e333c8606d3ba4b66eed5241c92796b4f2911e57243d99fbdb"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2018-FIRST-05",
+      "paperId": "TFMI-2018-FIRST",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4df07815f30e924a90cde62d4e7199b913835ce3ae5d146527a0aebc6deb86e1"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ed610398104201e333c8606d3ba4b66eed5241c92796b4f2911e57243d99fbdb"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2018-FIRST-06",
+      "paperId": "TFMI-2018-FIRST",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4df07815f30e924a90cde62d4e7199b913835ce3ae5d146527a0aebc6deb86e1"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ed610398104201e333c8606d3ba4b66eed5241c92796b4f2911e57243d99fbdb"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2018-FIRST-07",
+      "paperId": "TFMI-2018-FIRST",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4df07815f30e924a90cde62d4e7199b913835ce3ae5d146527a0aebc6deb86e1"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ed610398104201e333c8606d3ba4b66eed5241c92796b4f2911e57243d99fbdb"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2018-FIRST-08",
+      "paperId": "TFMI-2018-FIRST",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4df07815f30e924a90cde62d4e7199b913835ce3ae5d146527a0aebc6deb86e1"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "ed610398104201e333c8606d3ba4b66eed5241c92796b4f2911e57243d99fbdb"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2018-SECOND-01",
+      "paperId": "TFMI-2018-SECOND",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1c03928b5747b98df991280a57c15dbfba1527761ee4c50989a58cc404c53153"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7a775c7ce14670e1602905d1082a0211fcfb6fd1301940d1254fb95a77fe8f28"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2018-SECOND-02",
+      "paperId": "TFMI-2018-SECOND",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1c03928b5747b98df991280a57c15dbfba1527761ee4c50989a58cc404c53153"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7a775c7ce14670e1602905d1082a0211fcfb6fd1301940d1254fb95a77fe8f28"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2018-SECOND-03",
+      "paperId": "TFMI-2018-SECOND",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1c03928b5747b98df991280a57c15dbfba1527761ee4c50989a58cc404c53153"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7a775c7ce14670e1602905d1082a0211fcfb6fd1301940d1254fb95a77fe8f28"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2018-SECOND-04",
+      "paperId": "TFMI-2018-SECOND",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1c03928b5747b98df991280a57c15dbfba1527761ee4c50989a58cc404c53153"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7a775c7ce14670e1602905d1082a0211fcfb6fd1301940d1254fb95a77fe8f28"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2018-SECOND-05",
+      "paperId": "TFMI-2018-SECOND",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "1c03928b5747b98df991280a57c15dbfba1527761ee4c50989a58cc404c53153"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 4–5",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2018/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7a775c7ce14670e1602905d1082a0211fcfb6fd1301940d1254fb95a77fe8f28"
+        }
+      ]
+    }
+  ]
+}

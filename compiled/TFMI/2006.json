@@ -1,0 +1,682 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "TFMI",
+  "year": 2006,
+  "problems": [
+    {
+      "id": "TFMI-2006-FIRST-01",
+      "title": "Показателно уравнение с основи 4, 6 и 9",
+      "type": "algebra",
+      "topic": "Степени и логаритми – показателно уравнение с основи 4, 6 и 9",
+      "problemTypes": [
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението 4 · 4ˣ − 6ˣ = 18 · 9ˣ.",
+      "responseType": "written",
+      "images": [],
+      "answer": "x = −2",
+      "solution": "Делим на 9ˣ и полагаме y = (2/3)ˣ. Тогава 4y² − y − 18 = 0 с корени 9/4 и −2. Само положителният корен е допустим и дава x = −2."
+    },
+    {
+      "id": "TFMI-2006-FIRST-02",
+      "title": "Неотрицателен тричлен с параметър",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – неотрицателен тричлен с параметър",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят стойностите на реалния параметър m, за които неравенството x² + m(m + 3)x + 25 ≥ 0 е изпълнено за всяко реално x.",
+      "responseType": "written",
+      "images": [],
+      "answer": "m ∈ [−5, 2]",
+      "solution": "Изискваме дискриминантата да е неположителна. Получаваме (m − 2)(m + 5)(m² + 3m + 10) ≤ 0. Последният множител е винаги положителен, така че −5 ≤ m ≤ 2."
+    },
+    {
+      "id": "TFMI-2006-FIRST-03",
+      "title": "Лице на трапец по основи и диагонали",
+      "type": "geometry",
+      "topic": "Планиметрия – лице на трапец по основи и диагонали",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери лицето на трапец ABCD с основи AB = 10, CD = 5 и диагонали AC = 14, BD = 13.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2006-FIRST-03.png",
+          "role": "solution",
+          "width": 492,
+          "height": 238,
+          "alt": "Трапец ABCD и триъгълник ACK с CK, успоредна на BD."
+        }
+      ],
+      "answer": "84",
+      "solution": "През C прекарваме CK ∥ BD до продължението на AB. Триъгълникът ACK има страни 14, 13 и 15 и по Хероновата формула лице 84. Понеже AK = AB + CD, а височината е същата, това е и лицето на трапеца.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2006-FIRST-03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2006-FIRST-04",
+      "title": "Успоредно сечение на триъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – успоредно сечение на триъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Успоредните прави \\(m_1,m_2,m_3\\) и \\(m_4\\) са разположени в този ред, като разстоянието между \\(m_1\\) и \\(m_2\\) е 1, между \\(m_2\\) и \\(m_3\\) е 2 и между \\(m_3\\) и \\(m_4\\) е 1. Върховете на триъгълник ABC лежат съответно върху \\(m_1,m_3\\) и \\(m_4\\). Триъгълникът отсича от \\(m_2\\) отсечка MN. Да се намери отношението \\(MN/S_{ABC}\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2006-FIRST-04.png",
+          "role": "solution",
+          "width": 318,
+          "height": 290,
+          "alt": "Четири успоредни прави и отсечките MN и CD в триъгълника."
+        }
+      ],
+      "answer": "1/6",
+      "solution": "Нека върху третата права триъгълникът отсича CD. По подобие MN = CD/3. Двата триъгълника с обща основа CD имат височини 3 и 1, затова общото лице е 2 · CD и търсеното отношение е 1/6.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2006-FIRST-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2006-FIRST-05",
+      "title": "Ъгъл към медиана и катет",
+      "type": "geometry",
+      "topic": "Планиметрия – ъгъл към медиана и катет",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е правоъгълен триъгълник ABC с ∠ACB = 90° и ∠BAC = 60°. Точките M и N лежат съответно върху медианата CD (D ∈ AB) и катета BC, като ∠MAD = 45° и ∠NDB = 75°. Да се намери ∠MND.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2006-FIRST-05.png",
+          "role": "solution",
+          "width": 495,
+          "height": 269,
+          "alt": "Медиана CD, точки M и N и ъгли при пресичането на отсечките."
+        }
+      ],
+      "answer": "90°",
+      "solution": "Нека AB = 2 и φ = ∠MND. Синусовата теорема в ADM дава \\(DM=\\sqrt2/(2\\sin75^\\circ)\\). От равнобедрения BND имаме \\(DN=2\\cos75^\\circ\\). В DNM прилагаме синусовата теорема и получаваме \\(\\sqrt2\\sin(135^\\circ-\\varphi)=\\sin\\varphi\\). След разкриване остава cos φ = 0, т.е. φ = 90°.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2006-FIRST-05.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2006-FIRST-06",
+      "title": "Произведение от разстояния до три върха",
+      "type": "geometry",
+      "topic": "Планиметрия – произведение от разстояния до три върха",
+      "problemTypes": [
+        "C6",
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABC е равностранен триъгълник със страна 2. Точката M лежи на страната AB. Да се докаже, че AM · BM · CM ≤ √3.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2006-FIRST-06.png",
+          "role": "solution",
+          "width": 301,
+          "height": 304,
+          "alt": "Равностранен триъгълник с височина CD и точка M на AB."
+        }
+      ],
+      "answer": "AM · BM · CM ≤ √3. Равенство има в средата на AB.",
+      "solution": "Нека D е средата на AB и x = MD. Тогава CD = √3 и произведението е f(x) = (1 − x²)√(3 + x²), където 0 ≤ x ≤ 1. Производната има знак на −3x³ − 5x и е неположителна. Затова f(x) ≤ f(0) = √3.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2006-FIRST-06.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2006-FIRST-07",
+      "title": "Сборове и разлики на страните на триъгълник",
+      "type": "arithmetic",
+      "topic": "Уравнения и неравенства – сборове и разлики на страните на триъгълник",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека a, b и c са дължините на страните на триъгълник. Да се докаже, че (a + b − c)(a + c − b)(b + c − a) ≤ abc.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Неравенството е вярно, с равенство при равностранен триъгълник.",
+      "solution": "Полагаме A = a + b − c, B = a + c − b и C = b + c − a. Те са положителни. От неравенството между средното аритметично и средното геометрично a = (A + B)/2 ≥ √(AB). Аналогично b ≥ √(AC) и c ≥ √(BC). Умножаваме трите неравенства и получаваме abc ≥ ABC."
+    },
+    {
+      "id": "TFMI-2006-FIRST-08",
+      "title": "Просто число между 1000 и 2000",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – просто число между 1000 и 2000",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Докажете, че между 1000 и 2000 има поне едно просто число.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Например 1009.",
+      "solution": "Ако 1009 е съставно, има прост делител, който не надхвърля √1009. Никое от простите числа 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 и 31 не дели 1009."
+    },
+    {
+      "id": "TFMI-2006-FIRST-09",
+      "title": "Програма на футболен турнир",
+      "type": "logic",
+      "topic": "Комбинации и разположения – програма на футболен турнир",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Шест отбора A, B, C, D, E и F участват в турнир по футбол. Всеки трябва да изиграе по една среща с всеки от останалите пет. За първия кръг са определени да играят двойките (A, B), (C, D), (E, F). Напишете програма за II, III, IV и V кръг на турнира.",
+      "responseType": "written",
+      "images": [],
+      "answer": "II. AF, DB, CE. III. AC, BF, DE. IV. AD, BE, CF. V. AE, BC, DF.",
+      "solution": "С фиксирания първи кръг AB, CD, EF и посочените четири кръга всеки отбор участва по веднъж във всеки кръг и играе с пет различни съперника."
+    },
+    {
+      "id": "TFMI-2006-FIRST-10",
+      "title": "Проекции върху ръбовете на шестоъгълна пирамида",
+      "type": "geometry",
+      "topic": "Стереометрия – проекции върху ръбовете на шестоъгълна пирамида",
+      "problemTypes": [
+        "C8"
+      ],
+      "isWordProblem": false,
+      "statement": "Основата \\(A_1A_2A_3A_4A_5A_6\\) на шестоъгълна пирамида \\(MA_1A_2A_3A_4A_5A_6\\) е правилен шестоъгълник, а околният ръб \\(MA_1\\) е перпендикулярен на равнината на основата. От точката \\(A_1\\) са спуснати перпендикуляри \\(A_1B_i\\) към околните ръбове \\(MA_i\\), като \\(B_i\\in MA_i\\) за i = 2, 3, 4, 5, 6. Да се докаже, че точките \\(B_2,B_3,B_4,B_5,B_6\\) лежат на една окръжност.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2006-FIRST-10.png",
+          "role": "solution",
+          "width": 402,
+          "height": 474,
+          "alt": "Шестоъгълната пирамида и петите на перпендикулярите към околните ръбове."
+        }
+      ],
+      "answer": "Петте точки лежат на една окръжност.",
+      "solution": "Всички точки \\(B_i\\) лежат на сферата с диаметър \\(MA_1\\). За \\(i\\ne4\\) правата \\(A_iA_4\\) е перпендикулярна на \\(A_1A_i\\) поради диаметъра \\(A_1A_4\\) и на \\(MA_1\\) по посока, значи е перпендикулярна на равнината \\(MA_1A_i\\). Тогава \\(A_1B_i\\) е перпендикулярна и на \\(A_iA_4\\), и на \\(MA_i\\), следователно и на \\(MA_4\\). Всички точки са в равнината през \\(A_1\\), перпендикулярна на \\(MA_4\\), която сече сферата в окръжност.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2006-FIRST-10.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2006-SECOND-01",
+      "title": "Лице на триъгълник до вписаната окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – лице на триъгълник до вписаната окръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В триъгълника ABC е вписана окръжност k с център O и радиус r = 3, като OC = 5. Върху страните AC и BC са избрани съответно точки M и N, такива че правата MN не пресича k. Да се намери най-голямата възможна стойност на лицето на триъгълника CMN.",
+      "responseType": "written",
+      "images": [],
+      "answer": "No answer available"
+    },
+    {
+      "id": "TFMI-2006-SECOND-02",
+      "title": "Сума със степени на две",
+      "type": "arithmetic",
+      "topic": "Степени и логаритми – сума със степени на две",
+      "problemTypes": [
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(S_n=1+3\\cdot2+5\\cdot2^2+\\cdots+(2n-1)\\cdot2^{n-1}\\), n = 1, 2, 3, … . Да се намерят всички n, за които \\(\\log_2(S_n-3)\\) е цяло число.",
+      "responseType": "written",
+      "images": [],
+      "answer": "n = 2",
+      "solution": "По индукция \\(S_n=3+(2n-3)2^n\\). За n = 1 аргументът е отрицателен. За n ≥ 2 той е степен на две само ако положителният нечетен множител 2n − 3 е 1. Получаваме n = 2 и действително \\(S_2-3=4\\)."
+    },
+    {
+      "id": "TFMI-2006-SECOND-03",
+      "title": "Общ делител на редица",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – общ делител на редица",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери най-големият общ делител на числата \\(a_n=7^{n+2}+8^{2n+1}\\), n = 1, 2, 3, … .",
+      "responseType": "written",
+      "images": [],
+      "answer": "57",
+      "solution": "Имаме \\(a_1=855\\), \\(a_2=35169\\), а НОД(855, 35169) = 57. От \\(a_{n+1}=7a_n+57\\cdot8^{2n+1}\\) по индукция следва, че всички членове са кратни на 57."
+    },
+    {
+      "id": "TFMI-2006-SECOND-04",
+      "title": "Оценка чрез вторите разлики",
+      "type": "arithmetic",
+      "topic": "Редици и закономерности – оценка чрез вторите разлики",
+      "problemTypes": [
+        "B1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Редицата от реални числа \\(a_0,a_1,\\ldots,a_{n+1}\\) удовлетворява условията \\(a_0=0,\\ a_{n+1}=0,\\ |a_k-2a_{k+m}+a_{k+2m}|\\le1\\) за всички цели k ≥ 0 и m ≥ 1, за които \\(1\\le k+2m\\le n+1\\). Да се докаже, че \\(|a_j|\\le1\\) за j = 1, …, n.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(|a_j|\\le1\\) за всеки вътрешен индекс j.",
+      "solution": "Нека \\(M=|a_j|\\) е най-голямата абсолютна стойност за вътрешен индекс. Вземаме \\(m=\\min(j,n+1-j)\\) и \\(k=j-m\\). Единият от двата крайни члена с индекси j − m и j + m е нула, а другият има модул най-много M. От условието и неравенството на триъгълника \\(2M\\le1+M\\), откъдето M ≤ 1."
+    },
+    {
+      "id": "TFMI-2006-SECOND-05",
+      "title": "Старши коефициент на кубичен полином",
+      "type": "algebra",
+      "topic": "Функции и графики – старши коефициент на кубичен полином",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(P(x)=c(x-x_1)(x-x_2)(x-x_3)\\), където c е реално число, \\(-1<x_1<x_2<x_3<1\\) и \\(|P(-1)|=|P(-1/2)|=|P(1/2)|=|P(1)|=1\\). Да се докаже, че \\(|c|\\ge4\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "|c| ≥ 4. Всъщност |c| = 4.",
+      "solution": "След евентуална смяна на знака c > 0, така че P(−1) = −1 и P(1) = 1. Изваждаме два пъти разликата P(1/2) − P(−1/2) от P(1) − P(−1) и получаваме \\(3c/2=2-2(P(1/2)-P(-1/2))\\). Следователно c = 4 или c = 4/3. Във втория случай двете вътрешни стойности са еднакви. Със замяната P(x) с −P(−x) при нужда те са 1. Тогава \\(P(x)=1+\\frac43(x^2-1/4)(x-1)\\). На [−1/2, 1/2] този израз е поне 1, а на [1/2, 1] е поне 1 − (4/3)(3/4)(1/2) > 0. На (−1, −1/2) е строго растящ, защото и двата положителни множителя в \\((x^2-1/4)(1-x)\\) намаляват. Три корена са невъзможни. Остава c = 4."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "TFMI-2006-FIRST-01",
+      "paperId": "TFMI-2006-FIRST",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2212f1f458327022e255cfeff4436df5c4f3f2fe7cb004b7b8e51bb7a933082c"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a64bbb583307a50b735a20eb5a9c42beed0066820f1f798a1c0609a42991c4b0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2006-FIRST-02",
+      "paperId": "TFMI-2006-FIRST",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2212f1f458327022e255cfeff4436df5c4f3f2fe7cb004b7b8e51bb7a933082c"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a64bbb583307a50b735a20eb5a9c42beed0066820f1f798a1c0609a42991c4b0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2006-FIRST-03",
+      "paperId": "TFMI-2006-FIRST",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2212f1f458327022e255cfeff4436df5c4f3f2fe7cb004b7b8e51bb7a933082c"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a64bbb583307a50b735a20eb5a9c42beed0066820f1f798a1c0609a42991c4b0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2006-FIRST-04",
+      "paperId": "TFMI-2006-FIRST",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2212f1f458327022e255cfeff4436df5c4f3f2fe7cb004b7b8e51bb7a933082c"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a64bbb583307a50b735a20eb5a9c42beed0066820f1f798a1c0609a42991c4b0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2006-FIRST-05",
+      "paperId": "TFMI-2006-FIRST",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2212f1f458327022e255cfeff4436df5c4f3f2fe7cb004b7b8e51bb7a933082c"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a64bbb583307a50b735a20eb5a9c42beed0066820f1f798a1c0609a42991c4b0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2006-FIRST-06",
+      "paperId": "TFMI-2006-FIRST",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2212f1f458327022e255cfeff4436df5c4f3f2fe7cb004b7b8e51bb7a933082c"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a64bbb583307a50b735a20eb5a9c42beed0066820f1f798a1c0609a42991c4b0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2006-FIRST-07",
+      "paperId": "TFMI-2006-FIRST",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2212f1f458327022e255cfeff4436df5c4f3f2fe7cb004b7b8e51bb7a933082c"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a64bbb583307a50b735a20eb5a9c42beed0066820f1f798a1c0609a42991c4b0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2006-FIRST-08",
+      "paperId": "TFMI-2006-FIRST",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2212f1f458327022e255cfeff4436df5c4f3f2fe7cb004b7b8e51bb7a933082c"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a64bbb583307a50b735a20eb5a9c42beed0066820f1f798a1c0609a42991c4b0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2006-FIRST-09",
+      "paperId": "TFMI-2006-FIRST",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 9, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2212f1f458327022e255cfeff4436df5c4f3f2fe7cb004b7b8e51bb7a933082c"
+        },
+        {
+          "label": "Решение и оценяване, № 9, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a64bbb583307a50b735a20eb5a9c42beed0066820f1f798a1c0609a42991c4b0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2006-FIRST-10",
+      "paperId": "TFMI-2006-FIRST",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 10, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "2212f1f458327022e255cfeff4436df5c4f3f2fe7cb004b7b8e51bb7a933082c"
+        },
+        {
+          "label": "Решение и оценяване, № 10, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a64bbb583307a50b735a20eb5a9c42beed0066820f1f798a1c0609a42991c4b0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2006-SECOND-01",
+      "paperId": "TFMI-2006-SECOND",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "unavailable",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f0bf8f65845fadf08ef04e42ba2dba7a16e0d9cbdcce63c07b64413892581ae3"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2006-SECOND-02",
+      "paperId": "TFMI-2006-SECOND",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f0bf8f65845fadf08ef04e42ba2dba7a16e0d9cbdcce63c07b64413892581ae3"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2006-SECOND-03",
+      "paperId": "TFMI-2006-SECOND",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f0bf8f65845fadf08ef04e42ba2dba7a16e0d9cbdcce63c07b64413892581ae3"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2006-SECOND-04",
+      "paperId": "TFMI-2006-SECOND",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f0bf8f65845fadf08ef04e42ba2dba7a16e0d9cbdcce63c07b64413892581ae3"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2006-SECOND-05",
+      "paperId": "TFMI-2006-SECOND",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2006/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "f0bf8f65845fadf08ef04e42ba2dba7a16e0d9cbdcce63c07b64413892581ae3"
+        }
+      ]
+    }
+  ]
+}

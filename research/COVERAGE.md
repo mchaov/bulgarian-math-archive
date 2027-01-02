@@ -54,7 +54,7 @@ Select the competition for the research brief or the paper count for its registe
 | [REB · Ребус](competitions/REB.md) | active | [35](../sources/papers/REB.json) | 2019, 2022–2025 | 578 | 10 | 0 | 0 | 1 | — |
 | [TNT · 30 задачи на 30 езика](competitions/TNT.md) | active | [6](../sources/papers/TNT.json) | 2017–2019, 2023–2025 | 179 | 1 | 0 | 0 | 0 | — |
 | [RH · Роман Хайнацки](competitions/RH.md) | active | [42](../sources/papers/RH.json) | 2007–2015, 2017 | 179 | 44 | 0 | 0 | 0 | — |
-| [TFMI · Проф. Борислав Боянов](competitions/TFMI.md) | active | [0](../sources/papers/TFMI.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [TFMI · Проф. Борислав Боянов](competitions/TFMI.md) | active | [36](../sources/papers/TFMI.json) | 2006–2020, 2023–2025 | 244 | 2 | 0 | 0 | 0 | — |
 
 ## Collections
 
@@ -88,6 +88,6 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 24 | Седмица на олимпийската математика | 127 |
 | 25 | Предучилищна възраст | 10 |
 | 26 | 30 задачи на 30 езика | 180 |
-| 27 | Национално състезание по елементарна математика „Проф. Борислав Боянов“ | 0 |
+| 27 | Национално състезание по елементарна математика „Проф. Борислав Боянов“ | 246 |
 
-62,288 problem and collection pairs across 27 collections.
+62,534 problem and collection pairs across 27 collections.

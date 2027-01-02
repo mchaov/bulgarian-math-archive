@@ -1,0 +1,653 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "TFMI",
+  "year": 2024,
+  "problems": [
+    {
+      "id": "TFMI-2024-FIRST-01",
+      "title": "Уравнение с два модула",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – уравнение с два модула",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението \\(2x+|x+2|=|10+3x-x^2|\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(2\\sqrt2\\) и \\(3+\\sqrt{21}\\).",
+      "solution": "Разлагаме \\(10+3x-x^2=-(x+2)(x-5)\\). При \\(x<-2\\) получаваме \\(x^2-4x-8=0\\), чиито корени \\(2\\pm\\sqrt{12}\\) не са в интервала. При \\(-2\\le x<5\\) остава \\(x^2=8\\) с допустим корен \\(2\\sqrt2\\). При \\(x\\ge5\\) имаме \\(x^2-6x-12=0\\), откъдето приемаме само \\(3+\\sqrt{21}\\)."
+    },
+    {
+      "id": "TFMI-2024-FIRST-02",
+      "title": "Ъглополовящи и вписана окръжност в правоъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – ъглополовящи и вписана окръжност в правоъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е правоъгълник ABCD със страни AB = 12 и BC = 5. Нека AL (\\(L\\in BC\\)) е ъглополовящата на ∠BAC и точката O е център на вписаната в \\(\\triangle ACD\\) окръжност. Да се намери радиусът на описаната около \\(\\triangle ALO\\) окръжност.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2024-FIRST-02.png",
+          "role": "solution",
+          "width": 636,
+          "height": 326,
+          "alt": "Правоъгълникът ABCD с вписана в ACD окръжност и оцветен триъгълник ALO."
+        }
+      ],
+      "answer": "\\(\\dfrac{\\sqrt{5018}}{10}\\).",
+      "solution": "От \\(AC=13\\) и \\(CL/BL=AC/AB=13/12\\) намираме \\(CL=13/5\\). Вписаният радиус в ACD е \\((5+12-13)/2=2\\). За \\(OM\\parallel AB,\\ M\\in BC\\) имаме \\(OM=12-2=10\\) и \\(LM=13/5-2=3/5\\), следователно \\(LO=\\sqrt{2509}/5\\). Ъглополовящите AL и AO сключват половината от правия ъгъл BAD. По синусовата теорема \\(R=LO/(2\\sin45^\\circ)=\\sqrt{5018}/10\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2024-FIRST-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2024-FIRST-03",
+      "title": "Система с разлагане на множители",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – система с разлагане на множители",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши системата \\[\\begin{cases}x^2+xy+3y=9,\\\\2x^2-3xy+y^2=9.\\end{cases}\\]",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(\\left(-3;\\dfrac{-9\\pm3\\sqrt5}2\\right),\\ (\\tfrac52;\\tfrac12),\\ (0;3)\\).",
+      "solution": "Първото уравнение е \\((x+3)(x+y-3)=0\\). При \\(x=-3\\) второто дава \\(y^2+9y+9=0\\), т.е. \\(y=(-9\\pm3\\sqrt5)/2\\). При \\(x=3-y\\) получаваме \\(2y^2-7y+3=0\\), откъдето \\(y=1/2\\) или \\(3\\) и съответно \\(x=5/2\\) или \\(0\\)."
+    },
+    {
+      "id": "TFMI-2024-FIRST-04",
+      "title": "Синус на ъгъл между диагонали",
+      "type": "geometry",
+      "topic": "Планиметрия – синус на ъгъл между диагонали",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Четириъгълникът ABCD има дължини на страните AB = 3, BC = 2, CD = 7, DA = 6 и е вписан в окръжност. Ако \\(\\varphi\\) е ъгълът между диагоналите AC и BD, да се намери \\(\\sin\\varphi\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2024-FIRST-04.png",
+          "role": "solution",
+          "width": 653,
+          "height": 675,
+          "alt": "Вписан четириъгълник ABCD с дължини на страните и означен ъгъл φ при пресичането на диагоналите."
+        }
+      ],
+      "answer": "\\(\\dfrac{4\\sqrt7}{11}\\).",
+      "solution": "Нека \\(\\alpha=\\angle BAD,\\ \\beta=\\angle ABC\\). Срещуположните ъгли имат противоположни косинуси. По косинусовата теорема \\(BD^2=45-36\\cos\\alpha=53+28\\cos\\alpha\\) и \\(AC^2=13-12\\cos\\beta=85+84\\cos\\beta\\). Оттук \\(BD^2=99/2,\\ AC^2=22,\\ \\cos\\beta=-3/4\\). Значи \\(S=(3\\cdot2+6\\cdot7)\\sin\\beta/2=6\\sqrt7\\). От \\(2S=AC\\cdot BD\\sin\\varphi\\) получаваме \\(\\sin\\varphi=12\\sqrt7/33\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2024-FIRST-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2024-FIRST-05",
+      "title": "Условие за два различни корена",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – условие за два различни корена",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят стойностите на реалния параметър \\(p\\), за които уравнението \\(x^2-2(p+1)x+3p+7=0\\) има два реални корена \\(x_1<x_2\\), такива че \\(2x_1x_2-3x_1-2x_2>2p+8\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(p\\in(-\\infty;-2)\\cup(7;\\infty)\\).",
+      "solution": "Условието за различни реални корени е \\((p+2)(p-3)>0\\). По Виет \\(x_1x_2=3p+7,\\ x_1+x_2=2(p+1)\\), затова неравенството е \\(x_2>2p\\), т.е. \\(\\sqrt{p^2-p-6}>p-1\\). При \\(p<-2\\) това е изпълнено. При \\(p>3\\) можем да повдигнем на квадрат и получаваме \\(p>7\\)."
+    },
+    {
+      "id": "TFMI-2024-FIRST-06",
+      "title": "Сбор на четири номера от урни",
+      "type": "probability-statistics",
+      "topic": "Вероятности и статистика – сбор на четири номера от урни",
+      "problemTypes": [
+        "D4",
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "В четири урни има по 4 топки. Във всяка урна топките са номерирани с числата от 1 до 4. По произволен начин изваждаме по една топка от всяка урна. Да се намери вероятността сборът от номерата на извадените 4 топки да е равен на 10.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(\\dfrac{11}{64}\\).",
+      "solution": "В ненамаляващ ред четворките със сбор 10 са (1,1,4,4), (1,2,3,4), (1,3,3,3), (2,2,2,4) и (2,2,3,3). Те имат съответно 6, 24, 4, 4 и 6 различни наредби. Общо 44 от \\(4^4=256\\) равновъзможни изхода са благоприятни, затова вероятността е \\(44/256=11/64\\)."
+    },
+    {
+      "id": "TFMI-2024-FIRST-07",
+      "title": "Геометрична прогресия и златно сечение",
+      "type": "patterns",
+      "topic": "Редици и закономерности – геометрична прогресия и златно сечение",
+      "problemTypes": [
+        "B1",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадена е строго растяща геометрична прогресия с първи член равен на 1, в която третият, седмият и деветият член са последователни членове на аритметична прогресия. Да се намери частното на геометричната прогресия. Ако \\(d\\) е разликата на аритметичната прогресия, да се пресметне стойността на израза \\(A=d^4-7d^2+2024\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(q=\\sqrt{\\dfrac{1+\\sqrt5}2},\\quad A=2023\\).",
+      "solution": "Частното \\(q>1\\) удовлетворява \\(2q^6=q^2+q^8\\). При \\(t=q^2>1\\) получаваме \\((t-1)(t^2-t-1)=0\\), значи \\(t=(1+\\sqrt5)/2\\). От \\(t^2=t+1\\) следва \\(d=t^3-t=t+1,\\ d^2=3t+2\\). Тогава \\(A=9(t^2-t)+2014=2023\\)."
+    },
+    {
+      "id": "TFMI-2024-FIRST-08",
+      "title": "Лице на наклонен триъгълник в пирамида",
+      "type": "geometry",
+      "topic": "Стереометрия – лице на наклонен триъгълник в пирамида",
+      "problemTypes": [
+        "C8",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "В пирамидата VABCD основата ABCD е ромб, AB = 2 и ∠BAC = 30°. Нека μ е равнината на основата ABCD. Ръбът VA е перпендикулярен на равнината μ. През C е прекарана права ℓ, която лежи в μ и ℓ ⟂ VC. Правата ℓ пресича правите AB и AD, съответно в точките B′ и D′. Да се намери лицето на △VB′D′, ако двустенният ъгъл между равнините (VB′D′) и μ има големина 45°.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2024-FIRST-08.png",
+          "role": "solution",
+          "width": 691,
+          "height": 448,
+          "alt": "Ромб ABCD с продължения до B′ и D′ и наклонената равнина през V и правата B′D′."
+        }
+      ],
+      "answer": "\\(4\\sqrt6\\).",
+      "solution": "Проекцията на VC върху μ е AC. По теоремата за трите перпендикуляра ℓ ⟂ AC, затова B'D' ∥ BD. Диагоналите на ромба се разполовяват, следователно △AB'D' е подобен на △ABD с коефициент 2. Получаваме \\(S_{AB'D'}=4S_{ABD}=4\\cdot2\\sin60^\\circ=4\\sqrt3\\). Това е лицето на проекцията на △VB'D'. Делим на \\(\\cos45^\\circ\\) и получаваме \\(4\\sqrt6\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2024-FIRST-08.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2024-SECOND-01",
+      "title": "Логаритмично уравнение с единствено решение",
+      "type": "algebra",
+      "topic": "Степени и логаритми – логаритмично уравнение с единствено решение",
+      "problemTypes": [
+        "E5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят стойностите на реалния параметър \\(p\\), за които уравнението \\(p\\log_p(x^3)+\\log_{x^3}p=p\\) има единствено решение и да се намери това решение.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(p=4,\\ x=\\sqrt[3]2\\).",
+      "solution": "Допустими са \\(x,p>0,\\ x\\ne1,\\ p\\ne1\\). При \\(t=3\\log_p x\\ne0\\) получаваме \\(pt+1/t=p\\), т.е. \\(pt^2-pt+1=0\\). На всеки корен съответства точно едно \\(x\\), така че дискриминантата трябва да е нула. От \\(p^2-4p=0\\) остава \\(p=4\\), откъдето \\(t=1/2,\\ x=4^{1/6}=\\sqrt[3]2\\)."
+    },
+    {
+      "id": "TFMI-2024-SECOND-02",
+      "title": "Страни по пресечна точка на медиана и ъглополовяща",
+      "type": "geometry",
+      "topic": "Планиметрия – страни по пресечна точка на медиана и ъглополовяща",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В △ABC ъглополовящата CL на ъгъл ∠ACB (\\(L\\in AB\\)) и медианата AM (\\(M\\in BC\\)) се пресичат в точка K, така че CK : KL = 4 : 1. Да се намерят страните на △ABC, ако KM = 3 и ∠ACB = 60°.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2024-SECOND-02.png",
+          "role": "solution",
+          "width": 806,
+          "height": 348,
+          "alt": "Триъгълник ABC с пресичащи се в K медиана AM и ъглополовяща CL."
+        }
+      ],
+      "answer": "\\(AC=\\dfrac{10}{\\sqrt7},\\ BC=\\dfrac{30}{\\sqrt7},\\ AB=10\\).",
+      "solution": "По Менелай за LBC и AM имаме \\((LA/AB)(BM/MC)(CK/KL)=1\\), следователно \\(LA/AB=1/4\\). Значи \\(AC:BC=AL:LB=1:3\\). За \\(AC=x,\\ BC=3x\\) по косинусовата теорема \\(AB=\\sqrt7x\\). По Менелай за ABM и CL получаваме \\((AL/LB)(BC/CM)(MK/KA)=1\\), т.е. \\(MK:KA=3:2\\), откъдето \\(AM=5\\). По формулата за медианата \\(25=(2AC^2+2AB^2-BC^2)/4=7x^2/4\\) и \\(x=10/\\sqrt7\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2024-SECOND-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2024-SECOND-03",
+      "title": "Симетрична система с различни реални числа",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – симетрична система с различни реални числа",
+      "problemTypes": [
+        "E2",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички двойки от реални числа \\((a;b)\\), такива че \\[\\begin{cases}5a^6+4a^5=5b^6+4b^5,\\\\6a^5+5a^4=6b^5+5b^4\\end{cases}\\quad\\text{и}\\quad a\\ne b.\\]",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(\\left(\\dfrac{-1+\\sqrt5}4;\\dfrac{-1-\\sqrt5}4\\right)\\) и разменената двойка.",
+      "solution": "Ако \\(a=-b\\), първото равенство дава \\(a=b=0\\), което е изключено. Три пъти първото равенство минус два пъти второто, след деление на \\(5(a^2-b^2)\\), дава \\(3(a^4+a^2b^2+b^4)=2(a^2+b^2)\\). Функцията \\(t^4(6t+5)\\) е отрицателна и строго растяща за \\(t<-5/6\\) и неотрицателна за останалите \\(t\\), затова \\(a,b\\ge-5/6\\). Събираме уравненията и коренуваме, за да получим \\(a^2(a+1)=b^2(b+1)\\). Делим разликата на \\(a-b\\) и при \\(x=a+b,\\ y=ab\\) намираме \\(y=x^2+x\\). Заместваме в \\(3((x^2-2y)^2-y^2)=2(x^2-2y)\\) и получаваме \\(x(3x+4)(2x+1)=0\\). Стойността 0 отпада, а при \\(-4/3\\) имаме \\(a=b\\). При \\(x=-1/2,\\ y=-1/4\\) числата са различните корени на \\(4t^2+2t-1=0\\) и удовлетворяват системата."
+    },
+    {
+      "id": "TFMI-2024-SECOND-04",
+      "title": "Периметър на четириъгълник между точки на трисекция",
+      "type": "geometry",
+      "topic": "Координати и вектори – периметър на четириъгълник между точки на трисекция",
+      "problemTypes": [
+        "C7",
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е изпъкнал четириъгълник ABCD. Върху страната AB са избрани точки E и F, така че AE = EF = FB; върху страната BC са избрани точки G и H, така че BG = GH = HC; върху страната CD са избрани точки K и L, така че CK = KL = LD; върху страната DA са избрани точки M и N, така че DM = MN = NA. Нека GN пресича EL и FK, съответно в точките Q и R, HM пресича EL и FK, съответно в точките T и S. Да се докаже, че ако P е периметърът на четириъгълника QRST, тогава \\(P=\\dfrac13(NG+FK+MH+LE)\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2024-SECOND-04.png",
+          "role": "solution",
+          "width": 612,
+          "height": 580,
+          "alt": "Страните на ABCD са разделени на третини. Четирите вътрешни отсечки ограждат QRST."
+        },
+        {
+          "assetId": "TFMI-2024-SECOND-04-2.png",
+          "role": "solution",
+          "width": 586,
+          "height": 422,
+          "alt": "Векторите на страните и построението на C′ спрямо диагонала BD."
+        }
+      ],
+      "answer": "\\(P=(NG+FK+MH+LE)/3\\).",
+      "solution": "Означаваме с \\(\\vec a,\\vec b,\\vec c,\\vec d\\) последователно векторите на страните AB, BC, CD, DA. Нека \\(\\overrightarrow{EQ}=\\lambda\\overrightarrow{EL}\\), \\(\\overrightarrow{NQ}=\\mu\\overrightarrow{NG}\\). Записваме \\(\\overrightarrow{AQ}\\) през E и през N, като \\(3\\overrightarrow{EL}=2\\vec a+3\\vec b+2\\vec c,\\ 3\\overrightarrow{NG}=\\vec d+3\\vec a+\\vec b\\). С \\(\\vec d=-\\vec a-\\vec b-\\vec c\\) получаваме \\((2\\lambda-2\\mu)(\\vec a-\\vec c/2)+(3\\lambda-1)(\\vec b+\\vec c)=0\\). Векторът \\(\\vec b+\\vec c\\) е диагоналът BD, а \\(\\vec a-\\vec c/2\\) е AC′, където \\(\\overrightarrow{BC'}=-\\vec c/2\\). Точките A и C′ са от различни страни на BD, така че векторите са независими. Значи \\(\\lambda=\\mu=1/3\\). По същия начин за останалите три пресечни точки всяка от четирите отсечки е разделена на три равни части. Събираме дължините на средните им третини.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2024-SECOND-04.png",
+            "TFMI-2024-SECOND-04-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2024-SECOND-05",
+      "title": "Нулеви коефициенти в произведение от биноми",
+      "type": "algebra",
+      "topic": "Комбинации и разположения – нулеви коефициенти в произведение от биноми",
+      "problemTypes": [
+        "D2",
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят естествените числа \\(n\\in[2000,2100]\\), за които полиномът \\(p(x)=(x-1)^2(x+1)^n\\) има поне два нулеви коефициента в представянето си по степените на \\(x\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(n=2023\\).",
+      "solution": "Крайните коефициенти са 1 и съседните им са \\(n-2\\). За \\(2\\le k\\le n\\) коефициентът на \\(x^k\\) е \\(\\binom nk-2\\binom n{k-1}+\\binom n{k-2}\\). Привеждаме под общ знаменател и приравняваме на нула. Получаваме \\(4k^2-4(n+2)k+n^2+3n+2=0\\), т.е. \\(k=(n+2\\pm\\sqrt{n+2})/2\\). Единственият точен квадрат в интервала \\([2002,2102]\\) е \\(45^2=2025\\), следователно \\(n=2023\\). Двете стойности \\(k=990,1035\\) са допустими."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "TFMI-2024-FIRST-01",
+      "paperId": "TFMI-2024-FIRST",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d744f69f25e6f763dda78d836901b6daed85467e8ba860fcfe8430e6cb2e8877"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c958f3636bb3148630343ef39beceed7debec9bb6f33ead5f43bee6f21f52671"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2024-FIRST-02",
+      "paperId": "TFMI-2024-FIRST",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d744f69f25e6f763dda78d836901b6daed85467e8ba860fcfe8430e6cb2e8877"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c958f3636bb3148630343ef39beceed7debec9bb6f33ead5f43bee6f21f52671"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2024-FIRST-03",
+      "paperId": "TFMI-2024-FIRST",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d744f69f25e6f763dda78d836901b6daed85467e8ba860fcfe8430e6cb2e8877"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c958f3636bb3148630343ef39beceed7debec9bb6f33ead5f43bee6f21f52671"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2024-FIRST-04",
+      "paperId": "TFMI-2024-FIRST",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d744f69f25e6f763dda78d836901b6daed85467e8ba860fcfe8430e6cb2e8877"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c958f3636bb3148630343ef39beceed7debec9bb6f33ead5f43bee6f21f52671"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2024-FIRST-05",
+      "paperId": "TFMI-2024-FIRST",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d744f69f25e6f763dda78d836901b6daed85467e8ba860fcfe8430e6cb2e8877"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 4–5",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c958f3636bb3148630343ef39beceed7debec9bb6f33ead5f43bee6f21f52671"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2024-FIRST-06",
+      "paperId": "TFMI-2024-FIRST",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d744f69f25e6f763dda78d836901b6daed85467e8ba860fcfe8430e6cb2e8877"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 5",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c958f3636bb3148630343ef39beceed7debec9bb6f33ead5f43bee6f21f52671"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2024-FIRST-07",
+      "paperId": "TFMI-2024-FIRST",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d744f69f25e6f763dda78d836901b6daed85467e8ba860fcfe8430e6cb2e8877"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 5–6",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c958f3636bb3148630343ef39beceed7debec9bb6f33ead5f43bee6f21f52671"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2024-FIRST-08",
+      "paperId": "TFMI-2024-FIRST",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d744f69f25e6f763dda78d836901b6daed85467e8ba860fcfe8430e6cb2e8877"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 6",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "c958f3636bb3148630343ef39beceed7debec9bb6f33ead5f43bee6f21f52671"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2024-SECOND-01",
+      "paperId": "TFMI-2024-SECOND",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "81be75488e4a63f84f38a5a3c219c652324d2e9bf1f610ff241458950b0795d3"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "181612743454907b6545472121cd6b4cf36d0d51dd4cf24dc75af9caf24895a1"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2024-SECOND-02",
+      "paperId": "TFMI-2024-SECOND",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "81be75488e4a63f84f38a5a3c219c652324d2e9bf1f610ff241458950b0795d3"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "181612743454907b6545472121cd6b4cf36d0d51dd4cf24dc75af9caf24895a1"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2024-SECOND-03",
+      "paperId": "TFMI-2024-SECOND",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "81be75488e4a63f84f38a5a3c219c652324d2e9bf1f610ff241458950b0795d3"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "181612743454907b6545472121cd6b4cf36d0d51dd4cf24dc75af9caf24895a1"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2024-SECOND-04",
+      "paperId": "TFMI-2024-SECOND",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "81be75488e4a63f84f38a5a3c219c652324d2e9bf1f610ff241458950b0795d3"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 5–6",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "181612743454907b6545472121cd6b4cf36d0d51dd4cf24dc75af9caf24895a1"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2024-SECOND-05",
+      "paperId": "TFMI-2024-SECOND",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "81be75488e4a63f84f38a5a3c219c652324d2e9bf1f610ff241458950b0795d3"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 7",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2024/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=7",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "181612743454907b6545472121cd6b4cf36d0d51dd4cf24dc75af9caf24895a1"
+        }
+      ]
+    }
+  ]
+}

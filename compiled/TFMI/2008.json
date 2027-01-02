@@ -1,0 +1,708 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "TFMI",
+  "year": 2008,
+  "problems": [
+    {
+      "id": "TFMI-2008-FIRST-01",
+      "title": "Ирационално неравенство със смяна на знак",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – ирационално неравенство със смяна на знак",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши неравенството \\(\\sqrt{x^2-4x+5}>\\sqrt2(x-2)\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "x < 3",
+      "solution": "При x < 2 дясната страна е отрицателна, а лявата е положителна. При x ≥ 2 повдигаме на квадрат и получаваме x² − 4x + 3 < 0, откъдето 2 ≤ x < 3. Обединението е x < 3."
+    },
+    {
+      "id": "TFMI-2008-FIRST-02",
+      "title": "Три пресичащи се прави в правоъгълен триъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – три пресичащи се прави в правоъгълен триъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В правоъгълен △ABC (∠C = 90°) ъглополовящата на ∠A, височината през върха C и симетралата на страната AC се пресичат в една точка. Да се намерят дължините на страните на триъгълника, ако радиусът на вписаната в него окръжност е \\(r=(\\sqrt3-1)/2\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2008-FIRST-02.png",
+          "role": "solution",
+          "width": 763,
+          "height": 400,
+          "alt": "Триъгълник ABC с височина CC₁, ъглополовяща AO и симетрала MO."
+        }
+      ],
+      "answer": "AC = 1, AB = 2, BC = √3",
+      "solution": "Нека O е общата точка. От OA = OC следва ∠ACO = ∠CAO = φ. Ъгълът при A е 2φ, а височината е перпендикулярна на AB, затова 3φ = 90°. Значи ∠B = 30°. При AC = x имаме AB = 2x и BC = x√3. От AC + BC − AB = 2r следва x = 1.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2008-FIRST-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2008-FIRST-03",
+      "title": "Линейна система с параметър",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – линейна система с параметър",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши системата уравнения x + y = 1, 2x + (a² − a + 2)y = 2a в зависимост от стойностите на реалния параметър a.",
+      "responseType": "written",
+      "images": [],
+      "answer": "При a = 0 няма решение. При a = 1 решенията са (1 − y, y), y ∈ ℝ. При a ≠ 0, 1 решението е ((a − 2)/a, 2/a).",
+      "solution": "Изваждаме удвоеното първо уравнение от второто и получаваме a(a − 1)y = 2(a − 1). При a = 0 има противоречие, при a = 1 уравнението е тъждество, а иначе y = 2/a. Ползваме x = 1 − y."
+    },
+    {
+      "id": "TFMI-2008-FIRST-04",
+      "title": "Радиус на описана около четириъгълник окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – радиус на описана около четириъгълник окръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В окръжност е вписан четириъгълник ABCD със страни AB = 5, BC = 8, CD = 3, DA = 5. Да се намери дължината на радиуса на окръжността.",
+      "responseType": "written",
+      "images": [],
+      "answer": "7√3/3",
+      "solution": "Нека β = ∠ABC. Тогава ∠ADC = 180° − β. По косинусовата теорема AC² = 89 − 80cos β = 34 + 30cos β. Значи cos β = 1/2, β = 60° и AC = 7. По синусовата теорема R = 7/(2sin 60°) = 7√3/3."
+    },
+    {
+      "id": "TFMI-2008-FIRST-05",
+      "title": "Система с корен и показателна функция",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – система с корен и показателна функция",
+      "problemTypes": [
+        "E2",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши системата уравнения \\(2^x-2^{x-y+1}-2^y+2=0,\\ \\sqrt{y^2+xy}=y-x\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "(0, 0) и (0, 1)",
+      "solution": "Изискваме y − x ≥ 0. Повдигане на квадрат дава x(x − 3y) = 0. При x = 0 от първото уравнение получаваме (2ʸ − 1)(2ʸ − 2) = 0 и двете решения. При x = 3y получаваме (2ʸ − 1)(2ʸ + 1)(2ʸ − 2) = 0. За y = 1 имаме y − x < 0, а y = 0 вече е разгледано."
+    },
+    {
+      "id": "TFMI-2008-FIRST-06",
+      "title": "Перпендикулярни допирателни към парабола",
+      "type": "algebra",
+      "topic": "Функции и графики – перпендикулярни допирателни към парабола",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят стойностите на реалните параметри b и c, за които допирателните към графиката на функцията f(x) = x² + bx + c в точките с абсциси 0 и 1 са взаимно перпендикулярни и графиката на f(x) отсича от абсцисната ос отсечка с дължина, равна на 1.",
+      "responseType": "written",
+      "images": [],
+      "answer": "b = −1, c = 0",
+      "solution": "Произведението на наклоните е b(2 + b) = −1, откъдето b = −1. Разстоянието между корените е √(b² − 4c) = 1, значи c = 0."
+    },
+    {
+      "id": "TFMI-2008-FIRST-07",
+      "title": "Допирателна към окръжност през ортоцентъра",
+      "type": "geometry",
+      "topic": "Планиметрия – допирателна към окръжност през ортоцентъра",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека H е ортоцентърът на остроъгълния △ABC, k е описаната около △ABH окръжност и ℓ е дължината на допирателната от върха C към k. Да се докаже, че ℓ² = a² + b² − c², където BC = a, AC = b, AB = c.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2008-FIRST-07.png",
+          "role": "solution",
+          "width": 776,
+          "height": 970,
+          "alt": "Ортоцентър H и втора пресечна точка E на височината с окръжността."
+        }
+      ],
+      "answer": "ℓ² = a² + b² − c²",
+      "solution": "Нека CH пресича AB в D и отново k в E. От вписаните ъгли ∠AEH = ∠ABH = ∠ACD получаваме DE = CD и CE = 2CD. При γ = ∠ACB и описан радиус R на ABC имаме CH = 2R cos γ и CD = b sin α. Тогава ℓ² = CH · CE = 4Rb sin α cos γ = 2ab cos γ = a² + b² − c².",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2008-FIRST-07.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2008-FIRST-08",
+      "title": "Целочислени стойности на квадратна функция",
+      "type": "algebra",
+      "topic": "Функции и графики – целочислени стойности на квадратна функция",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че квадратната функция f(x) = ax² + bx + c приема цели стойности за всяка цяла стойност на x тогава и само тогава, когато числата a + b, a − b и c са цели.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Необходимо и достатъчно е a + b, a − b и c да са цели.",
+      "solution": "Необходимостта следва от f(0) = c, f(1) − f(0) = a + b и f(−1) − f(0) = a − b. Обратно, f(x) = (a + b)x(x + 1)/2 + (a − b)x(x − 1)/2 + c. Произведението на две последователни цели числа е четно."
+    },
+    {
+      "id": "TFMI-2008-FIRST-09",
+      "title": "Обем на пирамида с равностранна основа",
+      "type": "geometry",
+      "topic": "Стереометрия – обем на пирамида с равностранна основа",
+      "problemTypes": [
+        "C8"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се пресметне обемът на триъгълна пирамида ABCD с ръбове AB = AC = BC = 6, AD = √15, BD = √33, CD = 3√3.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2008-FIRST-09.png",
+          "role": "solution",
+          "width": 869,
+          "height": 529,
+          "alt": "Проекция O на върха D и точки A₁ и B₁ по основата."
+        }
+      ],
+      "answer": "12√2",
+      "solution": "Нека O е проекцията на D върху основата, а A₁ и B₁ – петите на перпендикулярите от O към BC и AC. По Питагоровата теорема CA₁ = 5/2 и CB₁ = 4. От ∠ACB = 60° намираме A₁B₁ = 7/2. Четирите точки C, A₁, O, B₁ са на окръжност с диаметър CO. По синусовата теорема CO = 7/√3. Следователно DO = √(27 − 49/3) = 4√2/√3 и V = 9√3 · DO/3 = 12√2.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2008-FIRST-09.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2008-FIRST-10",
+      "title": "Разстояния до страните на правилен многоъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – разстояния до страните на правилен многоъгълник",
+      "problemTypes": [
+        "C6",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е правилен n-ъгълник (n ≥ 3) със страна 1. Да се докаже, че ако \\(d_1,d_2,\\ldots,d_n\\) са разстоянията от произволна вътрешна точка до страните на n-ъгълника, то \\(1/d_1+1/d_2+\\cdots+1/d_n>2\\pi\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(\\sum_{i=1}^{n}1/d_i>2\\pi\\).",
+      "solution": "Сборът на разстоянията е 2S, където S е лицето на многоъгълника. От неравенството между средното хармонично и средното аритметично \\(\\sum 1/d_i\\ge n^2/(2S)\\). Тъй като \\(S=n\\cot(\\pi/n)/4\\), получаваме \\(\\sum 1/d_i\\ge2n\\tan(\\pi/n)>2\\pi\\) от tan x > x при 0 < x < π/2."
+    },
+    {
+      "id": "TFMI-2008-SECOND-01",
+      "title": "Граница на квадратично зададена редица",
+      "type": "algebra",
+      "topic": "Редици и закономерности – граница на квадратично зададена редица",
+      "problemTypes": [
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Редицата \\(\\{a_n\\}_{n=0}^{\\infty}\\) удовлетворява условията \\(a_0\\in(0,1)\\) и \\(a_n=2a_{n-1}^2-2a_{n-1}+1\\) за всяко естествено число n. Да се докаже, че редицата е сходяща и да се намери границата ѝ.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Границата е 1/2.",
+      "solution": "За 0 < x < 1 имаме \\(1/2\\le2x^2-2x+1<1\\). От първия член след началния всички членове са в [1/2, 1). За n > 1 разликата \\(a_n-a_{n-1}=2(a_{n-1}-1)(a_{n-1}-1/2)\\le0\\). Редицата е ограничена и монотонна от този индекс нататък. Границата L удовлетворява L = 2L² − 2L + 1 и L < 1, т.е. L = 1/2."
+    },
+    {
+      "id": "TFMI-2008-SECOND-02",
+      "title": "Ъгъл към подвижна отсечка",
+      "type": "extrema",
+      "topic": "Планиметрия – ъгъл към подвижна отсечка",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Точките M и N лежат върху страната AB на равностранния триъгълник ABC и MN = AB/2. Да се намери най-малката и най-голямата стойност на ∠MCN.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2008-SECOND-02.png",
+          "role": "solution",
+          "width": 481,
+          "height": 465,
+          "alt": "Равностранен триъгълник със сегменти x, 1 и 1 − x по основата."
+        }
+      ],
+      "answer": "Минимум 30°, максимум arccos(11/13).",
+      "solution": "Нека AB = 2, M е по-близо до A, AM = x и BN = 1 − x. За φ = ∠MCN от косинусовата теорема и лицето на MCN получаваме cot φ = (CM² + CN² − 1)/(2√3) = (x² − x + 3)/√3. За 0 ≤ x ≤ 1 най-големият котангенс е √3 в краищата, а най-малкият е 11/(4√3) при x = 1/2. Съответните ъгли са 30° и arccos(11/13).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2008-SECOND-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2008-SECOND-03",
+      "title": "Допирателни от медицентъра",
+      "type": "geometry",
+      "topic": "Планиметрия – допирателни от медицентъра",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(t_1,t_2,t_3\\) са дължините на допирателните от медицентъра G на триъгълника ABC към трите външно вписани за триъгълника окръжности. Да се докаже, че \\(3(t_1^2+t_2^2+t_3^2)=a^2+b^2+c^2+p^2\\), където BC = a, AC = b, AB = c и p = (a + b + c)/2.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(3(t_1^2+t_2^2+t_3^2)=a^2+b^2+c^2+p^2\\).",
+      "solution": "За центъра O на външно вписаната срещу A окръжност с радиус r по теоремата на Лайбниц \\(OA^2+OB^2+OC^2=3OG^2+GA^2+GB^2+GC^2\\). От допирателните след съкращаване на \\(3r^2\\) получаваме \\(p^2+(p-b)^2+(p-c)^2=3t_1^2+GA^2+GB^2+GC^2\\). Събираме трите циклични равенства и използваме \\(3(GA^2+GB^2+GC^2)=a^2+b^2+c^2\\) и \\(a+b+c=2p\\)."
+    },
+    {
+      "id": "TFMI-2008-SECOND-04",
+      "title": "Граници при големи най-малки общи кратни",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – граници при големи най-малки общи кратни",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(a_1<a_2<\\cdots<a_n\\) са естествени числа (n > 1), такива че най-малкото общо кратно на всеки две от тях е по-голямо от \\(a_n\\). Да се докаже, че а) \\(a_n>2n-2\\), б) \\(1/a_1+1/a_2+\\cdots+1/a_n<3/2\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) \\(a_n>2n-2\\). б) \\(\\sum 1/a_i<3/2\\).",
+      "solution": "а) Ако \\(a_n\\le2n-2\\), има най-много n − 1 възможни нечетни части. Две числа имат еднаква нечетна част и едното дели другото, противоречие. б) Кратните на различните \\(a_i\\) до \\(a_n\\) не се пресичат, затова \\(\\sum\\lfloor a_n/a_i\\rfloor\\le a_n\\). Последното частно е цяло и за останалите закръглянето губи по-малко от единица. Следователно \\(\\sum1/a_i<1+(n-1)/a_n<3/2\\)."
+    },
+    {
+      "id": "TFMI-2008-SECOND-05",
+      "title": "Неравенства за производни на полином",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – неравенства за производни на полином",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека f е полином от степен n > 1 и старши коефициент 1, който има n различни реални корена. Да се докаже, че за всяко реално число x, по-голямо от корените на f, е изпълнено неравенството а) \\((f^{(1)}(x))^n>n^n(f(x))^{n-1}\\), б) \\(\\frac{f^{(1)}(x)}{1^1}\\frac{f^{(2)}(x)}{2^2}\\cdots\\frac{f^{(n)}(x)}{n^n}>(f(x))^{(n-1)/2}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "Двете неравенства са строги.",
+      "solution": "а) За различните корени \\(x_i\\) имаме \\(f^{(1)}(x)/f(x)=\\sum 1/(x-x_i)>n/\\sqrt[n]{f(x)}\\) по неравенството между средното аритметично и геометрично. б) За n = 2 твърдението следва от а). По теоремата на Рол \\(g=f^{(1)}/n\\) има n − 1 различни реални корена под x и старши коефициент 1. Прилагаме б) за g, умножаваме по g(x) и заместваме производните. Лявата страна става точно търсеното произведение, а дясната \\(g(x)^{n/2}>f(x)^{(n-1)/2}\\) по а)."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "TFMI-2008-FIRST-01",
+      "paperId": "TFMI-2008-FIRST",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a648260dce241671a97a07878a69a2b21d2efaeec2e6ae9fdfd1207ce95780e6"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2b4a6be6f9ddb63d233cc661ec6016570fd6721973753bddd80b088f5df5530d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2008-FIRST-02",
+      "paperId": "TFMI-2008-FIRST",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a648260dce241671a97a07878a69a2b21d2efaeec2e6ae9fdfd1207ce95780e6"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2b4a6be6f9ddb63d233cc661ec6016570fd6721973753bddd80b088f5df5530d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2008-FIRST-03",
+      "paperId": "TFMI-2008-FIRST",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a648260dce241671a97a07878a69a2b21d2efaeec2e6ae9fdfd1207ce95780e6"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2b4a6be6f9ddb63d233cc661ec6016570fd6721973753bddd80b088f5df5530d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2008-FIRST-04",
+      "paperId": "TFMI-2008-FIRST",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a648260dce241671a97a07878a69a2b21d2efaeec2e6ae9fdfd1207ce95780e6"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2b4a6be6f9ddb63d233cc661ec6016570fd6721973753bddd80b088f5df5530d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2008-FIRST-05",
+      "paperId": "TFMI-2008-FIRST",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a648260dce241671a97a07878a69a2b21d2efaeec2e6ae9fdfd1207ce95780e6"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2b4a6be6f9ddb63d233cc661ec6016570fd6721973753bddd80b088f5df5530d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2008-FIRST-06",
+      "paperId": "TFMI-2008-FIRST",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a648260dce241671a97a07878a69a2b21d2efaeec2e6ae9fdfd1207ce95780e6"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2b4a6be6f9ddb63d233cc661ec6016570fd6721973753bddd80b088f5df5530d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2008-FIRST-07",
+      "paperId": "TFMI-2008-FIRST",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a648260dce241671a97a07878a69a2b21d2efaeec2e6ae9fdfd1207ce95780e6"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2b4a6be6f9ddb63d233cc661ec6016570fd6721973753bddd80b088f5df5530d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2008-FIRST-08",
+      "paperId": "TFMI-2008-FIRST",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a648260dce241671a97a07878a69a2b21d2efaeec2e6ae9fdfd1207ce95780e6"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2b4a6be6f9ddb63d233cc661ec6016570fd6721973753bddd80b088f5df5530d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2008-FIRST-09",
+      "paperId": "TFMI-2008-FIRST",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 9, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a648260dce241671a97a07878a69a2b21d2efaeec2e6ae9fdfd1207ce95780e6"
+        },
+        {
+          "label": "Решение и оценяване, № 9, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2b4a6be6f9ddb63d233cc661ec6016570fd6721973753bddd80b088f5df5530d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2008-FIRST-10",
+      "paperId": "TFMI-2008-FIRST",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 10, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a648260dce241671a97a07878a69a2b21d2efaeec2e6ae9fdfd1207ce95780e6"
+        },
+        {
+          "label": "Решение и оценяване, № 10, с. 4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2b4a6be6f9ddb63d233cc661ec6016570fd6721973753bddd80b088f5df5530d"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2008-SECOND-01",
+      "paperId": "TFMI-2008-SECOND",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5bc830a46368c35e3ca1918f4a6ec1473dadddecae2ee97ff93bcce82ed9923a"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21797667ab1f72a8056d942ffa580426207f87c0cd9b9265c61348ac6fc958c2"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2008-SECOND-02",
+      "paperId": "TFMI-2008-SECOND",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5bc830a46368c35e3ca1918f4a6ec1473dadddecae2ee97ff93bcce82ed9923a"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21797667ab1f72a8056d942ffa580426207f87c0cd9b9265c61348ac6fc958c2"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2008-SECOND-03",
+      "paperId": "TFMI-2008-SECOND",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5bc830a46368c35e3ca1918f4a6ec1473dadddecae2ee97ff93bcce82ed9923a"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21797667ab1f72a8056d942ffa580426207f87c0cd9b9265c61348ac6fc958c2"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2008-SECOND-04",
+      "paperId": "TFMI-2008-SECOND",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5bc830a46368c35e3ca1918f4a6ec1473dadddecae2ee97ff93bcce82ed9923a"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21797667ab1f72a8056d942ffa580426207f87c0cd9b9265c61348ac6fc958c2"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2008-SECOND-05",
+      "paperId": "TFMI-2008-SECOND",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5bc830a46368c35e3ca1918f4a6ec1473dadddecae2ee97ff93bcce82ed9923a"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2008/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "21797667ab1f72a8056d942ffa580426207f87c0cd9b9265c61348ac6fc958c2"
+        }
+      ]
+    }
+  ]
+}

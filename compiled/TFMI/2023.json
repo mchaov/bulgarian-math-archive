@@ -1,0 +1,648 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "TFMI",
+  "year": 2023,
+  "problems": [
+    {
+      "id": "TFMI-2023-FIRST-01",
+      "title": "Рационално неравенство с двоен нулев корен",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – рационално неравенство с двоен нулев корен",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши неравенството \\(\\dfrac{x-7}{x^2-4}-\\dfrac1{x+1}\\ge\\dfrac{3(x+1)}4\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(x\\in(-\\infty;-3]\\cup(-2;-1)\\cup\\{0\\}\\cup[1;2)\\).",
+      "solution": "Изключваме \\(x=-2,-1,2\\). Прехвърляме вдясно всички събираеми и привеждаме под общ знаменател. След съкращаване на постоянния множител получаваме \\(\\frac{x^2(x-1)(x+3)}{(x+2)(x+1)(x-2)}\\le0\\). Знакът се сменя при всяка проста нула на числителя или знаменателя. При 0 няма смяна на знака, но е изпълнено равенство. Така получаваме посоченото обединение."
+    },
+    {
+      "id": "TFMI-2023-FIRST-02",
+      "title": "Отношение на лица в четириъгълник",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – отношение на лица в четириъгълник",
+      "problemTypes": [
+        "C2",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "В изпъкналия четириъгълник ABCD точките \\(M_1,M_2,M_3\\) лежат на страната AB и точките \\(N_1,N_2,N_3\\) лежат на страната CD, така че \\[AM_1=M_1M_2=M_2M_3=M_3B=\\frac{AB}4,\\quad DN_1=N_1N_2=N_2N_3=N_3C=\\frac{CD}4.\\] Да се докаже, че за лицата на четириъгълниците \\(M_1M_3N_3N_1\\) и ABCD е изпълнено \\(S_{M_1M_3N_3N_1}:S_{ABCD}=1:2\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2023-FIRST-02.png",
+          "role": "solution",
+          "width": 1324,
+          "height": 384,
+          "alt": "Два чертежа на ABCD с височини към AB и лица S₁ до S₄ и T₁ до T₄ на осемте триъгълника."
+        }
+      ],
+      "answer": "1 : 2.",
+      "solution": "Разделяме всяка от четирите ивици на два триъгълника както на чертежа. Триъгълниците с лица \\(S_1,\\ldots,S_4\\) имат равни основи по AB. Височините им от \\(N_1,N_2,N_3,C\\) са в аритметична прогресия, защото това са равноотдалечени последователни точки на една права. Следователно \\(S_2+S_3=S_1+S_4\\). Аналогично за основите по CD имаме \\(T_2+T_3=T_1+T_4\\). Двете средни ивици заемат общо колкото двете крайни, т.е. половината от цялото лице.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2023-FIRST-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2023-FIRST-03",
+      "title": "Уравнение с ограничени от двете страни изрази",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – уравнение с ограничени от двете страни изрази",
+      "problemTypes": [
+        "E2",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението \\(4x-x^2=7-3\\sin\\dfrac{2\\pi}{x^2}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "x = 2.",
+      "solution": "За \\(x\\ne0\\) получаваме \\((x-2)^2+3=3\\sin(2\\pi/x^2)\\). Лявата страна е поне 3, а дясната е най-много 3. Равенството изисква \\(x=2\\), което действително дава \\(\\sin(\\pi/2)=1\\)."
+    },
+    {
+      "id": "TFMI-2023-FIRST-04",
+      "title": "Брой и сбор на корени на показателно уравнение",
+      "type": "algebra",
+      "topic": "Степени и логаритми – брой и сбор на корени на показателно уравнение",
+      "problemTypes": [
+        "E5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадено е уравнението \\(4^x-3a\\,2^x+a^3=0\\), където \\(a\\) е реален параметър. Да се намерят:\nа) стойностите на \\(a\\), при които уравнението има различни реални корени.\nб) стойностите на \\(a\\), при които корените на уравнението са реални и сборът им е 3.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) \\(0<a<9/4\\). б) \\(a=2\\).",
+      "solution": "а) При \\(t=2^x>0\\) уравнението е \\(t^2-3at+a^3=0\\). Двата корена са различни и положителни точно когато \\(9a^2-4a^3>0,\\ 3a>0,\\ a^3>0\\), откъдето \\(0<a<9/4\\). б) По Виет \\(a^3=t_1t_2=2^{x_1+x_2}=8\\). Получаваме \\(a=2\\), което удовлетворява условията от а)."
+    },
+    {
+      "id": "TFMI-2023-FIRST-05",
+      "title": "Радиус на окръжност с център върху друга окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – радиус на окръжност с център върху друга окръжност",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Две окръжности \\(k_1\\) и \\(k_2\\) с дължини на радиусите, съответно \\(r_1=3\\) и \\(r_2=6\\) се допират външно една до друга, вътрешно до окръжност \\(k\\), и центровете им лежат върху диаметър на \\(k\\). Точка M лежи върху окръжността \\(k\\) и е такава, че окръжност с център M и радиус \\(r\\) се допира външно до \\(k_1\\) и \\(k_2\\). Да се намери дължината на радиуса \\(r\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2023-FIRST-05.png",
+          "role": "solution",
+          "width": 524,
+          "height": 416,
+          "alt": "Допиращи се окръжности с центрове O₁ и O₂ по диаметъра AB и окръжност с център M."
+        }
+      ],
+      "answer": "\\(r=\\sqrt{97}-5\\).",
+      "solution": "За центровете \\(O_1,O_2,O\\) имаме \\(OM=3+6=9,\\ OO_1=6,\\ OO_2=3\\). При \\(\\varphi=\\angle O_1OM\\) по косинусовата теорема \\(117-108\\cos\\varphi=(r+3)^2\\) и \\(90+54\\cos\\varphi=(r+6)^2\\). Събираме първото с удвоеното второ равенство и получаваме \\(r^2+10r-72=0\\). Единственият положителен корен е \\(\\sqrt{97}-5\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2023-FIRST-05.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2023-FIRST-06",
+      "title": "Равни суми на геометрични прогресии",
+      "type": "patterns",
+      "topic": "Редици и закономерности – равни суми на геометрични прогресии",
+      "problemTypes": [
+        "B1",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадена е безкрайна намаляваща геометрична прогресия \\(b_0,b_1,\\ldots,b_n,\\ldots\\) с частно \\(q\\). Известно е, че \\[b_3+3b_4=18b_5\\quad\\text{и}\\quad b_0b_1+b_1b_2+\\cdots+b_{n-1}b_n+\\cdots=b_0+b_1+\\cdots+b_n+\\cdots.\\] Да се намери \\(b_2\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(\\dfrac49\\).",
+      "solution": "Заместваме \\(b_n=b_0q^n\\) и получаваме \\(18q^2-3q-1=0\\). От двата корена \\(1/3\\) и \\(-1/6\\) е допустим само \\(1/3\\). Произведенията \\(b_nb_{n+1}=b_0^2q(q^2)^n\\) имат частно \\(q^2\\). Следователно \\(b_0^2q/(1-q^2)=b_0/(1-q)\\), т.е. \\(b_0=1+1/q=4\\), откъдето \\(b_2=4/9\\)."
+    },
+    {
+      "id": "TFMI-2023-FIRST-07",
+      "title": "Минимално сечение през диагонал на основата",
+      "type": "extrema",
+      "topic": "Стереометрия – минимално сечение през диагонал на основата",
+      "problemTypes": [
+        "C8",
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "В правилна четириъгълна пирамида основният ръб има дължина \\(a\\) и ъгълът между околен ръб и височината на пирамидата е равен на \\(\\varphi\\). През диагонала на основата да се построи сечение на пирамидата с равнина, така че лицето на сечението да е най-малко и да се намери това лице.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2023-FIRST-07.png",
+          "role": "solution",
+          "width": 500,
+          "height": 500,
+          "alt": "Пирамида QABCD с оцветено сечение BDM и перпендикуляр OM към QC."
+        }
+      ],
+      "answer": "Равнина през диагонала, перпендикулярна на околен ръб. \\(S_{\\min}=\\dfrac{a^2\\cos\\varphi}{2}\\).",
+      "solution": "Нека Q е върхът, O е центърът на основата и сечението през BD среща QC в M. Понеже BD е перпендикулярна на равнината QOC, лицето е \\(BD\\cdot OM/2\\). Минималната височина OM се получава, като от O спуснем перпендикуляр към QC. Тогава и равнината BDM е перпендикулярна на QC. От правоъгълния триъгълник QOC следва \\(OM=OC\\cos\\varphi=a\\cos\\varphi/\\sqrt2\\). Заместваме \\(BD=a\\sqrt2\\). Симетрично можем да използваме срещуположния ръб QA.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2023-FIRST-07.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2023-FIRST-08",
+      "title": "Брой прави с успоредна група",
+      "type": "counting",
+      "topic": "Комбинации и разположения – брой прави с успоредна група",
+      "problemTypes": [
+        "D2",
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадени са \\(n\\) прави в равнината, \\(n\\le2023\\), като никои 3 не се пресичат в една точка и точно \\(k\\) от тях са успоредни помежду си. Разглеждаме пресечните точки на дадените прави. Известно е, че броят на пресечните точки върху успоредните прави е 11 пъти по-малък от броя на всички пресечни точки. Да се намери най-големият брой \\(n\\) на прави с тези свойства. Колко от тези прави са успоредни?",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(n=2017,\\ k=96\\).",
+      "solution": "Върху успоредните прави има \\(A=k(n-k)\\) пресечни точки. Останалите са \\(B=(n-k)(n-k-1)/2\\), понеже никои три прави не минават през една точка. От \\(A+B=11A\\) следва \\(n-k-1=20k\\), т.е. \\(n=21k+1\\). Най-голямото такова число до 2023 е \\(21\\cdot96+1=2017\\)."
+    },
+    {
+      "id": "TFMI-2023-SECOND-01",
+      "title": "Система с хомогенно кубично уравнение",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – система с хомогенно кубично уравнение",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши системата \\[\\begin{cases}2x^3-7x^2y+5xy^2=x-2y,\\\\x^2-3y^2=1.\\end{cases}\\]",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(\\left(\\dfrac{\\sqrt6}2;\\dfrac{\\sqrt6}6\\right)\\) и \\(\\left(-\\dfrac{\\sqrt6}2;-\\dfrac{\\sqrt6}6\\right)\\).",
+      "solution": "Изваждаме от първото уравнение второто, умножено по \\(x-2y\\). Получаваме \\(x^3-5x^2y+8xy^2-6y^3=0\\). Ако \\(y=0\\), то \\(x=0\\), невъзможно. При \\(t=x/y\\) делим на \\(y^3\\) и получаваме \\((t-3)(t^2-2t+2)=0\\). Вторият множител е положителен, значи \\(x=3y\\). От \\(6y^2=1\\) следват двете двойки."
+    },
+    {
+      "id": "TFMI-2023-SECOND-02",
+      "title": "Ротация около връх на ромб",
+      "type": "geometry",
+      "topic": "Отражения и завъртания – ротация около връх на ромб",
+      "problemTypes": [
+        "C3",
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е ромб ABCD с ∠BAD = 60° и точка M, вътрешна за ромба, такава че \\(AM=\\sqrt3,\\ BM=\\sqrt{13}\\) и \\(CM=6\\). Да се намери дължината на страната на ромба.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2023-SECOND-02.png",
+          "role": "solution",
+          "width": 722,
+          "height": 446,
+          "alt": "Ромб ABCD с вътрешна точка M и нейния образ N при завъртане на 120° около B."
+        }
+      ],
+      "answer": "\\(\\sqrt{19}\\).",
+      "solution": "Завъртаме около B на 120° по часовниковата стрелка. A отива в C, а M в N. Тогава \\(CN=\\sqrt3,\\ BN=BM=\\sqrt{13}\\), откъдето \\(MN=2BM\\cos30^\\circ=\\sqrt{39}\\). Понеже \\(MN^2=CM^2+CN^2\\), ъгълът MCN е прав. За \\(\\varphi=\\angle CNM\\) имаме \\(\\cos\\varphi=1/\\sqrt{13},\\ \\sin\\varphi=2\\sqrt3/\\sqrt{13}\\). От косинусовата теорема в BNC следва \\(BC^2=16-2\\sqrt{39}\\cos(30^\\circ+\\varphi)=19\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2023-SECOND-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2023-SECOND-03",
+      "title": "Невъзможен сбор от кубични корени",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – невъзможен сбор от кубични корени",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(p,q,r\\) са естествени числа, като \\(r\\) не е точен квадрат на цяло число. Да се докаже, че равенството \\[\\dfrac{p+q}2=\\sqrt[3]{p+\\sqrt r}+\\sqrt[3]{q-\\sqrt r}\\] не е възможно.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Равенството е невъзможно.",
+      "solution": "Нека равенството е изпълнено и \\(A=(p+q)/2\\). Повдигаме на куб и използваме дадената сума на корените. Получаваме \\(A^3-p-q=3A\\sqrt[3]{pq-r+(q-p)\\sqrt r}\\). След ново повдигане на куб ирационалността на \\(\\sqrt r\\) налага \\(p=q\\). Тогава \\(A=p\\) и \\((p^2-2)^3=27(p^2-r)\\), т.е. \\(p^2\\equiv2\\pmod3\\). Квадратите дават остатък само 0 или 1, противоречие."
+    },
+    {
+      "id": "TFMI-2023-SECOND-04",
+      "title": "Допирателна към вписана окръжност и успоредни прави",
+      "type": "geometry",
+      "topic": "Планиметрия – допирателна към вписана окръжност и успоредни прави",
+      "problemTypes": [
+        "C6",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "В △ABC е вписана окръжност k с център O, като отсечката AO пресича k в точка J. Допирателната към k в точката J пресича страната AB в точка P. Правите BO и PJ се пресичат в точка Q. Нека L е точка върху правата AO, така че LQ ∥ BJ. Да се докаже, че AL ⟂ CL.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2023-SECOND-04.png",
+          "role": "solution",
+          "width": 552,
+          "height": 564,
+          "alt": "Окръжност с център O, допирателна PJQ, успоредни BJ и LQ и проекция L на C върху AO."
+        }
+      ],
+      "answer": "AL ⟂ CL.",
+      "solution": "Нека \\(\\alpha,\\beta,\\gamma\\) са половините на ъглите при A, B, C, а \\(r=OJ\\). От \\(LQ\\parallel BJ\\) имаме \\(\\triangle BOJ\\sim\\triangle QOL\\), следователно \\(OL/OQ=OJ/OB=\\sin\\beta\\), защото разстоянието от O до BC е r. Също \\(OC=r/\\sin\\gamma\\). Понеже \\(\\angle JOQ=\\alpha+\\beta=90^\\circ-\\gamma\\) и \\(OJ\\perp JQ\\), имаме \\(OQ=r/\\sin\\gamma=OC\\). Така \\(OL=OC\\sin\\beta=OC\\cos\\angle COL\\), тъй като \\(\\angle COL=\\alpha+\\gamma\\). Значи L е проекцията на C върху правата AO.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2023-SECOND-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2023-SECOND-05",
+      "title": "Долна граница за най-малката реална нула",
+      "type": "extrema",
+      "topic": "Уравнения и неравенства – долна граница за най-малката реална нула",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "За полинома от степен 2024, \\[P(x)=x^{2024}-67x^{2023}+2023x^{2022}+a_3x^{2021}+\\cdots+a_{2023}x+a_{2024},\\] е известно, че има само реални нули. Ако \\(x_1\\) е най-малката нула на \\(P(x)\\), да се докаже, че \\(x_1\\ge-20\\dfrac{22}{23}\\). Намерете полином от горния вид, за който се достига равенството.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(x_1\\ge-\\dfrac{482}{23}\\), с равенство за \\(P(x)=\\left(x+\\dfrac{482}{23}\\right)\\left(x-\\dfrac1{23}\\right)^{2023}\\).",
+      "solution": "По Виет \\(\\sum x_i=67,\\ \\sum_{i<j}x_ix_j=2023\\), затова \\(\\sum x_i^2=67^2-2\\cdot2023=443\\). За останалите 2023 корена по неравенството на Коши \\((67-x_1)^2\\le2023(443-x_1^2)\\). Решаваме квадратното неравенство и получаваме \\(-482/23\\le x_1\\le925/44\\). При долната граница останалите корени са равни на \\((67-x_1)/2023=1/23\\). Така полученият полином има точно дадените първи три коефициента."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "TFMI-2023-FIRST-01",
+      "paperId": "TFMI-2023-FIRST",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5f371ae615f6b6efd6891542d425f76441433967a2c2ba4f5ea247479fb20ec6"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "485534e2d5d5293ca2029c9276fbd884d5fe0a38594e8c2f5480b54d66777ec6"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2023-FIRST-02",
+      "paperId": "TFMI-2023-FIRST",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5f371ae615f6b6efd6891542d425f76441433967a2c2ba4f5ea247479fb20ec6"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "485534e2d5d5293ca2029c9276fbd884d5fe0a38594e8c2f5480b54d66777ec6"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2023-FIRST-03",
+      "paperId": "TFMI-2023-FIRST",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5f371ae615f6b6efd6891542d425f76441433967a2c2ba4f5ea247479fb20ec6"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "485534e2d5d5293ca2029c9276fbd884d5fe0a38594e8c2f5480b54d66777ec6"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2023-FIRST-04",
+      "paperId": "TFMI-2023-FIRST",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5f371ae615f6b6efd6891542d425f76441433967a2c2ba4f5ea247479fb20ec6"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "485534e2d5d5293ca2029c9276fbd884d5fe0a38594e8c2f5480b54d66777ec6"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2023-FIRST-05",
+      "paperId": "TFMI-2023-FIRST",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5f371ae615f6b6efd6891542d425f76441433967a2c2ba4f5ea247479fb20ec6"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "485534e2d5d5293ca2029c9276fbd884d5fe0a38594e8c2f5480b54d66777ec6"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2023-FIRST-06",
+      "paperId": "TFMI-2023-FIRST",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5f371ae615f6b6efd6891542d425f76441433967a2c2ba4f5ea247479fb20ec6"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 4–5",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "485534e2d5d5293ca2029c9276fbd884d5fe0a38594e8c2f5480b54d66777ec6"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2023-FIRST-07",
+      "paperId": "TFMI-2023-FIRST",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5f371ae615f6b6efd6891542d425f76441433967a2c2ba4f5ea247479fb20ec6"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 5–6",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "485534e2d5d5293ca2029c9276fbd884d5fe0a38594e8c2f5480b54d66777ec6"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2023-FIRST-08",
+      "paperId": "TFMI-2023-FIRST",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "5f371ae615f6b6efd6891542d425f76441433967a2c2ba4f5ea247479fb20ec6"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 6",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=6",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "485534e2d5d5293ca2029c9276fbd884d5fe0a38594e8c2f5480b54d66777ec6"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2023-SECOND-01",
+      "paperId": "TFMI-2023-SECOND",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3129baf748ea8c9e4834ee2d76ee730d15ec03cc2592060ba9052e589b1e25a3"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fcae1d64c3a5142f6719904ff9dc310813bcdfdd2e96af751a6bb5bfa34d37d8"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2023-SECOND-02",
+      "paperId": "TFMI-2023-SECOND",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3129baf748ea8c9e4834ee2d76ee730d15ec03cc2592060ba9052e589b1e25a3"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fcae1d64c3a5142f6719904ff9dc310813bcdfdd2e96af751a6bb5bfa34d37d8"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2023-SECOND-03",
+      "paperId": "TFMI-2023-SECOND",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3129baf748ea8c9e4834ee2d76ee730d15ec03cc2592060ba9052e589b1e25a3"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fcae1d64c3a5142f6719904ff9dc310813bcdfdd2e96af751a6bb5bfa34d37d8"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2023-SECOND-04",
+      "paperId": "TFMI-2023-SECOND",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3129baf748ea8c9e4834ee2d76ee730d15ec03cc2592060ba9052e589b1e25a3"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fcae1d64c3a5142f6719904ff9dc310813bcdfdd2e96af751a6bb5bfa34d37d8"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2023-SECOND-05",
+      "paperId": "TFMI-2023-SECOND",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "3129baf748ea8c9e4834ee2d76ee730d15ec03cc2592060ba9052e589b1e25a3"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 5",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2023/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=5",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "fcae1d64c3a5142f6719904ff9dc310813bcdfdd2e96af751a6bb5bfa34d37d8"
+        }
+      ]
+    }
+  ]
+}

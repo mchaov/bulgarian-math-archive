@@ -16,3 +16,11 @@ The [Klasirane listing](https://klasirane.com/competitions/TFMI/All) identifies 
 - Втори кръг → SECOND
 
 Provider labels include Първи кръг, Втори кръг. Use the [paper register](../../sources/papers/TFMI.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Edition evidence
+
+The early headers refer to a cup of the Faculty of Mathematics and Informatics. Later papers carry the name of Prof. Borislav Boyanov. Check the printed date, round and problem number together. All participants work on the same set of questions in each round.
+
+The 2006 second round is the only one of these 36 papers without a separate grading link. The [Zanaya archive](https://zanayamath.com/zadachi-ot-sastezania/kupa-na-fmi/) also lists this paper without solutions. Check the basis on each appearance when comparing answers.
+
+For the second round on 25 March 2017, the solution files in Klasirane and [Zanaya](https://zanayamath.com/wp-content/uploads/sastezania/kupa-na-fmi/kupa-na-fmi-2017-vtori-krag-reshenia.pdf) both contain a university entrance examination from 19 March. Keep the eight examination problems separate from the five tournament questions. The tournament answers are independent pending a matching official solution sheet.

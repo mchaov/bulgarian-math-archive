@@ -1,0 +1,573 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "TFMI",
+  "year": 2017,
+  "problems": [
+    {
+      "id": "TFMI-2017-FIRST-01",
+      "title": "Знак на произведение с корен",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – знак на произведение с корен",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши неравенството \\((x^2-6x+5)\\sqrt{x^2-4x+3}\\le0\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(\\{1\\}\\cup[3,5]\\)",
+      "solution": "Коренът е определен при \\(x\\le1\\) или \\(x\\ge3\\) и се нулира при 1 и 3. Иначе е нужно \\((x-1)(x-5)\\le0\\), т.е. \\(1\\le x\\le5\\). Съчетаването на условията дава резултата."
+    },
+    {
+      "id": "TFMI-2017-FIRST-02",
+      "title": "Отношение на катетите",
+      "type": "geometry",
+      "topic": "Планиметрия – отношение на катетите",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В правоъгълен триъгълник \\(ABC\\) (\\(\\angle ACB=90^\\circ\\)) \\(BC=a,\\ AC=b\\) (\\(a>b\\)) и \\(CL\\) (\\(L\\in AB\\)) е вътрешната ъглополовяща на \\(\\angle BCA\\). Да се намери отношението \\(a:b\\), ако \\(CL=a-b\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2017-FIRST-02.png",
+          "role": "solution",
+          "width": 566,
+          "height": 350,
+          "alt": "Ъглополовящата CL е с дължина, равна на разликата на катетите."
+        }
+      ],
+      "answer": "\\((\\sqrt2+\\sqrt6)/2\\)",
+      "solution": "По формулата за ъглополовяща \\(a-b=CL=2ab\\cos45^\\circ/(a+b)\\). Така \\(t=a/b\\) удовлетворява \\(t^2-\\sqrt2t-1=0\\). Избираме положителния корен.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2017-FIRST-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2017-FIRST-04",
+      "title": "Остър ъгъл на ромб",
+      "type": "geometry",
+      "topic": "Тригонометрия – остър ъгъл на ромб",
+      "problemTypes": [
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери големината на острия ъгъл на ромб, ако отношението на периметъра на ромба и сумата от диагоналите му е равна на \\(2\\sqrt3-2\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2017-FIRST-04.png",
+          "role": "solution",
+          "width": 564,
+          "height": 323,
+          "alt": "Ромбът ABCD и пресечната точка O на диагоналите."
+        }
+      ],
+      "answer": "60°",
+      "solution": "При страна \\(s\\) и остър ъгъл \\(\\alpha\\) диагоналите са \\(2s\\sin(\\alpha/2)\\) и \\(2s\\cos(\\alpha/2)\\). От отношението \\(\\sin(\\alpha/2)+\\cos(\\alpha/2)=(\\sqrt3+1)/2\\). След повдигане на квадрат \\(\\sin\\alpha=\\sqrt3/2\\), откъдето \\(\\alpha=60^\\circ\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2017-FIRST-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2017-FIRST-05",
+      "title": "Единствен корен на четна функция",
+      "type": "algebra",
+      "topic": "Степени и логаритми – единствен корен на четна функция",
+      "problemTypes": [
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят стойностите на реалния параметър \\(a\\), за които уравнението \\(a2^{-2x^2}+2^{-x^2}-1=0\\) има единствено решение.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(a=0\\)",
+      "solution": "Всеки ненулев корен има противоположен корен. Единственият корен трябва да е 0, откъдето \\(a=0\\). Тогава \\(2^{-x^2}=1\\) има само това решение."
+    },
+    {
+      "id": "TFMI-2017-FIRST-06",
+      "title": "Разлика на екстремните стойности",
+      "type": "algebra",
+      "topic": "Функции и графики – разлика на екстремните стойности",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят стойностите на реалния параметър \\(a\\), за които разликата между най-голямата и най-малката стойност на функцията \\(f(x)=ax^2+x+1\\) в интервала \\([-1,1]\\) е равна на 2.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(|a|\\le1/2\\)",
+      "solution": "Имаме \\(f(1)-f(-1)=2\\). Значи краищата трябва да дават максимума и минимума. За \\(a=0\\) това е вярно, а за \\(a\\ne0\\) е равносилно на условието върхът да не е вътрешен за интервала, т.е. \\(|1/(2a)|\\ge1\\)."
+    },
+    {
+      "id": "TFMI-2017-FIRST-07",
+      "title": "Максимален обем на правилна пирамида",
+      "type": "extrema",
+      "topic": "Стереометрия – максимален обем на правилна пирамида",
+      "problemTypes": [
+        "C8"
+      ],
+      "isWordProblem": false,
+      "statement": "Пълната повърхнина на правилна \\(n\\)-ъгълна пирамида е \\(S_1\\). Да се намери косинусът на ъгъла между околна стена и равнината на основата, ако обемът на пирамидата е най-голям.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2017-FIRST-07.png",
+          "role": "solution",
+          "width": 555,
+          "height": 483,
+          "alt": "Пирамидата с връх Q, височина QO и апотема QM."
+        }
+      ],
+      "answer": "\\(1/3\\)",
+      "solution": "Нека \\(x\\) е търсеният косинус, а \\(B\\) лицето на основата. Околната повърхнина е \\(B/x\\), т.е. \\(B=S_1x/(1+x)\\). Апотемата на основата е \\(r=\\sqrt{B\\cot(\\pi/n)/n}\\), а височината \\(h=r\\sqrt{1-x^2}/x\\). Значи \\(V^2=B^2h^2/9\\) е пропорционален на \\(f(x)=x(1-x)/(1+x)^2\\). За \\(0<x<1\\) производната \\((1-3x)/(1+x)^3\\) сменя знак от плюс на минус при \\(x=1/3\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2017-FIRST-07.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2017-FIRST-08",
+      "title": "Средите на основа и на отсечка",
+      "type": "geometry",
+      "topic": "Планиметрия – средите на основа и на отсечка",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В триъгълник \\(ABC\\) \\(\\angle BAC=\\alpha,\\ \\angle ABC=\\beta\\), а точката \\(M\\) е средата на страната \\(AB\\). Върху страните \\(AC\\) и \\(BC\\) са взети съответно точки \\(P\\ne A\\) и \\(Q\\), такива че \\(AP=BQ\\). Да се намери големината на \\(\\angle NMB\\), където точката \\(N\\) е средата на отсечката \\(PQ\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2017-FIRST-08.png",
+          "role": "solution",
+          "width": 490,
+          "height": 369,
+          "alt": "Помощният успоредник AQKP и средната отсечка MN в триъгълника ABK."
+        }
+      ],
+      "answer": "\\(90^\\circ+(\\alpha-\\beta)/2\\)",
+      "solution": "Нека \\(K\\) е симетричната на \\(A\\) спрямо \\(N\\) точка. Тогава \\(AQKP\\) е успоредник, \\(QK=AP=BQ\\), а \\(\\angle KQB=180^\\circ-\\angle ACB\\). Следователно \\(\\angle QBK=\\angle ACB/2\\). Средната отсечка \\(MN\\) в \\(ABK\\) е успоредна на \\(BK\\), така че \\(\\angle NMB=180^\\circ-\\beta-\\angle ACB/2\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2017-FIRST-08.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2017-SECOND-01",
+      "title": "Разлики на противоположни степени",
+      "type": "algebra",
+      "topic": "Степени и логаритми – разлики на противоположни степени",
+      "problemTypes": [
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши неравенството \\(8^x-8^{-x}-2^x+2^{-x}-3\\le0\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(x\\le\\log_2((1+\\sqrt5)/2)\\)",
+      "solution": "Нека \\(t=2^x-2^{-x}\\). Понеже \\(8^x-8^{-x}=t^3+3t\\), имаме \\((t-1)(t^2+t+3)\\le0\\), т.е. \\(t\\le1\\). За \\(u=2^x>0\\) това е \\(u^2-u-1\\le0\\), откъдето \\(u\\le(1+\\sqrt5)/2\\)."
+    },
+    {
+      "id": "TFMI-2017-SECOND-02",
+      "title": "Страни по лицата на два триъгълника",
+      "type": "geometry",
+      "topic": "Планиметрия – страни по лицата на два триъгълника",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В остроъгълния триъгълник \\(ABC\\) \\(AA_1\\) (\\(A_1\\in BC\\)) и \\(BB_1\\) (\\(B_1\\in AC\\)) са височини. Да се намерят страните \\(AC\\) и \\(BC\\) на триъгълника, ако \\(AB=7\\), лицето на триъгълник \\(A_1B_1C\\) е равно на \\(\\frac{5\\sqrt3}{2}\\) и лицето на триъгълник \\(ABC\\) е равно на \\(10\\sqrt3\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "5 и 8 в произволен ред.",
+      "solution": "За \\(\\gamma=\\angle ACB\\) имаме \\(CA_1=CA\\cos\\gamma,\\ CB_1=CB\\cos\\gamma\\). Отношението на лицата е \\(\\cos^2\\gamma=1/4\\), затова \\(\\gamma=60^\\circ\\). За \\(a=BC,b=AC\\) от лицето и косинусовата теорема \\(ab=40,\\ a^2+b^2=49+40=89\\). Следователно \\(a+b=13\\) и страните са 5 и 8. Триъгълникът е остроъгълен, защото \\(8^2<5^2+7^2\\)."
+    },
+    {
+      "id": "TFMI-2017-SECOND-03",
+      "title": "Уравнение с 2018 събираеми",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – уравнение с 2018 събираеми",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението \\((x^{2018}+1)(1+x^2+x^4+\\cdots+x^{2016})=2018x^{2017}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(x=1\\)",
+      "solution": "Лявата страна е положителна, следователно \\(x>0\\). След разкриване имаме 2018 числа \\(1,x^2,\\ldots,x^{4034}\\) със средно геометрично \\(x^{2017}\\). Уравнението иска равенство на средното аритметично и геометричното. Това става само при равни събираеми, т.е. \\(x=1\\), което е решение."
+    },
+    {
+      "id": "TFMI-2017-SECOND-04",
+      "title": "Ромб върху страните на равностранен триъгълник",
+      "type": "extrema",
+      "topic": "Планиметрия – ромб върху страните на равностранен триъгълник",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Върховете \\(M,Q\\) и \\(P\\) на ромба \\(MQPN\\) лежат съответно на страните \\(AB, AC\\) и \\(BC\\) на равностранния триъгълник \\(ABC\\). Да се намери най-малката възможна дължина на страната \\(AB\\), ако \\(MQ=a\\) и \\(\\angle QPN=60^\\circ\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(2a\\)",
+      "solution": "Вътрешният ъгъл при \\(Q\\) е \\(120^\\circ\\), затова \\(\\angle AQM=t,\\ \\angle PQC=60^\\circ-t\\) с \\(0\\le t\\le60^\\circ\\). От синусовата теорема в \\(AQM\\) и \\(CQP\\) следва \\(AC=a(\\sin(120^\\circ-t)+\\sin(60^\\circ+t))/\\sin60^\\circ=2a\\cos(t-30^\\circ)/\\sin60^\\circ\\ge2a\\) (в крайните случаи същите дължини се получават пряко). При страна \\(2a\\) вземаме \\(M=A\\), а \\(Q,P,N\\) среди съответно на \\(AC,BC,AB\\)."
+    },
+    {
+      "id": "TFMI-2017-SECOND-05",
+      "title": "Взаимна делимост на разлики от степени",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – взаимна делимост на разлики от степени",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички тройки естествени числа \\((n,p,q)\\), за които \\(p^n\\mid q^{n+2}-3^{n+2},\\ q^n\\mid p^{n+2}-3^{n+2},\\ n\\ge2\\), а числата \\(p\\) и \\(q\\) са нечетни и прости.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\((n,3,3)\\) за всяко \\(n\\ge2\\).",
+      "solution": "При \\(p=q\\) условията са равносилни на \\(p=3\\). Иначе по симетрия \\(p<q\\), като \\(p=3\\) е невъзможно по първото условие. Нека \\(p\\ge5\\). За \\(n=2\\) числото \\(q\\) не дели нито \\(p-3\\), нито четното \\(p+3<2q\\). Тогава \\(q^2\\mid p^2+9\\), но \\(q^2\\ge(p+2)^2>p^2+9\\). За \\(n\\ge3\\) поставяме \\(u=(p^{n+2}-3^{n+2})/q^n\\), така че \\(0<u<p^2\\). От \\(q^n(q^2+u)=q^{n+2}+p^{n+2}-3^{n+2}\\) следва \\(p^n\\mid q^2+u\\). Понеже \\(q\\) не дели \\(p-3\\), \\(q^n\\) дели и частното \\((p^{n+2}-3^{n+2})/(p-3)\\). Значи \\(q^2<p^2(p^2/(p-3))^{2/n}\\). При \\(p\\ge7\\) имаме \\(p^2/(p-3)\\le7p/4\\) и \\((7p/4)^{2/3}<p-1\\), защото \\((p-1)^3\\ge(6p/7)^3>49p^2/16\\). Така \\(q^2+u<p^3\\le p^n\\), противоречие. При \\(p=5\\) получаваме \\(q^2<25(25/2)^{2/3}<144\\), т.е. \\(q\\le11\\). За \\(q=7\\) имаме \\(q^2+u<74\\), а за \\(q=11\\) и \\(n\\ge4\\) имаме \\(q^2+u<146<625\\). Остава \\(n=3,q=11\\), но \\(11^3\\) не дели \\(5^5-3^5=2882\\)."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "TFMI-2017-FIRST-01",
+      "paperId": "TFMI-2017-FIRST",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "960ad2946072e5c9f0e3bf737b9243823d097200af1e4e75f5d5b4041d42770a"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a88f90f84ea26afe4d2802855c3bda978eba013ba80057531d653ac48e143f8c"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2017-FIRST-02",
+      "paperId": "TFMI-2017-FIRST",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "960ad2946072e5c9f0e3bf737b9243823d097200af1e4e75f5d5b4041d42770a"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a88f90f84ea26afe4d2802855c3bda978eba013ba80057531d653ac48e143f8c"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2018-MAIN-10-01",
+      "paperId": "TFMI-2017-FIRST",
+      "position": "3",
+      "number": "3",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "960ad2946072e5c9f0e3bf737b9243823d097200af1e4e75f5d5b4041d42770a"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a88f90f84ea26afe4d2802855c3bda978eba013ba80057531d653ac48e143f8c"
+        }
+      ],
+      "presentation": {
+        "statement": "Да се реши уравнението \\(\\frac{5x}{x^2+3x+6}+\\frac{6x}{x^2+5x+6}=1\\).",
+        "responseType": "written",
+        "images": [],
+        "answer": "1 и 6",
+        "solution": "Изключваме \\(-3,-2\\), а нулата не е решение. При \\(y=x+6/x\\) получаваме \\(5/(y+3)+6/(y+5)=1\\), или \\((y-7)(y+4)=0\\). За \\(y=7\\) имаме \\((x-1)(x-6)=0\\), а \\(x^2+4x+6=0\\) няма реални корени."
+      }
+    },
+    {
+      "problemId": "TFMI-2017-FIRST-04",
+      "paperId": "TFMI-2017-FIRST",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "960ad2946072e5c9f0e3bf737b9243823d097200af1e4e75f5d5b4041d42770a"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a88f90f84ea26afe4d2802855c3bda978eba013ba80057531d653ac48e143f8c"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2017-FIRST-05",
+      "paperId": "TFMI-2017-FIRST",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "960ad2946072e5c9f0e3bf737b9243823d097200af1e4e75f5d5b4041d42770a"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a88f90f84ea26afe4d2802855c3bda978eba013ba80057531d653ac48e143f8c"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2017-FIRST-06",
+      "paperId": "TFMI-2017-FIRST",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "960ad2946072e5c9f0e3bf737b9243823d097200af1e4e75f5d5b4041d42770a"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a88f90f84ea26afe4d2802855c3bda978eba013ba80057531d653ac48e143f8c"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2017-FIRST-07",
+      "paperId": "TFMI-2017-FIRST",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "960ad2946072e5c9f0e3bf737b9243823d097200af1e4e75f5d5b4041d42770a"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a88f90f84ea26afe4d2802855c3bda978eba013ba80057531d653ac48e143f8c"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2017-FIRST-08",
+      "paperId": "TFMI-2017-FIRST",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "960ad2946072e5c9f0e3bf737b9243823d097200af1e4e75f5d5b4041d42770a"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 4–5",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "a88f90f84ea26afe4d2802855c3bda978eba013ba80057531d653ac48e143f8c"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2017-SECOND-01",
+      "paperId": "TFMI-2017-SECOND",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a958de40bfad8cfc7fc63f94a742d7a434dd20585be21ef2cf49a1bb7e84e17a"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2017-SECOND-02",
+      "paperId": "TFMI-2017-SECOND",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a958de40bfad8cfc7fc63f94a742d7a434dd20585be21ef2cf49a1bb7e84e17a"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2017-SECOND-03",
+      "paperId": "TFMI-2017-SECOND",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a958de40bfad8cfc7fc63f94a742d7a434dd20585be21ef2cf49a1bb7e84e17a"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2017-SECOND-04",
+      "paperId": "TFMI-2017-SECOND",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a958de40bfad8cfc7fc63f94a742d7a434dd20585be21ef2cf49a1bb7e84e17a"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2017-SECOND-05",
+      "paperId": "TFMI-2017-SECOND",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "best-effort",
+      "solutionBasis": "best-effort",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2017/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "a958de40bfad8cfc7fc63f94a742d7a434dd20585be21ef2cf49a1bb7e84e17a"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,691 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "TFMI",
+  "year": 2009,
+  "problems": [
+    {
+      "id": "TFMI-2009-FIRST-01",
+      "title": "Разлика на квадратни корени",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – разлика на квадратни корени",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението \\(\\sqrt{x+1}-\\sqrt{x-1}=\\sqrt x\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "x = 2/√3",
+      "solution": "За x ≥ 1 двете страни са положителни. Повдигане на квадрат дава x = 2√(x² − 1). След ново повдигане на квадрат получаваме 3x² = 4. Само положителният корен е допустим."
+    },
+    {
+      "id": "TFMI-2009-FIRST-02",
+      "title": "Лице на триъгълник по страна и две медиани",
+      "type": "geometry",
+      "topic": "Планиметрия – лице на триъгълник по страна и две медиани",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е триъгълник ABC със страна AB = 19 и медиани AA₁ = 12 (A₁ ∈ BC) и BB₁ = 39/2 (B₁ ∈ AC). Да се пресметне лицето на триъгълника.",
+      "responseType": "written",
+      "images": [],
+      "answer": "12√105",
+      "solution": "Нека G е медицентърът. Тогава AG = 8, BG = 13. По Хероновата формула лицето на ABG е 4√105. Лицето на ABC е три пъти по-голямо, т.е. 12√105."
+    },
+    {
+      "id": "TFMI-2009-FIRST-03",
+      "title": "Сбор от квадрати на два синуса",
+      "type": "algebra",
+      "topic": "Тригонометрия – сбор от квадрати на два синуса",
+      "problemTypes": [
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението sin² x + sin² 2x = 3/2.",
+      "responseType": "written",
+      "images": [],
+      "answer": "x = π/4 + kπ/2 или x = ±π/3 + kπ, k ∈ ℤ.",
+      "solution": "Заместваме 2sin² x = 1 − cos 2x и sin² 2x = 1 − cos² 2x. След опростяване cos 2x(2cos 2x + 1) = 0. Решаваме cos 2x = 0 и cos 2x = −1/2."
+    },
+    {
+      "id": "TFMI-2009-FIRST-04",
+      "title": "Перпендикулярни диагонали в единична окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – перпендикулярни диагонали в единична окръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В окръжност с радиус R = 1 е вписан четириъгълник ABCD с взаимно перпендикулярни диагонали AC и BD. Да се пресметне сумата AB² + BC² + CD² + DA².",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2009-FIRST-04.png",
+          "role": "solution",
+          "width": 464,
+          "height": 480,
+          "alt": "Вписан четириъгълник с перпендикулярни диагонали и ъгли при A."
+        }
+      ],
+      "answer": "8",
+      "solution": "Нека ∠BAC = α и ∠CAD = β. По синусовата теорема и перпендикулярността на диагоналите BC = 2sin α и AD = 2cos α. Аналогично CD = 2sin β и AB = 2cos β. Сборът от квадратите е 4 + 4 = 8.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2009-FIRST-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2009-FIRST-05",
+      "title": "Сбор от четвърти степени",
+      "type": "arithmetic",
+      "topic": "Уравнения и неравенства – сбор от четвърти степени",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че ако x и y са неотрицателни реални числа и x + y = 2, то 2 ≤ x⁴ + y⁴ ≤ 16.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Минимум 2 при x = y = 1, максимум 16 при (0, 2) и (2, 0).",
+      "solution": "От (x + y)² = 4 и x² + y² ≥ 2xy получаваме 2 ≤ x² + y² ≤ 4. Тогава 4 ≤ (x² + y²)² ≤ 16. Понеже x⁴ + y⁴ ≤ (x² + y²)² ≤ 2(x⁴ + y⁴), следва оценката."
+    },
+    {
+      "id": "TFMI-2009-FIRST-06",
+      "title": "Лице на триъгълника от допирните точки",
+      "type": "geometry",
+      "topic": "Планиметрия – лице на триъгълника от допирните точки",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека k е отношението на радиусите на вписаната и описаната за триъгълника ABC окръжности и вписаната окръжност се допира до страните AB, BC и AC съответно в точките M, N и P. Да се намери отношението на лицата на триъгълниците MNP и ABC.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2009-FIRST-06.png",
+          "role": "solution",
+          "width": 470,
+          "height": 470,
+          "alt": "Допирни точки M, N, P и център O на вписаната окръжност."
+        }
+      ],
+      "answer": "k/2",
+      "solution": "Нека O е вписаният център, r и R са радиусите и p е полупериметърът. Събираме лицата на OPM, ONP и OMN. Сборът е r²(sin A + sin B + sin C)/2 = r²(a + b + c)/(4R) = (r/2R)pr. Делим на лицето pr на ABC.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2009-FIRST-06.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2009-FIRST-07",
+      "title": "Симетрична система с единствено решение",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – симетрична система с единствено решение",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят стойностите на реалния параметър a, за които системата y = (x − a)², x = (y − a)² има единствено решение.",
+      "responseType": "written",
+      "images": [],
+      "answer": "a = −1/4",
+      "solution": "При единствено решение по симетрия x = y. Квадратното уравнение x² − (2a + 1)x + a² = 0 трябва да има един корен, т.е. 4a + 1 = 0. Обратно, при a = −1/4 имаме y = (x − 1/4)² + x ≥ x и аналогично x ≥ y. Значи x = y = 1/4."
+    },
+    {
+      "id": "TFMI-2009-FIRST-08",
+      "title": "Корени на уравнение в геометрична прогресия",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – корени на уравнение в геометрична прогресия",
+      "problemTypes": [
+        "A5",
+        "B1"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека p и q са цели числа, такива че уравнението x² + px + q = 0 има реални корени x₁ и x₂. Да се докаже, че ако числата 1, x₁, x₂ в някакъв ред образуват геометрична прогресия, то q е трета степен на цяло число.",
+      "responseType": "written",
+      "images": [],
+      "answer": "q е куб на цяло число.",
+      "solution": "Ако 1 е средният член, q = x₁x₂ = 1. Иначе нека x₂ = x₁², така че q = x₁³. От x₁² + x₁ = −p и x₁² + px₁ = −q имаме (p − 1)x₁ = p − q. При p = 1 следва q = 1. Иначе x₁ е рационално число с цял куб и следователно е цяло."
+    },
+    {
+      "id": "TFMI-2009-FIRST-09",
+      "title": "Радиус на сфера през върховете на пирамида",
+      "type": "geometry",
+      "topic": "Стереометрия – радиус на сфера през върховете на пирамида",
+      "problemTypes": [
+        "C8"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека ABCDE е четириъгълна пирамида, около която може да се опише сфера. Нека лицето на основата ABCD е 8 и ∠AEB = ∠BEC = ∠CED = ∠DEA = 60°. Да се намери радиусът на описаната около пирамидата сфера, ако AC ⟂ BE и BD ⟂ AE.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2009-FIRST-09.png",
+          "role": "solution",
+          "width": 460,
+          "height": 480,
+          "alt": "Пирамида ABCDE с проекция H на върха и точка P върху BE."
+        }
+      ],
+      "answer": "2",
+      "solution": "Нека P е проекцията на A върху BE. Понеже AC ⟂ BE, точката P е и проекция на C. От еднаквите правоъгълни триъгълници APE и CPE следва AE = CE, а оттам AB = BC. Аналогично BE = DE и AB = AD. От еднаквостта на ABE и CDE получаваме AB = CD. Вписаният ромб ABCD е квадрат. Проекцията H на E е центърът му, защото е равноотдалечена от A и C и от B и D. Следователно всички околни ръбове са равни, а при върха ъглите са по 60°, така че ръбовете са равни и на страната. Триъгълник AEC е правоъгълен при E. Значи H е центърът на сферата и радиусът е AC/2 = 2.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2009-FIRST-09.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2009-FIRST-10",
+      "title": "Допирателна към полином от четвърта степен",
+      "type": "algebra",
+      "topic": "Функции и графики – допирателна към полином от четвърта степен",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(f(x)=ax^4+bx^3+cx^2+dx+e\\), \\(a\\ne0\\), и уравнението \\(f^{(2)}(x)=0\\) има два различни реални корена. Ако \\(x_0\\) е коренът на \\(f^{(3)}(x)=0\\) и точката A е с координати \\((x_0,f(x_0))\\), да се докаже, че допирателната в точката A към графиката на функцията f(x) я пресича в още точно две точки B и C и да се намери отношението AB : AC.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Има точно две допълнителни пресечни точки, AB : AC = 1 : 1.",
+      "solution": "Имаме \\(x_0=-b/(4a)\\). При \\(x=x_0+t\\) разликата на полинома и допирателната е \\(t^2(at^2+f^{(2)}(x_0)/2)\\), тъй като третата производна е нула там. Квадратният тричлен \\(f^{(2)}\\) има два различни реални корена и връх при \\(x_0\\), затова \\(a f^{(2)}(x_0)<0\\). Получаваме две противоположни ненулеви стойности на t. Точката A е средата на BC."
+    },
+    {
+      "id": "TFMI-2009-SECOND-01",
+      "title": "Параметър и сбор от два корена",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – параметър и сбор от два корена",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението \\(\\sqrt{1+x}+\\sqrt{1-x}=a\\sqrt2\\) в зависимост от стойностите на реалния параметър a.",
+      "responseType": "written",
+      "images": [],
+      "answer": "При 1 ≤ a ≤ √2 решенията са x = ±a√(2 − a²). В останалите случаи няма решение.",
+      "solution": "Изискваме −1 ≤ x ≤ 1 и a ≥ 0. Повдигането на квадрат дава √(1 − x²) = a² − 1. Дясната страна трябва да е между 0 и 1. При 1 ≤ a ≤ √2 след повторно повдигане получаваме x² = a²(2 − a²), а намерените стойности удовлетворяват уравнението."
+    },
+    {
+      "id": "TFMI-2009-SECOND-02",
+      "title": "Радиуси в равностранен триъгълник",
+      "type": "geometry",
+      "topic": "Планиметрия – радиуси в равностранен триъгълник",
+      "problemTypes": [
+        "C6",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека M е произволна точка във вътрешността на равностранния триъгълник ABC със страна 1 и \\(R_a,R_b,R_c\\) са дължините на радиусите на окръжностите, описани съответно около триъгълниците MBC, MAC, MAB. Да се докажат неравенствата а) \\(1/R_a+1/R_b+1/R_c\\le3\\sqrt3\\), б) \\(R_a+R_b+R_c\\ge\\sqrt3\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Сборът на реципрочните стойности е най-много 3√3. б) Сборът на радиусите е поне √3.",
+      "solution": "За трите ъгъла α, β и γ при M средната стойност е 120°. От вдлъбнатостта на синуса средното аритметично на синусите им не надхвърля √3/2. По синусовата теорема реципрочните радиуси са два пъти съответните синуси и получаваме а). Средното хармонично на синусите също не надхвърля √3/2, така че половината сбор на реципрочните им стойности е поне √3."
+    },
+    {
+      "id": "TFMI-2009-SECOND-03",
+      "title": "Минимален брой числа с нулев сбор на кубовете",
+      "type": "extrema",
+      "topic": "Тригонометрия – минимален брой числа с нулев сбор на кубовете",
+      "problemTypes": [
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери най-малкото естествено число n, за което съществуват n реални числа \\(x_1,x_2,\\ldots,x_n\\) в интервала [−1, 1], които удовлетворяват равенствата \\(x_1+x_2+\\cdots+x_n=n/3,\\ x_1^3+x_2^3+\\cdots+x_n^3=0\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "n = 9",
+      "solution": "Нека \\(x_i=\\cos\\alpha_i\\), където \\(0\\le\\alpha_i\\le\\pi\\). От формулата за троен ъгъл \\(\\sum\\cos(3\\alpha_i)=4\\sum x_i^3-3\\sum x_i=-n\\). Всеки косинус е −1, така че всяко число е 1/2 или −1. Ако p са равни на 1/2, а q на −1, получаваме p/2 − q = (p + q)/3, откъдето p = 8q. Минимумът е 9 и се постига с осем половинки и едно −1."
+    },
+    {
+      "id": "TFMI-2009-SECOND-04",
+      "title": "Две концентрични сфери и пирамида",
+      "type": "geometry",
+      "topic": "Стереометрия – две концентрични сфери и пирамида",
+      "problemTypes": [
+        "C8"
+      ],
+      "isWordProblem": false,
+      "statement": "За кои стойности на естественото число n съществува n-ъгълна пирамида, за която са изпълнени следните условия? 1. Около пирамидата може да се опише сфера. 2. Съществува сфера, която се допира до всички ръбове на пирамидата. 3. Двете сфери имат общ център.",
+      "responseType": "written",
+      "images": [],
+      "answer": "n = 3, 4 или 5",
+      "solution": "Равни са разстоянията от общия център до всички ръбове, които са хорди на описаната сфера. Значи всички ръбове са равни. Основата е вписан равностранен многоъгълник и е правилна. При единичен ръб радиусът на описаната около основата окръжност е 1/(2sin(π/n)). За да има положителна височина, той трябва да е под 1, т.е. n < 6. Обратно, за n = 3, 4, 5 построяваме правилна пирамида с единични ръбове. Ако R е радиусът на описаната сфера, то сферата със същия център и радиус √(R² − 1/4) допира всеки ръб в средата му."
+    },
+    {
+      "id": "TFMI-2009-SECOND-05",
+      "title": "Полиноми с разменени корени и коефициенти",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – полиноми с разменени корени и коефициенти",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички полиноми \\(f(x)=x^n+a_1x^{n-1}+\\cdots+a_n\\) и \\(g(x)=x^n+b_1x^{n-1}+\\cdots+b_n\\) с цели коефициенти (\\(n\\in\\mathbb N\\)), ако \\(b_1,b_2,\\ldots,b_n\\) са корените на полинома f(x) и \\(a_1,a_2,\\ldots,a_n\\) са корените на полинома g(x).",
+      "responseType": "written",
+      "images": [],
+      "answer": "1) \\(f=x^{n-1}(x+a),\\ g=x^{n-1}(x-a)\\) за цяло a. 2) \\(f=g=x^{n-2}(x^2+x-2)\\) при n ≥ 2. 3) \\(f=g=x^{n-3}(x^3+x^2-x-1)\\) при n ≥ 3.",
+      "solution": "Отделяме общите множители x, докато свободните членове станат ненулеви. При една нула свободният член на другия полином също е нула по Виет. За оставащата степен k имаме \\(\\prod a_i=(-1)^k b_k,\\ \\prod b_i=(-1)^k a_k\\). След умножение всички коефициенти преди последните са ±1, а \\(|a_k|=|b_k|\\). При k = 1 получаваме противоположни свободни членове. При k = 2 от \\(f(b_1)=g(a_1)=0\\) следват \\(a_2=b_2=-2\\) и \\(a_1=b_1=1\\). При k ≥ 3 имаме \\(\\sum b_i^2=a_1^2-2a_2=3\\), затова k = 3 и всички корени са ±1. От сумите и произведенията по Виет остава \\(f=g=(x-1)(x+1)^2\\). Връщаме общите множители. Случаят на два монома влиза в първата група при a = 0."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "TFMI-2009-FIRST-01",
+      "paperId": "TFMI-2009-FIRST",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c7d5f8cfe507772a7a543b660c460cdebed9dab7a8f63687829a78b9119e9147"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e9505efdc91bd2cbbd083d0adfca5649fe470e37b85615c541e2e6952d0c6f49"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2009-FIRST-02",
+      "paperId": "TFMI-2009-FIRST",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c7d5f8cfe507772a7a543b660c460cdebed9dab7a8f63687829a78b9119e9147"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e9505efdc91bd2cbbd083d0adfca5649fe470e37b85615c541e2e6952d0c6f49"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2009-FIRST-03",
+      "paperId": "TFMI-2009-FIRST",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c7d5f8cfe507772a7a543b660c460cdebed9dab7a8f63687829a78b9119e9147"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e9505efdc91bd2cbbd083d0adfca5649fe470e37b85615c541e2e6952d0c6f49"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2009-FIRST-04",
+      "paperId": "TFMI-2009-FIRST",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c7d5f8cfe507772a7a543b660c460cdebed9dab7a8f63687829a78b9119e9147"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e9505efdc91bd2cbbd083d0adfca5649fe470e37b85615c541e2e6952d0c6f49"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2009-FIRST-05",
+      "paperId": "TFMI-2009-FIRST",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c7d5f8cfe507772a7a543b660c460cdebed9dab7a8f63687829a78b9119e9147"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e9505efdc91bd2cbbd083d0adfca5649fe470e37b85615c541e2e6952d0c6f49"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2009-FIRST-06",
+      "paperId": "TFMI-2009-FIRST",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c7d5f8cfe507772a7a543b660c460cdebed9dab7a8f63687829a78b9119e9147"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e9505efdc91bd2cbbd083d0adfca5649fe470e37b85615c541e2e6952d0c6f49"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2009-FIRST-07",
+      "paperId": "TFMI-2009-FIRST",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c7d5f8cfe507772a7a543b660c460cdebed9dab7a8f63687829a78b9119e9147"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e9505efdc91bd2cbbd083d0adfca5649fe470e37b85615c541e2e6952d0c6f49"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2009-FIRST-08",
+      "paperId": "TFMI-2009-FIRST",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c7d5f8cfe507772a7a543b660c460cdebed9dab7a8f63687829a78b9119e9147"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e9505efdc91bd2cbbd083d0adfca5649fe470e37b85615c541e2e6952d0c6f49"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2009-FIRST-09",
+      "paperId": "TFMI-2009-FIRST",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 9, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c7d5f8cfe507772a7a543b660c460cdebed9dab7a8f63687829a78b9119e9147"
+        },
+        {
+          "label": "Решение и оценяване, № 9, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e9505efdc91bd2cbbd083d0adfca5649fe470e37b85615c541e2e6952d0c6f49"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2009-FIRST-10",
+      "paperId": "TFMI-2009-FIRST",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 10, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "c7d5f8cfe507772a7a543b660c460cdebed9dab7a8f63687829a78b9119e9147"
+        },
+        {
+          "label": "Решение и оценяване, № 10, с. 4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "e9505efdc91bd2cbbd083d0adfca5649fe470e37b85615c541e2e6952d0c6f49"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2009-SECOND-01",
+      "paperId": "TFMI-2009-SECOND",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8c034e361eb693f84a651d9b1eb17011c4f1b08eb3b18e2313c6f3a469326d6b"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7baa55a85cffde3a92a1eb21556607955933723e9752ce80b74ce9ad884da7b1"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2009-SECOND-02",
+      "paperId": "TFMI-2009-SECOND",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8c034e361eb693f84a651d9b1eb17011c4f1b08eb3b18e2313c6f3a469326d6b"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7baa55a85cffde3a92a1eb21556607955933723e9752ce80b74ce9ad884da7b1"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2009-SECOND-03",
+      "paperId": "TFMI-2009-SECOND",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8c034e361eb693f84a651d9b1eb17011c4f1b08eb3b18e2313c6f3a469326d6b"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7baa55a85cffde3a92a1eb21556607955933723e9752ce80b74ce9ad884da7b1"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2009-SECOND-04",
+      "paperId": "TFMI-2009-SECOND",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8c034e361eb693f84a651d9b1eb17011c4f1b08eb3b18e2313c6f3a469326d6b"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7baa55a85cffde3a92a1eb21556607955933723e9752ce80b74ce9ad884da7b1"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2009-SECOND-05",
+      "paperId": "TFMI-2009-SECOND",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "8c034e361eb693f84a651d9b1eb17011c4f1b08eb3b18e2313c6f3a469326d6b"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2009/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7baa55a85cffde3a92a1eb21556607955933723e9752ce80b74ce9ad884da7b1"
+        }
+      ]
+    }
+  ]
+}

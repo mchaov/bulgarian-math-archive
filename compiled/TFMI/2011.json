@@ -1,0 +1,689 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "TFMI",
+  "year": 2011,
+  "problems": [
+    {
+      "id": "TFMI-2011-FIRST-01",
+      "title": "Сбор от модули",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – сбор от модули",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението |x − 1| + |x + 1| = 2.",
+      "responseType": "written",
+      "images": [],
+      "answer": "x ∈ [−1, 1]",
+      "solution": "За −1 ≤ x ≤ 1 получаваме 1 − x + x + 1 = 2. За x ≤ −1 равенството става −2x = 2, а за x ≥ 1 става 2x = 2, което добавя само краищата на интервала."
+    },
+    {
+      "id": "TFMI-2011-FIRST-02",
+      "title": "Основи на трапец с две окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – основи на трапец с две окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В трапеца ABCD (AB ∥ CD) може да се впише окръжност, около него може да се опише окръжност и AD = 5, AC = 7. Да се намерят дължините на основите AB и CD.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2011-FIRST-02.png",
+          "role": "solution",
+          "width": 515,
+          "height": 440,
+          "alt": "Трапец ABCD с диагонал AC и височина CH."
+        }
+      ],
+      "answer": "6 и 4",
+      "solution": "Трапецът е равнобедрен, защото е вписан в окръжност. От вписаната в него окръжност следва AB + CD = AD + BC = 10. Нека AB > CD и CH ⟂ AB. Тогава AH = (AB + CD)/2 = 5, CH² = 7² − 5² = 24, BH² = 5² − 24 = 1. Получаваме AB − CD = 2BH = 2. Значи по-голямата основа е 6, а по-малката 4.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2011-FIRST-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2011-FIRST-03",
+      "title": "Неравенство с три квадратни корена",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – неравенство с три квадратни корена",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши неравенството \\(\\sqrt{2+x}+\\sqrt{2-x}\\le\\sqrt{2x}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "x = 2",
+      "solution": "За x ∈ [0, 2] двете страни са неотрицателни. След повдигане на квадрат получаваме \\(\\sqrt{4-x^2}\\le x-2\\). Дясната страна трябва да е неотрицателна. Остава x = 2 и той удовлетворява неравенството."
+    },
+    {
+      "id": "TFMI-2011-FIRST-04",
+      "title": "Страни по радиуси и ъгъл",
+      "type": "geometry",
+      "topic": "Планиметрия – страни по радиуси и ъгъл",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В триъгълника ABC радиусите на вписаната и на описаната окръжности са съответно \\(r=\\sqrt3\\) и \\(R=\\frac{7\\sqrt3}{3}\\) и ∠ACB = 60°. Да се намерят дължините на страните на триъгълника.",
+      "responseType": "written",
+      "images": [],
+      "answer": "AB = 7, останалите страни са 5 и 8.",
+      "solution": "По синусовата теорема AB = 2R sin 60° = 7. При BC = a и AC = b косинусовата теорема дава a² + b² − ab = 49. Приравняваме изразите за лицето ab√3/4 и (a + b + 7)√3/2. Така ab = 2(a + b) + 14. За s = a + b следва s² − 6s − 91 = 0, т.е. s = 13, ab = 40. Страните са 5 и 8 в произволен ред."
+    },
+    {
+      "id": "TFMI-2011-FIRST-05",
+      "title": "Параметър за единствен положителен корен",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – параметър за единствен положителен корен",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят стойностите на реалния параметър a, за които уравнението \\(\\frac1x-\\frac1{\\sqrt x}=a\\) има единствен реален корен.",
+      "responseType": "written",
+      "images": [],
+      "answer": "a = −1/4 или a ≥ 0",
+      "solution": "За x > 0 полагаме t = 1/√x. Трябва t² − t − a = 0 да има точно един положителен корен. При a = −1/4 той е двоен и е 1/2. При a = 0 корените са 0 и 1. За различни ненулеви корени трябва произведението им −a да е отрицателно, т.е. a > 0, което осигурява и положителна дискриминанта."
+    },
+    {
+      "id": "TFMI-2011-FIRST-06",
+      "title": "Оценка на квадратен тричлен по корените му",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – оценка на квадратен тричлен по корените му",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Квадратният тричлен f(x) = x² + bx + c има реални корени, принадлежащи на интервала [−1, 1]. Да се докаже, че за всяко реално число α ≥ 1 са изпълнени неравенствата (α − 1)² ≤ f(α) ≤ (α + 1)².",
+      "responseType": "written",
+      "images": [],
+      "answer": "(α − 1)² ≤ f(α) ≤ (α + 1)² за всяко α ≥ 1.",
+      "solution": "Ако x₁, x₂ са корените, то f(α) = (α − x₁)(α − x₂). За всеки от двата множителя имаме 0 ≤ α − 1 ≤ α − xᵢ ≤ α + 1, понеже −1 ≤ xᵢ ≤ 1 и α ≥ 1. Умножаваме почленно."
+    },
+    {
+      "id": "TFMI-2011-FIRST-07",
+      "title": "Ръбове на триъгълна пирамида",
+      "type": "geometry",
+      "topic": "Стереометрия – ръбове на триъгълна пирамида",
+      "problemTypes": [
+        "C8"
+      ],
+      "isWordProblem": false,
+      "statement": "Основата на триъгълна пирамида ABCD е равностранен триъгълник ABC, ортогоналната проекция на върха D върху основата лежи върху описаната около △ABC окръжност и две от околните стени сключват с основата ъгли с големина 60°. Да се пресметнат дължините на ръбовете на пирамидата, ако обемът ѝ е равен на \\(\\frac{\\sqrt3}{12}\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2011-FIRST-07.png",
+          "role": "solution",
+          "width": 503,
+          "height": 497,
+          "alt": "Пирамида ABCD, диаметър CP и ортогонална проекция P на върха D."
+        }
+      ],
+      "answer": "При стени ACD и BCD имаме \\(AB=BC=CA=1,\\ DA=DB=\\frac{2\\sqrt3}3,\\ DC=\\sqrt{\\frac73}\\).",
+      "solution": "Нека дадените стени са ACD и BCD. Проекцията на D е равноотдалечена от AC и BC, следователно лежи на ъглополовяща при C. Външната е допирателна към окръжността в C, а проекция C би дала прави двустенни ъгли. Значи проекцията е диаметрално противоположната точка P. Тогава PA ⟂ AC, PB ⟂ BC и ∠DAP = ∠DBP = 60°. При AB = x получаваме \\(PA=PB=x/\\sqrt3,\\ PC=2x/\\sqrt3\\). Следва DP = x, DA = DB = 2x/√3 и \\(DC=x\\sqrt{7/3}\\). Обемът е \\(x^3\\sqrt3/12\\), т.е. x = 1.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2011-FIRST-07.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2011-FIRST-08",
+      "title": "Система с нечетна степен",
+      "type": "algebra",
+      "topic": "Степени и логаритми – система с нечетна степен",
+      "problemTypes": [
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n е нечетно естествено число. Да се намерят всички реални решения на системата \\(\\begin{cases}x^n+y^n=1\\\\x^{n+2}+y^{n+2}=xy.\\end{cases}\\)",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(x=y=\\frac1{\\sqrt[n]2}\\)",
+      "solution": "От второто уравнение изваждаме първото, умножено по xy. Следва \\((x-y)(x^{n+1}-y^{n+1})=0\\). Понеже n + 1 е четно, имаме x = y или x = −y. При x = −y първото равенство е невъзможно. При x = y получаваме \\(2x^n=1\\), а второто равенство следва след умножение по x²."
+    },
+    {
+      "id": "TFMI-2011-FIRST-09",
+      "title": "Разлика от отношения на отсечки",
+      "type": "geometry",
+      "topic": "Планиметрия – разлика от отношения на отсечки",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В триъгълника ABC точката M е среда на AC, а точката N е вътрешна за страната BC. Правите BM и AN се пресичат в точка D. Правата CD пресича страната AB в точка P. Да се пресметне разликата \\(\\frac{AD}{DN}-\\frac{AP}{PB}\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2011-FIRST-09.png",
+          "role": "solution",
+          "width": 517,
+          "height": 372,
+          "alt": "Пресечна точка D на BM, AN и CP и помощна отсечка PN."
+        }
+      ],
+      "answer": "1",
+      "solution": "От теоремата на Чева и CM = MA следва BN/NC = PB/PA, значи PN ∥ AC. По Менелай за △ANC и правата BM имаме (CM/MA)(AD/DN)(NB/BC) = 1. Следователно AD/DN = BC/NB = AB/PB, където последното равенство е от подобието на BNP и BCA. Разликата е (AB − AP)/PB = 1.",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2011-FIRST-09.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2011-FIRST-10",
+      "title": "Геометрична прогресия от тангенси",
+      "type": "algebra",
+      "topic": "Тригонометрия – геометрична прогресия от тангенси",
+      "problemTypes": [
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят всички стойности на x, за които числата \\(\\tan(\\frac{\\pi}{12}-x)\\), \\(\\tan\\frac{\\pi}{12}\\) и \\(\\tan(\\frac{\\pi}{12}+x)\\) в някакъв ред образуват геометрична прогресия.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(x=k\\pi\\) или \\(x=\\pm\\frac{\\pi}{3}+k\\pi,\\ k\\in\\mathbb Z\\).",
+      "solution": "Нека \\(a=\\tan(\\pi/12)=2-\\sqrt3\\). При cos x = 0 двата крайни тангенса са −1/a и не се получава прогресия. Иначе с \\(y=\\tan x\\) трите числа са \\((a-y)/(1+ay),a,(a+y)/(1-ay)\\), като знаменателите са ненулеви. Ако a е средният член, равенството на квадрата му с произведението на другите дава \\((a^4-1)y^2=0\\), т.е. y = 0. Ако първият е средният, получаваме \\((a^2+1)y(ay^2+(a^2-1)y+3a)=0\\). Дискриминантата \\(a^4-14a^2+1\\) е нула, така че y = 0 или y = √3. За третия заменяме x с −x и добавяме y = −√3. Всички получени стойности са допустими."
+    },
+    {
+      "id": "TFMI-2011-SECOND-01",
+      "title": "Ортоцентър и център на описана окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – ортоцентър и център на описана окръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека за остроъгълния триъгълник ABC точката O е центърът на описаната около него окръжност, а точката H е ортоцентърът му и O е различна от H. Да се намери tg ∠ABC · tg ∠BAC, ако правата OH е успоредна на страната AB.",
+      "responseType": "written",
+      "images": [],
+      "answer": "3",
+      "solution": "Нека α, β, γ са ъглите при A, B, C, C₁ е петата на височината от C, а M е средата на AB. От ∠AOM = γ имаме AB = 2OM tg γ. От височините през A и B следва AB = AC₁ + C₁B = HC₁(tg β + tg α) = HC₁ sin γ/(cos α cos β). Понеже OH ∥ AB, OM = HC₁. Получаваме 2 cos α cos β = cos γ = sin α sin β − cos α cos β. Делим на cos α cos β и намираме tg α · tg β = 3."
+    },
+    {
+      "id": "TFMI-2011-SECOND-02",
+      "title": "Произведение на последователни множители",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – произведение на последователни множители",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека n е естествено число. Да се намерят реалните корени на уравнението (x + 1)(x + 2)…(x + n) = n!.",
+      "responseType": "written",
+      "images": [],
+      "answer": "При нечетно n само x = 0, при четно n също и x = −(n + 1).",
+      "solution": "В x = 0 произведението е n!, а в x = −(n + 1) е (−1)ⁿn!. Извън интервала между тях модулът на произведението е по-голям от n!. При x = −1, …, −n има нулев множител. Ако −(k + 1) < x < −k за 0 ≤ k ≤ n, модулите на първите k множителя са под k, k − 1, …, 1, а на останалите под 1, 2, …, n − k. Значи модулът на произведението е под k!(n − k)! ≤ n!."
+    },
+    {
+      "id": "TFMI-2011-SECOND-03",
+      "title": "Делители на единица по-малко от степен на две",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – делители на единица по-малко от степен на две",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека p е просто число и n > 1 е естествено число, което дели \\(2^p-1\\). Да се докаже, че:\nа) p дели φ(n), където φ(n) е броят на естествените числа, по-малки от n и взаимно прости с n.\nб) p дели n − 1.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) p дели φ(n). б) p дели n − 1.",
+      "solution": "За всяко m > 1, което дели \\(2^p-1\\), редът на 2 по модул m дели p. Той не е 1, следователно е p. По теоремата на Ойлер този ред дели φ(m). При m = n получаваме а). При m = q за всеки прост делител q на n получаваме, че p дели q − 1. Следователно по модул p всеки прост множител на n е сравним с 1, а оттук и n е сравнимо с 1, което доказва б)."
+    },
+    {
+      "id": "TFMI-2011-SECOND-04",
+      "title": "Цялочислено отношение на лица на многоъгълници",
+      "type": "geometry",
+      "topic": "Обиколка, лице и измерване – цялочислено отношение на лица на многоъгълници",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека S₁ е лицето на правилен n-ъгълник, описан около окръжност с радиус 1, а S₂ – лицето на правилен m-ъгълник, вписан в окръжност с радиус 1. Да се намерят стойностите на n и m, ако S₁/S₂ е естествено число.",
+      "responseType": "written",
+      "images": [],
+      "answer": "(n, m) = (3, 3), (4, 4), (3, 6)",
+      "solution": "От лицата на централните триъгълници \\(k=S_1/S_2=\\frac{2n\\tan(\\pi/n)}{m\\sin(2\\pi/m)}>1\\). Функциите tg x/x и x/sin x растат съответно за 0 < x ≤ π/3 и 0 < x ≤ 2π/3, защото производните им имат знаците на 2x − sin 2x и sin x − x cos x, които са положителни. Затова k намалява при увеличаване на всеки индекс. При n, m ≥ 4 най-голямата стойност е k(4,4) = 2. При n = 3 имаме k(3,3) = 4, k(3,4) = 3√3/2 < 3, k(3,6) = 2, което изключва m = 4, 5 и m > 6. При m = 3 и n = 4 получаваме 16/(3√3) между 3 и 4. При n ≥ 5 стойността лежи между \\(4\\pi/(3\\sqrt3)>2\\) и \\(k(5,3)=20\\sqrt{5-2\\sqrt5}/(3\\sqrt3)<3\\). Остават посочените три двойки."
+    },
+    {
+      "id": "TFMI-2011-SECOND-05",
+      "title": "Полином със стойности точни степени",
+      "type": "algebra",
+      "topic": "Степени и логаритми – полином със стойности точни степени",
+      "problemTypes": [
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека f(x) е ненулев полином с цели коефициенти от степен m, k е естествено число и f(n) е точна k-та степен на цяло число за всяко естествено число n. Да се докаже, че:\nа) ако m < k, то f(x) е константа.\nб) ако m = k, то съществуват цели числа a и b, такива че \\(f(x)=(ax+b)^k\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) f е константа. б) \\(f(x)=(ax+b)^k\\) с цели a и b.",
+      "solution": "При m = 0 твърдението е ясно. Нека m > 0 и водещият коефициент p е положителен. При нужда за нечетно k заменяме f с −f и накрая връщаме знака. За големи n числата \\(y_n=\\sqrt[k]{f(n)}\\) са цели и \\(y_n/n^{m/k}\\to\\sqrt[k]p\\). Разлагаме разликата на k-тите степени и получаваме \\(y_{n+1}-y_n=\\frac{f(n+1)-f(n)}{\\sum_{j=0}^{k-1} y_{n+1}^{k-1-j}y_n^j}\\). След деление на числителя на \\(n^{m-1}\\) и на знаменателя на \\(n^{m(k-1)/k}\\) границите им са mp и \\(kp^{(k-1)/k}\\). Така разликата клони към 0 за m < k и към \\(\\sqrt[k]p\\) за m = k. Сходяща редица от цели числа е постоянна от някое място нататък. В първия случай yₙ става константа, а във втория yₙ₊₁ − yₙ е цяло a и yₙ = an + b с цяло b. Полученото полиномно равенство важи за безкрайно много n и затова е тъждество."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "TFMI-2011-FIRST-01",
+      "paperId": "TFMI-2011-FIRST",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4ee30d9120f94fcd0b27c9b124f985389c14f05589ec289d1dd5e3cdf745a79f"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8095c0d11724ffde4f78bc9986b0b0f378bc3fa61a25a0568df7251a1c664ad0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2011-FIRST-02",
+      "paperId": "TFMI-2011-FIRST",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4ee30d9120f94fcd0b27c9b124f985389c14f05589ec289d1dd5e3cdf745a79f"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8095c0d11724ffde4f78bc9986b0b0f378bc3fa61a25a0568df7251a1c664ad0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2011-FIRST-03",
+      "paperId": "TFMI-2011-FIRST",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4ee30d9120f94fcd0b27c9b124f985389c14f05589ec289d1dd5e3cdf745a79f"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8095c0d11724ffde4f78bc9986b0b0f378bc3fa61a25a0568df7251a1c664ad0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2011-FIRST-04",
+      "paperId": "TFMI-2011-FIRST",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4ee30d9120f94fcd0b27c9b124f985389c14f05589ec289d1dd5e3cdf745a79f"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8095c0d11724ffde4f78bc9986b0b0f378bc3fa61a25a0568df7251a1c664ad0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2011-FIRST-05",
+      "paperId": "TFMI-2011-FIRST",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4ee30d9120f94fcd0b27c9b124f985389c14f05589ec289d1dd5e3cdf745a79f"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8095c0d11724ffde4f78bc9986b0b0f378bc3fa61a25a0568df7251a1c664ad0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2011-FIRST-06",
+      "paperId": "TFMI-2011-FIRST",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4ee30d9120f94fcd0b27c9b124f985389c14f05589ec289d1dd5e3cdf745a79f"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8095c0d11724ffde4f78bc9986b0b0f378bc3fa61a25a0568df7251a1c664ad0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2011-FIRST-07",
+      "paperId": "TFMI-2011-FIRST",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4ee30d9120f94fcd0b27c9b124f985389c14f05589ec289d1dd5e3cdf745a79f"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8095c0d11724ffde4f78bc9986b0b0f378bc3fa61a25a0568df7251a1c664ad0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2011-FIRST-08",
+      "paperId": "TFMI-2011-FIRST",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4ee30d9120f94fcd0b27c9b124f985389c14f05589ec289d1dd5e3cdf745a79f"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8095c0d11724ffde4f78bc9986b0b0f378bc3fa61a25a0568df7251a1c664ad0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2011-FIRST-09",
+      "paperId": "TFMI-2011-FIRST",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 9, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4ee30d9120f94fcd0b27c9b124f985389c14f05589ec289d1dd5e3cdf745a79f"
+        },
+        {
+          "label": "Решение и оценяване, № 9, с. 4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8095c0d11724ffde4f78bc9986b0b0f378bc3fa61a25a0568df7251a1c664ad0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2011-FIRST-10",
+      "paperId": "TFMI-2011-FIRST",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 10, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "4ee30d9120f94fcd0b27c9b124f985389c14f05589ec289d1dd5e3cdf745a79f"
+        },
+        {
+          "label": "Решение и оценяване, № 10, с. 4–5",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "8095c0d11724ffde4f78bc9986b0b0f378bc3fa61a25a0568df7251a1c664ad0"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2011-SECOND-01",
+      "paperId": "TFMI-2011-SECOND",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "32b8eaa39d4bf8dd042e7e0425f968d5ca4cbd1e7bcfa6592466a8f97d3a44a5"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "68adb225ecc90826cda4d0b8f0a90523497a5fbd5c91f7f6354365c26d081587"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2011-SECOND-02",
+      "paperId": "TFMI-2011-SECOND",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "32b8eaa39d4bf8dd042e7e0425f968d5ca4cbd1e7bcfa6592466a8f97d3a44a5"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "68adb225ecc90826cda4d0b8f0a90523497a5fbd5c91f7f6354365c26d081587"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2011-SECOND-03",
+      "paperId": "TFMI-2011-SECOND",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "32b8eaa39d4bf8dd042e7e0425f968d5ca4cbd1e7bcfa6592466a8f97d3a44a5"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "68adb225ecc90826cda4d0b8f0a90523497a5fbd5c91f7f6354365c26d081587"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2011-SECOND-04",
+      "paperId": "TFMI-2011-SECOND",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "32b8eaa39d4bf8dd042e7e0425f968d5ca4cbd1e7bcfa6592466a8f97d3a44a5"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "68adb225ecc90826cda4d0b8f0a90523497a5fbd5c91f7f6354365c26d081587"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2011-SECOND-05",
+      "paperId": "TFMI-2011-SECOND",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "32b8eaa39d4bf8dd042e7e0425f968d5ca4cbd1e7bcfa6592466a8f97d3a44a5"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2011/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "68adb225ecc90826cda4d0b8f0a90523497a5fbd5c91f7f6354365c26d081587"
+        }
+      ]
+    }
+  ]
+}

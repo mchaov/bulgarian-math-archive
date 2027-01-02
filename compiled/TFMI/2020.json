@@ -1,0 +1,599 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "TFMI",
+  "year": 2020,
+  "problems": [
+    {
+      "id": "TFMI-2020-FIRST-01",
+      "title": "Сравняване на модули на квадратни тричлени",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – сравняване на модули на квадратни тричлени",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши неравенството: \\(|2x^2-9x+10|<|x^2-x-5|\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(x\\in\\left(\\dfrac{5-\\sqrt{10}}3,\\dfrac{5+\\sqrt{10}}3\\right)\\cup(3,5)\\).",
+      "solution": "Повдигаме на квадрат и разлагаме разликата на квадрати. Получаваме \\((3x^2-10x+5)(x-3)(x-5)<0\\). Корените на тричлена са \\((5\\pm\\sqrt{10})/3\\), и двата по-малки от 3. Произведението е отрицателно между първите два и между последните два корена."
+    },
+    {
+      "id": "TFMI-2020-FIRST-02",
+      "title": "Окръжност между две дъги и отсечка",
+      "type": "geometry",
+      "topic": "Планиметрия – окръжност между две дъги и отсечка",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Окръжност, с център точката A, минава през точката B. Втора окръжност, с център точката B, минава през точката A. Да се намери дължината на радиуса на окръжност, която се допира до отсечката AB и до дадените две окръжности, ако AB = 8.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2020-FIRST-02.png",
+          "role": "solution",
+          "width": 771,
+          "height": 590,
+          "alt": "Окръжността с център O се допира до AB в M и до двете дъги в P и K."
+        }
+      ],
+      "answer": "3.",
+      "solution": "Нека търсената окръжност има център O, радиус \\(r\\) и допирна точка M с AB. Тя се допира вътрешно до двете дадени окръжности, следователно \\(AO=BO=8-r\\). Значи M е средата на AB. От правоъгълния триъгълник AMO имаме \\((8-r)^2=4^2+r^2\\), откъдето \\(r=3\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2020-FIRST-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2020-FIRST-03",
+      "title": "Уравнение с два различни коренни показателя",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – уравнение с два различни коренни показателя",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението: \\(\\sqrt[3]{x+40}-\\sqrt{x-20}=2\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "x = 24.",
+      "solution": "Полагаме \\(y=\\sqrt[3]{x+40}\\). Тогава \\(y-2=\\sqrt{y^3-60}\\). След повдигане на квадрат получаваме \\(y^3-y^2+4y-64=(y-4)(y^2+3y+16)=0\\). Единственият реален корен \\(y=4\\) дава \\(x=24\\) и проверката \\(4-2=2\\) го потвърждава."
+    },
+    {
+      "id": "TFMI-2020-FIRST-04",
+      "title": "Граници на лицето на триъгълник",
+      "type": "extrema",
+      "topic": "Обиколка, лице и измерване – граници на лицето на триъгълник",
+      "problemTypes": [
+        "C2",
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Мерките на ъглите на триъгълник ABC са не по-големи от 90°. Да се намерят най-малката и най-голямата възможни стойности на лицето на △ABC, ако AB = 8 и сумата от лицата на квадратите със страна AC и BC е 82.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2020-FIRST-04.png",
+          "role": "solution",
+          "width": 1057,
+          "height": 806,
+          "alt": "Височина CH и медиана CM на триъгълника и граници BP и CM за височината."
+        }
+      ],
+      "answer": "Най-малко 12 и най-много 20.",
+      "solution": "Нека H е петата на височината от C, а M е средата на AB. От \\(4CM^2=2AC^2+2BC^2-AB^2=100\\) получаваме \\(CM=5\\). Понеже няма тъп ъгъл, H лежи върху отсечката AB и \\(0\\le MH\\le4\\). Тогава \\(CH^2=25-MH^2\\) дава \\(3\\le CH\\le5\\). Лицето \\(4CH\\) е 12 при H в край на AB и 20 при \\(H=M\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2020-FIRST-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2020-FIRST-05",
+      "title": "Нееднакви правоъгълни триъгълници в многоъгълник",
+      "type": "counting",
+      "topic": "Броене на фигури – нееднакви правоъгълни триъгълници в многоъгълник",
+      "problemTypes": [
+        "C1",
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери броят на различните (не еднакви) правоъгълни триъгълници, чиито върхове са измежду върховете на правилен 2020-ъгълник.",
+      "responseType": "written",
+      "images": [],
+      "answer": "505",
+      "solution": "Хипотенузата е диаметър на описаната окръжност. Чрез завъртане я фиксираме, а чрез отражение избираме третия връх в едната полуокръжност. Тя има 1010 равни дъги. Симетричните спрямо средата ѝ положения дават еднакви триъгълници. От по-близкия край до третия връх има от 1 до 505 дъги, като при всеки брой се получава различна дължина на по-късия катет."
+    },
+    {
+      "id": "TFMI-2020-FIRST-06",
+      "title": "Единствено решение при променлива основа",
+      "type": "algebra",
+      "topic": "Степени и логаритми – единствено решение при променлива основа",
+      "problemTypes": [
+        "E5",
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "За кои стойности на параметъра \\(a\\) уравнението \\(\\log_x(a-16x)=-1\\) има точно едно решение?",
+      "responseType": "written",
+      "images": [],
+      "answer": "a = 8 или a = 17.",
+      "solution": "При \\(x>0,\\ x\\ne1\\) равенството \\(a-16x=1/x\\) е еквивалентно на \\(16x^2-ax+1=0\\) и гарантира положителен аргумент. Дискриминантата е \\(a^2-64\\), произведението на корените е \\(1/16\\), сборът им е \\(a/16\\). При \\(a<8\\) няма положителни корени. При \\(a=8\\) има двоен корен \\(1/4\\). При \\(a>8\\) има два различни положителни корена, от които точно един е допустим само ако другият е 1. Заместването дава \\(a=17\\)."
+    },
+    {
+      "id": "TFMI-2020-FIRST-07",
+      "title": "Екстремни стойности на показателна функция",
+      "type": "extrema",
+      "topic": "Функции и графики – екстремни стойности на показателна функция",
+      "problemTypes": [
+        "E3",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят най-малката и най-голямата стойности на функцията \\[f(x)=27^{\\sqrt{x(4-x)}}-3^{\\sqrt{x(4-x)}+3}.\\] За кои стойности на аргумента се достигат?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Минимум −54 при \\(x=2\\pm\\sqrt3\\). Максимум 486 при \\(x=2\\).",
+      "solution": "За \\(x\\in[0,4]\\) имаме \\(0\\le x(4-x)\\le4\\). При \\(t=3^{\\sqrt{x(4-x)}}\\in[1,9]\\) функцията става \\(g(t)=t^3-27t\\). Производната \\(3t^2-27\\) е отрицателна до 3 и положителна след 3. Сравняваме \\(g(1)=-26,\\ g(3)=-54,\\ g(9)=486\\). При \\(t=3\\) получаваме \\(x(4-x)=1\\), а при \\(t=9\\) получаваме \\(x(4-x)=4\\)."
+    },
+    {
+      "id": "TFMI-2020-FIRST-08",
+      "title": "Интервал в множеството от стойности на функция",
+      "type": "algebra",
+      "topic": "Функции и графики – интервал в множеството от стойности на функция",
+      "problemTypes": [
+        "E3",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят стойностите на параметъра \\(b\\), за които множеството от стойностите на функцията \\(g(x)=\\dfrac{b-2\\cos x}{\\sin^2 x+b^2}\\) съдържа интервала \\([2,3]\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(b\\in[-2/3,1]\\).",
+      "solution": "Нека \\(y=\\cos x\\). За да получим стойност \\(1/p\\), където \\(1/3\\le p\\le1/2\\), трябва \\(Q(y)=y^2-2py-1+pb-b^2=0\\) за някое \\(y\\in[-1,1]\\). При \\(b=0\\) знаците в краищата са противоположни и има вътрешен корен. При \\(b\\ne0\\) минимумът \\(Q(p)<0\\) е вътре, а максимумът е \\(Q(-1)=p(2+b)-b^2\\). Значи за всяко такова \\(p\\) е нужно и достатъчно \\(p(2+b)\\ge b^2\\). Това изисква \\(b>-2\\) и е достатъчно да вземем \\(p=1/3\\). Решаваме \\(3b^2-b-2\\le0\\) и получаваме интервала, който включва и 0."
+    },
+    {
+      "id": "TFMI-2020-SECOND-01",
+      "title": "Лице по разполовена отсечка между два центъра",
+      "type": "geometry",
+      "topic": "Планиметрия – лице по разполовена отсечка между два центъра",
+      "problemTypes": [
+        "C6",
+        "C2",
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "В остроъгълния триъгълник ABC точката H е пресечната точка на височините на триъгълника, точката O е център на описаната окръжност, ъглополовящата CL на ъгъл ∠ACB (L е върху страната AB) разполовява отсечката OH, ∠BAC = 45° и AB = 2. Да се намери лицето на триъгълника ABC.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(1+\\dfrac{\\sqrt3}3\\).",
+      "solution": "Нека \\(C_1\\) е втората пресечна точка на CL с описаната окръжност, а M е средата на OH. Понеже \\(C_1\\) е средата на дъгата AB без C, имаме \\(OC_1\\parallel CH\\). От \\(OM=MH\\) следва, че триъгълниците \\(OMC_1\\) и HMC са еднакви, затова \\(CH=OC_1=R\\). Ако \\(\\gamma=\\angle ACB\\), проекцията върху AC дава \\(CH\\sin45^\\circ=BC\\cos\\gamma\\). По синусовата теорема \\(BC=2R\\sin45^\\circ\\), следователно \\(\\cos\\gamma=1/2\\) и \\(\\gamma=60^\\circ\\). Имаме \\(R=2/\\sqrt3,\\ BC=2\\sqrt6/3\\), затова \\(S=AB\\cdot BC\\sin75^\\circ/2=1+\\sqrt3/3\\)."
+    },
+    {
+      "id": "TFMI-2020-SECOND-02",
+      "title": "Брой решения при произведение с модул",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – брой решения при произведение с модул",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят стойностите на параметъра \\(b\\), за които системата \\[\\begin{cases}|xy-3x-4y+12|=b,\\\\x^2+y^2-8x-6y=-b^2\\end{cases}\\] има точно четири различни решения. Какъв е най-големият възможен брой различни решения на тази система?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Четири решения при \\(b=0\\) или \\(b=\\sqrt{26}-1\\). Най-много 8 решения.",
+      "solution": "Полагаме \\(u=|x-4|,\\ v=|y-3|\\). Тогава \\(uv=b,\\ u^2+v^2=25-b^2\\), откъдето \\(0\\le b\\le5\\). Числата u и v са корени на \\(t^2-\\sqrt{25+2b-b^2}\\,t+b=0\\) с дискриминанта \\(25-2b-b^2\\). При \\(b=0\\) корените 0 и 5 дават четири решения. При \\(0<b<\\sqrt{26}-1\\) двете наредби на различните положителни корени и четирите избора на знаци в \\((4\\pm u,3\\pm v)\\) дават осем решения. При \\(b=\\sqrt{26}-1\\) има двоен положителен корен и четири решения. За по-големи стойности няма решения."
+    },
+    {
+      "id": "TFMI-2020-SECOND-03",
+      "title": "Циклично неравенство с дроби",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – циклично неравенство с дроби",
+      "problemTypes": [
+        "E2",
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че за всяка тройка \\(x>0,\\ y>0,\\ z>0\\) е изпълнено неравенството \\[\\dfrac{x^2}y+\\dfrac{y^2}z+\\dfrac{z^2}x\\le\\dfrac{x^3}{y^2}+\\dfrac{y^3}{z^2}+\\dfrac{z^3}{x^2}.\\] Кога се достига равенство?",
+      "responseType": "written",
+      "images": [],
+      "answer": "Равенство се достига точно при x = y = z.",
+      "solution": "Означаваме лявата страна с A, дясната с B и \\(S=x+y+z\\). По Коши–Шварц за \\((x^{3/2}/y,y^{3/2}/z,z^{3/2}/x)\\) и \\((\\sqrt x,\\sqrt y,\\sqrt z)\\) имаме \\(A^2\\le BS\\). Аналогично за \\((x/\\sqrt y,y/\\sqrt z,z/\\sqrt x)\\) и \\((\\sqrt y,\\sqrt z,\\sqrt x)\\) получаваме \\(S^2\\le AS\\). Значи \\(S\\le A\\) и \\(A^2\\le BA\\), откъдето \\(A\\le B\\). Равенството изисква \\(x/y=y/z=z/x\\), т.е. \\(x=y=z\\), което е и достатъчно."
+    },
+    {
+      "id": "TFMI-2020-SECOND-04",
+      "title": "Разлика на степен на две и квадрат",
+      "type": "arithmetic",
+      "topic": "Делимост и остатъци – разлика на степен на две и квадрат",
+      "problemTypes": [
+        "A5",
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят целите числа \\(K\\) от интервала \\([2000,2060]\\), за които уравнението \\(K+x^2=2^y\\) има решение в цели числа \\(x\\) и \\(y\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "2012, 2023, 2032, 2039, 2044, 2047, 2048.",
+      "solution": "При \\(y=11\\) и \\(x=6,5,4,3,2,1,0\\) получаваме изброените числа като \\(2048-x^2\\). За останалите \\(K\\) имаме \\(y\\ge11\\). Ако \\(K\\) е четно, то \\(x\\) също е четно, затова \\(4\\mid K\\) и делим уравнението на 4. При нечетно \\(K\\) е нужно \\(K\\equiv7\\pmod8\\), защото нечетните квадрати са 1 по модул 8. След тези проверки остават 2007, 2015, 2031, 2055 и 2060, като последното се свежда до 515. За кратните на 3 от тях квадратът е 1 по модул 3, а за кратните на 5 е ±1 по модул 5. И в двата случая показателят е четен, да кажем \\(2p\\). Тогава числото е \\((2^p-x)(2^p+x)\\) със сбор на множителите степен на две. При 2007 възможните сборове са 2008, 672, 232. При 2015 те са 2016, 408, 168, 96. За 2031 са 2032, 680, за 2055 са 2056, 688, 416, 152, а за 515 са 516, 108. Никой не е степен на две."
+    },
+    {
+      "id": "TFMI-2020-SECOND-05",
+      "title": "Движение на робот по ръбовете на куб",
+      "type": "counting",
+      "topic": "Маршрути – движение на робот по ръбовете на куб",
+      "problemTypes": [
+        "D1",
+        "D2"
+      ],
+      "isWordProblem": true,
+      "statement": "Робот се движи по ръбовете на куб, като за един ход преминава от връх към друг връх, свързан чрез ръб с началния.\nа) Кои са крайните върхове, до които ще достигне роботът, стартирайки от даден връх, след четен брой ходове?\nб) Да се намери броят на начините, по които роботът може да се върне в началния (даден) връх след извършването на \\(2N\\) хода (\\(N\\) – естествено число).",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Началният връх и трите върха срещу него по диагонали на стени. б) \\(\\dfrac{3^{2N}+3}4\\).",
+      "solution": "а) Избираме координати 0 и 1 по трите оси с начало дадения връх. Всеки ход сменя една координата, т.е. четността на сбора. След четен брой ходове възможните върхове са 000, 110, 101 и 011. До всеки стигаме за два хода и можем да добавяме отиване и връщане.\n\nб) Нека B е броят на връщанията за \\(2N\\) хода. От всички връщания изключваме единственото, при което се променя само третата координата. Във всяко друго разменяме ос 1 с ос 2 при последния ход, който е по някоя от тях. Така се получава път до 110 и операцията е обратима. Значи до 110 има \\(B-1\\) пътя, а по симетрия толкова и до всеки от другите два неначални върха. Общо \\(B+3(B-1)=3^{2N}\\), откъдето следва формулата."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "TFMI-2020-FIRST-01",
+      "paperId": "TFMI-2020-FIRST",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba5221c4036ea92e21d53e8033e5d588a09ef03e215a6f76a747758d4e2459d1"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b79932ebcbe0fcc94d061d4eef973a4dc85f277dae0d41b42679b3dbe53121c9"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2020-FIRST-02",
+      "paperId": "TFMI-2020-FIRST",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba5221c4036ea92e21d53e8033e5d588a09ef03e215a6f76a747758d4e2459d1"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b79932ebcbe0fcc94d061d4eef973a4dc85f277dae0d41b42679b3dbe53121c9"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2020-FIRST-03",
+      "paperId": "TFMI-2020-FIRST",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba5221c4036ea92e21d53e8033e5d588a09ef03e215a6f76a747758d4e2459d1"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b79932ebcbe0fcc94d061d4eef973a4dc85f277dae0d41b42679b3dbe53121c9"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2020-FIRST-04",
+      "paperId": "TFMI-2020-FIRST",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba5221c4036ea92e21d53e8033e5d588a09ef03e215a6f76a747758d4e2459d1"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b79932ebcbe0fcc94d061d4eef973a4dc85f277dae0d41b42679b3dbe53121c9"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2020-FIRST-05",
+      "paperId": "TFMI-2020-FIRST",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba5221c4036ea92e21d53e8033e5d588a09ef03e215a6f76a747758d4e2459d1"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b79932ebcbe0fcc94d061d4eef973a4dc85f277dae0d41b42679b3dbe53121c9"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2020-FIRST-06",
+      "paperId": "TFMI-2020-FIRST",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba5221c4036ea92e21d53e8033e5d588a09ef03e215a6f76a747758d4e2459d1"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b79932ebcbe0fcc94d061d4eef973a4dc85f277dae0d41b42679b3dbe53121c9"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2020-FIRST-07",
+      "paperId": "TFMI-2020-FIRST",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba5221c4036ea92e21d53e8033e5d588a09ef03e215a6f76a747758d4e2459d1"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b79932ebcbe0fcc94d061d4eef973a4dc85f277dae0d41b42679b3dbe53121c9"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2020-FIRST-08",
+      "paperId": "TFMI-2020-FIRST",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "ba5221c4036ea92e21d53e8033e5d588a09ef03e215a6f76a747758d4e2459d1"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "b79932ebcbe0fcc94d061d4eef973a4dc85f277dae0d41b42679b3dbe53121c9"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2020-SECOND-01",
+      "paperId": "TFMI-2020-SECOND",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "191f086d34bc7f57cbaa4ea3eac9edaaf81a981d96c32107f3501595fc7103a9"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "98e4202dda3f60d3c5599194df0cc44ea4e67caeac61acc8253e0364051b59be"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2020-SECOND-02",
+      "paperId": "TFMI-2020-SECOND",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "191f086d34bc7f57cbaa4ea3eac9edaaf81a981d96c32107f3501595fc7103a9"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "98e4202dda3f60d3c5599194df0cc44ea4e67caeac61acc8253e0364051b59be"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2020-SECOND-03",
+      "paperId": "TFMI-2020-SECOND",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "191f086d34bc7f57cbaa4ea3eac9edaaf81a981d96c32107f3501595fc7103a9"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "98e4202dda3f60d3c5599194df0cc44ea4e67caeac61acc8253e0364051b59be"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2020-SECOND-04",
+      "paperId": "TFMI-2020-SECOND",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "191f086d34bc7f57cbaa4ea3eac9edaaf81a981d96c32107f3501595fc7103a9"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "98e4202dda3f60d3c5599194df0cc44ea4e67caeac61acc8253e0364051b59be"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2020-SECOND-05",
+      "paperId": "TFMI-2020-SECOND",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "191f086d34bc7f57cbaa4ea3eac9edaaf81a981d96c32107f3501595fc7103a9"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2020/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "98e4202dda3f60d3c5599194df0cc44ea4e67caeac61acc8253e0364051b59be"
+        }
+      ]
+    }
+  ]
+}

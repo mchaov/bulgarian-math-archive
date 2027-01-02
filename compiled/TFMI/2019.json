@@ -1,0 +1,645 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "TFMI",
+  "year": 2019,
+  "problems": [
+    {
+      "id": "TFMI-2019-FIRST-01",
+      "title": "Разлика на рационални дроби",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – разлика на рационални дроби",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши неравенството \\(\\frac5{x^2-8}-\\frac2{x^2-4}\\le1\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\((-\\infty,-2\\sqrt3]\\cup(-2\\sqrt2,-2)\\cup[-\\sqrt3,\\sqrt3]\\cup(2,2\\sqrt2)\\cup[2\\sqrt3,+\\infty)\\)",
+      "solution": "Прехвърляме и привеждаме под общ знаменател. Получаваме \\(\\frac{(x^2-3)(x^2-12)}{(x^2-8)(x^2-4)}\\ge0\\). По знаците на множителите \\(x^2\\in[0,3]\\cup(4,8)\\cup[12,+\\infty)\\), откъдето следват посочените интервали."
+    },
+    {
+      "id": "TFMI-2019-FIRST-02",
+      "title": "Среда на диагонал в трапец",
+      "type": "geometry",
+      "topic": "Планиметрия – среда на диагонал в трапец",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В равнобедрен трапец \\(ABCD\\) (\\(AB\\parallel CD,\\ BC=AD\\)) е изпълнено \\(AB=3CD\\). Да се намери \\(CM\\), където \\(M\\) е средата на \\(BD\\), ако \\(AB=15\\) и \\(BC=13\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2019-FIRST-02.png",
+          "role": "solution",
+          "width": 904,
+          "height": 691,
+          "alt": "Височините на трапеца и средата M на диагонала BD."
+        }
+      ],
+      "answer": "6",
+      "solution": "Спускаме височините \\(DN,CP\\) към \\(AB\\). Получаваме \\(AN=NP=PB=5\\), следователно \\(PBCD\\) е успоредник и \\(M\\) е средата и на \\(PC\\). От \\(PC=\\sqrt{13^2-5^2}=12\\) следва \\(CM=6\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2019-FIRST-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2019-FIRST-03",
+      "title": "Разлика на кубични корени",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – разлика на кубични корени",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението \\(\\sqrt[3]{x+34}-\\sqrt[3]{x-3}=1\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "−61 и 30",
+      "solution": "Полагаме \\(y=\\sqrt[3]{x-3}\\). Тогава \\(y^3+37=(y+1)^3\\), т.е. \\(y^2+y-12=0\\). От \\(y=-4\\) или \\(3\\) получаваме \\(x=y^3+3=-61\\) или \\(30\\)."
+    },
+    {
+      "id": "TFMI-2019-FIRST-04",
+      "title": "Две еднакви допиращи се окръжности",
+      "type": "geometry",
+      "topic": "Планиметрия – две еднакви допиращи се окръжности",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "В правоъгълен триъгълник \\(ABC\\) катетите са \\(AC=8\\) и \\(BC=15\\). Две окръжности, с радиус \\(R\\), се допират помежду си, допират се до хипотенузата и до катет на \\(\\triangle ABC\\) (едната до \\(AC\\), другата до \\(BC\\)). Да се намери \\(R\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2019-FIRST-04.png",
+          "role": "solution",
+          "width": 908,
+          "height": 693,
+          "alt": "Допиращи се окръжности с центрове K и L и допирни точки N и P върху AB."
+        }
+      ],
+      "answer": "\\(51/23\\)",
+      "solution": "Нека \\(N,P\\) са допирните точки по хипотенузата \\(AB=17\\). Центровете лежат на ъглополовящите, а разстоянието им е \\(NP=2R\\). Имаме \\(AN=R\\cot(A/2)=15R/(17-8)=5R/3\\), \\(PB=R\\cot(B/2)=8R/(17-15)=4R\\). Следователно \\(17=5R/3+2R+4R\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2019-FIRST-04.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2019-FIRST-05",
+      "title": "Тангенс и синус на двоен ъгъл",
+      "type": "algebra",
+      "topic": "Тригонометрия – тангенс и синус на двоен ъгъл",
+      "problemTypes": [
+        "E4"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението \\(\\tan x+\\sin2x=2\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(x=\\pi/4+k\\pi,\\ k\\in\\mathbb Z\\)",
+      "solution": "За \\(y=\\tan x\\) имаме \\(\\sin2x=2y/(1+y^2)\\). След умножение по \\(1+y^2\\) уравнението става \\((y-1)(y^2-y+2)=0\\), т.е. \\(y=1\\)."
+    },
+    {
+      "id": "TFMI-2019-FIRST-06",
+      "title": "Върхове на призма в една равнина",
+      "type": "probability-statistics",
+      "topic": "Вероятности и статистика – върхове на призма в една равнина",
+      "problemTypes": [
+        "D4"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери вероятността четири различни (произволно избрани) върха на правилна шестоъгълна призма да лежат в една равнина.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2019-FIRST-06.png",
+          "role": "solution",
+          "width": 1321,
+          "height": 353,
+          "alt": "Трите вида двойки успоредни хорди в основите на правилната шестоъгълна призма."
+        }
+      ],
+      "answer": "\\(23/165\\)",
+      "solution": "Има \\(\\binom{12}{4}=495\\) избора. В една основа лежат \\(2\\binom64=30\\) четворки. Иначе трябва да изберем по една успоредна хорда от двете основи. За долна страна има 6 избора и за всеки 3 успоредни горни хорди. За къс диагонал имаме 6 избора с по 2 възможности, за диаметър 3 с по 3. Вероятността е \\((30+18+12+9)/495=23/165\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2019-FIRST-06.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2019-FIRST-07",
+      "title": "Отношения на логаритми",
+      "type": "algebra",
+      "topic": "Степени и логаритми – отношения на логаритми",
+      "problemTypes": [
+        "E5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши неравенството \\(\\frac{\\log_{x+5}(x^2+2x+56)}{\\log_{x+5}(x^2+2x-2)}\\ge\\frac{\\log_5(x^4+4x^3+4x^2)}{\\log_5(x^2+2x-2)}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\((-4,-3)\\cup(1,2]\\)",
+      "solution": "Полагаме \\(y=x^2+2x\\). Условията са \\(x>-5,\\ x\\ne-4,\\ y>2,\\ y\\ne3\\). След смяна на основата \\(\\log_{y-2}((y+56)/y^2)\\ge0\\). При \\(2<y<3\\) аргументът е над 1 и няма решения. При \\(y>3\\) е нужно \\(y^2\\le y+56\\), т.е. \\(3<y\\le8\\). Връщаме се към \\(x\\) и изключваме \\(-4\\)."
+    },
+    {
+      "id": "TFMI-2019-FIRST-08",
+      "title": "Параметър при две противоположни решения",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – параметър при две противоположни решения",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят стойностите на параметъра \\(a\\), за всяка от които уравнението \\(x^6+(5a-8|x|)^3+3x^2-24|x|+15a=0\\) има точно два различни корена.",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\((-\\infty,0)\\cup\\{16/5\\}\\)",
+      "solution": "Полагаме \\(z=5a-8|x|\\). Уравнението е \\((x^2+z)(x^4-x^2z+z^2+3)=0\\). Вторият множител е \\((x^2-z/2)^2+3z^2/4+3>0\\). Значи \\(t=|x|\\) удовлетворява \\(t^2-8t+5a=0\\). Нужен е точно един положителен корен и нулата да не е корен. Това става при \\(a<0\\) или двоен корен 4 за \\(a=16/5\\)."
+    },
+    {
+      "id": "TFMI-2019-SECOND-01",
+      "title": "Членове на прогресия, кратни на сто",
+      "type": "patterns",
+      "topic": "Делимост и остатъци – членове на прогресия, кратни на сто",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Безкрайна аритметична прогресия \\(a_1,a_2,\\ldots,a_n,\\ldots\\) се състои от различни естествени числа. а) Възможно ли е измежду числата \\(a_1,a_2,\\ldots,a_7\\) точно 3 да се делят на 100? б) Възможно ли е измежду числата \\(a_1,a_2,\\ldots,a_{49}\\) точно 11 да се делят на 100? в) Да се намери най-голямото естествено число \\(N\\), за което е възможно броят на числата измежду \\(a_1,a_2,\\ldots,a_{2N}\\), делящи се на 100, да е по-голям от броя на числата измежду \\(a_{2N+1},a_{2N+2},\\ldots,a_{5N}\\), делящи се на 100.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Да. б) Не. в) 66.",
+      "solution": "Ако има кратни на 100, те се срещат през \\(k=100/\\gcd(100,d)\\) места, където \\(d\\) е разликата. В блок с дължина \\(L\\) броят е \\(\\lfloor L/k\\rfloor\\) или с едно повече. а) Пример е \\(a_n=50n\\). б) При \\(k\\le4\\) броят е поне 12, иначе е най-много 10. в) Нужно е \\(\\lfloor2N/k\\rfloor=\\lfloor3N/k\\rfloor\\). Тогава \\(N/k<1\\), значи общата цяла част е най-много 1. Следва \\(3N<2k\\le200\\), т.е. \\(N\\le66\\). За \\(a_n=68+n\\) в първите 132 члена има две кратни (100, 200), а в следващите 198 има едно (300)."
+    },
+    {
+      "id": "TFMI-2019-SECOND-02",
+      "title": "Съществуване на решение с два модула",
+      "type": "algebra",
+      "topic": "Функции и графики – съществуване на решение с два модула",
+      "problemTypes": [
+        "E3"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намерят стойностите на параметъра \\(b\\), за които уравнението \\(\\sqrt{x^2+9}+3|x|+b^2-2|x-2b|=0\\) има решение.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2019-SECOND-02.png",
+          "role": "solution",
+          "width": 891,
+          "height": 678,
+          "alt": "Графиките на f и g при b = 3/2."
+        }
+      ],
+      "answer": "\\([-3,-1]\\cup[1,3]\\)",
+      "solution": "Нека \\(f(x)=\\sqrt{x^2+9}+b^2,\\ g(x)=2|x-2b|-3|x|\\). Имаме \\(f(x)\\ge3+b^2=f(0)\\), а \\(g(x)\\le4|b|-|x|\\le g(0)\\). Необходимо е \\(3+b^2\\le4|b|\\). То е и достатъчно, понеже непрекъснатата разлика \\(f-g\\) е неположителна при нулата и клони към плюс безкрайност при \\(x\\to+\\infty\\). Следва \\(1\\le|b|\\le3\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2019-SECOND-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2019-SECOND-03",
+      "title": "Сфера, допираща всички ръбове на пирамида",
+      "type": "geometry",
+      "topic": "Стереометрия – сфера, допираща всички ръбове на пирамида",
+      "problemTypes": [
+        "C8"
+      ],
+      "isWordProblem": false,
+      "statement": "Разстоянието от центъра на сферата, която се допира до всички ръбове на правилна четириъгълна пирамида, до върха на пирамидата е равно на дължината на околния ръб. Да се намери отношението между основен и околен ръб на пирамидата.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2019-SECOND-03.png",
+          "role": "solution",
+          "width": 908,
+          "height": 695,
+          "alt": "Пирамидата с връх Q и център на сферата O върху продължението на височината."
+        },
+        {
+          "assetId": "TFMI-2019-SECOND-03-2.png",
+          "role": "solution",
+          "width": 1375,
+          "height": 716,
+          "alt": "Сеченията през диагонала AC и през средите M и N на срещуположните ръбове."
+        }
+      ],
+      "answer": "4 : 3",
+      "solution": "Нека \\(Q\\) е връх, \\(H\\) центърът на основата, \\(N\\) средата на \\(BC,\\ AB=a,\\ QC=l,\\ QH=h\\). Центърът \\(O\\) на сферата е на оста поради равните разстояния до срещуположните ръбове на основата. При \\(OP\\perp QC\\) правоъгълните \\(QOP\\) и \\(QCH\\) са еднакви по \\(QO=QC\\) и общия ъгъл при \\(Q\\). Следователно \\(ON=OP=CH=a/\\sqrt2\\). От \\(HN=a/2\\) получаваме \\(OH=l-h=a/2\\). Но \\(l^2-h^2=a^2/2\\), т.е. \\(l+h=a\\) и \\(l=3a/4\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2019-SECOND-03.png",
+            "TFMI-2019-SECOND-03-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2019-SECOND-04",
+      "title": "Двустранна оценка на хармонична сума",
+      "type": "algebra",
+      "topic": "Доказателства и стратегии – двустранна оценка на хармонична сума",
+      "problemTypes": [
+        "B5"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се докаже, че за всяко естествено число \\(n\\ge2\\) са изпълнени неравенствата \\(n(\\sqrt[n]{n+1}-1)<1+\\frac12+\\frac13+\\cdots+\\frac1n<n\\left(1-\\frac1{\\sqrt[n]{n+1}}+\\frac1{n+1}\\right)\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "И двете неравенства са строги за всяко n ≥ 2.",
+      "solution": "Означаваме сумата с \\(H_n\\). Числата \\((k+1)/k,\\ 1\\le k\\le n\\) имат произведение \\(n+1\\) и средно аритметично \\(1+H_n/n\\). Значи \\(1+H_n/n>\\sqrt[n]{n+1}\\). Реципрочните им имат произведение \\(1/(n+1)\\) и средно аритметично \\(1-H_n/n+1/(n+1)\\), което е по-голямо от \\(1/\\sqrt[n]{n+1}\\). Това са търсените оценки, строги поради различните членове."
+    },
+    {
+      "id": "TFMI-2019-SECOND-05",
+      "title": "Общ радиус за несъкратими триъгълници",
+      "type": "geometry",
+      "topic": "Делимост и остатъци – общ радиус за несъкратими триъгълници",
+      "problemTypes": [
+        "A5"
+      ],
+      "isWordProblem": false,
+      "statement": "Правоъгълен триъгълник, с дължини на страните естествени числа, се нарича „несъкратим“, ако дължините на страните му са взаимно прости числа. а) Да се докаже, че всяко естествено число е дължина на радиуса на вписаната в „несъкратим“ триъгълник окръжност. б) Да се докаже, че съществува естествено число, което е дължина на радиуса на вписаната окръжност за поне 2019 различни „несъкратими“ триъгълници.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) Всеки положителен цял радиус е възможен. б) Произведение на 11 различни нечетни прости числа дава поне \\(2^{11}=2048\\) триъгълника.",
+      "solution": "При \\(m<n\\) вземаме катети \\(a=2mn,\\ b=n^2-m^2\\) и хипотенуза \\(c=m^2+n^2\\). Радиусът е \\((a+b-c)/2=m(n-m)\\). а) За \\(m=k,n=k+1\\) радиусът е \\(k\\), а \\(c-a=1\\). б) Разпределяме 11 различни нечетни прости числа в две групи с произведения \\(P,Q\\) (празното е 1). При \\(m=P,n=P+Q\\) радиусът е \\(PQ\\). Общ прост делител на \\(a,c\\) би делил \\(c-a=Q^2\\) и \\(2P(P+Q)\\), което е невъзможно. Всяка двойка страни е взаимно проста по Питагоровата теорема. От триъгълника се възстановява \\(Q=\\sqrt{c-a}\\), защото \\(a\\) е четният катет. Така всички \\(2^{11}\\) избора са различни."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "TFMI-2019-FIRST-01",
+      "paperId": "TFMI-2019-FIRST",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fa3810c6047f382b99dcd2c4c402733b4252482b2413cc6f5abb019cfde56b6f"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c11c7dcb43420790148c29ad1c3b1557a58ae8c9554fe7805e0c2c7cc3eafc2"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2019-FIRST-02",
+      "paperId": "TFMI-2019-FIRST",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fa3810c6047f382b99dcd2c4c402733b4252482b2413cc6f5abb019cfde56b6f"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c11c7dcb43420790148c29ad1c3b1557a58ae8c9554fe7805e0c2c7cc3eafc2"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2019-FIRST-03",
+      "paperId": "TFMI-2019-FIRST",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fa3810c6047f382b99dcd2c4c402733b4252482b2413cc6f5abb019cfde56b6f"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c11c7dcb43420790148c29ad1c3b1557a58ae8c9554fe7805e0c2c7cc3eafc2"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2019-FIRST-04",
+      "paperId": "TFMI-2019-FIRST",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fa3810c6047f382b99dcd2c4c402733b4252482b2413cc6f5abb019cfde56b6f"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c11c7dcb43420790148c29ad1c3b1557a58ae8c9554fe7805e0c2c7cc3eafc2"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2019-FIRST-05",
+      "paperId": "TFMI-2019-FIRST",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fa3810c6047f382b99dcd2c4c402733b4252482b2413cc6f5abb019cfde56b6f"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c11c7dcb43420790148c29ad1c3b1557a58ae8c9554fe7805e0c2c7cc3eafc2"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2019-FIRST-06",
+      "paperId": "TFMI-2019-FIRST",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fa3810c6047f382b99dcd2c4c402733b4252482b2413cc6f5abb019cfde56b6f"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c11c7dcb43420790148c29ad1c3b1557a58ae8c9554fe7805e0c2c7cc3eafc2"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2019-FIRST-07",
+      "paperId": "TFMI-2019-FIRST",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fa3810c6047f382b99dcd2c4c402733b4252482b2413cc6f5abb019cfde56b6f"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c11c7dcb43420790148c29ad1c3b1557a58ae8c9554fe7805e0c2c7cc3eafc2"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2019-FIRST-08",
+      "paperId": "TFMI-2019-FIRST",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "fa3810c6047f382b99dcd2c4c402733b4252482b2413cc6f5abb019cfde56b6f"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "0c11c7dcb43420790148c29ad1c3b1557a58ae8c9554fe7805e0c2c7cc3eafc2"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2019-SECOND-01",
+      "paperId": "TFMI-2019-SECOND",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90d73d364b8a8041ee9a9a4eb4824f03dbfa8bbb9ade196b6b0406e4eb2964e6"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2a52bd2e6a13a4b02224a93c2950b247d9b3cc65cbebbc5989fc21d56058cee7"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2019-SECOND-02",
+      "paperId": "TFMI-2019-SECOND",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90d73d364b8a8041ee9a9a4eb4824f03dbfa8bbb9ade196b6b0406e4eb2964e6"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2a52bd2e6a13a4b02224a93c2950b247d9b3cc65cbebbc5989fc21d56058cee7"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2019-SECOND-03",
+      "paperId": "TFMI-2019-SECOND",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90d73d364b8a8041ee9a9a4eb4824f03dbfa8bbb9ade196b6b0406e4eb2964e6"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2a52bd2e6a13a4b02224a93c2950b247d9b3cc65cbebbc5989fc21d56058cee7"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2019-SECOND-04",
+      "paperId": "TFMI-2019-SECOND",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90d73d364b8a8041ee9a9a4eb4824f03dbfa8bbb9ade196b6b0406e4eb2964e6"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2a52bd2e6a13a4b02224a93c2950b247d9b3cc65cbebbc5989fc21d56058cee7"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2019-SECOND-05",
+      "paperId": "TFMI-2019-SECOND",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "90d73d364b8a8041ee9a9a4eb4824f03dbfa8bbb9ade196b6b0406e4eb2964e6"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2019/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=4",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "2a52bd2e6a13a4b02224a93c2950b247d9b3cc65cbebbc5989fc21d56058cee7"
+        }
+      ]
+    }
+  ]
+}

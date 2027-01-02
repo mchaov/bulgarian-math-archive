@@ -1,0 +1,613 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "TFMI",
+  "year": 2015,
+  "problems": [
+    {
+      "id": "TFMI-2015-FIRST-01",
+      "title": "Сбор на два корена",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – сбор на два корена",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши уравнението \\(\\sqrt{x^2-x+1}+\\sqrt{x^2-x+4}=\\sqrt{2x^2-2x+9}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "0 и 1",
+      "solution": "Полагаме \\(y=x^2-x+1\\ge3/4\\). След повдигане на квадрат получаваме \\(\\sqrt{y(y+3)}=2\\), откъдето \\(y=-4\\) или \\(y=1\\). Допустимо е само второто, т.е. \\(x(x-1)=0\\)."
+    },
+    {
+      "id": "TFMI-2015-FIRST-02",
+      "title": "Два периметъра и вписана окръжност",
+      "type": "geometry",
+      "topic": "Планиметрия – два периметъра и вписана окръжност",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Периметърът на триъгълника \\(ABC\\) е равен на 9. Правата \\(A_1B_1\\) (\\(A_1\\in AC,\\ B_1\\in BC\\)) отсича от \\(\\triangle ABC\\) триъгълник \\(A_1B_1C\\) с периметър 4. Да се намери дължината на \\(AB\\), ако в четириъгълника \\(ABB_1A_1\\) може да се впише окръжност.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2015-FIRST-02.png",
+          "role": "solution",
+          "width": 202,
+          "height": 194,
+          "alt": "Отсеченият триъгълник и окръжността, вписана в оставащия четириъгълник."
+        }
+      ],
+      "answer": "\\(5/2\\)",
+      "solution": "Разликата на периметрите е \\(5=AB-A_1B_1+AA_1+BB_1\\). В описания четириъгълник \\(AA_1+BB_1=AB+A_1B_1\\), така че \\(5=2AB\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2015-FIRST-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2015-FIRST-03",
+      "title": "Нееднакви триъгълници",
+      "type": "counting",
+      "topic": "Броене на фигури – нееднакви триъгълници",
+      "problemTypes": [
+        "C1"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери броят на различните (т.е. нееднакви) триъгълници, всички страни на които са с дължини равни на числа от множеството \\(\\{1,3,4,5,7\\}\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "23",
+      "solution": "Подреждаме \\(a\\le b\\le c\\) и изискваме \\(a+b>c\\). Има 5 равностранни и 10 равнобедрени с основа по-малка от бедрото. При по-голяма основа двойките (бедро, основа) са (3,4), (3,5), (4,5), (4,7), (5,7). Разностранните са (3,4,5), (3,5,7), (4,5,7). Общо \\(5+10+5+3=23\\)."
+    },
+    {
+      "id": "TFMI-2015-FIRST-04",
+      "title": "Най-голямо лице при две двойки равни страни",
+      "type": "extrema",
+      "topic": "Обиколка, лице и измерване – най-голямо лице при две двойки равни страни",
+      "problemTypes": [
+        "C2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се намери максималното лице на четириъгълник, две от страните на който имат дължина 5, а другите две са с дължина 6.",
+      "responseType": "written",
+      "images": [],
+      "answer": "30",
+      "solution": "При срещуположни равни страни имаме успоредник, чието лице е най-много 5 · 6 = 30, с равенство за правоъгълник. При съседни равни страни диагоналът между общите им върхове отделя два еднакви триъгълника със страни 5 и 6 и лице най-много 15 всеки."
+    },
+    {
+      "id": "TFMI-2015-FIRST-05",
+      "title": "Вписан четириъгълник с диагонал ъглополовяща",
+      "type": "geometry",
+      "topic": "Планиметрия – вписан четириъгълник с диагонал ъглополовяща",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е четириъгълник \\(ABCD\\), за който \\(AC\\) е ъглополовяща на \\(\\angle BAD=120^\\circ\\), \\(AB=5,\\ AC=9\\) и \\(AD=4\\). Да се докаже, че около четириъгълника \\(ABCD\\) може да се опише окръжност, и да се намери дължината на радиуса ѝ.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2015-FIRST-05.png",
+          "role": "solution",
+          "width": 308,
+          "height": 288,
+          "alt": "Вписаният четириъгълник ABCD и точка M от диагонала AC, за която AM = AB."
+        }
+      ],
+      "answer": "Окръжността съществува и \\(R=\\sqrt{183}/3\\).",
+      "solution": "По косинусовата теорема в \\(ABD,ABC,ACD\\) получаваме \\(BD^2=BC^2=CD^2=61\\). Значи \\(BCD\\) е равностранен и \\(\\angle BAD+\\angle BCD=180^\\circ\\). По синусовата теорема \\(R=BC/(2\\sin60^\\circ)=\\sqrt{183}/3\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2015-FIRST-05.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2015-FIRST-07",
+      "title": "Описана сфера на триъгълна пирамида",
+      "type": "geometry",
+      "topic": "Стереометрия – описана сфера на триъгълна пирамида",
+      "problemTypes": [
+        "C8"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(ABCD\\) е триъгълна пирамида, за която \\(AB=CD=16\\), а останалите ѝ ръбове са с дължина 14. Да се намери радиусът на описаната около пирамидата сфера.",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2015-FIRST-07.png",
+          "role": "solution",
+          "width": 329,
+          "height": 345,
+          "alt": "Сечението на сферата през CD и средата на AB."
+        }
+      ],
+      "answer": "9",
+      "solution": "За средата \\(C_1\\) на \\(AB\\) имаме \\(CC_1=DC_1=2\\sqrt{33}\\). Равнината \\(CC_1D\\) е симетрална за \\(AB\\), затова сече сферата по голяма окръжност. Нека \\(C'\\) е втората точка на правата \\(CC_1\\) върху нея. В основата \\(CC'\\) е диаметър на описаната окръжност, така че \\(CC'=14^2/(2\\sqrt{33})=98/\\sqrt{33}\\). За \\(\\alpha=\\angle C'CD\\) имаме \\(\\cos\\alpha=8/(2\\sqrt{33})\\), \\(\\sin\\alpha=\\sqrt{17/33}\\). От косинусовата теорема \\(C'D^2=1836/11\\), а \\(R=C'D/(2\\sin\\alpha)=9\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2015-FIRST-07.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2015-FIRST-08",
+      "title": "Два реални корена със зададен сбор",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – два реални корена със зададен сбор",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Дадено е уравнението \\(x^4+x^2-ax-3=0\\), където \\(a\\) е реален параметър. Да се докаже, че уравнението има точно два реални корена, и да се намери \\(a\\), ако сумата им е равна на 1.",
+      "responseType": "written",
+      "images": [],
+      "answer": "Винаги има точно два реални корена. За сбор 1 е \\(a=4\\).",
+      "solution": "Нулата не е корен. Функцията \\(x^3+x-3/x\\) има положителна производна \\(3x^2+1+3/x^2\\) и на всеки от интервалите \\((-\\infty,0),(0,+\\infty)\\) расте от минус до плюс безкрайност. Тя приема стойността \\(a\\) по веднъж във всеки. При сбор 1 и произведение \\(b<0\\) на корените разлагаме на \\((x^2-x+b)(x^2+x+d)\\). Сравняването дава \\(b+d=2,\\ bd=-3,\\ d-b=a\\), следователно \\(b=-1,\\ d=3,\\ a=4\\)."
+    },
+    {
+      "id": "TFMI-2015-SECOND-01",
+      "title": "Разменени левове и стотинки",
+      "type": "algebra",
+      "topic": "Скрити числа и везни – разменени левове и стотинки",
+      "problemTypes": [
+        "A3"
+      ],
+      "isWordProblem": true,
+      "statement": "Сутринта преди да отиде на училище, ученикът Иван Калитков написал бележка на баща си с молба да му остави пари, за да си купи чифт нови маратонки, като написал точната им цена. Като се върнал от училище, Калитков с удоволствие установил, че разсеяният му баща е разменил количествата на левовете и на стотинките от бележката. Иван бързо пресметнал, че оставените от баща му пари стигат да си купи два чифта маратонки, и ще му останат 1 лев и 50 стотинки. Колко струва чифт маратонки?",
+      "responseType": "written",
+      "images": [],
+      "answer": "48 лв. 99 ст.",
+      "solution": "За цена \\(x\\) лева и \\(y\\) стотинки имаме \\(2(100x+y)+150=100y+x\\). Значи \\(199x+150=98y\\), където \\(y\\le99\\), следователно \\(x\\le49\\). Числото \\(3x+52\\) е кратно на 98 и е между 52 и 199. От 98 и 196 само второто дава цели \\(x=48,\\ y=99\\)."
+    },
+    {
+      "id": "TFMI-2015-SECOND-02",
+      "title": "Височина, симетрала и ъглополовяща",
+      "type": "geometry",
+      "topic": "Планиметрия – височина, симетрала и ъглополовяща",
+      "problemTypes": [
+        "C6"
+      ],
+      "isWordProblem": false,
+      "statement": "Даден е триъгълник \\(ABC\\), за който \\(AC>BC,\\ \\angle ACB=\\gamma\\) и \\(\\tan(\\gamma/2)=2/3\\). Симетралата \\(s\\) на страната \\(AB\\) и ъглополовящата \\(l\\) на \\(\\angle ACB\\) се пресичат в точка \\(N\\) и \\(S_{ABN}:S_{ABC}=1:2\\). Точките \\(L\\) и \\(H\\) са съответно пети на ъглополовящата и височината през върха \\(C\\) и \\(CL=2\\sqrt{13}\\). Да се намери дължината на отсечката \\(HB\\).",
+      "responseType": "written",
+      "images": [
+        {
+          "assetId": "TFMI-2015-SECOND-02.png",
+          "role": "solution",
+          "width": 325,
+          "height": 351,
+          "alt": "Ъглополовящата CN пресича страната AB в L между средата M и петата H на височината."
+        }
+      ],
+      "answer": "\\(3(\\sqrt3-1)\\)",
+      "solution": "Нека \\(M\\) е средата на \\(AB=c\\), а \\(ML=x\\). Точката \\(N\\) е средата на дъгата \\(AB\\) без \\(C\\), затова \\(NM=(c/2)\\tan(\\gamma/2)=c/3\\). От лицата \\(CH=2NM\\), така че от подобието на \\(NML\\) и \\(CHL\\) имаме \\(LH=2x,\\ NL=\\sqrt{13}\\). Тогава \\(x^2+c^2/9=13\\), а от пресечените хорди \\(c^2/4-x^2=NL\\cdot CL=26\\). Получаваме \\(c=6\\sqrt3,\\ x=1\\) и \\(HB=c/2-3x\\).",
+      "solutionSteps": [
+        {
+          "step": 1,
+          "images": [
+            "TFMI-2015-SECOND-02.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TFMI-2015-SECOND-03",
+      "title": "Циклична квадратна система",
+      "type": "algebra",
+      "topic": "Уравнения и неравенства – циклична квадратна система",
+      "problemTypes": [
+        "E2"
+      ],
+      "isWordProblem": false,
+      "statement": "Да се реши системата \\(2x^2-4x+2=y,\\quad2y^2-4y+2=z,\\quad2z^2-4z+2=x\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\((x,y,z)=(1+\\cos t,1+\\cos2t,1+\\cos4t)\\) за \\(t=0,2\\pi/7,4\\pi/7,6\\pi/7,2\\pi/9,4\\pi/9,2\\pi/3,8\\pi/9\\).",
+      "solution": "Всяка променлива е неотрицателна. Ако \\(x>2\\), то \\(y=2(x-1)^2>x\\), после \\(z>y\\) и \\(x>z\\), противоречие. Циклично и трите са най-много 2. С \\(x=1+\\cos t,\\ 0\\le t\\le\\pi\\) следват посочените изрази за \\(y,z\\) и \\(\\cos8t=\\cos t\\). Следователно \\(7t\\) или \\(9t\\) е кратно на \\(2\\pi\\), което дава осемте решения."
+    },
+    {
+      "id": "TFMI-2015-SECOND-04",
+      "title": "Полином с ограничени стойности",
+      "type": "algebra",
+      "topic": "Алгебрични изрази – полином с ограничени стойности",
+      "problemTypes": [
+        "E1"
+      ],
+      "isWordProblem": false,
+      "statement": "Нека \\(P(x)=ax^3+bx^2+cx+d\\) е полином с реални коефициенти, такъв че \\(|P(\\pm1/2)|\\le1\\) и \\(|P(\\pm1)|\\le1\\). Да се намери \\(P(x)\\), ако \\(P'(1)=9\\).",
+      "responseType": "written",
+      "images": [],
+      "answer": "\\(P(x)=4x^3-3x\\)",
+      "solution": "По заместване \\(P'(1)=-P(-1)/2+4P(-1/2)/3-4P(1/2)+19P(1)/6\\). Сборът е най-много \\(1/2+4/3+4+19/6=9\\). За равенство стойностите в този ред са \\(-1,1,-1,1\\). Полиномът \\(4x^3-3x\\) ги има и четирите стойности определят еднозначно полином от степен до 3."
+    },
+    {
+      "id": "TFMI-2015-SECOND-05",
+      "title": "Последни цифри на брой редици",
+      "type": "counting",
+      "topic": "Комбинации и разположения – последни цифри на брой редици",
+      "problemTypes": [
+        "D2"
+      ],
+      "isWordProblem": false,
+      "statement": "С \\(B(N)\\) е означен броят на всички различни редици от цели числа \\(1\\le k_1\\le k_2\\le\\cdots\\le k_N\\le N\\) (редиците са различни, ако се различават на поне една позиция). а) С колко нули завършва десетичният запис на \\(B(2015)\\)? б) Да се докаже, че съществуват безбройно много естествени числа \\(N\\), за които последната цифра в десетичния запис на \\(B(N)\\) е 5.",
+      "responseType": "written",
+      "images": [],
+      "answer": "а) С две. б) Например \\(N=2^{4n+3}\\) за всяко естествено \\(n\\).",
+      "solution": "Числата \\(m_i=k_i+i-1\\) образуват строго растящ избор от 1 до \\(2N-1\\) и преобразуването е обратимо. Значи \\(B(N)=(2N-1)!/(N!(N-1)!)\\). а) По формулата \\(v_p(m!)=\\sum_{j\\ge1}\\lfloor m/p^j\\rfloor\\) за факториелите на 4029, 2015 и 2014 разликата на показателите на 2 е 9, а на 5 е 2. б) За \\(N=2^m\\) показателят на 2 е \\((2N-2-m)-(N-1)-(N-1-m)=0\\). При \\(m=4n+3\\) имаме \\(N=5K+3\\), затова първата разлика за 5 е \\(2K+1-K-K=1\\), а останалите са неотрицателни. Нечетното кратно на 5 завършва на 5."
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "TFMI-2015-FIRST-01",
+      "paperId": "TFMI-2015-FIRST",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d148556d13b4d3dc1b37d05655d5d36d348cdb809769c0468f46e3feda4d5a1f"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "84a41c10dca83303b65ceb5a792da520d4c4285ec635e452510fa18af499b1c1"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2015-FIRST-02",
+      "paperId": "TFMI-2015-FIRST",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d148556d13b4d3dc1b37d05655d5d36d348cdb809769c0468f46e3feda4d5a1f"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "84a41c10dca83303b65ceb5a792da520d4c4285ec635e452510fa18af499b1c1"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2015-FIRST-03",
+      "paperId": "TFMI-2015-FIRST",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d148556d13b4d3dc1b37d05655d5d36d348cdb809769c0468f46e3feda4d5a1f"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "84a41c10dca83303b65ceb5a792da520d4c4285ec635e452510fa18af499b1c1"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2015-FIRST-04",
+      "paperId": "TFMI-2015-FIRST",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d148556d13b4d3dc1b37d05655d5d36d348cdb809769c0468f46e3feda4d5a1f"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "84a41c10dca83303b65ceb5a792da520d4c4285ec635e452510fa18af499b1c1"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2015-FIRST-05",
+      "paperId": "TFMI-2015-FIRST",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d148556d13b4d3dc1b37d05655d5d36d348cdb809769c0468f46e3feda4d5a1f"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "84a41c10dca83303b65ceb5a792da520d4c4285ec635e452510fa18af499b1c1"
+        }
+      ]
+    },
+    {
+      "problemId": "DDMS-2016-MAIN-12-02",
+      "paperId": "TFMI-2015-FIRST",
+      "position": "6",
+      "number": "6",
+      "primary": false,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 6, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d148556d13b4d3dc1b37d05655d5d36d348cdb809769c0468f46e3feda4d5a1f"
+        },
+        {
+          "label": "Решение и оценяване, № 6, с. 2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "84a41c10dca83303b65ceb5a792da520d4c4285ec635e452510fa18af499b1c1"
+        }
+      ],
+      "presentation": {
+        "statement": "Да се реши неравенството \\(\\log_{5x+3}(3x+7)^2+\\log_{3x+7}(5x+3)^2\\le5\\).",
+        "responseType": "written",
+        "images": [],
+        "answer": "\\((-3/5,-2/5)\\cup[-2/25,+\\infty)\\)",
+        "solution": "Допустими са \\(x>-3/5,\\ x\\ne-2/5\\). При \\(y=\\log_{3x+7}(5x+3)\\) имаме \\(y+1/y\\le5/2\\), т.е. \\(y<0\\) или \\(1/2\\le y\\le2\\). Понеже \\(3x+7>1\\), получаваме \\(0<5x+3<1\\) или \\(\\sqrt{3x+7}\\le5x+3\\le(3x+7)^2\\). Първото дава \\((-3/5,-2/5)\\). При второто дясното неравенство е винаги вярно, а лявото дава \\((x+1)(25x+2)\\ge0\\), т.е. \\(x\\ge-2/25\\)."
+      }
+    },
+    {
+      "problemId": "TFMI-2015-FIRST-07",
+      "paperId": "TFMI-2015-FIRST",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 7, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d148556d13b4d3dc1b37d05655d5d36d348cdb809769c0468f46e3feda4d5a1f"
+        },
+        {
+          "label": "Решение и оценяване, № 7, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "84a41c10dca83303b65ceb5a792da520d4c4285ec635e452510fa18af499b1c1"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2015-FIRST-08",
+      "paperId": "TFMI-2015-FIRST",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 8, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "d148556d13b4d3dc1b37d05655d5d36d348cdb809769c0468f46e3feda4d5a1f"
+        },
+        {
+          "label": "Решение и оценяване, № 8, с. 3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%9F%D1%8A%D1%80%D0%B2%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "84a41c10dca83303b65ceb5a792da520d4c4285ec635e452510fa18af499b1c1"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2015-SECOND-01",
+      "paperId": "TFMI-2015-SECOND",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "880fd8bf00ec6cac7a6b9e8e0d9d7f7fac6650cca61e51e96ecfe3e7a968b223"
+        },
+        {
+          "label": "Решение и оценяване, № 1, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7044279fd8544f65f6aba4db3373ba7dce8b053053f716510f7445f2555db183"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2015-SECOND-02",
+      "paperId": "TFMI-2015-SECOND",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "880fd8bf00ec6cac7a6b9e8e0d9d7f7fac6650cca61e51e96ecfe3e7a968b223"
+        },
+        {
+          "label": "Решение и оценяване, № 2, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7044279fd8544f65f6aba4db3373ba7dce8b053053f716510f7445f2555db183"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2015-SECOND-03",
+      "paperId": "TFMI-2015-SECOND",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 3, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "880fd8bf00ec6cac7a6b9e8e0d9d7f7fac6650cca61e51e96ecfe3e7a968b223"
+        },
+        {
+          "label": "Решение и оценяване, № 3, с. 1–2",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=1",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7044279fd8544f65f6aba4db3373ba7dce8b053053f716510f7445f2555db183"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2015-SECOND-04",
+      "paperId": "TFMI-2015-SECOND",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 4, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "880fd8bf00ec6cac7a6b9e8e0d9d7f7fac6650cca61e51e96ecfe3e7a968b223"
+        },
+        {
+          "label": "Решение и оценяване, № 4, с. 2–3",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=2",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7044279fd8544f65f6aba4db3373ba7dce8b053053f716510f7445f2555db183"
+        }
+      ]
+    },
+    {
+      "problemId": "TFMI-2015-SECOND-05",
+      "paperId": "TFMI-2015-SECOND",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "answerBasis": "official-solution",
+      "solutionBasis": "official-solution",
+      "citations": [
+        {
+          "label": "Условие, № 5, с. 1",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/probs#page=1",
+          "roles": [
+            "question"
+          ],
+          "documentId": "880fd8bf00ec6cac7a6b9e8e0d9d7f7fac6650cca61e51e96ecfe3e7a968b223"
+        },
+        {
+          "label": "Решение и оценяване, № 5, с. 3–4",
+          "url": "https://klasirane.com/api/competitions/TFMI/All/2015/%D0%92%D1%82%D0%BE%D1%80%D0%B8%20%D0%BA%D1%80%D1%8A%D0%B3/sol#page=3",
+          "roles": [
+            "solution"
+          ],
+          "documentId": "7044279fd8544f65f6aba4db3373ba7dce8b053053f716510f7445f2555db183"
+        }
+      ]
+    }
+  ]
+}
