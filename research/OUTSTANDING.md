@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 661 papers and 6,096 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 52 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 53 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -76,6 +76,7 @@ The [review queue](tracking.json) contains 661 papers and 6,096 known positions.
 - MST · initial check · <https://klasirane.com/competitions/MST/All>
 - PIT · initial check · <https://klasirane.com/competitions/PIT/All>
 - REB · initial check · <https://klasirane.com/competitions/REB/All>
+- TNT · initial check · <https://klasirane.com/competitions/TNT/All>
 
 ## Queued documents
 
@@ -85,6 +86,18 @@ The [review queue](tracking.json) contains 661 papers and 6,096 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
+- TNT · 2025 · MAIN · <https://klasirane.com/api/competitions/TNT/All/2025/1-99%20%D0%BA%D0%BB/probs>
+- TNT · 2025 · MAIN · <https://klasirane.com/api/competitions/TNT/All/2025/1-99%20%D0%BA%D0%BB/sol>
+- TNT · 2024 · MAIN · <https://klasirane.com/api/competitions/TNT/All/2024/1-99%20%D0%BA%D0%BB/probs>
+- TNT · 2024 · MAIN · <https://klasirane.com/api/competitions/TNT/All/2024/1-99%20%D0%BA%D0%BB/sol>
+- TNT · 2023 · MAIN · <https://klasirane.com/api/competitions/TNT/All/2023/1-99%20%D0%BA%D0%BB/probs>
+- TNT · 2023 · MAIN · <https://klasirane.com/api/competitions/TNT/All/2023/1-99%20%D0%BA%D0%BB/sol>
+- TNT · 2019 · MAIN · <https://klasirane.com/api/competitions/TNT/All/2019/1-99%20%D0%BA%D0%BB/probs>
+- TNT · 2019 · MAIN · <https://klasirane.com/api/competitions/TNT/All/2019/1-99%20%D0%BA%D0%BB/sol>
+- TNT · 2018 · MAIN · <https://klasirane.com/api/competitions/TNT/All/2018/1-99%20%D0%BA%D0%BB/probs>
+- TNT · 2018 · MAIN · <https://klasirane.com/api/competitions/TNT/All/2018/1-99%20%D0%BA%D0%BB/sol>
+- TNT · 2017 · MAIN · <https://klasirane.com/api/competitions/TNT/All/2017/1-99%20%D0%BA%D0%BB/probs>
+- TNT · 2017 · MAIN · <https://klasirane.com/api/competitions/TNT/All/2017/1-99%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 
