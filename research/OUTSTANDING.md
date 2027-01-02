@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 9,535 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 9,563 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 938 papers and 9,224 known positions. Of these, 8241 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 943 papers and 9,252 known positions. Of these, 8269 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -99,36 +99,6 @@ The [review queue](tracking.json) contains 938 papers and 9,224 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
-- RMM · 2025 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2025/9-12/probs>
-- RMM · 2025 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2025/9-12/sol>
-- RMM · 2024 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2024/9-12/probs>
-- RMM · 2024 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2024/9-12/sol>
-- RMM · 2023 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2023/9-12/probs>
-- RMM · 2023 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2023/9-12/sol>
-- RMM · 2021 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2021/9-12/probs>
-- RMM · 2021 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2021/9-12/sol>
-- RMM · 2020 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2020/9-12/probs>
-- RMM · 2020 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2020/9-12/sol>
-- RMM · 2019 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2019/9-12/probs>
-- RMM · 2019 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2019/9-12/sol>
-- RMM · 2018 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2018/9-12/probs>
-- RMM · 2018 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2018/9-12/sol>
-- RMM · 2017 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2017/9-12/probs>
-- RMM · 2017 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2017/9-12/sol>
-- RMM · 2016 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2016/9-12/probs>
-- RMM · 2016 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2016/9-12/sol>
-- RMM · 2015 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2015/9-12/probs>
-- RMM · 2015 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2015/9-12/sol>
-- RMM · 2013 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2013/9-12/probs>
-- RMM · 2013 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2013/9-12/sol>
-- RMM · 2012 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2012/9-12/probs>
-- RMM · 2012 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2012/9-12/sol>
-- RMM · 2011 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2011/9-12/probs>
-- RMM · 2011 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2011/9-12/sol>
-- RMM · 2010 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2010/9-12/probs>
-- RMM · 2009 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2009/9-12/probs>
-- RMM · 2009 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2009/9-12/sol>
-- RMM · 2008 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2008/9-12/probs>
 
 ## Hosts awaiting approval
 
@@ -916,6 +886,11 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [PMWC-2026-INDIVIDUAL](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
 | [PMWC-2026-TEAM](competitions/PMWC.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | [REB-2025-MAIN-5](competitions/REB.md) | reviewed | 5 |
+| [RMM-2008-MAIN-9-12](competitions/RMM.md) | incomplete | 1, 2, 3, 4 |
+| [RMM-2010-MAIN-9-12](competitions/RMM.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [RMM-2012-MAIN-9-12](competitions/RMM.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [RMM-2018-MAIN-9-12](competitions/RMM.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [RMM-2020-MAIN-9-12](competitions/RMM.md) | incomplete | 1, 2, 3, 4, 5, 6 |
 | [SMT-2004-MAIN-11-12](competitions/SMT.md) | reviewed | 12, 13, 14, 15 |
 | [SMT-2006-MAIN-11-12](competitions/SMT.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | [SMT-2006-MAIN-8](competitions/SMT.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |

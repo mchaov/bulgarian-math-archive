@@ -14,3 +14,9 @@ The [Klasirane listing](https://klasirane.com/competitions/RMM/All) identifies t
 - [All](https://klasirane.com/competitions/RMM/All) → MAIN
 
 Provider labels include 9-12. Use the [paper register](../../sources/papers/RMM.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Edition evidence
+
+Use the dates on each day’s paper and the corresponding solutions. For 2019 only day two gives a date, so the register records the month. The 2008, 2010, 2012, 2018 and 2020 editions still need dated programs or originals. On the 2012 paper the second question specifies a non-isosceles triangle. Keep this condition when using the shorter statement in the solutions.
+
+The [Заная listing](https://zanayamath.com/zadachi-ot-sastezania/rmm/) also lacks 2008 and 2010 grading files. A reference to a shortlist or extra list in another competition does not establish an appearance on the main paper.
