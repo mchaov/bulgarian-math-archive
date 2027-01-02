@@ -15,3 +15,9 @@ The [Klasirane listing](https://klasirane.com/competitions/SASMO/All) identifies
 - 2014 / All → FIRST (edition exception)
 
 Provider labels include 2 кл, 3 кл, 4 кл, 5 кл, 6 кл, 7 кл, 8 кл, 9 кл, 10 кл. Use the [paper register](../../sources/papers/SASMO.json) for confirmed positions and [outstanding work](../OUTSTANDING.md) for missing evidence.
+
+## Edition evidence
+
+The [2015 Primary 2 paper](https://klasirane.com/api/competitions/SASMO/All/2015/2%20%D0%BA%D0%BB/probs#page=4) names Wednesday, 8 April 2015 as the SASMO competition day in question 5. The [corresponding solution](https://klasirane.com/api/competitions/SASMO/All/2015/2%20%D0%BA%D0%BB/sol#page=2) supports the same date. This is the date used for all nine papers of that edition. Grades 2–4 have 20 questions each and grades 5–10 have 25 each.
+
+The 2014, 2016 and 2017 editions need dated programs or originals. In 2016 the grade 8 solution link holds another copy of the questions and the grade 10 booklet stops at 22. Its solution booklet identifies positions 23–25. The [Заная index](https://zanayamath.com/zadachi-ot-sastezania/sasmo/) also lacks 2017 keys, and the 2016 [grade 8 file](https://zanayamath.com/wp-content/uploads/sastezania/sasmo/sasmo-2016-8-klas-reshenia.pdf) and [grade 10 paper](https://zanayamath.com/wp-content/uploads/sastezania/sasmo/sasmo-2016-10-klas-zadachi.pdf) have the same gaps.

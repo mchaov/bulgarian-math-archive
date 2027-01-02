@@ -2,7 +2,7 @@
 
 [Contribution ledger](LEDGER.md) · [How to contribute](../CONTRIBUTING.md#give-us-a-lead)
 
-**2,747 missing questions or subparts across 206 papers.**
+**2,750 missing questions or subparts across 207 papers.**
 
 Choose a [competition](#competitions) or search for a year or paper ID. A clearer copy of one page may supply a missing diagram or answer choice.
 
@@ -50,6 +50,7 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | [Международна Жаутиковска олимпиада (IZhO)](#izho) | 1 | 5 |
 | [Национална олимпиада](#nom) | 1 | 4 |
 | [Балканска олимпиада по математика](#bmo) | 2 | 3 |
+| [SASMO](#sasmo) | 1 | 3 |
 | [Академик Кирил Попов](#kp) | 2 | 2 |
 | [Математически звезди](#mzp) | 2 | 2 |
 | [IMC](#imc) | 1 | 1 |
@@ -352,6 +353,14 @@ For filters and the original Bulgarian research notes, [download the HTML tracke
 | --- | --- | --- | --- | --- | --- |
 | `BMO-1989-SELECTION` | — | Балканска олимпиада по математика | `4` | Original needed | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20BMO-1989-SELECTION) |
 | `BMO-2024-SELECTION` | — | Балканска олимпиада по математика | `2, 4` | Original needed | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20BMO-2024-SELECTION) |
+
+## SASMO
+
+[SASMO · research brief](competitions/SASMO.md) · [All competitions](#competitions)
+
+| Paper ID | Date or period | Audience | Missing positions | Evidence | Contribute |
+| --- | --- | --- | --- | --- | --- |
+| `SASMO-2016-MAIN-10` | — | Grade 10 | `23–25` | Grading reference only | [Share source](https://github.com/mchaov/bulgarian-math-archive/issues/new?title=Source%20for%20SASMO-2016-MAIN-10) |
 
 ## KP
 

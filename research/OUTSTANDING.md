@@ -4,9 +4,9 @@
 
 Generated from the current catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 9,563 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 10,168 unresolved positions and 72 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 943 papers and 9,252 known positions. Of these, 8269 positions also occur in the registers. Do not add these counts together.
+The [review queue](tracking.json) contains 968 papers and 9,857 known positions. Of these, 8874 positions also occur in the registers. Do not add these counts together.
 
 ## Sources to inspect
 
@@ -100,65 +100,6 @@ The [review queue](tracking.json) contains 943 papers and 9,252 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
-- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/2%20%D0%BA%D0%BB/probs>
-- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/3%20%D0%BA%D0%BB/probs>
-- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/4%20%D0%BA%D0%BB/probs>
-- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/5%20%D0%BA%D0%BB/probs>
-- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/6%20%D0%BA%D0%BB/probs>
-- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/7%20%D0%BA%D0%BB/probs>
-- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/8%20%D0%BA%D0%BB/probs>
-- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/9%20%D0%BA%D0%BB/probs>
-- SASMO · 2017 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2017/10%20%D0%BA%D0%BB/probs>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/2%20%D0%BA%D0%BB/probs>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/2%20%D0%BA%D0%BB/sol>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/3%20%D0%BA%D0%BB/probs>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/3%20%D0%BA%D0%BB/sol>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/4%20%D0%BA%D0%BB/probs>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/4%20%D0%BA%D0%BB/sol>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/5%20%D0%BA%D0%BB/probs>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/5%20%D0%BA%D0%BB/sol>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/6%20%D0%BA%D0%BB/probs>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/6%20%D0%BA%D0%BB/sol>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/7%20%D0%BA%D0%BB/probs>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/7%20%D0%BA%D0%BB/sol>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/8%20%D0%BA%D0%BB/probs>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/8%20%D0%BA%D0%BB/sol>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/9%20%D0%BA%D0%BB/probs>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/9%20%D0%BA%D0%BB/sol>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/10%20%D0%BA%D0%BB/probs>
-- SASMO · 2016 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2016/10%20%D0%BA%D0%BB/sol>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/2%20%D0%BA%D0%BB/probs>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/2%20%D0%BA%D0%BB/sol>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/3%20%D0%BA%D0%BB/probs>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/3%20%D0%BA%D0%BB/sol>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/4%20%D0%BA%D0%BB/probs>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/4%20%D0%BA%D0%BB/sol>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/5%20%D0%BA%D0%BB/probs>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/5%20%D0%BA%D0%BB/sol>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/6%20%D0%BA%D0%BB/probs>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/6%20%D0%BA%D0%BB/sol>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/7%20%D0%BA%D0%BB/probs>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/7%20%D0%BA%D0%BB/sol>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/8%20%D0%BA%D0%BB/probs>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/8%20%D0%BA%D0%BB/sol>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/9%20%D0%BA%D0%BB/probs>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/9%20%D0%BA%D0%BB/sol>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/10%20%D0%BA%D0%BB/probs>
-- SASMO · 2015 · MAIN · <https://klasirane.com/api/competitions/SASMO/All/2015/10%20%D0%BA%D0%BB/sol>
-- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/2%20%D0%BA%D0%BB/probs>
-- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/2%20%D0%BA%D0%BB/sol>
-- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/3%20%D0%BA%D0%BB/probs>
-- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/3%20%D0%BA%D0%BB/sol>
-- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/4%20%D0%BA%D0%BB/probs>
-- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/4%20%D0%BA%D0%BB/sol>
-- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/5%20%D0%BA%D0%BB/probs>
-- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/5%20%D0%BA%D0%BB/sol>
-- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/6%20%D0%BA%D0%BB/probs>
-- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/6%20%D0%BA%D0%BB/sol>
-- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/7%20%D0%BA%D0%BB/probs>
-- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/7%20%D0%BA%D0%BB/sol>
-- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/8%20%D0%BA%D0%BB/probs>
-- SASMO · 2014 · FIRST · <https://klasirane.com/api/competitions/SASMO/All/2014/8%20%D0%BA%D0%BB/sol>
 
 ## Hosts awaiting approval
 
@@ -951,6 +892,31 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | [RMM-2012-MAIN-9-12](competitions/RMM.md) | incomplete | 1, 2, 3, 4, 5, 6 |
 | [RMM-2018-MAIN-9-12](competitions/RMM.md) | incomplete | 1, 2, 3, 4, 5, 6 |
 | [RMM-2020-MAIN-9-12](competitions/RMM.md) | incomplete | 1, 2, 3, 4, 5, 6 |
+| [SASMO-2014-FIRST-2](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 |
+| [SASMO-2014-FIRST-3](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [SASMO-2014-FIRST-4](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 |
+| [SASMO-2014-FIRST-5](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2014-FIRST-6](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2014-FIRST-7](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2014-FIRST-8](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2016-MAIN-10](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2016-MAIN-2](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2016-MAIN-3](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2016-MAIN-4](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2016-MAIN-5](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2016-MAIN-6](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2016-MAIN-7](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2016-MAIN-8](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2016-MAIN-9](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2017-MAIN-10](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2017-MAIN-2](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2017-MAIN-3](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2017-MAIN-4](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2017-MAIN-5](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2017-MAIN-6](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2017-MAIN-7](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2017-MAIN-8](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
+| [SASMO-2017-MAIN-9](competitions/SASMO.md) | incomplete | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 |
 | [SMT-2004-MAIN-11-12](competitions/SMT.md) | reviewed | 12, 13, 14, 15 |
 | [SMT-2006-MAIN-11-12](competitions/SMT.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
 | [SMT-2006-MAIN-8](competitions/SMT.md) | reviewed | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |

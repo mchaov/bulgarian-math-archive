@@ -61,7 +61,7 @@ Select the competition for the research brief or the paper count for its registe
 | [IZHO · Международна Жаутиковска олимпиада (IZhO)](competitions/IZHO.md) | active | [16](../sources/papers/IZHO.json) | 2011–2012, 2014–2023 | 72 | 0 | 5 | 0 | 4 | — |
 | [PMWC · PMWC](competitions/PMWC.md) | active | [44](../sources/papers/PMWC.json) | 2007 | 25 | 0 | 7 | 0 | 42 | — |
 | [RMM · RMM](competitions/RMM.md) | active | [16](../sources/papers/RMM.json) | 2009, 2011, 2013, 2015–2017, 2019, 2021, 2023–2025 | 64 | 0 | 0 | 0 | 5 | — |
-| [SASMO · SASMO](competitions/SASMO.md) | active | [0](../sources/papers/SASMO.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [SASMO · SASMO](competitions/SASMO.md) | active | [34](../sources/papers/SASMO.json) | 2015 | 200 | 10 | 3 | 0 | 25 | — |
 
 ## Collections
 
@@ -70,15 +70,15 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | ID | Collection | Distinct problems |
 | ---: | --- | ---: |
 | 1 | Първи клас | 2,308 |
-| 2 | Втори клас | 3,936 |
-| 3 | Трети клас | 5,282 |
-| 4 | Четвърти клас | 6,262 |
-| 5 | Пети клас | 5,814 |
-| 6 | Шести клас | 5,878 |
-| 7 | Седми клас | 6,650 |
-| 8 | Осми клас | 5,279 |
-| 9 | Девети клас | 5,007 |
-| 10 | Десети клас | 4,823 |
+| 2 | Втори клас | 3,956 |
+| 3 | Трети клас | 5,302 |
+| 4 | Четвърти клас | 6,282 |
+| 5 | Пети клас | 5,839 |
+| 6 | Шести клас | 5,903 |
+| 7 | Седми клас | 6,675 |
+| 8 | Осми клас | 5,304 |
+| 9 | Девети клас | 5,032 |
+| 10 | Десети клас | 4,848 |
 | 11 | Единадесети клас | 5,193 |
 | 12 | Дванадесети клас | 5,154 |
 | 13 | Балканска олимпиада по математика | 307 |
@@ -107,4 +107,4 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 36 | PMWC · ученици в начален етап | 25 |
 | 37 | RMM · група 9.–12. клас | 64 |
 
-64,893 problem and collection pairs across 37 collections.
+65,103 problem and collection pairs across 37 collections.
