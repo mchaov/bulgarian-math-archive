@@ -59,6 +59,7 @@ Select the competition for the research brief or the paper count for its registe
 | [IMAS · IMAS](competitions/IMAS.md) | active | [58](../sources/papers/IMAS.json) | — | 0 | 0 | 0 | 0 | 58 | — |
 | [IMC · IMC](competitions/IMC.md) | active | [92](../sources/papers/IMC.json) | 2003–2019, 2021–2024, 2026 | 939 | 23 | 1 | 0 | 15 | — |
 | [IZHO · Международна Жаутиковска олимпиада (IZhO)](competitions/IZHO.md) | active | [16](../sources/papers/IZHO.json) | 2011–2012, 2014–2023 | 72 | 0 | 5 | 0 | 4 | — |
+| [PMWC · PMWC](competitions/PMWC.md) | active | [0](../sources/papers/PMWC.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Collections
 
@@ -101,5 +102,6 @@ A shared problem contributes once to each eligible collection. Collection IDs do
 | 33 | IMC · група EMIC | 494 |
 | 34 | IMC · група IWYMIC | 467 |
 | 35 | Международна Жаутиковска олимпиада по математика | 72 |
+| 36 | PMWC · ученици в начален етап | 0 |
 
-64,804 problem and collection pairs across 35 collections.
+64,804 problem and collection pairs across 36 collections.
