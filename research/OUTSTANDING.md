@@ -10,7 +10,7 @@ The [review queue](tracking.json) contains 938 papers and 9,224 known positions.
 
 ## Sources to inspect
 
-12 checks need a retry or manual review. 65 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
+12 checks need a retry or manual review. 66 monitored pages await their first check. See the [event calendar](events.json) for 31 expected events.
 
 - EK · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/matematika-2/>
 - NOM · failed · <https://ruo.mon.bg/varna/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -89,6 +89,7 @@ The [review queue](tracking.json) contains 938 papers and 9,224 known positions.
 - IMC · initial check · <https://klasirane.com/competitions/IMC/2-IWYMIC>
 - IZHO · initial check · <https://klasirane.com/competitions/IZHO/All>
 - PMWC · initial check · <https://klasirane.com/competitions/PMWC/All>
+- RMM · initial check · <https://klasirane.com/competitions/RMM/All>
 
 ## Queued documents
 
@@ -98,6 +99,36 @@ The [review queue](tracking.json) contains 938 papers and 9,224 known positions.
 - BMO · 2017 · FINAL · <https://imomath.com/srb/zadaci/2017_bmo_shortlist.pdf>
 - IMO · 1985 · FINAL · <https://imomath.com/othercomp/I/Imo1985.pdf>
 - JBMO · 2006 · FINAL · <https://klasirane.com/api/competitions/JBMO/All/2006/7-8%20%D0%BA%D0%BB/sol>
+- RMM · 2025 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2025/9-12/probs>
+- RMM · 2025 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2025/9-12/sol>
+- RMM · 2024 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2024/9-12/probs>
+- RMM · 2024 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2024/9-12/sol>
+- RMM · 2023 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2023/9-12/probs>
+- RMM · 2023 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2023/9-12/sol>
+- RMM · 2021 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2021/9-12/probs>
+- RMM · 2021 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2021/9-12/sol>
+- RMM · 2020 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2020/9-12/probs>
+- RMM · 2020 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2020/9-12/sol>
+- RMM · 2019 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2019/9-12/probs>
+- RMM · 2019 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2019/9-12/sol>
+- RMM · 2018 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2018/9-12/probs>
+- RMM · 2018 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2018/9-12/sol>
+- RMM · 2017 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2017/9-12/probs>
+- RMM · 2017 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2017/9-12/sol>
+- RMM · 2016 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2016/9-12/probs>
+- RMM · 2016 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2016/9-12/sol>
+- RMM · 2015 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2015/9-12/probs>
+- RMM · 2015 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2015/9-12/sol>
+- RMM · 2013 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2013/9-12/probs>
+- RMM · 2013 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2013/9-12/sol>
+- RMM · 2012 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2012/9-12/probs>
+- RMM · 2012 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2012/9-12/sol>
+- RMM · 2011 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2011/9-12/probs>
+- RMM · 2011 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2011/9-12/sol>
+- RMM · 2010 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2010/9-12/probs>
+- RMM · 2009 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2009/9-12/probs>
+- RMM · 2009 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2009/9-12/sol>
+- RMM · 2008 · MAIN · <https://klasirane.com/api/competitions/RMM/All/2008/9-12/probs>
 
 ## Hosts awaiting approval
 
